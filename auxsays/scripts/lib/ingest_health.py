@@ -130,7 +130,7 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
     since the source last actually produced a record -- which is NOT the same question as when the
     fetch last succeeded, and conflating the two is what let Netlify look current for months.
     """
-    from lib.state import classify_error, mismatch_note, partial_note
+    from lib.state import REFUSALS_LISTED, classify_error, mismatch_note, partial_note, refusal_note
     by_result = {str(r.get("product_id") or ""): r for r in (results or [])}
     by_error = {str(e.get("product_id") or ""): e for e in (errors or [])}
     rows: list[dict[str, Any]] = []
@@ -157,6 +157,14 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
         if status == "partial":
             note = partial_note(classify_error(str(primary_error or "")))
         extra = {} if primary_error is None else {"primary_source_error": str(primary_error)}
+        # Refusals observed this run (a dry run persists none, so they are read from the result).
+        refused = (res or {}).get("refused_records") or []
+        if refused:
+            said = refusal_note(len(refused))
+            if said not in note:
+                note = f"{note} {said}".strip()
+            extra["records_refused"] = len(refused)
+            extra["refused_records"] = refused[:REFUSALS_LISTED]
         rows.append({
             "source_id": pid,
             "product_id": pid,
@@ -221,6 +229,11 @@ def summarise(rows: list[dict[str, Any]], verdict: str) -> str:
                             "nothing about collection health either way."),
     }.get(verdict, f"Unrecognised run verdict: {verdict}.")
     lines = [f"### Official source collection: {verdict.upper()}", "", headline, ""]
+    refused = [r for r in scored if r.get("records_refused")]
+    if refused:
+        total = sum(r["records_refused"] for r in refused)
+        lines += [f"**{total} official record(s) refused for an invalid publication date** (nothing was "
+                  "written for them): " + ", ".join(f"`{r['source_id']}` {r['records_refused']}" for r in refused), ""]
     if scored:
         lines += ["| Source | Type | Status | Fetched | Last extraction | Detail |",
                   "| --- | --- | --- | ---: | --- | --- |"]
@@ -239,6 +252,13 @@ def annotate(rows: list[dict[str, Any]], verdict: str, *, emit=print) -> None:
             continue
         why = r["error"] or r["health_note"] or r["status"]
         emit(f"::warning title=Ingestion source {r['status']}::{r['source_id']}: {why[:180]}")
+    # A refusal leaves the source's status alone, so it gets its own warning whatever the status.
+    for r in sorted(rows, key=lambda x: x["source_id"]):
+        if not r.get("enabled") or not r.get("records_refused"):
+            continue
+        first = r["refused_records"][0]
+        emit(f"::warning title=Ingestion records refused::{r['source_id']}: {r['records_refused']} record(s) "
+             f"refused for an invalid publication date, first {first['record_id'][:80]}: {first['detail'][:80]}")
     if verdict == RUN_FAILED:
         emit("::error title=Ingestion failed::No enabled official source produced usable output.")
     elif verdict == RUN_DEGRADED:

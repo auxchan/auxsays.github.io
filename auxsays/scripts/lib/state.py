@@ -103,6 +103,19 @@ def partial_note(primary_error_type: str) -> str:
             "answered, so this check does not show whether newer releases exist.")
 
 
+def refusal_note(count: int) -> str:
+    """The one sentence for records refused for an invalid publication date. Shared by the persisted
+    bucket, the health row and the run annotation, like `mismatch_note`."""
+    return (f"{int(count)} official record(s) refused on this check: the publication date is not an ISO "
+            "date. Nothing was written for them.")
+
+
+# Written only when a check refused something, so the other buckets stay byte-identical; at most
+# this many refusals are kept by name, the count is always complete.
+REFUSAL_FIELDS = ("refused_record_count", "refused_records")
+REFUSALS_LISTED = 5
+
+
 def has_ever_extracted(bucket: dict[str, Any]) -> bool:
     """Has this source EVER produced a record, over its whole life?
 
@@ -202,8 +215,12 @@ def update_source_success(
     extraction_mismatch: bool = False,
     upstream_candidates: int = 0,
     primary_source_error: str | None = None,
+    refused_records: list[dict[str, str]] | None = None,
 ) -> None:
     """Persist a run that did not raise.
+
+    `refused_records` are candidates the write guard refused (nothing was written for them). They are
+    recorded beside the status, which they do not change.
 
     `primary_source_error` is None for an adapter with no primary/fallback chain (every source but
     the Adobe release-notes lane), "" when the primary answered, and the primary's error when a
@@ -266,6 +283,14 @@ def update_source_success(
         bucket["last_health_note"] = (
             "Fetch succeeded and extracted no records. Still within the tolerated quiet window for "
             "this source.")
+    refused = list(refused_records or [])
+    if refused:
+        bucket["refused_record_count"] = len(refused)
+        bucket["refused_records"] = refused[:REFUSALS_LISTED]
+        bucket["last_health_note"] = f"{bucket['last_health_note']} {refusal_note(len(refused))}"
+    else:
+        for key in REFUSAL_FIELDS:
+            bucket.pop(key, None)
 
 
 # Written only for an adapter that reports a primary/fallback chain, so the other buckets in this
@@ -321,6 +346,9 @@ def update_source_error(
 ) -> None:
     bucket = source_state(state, product_id)
     failures = int(bucket.get("consecutive_failures") or 0) + 1
+    # A failed fetch inspected no record, so an earlier run's refusals are not restated.
+    for key in REFUSAL_FIELDS:
+        bucket.pop(key, None)
     # A failed fetch produced no record, so it advances the no-record streak as well. Resetting it
     # only on a real extraction is what keeps a mode-change (blocked -> fetches-but-parses-nothing)
     # from looking like a fresh, quiet source.

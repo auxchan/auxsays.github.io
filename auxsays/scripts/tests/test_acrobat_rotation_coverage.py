@@ -19,6 +19,10 @@ Run with: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_acrobat_ro
 """
 from __future__ import annotations
 
+import io
+
+import contextlib
+
 import json
 import math
 import random
@@ -308,9 +312,24 @@ def part_c() -> None:
                   ac__utc_now=lambda: CAPTURED,
                   rb__bounded_request=_fake_request):
         collector = ac.AdobeAcrobatCollector(P)
-        results = collector.collect(_Ctx())
+        log = io.StringIO()
+        with contextlib.redirect_stderr(log):
+            results = collector.collect(_Ctx())
         event = collector.last_coverage
         cap = rot.max_records_per_run()
+        logged = [json.loads(line.split("[auxsays:runtime] ", 1)[1]) for line in log.getvalue().splitlines()
+                  if '"event": "acrobat_coverage"' in line]
+        check("C14 the LOGGED coverage line carries the rejection reasons and per-host request counts",
+              len(logged) == 1 and logged[0].get("requests_by_host") == event["requests_by_host"] != {}
+              and logged[0].get("rejection_reasons") == event["rejection_reasons"]
+              and sum(logged[0]["requests_by_host"].values()) == logged[0]["requests_total"], str(logged))
+        probe = io.StringIO()
+        with contextlib.redirect_stderr(probe):
+            rb.emit("probe", counts={"a": 2}, empty={}, headers={"Authorization": "x"}, nested={"a": {"b": 1}},
+                    items=["x"])
+        sent = json.loads(probe.getvalue().split("[auxsays:runtime] ", 1)[1])
+        check("C15 only flat integer counters are logged: no headers, nested maps or lists",
+              sent == {"event": "probe", "counts": {"a": 2}, "empty": {}}, str(sent))
         check("C1 an untargeted run attempts exactly the cap (10) of 30 records", len(results) == cap == 10)
         check("C2 ...in rotation order (recent picks, then never-checked fill)", [r["version"] for r in results]
               == expected[:cap], str([r["version"] for r in results]))

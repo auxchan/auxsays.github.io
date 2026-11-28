@@ -15,7 +15,9 @@ Proved here, offline (no network; every write goes to a temporary directory):
   D. patch_ingest refuses THAT record with a logged reason and keeps the rest of the run, in a write
      run and a dry run alike, without marking it seen;
   E. re-ingesting the repaired record refreshes it in place -- no second page;
-  F. the tracked corpus holds no non-ISO record, and the repaired page exists exactly once.
+  F. the tracked corpus holds no non-ISO record, and the repaired page exists exactly once;
+  G. a refusal reaches source health (bucket, health row, run warning, source-health page) without
+     changing the source's status, and clears on the next clean check.
 """
 from __future__ import annotations
 
@@ -34,6 +36,9 @@ sys.path.insert(0, str(_REPO / "auxsays" / "scripts"))
 
 import patch_ingest  # noqa: E402
 import qa_patch_records  # noqa: E402
+import source_health_snapshot  # noqa: E402
+from lib import ingest_health  # noqa: E402
+from lib.state import update_source_error, update_source_success  # noqa: E402
 from adapters import html_changelog as HC  # noqa: E402
 from lib.normalize import split_front_matter  # noqa: E402
 from lib.write_update_record import (  # noqa: E402
@@ -80,6 +85,80 @@ def fake_site(pages: dict[str, str]):
     def fetch_text(url, **_kwargs):
         return _Page(pages[url])
     return fetch_text
+
+
+def refusals_reach_source_health(source: dict, record: dict, good: dict) -> None:
+    print("G. a refusal is visible in source health")
+    batch = {"records": [record, good]}
+
+    class _Adapter:
+        @staticmethod
+        def fetch(source, limit=3):
+            return [dict(r) for r in batch["records"]]
+
+    original_module = patch_ingest.adapter_module
+    patch_ingest.adapter_module = lambda name: _Adapter
+    state = {"schema_version": 1, "sources": {}, "seen": {}}
+    enabled = dict(source, enabled=True)
+    try:
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "generated"
+            out.mkdir(parents=True)
+            args = SimpleNamespace(limit=2, output=out, overwrite_existing=False)
+
+            def go(write):
+                with contextlib.redirect_stderr(io.StringIO()):
+                    result = patch_ingest.run_source(source, args, state, write=write)
+                rows = ingest_health.source_rows(state, [enabled], [result], [], already_persisted=write)
+                return result, rows
+
+            _result, dry = go(False)
+            check("G1 dry run: the health row counts and names the refusal, and persists nothing",
+                  dry[0].get("records_refused") == 1 and dry[0]["refused_records"][0]["record_id"] == "html:netlify:bad"
+                  and "1 official record(s) refused" in dry[0]["health_note"]
+                  and "refused_record_count" not in state["sources"].get("netlify", {}), str(dry))
+            _result, rows = go(True)
+            bucket = state["sources"]["netlify"]
+            check("G2 write run: the bucket keeps count, id and reason, and says so in its note",
+                  bucket.get("refused_record_count") == 1
+                  and bucket["refused_records"][0]["record_id"] == "html:netlify:bad"
+                  and "non-ISO" in bucket["refused_records"][0]["detail"]
+                  and bucket["last_health_note"].count("refused on this check") == 1, str(bucket))
+            check("G3 status and run verdict are unchanged; the note is not doubled in the row",
+                  bucket["status"] == "healthy" and rows[0]["status"] == "healthy"
+                  and ingest_health.classify_run(rows) == ingest_health.RUN_HEALTHY
+                  and rows[0]["health_note"].count("refused on this check") == 1, str(rows))
+            said: list[str] = []
+            ingest_health.annotate(rows, ingest_health.RUN_HEALTHY, emit=said.append)
+            summary = ingest_health.summarise(rows, ingest_health.RUN_HEALTHY)
+            check("G4 the run page warns, naming source, count and record",
+                  len(said) == 1 and said[0].startswith("::warning") and "netlify: 1 record(s)" in said[0]
+                  and "html:netlify:bad" in said[0] and "\n" not in said[0]
+                  and "1 official record(s) refused" in summary, str(said))
+            check("G5 the source-health page row says Partial with the count",
+                  source_health_snapshot.status_for(enabled, bucket, "")
+                  == ("Partial", "1 official record(s) refused: invalid publication date"),
+                  str(source_health_snapshot.status_for(enabled, bucket, "")))
+            check("G6 the refused record was still not written or marked seen",
+                  len(list(out.glob("*.md"))) == 1 and not patch_ingest.is_seen(state, "netlify", "html:netlify:bad"))
+            batch["records"] = [good]
+            _result, rows = go(True)
+            bucket = state["sources"]["netlify"]
+            check("G7 a later clean check clears the refusal everywhere",
+                  "refused_record_count" not in bucket and "refused_records" not in bucket
+                  and "refused" not in bucket["last_health_note"] and "records_refused" not in rows[0]
+                  and source_health_snapshot.status_for(enabled, bucket, "")[0] == "Active", str(bucket))
+            update_source_success(state, "netlify", checked_at="2026-11-28T00:00:00Z", duration_ms=1,
+                                  adapter="html_changelog", fetched=1, written=0, skipped=1,
+                                  refused_records=[{"record_id": str(i), "detail": "x"} for i in range(8)])
+            many = (state["sources"]["netlify"]["refused_record_count"],
+                    len(state["sources"]["netlify"]["refused_records"]))
+            update_source_error(state, "netlify", checked_at="2026-11-28T06:00:00Z", duration_ms=1,
+                                adapter="html_changelog", error="HTTP 500")
+            check("G8 the list is bounded, the count complete, and a failed fetch does not restate it",
+                  many == (8, 5) and "refused_record_count" not in state["sources"]["netlify"], str(many))
+    finally:
+        patch_ingest.adapter_module = original_module
 
 
 def run() -> int:
@@ -192,6 +271,8 @@ def run() -> int:
                           str(result.get("would_create")))
     finally:
         patch_ingest.adapter_module = original_module
+
+    refusals_reach_source_health(source, record, good)
 
     print("E. re-ingesting the repaired record creates no second page")
     with tempfile.TemporaryDirectory() as td:

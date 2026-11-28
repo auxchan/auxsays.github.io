@@ -423,6 +423,11 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
             skipped.append({"record_id": record_id, "reason": reason, "path": str(path)})
 
     duration_ms = int((time.monotonic() - started) * 1000)
+    # The write guard's refusals, as source health reports them. The detail quotes vendor text, so it
+    # is flattened to one line (it reaches a GitHub annotation) and bounded.
+    refused_records = [
+        {"record_id": " ".join(str(s["record_id"]).split())[:200], "detail": " ".join(str(s["detail"]).split())[:200]}
+        for s in skipped if s.get("reason") == "refused-invalid-publication-date"]
     if write:
         # Reaching here means the per-source fetch/write loop completed without raising.
         # Promote any staged adapter scan-progression (e.g. the help-center inspected-URL
@@ -452,6 +457,7 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
             extraction_mismatch=extraction_mismatch,
             upstream_candidates=upstream_candidates,
             primary_source_error=primary_source_error,
+            refused_records=refused_records,
             **({"tolerance": int(tolerance)} if tolerance is not None else {}),
         )
         # Declared provenance rides on the health bucket (only for a source that declares it).
@@ -470,6 +476,7 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
         # Observed this run, so a dry run grades the source exactly as a write run would. Only
         # present for an adapter that reports a primary/fallback chain.
         **({"primary_source_error": primary_source_error} if primary_source_error is not None else {}),
+        **({"refused_records": refused_records} if refused_records else {}),
         "created": created_count,
         "skipped_existing": len(skipped),
         "deferred_count": len(deferred),
