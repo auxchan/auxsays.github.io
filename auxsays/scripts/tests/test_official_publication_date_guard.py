@@ -142,14 +142,12 @@ def refusals_reach_source_health(source: dict, record: dict, good: dict) -> None
                   str(source_health_snapshot.status_for(enabled, bucket, "")))
             check("G6 the refused record was still not written or marked seen",
                   len(list(out.glob("*.md"))) == 1 and not patch_ingest.is_seen(state, "netlify", "html:netlify:bad"))
-            batch["records"] = [dict(record, record_id="html:netlify:bad
-::error::injected"), good]
+            batch["records"] = [dict(record, record_id="html:netlify:bad\n::error::injected"), good]
             _result, multi = go(True)
             lines: list[str] = []
             ingest_health.annotate(multi, ingest_health.RUN_HEALTHY, emit=lines.append)
             check("G9 vendor text with a line break cannot start a second workflow command",
-                  len(lines) == 1 and "
-" not in lines[0]
+                  len(lines) == 1 and "\n" not in lines[0]
                   and multi[0]["refused_records"][0]["record_id"] == "html:netlify:bad ::error::injected", str(lines))
             batch["records"] = [good]
             _result, rows = go(True)
