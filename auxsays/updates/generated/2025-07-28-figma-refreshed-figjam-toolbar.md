@@ -17,8 +17,8 @@ update_version: Refreshed FigJam toolbar
 update_logo_text: FIG
 update_published_at: '2025-07-28T00:00:00.000Z'
 update_last_checked: '2026-08-13T14:55:59Z'
-source_last_checked: '2026-10-17T18:05:45Z'
-official_body_last_checked: '2026-10-17T18:05:45Z'
+source_last_checked: '2026-11-28T23:04:18Z'
+official_body_last_checked: '2026-11-28T23:04:18Z'
 record_last_updated: '2026-08-13T14:55:59Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -81,6 +81,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-17T18:05:45Z'
+  url: https://www.figma.com/release-notes/?title=refreshed-figjam-toolbar
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-11-28T23:04:18Z'
   url: https://www.figma.com/release-notes/?title=refreshed-figjam-toolbar
   status: captured-from-rss-feed
   body_captured: true
