@@ -704,7 +704,7 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
-  captured_at: '2026-11-28T08:05:21Z'
+  captured_at: '2026-11-28T20:23:36Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

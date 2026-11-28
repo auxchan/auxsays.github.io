@@ -116550,3 +116550,468 @@ evidence:
   title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
   issue_bucket: excessive disk writes
   facts_rule_version: v1
+- id: acrobat-22-003-20322-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-64-bit-version-22-003-20322-not-respondin
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20322
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-64-bit-version-22-003-20322-not-responding-error-occurred-1279174
+  parent_title: 'Adobe Acrobat DC (64 bit) version: 22.003.20322 not responding error occurred.'
+  report_title: 'Adobe Acrobat DC (64 bit) version: 22.003.20322 not responding error occurred.'
+  report_text_excerpt: 'Adobe Acrobat DC (64 bit) version: 22.003.20322 not responding error occurred. Dear sir/mam, We have installed Adobe Acrobat DC (64-bit) newly in my PC windows 10 64 bit. While we opened the Acrobat app they showed not responding display only. FYI, Please find the attached...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-02-20'
+  target_release_date: '2023-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20322
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0f1f7bacf0423ad19055742f15774b5e392b641d6241ffabd48bdadd8410dc9d
+  title_dedup_sha256: d1e81a638617c6c333ebec8a18f2c725412e29f13166df6d0cea2d261c0c68a1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20322-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-64-bit-v22-003-20322-crashes-on-opening-127959
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20322
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-64-bit-v22-003-20322-crashes-on-opening-1279599
+  parent_title: Acrobat Pro 64 bit v22.003.20322 crashes on opening
+  report_title: Acrobat Pro 64 bit v22.003.20322 crashes on opening
+  report_text_excerpt: Acrobat Pro 64 bit v22.003.20322 crashes on opening I am using Creative Cloud on a Windows 11 desktop. I have Acrobat Pro 64 bit 22.003.20322. Everytime I open Acrobat, it crashes on me. At first, it was only crashing if I tried to add a sticky note to an existing document....
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-03-03'
+  target_release_date: '2023-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20322
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3326cbf33bc8563dce742e89f4c848af0ebcb1bac904cfd86a708e06456f9710
+  title_dedup_sha256: dc8496a0f1fbd09832fdb7987c25c45b59442e8516b59e5f3ee9a8be20432b5c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30441-adobe-community-bug-report-https-community-adobe-com-questions-9-how-to-get-acrobat-pro-2020-activated-on-macos-ventura-127
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30441
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/how-to-get-acrobat-pro-2020-activated-on-macos-ventura-1279662
+  parent_title: How to get Acrobat Pro 2020 activated on MacOS Ventura?
+  report_title: How to get Acrobat Pro 2020 activated on MacOS Ventura?
+  report_text_excerpt: '...is that Acrobat Pro is updated from 20.001.30002.0 to 20.005.30436. it tries to update to 20.005.30441 several times but for some reason it fails. It does closes the update in the log with: No update available. Application Adobe Acrobat is up-to-date. When I launch Acrobat...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-03-06'
+  target_release_date: '2023-01-31'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30441
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ecc4d0ef4cd33c082c5bdcf446f1daa34d6ad20235f05857b8187ff9fcef0475
+  title_dedup_sha256: 6ddb64a52f60538d701a4c07f49a7a5743449552d616ee63413fdb74ff3dae05
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20314-adobe-community-bug-report-https-community-adobe-com-questions-9-issues-with-desktop-version-of-acrobat-pro-1279015
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20314
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/issues-with-desktop-version-of-acrobat-pro-1279015
+  parent_title: Issues with Desktop version of Acrobat Pro
+  report_title: Issues with Desktop version of Acrobat Pro
+  report_text_excerpt: Issues with Desktop version of Acrobat Pro Since latest update 2022.003.20314 I've had this really annoying issue I've encountered 10+ times at multiple clients. For whatever reason, I cannot launch any version of Acrobat other than Reader. Licensing is correct (see image 4),...
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-02-15'
+  target_release_date: '2023-01-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20314
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 33412879951df4e0e9d45845cf8f28ad0969297e5e90a926858450c89d1e6d21
+  title_dedup_sha256: 623cfab9cee2b79bdf5e8da4f8e119cbd14c10cd8d00bf769b6eed5f624d1117
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20314-adobe-community-bug-report-https-community-adobe-com-questions-9-ocr-always-crashes-with-the-attached-file-1278464
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20314
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/ocr-always-crashes-with-the-attached-file-1278464
+  parent_title: OCR always crashes with the attached file
+  report_title: OCR always crashes with the attached file
+  report_text_excerpt: 'OCR always crashes with the attached file 100% reproducible on my machine Snippets from the crash report: <crashreport serviceVersion="4.8.0.6" clientVersion="4.8.0.6" applicationName="Adobe Acrobat" applicationVersion="22.003.20314" build="0" source="Windows-Client"...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-01-29'
+  target_release_date: '2023-01-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20314
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f74a53f4d1d0948ca06203a658cb2db9af5bcc7fd47264228b3f02f64a52641e
+  title_dedup_sha256: 5cdb8a6cb092c893705ddd89fdcaa915c2f712e267543cf1ca340a6799caca98
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-fails-to-install-from-creative-cloud-1278914
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-fails-to-install-from-creative-cloud-1278914
+  parent_title: Acrobat fails to install from Creative Cloud
+  report_title: Acrobat fails to install from Creative Cloud
+  report_text_excerpt: '...0 Fatal error(s). 2 error(s) Payload: Adobe Acrobat 22.3.20310.0 Adobe Acrobat\Setip.exe_22.003.20310 Error: DW071: Error: DW003: Third party paload installer Adobe Acrobat\Setup.exe faild with exit code:1603 I''ve tried installing a couple of time each time gat the same...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-02-10'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e44f6b4a998a7ae25fde57a65947d9606a95d5acff1646fd7f0b4d583307a3dd
+  title_dedup_sha256: 10deff3ee4b4f1d264e4e2fce03735107d653aae10491e31e23bf58ccea519f9
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-exception-access-violation-adobe-acrobat-1278785
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/exception-access-violation-adobe-acrobat-1278785
+  parent_title: EXCEPTION_ACCESS_VIOLATION_Adobe Acrobat
+  report_title: EXCEPTION_ACCESS_VIOLATION_Adobe Acrobat
+  report_text_excerpt: '...clientVersion="4.8.0.6" applicationName="Adobe Acrobat" applicationVersion="22.003.20310" build="0" source="Windows-Client" crashType="n/a"> <time year="2023" month="2" day="7" hour="22" minute="31" second="38" timeoffset="330" timezone="India Standard Time"/>...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-02-07'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fe1923acba674533a453fcb1c20e248efa21e4c16da002485210b89cc9657320
+  title_dedup_sha256: ba97a408f139e42084998637e056beeeb65e88a868b8b55c1ae0cdb6c441d3d6
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-624-icons-for-tools-are-blank-in-the-tools-tab-and-on-the-ri
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/icons-for-tools-are-blank-in-the-tools-tab-and-on-the-right-hand-tools-bar-680682
+  parent_title: Icons for Tools are blank in the Tools tab and on the right Hand tools bar.
+  report_title: Icons for Tools are blank in the Tools tab and on the right Hand tools bar.
+  report_text_excerpt: '...clientVersion="4.8.0.6" applicationName="Adobe Acrobat" applicationVersion="22.003.20310" build="0" source="Windows-Client-WER" crashType="n/a"> <time year="2023" month="2" day="6" hour="10" minute="1" second="11" timeoffset="-300" timezone="Eastern Standard...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-02-06'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2b3c90df4baa6371e00cfd20430eabd1fee34e567934e928e4f69bac31c699c5
+  title_dedup_sha256: 7f24f7b5ff0b4ae74327eabca5de43689f6125d07a900ea2bcbff341cc194d71
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-enfocus-pitstop-pro-13-update-2-stopped-working-on-adobe-a
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/enfocus-pitstop-pro-13-update-2-stopped-working-on-adobe-acrobat-pro-2022-003-20310-64b-1278045
+  parent_title: Enfocus PitStop Pro 13 (update 2) stopped working on Adobe Acrobat Pro 2022.003.20310 (64b)
+  report_title: Enfocus PitStop Pro 13 (update 2) stopped working on Adobe Acrobat Pro 2022.003.20310 (64b)
+  report_text_excerpt: Enfocus PitStop Pro 13 (update 2) stopped working on Adobe Acrobat Pro 2022.003.20310 (64b) Hello, suddenly after an secret update to 2022.003.20310 our Enfocus PitStop plug-in stop working. It was working correctly on previous version (Nov 17, 2022 - 22.003.2028x). I tried to...
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-01-18'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20310
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 55c3065ca68c294cc89e3584f286c1d4a828efc64d7b91fb0e741d68e9b30c8f
+  title_dedup_sha256: a47d5daa892c1d89d90f3a8de67d5a52ee857790ef49f01f5ffd0a3604daf5d6
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-pro-and-reader-always-crashes-on-links-to
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-pro-and-reader-always-crashes-on-links-to-other-pdf-files-1277832
+  parent_title: Adobe Acrobat DC Pro and Reader always crashes on links to other PDF files
+  report_title: Adobe Acrobat DC Pro and Reader always crashes on links to other PDF files
+  report_text_excerpt: '...andere PDF Dateien auf einem Windows Share im Netzwerk. Seit den letzten Adobe Acrobat Versionen funktioniert dies nicht mehr. Nach 1-5 Klicks stürtzt Adobe Acrobat komplett ab. Egal ob Windows oder Mac. Egal ob Pro oder Reader. Mein Testsetup: Acrobat DC Pro 22.003.20310...'
+  captured_at: '2026-11-28T19:58:16Z'
+  source_date: '2023-01-12'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6a6e76bf7e7d3f5bc95923d9080113394b45bf21e09a0f71bc37b2fe54b3aae2
+  title_dedup_sha256: ea44292d7a026019a98830215231b914187d72a369f6aebb1e1b5bdfa1d4e71b
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20054-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-is-incredibly-slow-keeps-hanging-aga
+  product_id: adobe-acrobat-reader
+  update_version: 24.003.20054
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-is-incredibly-slow-keeps-hanging-again-1505975
+  parent_title: Adobe Acrobat Reader is *incredibly* slow & keeps hanging  - AGAIN!!
+  report_title: Adobe Acrobat Reader is *incredibly* slow & keeps hanging  - AGAIN!!
+  report_text_excerpt: Adobe Acrobat Reader is *incredibly* slow & keeps hanging - AGAIN!! Since the release 24.003.20054, Adobe Reader is AGAIN running slow again opening documents Does anyone know why Adobe Acrobat Reader is so * incredibly * slow & keeps hanging please? I keep getting the ' not...
+  captured_at: '2026-11-28T20:23:36Z'
+  source_date: '2024-08-30'
+  target_release_date: '2024-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.003.20054
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9ec8cd55c8694cd17b2fe9db2a3d475e3eb33d02e7e5640202fa2cebb72c02d6
+  title_dedup_sha256: 46632f98c8615711ba61a7feb53aeae9b419338caa7e0f500977958a8493e5ea
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-24-003-20054-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-reader-crashing-during-save-as-or-print-to-pdf-129
+  product_id: adobe-acrobat-reader
+  update_version: 24.003.20054
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-crashing-during-save-as-or-print-to-pdf-1296250
+  parent_title: Acrobat Reader crashing during SAVE AS or PRINT TO PDF
+  report_title: Acrobat Reader crashing during SAVE AS or PRINT TO PDF
+  report_text_excerpt: '...and no solution. I''ve since upgraded to Windows 11 latest version, ran all uninstall tools, changed browers (from Chrome to Firefox) but STILL NO HELP. Any time I try to SAVE AS or PRINT TO PDF the reader crashes hard. I am running 64-bit (24.003.20054) Adobe Acrobat Reader...'
+  captured_at: '2026-11-28T20:23:36Z'
+  source_date: '2024-08-30'
+  target_release_date: '2024-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.003.20054
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5cb23f3d6ac22b98efd5d726add2fb9139b2eb0da0fa0dc7ddd61e2407b74869
+  title_dedup_sha256: f783344c50c7cf3ec83095f33a8a480befb85902e31f5ed2c7f56fddce1d9bfc
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20687-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-64-bit-24-002-20687-unresponsive-1292954
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20687
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-64-bit-24-002-20687-unresponsive-1292954
+  parent_title: Adobe Acrobat (64-bit) 24.002.20687 - Unresponsive
+  report_title: Adobe Acrobat (64-bit) 24.002.20687 - Unresponsive
+  report_text_excerpt: Adobe Acrobat (64-bit) 24.002.20687 - Unresponsive I have a user who upon opening any PDFs will get notifed by Adobe that recovered files were found and she has 2 options review them or delete them, Either options will freeze her adobe and not allow her to to view the document...
+  captured_at: '2026-11-28T20:23:36Z'
+  source_date: '2024-05-07'
+  target_release_date: '2024-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20687
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4a605631b348908dfcb2f280c522c1b69bf411369b9b3052677e6c5b7b50a464
+  title_dedup_sha256: d1668dd841756eb4746317d849eeed54f962da42318e3e900e53f367fdc5b848
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20687-adobe-community-bug-report-https-community-adobe-com-questions-12-after-closing-adobe-reader-comes-not-responding-1505391
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20687
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/after-closing-adobe-reader-comes-not-responding-1505391
+  parent_title: after closing  adobe reader comes "Not Responding"
+  report_title: after closing  adobe reader comes "Not Responding"
+  report_text_excerpt: after closing adobe reader comes "Not Responding" I currently have the problem that when I open certain files in the adobe reader and then close them again, my adobe reader crashes with the error message "Not Responding". this occurs since version 24.002.20687 and can be...
+  captured_at: '2026-11-28T20:23:36Z'
+  source_date: '2024-04-17'
+  target_release_date: '2024-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20687
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d24d6d5b6366750e48309a9c5b1f7b316d75732c98338ca2b6c9217de6d6c39e
+  title_dedup_sha256: 4e60f3b448ad15d1cdd821aa2991e9b3dc9164d11aea3703cbd3def2786789f4
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-001-20615-adobe-community-bug-report-https-community-adobe-com-questions-9-crash-and-freeze-when-editing-pfd-in-fill-and-sign-1291636
+  product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/crash-and-freeze-when-editing-pfd-in-fill-and-sign-1291636
+  parent_title: Crash and freeze when editing pfd in Fill and Sign
+  report_title: Crash and freeze when editing pfd in Fill and Sign
+  report_text_excerpt: '...applicationName="Adobe Acrobat" applicationVersion="24.001.20615" build="0" source="Windows-Client" crashType="n/a"> <time year="2024" month="3" day="27" hour="14" minute="20" second="6" timeoffset="-420" timezone="Mountain Daylight...'
+  captured_at: '2026-11-28T20:23:36Z'
+  source_date: '2024-03-27'
+  target_release_date: '2024-03-20'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.001.20615
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f805f3dfe747ab2dc2dd5bf29700566cd2461d893b9637628cca01c45e129f36
+  title_dedup_sha256: df8a8e6ff23903e334b8c00a6880a0599c730dc0edce199b8518982d8b2416c8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
