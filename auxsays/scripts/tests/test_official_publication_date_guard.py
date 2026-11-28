@@ -16,8 +16,9 @@ Proved here, offline (no network; every write goes to a temporary directory):
      run and a dry run alike, without marking it seen;
   E. re-ingesting the repaired record refreshes it in place -- no second page;
   F. the tracked corpus holds no non-ISO record, and the repaired page exists exactly once;
-  G. a refusal reaches source health (bucket, health row, run warning, source-health page) without
-     changing the source's status, and clears on the next clean check.
+  G. a refusal reaches source health (bucket, health row, run warning, step summary, and the generated
+     source_health.yml row, which no page renders) without changing the source's status, and clears on
+     the next clean check.
 """
 from __future__ import annotations
 
@@ -134,13 +135,22 @@ def refusals_reach_source_health(source: dict, record: dict, good: dict) -> None
             check("G4 the run page warns, naming source, count and record",
                   len(said) == 1 and said[0].startswith("::warning") and "netlify: 1 record(s)" in said[0]
                   and "html:netlify:bad" in said[0] and "\n" not in said[0]
-                  and "1 official record(s) refused" in summary, str(said))
-            check("G5 the source-health page row says Partial with the count",
+                  and "**1 official record(s) refused" in summary, str(said))
+            check("G5 the generated source_health.yml row says Partial with the count",
                   source_health_snapshot.status_for(enabled, bucket, "")
                   == ("Partial", "1 official record(s) refused: invalid publication date"),
                   str(source_health_snapshot.status_for(enabled, bucket, "")))
             check("G6 the refused record was still not written or marked seen",
                   len(list(out.glob("*.md"))) == 1 and not patch_ingest.is_seen(state, "netlify", "html:netlify:bad"))
+            batch["records"] = [dict(record, record_id="html:netlify:bad
+::error::injected"), good]
+            _result, multi = go(True)
+            lines: list[str] = []
+            ingest_health.annotate(multi, ingest_health.RUN_HEALTHY, emit=lines.append)
+            check("G9 vendor text with a line break cannot start a second workflow command",
+                  len(lines) == 1 and "
+" not in lines[0]
+                  and multi[0]["refused_records"][0]["record_id"] == "html:netlify:bad ::error::injected", str(lines))
             batch["records"] = [good]
             _result, rows = go(True)
             bucket = state["sources"]["netlify"]
