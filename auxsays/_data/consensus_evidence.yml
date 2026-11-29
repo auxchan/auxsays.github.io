@@ -118726,3 +118726,880 @@ evidence:
   title_dedup_sha256: d6ff03ad4a41ee2f186432471fb9f0366db96f03e4f6367edb9d0e3ae448f3e5
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-20-005-30334-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-2020-ver-20-005-30334-keeps-crashing-1271830
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30334
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-ver-20-005-30334-keeps-crashing-1271830
+  parent_title: Adobe acrobat 2020 ver 20.005.30334 keeps crashing
+  report_title: Adobe acrobat 2020 ver 20.005.30334 keeps crashing
+  report_text_excerpt: 'Adobe acrobat 2020 ver 20.005.30334 keeps crashing Adobe acrobat 2020 ver 20.005.30334 keeps crashing viewing two documents side by side and editing them. See below dumpfile - Can some analyze this and let me know what causing the issue? KEY_VALUES_STRING: 1 Key :...'
+  captured_at: '2026-11-29T14:34:02Z'
+  source_date: '2022-06-20'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30334
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c879c0d4e6bf8f49ee6a089627a64628aafbf3316299f5c4c611ba680d70220c
+  title_dedup_sha256: 44a527100575de553bc3c40127efec407db5840d4d732a14a4f0361ea0d75ce2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-on-launch-mac-m1-max-1269733
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20085
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-on-launch-mac-m1-max-1269733
+  parent_title: Acrobat Crashes on Launch Mac M1 Max
+  report_title: Acrobat Crashes on Launch Mac M1 Max
+  report_text_excerpt: '...Acrobat.app/Contents/MacOS/AdobeAcrobat Identifier: com.adobe.Acrobat.Pro Version: 22.001.20085 (22.001.20085) Code Type: ARM-64 (Native) Parent Process: launchd [1] User ID: 501 Date/Time: 2022-04-05 08:37:30.3912 +1000 OS Version: macOS 12.2.1 (21D62) Report...'
+  captured_at: '2026-11-29T14:34:02Z'
+  source_date: '2022-04-04'
+  target_release_date: '2022-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20085
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 967d4ded169c0d6d4e887402c0277e1de407d018cc467383654e80c9c4a1350f
+  title_dedup_sha256: 50074ab1b6eea27ac0e3f63e5de9619a20f7654d4db65482d190ed23a0cb0f56
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-quit-unexpectedly-1269275
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20085
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-quit-unexpectedly-1269275
+  parent_title: Adobe Acrobat Quit Unexpectedly
+  report_title: Adobe Acrobat Quit Unexpectedly
+  report_text_excerpt: '...Acrobat.app/Contents/MacOS/AdobeAcrobat Identifier: com.adobe.Acrobat.Pro Version: 22.001.20085 (22.001.20085) Code Type: ARM-64 (Native) Parent Process: launchd [1] User ID: 501 Date/Time: 2022-03-22 11:34:31.5805 -0700 OS Version: macOS 12.2.1 (21D62) Report...'
+  captured_at: '2026-11-29T14:34:02Z'
+  source_date: '2022-03-22'
+  target_release_date: '2022-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20085
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a9fd5ee7d824edd8eedc16e92d4ea80e75358fa61687fb7539f87b9d7fa8923d
+  title_dedup_sha256: 98e936b851cb27a1266b9c0ec6874564f931171bcc5f177302379a47c7814e66
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-not-opening-after-updating-to-macos-mont
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20085
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-not-opening-after-updating-to-macos-monterey-1272318
+  parent_title: adobe acrobat Pro not opening after updating to macOS Monterey
+  report_title: adobe acrobat Pro not opening after updating to macOS Monterey
+  report_text_excerpt: '...Acrobat.app/Contents/MacOS/AdobeAcrobat Identifier: com.adobe.Acrobat.Pro Version: 22.001.20085 (22.001.20085) Code Type: X86-64 (Native) Role: Default Parent Process: launchd [1] Coalition: com.adobe.Acrobat.Pro [689] Date/Time: 2022-07-06 15:43:59.7428 +0200 Launch...'
+  captured_at: '2026-11-29T14:34:02Z'
+  source_date: '2022-07-06'
+  target_release_date: '2022-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20085
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c715d589e567d3aec338f85c011d7172c3c242da1434fc0d56af8fa156de2eb8
+  title_dedup_sha256: 5c2f256d15a4fb43645daea353e706cb4f9455f27312c16446732144f708c799
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-22-22-001-20085-inconsistently-openin
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20085
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-22-22-001-20085-inconsistently-opening-pdf-files-1269819
+  parent_title: Adobe Acrobat Pro DC 22 (22.001.20085) - Inconsistently opening PDF files
+  report_title: Adobe Acrobat Pro DC 22 (22.001.20085) - Inconsistently opening PDF files
+  report_text_excerpt: 'Adobe Acrobat Pro DC 22 (22.001.20085) - Inconsistently opening PDF files Software Name (Version): Adobe Acrobat Pro DC (22.001.20085) - Mar 07, 2022 release Symptoms: When users double-click to open PDF files within file explorer, Adobe Acrobat sometimes opens and render the...'
+  captured_at: '2026-11-29T14:34:02Z'
+  source_date: '2022-04-07'
+  target_release_date: '2022-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20085
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 50d09c69d5613b6e5310de227588a9e938807d19d170b6b1d3b346a479c45635
+  title_dedup_sha256: e521cc5a0d83f367c54a8690504385f2e17eb10161e3b8578a5e2e5204394364
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-22-001-20085-crashes-when-sending-print-jobs-1
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20085
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-22-001-20085-crashes-when-sending-print-jobs-1269469
+  parent_title: Acrobat Pro 22.001.20085 crashes when sending print jobs
+  report_title: Acrobat Pro 22.001.20085 crashes when sending print jobs
+  report_text_excerpt: Acrobat Pro 22.001.20085 crashes when sending print jobs We have users in our warehouse who print invoices through IE11. It generates a .pdf. They print the first time and then the second time it crashes Internet Explorer saying "Windows Data Execution Prevention detected an...
+  captured_at: '2026-11-29T14:34:02Z'
+  source_date: '2022-03-28'
+  target_release_date: '2022-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20085
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9e966fcb2896c799c0f258191bade323a9718c55b858838199fd4a6bee885286
+  title_dedup_sha256: 53ee144f3b82dc3ece96dc7747692d2a8097d6349c6b7d0a53cf42e2931460b0
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-closes-crashes-when-ocr-optimize-starts-1285
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-closes-crashes-when-ocr-optimize-starts-1285607
+  parent_title: Adobe Acrobat closes/crashes when OCR/optimize starts
+  report_title: Adobe Acrobat closes/crashes when OCR/optimize starts
+  report_text_excerpt: Adobe Acrobat closes/crashes when OCR/optimize starts Adobe Acrobat keeps closing immediately after OCR (and optimize PDF) starts to run. This seems to be an issue with the newest version (23.006.20320), because I didn't encounter this problem a day or two ago. I've tried...
+  captured_at: '2026-11-29T14:54:29Z'
+  source_date: '2023-09-13'
+  target_release_date: '2023-09-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.006.20320
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6536d066978fddd3fd0a81541a4e54bfb2bdb0c76515131555933fe98952a688
+  title_dedup_sha256: e1f0e428ac878d188339c67fe4b1d5992dfd0004235d606e1b7ae0f36ffefc0a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-invalidated-first-signature-for-pdf-a-2-b-document-after-a
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/invalidated-first-signature-for-pdf-a-2-b-document-after-addition-of-the-signature-timestamp-1286373
+  parent_title: Invalidated first signature for PDF\A 2-B document after addition of the signature timestamp
+  report_title: Invalidated first signature for PDF\A 2-B document after addition of the signature timestamp
+  report_text_excerpt: '...adding timestamp. Versions of Acrobat Reader are as follows: Continuous Release: Version 2023.006.20320 64bit Core Version: 23.1536 64bit Version File: 23.006.20320.0 AGM Version: 7.001.00001 64bit CoolType Version: 8.003.00002 64bit JP2K Version: 4.000.00000.52671 64bit...'
+  captured_at: '2026-11-29T14:54:29Z'
+  source_date: '2023-10-05'
+  target_release_date: '2023-09-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20320
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9b1466055985154c9b61d1c80e20cf8fd8227138edfbeeda7e1025918c50c3fc
+  title_dedup_sha256: 81b64a56c1bf456f1ddf9e89fb6be26f18558dd936b2ab16b701e089576a45e7
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-23-006-20320-pdfs-created-with-scan-to-email
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-23-006-20320-pdfs-created-with-scan-to-email-feature-on-mfp-make-acrobat-hang-1285941
+  parent_title: Adobe Acrobat 23.006.20320 PDFs created with Scan to Email Feature on MFP Make Acrobat Hang
+  report_title: Adobe Acrobat 23.006.20320 PDFs created with Scan to Email Feature on MFP Make Acrobat Hang
+  report_text_excerpt: Adobe Acrobat 23.006.20320 PDFs created with Scan to Email Feature on MFP Make Acrobat Hang Adobe Acrobat 23.006.20320 Multiple computers, multiple HP MFPs PDFs created using the Scan to Email feature cause Acrobat Pro and Acrobat reader to stop responding. From a few of the...
+  captured_at: '2026-11-29T14:54:29Z'
+  source_date: '2023-09-21'
+  target_release_date: '2023-09-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.006.20320
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7fdff0910fcaa1232f7e61d17cebc9b95601c7927e98028aa78e73fd4a742567
+  title_dedup_sha256: 15da29ca69ba430e80327642b214c990010201a7586e44973d0afb3102555d9b
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-003-20269-adobe-community-bug-report-https-community-adobe-com-questions-9-issue-with-opening-some-pdf-files-in-adobe-acrobat-pro-and
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20269
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/issue-with-opening-some-pdf-files-in-adobe-acrobat-pro-and-adobe-acrobat-reader-1288682
+  parent_title: Issue with opening some PDF files in Adobe Acrobat Pro and Adobe Acrobat Reader
+  report_title: Issue with opening some PDF files in Adobe Acrobat Pro and Adobe Acrobat Reader
+  report_text_excerpt: '...image can be edited in Adobe Acrobat. When opening the image in the Paint program, it loads correctly. This is a very peculiar issue, especially considering it works in browsers and other programs like, for example, Foxit PDF Reader. My Adobe acrobat version 23.003.20269'
+  captured_at: '2026-11-29T14:54:29Z'
+  source_date: '2023-12-22'
+  target_release_date: '2023-08-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.003.20269
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2560292dad6a7af2513636993621dbc71b38017a7595d7e16c2117b29183a4ef
+  title_dedup_sha256: 93664b51b9a6d5fb5767e66146158a298762eaea1314b99b2544976d82207a25
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-23-003-20269-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-distiller-azure-virtual-desktop-environment-1504379
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20269
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-distiller-azure-virtual-desktop-environment-1504379
+  parent_title: Adobe Distiller, Azure Virtual Desktop Environment
+  report_title: Adobe Distiller, Azure Virtual Desktop Environment
+  report_text_excerpt: '...Apps, and moved windows up to the latest version. We see the issue across all our hosts. We have been unable to recreate the issue on demand. Event Viewer only show the Post crash "AppHangB1" Event. Adobe Acrobat (64-bit) 23.003.20269 Adobe Creative Cloud 5.11.0.522.1...'
+  captured_at: '2026-11-29T14:54:29Z'
+  source_date: '2023-08-22'
+  target_release_date: '2023-08-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.003.20269
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d199d56f1fedd030db69d6fac34d306316b2f049aeb44e1ec8ef806a7fa321cd
+  title_dedup_sha256: 7e1b949286d699c168b76d40194b007e7ad7135d97d368ab78e332206a06dead
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6059982-how-to-fix-onedrive-infinite-loading-s
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6059982/how-to-fix-onedrive-infinite-loading-screen-when-t
+  parent_title: How to fix OneDrive Infinite loading screen when trying to add Onedrive folder to C:\\ drive - Microsoft Q&A
+  report_title: How to fix OneDrive Infinite loading screen when trying to add Onedrive folder to C:\\ drive - Microsoft Q&A
+  report_text_excerpt: 'How to fix OneDrive Infinite loading screen when trying to add Onedrive folder to C:\\ drive Hello, Until last week, our organization placed the OneDrive sync folder directly at the root of the C: drive, using this path: C:\OneDrive - Tenant Our process was to manually create...'
+  captured_at: '2026-11-29T15:27:51Z'
+  source_date: '2026-11-03'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9e4ab575a613bfdf965cea4ec2d4cfca09740f08283cd5316de75d8d97a696f8
+  title_dedup_sha256: d46e78b4fda93859fca8946d36da68752a61ced37944ead67ec245c6a9da199d
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085594-question-6085594
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6085594/error-code-0x800f0993-error-messages-when-i-try-to
+  parent_title: Error Code 0x800f0993 error messages when I try to install 2026-11 Preview Update (KB5132057) (26300.10075) . - Microsoft Q&A
+  report_title: Error Code 0x800f0993 error messages when I try to install 2026-11 Preview Update (KB5132057) (26300.10075) . - Microsoft Q&A
+  report_text_excerpt: Error Code 0x800f0993 error messages when I try to install 2026-11 Preview Update (KB5132057) (26300.10075) . - Microsoft Q&A I keep getting Error Code 0x800f0993 error message when I try to install 2026-11 Preview Update (KB5132057) 26300.10075) on my HP OmniBook X Flip...
+  captured_at: '2026-11-29T15:37:34Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d811025d5de5abdfceff4dd52b2cbfda374419fd41e1c221d44c63214477a3b1
+  title_dedup_sha256: 86033290215381490909db8ef1febd08c746f46e84aa46b6769e0a5202a2d76e
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085450-question-6085450
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6085450/2026-11-preview-update-kb5132057-26300-10075-insta
+  parent_title: 2026-11 Preview Update (KB5132057) (26300.10075) installed but left my Laptop in a repair loop - Microsoft Q&A
+  report_title: 2026-11 Preview Update (KB5132057) (26300.10075) installed but left my Laptop in a repair loop - Microsoft Q&A
+  report_text_excerpt: 2026-11 Preview Update (KB5132057) (26300.10075) installed but left my Laptop in a repair loop - Microsoft Q&A As the title says I installed this preview, that some users are saying fails to install, however in my case, on re-boot my laptop went into the automatic repair loop...
+  captured_at: '2026-11-29T15:37:34Z'
+  source_date: '2026-11-28'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 84035a84e74bd520358489a44769dfc14e23a9d1acea65ce139dbed69c338ba8
+  title_dedup_sha256: 526fe271c0c3973ddb94ddd18dfb63ce087091acf8349ce3d0efb3deb2f13581
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6085215-question-6085215
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6085215/request-for-official-windows-11-25h2-japanese-x64
+  parent_title: Request for Official Windows 11 25H2 Japanese x64 Repair Source (DISM Error 0x800f0915) - Microsoft Q&A
+  report_title: Request for Official Windows 11 25H2 Japanese x64 Repair Source (DISM Error 0x800f0915) - Microsoft Q&A
+  report_text_excerpt: Request for Official Windows 11 25H2 Japanese x64 Repair Source (DISM Error 0x800f0915) - Microsoft Q&A Hello, My Dell desktop is running Windows 11 Home 25H2 (Japanese, x64, OS build 26200.9711). Windows cannot start normally, but I can start it in Safe Mode. DISM /Online...
+  captured_at: '2026-11-29T15:40:15Z'
+  source_date: '2026-11-28'
+  target_release_date: '2026-10-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9711'
+  match_basis: exact_os_build
+  matched_os_build: '26200.9711'
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9711'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f55b8970d39778e67802193b69572e45effcc3891c8d726bf8820f763f1996f0
+  title_dedup_sha256: 618cbf09edaa01d17e455da81adaa531983b01aac7b6ece8a8a4df9021103a3a
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3635936
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635936
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'I don''t have the "excessive writing" bug, and i never had this issue. But this latency issue is a problem that i have! GPU: Geforce RTX 5060Ti 16gb. CPU: Intel Core Ultra 7 265kf Display Configuration: 2x Benq EW2480 (front is HDMI, 2nd monitor is Displayport using HDMI...'
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-28T19:56:19Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...t having this issue with previous drivers, this issue seem to be new in version 621.40 Issue Description: Since i installed drivers 621.40 on my RTX 5060ti, it feel l...'
+  excerpt_norm_sha256: 815d643e643760e83cb0bc587666f9c257713e30ea455e28503d0ebfb7dcb9c2
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3635846
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593406/there-is-a-problem-in-driver-studio-62140/?comment=3635846
+  parent_title: There is a problem in driver studio 621.40
+  report_title: There is a problem in driver studio 621.40
+  report_text_excerpt: 'There is a problem in driver studio 621.40 When I updated studio driver 621.40 and used blender 5.3 I got an error when using Nvidia optix in blender I''m experiencing an error like this : OPTIX_ERROR_UNKNOWN in optixDeviceContextCreate(cuContext, &options, &context)...'
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-28T00:04:23Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: There is a problem in driver studio 621.40 When I updated studio driver 621.40 and used blender 5.3 I got an error when us...
+  excerpt_norm_sha256: a6f5efeae9d644538baf45fad82d952e827cf5d7a9427765e34bdcad52f7874d
+  title_dedup_sha256: f5b8fd673e56a5b4ebdd3e882b2ef5320ce8308d45ce33bed741c9309a9c04b7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636007
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636007
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: Inno3D RTX 5090 ichill CPU: Ryzen 7 9800X3D Display Configuration: LG C2 42" and Asus XG27AQDMG. LG C2 connected with Club3D DisplayPort 2.1 to Triple HMDI 2.1 hub CSV-7330, Asus is DP 2.1 to DP 1.4 Operating System: Windows 11 26H2 26300.10075 Driver Regression: 621.01...'
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-29T13:02:19Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...works fine Affected Applications/Games: N/A Issue Description: After installing 621.40 through Nvidia App, I can''t get 120Hz 4K to work on the LG C2 and 240Hz to work...'
+  excerpt_norm_sha256: 1606fb93bc05cb4dba6b0226e543b984be6ca908b424b8a51261be8e377e9370
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3636007
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636007
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: Inno3D RTX 5090 ichill CPU: Ryzen 7 9800X3D Display Configuration: LG C2 42" and Asus XG27AQDMG. LG C2 connected with Club3D DisplayPort 2.1 to Triple HMDI 2.1 hub CSV-7330, Asus is DP 2.1 to DP 1.4 Operating System: Windows 11 26H2 26300.10075 Driver Regression: 621.01...'
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-29T13:02:19Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...2.1 to DP 1.4 Operating System: Windows 11 26H2 26300.10075 Driver Regression: 621.01 works fine Affected Applications/Games: N/A Issue Description: After installing...'
+  excerpt_norm_sha256: 1606fb93bc05cb4dba6b0226e543b984be6ca908b424b8a51261be8e377e9370
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3635926
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635926
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: I really hope this SSD write issue is being taken seriously, because it's becoming increasingly frustrating for those of us who have invested in high-end hardware and expect it to work reliably. I'm still concerned that we're potentially looking in the wrong place. Could the...
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-28T18:12:25Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: version_role_rollback_target
+  issue_theme: excessive disk writes
+  workflow_area: storage
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...isabled, and I don''t use FrameView. I''m also deliberately remaining on driver **617.42** because I don''t feel confident updating while these issues remain unresolved....'
+  excerpt_norm_sha256: 8373d4da0029075b5976efadd660f0a32e8b420e69cd27fb79e3db48304e0773
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: excessive disk writes
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3635972
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635972
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: And this is why I'm still stuck on driver version 610.88! Thanks for posting this, I don't want to have to go through that issue again! Out of interest, have you tried disabling fastboot in the bios? Doing so might fix the issue. For a long time I thought it was a Windows...
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-29T02:38:47Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: And this is why I'm still stuck on driver version 610.88! Thanks for posting this, I don't want to have to go through that issue again!...
+  excerpt_norm_sha256: e6104736f502fb4af274368c761dfd500480cc512a43d0e8ccc71381b63c6f97
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3635929
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635929
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: Ive had this issue for every driver after 610.88. I cant even boot into windows on my monitor due to TDR errors of these types. 141 and 1b8.
+  captured_at: '2026-11-29T15:58:27Z'
+  source_date: '2026-11-28T18:36:50Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: Ive had this issue for every driver after 610.88. I cant even boot into windows on my monitor due to TDR errors of these types....
+  excerpt_norm_sha256: f011c5bd637d91e06df1157e84f792ff04644e99f29493ce737f87dd578852c5
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3635846
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593406/there-is-a-problem-in-driver-studio-62140/?comment=3635846
+  parent_title: There is a problem in driver studio 621.40
+  report_title: There is a problem in driver studio 621.40
+  report_text_excerpt: 'There is a problem in driver studio 621.40 When I updated studio driver 621.40 and used blender 5.3 I got an error when using Nvidia optix in blender I''m experiencing an error like this : OPTIX_ERROR_UNKNOWN in optixDeviceContextCreate(cuContext, &options, &context)...'
+  captured_at: '2026-11-29T16:00:08Z'
+  source_date: '2026-11-28T00:04:23Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: There is a problem in driver studio 621.40 When I updated studio driver 621.40 and used blender 5.3 I got an error when us...
+  excerpt_norm_sha256: a6f5efeae9d644538baf45fad82d952e827cf5d7a9427765e34bdcad52f7874d
+  title_dedup_sha256: f5b8fd673e56a5b4ebdd3e882b2ef5320ce8308d45ce33bed741c9309a9c04b7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636007
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636007
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: Inno3D RTX 5090 ichill CPU: Ryzen 7 9800X3D Display Configuration: LG C2 42" and Asus XG27AQDMG. LG C2 connected with Club3D DisplayPort 2.1 to Triple HMDI 2.1 hub CSV-7330, Asus is DP 2.1 to DP 1.4 Operating System: Windows 11 26H2 26300.10075 Driver Regression: 621.01...'
+  captured_at: '2026-11-29T16:00:08Z'
+  source_date: '2026-11-29T13:02:19Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...works fine Affected Applications/Games: N/A Issue Description: After installing 621.40 through Nvidia App, I can''t get 120Hz 4K to work on the LG C2 and 240Hz to work...'
+  excerpt_norm_sha256: 1606fb93bc05cb4dba6b0226e543b984be6ca908b424b8a51261be8e377e9370
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3635936
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635936
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'I don''t have the "excessive writing" bug, and i never had this issue. But this latency issue is a problem that i have! GPU: Geforce RTX 5060Ti 16gb. CPU: Intel Core Ultra 7 265kf Display Configuration: 2x Benq EW2480 (front is HDMI, 2nd monitor is Displayport using HDMI...'
+  captured_at: '2026-11-29T16:00:08Z'
+  source_date: '2026-11-28T19:56:19Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...t having this issue with previous drivers, this issue seem to be new in version 621.40 Issue Description: Since i installed drivers 621.40 on my RTX 5060ti, it feel l...'
+  excerpt_norm_sha256: 815d643e643760e83cb0bc587666f9c257713e30ea455e28503d0ebfb7dcb9c2
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3635926
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635926
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: I really hope this SSD write issue is being taken seriously, because it's becoming increasingly frustrating for those of us who have invested in high-end hardware and expect it to work reliably. I'm still concerned that we're potentially looking in the wrong place. Could the...
+  captured_at: '2026-11-29T16:00:08Z'
+  source_date: '2026-11-28T18:12:25Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: excessive disk writes
+  workflow_area: storage
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...isabled, and I don''t use FrameView. I''m also deliberately remaining on driver **617.42** because I don''t feel confident updating while these issues remain unresolved....'
+  excerpt_norm_sha256: 8373d4da0029075b5976efadd660f0a32e8b420e69cd27fb79e3db48304e0773
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: excessive disk writes
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3635972
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635972
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: And this is why I'm still stuck on driver version 610.88! Thanks for posting this, I don't want to have to go through that issue again! Out of interest, have you tried disabling fastboot in the bios? Doing so might fix the issue. For a long time I thought it was a Windows...
+  captured_at: '2026-11-29T16:00:08Z'
+  source_date: '2026-11-29T02:38:47Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: And this is why I'm still stuck on driver version 610.88! Thanks for posting this, I don't want to have to go through that issue again!...
+  excerpt_norm_sha256: e6104736f502fb4af274368c761dfd500480cc512a43d0e8ccc71381b63c6f97
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3635929
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635929
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: Ive had this issue for every driver after 610.88. I cant even boot into windows on my monitor due to TDR errors of these types. 141 and 1b8.
+  captured_at: '2026-11-29T16:00:08Z'
+  source_date: '2026-11-28T18:36:50Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: Ive had this issue for every driver after 610.88. I cant even boot into windows on my monitor due to TDR errors of these types....
+  excerpt_norm_sha256: f011c5bd637d91e06df1157e84f792ff04644e99f29493ce737f87dd578852c5
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
