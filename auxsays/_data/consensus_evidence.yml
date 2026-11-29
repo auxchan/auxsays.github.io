@@ -117015,3 +117015,1341 @@ evidence:
   title_dedup_sha256: df8a8e6ff23903e334b8c00a6880a0599c730dc0edce199b8518982d8b2416c8
   issue_bucket: crash or launch failure
   facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-having-trouble-uninstalling-adobe-acrobat-desktop-app-v-22
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/having-trouble-uninstalling-adobe-acrobat-desktop-app-v-22-003-20258-1284719
+  parent_title: Having trouble uninstalling adobe acrobat desktop app v. 22.003.20258
+  report_title: Having trouble uninstalling adobe acrobat desktop app v. 22.003.20258
+  report_text_excerpt: Having trouble uninstalling adobe acrobat desktop app v. 22.003.20258 Hi, I am not able to unintsall adobe acrobat app. When I go to Control Panel\Programs\Programs and Features I see an option to either change or uninstall. Since unistall isnt working, I tried to check for...
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2023-08-15'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20258
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 09135870cfa3bb5ca1e9b3a879f6a45a1ef01a673ff89969e24129199fd523d1
+  title_dedup_sha256: 933dab3c7bfb1516ee87f48970fa191720eccd9b79a113add780cbb84ee667da
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-22-003-20258-osx-keeps-crashing-on-start-up-127641
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-22-003-20258-osx-keeps-crashing-on-start-up-1276415
+  parent_title: Acrobat 22.003.20258 OSX keeps crashing on start up
+  report_title: Acrobat 22.003.20258 OSX keeps crashing on start up
+  report_text_excerpt: Acrobat 22.003.20258 OSX keeps crashing on start up This has been happening for a few days now & as soon as i click on the file/app to start working. i get the beach ball.. & end up force quitting. I did read about old user data in the app folder... but i cant seem to locate...
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2022-11-16'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20258
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 74710dcc65cb066c8a03cbe8f853aa67f51a6c145bcfbdfa0d6a0d79c144e552
+  title_dedup_sha256: 9db8638a1d54eb2bb36ac72faf830d75289a8312ca6d62f786494d5486450da8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-will-not-allow-organize-pages-1275688
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-will-not-allow-organize-pages-1275688
+  parent_title: Acrobat Pro will not allow Organize Pages
+  report_title: Acrobat Pro will not allow Organize Pages
+  report_text_excerpt: Acrobat Pro will not allow Organize Pages Adobe Acrobat Pro will not allow me to organize pages. I have uninstalled and reinstalled the app several times. OS Windows 10. Acrobat Pro Version 22.003.20258.0. I cannot click and drag pages and the dropdown for Insert Pages does...
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2022-10-23'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20258.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9b20dc62a81158c365e40a743bc88f450c6a016cca73e13a6f2dba45680ef3a5
+  title_dedup_sha256: 20b77047fe198108f8db96ac68f17775b593724d1685a6d869098098ea9db980
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30407-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-2020-standard-crashing-for-all-users-after-2
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30407
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-standard-crashing-for-all-users-after-20-005-30407-planned-update-oct-11-2022-1275548
+  parent_title: adobe acrobat 2020 standard crashing for all users after 20.005.30407 Planned update, Oct 11, 2022
+  report_title: adobe acrobat 2020 standard crashing for all users after 20.005.30407 Planned update, Oct 11, 2022
+  report_text_excerpt: adobe acrobat 2020 standard crashing for all users after 20.005.30407 Planned update, Oct 11, 2022 any user who has an acrobat 2020 standard license has adobe crash upon opening after getting updated to 20.005.30407 - this is impacting all 20+ users we have uninstalled the...
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2022-10-18'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30407
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 329264b4824a88d15045e280b8647a1423f389e6aa1db587e315a50aff9856ae
+  title_dedup_sha256: c947bd12f5b64edb0fb9e09fd86ebcf0b3cf8b9eb18994d03c7478a6d50c5118
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-document-cloud-for-microsoft-outlook-is-crashing-out
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-document-cloud-for-microsoft-outlook-is-crashing-outlook-bug-1275398
+  parent_title: Adobe Document Cloud for Microsoft Outlook is Crashing Outlook (Bug)
+  report_title: Adobe Document Cloud for Microsoft Outlook is Crashing Outlook (Bug)
+  report_text_excerpt: Adobe Document Cloud for Microsoft Outlook is Crashing Outlook (Bug) Good Afternoon Adobe Peeps, I have a client who uses Acrobat DC Pro 2022.002.20212 and Outlook build 1808.10390.20024 If Adobe Document Cloud for Microsoft Outlook is enabled and they attempt to drag an email...
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2022-10-13'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.002.20212
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c906ed8926ce1d1ceb0fe6120cbb859b5dd4bdda164fa3075cdfeae8f260d795
+  title_dedup_sha256: abb889f88aee16ded132ec11e7f7e6a300b96cf0a4ad2d801db1228ca9d5d98d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-enterprise-updates-1282639
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639
+  parent_title: Unable to install Acrobat Enterprise updates
+  report_title: Unable to install Acrobat Enterprise updates
+  report_text_excerpt: '...that the source exists and that you can access it." The last updates which I am able to install successfully is 22.002.20212 Planned update, Sep 09, 2022 I tried to install the updates even after adding all the attached certificates, even though I am not able to install...'
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2023-06-08'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20212
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 957d8978b830c60a88196f809bf5baeba59c70d2b5aae138377765d9673e53b7
+  title_dedup_sha256: be70ccb88acc7e11eb1c5007735d110268dcf49ac2a648d1c9ffe22b6b4e1b59
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-creating-adobe-pdf-progress-bar-freezes-at-70-with-no-erro
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/creating-adobe-pdf-progress-bar-freezes-at-70-with-no-error-message-1274802
+  parent_title: Creating Adobe PDF progress bar freezes at 70% with no error message
+  report_title: Creating Adobe PDF progress bar freezes at 70% with no error message
+  report_text_excerpt: '...changed the settings of Security(Enhanced) inside Adobe Acrobat Pro. They are not working. We are a small newspaper media need to use high resoulution settings. See attached for settings and screenshot. Version: QuarkXpress 2020 16.3.6 Adobe Acrobat Pro DC 22.002.20212.0'
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2022-09-23'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20212.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c92e6366627b9ac945dd17883a46cc3f3b01207b241e634aa487ef7b51141746
+  title_dedup_sha256: c13cd3cbba21988c9f856f8e361e3c5b1976e2fb82eecea41f5b6db2aaada966
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20191-adobe-community-bug-report-https-community-adobe-com-questions-9-reinstallation-of-acrobat-pro-dc-fails-mac-1274672
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20191
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/reinstallation-of-acrobat-pro-dc-fails-mac-1274672
+  parent_title: Reinstallation of Acrobat Pro DC fails MAC
+  report_title: Reinstallation of Acrobat Pro DC fails MAC
+  report_text_excerpt: '...s) ----------- Payload: Adobe Acrobat DC 22.2.20191.0 Acrobat DC/Acrobat DC Installer.pkg_22.002.20191 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer...'
+  captured_at: '2026-11-29T02:42:45Z'
+  source_date: '2022-09-20'
+  target_release_date: '2022-08-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20191
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ba5126eaf07bd274b8ab32224f8563e8784445e37a6372dc6d06a452e9521fac
+  title_dedup_sha256: e2bff3a5e6987a482d3c39fe6b436c7c31ca6178dccb8cc9570a035df9f28de0
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-24-001-20604-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-crashing-and-not-opening-after-update-24-001
+  product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-crashing-and-not-opening-after-update-24-001-20604-1505261
+  parent_title: Adobe Reader crashing and not opening after update 24.001.20604
+  report_title: Adobe Reader crashing and not opening after update 24.001.20604
+  report_text_excerpt: Adobe Reader crashing and not opening after update 24.001.20604 Hi, We have just had Acrobat Reader update, it looks like it got a new interface, however it keeps crashing, it will stay open for a couple of seconds and then close, no error reported to the user. However we do...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-03-15'
+  target_release_date: '2024-03-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.001.20604
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 73ea68ecb135c79f5d504ebf5c7c3961b0673ec20ea1a503ed8b8e6741a1959e
+  title_dedup_sha256: 001911b7b256a907eed75f157155953c675e165e8cda9dcbf5459d5cc7cceaea
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-001-20604-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-and-reader-march-2024-updates-now-available
+  product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-and-reader-march-2024-updates-now-available-1505251
+  parent_title: Adobe Acrobat and Reader - March 2024 Updates Now Available!!
+  report_title: Adobe Acrobat and Reader - March 2024 Updates Now Available!!
+  report_text_excerpt: Adobe Acrobat and Reader - March 2024 Updates Now Available!! Adobe Acrobat and Reader - March 2024 Updates Now Available!! We are happy to announce that the latest Acrobat and Reader DC Continuous track ( 24.001.20604 ) is live now. What's Included in the Update ? The most...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-03-13'
+  target_release_date: '2024-03-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.001.20604
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2ed65535a0126d7238c8ec0cc7f27933852c08aa107f53a74802ffa207e93cf6
+  title_dedup_sha256: 08ac9c4e61393b4bceb6ff9fa4bfe0a294c1c0bd02791c94fbcea48636c958cf
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-24-001-20604-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-and-reader-march-2024-updates-now-available
+  product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-march-2024-updates-now-available-1291187
+  parent_title: Adobe Acrobat and Reader - March 2024 Updates Now Available!!
+  report_title: Adobe Acrobat and Reader - March 2024 Updates Now Available!!
+  report_text_excerpt: Adobe Acrobat and Reader - March 2024 Updates Now Available!! Adobe Acrobat and Reader - March 2024 Updates Now Available!! We are happy to announce that the latest Acrobat and Reader DC Continuous track ( 24.001.20604 ) is live now. What's Included in the Update ? The most...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-03-13'
+  target_release_date: '2024-03-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.001.20604
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2ed65535a0126d7238c8ec0cc7f27933852c08aa107f53a74802ffa207e93cf6
+  title_dedup_sha256: 08ac9c4e61393b4bceb6ff9fa4bfe0a294c1c0bd02791c94fbcea48636c958cf
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-008-20555-adobe-community-bug-report-https-community-adobe-com-questions-9-why-my-pdfs-files-runs-better-in-chrome-then-acrobat-12912
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/why-my-pdfs-files-runs-better-in-chrome-then-acrobat-1291207
+  parent_title: Why my PDFs files runs better in Chrome then Acrobat?
+  report_title: Why my PDFs files runs better in Chrome then Acrobat?
+  report_text_excerpt: Why my PDFs files runs better in Chrome then Acrobat? Is that, I´m trying to open 30 MB PDF map files in Adobe Acrobat Reader 23.008.20555 and freezes when I zoom in at 100%. In Microsoft Edge and Google Chrome I can zoom in to 500% without any problem, moves smoothly. I've...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-03-14'
+  target_release_date: '2024-02-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20555
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6c295fd0f76eb862d49d4ed2ca4cf13f992cb105cd6c6d0f70bc6396c9dcec3c
+  title_dedup_sha256: 9046d27531d24ff83cb3e2c5e30c50c615e787d9e51fd062cc74bbba3e988aff
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20555-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-update-failed-error-130200-1505249
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-update-failed-error-130200-1505249
+  parent_title: Adobe Acrobat Reader Update Failed Error 130200
+  report_title: Adobe Acrobat Reader Update Failed Error 130200
+  report_text_excerpt: Adobe Acrobat Reader Update Failed Error 130200 Currently I have Adobe Acrobat Reader Continuous Release Version 2023.008.20555, 64-bit. Starting last February my updates failed with Error 130200. This is not only one computer, but all computers that I take care of. Last...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-03-13'
+  target_release_date: '2024-02-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20555
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7312a1442d8d33bf8800574d5c32e11e328a0e1e8a1a5c01ee271a8b41fe94b7
+  title_dedup_sha256: 82b01ab9b63c95e48f9b425e5a3453c74635e86eab3901350c59c8da39154bf5
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20555-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-23-on-win7-can-t-open-in-protected-mode-only-when
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/reader-23-on-win7-can-t-open-in-protected-mode-only-when-saving-as-pdf-from-ms-word-starter-2010-1505193
+  parent_title: Reader 23 on Win7 can't open in Protected mode only when saving as PDF from MS Word Starter 2010
+  report_title: Reader 23 on Win7 can't open in Protected mode only when saving as PDF from MS Word Starter 2010
+  report_text_excerpt: Reader 23 on Win7 can't open in Protected mode only when saving as PDF from MS Word Starter 2010 I'm using latest Adobe Acrobat Reader 23.008.20555 on Windows 7. When I save a file as PDF in Microsoft Word Starter 2010, selecting checkbox "Open file after publish", as in...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-02-29'
+  target_release_date: '2024-02-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20555
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 946e49982289d3732d5f06479883d43461540ea57393cf22f3a4d8071acbae52
+  title_dedup_sha256: 5b3db2b7549c105c02fd01bd6325e7c2ae6c9d72839ae46c4a8e1fc631a630b1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-preview-pdfs-from-file-explorer-1293750
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-preview-pdfs-from-file-explorer-1293750
+  parent_title: Unable to Preview PDFs from File Explorer
+  report_title: Unable to Preview PDFs from File Explorer
+  report_text_excerpt: Unable to Preview PDFs from File Explorer Acrobat version 23.008.20533. The issue is the preview function has stopped working in Windows 10 File Explorer. After searching for a solution on here I can see this issue has been posted many times over the years. Most recently in...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-06-05'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20533
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0a4385b8116928e568ef670b0d0da3106a5d47e377bc4bd18ebeb8b1ec524041
+  title_dedup_sha256: 86244b06aff9128795337bcc173b46c1c680b61d42fc54010e63e845a494fb7c
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-arm-update-process-hitting-1612-when-trying-to-update-150
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/arm-update-process-hitting-1612-when-trying-to-update-1505448
+  parent_title: ARM update process? Hitting 1612 when trying to update
+  report_title: ARM update process? Hitting 1612 when trying to update
+  report_text_excerpt: '...ProductName: Adobe Acrobat (64-bit) [2024-04-29 15:05:20:0340] ProductVersion: 23.008.20533 [2024-04-29 15:05:20:0340] ProductUACPatching: enabled [2024-04-29 15:05:20:0340] Product UI Language: ENU [2024-04-29 15:05:20:0340] ProductLanguage installed: 0...'
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-04-29'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20533
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: aa098a90af6ad2d01a110379c156f960a48c16126db600e53e7731b9983f0720
+  title_dedup_sha256: a280cf88f92462097bb0fdfce7f2c381e569c4738a5a99cd7b6cb0293319d190
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-constant-embarrassing-errors-now-a-serious-acrobat-install
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/constant-embarrassing-errors-now-a-serious-acrobat-installation-problem-1290403
+  parent_title: Constant embarrassing errors. Now a serious ACROBAT installation problem.
+  report_title: Constant embarrassing errors. Now a serious ACROBAT installation problem.
+  report_text_excerpt: '...error after about 45% of installation: ----------- Payload: Adobe Acrobat 23.8.20533.0 Adobe Acrobat\Setup.exe_23.008.20533 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603...'
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-02-18'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20533
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0faec116e3feb8b8877ff2fd5f31bb6bc876b9bf56b245aea7864c7ab725fa10
+  title_dedup_sha256: 385bc70ca37c4019219cd87cca13b1049cef7a65c243ededa3c1f45fb5d8cfaa
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-update-errors-with-acrobat-reader-have-to-uninstall-to-up
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/update-errors-with-acrobat-reader-have-to-uninstall-to-update-1505255
+  parent_title: Update errors with Acrobat Reader; have to uninstall to update
+  report_title: Update errors with Acrobat Reader; have to uninstall to update
+  report_text_excerpt: Update errors with Acrobat Reader; have to uninstall to update Ever since the previous update (likely 23.008.20533), I can't update Acrobat Reader. When I try to perform updates, I get this error that says "An error occurred; Please check for updates again later. Error:...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-03-13'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20533
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 723695a9734a386cfa6c3787b1dc9c078fe21cf09c54a00cd228eda285f863eb
+  title_dedup_sha256: 62fb1e3fa9651a2d12397edcb0981249f632da21c67f137444bf94e5237b64ad
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-major-problem-with-form-links-to-pdf-file-since-update-13
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/major-problem-with-form-links-to-pdf-file-since-update-13-02-2024-1505141
+  parent_title: Major problem with form links to PDF file since update 13.02.2024
+  report_title: Major problem with form links to PDF file since update 13.02.2024
+  report_text_excerpt: Major problem with form links to PDF file since update 13.02.2024 I have a large PDF file collection with reciprocal links to other PDFs, which has been working without any problems for about 20 years. Since the last Reader update of 13/02/2024 (23.008.20533), opening PDF...
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-02-21'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20533
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a7257f02d7711c7d6ac4eaaf7c66a45e906be15a95fd7fc57460c65d4915a95d
+  title_dedup_sha256: bca6766c45cc6c4bcb50e8ed1809e98738e72ed33737df3e6aa0da94a674465a
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-acrordrdc-2300820533-mu-i-crash-with-sonom
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-acrordrdc-2300820533-mu-i-crash-with-sonoma-14-3-1-1505160
+  parent_title: acrobat reader (AcroRdrDC_2300820533_MU)I crash with Sonoma 14.3.1
+  report_title: acrobat reader (AcroRdrDC_2300820533_MU)I crash with Sonoma 14.3.1
+  report_text_excerpt: acrobat reader (AcroRdrDC_2300820533_MU)I crash with Sonoma 14.3.1 Hello, Acrobat reader crashes systematically a few seconds after started with Sonoma 14.3.1 The version is the last release (AcroRdrDC_2300820533_MUI) I guess. Any solutions ? Regards
+  captured_at: '2026-11-29T03:04:04Z'
+  source_date: '2024-02-23'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '2300820533'
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 280b0ef61f5a766ab25de6c6f8b9aabd4e93fa9f8c4bb65551025b7f721c9662
+  title_dedup_sha256: 3110cb0072009b7f1e6a577dacf4edb7fa2ee32b3f563338be6d066942b4d918
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6052192-microphone-and-speaker-not-working-on
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6052192/microphone-and-speaker-not-working-on-teams
+  parent_title: Microphone and speaker not working on Teams - Microsoft Q&A
+  report_title: Microphone and speaker not working on Teams - Microsoft Q&A
+  report_text_excerpt: Microphone and speaker not working on Teams My microphone and speaker are not working on test in Teams. They work fine for everything else, but when I run the test on teams, I don't hear anything. My camera is working.
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2026-10-27'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f7e7044b868ae3a930281d8d4a016d886ac19ac2555cb49ee196670ad3d21bc1
+  title_dedup_sha256: b226f568c81c885d2cd7d3cef1a0df841899b4546a1f34e088c4e9699c206059
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-11-29T03:29:44Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3632149
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3632149
+  parent_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_text_excerpt: 'External HDMI monitor washed out (lifted blacks/midtones) after 621.01 - fixed by rolling back to 616.56 System: MSI Stealth 16 (MS-15F4), Intel Core Ultra 9 + RTX 4060 Laptop GPU (both displays driven by the RTX 4060), Windows 11 Pro 25H2 (build 26200). Updated from 616.56 to...'
+  captured_at: '2026-11-29T03:54:23Z'
+  source_date: '2026-10-31T19:28:54Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: '...tor washed out (lifted blacks/midtones) after 621.01 - fixed by rolling back to 616.56 System: MSI Stealth 16 (MS-15F4), Intel Core Ultra 9 + RTX 4060 Laptop GPU (bo...'
+  excerpt_norm_sha256: 576bfcafc833e873a4ea328d6149a1edbc987ce3cf028d87dafbf5048f335eb8
+  title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3632159
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3632159
+  parent_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_text_excerpt: '[Bug report] Star Citizen crashes (0xC0000005) on a mixed AMD + NVIDIA system with every NVIDIA driver 600+ – 596.36 works Summary On a PC where Star Citizen runs on an AMD RX 9070 XT and an NVIDIA RTX card is installed as a second GPU (no display, compute only), the game...'
+  captured_at: '2026-11-29T03:54:23Z'
+  source_date: '2026-10-31T22:51:58Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ssion: yes. 596.36: OK (main menu and in game, tested twice, long sessions) 610.88: installed automatically by Windows, not tested in game 617.42: crash 621.0...'
+  excerpt_norm_sha256: edbbb247f87d5f6c7637ae83dcd0eca45e04f2521437a1f1e9b3c2464693a812
+  title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3632019
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3632019
+  parent_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_text_excerpt: IM in the same boat. Ive had this since any driver after 610.88. And i have a 5080 btw.
+  captured_at: '2026-11-29T03:54:23Z'
+  source_date: '2026-10-30T17:04:27Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: IM in the same boat. Ive had this since any driver after 610.88. And i have a 5080 btw.
+  excerpt_norm_sha256: 13f6ab4aa034f169018e5cacb9dbdba082f07e8b0c095e06126823bf25d09656
+  title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-62-nvidia-forum-comment-3632373
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3632373
+  parent_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_text_excerpt: I´ve noticed similar issues with my rtx 5080, Not bluescreen, but error logs shows clearly that 153 is occuring, I notice it when playing videos in chrome, and stutter that wasn't there before in games i play. I can see that the amperage and temps are significantly higher on...
+  captured_at: '2026-11-29T03:54:23Z'
+  source_date: '2026-11-03T08:27:59Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: '...e and temps are significantly higher on my card with the 621.01 driver than the 610.62. Just reverted it back and all seem fine again.'
+  excerpt_norm_sha256: cfa537be30b022b914aa7de1866caf8dd32d65d97a121dc0dd1d42ecb8b11795
+  title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-62-nvidia-forum-comment-3632373
+  product_id: nvidia-studio-driver
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3632373
+  parent_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_text_excerpt: I´ve noticed similar issues with my rtx 5080, Not bluescreen, but error logs shows clearly that 153 is occuring, I notice it when playing videos in chrome, and stutter that wasn't there before in games i play. I can see that the amperage and temps are significantly higher on...
+  captured_at: '2026-11-29T03:55:01Z'
+  source_date: '2026-11-03T08:27:59Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: '...e and temps are significantly higher on my card with the 621.01 driver than the 610.62. Just reverted it back and all seem fine again.'
+  excerpt_norm_sha256: cfa537be30b022b914aa7de1866caf8dd32d65d97a121dc0dd1d42ecb8b11795
+  title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-596-36-nvidia-forum-comment-3632159
+  product_id: nvidia-studio-driver
+  update_version: '596.36'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3632159
+  parent_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_title: GeForce GRD 621.01 Feedback Thread (Released 10/21/26)
+  report_text_excerpt: '[Bug report] Star Citizen crashes (0xC0000005) on a mixed AMD + NVIDIA system with every NVIDIA driver 600+ – 596.36 works Summary On a PC where Star Citizen runs on an AMD RX 9070 XT and an NVIDIA RTX card is installed as a second GPU (no display, compute only), the game...'
+  captured_at: '2026-11-29T03:55:01Z'
+  source_date: '2026-10-31T22:51:58Z'
+  target_release_date: '2026-04-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '596.36'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '596.36'
+  matched_field: report_text
+  matched_context: '...hes (0xC0000005) on a mixed AMD + NVIDIA system with every NVIDIA driver 600+ – 596.36 works Summary On a PC where Star Citizen runs on an AMD RX 9070 XT and an NVID...'
+  excerpt_norm_sha256: edbbb247f87d5f6c7637ae83dcd0eca45e04f2521437a1f1e9b3c2464693a812
+  title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1

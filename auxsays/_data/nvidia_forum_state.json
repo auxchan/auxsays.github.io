@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-11-28T15:44:23Z",
+    "at": "2026-11-29T03:53:43Z",
     "outcome": "ok",
-    "requests": 15
+    "requests": 11
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -121,7 +121,7 @@
         "first_deferred_at": "2026-11-28T15:44:23Z",
         "queued_at": "2026-11-28T15:44:23Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
@@ -144,6 +144,24 @@
         ]
       ]
     },
+    "588913": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1785317555,
+      "deferred": {
+        "first_deferred_at": "2026-11-29T03:53:43Z",
+        "queued_at": "2026-11-29T03:53:43Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
+      "title_versions": [
+        "610.62"
+      ],
+      "window": []
+    },
     "590188": {
       "community_id": 39,
       "community_slug": "studio-drivers",
@@ -153,7 +171,7 @@
         "first_deferred_at": "2026-11-28T15:44:23Z",
         "queued_at": "2026-11-28T15:44:23Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
@@ -188,7 +206,7 @@
         "first_deferred_at": "2026-11-28T15:44:23Z",
         "queued_at": "2026-11-28T15:44:23Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -308,12 +326,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
-      "deferred": {
-        "first_deferred_at": "2026-11-27T22:45:36Z",
-        "queued_at": "2026-11-27T22:45:36Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -339,6 +351,24 @@
         ]
       ]
     },
+    "590759": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1789403037,
+      "deferred": {
+        "first_deferred_at": "2026-11-29T03:53:43Z",
+        "queued_at": "2026-11-29T03:53:43Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
+      "title_versions": [
+        "616.92"
+      ],
+      "window": []
+    },
     "591981": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -347,16 +377,10 @@
         "replies_not_embedded"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-11-28T15:44:23Z",
-        "queued_at": "2026-11-28T15:44:23Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
-      "last_activity": 1795191770,
-      "last_read_at": "2026-11-20T21:29:25Z",
+      "last_activity": 1795920875,
+      "last_read_at": "2026-11-29T03:54:23Z",
       "staff": true,
       "title": "GeForce GRD 621.01 Feedback Thread (Released 10/21/26)",
       "title_versions": [
@@ -474,12 +498,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-11-28T15:44:23Z",
-        "queued_at": "2026-11-28T15:44:23Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1795562125,
@@ -654,12 +672,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-11-27T22:45:36Z",
-        "queued_at": "2026-11-27T22:45:36Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -780,12 +792,6 @@
         "replies_not_embedded"
       ],
       "created": 1794605793,
-      "deferred": {
-        "first_deferred_at": "2026-11-27T22:45:36Z",
-        "queued_at": "2026-11-27T22:45:36Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:53Z",
       "gap_reasons": [],
       "last_activity": 1795619080,
@@ -946,6 +952,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-11-29T03:53:43Z",
+        "queued_at": "2026-11-29T03:53:43Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1795874327,
@@ -1064,6 +1076,12 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1795691057,
+      "deferred": {
+        "first_deferred_at": "2026-11-29T03:53:43Z",
+        "queued_at": "2026-11-29T03:53:43Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-28T15:44:51Z",
       "gap_reasons": [],
       "last_activity": 1795724596,
@@ -1094,7 +1112,7 @@
         "first_deferred_at": "2026-11-28T15:44:23Z",
         "queued_at": "2026-11-28T15:44:23Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,

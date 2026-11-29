@@ -445,6 +445,66 @@ reports:
   window_start: '2023-06-21'
   window_version: 23.003.20215
 - attribution_state: not_established
+  captured_at: '2026-11-29T02:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20310|22.003.20310
+  report_date: '2023-01-16'
+  report_excerpt: Adobe Acrobat PRO 2020 not responding on Windows 10. Hello, We are currently experiencing
+    a problem with Adobe Acrobat PRO 2020. Problem starts from time to time when we try to start the app.
+    The app freezes and program stops responding, when user try to close the app, the...
+  report_id: adobe-acrobat-pro:c4140db5cd60ea73
+  report_title: Adobe Acrobat PRO 2020 not responding on Windows 10.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-not-responding-on-windows-10-1277955
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20310
+  window_end: '2023-01-24'
+  window_start: '2023-01-10'
+  window_version: 22.003.20310
+- attribution_state: not_established
+  captured_at: '2026-11-29T02:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
+  report_date: '2022-09-03'
+  report_excerpt: Using Adobe Acrobat Pro with most recent update installed and it crashes & errors out
+    Can't make a pdf from a file, can't go into acrobat pro and go into tools to organize, and can't click
+    on the File button in the top left hand corner without an error message coming up. "An...
+  report_id: adobe-acrobat-pro:f1191a366fe1d96d
+  report_title: Using Adobe Acrobat Pro with most recent update installed and it crashes & errors out
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/using-adobe-acrobat-pro-with-most-recent-update-installed-and-it-crashes-errors-out-1274152
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
+  captured_at: '2026-11-29T02:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
+  report_date: '2022-08-24'
+  report_excerpt: Adobe Acrobat Pro keep crashing on Mac Whenever I have Adobe open for a while viewing
+    a pdf, it crashes after about 30 minutes, so I have to close it down completely and reopen. I have
+    a large document to compile in pdf in a few weeks, and could do without this happening while...
+  report_id: adobe-acrobat-pro:2a7b9ed07c69eee7
+  report_title: Adobe Acrobat Pro keep crashing on Mac
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-keep-crashing-on-mac-1273830
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
   captured_at: '2026-09-09T14:09:12Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -763,7 +823,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-11-28T14:48:02Z'
+  captured_at: '2026-11-29T03:04:04Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
