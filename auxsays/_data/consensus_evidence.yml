@@ -119603,3 +119603,375 @@ evidence:
   title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-pro-crashing-on-terminal-server-1268368
+  product_id: adobe-acrobat-pro
+  update_version: 21.011.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-crashing-on-terminal-server-1268368
+  parent_title: Acrobat DC Pro crashing on Terminal Server
+  report_title: Acrobat DC Pro crashing on Terminal Server
+  report_text_excerpt: '...2016 Standard 10.0.14393 used as a remote desktop that I sign into. Adobe Acrobat DC 21.011.20039 Adobe Creative Cloud 5.5.0.617 The product has been uninstalled using windows add/remote programms and it DC Pro has been reinstalled but the application still crashes...'
+  captured_at: '2026-11-29T20:28:19Z'
+  source_date: '2022-02-22'
+  target_release_date: '2022-01-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.011.20039
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cbc2da8b3da2f52ddcf0bc94e4bf416e79a2fc3298a1a6db7dcf8011dea53eb6
+  title_dedup_sha256: d80d816354391042267f4834b1dc06f0e4ad141d1bb8c303fb1cc91b167e0464
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-save-as-no-longer-remembers-last-saved-location-1267126
+  product_id: adobe-acrobat-pro
+  update_version: 21.011.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/save-as-no-longer-remembers-last-saved-location-1267126
+  parent_title: Save as no longer remembers last saved location
+  report_title: Save as no longer remembers last saved location
+  report_text_excerpt: Save as no longer remembers last saved location I am using Acrobat pro 21.011.20039 on windows 10 Business. The issue I am facing started couple months ago. If I open a file and choose save as option then it goes the location where I have opened the file from and not go to the...
+  captured_at: '2026-11-29T20:28:19Z'
+  source_date: '2022-01-18'
+  target_release_date: '2022-01-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.011.20039
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f0e0aeba98bd49d502cde37a018e1ddf4e4d5461af8804d185bf6d7383b5d173
+  title_dedup_sha256: 19944570293b3439674dd0081ae3e547972e6660e245b51109d6cd7e8c9e9abd
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-004-30017-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-event-1000-errors-1266504
+  product_id: adobe-acrobat-pro
+  update_version: 20.004.30017
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-event-1000-errors-1266504
+  parent_title: Acrobat Event 1000 Errors
+  report_title: Acrobat Event 1000 Errors
+  report_text_excerpt: Acrobat Event 1000 Errors I'm experiencing issues with Acrobat Std 2020 (Release (Classic) | Version 2020.004.30017) I have many events over the last month, EVENT 1000, detail below with troubleshooting steps taken so far. Symptom 1 If I try to quick print from Outlook 2010,...
+  captured_at: '2026-11-29T20:28:19Z'
+  source_date: '2021-12-27'
+  target_release_date: '2021-10-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.004.30017
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6f3a252293d01be4949ee9481da4a8e650a76edf774aa7fe3a9236a24ed14d87
+  title_dedup_sha256: 8ec275addc5540c57876591c2102f7df25fc8a5b6484e28e55c701f7b58c21db
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-21-007-20095-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-freezes-when-password-protecting-windows
+  product_id: adobe-acrobat-pro
+  update_version: 21.007.20095
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-freezes-when-password-protecting-windows-10-1264158
+  parent_title: adobe acrobat dc freezes when password protecting windows 10
+  report_title: adobe acrobat dc freezes when password protecting windows 10
+  report_text_excerpt: '...to close the frozen program. Publisher: Adobe Systems Incorporated, Installed Date: Sep 30, 2021 Size: 6.7 GB Version: 21.007.20095 Adobe Acrobat DC Note: When the issue happens the Password Protect is completely whited out. Publisher: Adobe Systems Incorporated,...'
+  captured_at: '2026-11-29T20:28:19Z'
+  source_date: '2021-10-07'
+  target_release_date: '2021-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20095
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ff42feed69de831f9efa3799a00c2c0f6e05e6a317dff9084d8e673efff91913
+  title_dedup_sha256: 593d73f49a302259cf12bfcefd4a26d750ecc7a581939d92fcd5b5951f215051
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-003-20215-adobe-community-bug-report-https-community-adobe-com-questions-9-larger-files-5mb-freeze-when-signing-adding-text-1283533
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20215
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/larger-files-5mb-freeze-when-signing-adding-text-1283533
+  parent_title: Larger files (5MB+) freeze when signing/adding text
+  report_title: Larger files (5MB+) freeze when signing/adding text
+  report_text_excerpt: Larger files (5MB+) freeze when signing/adding text Adober Acrobat Reader, version 23.003.20215 Hello. I'm having issues with loading and signing documents (mostly diagrams) which are over 5MB. It takes about 7-10 minutes to load up the file and an addition couple of minutes...
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-07-10'
+  target_release_date: '2023-06-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.003.20215
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: af66d0c5b20837dd76ffb8d646693536e1e4f44cfef5add9e23b99865e363e0c
+  title_dedup_sha256: 42513cb7bd70db0e79943b5a06a828cc837585363ea2e683f71f61a81ba291b5
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-003-20201-adobe-community-bug-report-https-community-adobe-com-questions-9-new-bug-in-pdf-maker-removes-alt-text-1282553
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20201
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/new-bug-in-pdf-maker-removes-alt-text-1282553
+  parent_title: New bug in PDF Maker removes Alt Text.
+  report_title: New bug in PDF Maker removes Alt Text.
+  report_text_excerpt: New bug in PDF Maker removes Alt Text. Affects Windows Office users who use Adobe Acrobat PDF Maker (the Acrobat ribbon) to export PDFs from MS Office apps. With the new Acrobat relase on June 6 (Acrobat ver. 23.003.20201 with PDF Maker 23 and Library 23.3.223/23.2.162), Alt...
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-06-07'
+  target_release_date: '2023-06-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.003.20201
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e11124386e9668a68b27565f74220b7d09a33846faf61554c00643e1cea71a46
+  title_dedup_sha256: 555021ce753d925bec71718edda690a5a64b8245505349a0f879e64ca3e7c6d9
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-23-003-20201-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-crashes-when-clicking-pdf-links-to-download-other-pd
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20201
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-crashes-when-clicking-pdf-links-to-download-other-pdfs-1283022
+  parent_title: Adobe Crashes when clicking pdf links to download other pdfs.
+  report_title: Adobe Crashes when clicking pdf links to download other pdfs.
+  report_text_excerpt: Adobe Crashes when clicking pdf links to download other pdfs. <?xml version="1.0"?> <!DOCTYPE AdobeCrashReport SYSTEM "AdobeCrashReporter.dtd"> <crashreport serviceVersion="4.8.0.7" clientVersion="4.8.0.7" applicationName="Adobe Acrobat" applicationVersion="23.003.20201"...
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-06-21'
+  target_release_date: '2023-06-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.003.20201
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 56fca0c020babcd386918eb0c1e0a0579753942bb6194ad4068b898dcc91131e
+  title_dedup_sha256: 76a4d5a7a7bf2c1954a17ba0f8e55d5cf0ba78e5f2c8a6d5c78c4e593d2a1853
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashing-using-fill-sign-tools-1283636
+  product_id: adobe-acrobat-reader
+  update_version: 23.001.20143
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashing-using-fill-sign-tools-1283636
+  parent_title: Acrobat crashing using Fill & Sign tools
+  report_title: Acrobat crashing using Fill & Sign tools
+  report_text_excerpt: '...clientVersion="4.8.0.7" applicationName="Adobe Acrobat" applicationVersion="23.001.20143" build="0" source="Windows-Client" crashType="n/a"> <time year="2023" month="7" day="5" hour="11" minute="1" second="41" timeoffset="-480" timezone="Pacific Daylight...'
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-07-12'
+  target_release_date: '2023-04-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20143
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 86394b48231baf6f8eb34713b35d2fd95d8771a960dce826795fd80bd5b472b0
+  title_dedup_sha256: 77c9f6084c6fd060c718608594f70858dc9f79717dfe94c063f4d3a822bd70cd
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-mui-auto-update-no-working-1504080
+  product_id: adobe-acrobat-reader
+  update_version: 23.001.20143
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-mui-auto-update-no-working-1504080
+  parent_title: Adobe Acrobat Reader MUI Auto update no working
+  report_title: Adobe Acrobat Reader MUI Auto update no working
+  report_text_excerpt: Adobe Acrobat Reader MUI Auto update no working I must deployed Adobe Acrobat Reader MUI every other month because auto update is not working on my devices. I currently deployed 23.001.20143 to get all of my devices caught up but all of my devices will not update when this...
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-06-05'
+  target_release_date: '2023-04-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20143
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 66e5611192bc3296b20745244978bc569a5871277d942aaedf19a333d09dcd39
+  title_dedup_sha256: ef5dd1c16e1ea9a83addbb86920fff73c1d3d0710ab9a00d02ce865765a3808c
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-23-001-20143-freezes-when-converting-a-jpg-v
+  product_id: adobe-acrobat-reader
+  update_version: 23.001.20143
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-23-001-20143-freezes-when-converting-a-jpg-via-context-menu-to-pdf-1281634
+  parent_title: Adobe Acrobat (23.001.20143) freezes when converting a jpg via context-menu to pdf...
+  report_title: Adobe Acrobat (23.001.20143) freezes when converting a jpg via context-menu to pdf...
+  report_text_excerpt: Adobe Acrobat (23.001.20143) freezes when converting a jpg via context-menu to pdf... Since the last update, my Adobe Acrobat freezes whenever I want to convert a JPG file into a PDF file via the context menu. If I want to open a JPG file via Acrobat or convert it to PDF via...
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-05-05'
+  target_release_date: '2023-04-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20143
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: bac12d053bb87f3fea81599c73dcb8f1318a1f135b723f624cd4d8cce489742c
+  title_dedup_sha256: 850feb16d4c44efb71c76f45d4f7b516905556750855857c37142d292e77d927
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20322-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-auto-update-not-updating-consistently-acro
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20322
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-auto-update-not-updating-consistently-across-domain-1527324
+  parent_title: Acrobat Reader Auto-Update Not Updating Consistently Across Domain
+  report_title: Acrobat Reader Auto-Update Not Updating Consistently Across Domain
+  report_text_excerpt: '...of our devices it does nothing, we now have different Versions in our Domain. 23.001.20064 - latest verion 22.003.20322 How can I ensure that the Adobe Reader update is updated via the Adobe ARM service? Even if i delete the tLastReader Registry Keys and start the task...'
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-03-22'
+  target_release_date: '2023-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20322
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 96fc80694d4418fecdc1333a3045de47deea12cef4ef542d4c1db72f9ccb2700
+  title_dedup_sha256: 77515159dd5df407371438cb807c08e37a5cbe3a327ca73b586419718cb78133
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20322-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-64-bit-version-22-003-20322-not-respondin
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20322
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-64-bit-version-22-003-20322-not-responding-error-occurred-1279174
+  parent_title: 'Adobe Acrobat DC (64 bit) version: 22.003.20322 not responding error occurred.'
+  report_title: 'Adobe Acrobat DC (64 bit) version: 22.003.20322 not responding error occurred.'
+  report_text_excerpt: 'Adobe Acrobat DC (64 bit) version: 22.003.20322 not responding error occurred. Dear sir/mam, We have installed Adobe Acrobat DC (64-bit) newly in my PC windows 10 64 bit. While we opened the Acrobat app they showed not responding display only. FYI, Please find the attached...'
+  captured_at: '2026-11-29T20:50:07Z'
+  source_date: '2023-02-20'
+  target_release_date: '2023-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20322
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0f1f7bacf0423ad19055742f15774b5e392b641d6241ffabd48bdadd8410dc9d
+  title_dedup_sha256: d1e81a638617c6c333ebec8a18f2c725412e29f13166df6d0cea2d261c0c68a1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
