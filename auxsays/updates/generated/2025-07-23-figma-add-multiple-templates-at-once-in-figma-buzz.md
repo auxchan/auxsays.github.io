@@ -17,8 +17,8 @@ update_version: Add multiple templates at once in Figma Buzz
 update_logo_text: FIG
 update_published_at: '2025-07-23T00:00:00.000Z'
 update_last_checked: '2026-08-14T03:53:39Z'
-source_last_checked: '2026-10-18T07:08:32Z'
-official_body_last_checked: '2026-10-18T07:08:32Z'
+source_last_checked: '2026-11-29T10:42:43Z'
+official_body_last_checked: '2026-11-29T10:42:43Z'
 record_last_updated: '2026-08-14T03:53:39Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -81,6 +81,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-18T07:08:32Z'
+  url: https://www.figma.com/release-notes/?title=multiple-templates
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-11-29T10:42:43Z'
   url: https://www.figma.com/release-notes/?title=multiple-templates
   status: captured-from-rss-feed
   body_captured: true
