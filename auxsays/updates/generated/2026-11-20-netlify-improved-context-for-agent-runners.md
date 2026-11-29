@@ -17,8 +17,8 @@ update_version: Improved context for Agent Runners
 update_logo_text: NET
 update_published_at: '2026-11-20T00:00:00Z'
 update_last_checked: '2026-11-25T01:32:01Z'
-source_last_checked: '2026-11-29T10:42:56Z'
-official_body_last_checked: '2026-11-29T10:42:56Z'
+source_last_checked: '2026-11-29T17:41:39Z'
+official_body_last_checked: '2026-11-29T17:41:39Z'
 record_last_updated: '2026-11-25T01:32:01Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-11-28T10:41:24Z'
-  url: https://www.netlify.com/changelog/2026-11-20-agent-runners-improved-context/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-11-28T17:29:49Z'
   url: https://www.netlify.com/changelog/2026-11-20-agent-runners-improved-context/
   status: captured-from-official-html
@@ -92,6 +87,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-29T10:42:56Z'
+  url: https://www.netlify.com/changelog/2026-11-20-agent-runners-improved-context/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-11-29T17:41:39Z'
   url: https://www.netlify.com/changelog/2026-11-20-agent-runners-improved-context/
   status: captured-from-official-html
   body_captured: true
