@@ -505,6 +505,66 @@ reports:
   window_start: '2022-08-09'
   window_version: 22.002.20191
 - attribution_state: not_established
+  captured_at: '2026-11-29T07:20:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
+  report_date: '2022-08-17'
+  report_excerpt: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010 We have a user
+    at our workplace who is using Adobe Acrobat 2020 and Office 2010 on a computer running Windows 10
+    Pro 21H2. Whenever she right-clicks a PDF attachment in an email in her Outlook 2010 and...
+  report_id: adobe-acrobat-pro:92f4fffa8825ea6a
+  report_title: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-crashes-when-quick-printing-pdfs-from-outlook-2010-1273631
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:20:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20142|22.001.20142
+  report_date: '2022-07-06'
+  report_excerpt: Adobe Acrobat Pro DC crashes immediately when opening electronically signed documents
+    I have encountered an issue with adobe documents I have created and then signed. I can open them initially
+    thereafter I cannot and the program crashes, they appear to open 100% in web...
+  report_id: adobe-acrobat-pro:f819a519b573a0f5
+  report_title: Adobe Acrobat Pro DC crashes immediately when opening electronically signed documents
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-immediately-when-opening-electronically-signed-documents-1272324
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20142
+  window_end: '2022-07-12'
+  window_start: '2022-06-14'
+  window_version: 22.001.20142
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:20:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20142|22.001.20142
+  report_date: '2022-06-14'
+  report_excerpt: Acrobat DC Pro 32 Bit Random Freezes with Request Esignatures Acrobat DC 32 bit (continuous)
+    randomly freezes when requesting esignatures (when selecting "request esignatures" on the tools, it
+    freezes before loading the email address prompt). I've removed all custom plugins...
+  report_id: adobe-acrobat-pro:736aeb474e57bd53
+  report_title: Acrobat DC Pro 32 Bit Random Freezes with Request Esignatures
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-32-bit-random-freezes-with-request-esignatures-1271679
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20142
+  window_end: '2022-07-12'
+  window_start: '2022-06-14'
+  window_version: 22.001.20142
+- attribution_state: not_established
   captured_at: '2026-09-09T14:09:12Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -764,7 +824,7 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
-  captured_at: '2026-11-28T20:23:36Z'
+  captured_at: '2026-11-29T07:45:31Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1283,6 +1343,66 @@ reports:
   window_end: '2024-11-06'
   window_start: '2024-10-08'
   window_version: 20.005.30730
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:45:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.008.20470|23.008.20470
+  report_date: '2024-01-16'
+  report_excerpt: 'Adobe RdrCEF has stopped working We''ve noticed error message ''Adobe RdrCEF has stopped
+    working'' on our company''s older Windows 10 desktop computers. It is popping up upon opening .pdf
+    files. Fixes we have tried, but did not help: 1. Delete or rename RdrCEF.exe and...'
+  report_id: adobe-acrobat-reader:52a672bac9893e24
+  report_title: Adobe RdrCEF has stopped working
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-rdrcef-has-stopped-working-1504976
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.008.20470
+  window_end: '2024-02-13'
+  window_start: '2024-01-16'
+  window_version: 23.008.20470
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:45:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.006.20380|23.006.20380
+  report_date: '2023-12-19'
+  report_excerpt: Adobe Acrobat Freezing constantly. Over the last few days, everytime I and a few other
+    Adobe Acrobat users just open the app, it hangs and we need to wait for it to respond. Sometimes it
+    works, but it is unpredictable. This was not an issue last week. I have updated to the...
+  report_id: adobe-acrobat-reader:fd6463d94fb73692
+  report_title: Adobe Acrobat Freezing constantly.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-freezing-constantly-1288604
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.006.20380
+  window_end: '2024-01-04'
+  window_start: '2023-11-14'
+  window_version: 23.006.20380
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:45:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.006.20360|23.006.20360
+  report_date: '2023-11-11'
+  report_excerpt: Unable to open pdfs with Acrobat Reader without signing in I've always been able to
+    open pdfs to read but now am being asked to sign in every time I try to open one with the free adobe
+    reader. I uninstalled and re-installed - same issue. Any ideas?
+  report_id: adobe-acrobat-reader:e98a0ebe72d09e90
+  report_title: Unable to open pdfs with Acrobat Reader without signing in
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/unable-to-open-pdfs-with-acrobat-reader-without-signing-in-1504728
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.006.20360
+  window_end: '2023-11-14'
+  window_start: '2023-10-17'
+  window_version: 23.006.20360
 - attribution_state: not_established
   captured_at: '2026-09-09T06:55:24Z'
   classification: recent_report

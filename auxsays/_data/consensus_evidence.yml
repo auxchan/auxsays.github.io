@@ -118353,3 +118353,376 @@ evidence:
   title_dedup_sha256: 255fa25cfb80b4c993827cc2c7f9b5784a482031099b56e10077b6c955a19a22
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-20-005-30362-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-crashes-on-exit-1272973
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30362
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-crashes-on-exit-1272973
+  parent_title: Adobe Acrobat Pro 2020 crashes on exit
+  report_title: Adobe Acrobat Pro 2020 crashes on exit
+  report_text_excerpt: '...crashes with the below error. PDFs open compleltely fine...just when closing them do we have an issue. Any ideas for a fix for this? Have tried repairing Adobe, various setting changes within preferences, and re-activating with no luck. Version we are on is 2020.005.30362....'
+  captured_at: '2026-11-29T07:20:36Z'
+  source_date: '2022-07-27'
+  target_release_date: '2022-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.005.30362
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 78343a8e453f2904d7f30b0641d4ff717806360edf123918fb773fe91d461efb
+  title_dedup_sha256: 2c20f79f2375361173872a5e94aafd0ae7c5a9dea4a09f3a50741cd114854113
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20117-adobe-community-bug-report-https-community-adobe-com-questions-9-getting-errors-when-converting-png-jpeg-files-to-pdf-12708
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20117
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/getting-errors-when-converting-png-jpeg-files-to-pdf-1270822
+  parent_title: Getting errors when converting PNG/JPEG files to PDF
+  report_title: Getting errors when converting PNG/JPEG files to PDF
+  report_text_excerpt: '...limit the number of images you''re able to convert? Very frustrated at this point so I apologize for the frantic writing. I tried my best to explain it and would appreciate any help/advice. Sepcs: Windows 10 x64 v21H1 Build: 19043.1645 Adobe Acrobat Pro DC x32 (22.001.20117...'
+  captured_at: '2026-11-29T07:20:36Z'
+  source_date: '2022-05-11'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20117
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: be82df45e07dcc0de8c5a743c581e9c5393bc231684ad3dec5f3facfdd664e43
+  title_dedup_sha256: 8c5cb2fa33608427db5c46f7c73fbce33f827686ad5e32da145dfdee685f232e
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20117-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-pro-crashes-when-trying-to-combine-files
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20117
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-pro-crashes-when-trying-to-combine-files-that-include-an-excel-file-1270202
+  parent_title: Adobe Acrobat DC Pro crashes when trying to combine files that include an Excel file
+  report_title: Adobe Acrobat DC Pro crashes when trying to combine files that include an Excel file
+  report_text_excerpt: '...files, Adobe crashes with an event ID of 1000. Using the combine function for any other file types that do not involve Excel files works without issue. My Office version is 16.0.14326.209210. Adobe version 22.001.20117. Has anyone else experienced this and found a fix?...'
+  captured_at: '2026-11-29T07:20:36Z'
+  source_date: '2022-04-20'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20117
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 89778f8935ac2cd53be1901df1a9f58e01dc7896a67035721dc1e13906d3b58e
+  title_dedup_sha256: 154fcdc5dc3126a9d49a32f851f6c8ec3e8e225c0ca1937b38c72a226b5a47ce
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-12-application-crash-event-id-1000-in-version-23-8-20470-0-w
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20458
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/application-crash-event-id-1000-in-version-23-8-20470-0-with-acrocef-exe-on-windows-server-2022-1504984
+  parent_title: Application crash / Event-ID 1000 in Version 23.8.20470.0 with AcroCEF.exe on Windows Server 2022
+  report_title: Application crash / Event-ID 1000 in Version 23.8.20470.0 with AcroCEF.exe on Windows Server 2022
+  report_text_excerpt: '...1000 in WIndows Application Log and the user gets the information: Adobe Acrobat has some fails in modules - the users are able to open the file mostly but AcroCEF.exe (in 64bit-versions) and RdrCEF.exe (in 32bit) crashes. It was already in build 23.8.20458.0 the same...'
+  captured_at: '2026-11-29T07:45:31Z'
+  source_date: '2024-01-17'
+  target_release_date: '2024-01-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.8.20458.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 996c0516c4b7a434c477dbd3e1b1ab68981ca179c77d8a11188defbd2448eeb0
+  title_dedup_sha256: 52fb395d3fdd1bd524e3d853c1f076f88c5f2ff23f7f7c143fff158b260f7c5a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20380-adobe-community-bug-report-https-community-adobe-com-questions-12-extreme-lag-adobe-reader-dc-on-windows-11-1504856
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20380
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/extreme-lag-adobe-reader-dc-on-windows-11-1504856
+  parent_title: Extreme lag - Adobe Reader DC on Windows 11
+  report_title: Extreme lag - Adobe Reader DC on Windows 11
+  report_text_excerpt: '...Pack 1000.22677.1000.0 - Reader DC: Installed Acrobat: C:\Program Files (x86)\Adobe\Acrobat Reader DC\Reader\AcroRd32.exe Continuous Release | Version 2023.006.20380 Version File Version: 23.6.20380.0 AGM Version 7.001.00003 Core Version 23.1536 JP2K Version...'
+  captured_at: '2026-11-29T07:45:31Z'
+  source_date: '2023-12-15'
+  target_release_date: '2023-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20380
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3c4f2799f59364a8e1decd1b505108cd663dbb97fa107c2a046c30a4bc5fdb86
+  title_dedup_sha256: 0b6868cbc8e0af33429ed2ae819b5fb20f7abb626c8c886ec5e7f2d0a600e5d9
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20380-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-reader-dc-32-bit-crash-0xc0000005-when-updated-to-de
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20380
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-reader-dc-32-bit-crash-0xc0000005-when-updated-to-december-23-008-2042x-planned-update-1288816
+  parent_title: Adobe Reader DC (32-bit) Crash (0xc0000005) when updated to December 23.008.2042x Planned update
+  report_title: Adobe Reader DC (32-bit) Crash (0xc0000005) when updated to December 23.008.2042x Planned update
+  report_text_excerpt: '...in about 1-5 tries. We''ve rolled back some clients to the November Planned Update patch (2023.006.20380) and this problem no longer exists. Here''s the Windows Application Event log when the crash occurs: Faulting application name: AcroRd32.exe, version: 23.8.20421.0, time...'
+  captured_at: '2026-11-29T07:45:31Z'
+  source_date: '2023-12-29'
+  target_release_date: '2023-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20380
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d11f9b7e643c177fbc42f987c19ad320178322a6c5d785c10dde26b594ed0689
+  title_dedup_sha256: 02657b1b504a3fc52a3d10a90df80ee00b5efc04183901fb10d9d8cae2dd8278
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-crashing-when-exiting-application-1504645
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20360
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-crashing-when-exiting-application-1504645
+  parent_title: Adobe Acrobat crashing when exiting application
+  report_title: Adobe Acrobat crashing when exiting application
+  report_text_excerpt: '...the application, no change Crash report shows the following at the bottom of the log <dumpType> Full </dumpType> <hbLogSessionDllStatus> ERROR_HB_UNABLE_TO_LOAD_DLL </hbLogSessionDllStatus> </crash> </crashreport> Device is a Win 11 machine, app version 23.006.20360'
+  captured_at: '2026-11-29T07:45:31Z'
+  source_date: '2023-10-24'
+  target_release_date: '2023-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.006.20360
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b54da7ae7c5b3ab5183f4c2b9a0afe0fbe5d4f91798839c8be3aa1515027e9c8
+  title_dedup_sha256: 53f4039a736673069fa3f79d1eae31fe817df28b76b546ebefb1cfd56e44dfa8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-9-error-report-when-typing-typing-chinese-characters-1287553
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20360
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/error-report-when-typing-typing-chinese-characters-1287553
+  parent_title: Error Report- when typing typing Chinese characters
+  report_title: Error Report- when typing typing Chinese characters
+  report_text_excerpt: '...clientVersion="4.8.0.7" applicationName="Adobe Acrobat" applicationVersion="23.006.20360" build="0" source="Windows-Client" crashType="n/a"> <time year="2023" month="11" day="9" hour="8" minute="45" second="14" timeoffset="480"...'
+  captured_at: '2026-11-29T07:45:31Z'
+  source_date: '2023-11-09'
+  target_release_date: '2023-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.006.20360
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7e352fa92b9c5ceac724ac0cefaa0e4690fedc42eb7900d165e3c15d34e0de82
+  title_dedup_sha256: e65982e75e8389a740a47dda1efc79d26ac750adaa4f7e1e413bf8d35e5b639c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-12-find-function-doesn-t-work-with-acrobat-23-006-20360-1504
+  product_id: adobe-acrobat-reader
+  update_version: 23.006.20360
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/find-function-doesn-t-work-with-acrobat-23-006-20360-1504671
+  parent_title: '"Find" function doesn''t work with acrobat 23.006.20360'
+  report_title: '"Find" function doesn''t work with acrobat 23.006.20360'
+  report_text_excerpt: '"Find" function doesn''t work with acrobat 23.006.20360 I bought an MAC with an M2 chip this month. After downloading the new edition, 23.006.20360, to it, every time I try to use the "find text" (com+f) function, Acrobat is frozen. I can''t use it anymore and have to force it...'
+  captured_at: '2026-11-29T07:45:31Z'
+  source_date: '2023-10-26'
+  target_release_date: '2023-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.006.20360
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0a3007875a5b4f030826bf65810b8abd3ff993beab2220d2f6963a1c20b8ca60
+  title_dedup_sha256: 28691891b7bd4e4ff6b4ded5258795b455df13efd529d69fd320b45633014268
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: comfyui-0-46-0-github-issue-18047
+  product_id: comfyui
+  update_version: 0.46.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18047
+  parent_title: ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels.
+  report_title: ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels.
+  report_text_excerpt: 'ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels. ### Feature Idea AMD released ROCm 10.X wheels for windows that are significantly faster and more stable than the ancient ROCm 7.2 or even 7.14 wheels. As of 2026-11-29 [ComfyUI...'
+  captured_at: '2026-11-29T08:19:59Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.46.0
+  matched_field: report_text
+  matched_context: '...ncient ROCm 7.2 wheels](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) which I find mistyfying. ComfyUI portable is...'
+  excerpt_norm_sha256: 9c3a022adafe243f5d4760fda19151dff112781086a5fa23340f7aef42d9a31b
+  title_dedup_sha256: d6ff03ad4a41ee2f186432471fb9f0366db96f03e4f6367edb9d0e3ae448f3e5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-29-2-github-issue-18047
+  product_id: comfyui
+  update_version: 0.29.2
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18047
+  parent_title: ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels.
+  report_title: ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels.
+  report_text_excerpt: 'ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels. ### Feature Idea AMD released ROCm 10.X wheels for windows that are significantly faster and more stable than the ancient ROCm 7.2 or even 7.14 wheels. As of 2026-11-29 [ComfyUI...'
+  captured_at: '2026-11-29T08:19:59Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-07-31'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: 0.29.2
+  matched_field: report_text
+  matched_context: '..."torch[device-gfx1100]==2.15.0+rocm10.2.0" ^ "torchvision[device-gfx1100]==0.29.2+rocm10.2.0" ^ "torchaudio==2.11.1+rocm10.2.0" if errorlevel 1 goto INSTALL...'
+  excerpt_norm_sha256: 9c3a022adafe243f5d4760fda19151dff112781086a5fa23340f7aef42d9a31b
+  title_dedup_sha256: d6ff03ad4a41ee2f186432471fb9f0366db96f03e4f6367edb9d0e3ae448f3e5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-28-0-github-issue-18047
+  product_id: comfyui
+  update_version: 0.28.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18047
+  parent_title: ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels.
+  report_title: ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels.
+  report_text_excerpt: 'ComfyUI portable Windows uses ancient ROCm 7.2. wheels. Currently ROCm has 10.2 stable wheels. ### Feature Idea AMD released ROCm 10.X wheels for windows that are significantly faster and more stable than the ancient ROCm 7.2 or even 7.14 wheels. As of 2026-11-29 [ComfyUI...'
+  captured_at: '2026-11-29T08:19:59Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-07-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: 0.28.0
+  matched_field: report_text
+  matched_context: '...-next/ "torch[device-gfx1100]==2.13.0+rocm10.2.0" "torchvision[device-gfx1100]==0.28.0+rocm10.1.0" "torchaudio==2.11.0.2+rocm10.1.0" F:\2026-11_ComfyUI_windows_porta...'
+  excerpt_norm_sha256: 9c3a022adafe243f5d4760fda19151dff112781086a5fa23340f7aef42d9a31b
+  title_dedup_sha256: d6ff03ad4a41ee2f186432471fb9f0366db96f03e4f6367edb9d0e3ae448f3e5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
