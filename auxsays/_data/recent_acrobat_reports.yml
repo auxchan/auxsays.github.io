@@ -445,6 +445,26 @@ reports:
   window_start: '2023-06-21'
   window_version: 23.003.20215
 - attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20314|22.003.20314
+  report_date: '2023-01-27'
+  report_excerpt: Compare PDF's not responding and taking long time - Adobe Acrobat pro DC(32-bit) Hello,
+    While comparing two design PDF's Adobe not responding or taking too long time to work, some times
+    its getting hang.
+  report_id: adobe-acrobat-pro:bcf7676a4780a7d8
+  report_title: Compare PDF's not responding and taking long time - Adobe Acrobat pro DC(32-bit)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/compare-pdf-s-not-responding-and-taking-long-time-adobe-acrobat-pro-dc-32-bit-1278407
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20314
+  window_end: '2023-01-31'
+  window_start: '2023-01-24'
+  window_version: 22.003.20314
+- attribution_state: not_established
   captured_at: '2026-11-29T02:42:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -584,6 +604,26 @@ reports:
   window_start: '2022-04-12'
   window_version: 22.001.20117
 - attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20117|22.001.20117
+  report_date: '2022-04-28'
+  report_excerpt: Kodak Prinergy plugin/ Windows 10 / Acrobat Pro DC version 22.00... Hi - I'm running
+    the latest version of Acrobat Pro and the Kodak Prinergy plugin is having problems. Specifically,
+    the geometry editor window will not open. I've tried uninstalling the app and reinstalling it....
+  report_id: adobe-acrobat-pro:0c5160111fedf1cb
+  report_title: Kodak Prinergy plugin/ Windows 10 / Acrobat Pro DC version 22.00...
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/kodak-prinergy-plugin-windows-10-acrobat-pro-dc-version-22-00-1270451
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20117
+  window_end: '2022-06-14'
+  window_start: '2022-04-12'
+  window_version: 22.001.20117
+- attribution_state: not_established
   captured_at: '2026-11-29T20:28:19Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -603,6 +643,47 @@ reports:
   window_end: '2022-04-12'
   window_start: '2022-03-09'
   window_version: 20.005.30314
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.001.20138|21.001.20138
+  report_date: '2021-02-18'
+  report_excerpt: Measuring tool stopped working in Feb 2021 Hi, Acrobat Pro DC has changed the icon from
+    black to red and now displays a (32-bit) bracket in the top application bar. Following this change,
+    the measuring tool has stopped working for me. I can't finish a measurement, be it a line...
+  report_id: adobe-acrobat-pro:a481079e5053f6f4
+  report_title: Measuring tool stopped working in Feb 2021
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/measuring-tool-stopped-working-in-feb-2021-1256376
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.001.20138
+  window_end: '2021-02-22'
+  window_start: '2021-02-15'
+  window_version: 21.001.20138
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.001.20138|21.001.20138
+  report_date: '2021-02-17'
+  report_excerpt: Acrobat DC Pro freezes when creating a pdf from the clipboard, and gives an error message
+    when creat PDFMaker crashing with Office 2016 and Office 365 on Windows Acrobat DC Pro freezes when
+    creating a pdf from the clipboard, and gives an error message when creating a pdf from...
+  report_id: adobe-acrobat-pro:2fb4c2ce115a1aea
+  report_title: Acrobat DC Pro freezes when creating a pdf from the clipboard, and gives an error message
+    when creat
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-freezes-when-creating-a-pdf-from-the-clipboard-and-gives-an-error-message-when-creat-1256308
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.001.20138
+  window_end: '2021-02-22'
+  window_start: '2021-02-15'
+  window_version: 21.001.20138
 - attribution_state: not_established
   captured_at: '2026-09-09T14:09:12Z'
   classification: recent_report
@@ -1462,6 +1543,26 @@ reports:
   window_end: '2023-02-16'
   window_start: '2023-01-31'
   window_version: 20.005.30441
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:32:18Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.003.20282|22.003.20282
+  report_date: '2022-11-25'
+  report_excerpt: Can't print pdf:s I don't know why, but all of a sudden I can't print pdf:s from Acrobat.
+    Apple's Preview is working fine. The error message I get is "The document could not be printed" followed
+    by another window saying "No pages to print selected". I enclose the error...
+  report_id: adobe-acrobat-reader:3d32783558f8d794
+  report_title: Can't print pdf:s
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-print-pdf-s-1276651
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20282
+  window_end: '2023-01-10'
+  window_start: '2022-11-17'
+  window_version: 22.003.20282
 - attribution_state: not_established
   captured_at: '2026-09-09T06:55:24Z'
   classification: recent_report

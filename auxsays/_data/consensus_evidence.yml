@@ -120639,3 +120639,469 @@ evidence:
   title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
   issue_bucket: sign in failure
   facts_rule_version: v1
+- id: acrobat-21-001-20145-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-install-on-mac-big-sur-11-2-3-1259026
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20145
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cannot-install-on-mac-big-sur-11-2-3-1259026
+  parent_title: Cannot install on Mac Big Sur, 11.2.3
+  report_title: Cannot install on Mac Big Sur, 11.2.3
+  report_text_excerpt: '...packages=( "PKLeopardPackage <id=com.adobe.acrobat.DC.viewer.app.pkg.MUI, version=21.001.20145, url=file:///tmp/FB4A3286-FC5F-4D43-A0C0-0F53B46210A1/Acrobat_DC_Web_WWMUI/Acrobat%20DC/Acrobat%20DC%20Installer.pkg#application.pkg>", "PKLeopardPackage...'
+  captured_at: '2026-11-30T08:12:16Z'
+  source_date: '2021-04-23'
+  target_release_date: '2021-03-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20145
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0b056aa28a358fade40edb801c0c827055d5c6db15ff5a462ab0cd61df939f5a
+  title_dedup_sha256: 135d1717d4ebf89530c149ff8484fb90865ed1db0cafb3acca29183195fa43ee
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20145-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-closes-during-batch-convert-1258124
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20145
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-closes-during-batch-convert-1258124
+  parent_title: Adobe closes during batch convert
+  report_title: Adobe closes during batch convert
+  report_text_excerpt: '...hoping it gets through it a bit quicker, still has to go through each document though, and while somtimes this second pass works, it also sometimes crashes as well. Does anyone know how to get around this, I installed Adobe Acrobat Pro DC today, I have version 21.001.20145'
+  captured_at: '2026-11-30T08:12:16Z'
+  source_date: '2021-03-30'
+  target_release_date: '2021-03-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20145
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f103951dc215bc75e8c1052baad815fd3f8dd21e749d39ad260e5c161782c228
+  title_dedup_sha256: 4d8ddd9bd580d494e2f742b0ab571c6a5aa9d76106d39f072974208419646832
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-9-issue-sanitizing-after-redacting-file-corrupts-file-125654
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/issue-sanitizing-after-redacting-file-corrupts-file-1256548
+  parent_title: Issue Sanitizing after Redacting File - Corrupts File
+  report_title: Issue Sanitizing after Redacting File - Corrupts File
+  report_text_excerpt: '...document, it saves and reopens without issue. However, when the file is sanitized after being redacted, the text in the document becomes unreadable. I have attached a photo of this issue after sanitizing the redacted document. We are on Adobe Acrobat DC ver. 21.001.20138...'
+  captured_at: '2026-11-30T08:12:16Z'
+  source_date: '2021-02-22'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20138
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d0c23ae7b9ae6316e149152e4033c2a75951c18eebbe16ecf79174a057258b36
+  title_dedup_sha256: 1a8f7c7cf44a75cbf96f72cff4705098f55dc87b606fabc6fa84194a3fbe55d3
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-9-ie11-and-acrobat-reader-acrobat-pro-1257798
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/ie11-and-acrobat-reader-acrobat-pro-1257798
+  parent_title: IE11 and Acrobat Reader & Acrobat Pro
+  report_title: IE11 and Acrobat Reader & Acrobat Pro
+  report_text_excerpt: '...cannot open PDFs off some ''Trusted'' Security Zone sites after installing the 3/10 hotfix. IE tab just freeze after the download progress indicator is all blue and completed. Just never seems to render. Software on machine IE11 20H2 on Win10 Acrobat Reader DC 2021.001.20138...'
+  captured_at: '2026-11-30T08:12:16Z'
+  source_date: '2021-03-22'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20138
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3958e9eb3c6bb9222de7416ade3454186971bc9440c83d127ca633063ce76a15
+  title_dedup_sha256: d9743d72bdd2d131fd4519def08d6667439b3218e67d83cabdf0315e935d9829
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20066-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-20-013-20066-not-launching-1254159
+  product_id: adobe-acrobat-pro
+  update_version: 20.013.20066
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-20-013-20066-not-launching-1254159
+  parent_title: Adobe Acrobat DC 20.013.20066 not launching
+  report_title: Adobe Acrobat DC 20.013.20066 not launching
+  report_text_excerpt: Adobe Acrobat DC 20.013.20066 not launching A handful of users have updated to adobe acrobat DC 20.013.20066 this week and after the update is applied, they are unable to open Acrobat. I open Task Manager and can see Adobe.exe running, but the application does not appear...
+  captured_at: '2026-11-30T08:12:16Z'
+  source_date: '2020-12-08'
+  target_release_date: '2020-11-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20066
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 01fccb6d90dfa589a95c57573816bd88aeb89f16cf959941391976b8e866486b
+  title_dedup_sha256: d9c171c453628e4f86b03a0a471cf81f9d2c79d2d372975b0f75c67e1e679545
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-open-linked-pdf-from-excel-file-in-acrobat-sometimes-dont
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/open-linked-pdf-from-excel-file-in-acrobat-sometimes-dont-work-acrobat-process-hangs-1280362
+  parent_title: Open linked PDF from Excel file in Acrobat sometimes dont work - acrobat process hangs
+  report_title: Open linked PDF from Excel file in Acrobat sometimes dont work - acrobat process hangs
+  report_text_excerpt: '...users - on acrobat reader and acrobat reader pro. Software used: Acrobat Reader (pro) 22.003.20310 Office Standard 2019 click to run with Excel v1808 I know there are some similar posts with kinda same issue. But the solutions on these posts did not solve my problem....'
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2023-03-27'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f52945adf2190d3d9d4cc2db66afdb3d8e221157e7cccbdb07f6c185e59a9834
+  title_dedup_sha256: fe7ce5f4b75f3af0d929f7679ea0269cfd8c6fadcfef6156ffa667f501a06d1a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-fails-to-install-from-creative-cloud-1278914
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-fails-to-install-from-creative-cloud-1278914
+  parent_title: Acrobat fails to install from Creative Cloud
+  report_title: Acrobat fails to install from Creative Cloud
+  report_text_excerpt: '...0 Fatal error(s). 2 error(s) Payload: Adobe Acrobat 22.3.20310.0 Adobe Acrobat\Setip.exe_22.003.20310 Error: DW071: Error: DW003: Third party paload installer Adobe Acrobat\Setup.exe faild with exit code:1603 I''ve tried installing a couple of time each time gat the same...'
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2023-02-10'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e44f6b4a998a7ae25fde57a65947d9606a95d5acff1646fd7f0b4d583307a3dd
+  title_dedup_sha256: 10deff3ee4b4f1d264e4e2fce03735107d653aae10491e31e23bf58ccea519f9
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-624-icons-for-tools-are-blank-in-the-tools-tab-and-on-the-ri
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20310
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/icons-for-tools-are-blank-in-the-tools-tab-and-on-the-right-hand-tools-bar-680682
+  parent_title: Icons for Tools are blank in the Tools tab and on the right Hand tools bar.
+  report_title: Icons for Tools are blank in the Tools tab and on the right Hand tools bar.
+  report_text_excerpt: '...clientVersion="4.8.0.6" applicationName="Adobe Acrobat" applicationVersion="22.003.20310" build="0" source="Windows-Client-WER" crashType="n/a"> <time year="2023" month="2" day="6" hour="10" minute="1" second="11" timeoffset="-300" timezone="Eastern Standard...'
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2023-02-06'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20310
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2b3c90df4baa6371e00cfd20430eabd1fee34e567934e928e4f69bac31c699c5
+  title_dedup_sha256: 7f24f7b5ff0b4ae74327eabca5de43689f6125d07a900ea2bcbff341cc194d71
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20282-adobe-community-bug-report-https-community-adobe-com-questions-12-issues-with-certificates-1526846
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20282
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/issues-with-certificates-1526846
+  parent_title: Issues with Certificates
+  report_title: Issues with Certificates
+  report_text_excerpt: '...to create a Certificate based on a document 2. Uninstall and Install Adobe Reader twice 3. Update Adobe Reader (Currently version 22.003.20282) 4. Using Windows 11 22H2 and Up to date This is really frustrating because it was working fine until I got a new certificate....'
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2022-11-29'
+  target_release_date: '2022-11-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20282
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5f958ef36b75efbf43a1eff41e7313d7be47d6b3f5cf0c100e44833dab76f0da
+  title_dedup_sha256: 5d83fddb716c5b16ef597e7bacb6a47da71857847a1bc78af91dede03cee0eac
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20282-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-reader-mui-interface-freezes-after-manual-signatur
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20282
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-mui-interface-freezes-after-manual-signature-validation-1277400
+  parent_title: Acrobat Reader MUI interface freezes after manual signature validation
+  report_title: Acrobat Reader MUI interface freezes after manual signature validation
+  report_text_excerpt: 'Acrobat Reader MUI interface freezes after manual signature validation Acrobat Reader MUI (22.003.20282) completely freezes in this scenario: * deselect from the signature validation preferences "Verify signatures when the document is opened"; * open a signed document and...'
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2022-12-22'
+  target_release_date: '2022-11-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20282
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 664cb03ac3e322b4494436d53cb5e4a36546c6e92f91c52fd2b0c7235a65f993
+  title_dedup_sha256: 7ca73fa56d3fde47d0658e90ca67416ed1a8711c1a2d409e98c364d3b3ff3baf
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-having-trouble-uninstalling-adobe-acrobat-desktop-app-v-22
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/having-trouble-uninstalling-adobe-acrobat-desktop-app-v-22-003-20258-1284719
+  parent_title: Having trouble uninstalling adobe acrobat desktop app v. 22.003.20258
+  report_title: Having trouble uninstalling adobe acrobat desktop app v. 22.003.20258
+  report_text_excerpt: Having trouble uninstalling adobe acrobat desktop app v. 22.003.20258 Hi, I am not able to unintsall adobe acrobat app. When I go to Control Panel\Programs\Programs and Features I see an option to either change or uninstall. Since unistall isnt working, I tried to check for...
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2023-08-15'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20258
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 09135870cfa3bb5ca1e9b3a879f6a45a1ef01a673ff89969e24129199fd523d1
+  title_dedup_sha256: 933dab3c7bfb1516ee87f48970fa191720eccd9b79a113add780cbb84ee667da
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-sap-gui-7-7-patch-level-6-for-windows-adobe-acrobat-dc-32
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/sap-gui-7-7-patch-level-6-for-windows-adobe-acrobat-dc-32-bit-22-003-20258-preview-crashing-sapgui-1276558
+  parent_title: SAP GUI 7.7 Patch Level 6 for Windows Adobe Acrobat DC (32-bit) 22.003.20258/Preview crashing SAPGUI
+  report_title: SAP GUI 7.7 Patch Level 6 for Windows Adobe Acrobat DC (32-bit) 22.003.20258/Preview crashing SAPGUI
+  report_text_excerpt: SAP GUI 7.7 Patch Level 6 for Windows Adobe Acrobat DC (32-bit) 22.003.20258/Preview crashing SAPGUI Hi Adobe Community, SAPGUI crashes whilst opening preview of pdf-files. We've already updated SAPGUI, Acrobat Reader and Protected Mode is switched off. Error message displays:...
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2022-11-22'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20258
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: dc5240a817cfe946f746db36e8b6e4afcb3ad506e7ecd17d30d954e1927230d2
+  title_dedup_sha256: 4c3b700789b6c425f0c828440877949e21ec512ce236c53ab88c985504a95e56
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-22-003-20258-osx-keeps-crashing-on-start-up-127641
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-22-003-20258-osx-keeps-crashing-on-start-up-1276415
+  parent_title: Acrobat 22.003.20258 OSX keeps crashing on start up
+  report_title: Acrobat 22.003.20258 OSX keeps crashing on start up
+  report_text_excerpt: Acrobat 22.003.20258 OSX keeps crashing on start up This has been happening for a few days now & as soon as i click on the file/app to start working. i get the beach ball.. & end up force quitting. I did read about old user data in the app folder... but i cant seem to locate...
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2022-11-16'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20258
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 74710dcc65cb066c8a03cbe8f853aa67f51a6c145bcfbdfa0d6a0d79c144e552
+  title_dedup_sha256: 9db8638a1d54eb2bb36ac72faf830d75289a8312ca6d62f786494d5486450da8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30407-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-2020-standard-crashing-for-all-users-after-2
+  product_id: adobe-acrobat-reader
+  update_version: 20.005.30407
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-standard-crashing-for-all-users-after-20-005-30407-planned-update-oct-11-2022-1275548
+  parent_title: adobe acrobat 2020 standard crashing for all users after 20.005.30407 Planned update, Oct 11, 2022
+  report_title: adobe acrobat 2020 standard crashing for all users after 20.005.30407 Planned update, Oct 11, 2022
+  report_text_excerpt: adobe acrobat 2020 standard crashing for all users after 20.005.30407 Planned update, Oct 11, 2022 any user who has an acrobat 2020 standard license has adobe crash upon opening after getting updated to 20.005.30407 - this is impacting all 20+ users we have uninstalled the...
+  captured_at: '2026-11-30T08:32:18Z'
+  source_date: '2022-10-18'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30407
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 329264b4824a88d15045e280b8647a1423f389e6aa1db587e315a50aff9856ae
+  title_dedup_sha256: c947bd12f5b64edb0fb9e09fd86ebcf0b3cf8b9eb18994d03c7478a6d50c5118
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-46-0-github-issue-18063
+  product_id: comfyui
+  update_version: 0.46.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18063
+  parent_title: '[ROCm] Degenerate Conv3d (stride == kernel_size) on RDNA4 is ~70000x slower than the equivalent GEMM (vision tower patch_embed)'
+  report_title: '[ROCm] Degenerate Conv3d (stride == kernel_size) on RDNA4 is ~70000x slower than the equivalent GEMM (vision tower patch_embed)'
+  report_text_excerpt: '[ROCm] Degenerate Conv3d (stride == kernel_size) on RDNA4 is ~70000x slower than the equivalent GEMM (vision tower patch_embed) ## Summary On ROCm, ComfyUI sets `torch.backends.cudnn.enabled = False` for RDNA3+ GPUs (`comfy/model_management.py`), so torch conv falls back to...'
+  captured_at: '2026-11-30T08:59:47Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.46.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.46.0
+  matched_field: report_text
+  matched_context: '...X 9070 XT 16 GB (gfx1201 / RDNA4), Ryzen 7 5700X3D, 32 GB, Windows 11 - ComfyUI 0.46.0 · torch 2.14.0+rocm10.1.0 (HIP 7.16.26385) · comfy-kitchen 0.2.41 - MIOpen at C...'
+  excerpt_norm_sha256: 816e01828c2001f6dfbc7059ff282b99ac849da779fb7f2627ffbef3e7b7b4a2
+  title_dedup_sha256: 0f1e949846327ab0c9a447afba2d4b801a62f6da37875e97888e2d3cecfc89a3
+  issue_bucket: performance regression
+  facts_rule_version: v1
