@@ -121105,3 +121105,1102 @@ evidence:
   title_dedup_sha256: 0f1e949846327ab0c9a447afba2d4b801a62f6da37875e97888e2d3cecfc89a3
   issue_bucket: performance regression
   facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-20-013-20064-constant-20-second-freeze-w
+  product_id: adobe-acrobat-pro
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-20-013-20064-constant-20-second-freeze-when-input-data-in-prepared-pdf-documents-1253249
+  parent_title: Adobe Acrobat Pro 20.013.20064 - constant 20 second freeze when input data in prepared pdf documents
+  report_title: Adobe Acrobat Pro 20.013.20064 - constant 20 second freeze when input data in prepared pdf documents
+  report_text_excerpt: Adobe Acrobat Pro 20.013.20064 - constant 20 second freeze when input data in prepared pdf documents The new update rolled out on 4 November has to be the most unstable i've ever experienced with Acrobat Pro in terms of data entry into prepared pdf's. Since forced install on...
+  captured_at: '2026-11-30T15:59:29Z'
+  source_date: '2020-11-09'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 313c465e5730a16d7aeefd080e5bfb37d6efa544b47fe201f73c1eedfd9fca5f
+  title_dedup_sha256: 3fec92c32f620f06bf3868ec44ffc492c1b68e47b50919adf602add5b02b6f04
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-latest-upgrade-of-acrobat-pro-makes-internet-explorer-cras
+  product_id: adobe-acrobat-pro
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/latest-upgrade-of-acrobat-pro-makes-internet-explorer-crash-1253400
+  parent_title: Latest upgrade of Acrobat Pro makes Internet Explorer crash
+  report_title: Latest upgrade of Acrobat Pro makes Internet Explorer crash
+  report_text_excerpt: Latest upgrade of Acrobat Pro makes Internet Explorer crash After the November 2020 upgrade of , 2020.013.20064, all our customers get crashes in Internet Explorer when opening created reports PDF:s with the Acrobat Add-on. If only Acrobat Reader is installed there is no...
+  captured_at: '2026-11-30T15:59:29Z'
+  source_date: '2020-11-13'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.013.20064
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4a60e74b2515ce9e879914e3d6c3e2ca3f714ff5de58b1f902674ac5a61cd0ff
+  title_dedup_sha256: d6a851d760a1f596764f91869afc327c1e64f5729132748ab2cad14de49d1a6a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-error-when-loading-documents-in-adobe-acrobat-dc-there-was
+  product_id: adobe-acrobat-pro
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/error-when-loading-documents-in-adobe-acrobat-dc-there-was-a-problem-reading-this-document-131-1253208
+  parent_title: Error when loading documents in Adobe Acrobat DC - There was a problem reading this document (131)
+  report_title: Error when loading documents in Adobe Acrobat DC - There was a problem reading this document (131)
+  report_text_excerpt: '...payment receipts. In some of those documents, users cannot open them in Adobe Acrobat DC (20.013.20064) but they CAN for other readers, such as Nuance, but the document also opens with no issue in web browsers (specifically Google Chrome and Firefox). I came across this...'
+  captured_at: '2026-11-30T15:59:29Z'
+  source_date: '2020-11-06'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1e3536233fd0cd18176d9792de04c3ed1b8b0196a330f71dc712c3cedc5d2986
+  title_dedup_sha256: 236e28b2c36cc938d839ee4f6d768f287ee955b2c09aa9b992b72a27d08224af
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-617-os-x-catalina-with-creative-cloud-will-not-install-55183
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-617/os-x-catalina-with-creative-cloud-will-not-install-551837
+  parent_title: OS X Catalina with Creative Cloud will not install
+  report_title: OS X Catalina with Creative Cloud will not install
+  report_text_excerpt: '...----------- Payload: Adobe Acrobat DC 20.12.20048.0 Acrobat DC/Acrobat DC Installer.pkg_20.012.20048 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer...'
+  captured_at: '2026-11-30T15:59:29Z'
+  source_date: '2020-10-25'
+  target_release_date: '2020-09-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f87ed3cec0a39e6b0e9b13210cb8e35cbb05218f743291e44c40aa359b5e89f8
+  title_dedup_sha256: e37447313fd8c8bab0a68700ad879ce836e76d768c34c302896387e329808418
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-crashes-in-macos-10-15-7-catalina-1252927
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-in-macos-10-15-7-catalina-1252927
+  parent_title: Acrobat Pro DC crashes in MacOS 10.15.7 Catalina
+  report_title: Acrobat Pro DC crashes in MacOS 10.15.7 Catalina
+  report_text_excerpt: 'Acrobat Pro DC crashes in MacOS 10.15.7 Catalina After upgrading to Catalina 10.15.7, Acrobat Pro DC 20.012.20048 will not function. It freezes and can''t recover. I am using Adobe CC. Tried replacing preferences as per this link: https://community.adobe.com/t5/acrobat/how-to-...'
+  captured_at: '2026-11-30T15:59:29Z'
+  source_date: '2020-10-29'
+  target_release_date: '2020-09-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ed2ddd1f4b469dfd0bbeab6284423c23a31c27b990df3508f3bdbdc57ca56331
+  title_dedup_sha256: 268a173ef92144c312fe6dfb2eda6be3080fe71112a5de3264679fc8a4cce242
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-enterprise-updates-1282639
+  product_id: adobe-acrobat-reader
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639
+  parent_title: Unable to install Acrobat Enterprise updates
+  report_title: Unable to install Acrobat Enterprise updates
+  report_text_excerpt: '...that the source exists and that you can access it." The last updates which I am able to install successfully is 22.002.20212 Planned update, Sep 09, 2022 I tried to install the updates even after adding all the attached certificates, even though I am not able to install...'
+  captured_at: '2026-11-30T16:22:30Z'
+  source_date: '2023-06-08'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20212
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 957d8978b830c60a88196f809bf5baeba59c70d2b5aae138377765d9673e53b7
+  title_dedup_sha256: be70ccb88acc7e11eb1c5007735d110268dcf49ac2a648d1c9ffe22b6b4e1b59
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-12-since-upgrading-to-windows-11-22h2-adobe-has-stopped-work
+  product_id: adobe-acrobat-reader
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/since-upgrading-to-windows-11-22h2-adobe-has-stopped-working-1526613
+  parent_title: Since upgrading to Windows 11 22H2 Adobe has stopped working
+  report_title: Since upgrading to Windows 11 22H2 Adobe has stopped working
+  report_text_excerpt: '...has some back. We are starting the testing of migrating our enviroment to Windows 11 and seeing the same behavior on all the upgrded system +- 15 now. The processes are in Task manager however Adobe doesnt start up. Running V 22.002.20212 Is anyone else experiancing this...'
+  captured_at: '2026-11-30T16:22:30Z'
+  source_date: '2022-10-13'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20212
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0ec230bf55dfe8c3b594985c480d5d8f5c9d983040e68368e338b478e64ce74a
+  title_dedup_sha256: 0bec20a9e2503d27feec1e2394bcc71dcc29b53139b0dd9982cb199c2fb61cab
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20191-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-extremely-slow-1526339
+  product_id: adobe-acrobat-reader
+  update_version: 22.002.20191
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-extremely-slow-1526339
+  parent_title: Acrobat Reader DC extremely slow
+  report_title: Acrobat Reader DC extremely slow
+  report_text_excerpt: '...installation, turning off Enhanced Security and Protected Mode, changing the reading order, disabling Game Mode in Windows, but nothing seems to be working. Any solutions? The user is on Windows 10 64bit, with Adobe Reader 32bit on the latest version, which is 22.002.20191...'
+  captured_at: '2026-11-30T16:22:30Z'
+  source_date: '2022-08-19'
+  target_release_date: '2022-08-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20191
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9faae83a49ca97311dea3845813d724bf2a947c930ad410fc5e3c116b1ff22fc
+  title_dedup_sha256: 225981593b69ba442addac7eb8447a313352d2c47637ea97d31c5508739cf98f
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-22-002-20191-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-22-002-20191-rdrcef-exe-crash-on-server-2
+  product_id: adobe-acrobat-reader
+  update_version: 22.002.20191
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-22-002-20191-rdrcef-exe-crash-on-server-2012-r2-1526296
+  parent_title: Adobe Reader DC - 22.002.20191 - RdrCEF.exe crash on Server 2012 R2
+  report_title: Adobe Reader DC - 22.002.20191 - RdrCEF.exe crash on Server 2012 R2
+  report_text_excerpt: Adobe Reader DC - 22.002.20191 - RdrCEF.exe crash on Server 2012 R2 Our Adobe clients appear to have autoupdated recently to 22.002.20191 We are currently running Server 2012 R2 for some legacy business applications which are not compatible with the near OS version. The...
+  captured_at: '2026-11-30T16:22:30Z'
+  source_date: '2022-08-11'
+  target_release_date: '2022-08-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.002.20191
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6eb20cfa92520d0575e8adf58213ed800c233c7c30102f7e5c28d1faeb6e5fa1
+  title_dedup_sha256: 9ecf7660a84cc72d601e5d1d8745afe5f5cdf0221a2f4b6ba686a1dd48f28181
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-11-30T16:55:35Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6086017-question-6086017
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086017/2026-11-preview-update-kb5132057-26300-10075
+  parent_title: 2026-11 Preview Update (KB5132057) (26300.10075) - Microsoft Q&A
+  report_title: 2026-11 Preview Update (KB5132057) (26300.10075) - Microsoft Q&A
+  report_text_excerpt: 2026-11 Preview Update (KB5132057) (26300.10075) - Microsoft Q&A 2026-11 Preview Update (KB5132057) (26300.10075) Not update error poblam
+  captured_at: '2026-11-30T17:06:02Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Windows issue
+  workflow_area: Windows workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: a450ad874ce1dc534e3dcc7fac60bae986cfbb98e1016dd6001c6605925d764b
+  title_dedup_sha256: 93b007b1000de02e00fb22dc5e9be910cdb33ae62f5a2ceb237a5bee5fe97df3
+  issue_bucket: unspecified windows issue
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085912-question-6085912
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6085912/unable-to-transfer-windows-11-pro-retail-digital-l
+  parent_title: Unable to transfer Windows 11 Pro Retail digital license to a new PC – Error 0x803F7001 - Microsoft Q&A
+  report_title: Unable to transfer Windows 11 Pro Retail digital license to a new PC – Error 0x803F7001 - Microsoft Q&A
+  report_text_excerpt: Unable to transfer Windows 11 Pro Retail digital license to a new PC – Error 0x803F7001 - Microsoft Q&A Hello, I recently purchased a new PC and performed a clean installation of Windows 11 Pro. Unfortunately, I am unable to transfer my existing digital license from my old...
+  captured_at: '2026-11-30T17:06:02Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10075'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 83e24923a05559963f38e573a72d709f2a58bb118398ab04e7d3066b5f9003b7
+  title_dedup_sha256: a1ff7a52a7bfaed05a2ac125106e01d80a33af5468f41970888dace42ea1d4a8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636088
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636088
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Sleep/Wake regression on 621.40 - RTX 5060: nvgwls.exe saturates CPU and GPU stays pinned at P5 (Reliability clock event) after resume System: - GPU: GeForce RTX 5060 8GB (MSI), driver 621.40 / 32.0.16.2140 (WHQL, released 11/24/2026) - OS: Windows 11 x64, build 26320 - CPU:...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-30T06:11:37Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'Sleep/Wake regression on 621.40 - RTX 5060: nvgwls.exe saturates CPU and GPU stays pinned at P5 (Reliability cl...'
+  excerpt_norm_sha256: 44bb1f93074fdf67b4217854efc8d0940cda08d0b057db4fe343f6321334e96a
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636111
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636111
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Subject: [621.40 Regression] Severe FPS drop across all games / GPU capped at ≤55°C on RTX 4070 Laptop Issue Summary: After updating from 616.92 to 621.40, all games experienced a massive frame rate drop, making them unplayable. During gameplay on 621.40, the RTX 4070 Laptop...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-30T10:40:57Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'Subject: [621.40 Regression] Severe FPS drop across all games / GPU capped at ≤55°C on RTX 4070...'
+  excerpt_norm_sha256: 859870ccde0373f9b0442690e33e1a3723bcb05b3efc897bff5e8f914040bb2c
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636068
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636068
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Night Light stays enabled in Settings, but the warm tint drops after the monitor blanks. Windows 11 Pro 25H2, build 26200.10075 (KB5132057). GPU driving the panel: NVIDIA GeForce RTX 3060 12 GB, driver 32.0.16.2140 (Game Ready 621.40, installed 24 Nov 2026). Monitor: Acer...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-30T00:17:58Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...iving the panel: NVIDIA GeForce RTX 3060 12 GB, driver 32.0.16.2140 (Game Ready 621.40, installed 24 Nov 2026). Monitor: Acer Nitro QG240Y S3, 1920x1080, DisplayPort....'
+  excerpt_norm_sha256: a4ca7f05498f362ff8a20b7f40c2fdaaddac86e3e8f5af357976c46c4a053ec7
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636063
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636063
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: ASUS ROG Astral GeForce RTX 5090 32GB CPU: Intel Core i9-12900K (ASUS ROG Maximus Z690 Extreme, BIOS 4301; 32 GB RAM; Seasonic PRIME TX-1600, native 12V-2x6 cable) Display Configuration: ASUS PG32UCWM, 3840x2160 @ 240 Hz, DisplayPort, G-SYNC on, 10 bpc RGB Operating...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-29T23:02:33Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...GB Operating System: Windows 11 Pro, build 26300 Driver Regression: Yes. New in 621.40. Last good driver: 621.24. Affected Applications/Games: Call of Duty: Modern Wa...'
+  excerpt_norm_sha256: 1b4f7b2c47962ec8f4fa1832f30213603f23a7963b6bf09c303f130075d74041
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3636088
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636088
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Sleep/Wake regression on 621.40 - RTX 5060: nvgwls.exe saturates CPU and GPU stays pinned at P5 (Reliability clock event) after resume System: - GPU: GeForce RTX 5060 8GB (MSI), driver 621.40 / 32.0.16.2140 (WHQL, released 11/24/2026) - OS: Windows 11 x64, build 26320 - CPU:...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-30T06:11:37Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...an reinstall of the same 621.40 package changes nothing. The issue is absent on 621.24 - nvgwls is not present in that package. Questions: 1) Is nvgwls.exe a new com...'
+  excerpt_norm_sha256: 44bb1f93074fdf67b4217854efc8d0940cda08d0b057db4fe343f6321334e96a
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3636068
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636068
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Night Light stays enabled in Settings, but the warm tint drops after the monitor blanks. Windows 11 Pro 25H2, build 26200.10075 (KB5132057). GPU driving the panel: NVIDIA GeForce RTX 3060 12 GB, driver 32.0.16.2140 (Game Ready 621.40, installed 24 Nov 2026). Monitor: Acer...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-30T00:17:58Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...oes not happen on every wake. This started around mid-November 2026, on driver 621.24 (installed 12 Nov 2026). Installing 621.40 did not remove it. There is no nvldd...'
+  excerpt_norm_sha256: a4ca7f05498f362ff8a20b7f40c2fdaaddac86e3e8f5af357976c46c4a053ec7
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3636063
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636063
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: ASUS ROG Astral GeForce RTX 5090 32GB CPU: Intel Core i9-12900K (ASUS ROG Maximus Z690 Extreme, BIOS 4301; 32 GB RAM; Seasonic PRIME TX-1600, native 12V-2x6 cable) Display Configuration: ASUS PG32UCWM, 3840x2160 @ 240 Hz, DisplayPort, G-SYNC on, 10 bpc RGB Operating...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-29T23:02:33Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...ws 11 Pro, build 26300 Driver Regression: Yes. New in 621.40. Last good driver: 621.24. Affected Applications/Games: Call of Duty: Modern Warfare 4 Issue Description...'
+  excerpt_norm_sha256: 1b4f7b2c47962ec8f4fa1832f30213603f23a7963b6bf09c303f130075d74041
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3636111
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636111
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Subject: [621.40 Regression] Severe FPS drop across all games / GPU capped at ≤55°C on RTX 4070 Laptop Issue Summary: After updating from 616.92 to 621.40, all games experienced a massive frame rate drop, making them unplayable. During gameplay on 621.40, the RTX 4070 Laptop...'
+  captured_at: '2026-11-30T17:27:30Z'
+  source_date: '2026-11-30T10:40:57Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...es / GPU capped at ≤55°C on RTX 4070 Laptop Issue Summary: After updating from 616.92 to 621.40, all games experienced a massive frame rate drop, making them unplaya...'
+  excerpt_norm_sha256: 859870ccde0373f9b0442690e33e1a3723bcb05b3efc897bff5e8f914040bb2c
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636111
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636111
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Subject: [621.40 Regression] Severe FPS drop across all games / GPU capped at ≤55°C on RTX 4070 Laptop Issue Summary: After updating from 616.92 to 621.40, all games experienced a massive frame rate drop, making them unplayable. During gameplay on 621.40, the RTX 4070 Laptop...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-30T10:40:57Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'Subject: [621.40 Regression] Severe FPS drop across all games / GPU capped at ≤55°C on RTX 4070...'
+  excerpt_norm_sha256: 859870ccde0373f9b0442690e33e1a3723bcb05b3efc897bff5e8f914040bb2c
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636088
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636088
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Sleep/Wake regression on 621.40 - RTX 5060: nvgwls.exe saturates CPU and GPU stays pinned at P5 (Reliability clock event) after resume System: - GPU: GeForce RTX 5060 8GB (MSI), driver 621.40 / 32.0.16.2140 (WHQL, released 11/24/2026) - OS: Windows 11 x64, build 26320 - CPU:...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-30T06:11:37Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'Sleep/Wake regression on 621.40 - RTX 5060: nvgwls.exe saturates CPU and GPU stays pinned at P5 (Reliability cl...'
+  excerpt_norm_sha256: 44bb1f93074fdf67b4217854efc8d0940cda08d0b057db4fe343f6321334e96a
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636068
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636068
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Night Light stays enabled in Settings, but the warm tint drops after the monitor blanks. Windows 11 Pro 25H2, build 26200.10075 (KB5132057). GPU driving the panel: NVIDIA GeForce RTX 3060 12 GB, driver 32.0.16.2140 (Game Ready 621.40, installed 24 Nov 2026). Monitor: Acer...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-30T00:17:58Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...iving the panel: NVIDIA GeForce RTX 3060 12 GB, driver 32.0.16.2140 (Game Ready 621.40, installed 24 Nov 2026). Monitor: Acer Nitro QG240Y S3, 1920x1080, DisplayPort....'
+  excerpt_norm_sha256: a4ca7f05498f362ff8a20b7f40c2fdaaddac86e3e8f5af357976c46c4a053ec7
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636063
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636063
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: ASUS ROG Astral GeForce RTX 5090 32GB CPU: Intel Core i9-12900K (ASUS ROG Maximus Z690 Extreme, BIOS 4301; 32 GB RAM; Seasonic PRIME TX-1600, native 12V-2x6 cable) Display Configuration: ASUS PG32UCWM, 3840x2160 @ 240 Hz, DisplayPort, G-SYNC on, 10 bpc RGB Operating...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-29T23:02:33Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...GB Operating System: Windows 11 Pro, build 26300 Driver Regression: Yes. New in 621.40. Last good driver: 621.24. Affected Applications/Games: Call of Duty: Modern Wa...'
+  excerpt_norm_sha256: 1b4f7b2c47962ec8f4fa1832f30213603f23a7963b6bf09c303f130075d74041
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3636088
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636088
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Sleep/Wake regression on 621.40 - RTX 5060: nvgwls.exe saturates CPU and GPU stays pinned at P5 (Reliability clock event) after resume System: - GPU: GeForce RTX 5060 8GB (MSI), driver 621.40 / 32.0.16.2140 (WHQL, released 11/24/2026) - OS: Windows 11 x64, build 26320 - CPU:...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-30T06:11:37Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...an reinstall of the same 621.40 package changes nothing. The issue is absent on 621.24 - nvgwls is not present in that package. Questions: 1) Is nvgwls.exe a new com...'
+  excerpt_norm_sha256: 44bb1f93074fdf67b4217854efc8d0940cda08d0b057db4fe343f6321334e96a
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3636068
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636068
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Night Light stays enabled in Settings, but the warm tint drops after the monitor blanks. Windows 11 Pro 25H2, build 26200.10075 (KB5132057). GPU driving the panel: NVIDIA GeForce RTX 3060 12 GB, driver 32.0.16.2140 (Game Ready 621.40, installed 24 Nov 2026). Monitor: Acer...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-30T00:17:58Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...oes not happen on every wake. This started around mid-November 2026, on driver 621.24 (installed 12 Nov 2026). Installing 621.40 did not remove it. There is no nvldd...'
+  excerpt_norm_sha256: a4ca7f05498f362ff8a20b7f40c2fdaaddac86e3e8f5af357976c46c4a053ec7
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3636063
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636063
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'GPU: ASUS ROG Astral GeForce RTX 5090 32GB CPU: Intel Core i9-12900K (ASUS ROG Maximus Z690 Extreme, BIOS 4301; 32 GB RAM; Seasonic PRIME TX-1600, native 12V-2x6 cable) Display Configuration: ASUS PG32UCWM, 3840x2160 @ 240 Hz, DisplayPort, G-SYNC on, 10 bpc RGB Operating...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-29T23:02:33Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...ws 11 Pro, build 26300 Driver Regression: Yes. New in 621.40. Last good driver: 621.24. Affected Applications/Games: Call of Duty: Modern Warfare 4 Issue Description...'
+  excerpt_norm_sha256: 1b4f7b2c47962ec8f4fa1832f30213603f23a7963b6bf09c303f130075d74041
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3636111
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636111
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Subject: [621.40 Regression] Severe FPS drop across all games / GPU capped at ≤55°C on RTX 4070 Laptop Issue Summary: After updating from 616.92 to 621.40, all games experienced a massive frame rate drop, making them unplayable. During gameplay on 621.40, the RTX 4070 Laptop...'
+  captured_at: '2026-11-30T17:29:11Z'
+  source_date: '2026-11-30T10:40:57Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...es / GPU capped at ≤55°C on RTX 4070 Laptop Issue Summary: After updating from 616.92 to 621.40, all games experienced a massive frame rate drop, making them unplaya...'
+  excerpt_norm_sha256: 859870ccde0373f9b0442690e33e1a3723bcb05b3efc897bff5e8f914040bb2c
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
