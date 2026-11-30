@@ -119975,3 +119975,667 @@ evidence:
   title_dedup_sha256: d1e81a638617c6c333ebec8a18f2c725412e29f13166df6d0cea2d261c0c68a1
   issue_bucket: crash or launch failure
   facts_rule_version: v1
+- id: acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-9-big-sur-11-6-and-acrobat-21-007-20091-crashing-anytime-sca
+  product_id: adobe-acrobat-pro
+  update_version: 21.007.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/big-sur-11-6-and-acrobat-21-007-20091-crashing-anytime-scanner-selected-to-create-a-pdf-1263468
+  parent_title: Big Sur 11.6 and Acrobat 21.007.20091 -- crashing anytime "scanner" selected to create a PDF
+  report_title: Big Sur 11.6 and Acrobat 21.007.20091 -- crashing anytime "scanner" selected to create a PDF
+  report_text_excerpt: Big Sur 11.6 and Acrobat 21.007.20091 -- crashing anytime "scanner" selected to create a PDF As soon as the "scanner" option is clicked when trying to create a new PDF, Acrobat crashes. Running Mac OS Big Sur 11.6 and Acrobat 21.007.20091. Unfortunately have already tried...
+  captured_at: '2026-11-30T03:39:16Z'
+  source_date: '2021-09-18'
+  target_release_date: '2021-09-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20091
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e692ec1ba887cd507abd19b47c84df16cbd4bbfe646539839faf23d03f8d040a
+  title_dedup_sha256: 8cf777b2c00e6eb300df44dc3da3e83d52b6585cfb2a995ff9e5bdfea115e8f3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-12-can-t-open-a-custom-link-in-adobe-acrobat-reader-dc-15244
+  product_id: adobe-acrobat-pro
+  update_version: 21.007.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/can-t-open-a-custom-link-in-adobe-acrobat-reader-dc-1524458
+  parent_title: Can't open a custom link in Adobe Acrobat Reader DC
+  report_title: Can't open a custom link in Adobe Acrobat Reader DC
+  report_text_excerpt: '..."accept" and the "website" is listed in the known and accepted websites. But we can still not open the custom link. Adobe Acrobat Reader DC Version: 21.007.20091 With the Adobe Acrobat Pro DC we can open this links. But we wont buy licenses for 1700 peoples. So we need a...'
+  captured_at: '2026-11-30T03:39:16Z'
+  source_date: '2021-09-29'
+  target_release_date: '2021-09-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20091
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f1ef04a63fbae59f490eeec690db915d968d065ece20a66d693cbe22a4e8593f
+  title_dedup_sha256: afe7ce7faf4b4efd9c35a5aee3dc3a13032e9f7eba20cb3f455c499c41c2d3e4
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-21-007-20091-1263454
+  product_id: adobe-acrobat-pro
+  update_version: 21.007.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-21-007-20091-1263454
+  parent_title: Adobe acrobat  pro dc 21.007.20091
+  report_title: Adobe acrobat  pro dc 21.007.20091
+  report_text_excerpt: Adobe acrobat pro dc 21.007.20091 We had the latest patch install yesterday. Now we can not open any document. You can see Adobe running in the background but it fails to open. Reverted back to the last release and can at least open adobe and documents with no signature block....
+  captured_at: '2026-11-30T03:39:16Z'
+  source_date: '2021-09-18'
+  target_release_date: '2021-09-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20091
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e92f1c4da5829ea179b385ad774f68bae8adad1503edb55e8d39c651159b04e1
+  title_dedup_sha256: 5b959558f0e90d9ad07a0be4e106447caaefd25652b8c4ba38f72921eb5a20eb
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20314-adobe-community-bug-report-https-community-adobe-com-questions-9-ocr-always-crashes-with-the-attached-file-1278464
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20314
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/ocr-always-crashes-with-the-attached-file-1278464
+  parent_title: OCR always crashes with the attached file
+  report_title: OCR always crashes with the attached file
+  report_text_excerpt: 'OCR always crashes with the attached file 100% reproducible on my machine Snippets from the crash report: <crashreport serviceVersion="4.8.0.6" clientVersion="4.8.0.6" applicationName="Adobe Acrobat" applicationVersion="22.003.20314" build="0" source="Windows-Client"...'
+  captured_at: '2026-11-30T04:03:18Z'
+  source_date: '2023-01-29'
+  target_release_date: '2023-01-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20314
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f74a53f4d1d0948ca06203a658cb2db9af5bcc7fd47264228b3f02f64a52641e
+  title_dedup_sha256: 5cdb8a6cb092c893705ddd89fdcaa915c2f712e267543cf1ca340a6799caca98
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-45-0-github-issue-18055
+  product_id: comfyui
+  update_version: 0.45.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18055
+  parent_title: '[ROCm] Intermittent HIP error at the first dtype cast on a cold process — LongCat Avatar INT8, RX 7800 XT'
+  report_title: '[ROCm] Intermittent HIP error at the first dtype cast on a cold process — LongCat Avatar INT8, RX 7800 XT'
+  report_text_excerpt: '[ROCm] Intermittent HIP error at the first dtype cast on a cold process — LongCat Avatar INT8, RX 7800 XT ## Summary Running a merged single-file build of LongCat-Video-Avatar 1.6 (INT8 ConvRot) on the official ComfyUI AMD portable build, the process intermittently dies with a...'
+  captured_at: '2026-11-30T04:36:36Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.45.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.45.0
+  matched_field: report_text
+  matched_context: '...RX 7800 XT (16GB VRAM) - CPU: Ryzen 7 7700 / RAM: 32GB - OS: Windows - ComfyUI v0.45.0, official AMD portable build - torch 2.9.1+rocm7.2.1 - Adrenalin 26.11.2 (drive...'
+  excerpt_norm_sha256: 84ed4c6001fda529c664c51c451fd93c172d5041b0f553922bc2a91c79c1e79a
+  title_dedup_sha256: c13722197b6e06321d190ed006abed9270378708650fe68b5f88ca81c18f2941
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: Teams Application login issues - Microsoft Q&A
+  report_text_excerpt: Teams Application login issues so back 3 days, i cannot log in to my account on the teams applications, no matter how many times i press my account, it wont work and it didn't move to the log in page, so can you guys help me please
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a5dc0ecc6b29acafd56d00c569bb06accec54c7c5a72d3af8b779ba7aa7b8d04
+  title_dedup_sha256: fb2bbc33805dc573d211dc8b823f992066548e4adb8a97697a9bf14122a3e50f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6046282-teams-application-login-issues-answer
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6046282/teams-application-login-issues#answer-13013025
+  parent_title: Teams Application login issues - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hello @GILANG RAHMAT PANE , Good day! I hope you are doing well. To help better understand the issue and provide the most appropriate troubleshooting steps, could you please share a few more details about your environment? When you click your account, does nothing happen at...
+  captured_at: '2026-11-30T04:40:06Z'
+  source_date: '2026-10-22T11:17:32.37+00:00'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8782939e528c528ef5a5a05b15a1121028bbe41d5fd678c131b6ea9428dddeae
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
