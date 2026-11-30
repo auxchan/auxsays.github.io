@@ -4,14 +4,14 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
   release_window_key: microsoft-powerpoint|2611|20625.20142
   report_date: '2026-11-30'
   report_excerpt: i am unable to open any ppt in power point i am unable to open any ppt in power point
-    i am getting i am getting this type of notification so please look into it
+    i am getting this type of notification so please look into it
   report_id: microsoft-powerpoint:7e76ee84346e9b2a
   report_title: i am unable to open any ppt in power point
   source_family: Microsoft Q&A
@@ -23,7 +23,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -42,7 +42,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -62,7 +62,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -83,7 +83,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -104,7 +104,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -124,7 +124,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -144,7 +144,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -183,7 +183,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -204,7 +204,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -224,7 +224,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -245,7 +245,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -265,7 +265,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -995,7 +995,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1017,7 +1017,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1060,7 +1060,7 @@ reports:
   window_start: '2025-01-30'
   window_version: '2501'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1081,7 +1081,7 @@ reports:
   window_start: '2024-12-05'
   window_version: '2411'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1145,7 +1145,7 @@ reports:
   window_start: '2024-11-12'
   window_version: '2410'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1166,7 +1166,7 @@ reports:
   window_start: '2024-05-14'
   window_version: '2404'
 - attribution_state: not_established
-  captured_at: '2026-11-30T10:48:48Z'
+  captured_at: '2026-11-30T18:55:39Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
