@@ -123,14 +123,16 @@ def scrub_url(url: str) -> str:
 
 
 def emit(event: str, *, url: str | None = None, **fields: Any) -> None:
-    """Flushed, secret-safe structured diagnostic. Only scrubbed URLs + scalar fields; never headers,
-    cookies, bodies, or tokens."""
+    """Flushed, secret-safe structured diagnostic. Only scrubbed URLs, scalar fields and flat counters
+    ({name: integer}); never headers, cookies, bodies, or tokens."""
     payload: dict[str, Any] = {"event": event}
     if url is not None:
         payload["url"] = scrub_url(url)
     for key, value in fields.items():
         if isinstance(value, (str, int, float, bool)) or value is None:
             payload[key] = value
+        elif isinstance(value, dict) and all(isinstance(k, str) and type(v) is int for k, v in value.items()):
+            payload[key] = dict(value)  # e.g. rejection_reasons, requests_by_host
     # stderr keeps stdout a clean JSON summary; both streams are captured in CI logs. flush=True so a
     # timeout SIGKILL can never lose the tail (the dark-tail observability lesson from run 31086662777).
     print(f"[auxsays:runtime] {json.dumps(payload, sort_keys=True, ensure_ascii=True)}", file=sys.stderr, flush=True)

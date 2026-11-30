@@ -114,6 +114,10 @@ def status_for(source: dict[str, Any], source_state: dict[str, Any], last_error:
     # it could see nothing newer than the pinned release.
     if explicit == "partial":
         return "Partial", "Primary official source failed; fallback source only"
+    # The source answered, but a release it listed was refused: what is published may be incomplete.
+    refused = int(source_state.get("refused_record_count") or 0)
+    if refused:
+        return "Partial", f"{refused} official record(s) refused: invalid publication date"
 
     if checked and fetched == 0 and written == 0:
         # A successful run with no extracted/written records is not a degraded
