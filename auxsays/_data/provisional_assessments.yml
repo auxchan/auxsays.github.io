@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: provisional-assessment-7
 fingerprint_rule: assessment-inputs-2
-generated_at: '2026-12-01T02:37:51Z'
-source_commit: 7a4e650b724e42ab5ac933c5cafc2a511b23629d
+generated_at: '2026-12-01T09:10:26Z'
+source_commit: 7da7a3464d9a67f61823673d072e9fcc3e131a4b
 pages:
 - page: blackmagic-davinci|20.3.2|
   fingerprint: sha256:0354ea02f95df90baa8c2b37abafd1dc9a41f0ac3e3bc58840eb5b1a6c3bafc5
@@ -132,7 +132,7 @@ pages:
   retained: The failure described is established for 0 of the 34 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.1|
-  fingerprint: sha256:22709a04b0917a2ac529d7e7cecff18d83eef4a0cd89e665a8342fcafcc73a83
+  fingerprint: sha256:13d48bb4df3859034bae710c6d5104f4982b2b23b9499df2115e8ef94b39c2f6
   reports: 42
   verdict: ''
   scope: ''
@@ -145,7 +145,7 @@ pages:
     Recurring problems: 'Failure modes established from the reports'' own text for 5 of 42: crashes 5. A shared failure mode is not proof of one shared defect. Evidence classes: failures not shown to recur 5 (the failure of 37 of 42 reports is unknown); not classified 37 of 42 (failure not established).'
     Severity and data loss: 'Blocking failures (crash, hang, failed start or install, system failure, data loss): 5; a feature degraded: 0; not established: 37. Data loss is stated in 0. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 42. The reading of that statement is not validated for forum and tracker sources, so their silence is not read as ''no regression''.'
     Affected setups: 'Operating system named by the report or its tracker record: Windows 23, macOS 5, Linux 10; not named: 4. This is where problems were reported, not a measure of which systems are affected.'
-    Maintainer response: 'What the tracker shows for the 41 accepted reports with a current record: confirmed as a defect: 2 (labelled a regression: 0; still open: 2; closed as completed by another account: 0; closed another way: 0); closed by its own reporter: 5; closed as a duplicate: 1; closed administratively (not planned with no stated cause, or for inactivity): 19; closed as completed by another account with no maintainer label (what was done is not stated): 3; open with a maintainer label but not confirmed: 0; open without a maintainer label: 11. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 1 of 42. Tracker records read between 2026-11-29 and 2026-12-01.'
+    Maintainer response: 'What the tracker shows for the 41 accepted reports with a current record: confirmed as a defect: 2 (labelled a regression: 0; still open: 2; closed as completed by another account: 0; closed another way: 0); closed by its own reporter: 5; closed as a duplicate: 1; closed administratively (not planned with no stated cause, or for inactivity): 19; closed as completed by another account with no maintainer label (what was done is not stated): 3; open with a maintainer label but not confirmed: 0; open without a maintainer label: 11. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 1 of 42. Tracker records read between 2026-11-30 and 2026-12-01.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
     Fixes and open problems: 'Confirmed and still open (unresolved): 2; confirmed and closed as completed by an account other than the reporter: 0. The tracker does not name the release that contains a fix, and a fix is not assumed to carry into a later release.'
     Collection health: Newest accepted report for this product collected 2026-11-27; the evidence store's newest 2026-12-01. The failure is established for 5 of 42 separate reports.
@@ -154,7 +154,7 @@ pages:
   retained: The failure described is established for 5 of the 42 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.2|
-  fingerprint: sha256:6a9905758914c2b4fccf5a1af09b63bdd16b1280124c7e6fb62041c3ffffd7a2
+  fingerprint: sha256:a781a2725487baaa8ed7854fded9ed3787d708287809a4e39fd0a656b1223299
   reports: 101
   verdict: ''
   scope: ''
@@ -176,7 +176,7 @@ pages:
   retained: The failure described is established for 6 of the 101 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.2.2|
-  fingerprint: sha256:fd87d9f964d0285e5c13faa602e0cb33fc2fd64c7126467eb0c8c47689dcf69f
+  fingerprint: sha256:90f2486895413937954a91e57b1e107e72c2e6c2a978775c5392b50d27e4d4dc
   reports: 58
   verdict: ''
   scope: ''
@@ -198,7 +198,7 @@ pages:
   retained: The failure described is established for 4 of the 58 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|33.0.1|
-  fingerprint: sha256:a09c7d370286d3042bf239f928422daafe69e5cd6876f2e8343bf7419fb05b98
+  fingerprint: sha256:d7e00b65cb2ce7a6ce116b53ce21db3426c6ef536a4407c0755267f3e830d835
   reports: 53
   verdict: WAIT
   scope: if you use macOS
