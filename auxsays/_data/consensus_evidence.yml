@@ -122512,3 +122512,441 @@ evidence:
   title_dedup_sha256: 32e65e94af2fad3dc666c94f5df366fb39554e87902e38a4159cd598568d3a98
   issue_bucket: application crash or hang
   facts_rule_version: v1
+- id: acrobat-21-001-20155-adobe-community-bug-report-https-community-adobe-com-questions-9-windows-explorer-crashes-when-selecting-combine-files-in-a
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/windows-explorer-crashes-when-selecting-combine-files-in-acrobat-1260270
+  parent_title: Windows Explorer Crashes when selecting "Combine Files in Acrobat"
+  report_title: Windows Explorer Crashes when selecting "Combine Files in Acrobat"
+  report_text_excerpt: '...and then clicking anywhere back in Windows Explorer causes it to crash/restart. If ACrobat is already open when i select combine, it will work as intended. It seems that it only happens if Acrobat isn''t currently open when selecting the option. Acrobat DC 21.001.20155...'
+  captured_at: '2026-12-01T02:46:07Z'
+  source_date: '2021-05-31'
+  target_release_date: '2021-05-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20155
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8654db263d4a7a4c80b2b8522abd761ff4b9ae45bc8549e6590b9924456b93d6
+  title_dedup_sha256: 2916e6f8deee4d7639e5ae5ee82502f376ee622354bfe74e7c963206e9b8291a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20155-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-pro-dc-version-2021-001-20155-crashing-in-macos-big
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-pro-dc-version-2021-001-20155-crashing-in-macos-big-sur-version-11-3-1-1259929
+  parent_title: Adobe Pro DC version 2021.001.20155 Crashing in MacOS Big Sur version 11.3.1
+  report_title: Adobe Pro DC version 2021.001.20155 Crashing in MacOS Big Sur version 11.3.1
+  report_text_excerpt: Adobe Pro DC version 2021.001.20155 Crashing in MacOS Big Sur version 11.3.1 I am running Adobe Acrobat Pro DC version 2021.001.20155 on an iMac running MacOS Big Sur version 11.3.1 w/32 GB memory. The Acrobat program is crashing almost every time I try to edit or notate a...
+  captured_at: '2026-12-01T02:46:07Z'
+  source_date: '2021-05-19'
+  target_release_date: '2021-05-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20155
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 48f4224c47d7c2ce336cc43bbc2a5a69d880c62672d0e34037277d7797f84c3e
+  title_dedup_sha256: a1517e704108fcdf15b22e24cd46b737a1f8c47d1ada9fc9bb0bf3d739f3be1f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30334-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-2020-ver-20-005-30334-keeps-crashing-1271830
+  product_id: adobe-acrobat-reader
+  update_version: 20.005.30334
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-ver-20-005-30334-keeps-crashing-1271830
+  parent_title: Adobe acrobat 2020 ver 20.005.30334 keeps crashing
+  report_title: Adobe acrobat 2020 ver 20.005.30334 keeps crashing
+  report_text_excerpt: 'Adobe acrobat 2020 ver 20.005.30334 keeps crashing Adobe acrobat 2020 ver 20.005.30334 keeps crashing viewing two documents side by side and editing them. See below dumpfile - Can some analyze this and let me know what causing the issue? KEY_VALUES_STRING: 1 Key :...'
+  captured_at: '2026-12-01T03:02:29Z'
+  source_date: '2022-06-20'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30334
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c879c0d4e6bf8f49ee6a089627a64628aafbf3316299f5c4c611ba680d70220c
+  title_dedup_sha256: 44a527100575de553bc3c40127efec407db5840d4d732a14a4f0361ea0d75ce2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30334-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-2020-crash-after-print-from-explorer-15258
+  product_id: adobe-acrobat-reader
+  update_version: 20.005.30334
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-2020-crash-after-print-from-explorer-1525839
+  parent_title: Acrobat Reader 2020 crash after Print from Explorer
+  report_title: Acrobat Reader 2020 crash after Print from Explorer
+  report_text_excerpt: '...turn this off? As soon as I update Acrobat Reader to a higher version (20.004.30005 and 20.005.30334), it crashes after printing and the message "Acrobat Reader 2020 has stopped working" appears. The printout is still generated cleanly, but then the error message comes ....'
+  captured_at: '2026-12-01T03:02:29Z'
+  source_date: '2022-05-04'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30334
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 785e1145b21f8fed3f030bf9b7d81f4e62bef15f2cf34b651031c85e6bb491f8
+  title_dedup_sha256: aa396cc0f58c72e6b1b8171582e76ce979e1151c721c6954b9635664dc46595c
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-21-011-20039-freezes-after-install-1525332
+  product_id: adobe-acrobat-reader
+  update_version: 21.011.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-21-011-20039-freezes-after-install-1525332
+  parent_title: Adobe Reader 21.011.20039 freezes after install
+  report_title: Adobe Reader 21.011.20039 freezes after install
+  report_text_excerpt: Adobe Reader 21.011.20039 freezes after install Hello, I installed 21.011.20039 on my server but now anytime I open a .pdf the whole application freezes and the only way to close it is to end task in Task Manger. I can't seem to upload the .dmp file here even after zipping....
+  captured_at: '2026-12-01T03:02:29Z'
+  source_date: '2022-02-03'
+  target_release_date: '2022-01-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.011.20039
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8eafb5bcc9295fdc4ed5048eb614d4b0b75fa722052644bf238e4d6e90e2d665
+  title_dedup_sha256: 6bb8b0328a5bb9b2d519f0bd262a4a679015d4924eccfccea17200d76203e22b
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-crashes-just-when-scanning-1267044
+  product_id: adobe-acrobat-reader
+  update_version: 21.011.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-just-when-scanning-1267044
+  parent_title: Adobe Acrobat DC crashes just when scanning
+  report_title: Adobe Acrobat DC crashes just when scanning
+  report_text_excerpt: '...the existing posts on this issue : 1. my Acrobat is perfectly updated (Adobe Acrobat DC 21.011.20039) 2. I tried to reinstall the latest driver of my printer (Canon Pixma MP250, driver 1_05-ea24) 3. Anyway, i had a different problem with my computer at Christmas and I...'
+  captured_at: '2026-12-01T03:02:29Z'
+  source_date: '2022-01-17'
+  target_release_date: '2022-01-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.011.20039
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9e1dd2af23c62f3b2897d590f3111113d13239a086c6a16b417d29960e537bbc
+  title_dedup_sha256: 10ee56378d4f9143f05ea01a26af6998cd1247eb1b7f0b4d569d1aef9deb787a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-01T03:31:54Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

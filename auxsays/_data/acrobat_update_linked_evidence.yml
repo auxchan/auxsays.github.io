@@ -139,6 +139,28 @@ reports:
   update_link_evidence: since updating
   update_link_reason: update_named_as_cause
   update_link_signal: explicit_update_attribution
+- associated_patch_key: adobe-acrobat-reader|20.005.30314|20.005.30314
+  associated_target_build: 20.005.30314
+  associated_update_version: 20.005.30314
+  association_basis: release_window_containment
+  captured_at: '2026-12-01T03:02:29Z'
+  classification: update_linked
+  confirmation_state: not_confirmed
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  report_date: '2022-03-17'
+  report_excerpt: Adobe Acrobat Reader Spinning wheel crashes since upgraded to mac OS Monterey Since
+    upgrading to macOS Monterey 2 months ago, now running Ver 12.2.1, have been having problems with Acrobat
+    Reader. Works fine for a few days, then get spinning color wheel when opening a PDF....
+  report_id: adobe-acrobat-reader:35cedf6f5c22efec
+  report_title: Adobe Acrobat Reader Spinning wheel crashes since upgraded to mac OS Monterey
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-spinning-wheel-crashes-since-upgraded-to-mac-os-monterey-1525584
+  strict_exclusion_reason: missing_exact_patch_version_match
+  update_link_evidence: Acrobat Reader Spinning wheel crashes since upgraded
+  update_link_reason: update_named_as_cause
+  update_link_signal: explicit_update_attribution
 - associated_patch_key: adobe-acrobat-reader|20.009.20067|20.009.20067
   associated_target_build: 20.009.20067
   associated_update_version: 20.009.20067

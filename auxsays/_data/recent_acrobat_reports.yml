@@ -304,7 +304,7 @@ reports:
   window_start: '2026-01-20'
   window_version: 25.001.21111
 - attribution_state: not_established
-  captured_at: '2026-11-30T15:59:29Z'
+  captured_at: '2026-12-01T02:46:07Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -644,6 +644,26 @@ reports:
   window_start: '2022-03-09'
   window_version: 20.005.30314
 - attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.005.20060|21.005.20060
+  report_date: '2021-08-11'
+  report_excerpt: Where has the 'Precision' option gone for the measuring tool? Adobe Acrobat Pro DC I
+    have had to rebuild my computer after a catastrophic crash. Having reinstalled Adobe Acrobat Pro DC
+    the 'Precision' element of the 'Scale Ratio and Precision' options for the measuring tool...
+  report_id: adobe-acrobat-pro:404f8cb84d3f1ff9
+  report_title: Where has the 'Precision' option gone for the measuring tool? Adobe Acrobat Pro DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/where-has-the-precision-option-gone-for-the-measuring-tool-adobe-acrobat-pro-dc-1262416
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.005.20060
+  window_end: '2021-09-14'
+  window_start: '2021-07-28'
+  window_version: 21.005.20060
+- attribution_state: not_established
   captured_at: '2026-11-30T15:59:29Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -704,6 +724,85 @@ reports:
   window_end: '2020-08-19'
   window_start: '2020-08-11'
   window_version: 20.012.20041
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-19'
+  report_excerpt: Acrobat Pro 11 and Adobe Reader DC crashes on startup Hi All, It seems that we have
+    a few users that their adobe is crashing on opening a PDF or multiple PDF's. This just started on
+    Windows 10 Machines. Adobe acrobat pro, but this happens when I open a file from my computer,...
+  report_id: adobe-acrobat-pro:bff2c5c3d922b262
+  report_title: Acrobat Pro 11 and Adobe Reader DC crashes on startup
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-11-and-adobe-reader-dc-crashes-on-startup-1248665
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-11'
+  report_excerpt: Adobe Acrobat Pro DC Freezes when Saving As Power Point I've been using this function
+    with no issue for years untill the last update. Now every time I need to export a PDF (any amount,
+    I've tried from 1 page to 50 pages, varying in sizes and content) the program freezes after...
+  report_id: adobe-acrobat-pro:5160b1b318864865
+  report_title: Adobe Acrobat Pro DC Freezes when Saving As Power Point
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-freezes-when-saving-as-power-point-1248386
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-08'
+  report_excerpt: Acrobat Pro DC crashes when trying to convert file to a form... I have created a form
+    in InDesign and saved out as a PDF. When I try to convert this PDF to a form with interactive/fillable
+    fields via 'Prepare Form' Tool, Acrobat Pro DC crashes immediately. Even when I try and...
+  report_id: adobe-acrobat-pro:b13f5d8507f3de6f
+  report_title: Acrobat Pro DC crashes when trying to convert file to a form...
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-trying-to-convert-file-to-a-form-1248254
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-02'
+  report_excerpt: Adobe Acrobat Pro DC Crashing on Mac w/Mojave My Acrobat keeps quiting, under various
+    operations. Help!
+  report_id: adobe-acrobat-pro:0e06d458bd6448c4
+  report_title: Adobe Acrobat Pro DC Crashing on Mac w/Mojave
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashing-on-mac-w-mojave-1248077
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
 - attribution_state: not_established
   captured_at: '2026-09-09T14:09:12Z'
   classification: recent_report
@@ -1003,7 +1102,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-11-30T16:22:30Z'
+  captured_at: '2026-12-01T03:02:29Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1603,6 +1702,26 @@ reports:
   window_end: '2022-06-14'
   window_start: '2022-04-12'
   window_version: 22.001.20117
+- attribution_state: not_established
+  captured_at: '2026-12-01T03:02:29Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.011.20039|21.011.20039
+  report_date: '2022-01-13'
+  report_excerpt: Adobe Acrobat Reader DC 64bit cannot print after Jan update After installing Jan update,
+    the Acrobat Reader 64-bit cannot print any document. However, when I de-install and then install 32-bit
+    version. It has no problem. A lot of people in my group are using 64bit version....
+  report_id: adobe-acrobat-reader:1811f6a089fbc960
+  report_title: Adobe Acrobat Reader DC 64bit cannot print after Jan update
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-64bit-cannot-print-after-jan-update-1525190
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.011.20039
+  window_end: '2022-03-07'
+  window_start: '2022-01-11'
+  window_version: 21.011.20039
 - attribution_state: not_established
   captured_at: '2026-09-09T10:35:29Z'
   classification: recent_report
