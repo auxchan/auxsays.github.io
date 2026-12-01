@@ -122204,3 +122204,311 @@ evidence:
   title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
   issue_bucket: performance or stutter
   facts_rule_version: v1
+- id: acrobat-20-012-20043-adobe-community-bug-report-https-community-adobe-com-questions-9-fail-to-open-ps-file-1252995
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20043
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/fail-to-open-ps-file-1252995
+  parent_title: Fail to open .ps file
+  report_title: Fail to open .ps file
+  report_text_excerpt: Fail to open .ps file I have just installed Adobe Acrobat Pro DC Continuous Release | Version 2020.012.20043 and Adobe Acrobat Distiller DC Professional Version 20.12.20041394260. I have a .ps file that I'd like to convert from .ps to PDF. When I try and open the file from...
+  captured_at: '2026-11-30T23:39:36Z'
+  source_date: '2020-10-31'
+  target_release_date: '2020-08-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20043
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f9cc678b69d6f716006c0c1cc51732763893361de82f1f4a7cb1cd5460088691
+  title_dedup_sha256: 66d394af1c01db5c04c3f389794835a9ede7d2dade88d024ad7ab50cd6c1b436
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-cd-stuck-in-retry-install-loop-1250260
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-cd-stuck-in-retry-install-loop-1250260
+  parent_title: Acrobat CD stuck in "Retry" install loop
+  report_title: Acrobat CD stuck in "Retry" install loop
+  report_text_excerpt: '...----------- Payload: Adobe Acrobat DC 20.12.20041.0 Acrobat DC/Acrobat DC Installer.pkg_20.012.20041 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer Acrobat DC/Acrobat DC Installer.pkg failed with exit...'
+  captured_at: '2026-11-30T23:39:36Z'
+  source_date: '2020-08-11'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 593bd0e74c8b691d5bcb3e8d3f8129abe2e668ac9d7daf839800f4d805e1265c
+  title_dedup_sha256: 6bf712de501e7930c82de594e6fc2e29e8c3b1116bcb1d11a6102fdf1569b9e7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-i-can-t-install-acrobat-dc-windows-1250764
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/i-can-t-install-acrobat-dc-windows-1250764
+  parent_title: I can't install Acrobat DC - Windows
+  report_title: I can't install Acrobat DC - Windows
+  report_text_excerpt: '...- 0 fatal error(s), 2 error(s) ----------- Payload: Adobe Acrobat DC 20.12.20041.0 Adobe Acrobat\Setup.exe_20.012.20041 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603...'
+  captured_at: '2026-11-30T23:39:36Z'
+  source_date: '2020-08-19'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c2fef2356c9aa34d5ffe63d41388598d47aa7a75ef1e393ef373e53dd3b18dac
+  title_dedup_sha256: cf16f6f6c1e86500842b556a4dd0fe11cc030cd38a6aac328119537c42cda821
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-extremely-slow-after-recent-update-1250448
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-extremely-slow-after-recent-update-1250448
+  parent_title: Acrobat Pro DC extremely slow after recent update
+  report_title: Acrobat Pro DC extremely slow after recent update
+  report_text_excerpt: Acrobat Pro DC extremely slow after recent update Hi there, my Acrobat Pro DC is extremely slow when opening a pdf file after the recent update (20.012.20041). And it is not responding when I tried to close a file. How can I fix this?
+  captured_at: '2026-11-30T23:39:36Z'
+  source_date: '2020-08-17'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 33a8c56a0a4bbc5fd90866fd4fa52ed1141902aca1fe36f94f1f3376349c029c
+  title_dedup_sha256: 50c3c3af3a02c969c23467b2b2f21e7c592796e105039b2b94cdcd3cd56bbab9
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-popup-freezes-the-program-1250462
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-popup-freezes-the-program-1250462
+  parent_title: Acrobat Pro popup freezes the program
+  report_title: Acrobat Pro popup freezes the program
+  report_text_excerpt: '...Pro worked fine. Now that there''s another popup, it''s freezing again. And I really need it for work today. I''m attaching a screenshot. You''ll see that all of the commands are grayed out. I''m on a Macbook Air running Catalina 10.15.5. Acrobat Pro version is 20.012.20041.'
+  captured_at: '2026-11-30T23:39:36Z'
+  source_date: '2020-08-17'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c8376b107d1618fc1702376cc4f67bc62cb97ab17cdfbdd8500c2a9f20c297bc
+  title_dedup_sha256: d060ff456af117604598fcb161b913cc621ed1bb39fe86c59b62a19c90c5dca0
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-crashes-20-012-20041-planned-update-aug-1
+  product_id: adobe-acrobat-pro
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-20-012-20041-planned-update-aug-11-2020-1250396
+  parent_title: Adobe Acrobat DC Crashes 20.012.20041 Planned update, Aug 11, 2020
+  report_title: Adobe Acrobat DC Crashes 20.012.20041 Planned update, Aug 11, 2020
+  report_text_excerpt: 'Adobe Acrobat DC Crashes 20.012.20041 Planned update, Aug 11, 2020 The recent patch released ( 20.012.20041 Planned update, Aug 11, 2020 ) some serious problem. and they are as follow so far: 1- Cant Convert the Picture (Specialiy JPEG has huge size) App Crashes 2- Books with...'
+  captured_at: '2026-11-30T23:39:36Z'
+  source_date: '2020-08-14'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 74b8e8efb7d7aab7d9e7f44a1bbb3317c6dd2a9eaddc788543345e6ae86256a0
+  title_dedup_sha256: 20963430eda4cb863f589e325dbdbb0c821d482a37f1d64f2367928237e8eab3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20169-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-dc-freezes-not-responding-every-couple-seconds-15
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20169
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-dc-freezes-not-responding-every-couple-seconds-1526181
+  parent_title: Acrobat DC freezes (not responding) every couple seconds
+  report_title: Acrobat DC freezes (not responding) every couple seconds
+  report_text_excerpt: Acrobat DC freezes (not responding) every couple seconds Hello everyone, Our Users have Issues with the Acrobat Reader DC after updating it to Version 22.001.20169. (Latest Update) When they Open a PDF File with Acrobat DC it works fine for a couple seconds and afterwards it...
+  captured_at: '2026-12-01T00:00:00Z'
+  source_date: '2022-07-15'
+  target_release_date: '2022-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20169
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 589d39c4987a0f39ba43355fc7c72813bac0731c813d87af89695f549e726745
+  title_dedup_sha256: 2796abbdf625bdffaf96c2e54f7b8b04f86e58470ee234f0e545e354ad3735f5
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-22-001-20142-not-responding-issue-1526047
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-22-001-20142-not-responding-issue-1526047
+  parent_title: Adobe Reader 22.001.20142 Not Responding Issue
+  report_title: Adobe Reader 22.001.20142 Not Responding Issue
+  report_text_excerpt: Adobe Reader 22.001.20142 Not Responding Issue We pushed this update out to our clients on Friday and they have been reporting that adobe reader is telling them not responding after about 30 seconds of being launched and then has to be force closed. Tried repairing the...
+  captured_at: '2026-12-01T00:00:00Z'
+  source_date: '2022-06-21'
+  target_release_date: '2022-06-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20142
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f410a69114a7818caae42a6640049c6cf41ae624bf33697dba2a648090458389
+  title_dedup_sha256: 42784cc80ff9be56c94672784913cb71008c5f0b97d5e1bdcd433f3758d18d15
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20117-adobe-community-bug-report-https-community-adobe-com-questions-9-acrocef-crashing-on-latest-version-1271916
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20117
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrocef-crashing-on-latest-version-1271916
+  parent_title: AcroCEF crashing on latest version
+  report_title: AcroCEF crashing on latest version
+  report_text_excerpt: '...basically everything in that post I have done^ 5) Updated to the latest version 22.001.20117 Event viewer lists this as c0000409 AND it also will throw bad_module_info errors...'
+  captured_at: '2026-12-01T00:00:00Z'
+  source_date: '2022-06-22'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.001.20117
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d45f4a211e58504046e5d2eeeca0005f640abe368993763656366491c11b03a2
+  title_dedup_sha256: 1b084636d92165de917c0735b01a2748e0183dab171b35ffa765211d33c8d8df
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-15-second-home-screen-freeze-in-premiere-pro-stable-26
+  product_id: adobe-premiere-pro
+  update_version: '26.2'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/15-second-home-screen-freeze-in-premiere-pro-stable-26-2-27-0-when-adobe-desktop-app-usage-is-opted-out-1658513
+  parent_title: 15-Second Home Screen Freeze in Premiere Pro Stable (26.2–27.0) When Adobe "Desktop App Usage" Is Opted Out
+  report_title: 15-Second Home Screen Freeze in Premiere Pro Stable (26.2–27.0) When Adobe "Desktop App Usage" Is Opted Out
+  report_text_excerpt: Issue Since Premiere 26.2 (still present in 27.0.0.88 ), Stable freezes on launch for 15 seconds total (3 × 5s) — ~5s blank grey Home Screen, then ~10s where Home Screen UI is visible but unclickable. Premiere (Beta) ( 27.1.0.61 ) opens immediately on the exact same PC and...
+  captured_at: '2026-12-01T00:26:34Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.2'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: application crash or hang
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1540a496164e967acc46bdbef031095d0abdfca2a9961c1f538fb5f9edf0b95a
+  title_dedup_sha256: 32e65e94af2fad3dc666c94f5df366fb39554e87902e38a4159cd598568d3a98
+  issue_bucket: application crash or hang
+  facts_rule_version: v1

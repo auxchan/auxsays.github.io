@@ -1564,6 +1564,26 @@ reports:
   window_start: '2022-11-17'
   window_version: 22.003.20282
 - attribution_state: not_established
+  captured_at: '2026-12-01T00:00:00Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.002.20191|22.002.20191
+  report_date: '2022-08-17'
+  report_excerpt: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010 We have a user
+    at our workplace who is using Adobe Acrobat 2020 and Office 2010 on a computer running Windows 10
+    Pro 21H2. Whenever she right-clicks a PDF attachment in an email in her Outlook 2010 and...
+  report_id: adobe-acrobat-reader:cc06d37fb9eb4eca
+  report_title: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-crashes-when-quick-printing-pdfs-from-outlook-2010-1273631
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
   captured_at: '2026-09-09T06:55:24Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
