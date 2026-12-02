@@ -917,6 +917,13 @@ auxsays/scripts/tests/test_withdraw_g87_obs_prerelease_row.py = 43
 # their after-hash, the two 33.0.2 twins and all 60 KEEP/AMBIGUOUS rows still counting, the two-label refusal, and a
 # dry run that plans nothing. Reads the committed tree; the tool runs as a subprocess in dry-run mode only.
 auxsays/scripts/tests/test_withdraw_n3_cross_version_rows.py = 30
+# C2 (2026-12-02): the Windows attribution audit of the 15 rows check_version_attribution.py flags withdraws exactly
+# three (identity_not_the_subject) through the AUX-088 tool, unchanged, with a tenth manifest, first_audit plus a
+# second_blind INCORRECT label each. Pins the three identities, the run audit's manifest hash, the withdrawn rows at
+# their after-hash, each record's pinned KB/build, the 12 KEEP/AMBIGUOUS rows still counting (q6081681 on 26H2
+# 26300.10075 among them, kept after review M1; a later withdrawal of one of them must edit kept_rows.json, by
+# design), the two-label refusal, and a dry run that plans nothing.
+auxsays/scripts/tests/test_withdraw_c2_windows_attribution_rows.py = 37
 # AUX-092: the OBS producer now stores that same day on every NEW row. source_date = the UTC day of the
 # creation stamp the release-date gate already reads (an issue's created_at, the opening post's own <time>),
 # directly after captured_at, no key when the stamp gives no UTC day; equal to every AUX-090 pin. A frozen
