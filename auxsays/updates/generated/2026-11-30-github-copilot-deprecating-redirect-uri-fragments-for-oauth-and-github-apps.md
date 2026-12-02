@@ -18,9 +18,9 @@ update_version: Deprecating redirect URI fragments for OAuth and GitHub Apps
 update_logo_text: GIT
 update_published_at: '2026-11-30T23:04:03Z'
 update_last_checked: '2026-12-01T05:43:43Z'
-source_last_checked: '2026-12-01T05:43:43Z'
-official_body_last_checked: '2026-12-01T05:43:43Z'
-record_last_updated: '2026-12-01T05:43:43Z'
+source_last_checked: '2026-12-02T05:46:27Z'
+official_body_last_checked: '2026-12-02T05:46:27Z'
+record_last_updated: '2026-12-02T05:46:27Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -84,6 +84,11 @@ official_source_attempts:
   status: captured-from-rss-feed
   body_captured: true
   checksums_captured: false
+- at: '2026-12-02T05:46:27Z'
+  url: https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect\
   \ URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid disruption.\n\n\n\
   \ Redirect URIs with fragments aren’t part of the OAuth 2.0 specification ( RFC 6749 section 3.1.2.3 compliance) and introduce\
@@ -93,7 +98,7 @@ official_patch_notes_body: "Starting February 1, 2027, GitHub will reject OAuth 
   \ In the meantime, you’ll see a warning in your app’s settings, and users signing in through your app will see a caution\
   \ message.\n\n\n\n\n\n These changes apply to github.com across the Free, Team, and Enterprise Cloud plans and are not applicable\
   \ to GitHub Enterprise Server.\n\n\n Learn more about user authorization callback URLs in GitHub Apps and OAuth apps .\n\
-  \n\n\n The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog ."
+  \n\n The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---

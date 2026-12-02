@@ -18,9 +18,9 @@ update_version: Claude Opus 4.8 (fast) deprecated on November 30, 2026
 update_logo_text: GIT
 update_published_at: '2026-11-30T21:12:27Z'
 update_last_checked: '2026-12-01T05:43:43Z'
-source_last_checked: '2026-12-01T05:43:43Z'
-official_body_last_checked: '2026-12-01T05:43:43Z'
-record_last_updated: '2026-12-01T05:43:43Z'
+source_last_checked: '2026-12-02T05:46:27Z'
+official_body_last_checked: '2026-12-02T05:46:27Z'
+record_last_updated: '2026-12-02T05:46:27Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -87,19 +87,24 @@ official_source_attempts:
   status: captured-from-rss-feed
   body_captured: true
   checksums_captured: false
+- at: '2026-12-02T05:46:27Z'
+  url: https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot\
   \ experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\n\n\n This change follows\
   \ Anthropic’s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker.\n\
-  \n\n\n\n\n Model\n Deprecation date\n Suggested alternative\n\n\n\n\n Claude Opus 4.8 (fast)\n 2026-11-30\n Latest Claude\
-  \ Opus model\n\n\n\n Please update your workflows and integrations to use a supported model. Under default model enablement,\
+  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Model Deprecation date Suggested alternative Claude Opus 4.8 (fast) 2026-11-30 Latest\
+  \ Claude Opus model\n Please update your workflows and integrations to use a supported model. Under default model enablement,\
   \ the suggested alternative is automatically enabled for Copilot Enterprise and Copilot Business customers unless an administrator\
   \ has turned off the global default or explicitly disabled the model. If you’ve turned off the global default, you can enable\
   \ access to the alternative model through its model policy in Copilot settings.\n\n\n Once enabled, users will see the model\
   \ in the Copilot Chat model selector in supported GitHub Copilot experiences. No action is required to remove the deprecated\
   \ model.\n\n\n GitHub Enterprise customers with questions or concerns are encouraged to reach out to their account manager\
   \ for further assistance.\n\n\n Share your feedback\n To learn more about the models available in Copilot, see our documentation\
-  \ on models and get started with Copilot today.\n\n\n Join the GitHub Community to share your feedback.\n\n\n\n The post\
-  \ Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog ."
+  \ on models and get started with Copilot today.\n\n\n Join the GitHub Community to share your feedback.\n\n\n The post Claude\
+  \ Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---

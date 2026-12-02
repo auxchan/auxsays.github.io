@@ -17,9 +17,9 @@ update_version: Improved formatting for pull requests from Agent Runners
 update_logo_text: NET
 update_published_at: '2026-11-23T00:00:00Z'
 update_last_checked: '2026-11-25T01:32:01Z'
-source_last_checked: '2026-12-01T05:43:57Z'
-official_body_last_checked: '2026-12-01T05:43:57Z'
-record_last_updated: '2026-11-25T01:32:01Z'
+source_last_checked: '2026-12-02T05:46:48Z'
+official_body_last_checked: '2026-12-02T05:46:48Z'
+record_last_updated: '2026-12-02T05:46:48Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-11-29T23:28:42Z'
-  url: https://www.netlify.com/changelog/2026-11-23-agent-runners-pull-request-improvements/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-11-30T07:05:54Z'
   url: https://www.netlify.com/changelog/2026-11-23-agent-runners-pull-request-improvements/
   status: captured-from-official-html
@@ -96,6 +91,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-02T05:46:48Z'
+  url: https://www.netlify.com/changelog/2026-11-23-agent-runners-pull-request-improvements/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries November 23, 2026 Improved formatting for pull requests from Agent Runners\
   \ agent runners ai workflow We’re making it easier to review the changes you and your team make with Agent Runners in pull\
   \ requests.\n\n\n GitHub pull requests opened by Agent Runners now include a description of the changes, written to follow\
@@ -106,8 +106,9 @@ official_patch_notes_body: "← All changelog entries November 23, 2026 Improved
   \ yourself though, Netlify will stop auto-updating. Finally, we’ve added a touch of whimsy for you to find on your own.\n\
   \n\n This is just one of many updates we’re making to improve Agent Runners for collaborative workflows at scale.\n\n\n\
   \ Learn more about Agent Runners and making changes with Agent Runners .\n\n\n Previous: November 20, 2026 Improved context\
-  \ for Agent Runners Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\n Email\
-  \ address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ for Agent Runners Next: December 1, 2026 Visually edit previews in the Netlify dashboard Changelog\n\n Every Netlify release,\
+  \ in your inbox One short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog\
+  \ via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
