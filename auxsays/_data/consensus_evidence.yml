@@ -124421,3 +124421,959 @@ evidence:
   title_dedup_sha256: a48771bad74a7a79d8dc4f2be31d304ece9612ef9a52b9705e06ae73c058df41
   issue_bucket: network regression
   facts_rule_version: v1
+- id: acrobat-19-010-20069-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-version-19-010-20069-crashes-after-second
+  product_id: adobe-acrobat-pro
+  update_version: 19.010.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-version-19-010-20069-crashes-after-seconds-opening-a-file-1234627
+  parent_title: Adobe Acrobat DC version 19.010.20069 crashes after seconds opening a file
+  report_title: Adobe Acrobat DC version 19.010.20069 crashes after seconds opening a file
+  report_text_excerpt: Adobe Acrobat DC version 19.010.20069 crashes after seconds opening a file Since updating to this latest version of Adobe Acrobat DC, I consistently experience the program crashing. I am running Windows 10. Any help with fixes with this issue are greatly appreciated.
+  captured_at: '2026-12-02T14:59:54Z'
+  source_date: '2019-01-29'
+  target_release_date: '2019-01-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.010.20069
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2a4db53db7d67f42d920f2c51f03989ecf9490022b782878385c1215ce9fce98
+  title_dedup_sha256: e99e592720af2183c02088a371d81f9a9dbe19a040fefc36f07e50050018df36
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-008-20081-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-19-008-20081-non-responsive-1234346
+  product_id: adobe-acrobat-pro
+  update_version: 19.008.20081
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-19-008-20081-non-responsive-1234346
+  parent_title: Acrobat DC 19.008.20081 non-responsive
+  report_title: Acrobat DC 19.008.20081 non-responsive
+  report_text_excerpt: 'Acrobat DC 19.008.20081 non-responsive I am on the latest version of Acrobat DC (19.008.20081). The application hangs (becomes non responsive) after I open a PDF and scroll a few pages. I have tried multiple files. Account Detail: User Rights: Admin User Account Control:...'
+  captured_at: '2026-12-02T14:59:54Z'
+  source_date: '2018-12-09'
+  target_release_date: '2018-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.008.20081
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b3592132ce4d318fca1e3ffb782611c32b72eedf9ceb3da5f00c3db0d62435ed
+  title_dedup_sha256: 1d9a716ba7fd4c6b15e435299530645466c54bec0c3aedbd51f81a06e45225e0
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crash-when-moving-between-2-monitors-mac-os-x-moja
+  product_id: adobe-acrobat-pro
+  update_version: 19.008.20080
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crash-when-moving-between-2-monitors-mac-os-x-mojave-1232545
+  parent_title: Acrobat crash when moving between 2 monitors - Mac OS X Mojave
+  report_title: Acrobat crash when moving between 2 monitors - Mac OS X Mojave
+  report_text_excerpt: Acrobat crash when moving between 2 monitors - Mac OS X Mojave I have the latest Acrobat - 19.008.20080 When I open Acrobat, it opens on my secondary monitor. When I drag it over to the main monitor, Acrobat crashes. If I drag anything in Acrobat over to the main monitor,...
+  captured_at: '2026-12-02T14:59:54Z'
+  source_date: '2018-11-06'
+  target_release_date: '2018-10-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.008.20080
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6e6c75ada5bc9555c9a8b6aaac2def3c1a0adf1f481de512e0ef31b22762eb54
+  title_dedup_sha256: 175922c26788da1810d9bef3a3fda665231e3ba8c18630923cd65e0a22ed7ece
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-9-bug-fixes-acrobat-reader-dc-feb-2021-optional-update-windo
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/bug-fixes-acrobat-reader-dc-feb-2021-optional-update-windows-and-mac-1256713
+  parent_title: Bug fixes Acrobat & Reader DC Feb 2021 Optional Update Windows and Mac
+  report_title: Bug fixes Acrobat & Reader DC Feb 2021 Optional Update Windows and Mac
+  report_text_excerpt: Bug fixes Acrobat & Reader DC Feb 2021 Optional Update Windows and Mac Acrobat DC Feb 25, 2021, Optional Update Windows and Mac _ Bug fixes A follow-up update to Acrobat and Reader DC Feb 2021 release for Windows & Mac 21.001.20142 Optional update, Feb 25, 2021, is available...
+  captured_at: '2026-12-02T15:25:47Z'
+  source_date: '2021-02-25'
+  target_release_date: '2021-02-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20142
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b1f583eb0199b750f8b434d01c8b3d9f126136fa8b79c4d03b7672630ae2d9a6
+  title_dedup_sha256: ad9ff58d538cfb17c06cdfe79c0997ac7cd50ac4f2250763c14802cee15bf54d
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20140-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-21-001-20140-printing-to-default-printer-iss
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-21-001-20140-printing-to-default-printer-issues-1523340
+  parent_title: 'Adobe Reader: 21.001.20140 printing to Default Printer Issues'
+  report_title: 'Adobe Reader: 21.001.20140 printing to Default Printer Issues'
+  report_text_excerpt: 'Adobe Reader: 21.001.20140 printing to Default Printer Issues We have a client that has Windows Server 2016 Citrix servers and when they print a PDF that opens in Adobe Acrobat DC it does not print. This is speradic and happens to different users and different printers, but...'
+  captured_at: '2026-12-02T15:25:47Z'
+  source_date: '2021-03-29'
+  target_release_date: '2021-02-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20140
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 309c6cc474950589b4b92993bf59e34a00e1625827cd639be25b6fcf6dbc149b
+  title_dedup_sha256: b2a4fe67b30ca1fbf88e08ebf778954fa67329fc7f93c6edd6de30ec90ef2b0f
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-9-issue-sanitizing-after-redacting-file-corrupts-file-125654
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/issue-sanitizing-after-redacting-file-corrupts-file-1256548
+  parent_title: Issue Sanitizing after Redacting File - Corrupts File
+  report_title: Issue Sanitizing after Redacting File - Corrupts File
+  report_text_excerpt: '...document, it saves and reopens without issue. However, when the file is sanitized after being redacted, the text in the document becomes unreadable. I have attached a photo of this issue after sanitizing the redacted document. We are on Adobe Acrobat DC ver. 21.001.20138...'
+  captured_at: '2026-12-02T15:25:47Z'
+  source_date: '2021-02-22'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20138
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d0c23ae7b9ae6316e149152e4033c2a75951c18eebbe16ecf79174a057258b36
+  title_dedup_sha256: 1a8f7c7cf44a75cbf96f72cff4705098f55dc87b606fabc6fa84194a3fbe55d3
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-9-21-001-20138-optional-update-cannot-install-msp-1256315
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/21-001-20138-optional-update-cannot-install-msp-1256315
+  parent_title: 21.001.20138 Optional update - Cannot Install .MSP
+  report_title: 21.001.20138 Optional update - Cannot Install .MSP
+  report_text_excerpt: '21.001.20138 Optional update - Cannot Install .MSP Please see attached photo. After downloading the update found here: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/continuous/dccontinuousfeb2021qfe.html#dccontinuousfebtwentytwentyoneqfe For the 64-bit...'
+  captured_at: '2026-12-02T15:25:47Z'
+  source_date: '2021-02-17'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20138
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 80a6905e480a4e669ba0accfd822d5332fc547cb1d47f872acc131b55ae8c7ef
+  title_dedup_sha256: 8f113440ea0a0a9259be41538ac8de3079301ec8b1a2319858bcf83739c538e9
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-9-bug-fixes-acrobat-dc-feb-2021-optional-update-windows-and
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/bug-fixes-acrobat-dc-feb-2021-optional-update-windows-and-mac-1256256
+  parent_title: Bug fixes Acrobat DC Feb 2021 Optional Update Windows and Mac
+  report_title: Bug fixes Acrobat DC Feb 2021 Optional Update Windows and Mac
+  report_text_excerpt: Bug fixes Acrobat DC Feb 2021 Optional Update Windows and Mac Acrobat DC Feb 2021 Optional Update Windows and Mac _ Bug fixes A follow-up update to Acrobat and Reader DC Feb 2021 release for Windows & Mac 21.001.20138 Optional update, Feb 15, 2021, is available which addresses...
+  captured_at: '2026-12-02T15:25:47Z'
+  source_date: '2021-02-16'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20138
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 17fe0110b8c16e04a94fbad00856f85cdfe7b8522c28b27ec6198d018d37ec33
+  title_dedup_sha256: 3e1c5ebaf76c607b87740c55966e83f106a8e144ae50b8500cca6bf12b1f00e3
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18121
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18121
+  parent_title: INT8 Black outputs, crashes.
+  report_title: INT8 Black outputs, crashes.
+  report_text_excerpt: 'INT8 Black outputs, crashes. ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-disabled) if you need help)...'
+  captured_at: '2026-12-02T15:55:57Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...ain, Aug 14 2026, 15:40:22) [MSC v.1944 64 bit (AMD64)] [INFO] ComfyUI version: 0.47.0 [INFO] comfy-aimdo version: 0.6.0 [INFO] comfy-kitchen version: 0.2.42 [INFO] c...'
+  excerpt_norm_sha256: f60f201a7eb70faf4105e291d9e15e417206008a550dd1d4ea0aecc139d355ff
+  title_dedup_sha256: 399f91431fef7de1756fa703df180bb537ccd45a2e043b3fff2f0e38d93bb5f4
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088699-microsoft-teams-are-all-participants-m
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088699/microsoft-teams-are-all-participants-members
+  parent_title: 'Microsoft TEAMS: Are all participants members? - Microsoft Q&A'
+  report_title: 'Microsoft TEAMS: Are all participants members? - Microsoft Q&A'
+  report_text_excerpt: 'Microsoft TEAMS: Are all participants members? For a Microsoft TEAMS online meeting: must all invited participants have a Microsoft TEAMS account to participate?'
+  captured_at: '2026-12-02T15:58:44Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aedaed8cd1c9bf6cfe8e791e030ad24128cea3b7d279173fbd8f8d391a9e76c9
+  title_dedup_sha256: b1abe6455044c1427da232d91860c3d353db6f4aba831451cd2e7da76abb28f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636203
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636203
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Heads-up for NVIDIA App users, and a request for NVIDIA to take a look Guru3D is reporting a case from these forums: with NVIDIA App 11.0.9.585 and GeForce 621.40 WHQL, nvcontainer.exe was writing to disk continuously at about 300-400 KB/s while the system was idle. The writes...'
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-12-01T05:49:07Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: excessive disk writes
+  workflow_area: storage
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...D is reporting a case from these forums: with NVIDIA App 11.0.9.585 and GeForce 621.40 WHQL, nvcontainer.exe was writing to disk continuously at about 300-400 KB/s wh...'
+  excerpt_norm_sha256: 2e555ef9528594402a225703daeff1f8108619a26916d95a379714812eca71c2
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: excessive disk writes
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3628727
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3628727
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: For HITMAN World of Assassination, NVIDIA driver 610.88 remains the last known stable driver. The crashes introduced in the 616.xx driver branch are still present in 617.42. Is NVIDIA aware of this regression and is a fix planned?
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-10-08T20:58:17Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...driver. The crashes introduced in the 616.xx driver branch are still present in 617.42. Is NVIDIA aware of this regression and is a fix planned?'
+  excerpt_norm_sha256: b2712e377ea548785d942f3e597a61792b757abb60023ea727cbe736cc469a9b
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3625527
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3625527
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: 'I can confirm—I’m also experiencing constant game freezes with *Hitman: World of Assassination* on Steam when using driver version 616.92.'
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-16T09:30:12Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...reezes with *Hitman: World of Assassination* on Steam when using driver version 616.92.'
+  excerpt_norm_sha256: a4d40a6b9a2c6be03144ac99095c492e4cea10811e711471f32a71d4873c0752
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3624739
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3624739
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :(
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-09T22:48:18Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is...'
+  excerpt_norm_sha256: 3d7c3830ce90fff35aa927c37108ffaae115fedb1e0312f91ef70d00b3f09a88
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3623185
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3623185
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56 NVIDIA Display Driver Bug Report GPU: NVIDIA GeForce RTX 4090 CPU: Intel(R) Core(TM) i9-14900K Display Configuration: Monitor: ASUS ROG Swift PG329Q-W Number of displays: 1 Connection:...'
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-01T10:53:18Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56 NVIDIA Display Driver Bug Report GPU: NVIDIA GeForce RTX 4090 CPU: Intel(R)...'
+  excerpt_norm_sha256: 3848b067fc9169f64da3a4ab4b8443a08ce1c8f5f8fd6ba74be692f3834ba492
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3624739
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3624739
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :(
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-09T22:48:18Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to deskto...
+  excerpt_norm_sha256: 3d7c3830ce90fff35aa927c37108ffaae115fedb1e0312f91ef70d00b3f09a88
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3623219
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3623219
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: With 616.56 i had also a crash in Cyberpunk 2077 while driving around , never happend before (100 hours playtime)
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-01T15:10:30Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: With 616.56 i had also a crash in Cyberpunk 2077 while driving around , never happend befor...
+  excerpt_norm_sha256: 653d5f4fd7134606d31381f9fa2f0ac4938892bd4194505f0bc4888a3fcb9afa
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3623185
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3623185
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56 NVIDIA Display Driver Bug Report GPU: NVIDIA GeForce RTX 4090 CPU: Intel(R) Core(TM) i9-14900K Display Configuration: Monitor: ASUS ROG Swift PG329Q-W Number of displays: 1 Connection:...'
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-01T10:53:18Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...river version 616.56. The last driver version where the issue did not occur was 610.88. Affected Applications/Games: Hitman: World of Assassination (Steam version)...'
+  excerpt_norm_sha256: 3848b067fc9169f64da3a4ab4b8443a08ce1c8f5f8fd6ba74be692f3834ba492
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3628727
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3628727
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: For HITMAN World of Assassination, NVIDIA driver 610.88 remains the last known stable driver. The crashes introduced in the 616.xx driver branch are still present in 617.42. Is NVIDIA aware of this regression and is a fix planned?
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-10-08T20:58:17Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: For HITMAN World of Assassination, NVIDIA driver 610.88 remains the last known stable driver. The crashes introduced in the 616.xx driv...
+  excerpt_norm_sha256: b2712e377ea548785d942f3e597a61792b757abb60023ea727cbe736cc469a9b
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3624739
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3624739
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :(
+  captured_at: '2026-12-02T16:30:36Z'
+  source_date: '2026-09-09T22:48:18Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :('
+  excerpt_norm_sha256: 3d7c3830ce90fff35aa927c37108ffaae115fedb1e0312f91ef70d00b3f09a88
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636203
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636203
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: 'Heads-up for NVIDIA App users, and a request for NVIDIA to take a look Guru3D is reporting a case from these forums: with NVIDIA App 11.0.9.585 and GeForce 621.40 WHQL, nvcontainer.exe was writing to disk continuously at about 300-400 KB/s while the system was idle. The writes...'
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-12-01T05:49:07Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: excessive disk writes
+  workflow_area: storage
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...D is reporting a case from these forums: with NVIDIA App 11.0.9.585 and GeForce 621.40 WHQL, nvcontainer.exe was writing to disk continuously at about 300-400 KB/s wh...'
+  excerpt_norm_sha256: 2e555ef9528594402a225703daeff1f8108619a26916d95a379714812eca71c2
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: excessive disk writes
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3628727
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3628727
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: For HITMAN World of Assassination, NVIDIA driver 610.88 remains the last known stable driver. The crashes introduced in the 616.xx driver branch are still present in 617.42. Is NVIDIA aware of this regression and is a fix planned?
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-10-08T20:58:17Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...driver. The crashes introduced in the 616.xx driver branch are still present in 617.42. Is NVIDIA aware of this regression and is a fix planned?'
+  excerpt_norm_sha256: b2712e377ea548785d942f3e597a61792b757abb60023ea727cbe736cc469a9b
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3625527
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3625527
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: 'I can confirm—I’m also experiencing constant game freezes with *Hitman: World of Assassination* on Steam when using driver version 616.92.'
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-16T09:30:12Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...reezes with *Hitman: World of Assassination* on Steam when using driver version 616.92.'
+  excerpt_norm_sha256: a4d40a6b9a2c6be03144ac99095c492e4cea10811e711471f32a71d4873c0752
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3624739
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3624739
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :(
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-09T22:48:18Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is...'
+  excerpt_norm_sha256: 3d7c3830ce90fff35aa927c37108ffaae115fedb1e0312f91ef70d00b3f09a88
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3623185
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3623185
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56 NVIDIA Display Driver Bug Report GPU: NVIDIA GeForce RTX 4090 CPU: Intel(R) Core(TM) i9-14900K Display Configuration: Monitor: ASUS ROG Swift PG329Q-W Number of displays: 1 Connection:...'
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-01T10:53:18Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56 NVIDIA Display Driver Bug Report GPU: NVIDIA GeForce RTX 4090 CPU: Intel(R)...'
+  excerpt_norm_sha256: 3848b067fc9169f64da3a4ab4b8443a08ce1c8f5f8fd6ba74be692f3834ba492
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3624739
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3624739
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :(
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-09T22:48:18Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to deskto...
+  excerpt_norm_sha256: 3d7c3830ce90fff35aa927c37108ffaae115fedb1e0312f91ef70d00b3f09a88
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3623219
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3623219
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: With 616.56 i had also a crash in Cyberpunk 2077 while driving around , never happend before (100 hours playtime)
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-01T15:10:30Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: With 616.56 i had also a crash in Cyberpunk 2077 while driving around , never happend befor...
+  excerpt_norm_sha256: 653d5f4fd7134606d31381f9fa2f0ac4938892bd4194505f0bc4888a3fcb9afa
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3623185
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3623185
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56 NVIDIA Display Driver Bug Report GPU: NVIDIA GeForce RTX 4090 CPU: Intel(R) Core(TM) i9-14900K Display Configuration: Monitor: ASUS ROG Swift PG329Q-W Number of displays: 1 Connection:...'
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-01T10:53:18Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...river version 616.56. The last driver version where the issue did not occur was 610.88. Affected Applications/Games: Hitman: World of Assassination (Steam version)...'
+  excerpt_norm_sha256: 3848b067fc9169f64da3a4ab4b8443a08ce1c8f5f8fd6ba74be692f3834ba492
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3628727
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3628727
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: For HITMAN World of Assassination, NVIDIA driver 610.88 remains the last known stable driver. The crashes introduced in the 616.xx driver branch are still present in 617.42. Is NVIDIA aware of this regression and is a fix planned?
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-10-08T20:58:17Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: For HITMAN World of Assassination, NVIDIA driver 610.88 remains the last known stable driver. The crashes introduced in the 616.xx driv...
+  excerpt_norm_sha256: b2712e377ea548785d942f3e597a61792b757abb60023ea727cbe736cc469a9b
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3624739
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/590228/hitman-world-of-assassination-steam-started-crashing-after-nvidia-driver-61656/?comment=3624739
+  parent_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_title: 'Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56'
+  report_text_excerpt: I confirm - Hitman WOA is unplayable after updating the driver to 616.56 or even 616.92. The only way to stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :(
+  captured_at: '2026-12-02T16:32:19Z'
+  source_date: '2026-09-09T22:48:18Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...stop it from crashing (and going back to desktop/Steam app) is to downgrade to 610.88 :('
+  excerpt_norm_sha256: 3d7c3830ce90fff35aa927c37108ffaae115fedb1e0312f91ef70d00b3f09a88
+  title_dedup_sha256: 343610ceada0eab8c5c6a287e7c9661e0c3ac5bd42d5890180d40f56e34b4318
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14286
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14286
+  parent_title: Screen capture (Pipewire) selector popups on every startup
+  report_title: Screen capture (Pipewire) selector popups on every startup
+  report_text_excerpt: '"active" selector in order to close it ### Anything else we should know? This happens on 33.0.3 as well. The only reason I have a slightly older version is because it''s a ppa installation and there isn''t an update available yet when I check.'
+  captured_at: '2026-12-02T16:37:03Z'
+  source_date: '2026-12-02'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: screen capture regression
+  workflow_area: screen/window capture
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: d1e7b8069a6fe8019e6609c4410f202333f59b3b7537848ada97383324b0cea6
+  title_dedup_sha256: 74eff4fd78ab780cd4571fe42014308b364a19d15e434aba1a88aa81850a92fc
+  issue_bucket: capture-source issues
+  facts_rule_version: v1

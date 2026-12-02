@@ -19,7 +19,7 @@ update_published_at: '2026-11-24T00:00:00Z'
 update_last_checked: '2026-11-25T11:28:56Z'
 source_last_checked: '2026-12-02T05:45:45Z'
 official_body_last_checked: '2026-12-02T05:45:45Z'
-record_last_updated: '2026-12-02T04:47:50.563458Z'
+record_last_updated: '2026-12-02T17:19:04.707551Z'
 patch_file_size: 1.04 GB
 patch_file_size_note: Installer size as NVIDIA lists it for the Windows desktop DCH package.
 patch_file_size_status: captured
@@ -27,21 +27,21 @@ update_status: current
 update_feed_title: GeForce Game Ready Driver 621.40
 update_detail_title: GeForce Game Ready Driver 621.40
 update_consensus_label: Negative
-update_report_count: 7
-update_consensus_confidence: Low
-quick_verdict: GeForce Game Ready Driver 621.40 has an official AUXSAYS record. Confirmed patch-specific consensus is deferred
-  until the consensus refresh pipeline is active.
+update_report_count: 8
+update_consensus_confidence: Low-Medium
+quick_verdict: GeForce Game Ready Driver 621.40 has an official AUXSAYS record. Confirmed patch-specific consensus
+  is deferred until the consensus refresh pipeline is active.
 official_summary: NVIDIA published GeForce Game Ready Driver 621.40 on 2026-11-24.
 release_summary: NVIDIA lists GeForce Game Ready Driver 621.40 (branch R620) for Windows desktop, released 2026-11-24.
-consensus_report: '7 user reports found for GeForce Game Ready Driver 621.40. Current reports mention crash or driver reset,
-  black screen or display loss, and excessive disk writes. Small sample size; production users should test before updating.
-  Sources represented: NVIDIA GeForce forum (user reports).'
+consensus_report: '8 user reports found for GeForce Game Ready Driver 621.40. Current reports mention crash or driver
+  reset, excessive disk writes, and black screen or display loss. This is a surfaced user-report sample, not a live
+  telemetry feed. Sources represented: NVIDIA GeForce forum (user reports).'
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 intelligence_stage: pilot
 official_source_captured: true
-confirmed_patch_specific_report_count: 7
-evidence_last_checked: '2026-11-30T17:27:30Z'
+confirmed_patch_specific_report_count: 8
+evidence_last_checked: '2026-12-02T16:30:36Z'
 known_issues_present: null
 consensus_collection_status: pilot_initial_sample
 consensus_match_policy: confirmed_patch_specific_reports_v1
@@ -69,6 +69,9 @@ status_events:
 - at: '2026-11-30T18:15:05.224497Z'
   label: User reports found
   note: User report count updated to 7.
+- at: '2026-12-02T17:19:04.707551Z'
+  label: User reports found
+  note: User report count updated to 8.
 official_patch_notes_source_type: download_portal
 primary_official_source: https://www.nvidia.com/en-us/geforce/drivers/
 fallback_official_sources: []
@@ -77,8 +80,8 @@ official_patch_notes_source_url: https://www.nvidia.com/en-us/drivers/details/28
 official_note_status: official_source_captured
 official_note_label: Official driver listing
 official_source_type: download_portal
-official_source_classification_note: NVIDIA's driver listing is treated as an official download-portal source. It confirms
-  the driver family, version, branch and release date; community evidence remains separate.
+official_source_classification_note: NVIDIA's driver listing is treated as an official download-portal source. It
+  confirms the driver family, version, branch and release date; community evidence remains separate.
 official_sources:
 - label: NVIDIA driver page
   url: https://www.nvidia.com/en-us/drivers/details/288689/
@@ -148,8 +151,8 @@ official_patch_notes_body: 'NVIDIA driver listing: GeForce Game Ready Driver 621
   Official release notes (PDF): https://us.download.nvidia.com/Windows/621.40/621.40-geforce-win11-x64-release-notes.pdf
 
 
-  AUXSAYS note: this is official NVIDIA driver metadata, not community consensus. Game Ready and Studio drivers that share
-  a version number are separate records.'
+  AUXSAYS note: this is official NVIDIA driver metadata, not community consensus. Game Ready and Studio drivers
+  that share a version number are separate records.'
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 driver_family: GeForce Game Ready
@@ -159,9 +162,9 @@ release_date_precision: day
 source_origin: NVIDIA official
 collection_method: public driver-lookup endpoint
 collection_authorization: owner risk acceptance; NVIDIA permission not established
-update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 621.40. 7 user reports are matched to this exact update,
-  but no problem in them is confirmed as reported independently by two or more users. If one matches your setup, test before
-  relying on this update.'
+update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 621.40. 8 user reports are matched to this
+  exact update, but no problem in them is confirmed as reported independently by two or more users. If one matches
+  your setup, test before relying on this update.'
 evidence_samples:
 - source_name: NVIDIA GeForce forum (user reports)
   source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635901
@@ -172,20 +175,20 @@ evidence_samples:
   issue: crash or driver reset in system stability
   outcome: high
 - source_name: NVIDIA GeForce forum (user reports)
-  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635604
-  source_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
-  counted: true
-  version_matched: '621.40'
-  patch_version_matched: true
-  issue: black screen or display loss in display output
-  outcome: high
-- source_name: NVIDIA GeForce forum (user reports)
   source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635503
   source_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
   counted: true
   version_matched: '621.40'
   patch_version_matched: true
   issue: excessive disk writes in storage
+  outcome: high
+- source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3635604
+  source_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  counted: true
+  version_matched: '621.40'
+  patch_version_matched: true
+  issue: black screen or display loss in display output
   outcome: high
 - source_name: NVIDIA GeForce forum (user reports)
   source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636088
@@ -268,7 +271,16 @@ accepted_report_sources:
   patch_version_matched: true
   issue: performance or stutter
   workflow_area: performance
+- source_name: NVIDIA GeForce forum (user reports)
+  source_type: nvidia forum comment
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636203
+  source_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  source_date: '2026-12-01'
+  version_matched: '621.40'
+  patch_version_matched: true
+  issue: excessive disk writes in storage
+  workflow_area: storage
 evidence_source_limitations:
-- Small sample size; production users should test before updating.
+- This is a surfaced user-report sample, not a live telemetry feed.
 - Some community sources were unavailable during the last check; unavailable sources were not counted as reports.
 ---

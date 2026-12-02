@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-02T03:50:05Z",
+    "at": "2026-12-02T16:29:44Z",
     "outcome": "ok",
-    "requests": 11
+    "requests": 14
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,6 +117,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T16:29:44Z",
+        "queued_at": "2026-12-02T16:29:44Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -138,11 +144,35 @@
         ]
       ]
     },
+    "588913": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1785317555,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T16:29:44Z",
+        "queued_at": "2026-12-02T16:29:44Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
+      "title_versions": [
+        "610.62"
+      ],
+      "window": []
+    },
     "590188": {
       "community_id": 39,
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T16:29:44Z",
+        "queued_at": "2026-12-02T16:29:44Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -167,20 +197,60 @@
     "590228": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
+      "coverage": [],
       "created": 1788259998,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T03:50:05Z",
-        "queued_at": "2026-12-02T03:50:05Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-02T16:30:36Z",
+      "gap_reasons": [],
+      "last_activity": 1796081547,
+      "last_read_at": "2026-12-02T16:30:36Z",
       "staff": false,
       "title": "Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56",
       "title_versions": [
         "616.56"
       ],
-      "window": []
+      "total_rows": 10,
+      "window": [
+        [
+          3636176,
+          1796081547
+        ],
+        [
+          3632823,
+          1793949294
+        ],
+        [
+          3628727,
+          1791493097
+        ],
+        [
+          3626089,
+          1789942482
+        ],
+        [
+          3626054,
+          1789930394
+        ],
+        [
+          3625853,
+          1789757049
+        ],
+        [
+          3625742,
+          1789691875
+        ],
+        [
+          3625527,
+          1789551012
+        ],
+        [
+          3624739,
+          1788994098
+        ],
+        [
+          3623219,
+          1788275430
+        ]
+      ]
     },
     "590373": {
       "community_id": 13,
@@ -190,12 +260,6 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T03:50:05Z",
-        "queued_at": "2026-12-02T03:50:05Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -318,7 +382,7 @@
         "first_deferred_at": "2026-12-02T03:50:05Z",
         "queued_at": "2026-12-02T03:50:05Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -345,24 +409,6 @@
         ]
       ]
     },
-    "590759": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1789403037,
-      "deferred": {
-        "first_deferred_at": "2026-11-30T17:26:58Z",
-        "queued_at": "2026-11-30T17:26:58Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
-      "title_versions": [
-        "616.92"
-      ],
-      "window": []
-    },
     "591981": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -371,12 +417,6 @@
         "replies_not_embedded"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T03:50:05Z",
-        "queued_at": "2026-12-02T03:50:05Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1795920875,
@@ -498,6 +538,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T16:29:44Z",
+        "queued_at": "2026-12-02T16:29:44Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -672,6 +718,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T16:29:44Z",
+        "queued_at": "2026-12-02T16:29:44Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -949,27 +1001,56 @@
       "community_id": 13,
       "community_slug": "game-ready-drivers",
       "coverage": [
-        "older_comments_outside_window",
-        "replies_not_embedded"
+        "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T03:50:05Z",
-        "queued_at": "2026-12-02T03:50:05Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
-      "last_activity": 1796056502,
-      "last_read_at": "2026-11-30T17:27:26Z",
+      "last_activity": 1796157791,
+      "last_read_at": "2026-12-02T16:30:20Z",
       "staff": true,
       "title": "GeForce GRD 621.40 Feedback Thread (Released 11/24/26)",
       "title_versions": [
         "621.40"
       ],
-      "total_rows": 86,
+      "total_rows": 94,
       "window": [
+        [
+          3636312,
+          1796157791
+        ],
+        [
+          3636279,
+          1796145056
+        ],
+        [
+          3636225,
+          1796119560
+        ],
+        [
+          3636203,
+          1796104147
+        ],
+        [
+          3636201,
+          1796102946
+        ],
+        [
+          3636192,
+          1796095545
+        ],
+        [
+          3636190,
+          1796090581
+        ],
+        [
+          3636162,
+          1796071606
+        ],
+        [
+          3636156,
+          1796065285
+        ],
         [
           3636132,
           1796056502
@@ -1033,42 +1114,6 @@
         [
           3635901,
           1795871073
-        ],
-        [
-          3635878,
-          1795853063
-        ],
-        [
-          3635874,
-          1795845833
-        ],
-        [
-          3635871,
-          1795844877
-        ],
-        [
-          3635842,
-          1795822224
-        ],
-        [
-          3635840,
-          1795819657
-        ],
-        [
-          3635834,
-          1795815990
-        ],
-        [
-          3635831,
-          1795814879
-        ],
-        [
-          3635804,
-          1795789628
-        ],
-        [
-          3635803,
-          1795789388
         ]
       ]
     },
@@ -1108,7 +1153,7 @@
         "first_deferred_at": "2026-12-02T03:50:05Z",
         "queued_at": "2026-12-02T03:50:05Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1126,6 +1171,24 @@
           1795824618
         ]
       ]
+    },
+    "593486": {
+      "community_id": 13,
+      "community_slug": "game-ready-drivers",
+      "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T16:29:44Z",
+        "queued_at": "2026-12-02T16:29:44Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": true,
+      "title": "GeForce GRD 621.47 Feedback Thread (Released 12/1/26)",
+      "title_versions": [
+        "621.47"
+      ],
+      "window": []
     }
   }
 }

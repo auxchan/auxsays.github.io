@@ -71,6 +71,50 @@ reports:
   update_link_evidence: after updating
   update_link_reason: update_named_as_cause
   update_link_signal: explicit_update_attribution
+- associated_patch_key: adobe-acrobat-pro|19.008.20081|19.008.20081
+  associated_target_build: 19.008.20081
+  associated_update_version: 19.008.20081
+  association_basis: release_window_containment
+  captured_at: '2026-12-02T14:59:54Z'
+  classification: update_linked
+  confirmation_state: not_confirmed
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  report_date: '2018-11-13'
+  report_excerpt: Acrobat Professional Crashing Daily Since the latest update, my Acrobat Professional
+    is crashing several times every day. I have two screens and it crashes every time I move the program
+    from my laptop screen to my display screen. You need to fix this soon.
+  report_id: adobe-acrobat-pro:21918491c9614fb4
+  report_title: Acrobat Professional Crashing Daily
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-professional-crashing-daily-1232175
+  strict_exclusion_reason: missing_exact_patch_version_match
+  update_link_evidence: Crashing Daily Since the latest update
+  update_link_reason: update_named_as_cause
+  update_link_signal: explicit_update_attribution
+- associated_patch_key: adobe-acrobat-pro|19.008.20080|19.008.20080
+  associated_target_build: 19.008.20080
+  associated_update_version: 19.008.20080
+  association_basis: release_window_containment
+  captured_at: '2026-12-02T14:59:54Z'
+  classification: update_linked
+  confirmation_state: not_confirmed
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  report_date: '2018-10-22'
+  report_excerpt: Acrobat Slow 2018 MacBook Pro, crashes Hello! I just purchased a new MacBook Pro with
+    32GB or ram and it's very quick and smooth...except for Acrobat. I started installing it and messed
+    around with some of my production files and it's very delayed. Zooming, scrolling are all...
+  report_id: adobe-acrobat-pro:9d3b317cb3af921c
+  report_title: Acrobat Slow 2018 MacBook Pro, crashes
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-slow-2018-macbook-pro-crashes-1232976
+  strict_exclusion_reason: missing_exact_patch_version_match
+  update_link_evidence: has been upgraded
+  update_link_reason: update_named_as_cause
+  update_link_signal: explicit_update_attribution
 - associated_patch_key: adobe-acrobat-reader|26.002.21901|26.002.21901
   associated_target_build: 26.002.21901
   associated_update_version: 26.002.21901
