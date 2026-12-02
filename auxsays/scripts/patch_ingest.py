@@ -337,6 +337,7 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
     landings: list[dict[str, str]] = []
     deferred = []
     deferred_source_urls: set[str] = set()  # URLs of accepted-but-deferred records (see promote below)
+    refused_source_urls: set[str] = set()   # URLs of date-refused records (kept un-inspected the same way)
     would_create = []     # dry-run: unseen records this run WOULD create (no disk/state write)
     new_created = 0       # NEW (not-yet-ingested) records written this run
     refreshed_recent = 0  # already-ingested records refreshed this run (bounded churn)
@@ -356,6 +357,8 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
         if date_problem:
             skipped.append({"record_id": record_id, "reason": "refused-invalid-publication-date",
                             "detail": date_problem})
+            if record.get("source_url"):
+                refused_source_urls.add(record["source_url"])
             print(f"[WARN] {product_id}: refused record {record_id}: {date_problem}", file=sys.stderr)
             continue
 
@@ -434,12 +437,15 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
         # ledger) to its committed key, so a run that failed mid-loop never advances it and
         # its candidate window is re-processed deterministically on the next run. Deferred
         # (accepted-but-unwritten) records are excluded from the committed ledger so they are
-        # re-fetched and created next run rather than waiting for a full sweep cycle.
+        # re-fetched and created next run rather than waiting for a full sweep cycle. Date-refused
+        # records are excluded too: inspected, the next check would skip them and clear the refusal
+        # while the record is still missing.
         scan = source_state(state, product_id).get("scan")
         if isinstance(scan, dict) and "pending_inspected" in scan:
             promoted = scan.pop("pending_inspected")
-            if deferred_source_urls:
-                promoted = [url for url in promoted if url not in deferred_source_urls]
+            excluded_urls = deferred_source_urls | refused_source_urls
+            if excluded_urls:
+                promoted = [url for url in promoted if url not in excluded_urls]
             scan["inspected"] = promoted
         # A source may declare how long its own silence stays plausible. Without an override the
         # shared default applies; a source that genuinely publishes rarely can raise it rather than

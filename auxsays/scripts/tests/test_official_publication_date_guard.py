@@ -40,6 +40,7 @@ import qa_patch_records  # noqa: E402
 import source_health_snapshot  # noqa: E402
 from lib import ingest_health  # noqa: E402
 from lib.state import update_source_error, update_source_success  # noqa: E402
+from adapters import elgato_help_center as EHC  # noqa: E402
 from adapters import html_changelog as HC  # noqa: E402
 from lib.normalize import split_front_matter  # noqa: E402
 from lib.write_update_record import (  # noqa: E402
@@ -149,6 +150,23 @@ def refusals_reach_source_health(source: dict, record: dict, good: dict) -> None
             check("G9 vendor text with a line break cannot start a second workflow command",
                   len(lines) == 1 and "\n" not in lines[0]
                   and multi[0]["refused_records"][0]["record_id"] == "html:netlify:bad ::error::injected", str(lines))
+            # The refusal DETAIL is flattened on its own. Today's reason quotes the date with %r, which
+            # already escapes a line break, so pin the flattening against a reason that quotes vendor
+            # text raw: the guard must hold whatever producer the reason comes from.
+            real_reason = patch_ingest.publication_date_problem
+            patch_ingest.publication_date_problem = lambda rec: "non-ISO date 'Nov\n::error::injected  18'"
+            try:
+                batch["records"] = [record, good]
+                _result, raw = go(True)
+            finally:
+                patch_ingest.publication_date_problem = real_reason
+            raw_lines: list[str] = []
+            ingest_health.annotate(raw, ingest_health.RUN_HEALTHY, emit=raw_lines.append)
+            check("G10 a raw reason with a line break is flattened before it reaches the warning",
+                  len(raw_lines) == 1 and "\n" not in raw_lines[0]
+                  and raw[0]["refused_records"][0]["detail"] == "non-ISO date 'Nov ::error::injected 18'"
+                  and state["sources"]["netlify"]["refused_records"][0]["detail"]
+                  == "non-ISO date 'Nov ::error::injected 18'", str(raw_lines))
             batch["records"] = [good]
             _result, rows = go(True)
             bucket = state["sources"]["netlify"]
@@ -165,6 +183,51 @@ def refusals_reach_source_health(source: dict, record: dict, good: dict) -> None
                                 adapter="html_changelog", error="HTTP 500")
             check("G8 the list is bounded, the count complete, and a failed fetch does not restate it",
                   many == (8, 5) and "refused_record_count" not in state["sources"]["netlify"], str(many))
+    finally:
+        patch_ingest.adapter_module = original_module
+
+
+def refused_url_stays_uninspected(source: dict, record: dict, good: dict) -> None:
+    """A scan-ledger adapter (one that spends a bounded detail budget on links it has not inspected)
+    must not have a REFUSED record's URL committed as inspected: the next check would skip it and clear
+    the refusal while the record is still missing. Same rule as a deferred record."""
+    print("H. a refused record stays un-inspected for a scan-ledger adapter")
+    third = dict(good, record_id="html:netlify:third", version="Third entry", title="Third entry",
+                 published_at="2026-11-20T00:00:00Z", source_url=good["source_url"].replace("good-date", "third"))
+    by_url = {r["source_url"]: r for r in (record, good, third)}
+    links = [record["source_url"], good["source_url"], third["source_url"]]
+
+    class _LedgerAdapter:
+        # Selection and staging as the help-center adapter does them: up to two un-inspected links
+        # per run, staged under pending_inspected for the runner to promote.
+        @staticmethod
+        def fetch(source, limit=3, scan_state=None):
+            inspected = list(scan_state.get("inspected", []))
+            selection, wrapped, _pool = EHC._select_uninspected(links, inspected, 2)
+            scan_state["pending_inspected"] = selection + ([] if wrapped else inspected)
+            return [dict(by_url[url]) for url in selection]
+
+    original_module = patch_ingest.adapter_module
+    patch_ingest.adapter_module = lambda name: _LedgerAdapter
+    state = {"schema_version": 1, "sources": {}, "seen": {}}
+    try:
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "generated"
+            out.mkdir(parents=True)
+            args = SimpleNamespace(limit=2, output=out, overwrite_existing=False)
+            with contextlib.redirect_stderr(io.StringIO()):
+                patch_ingest.run_source(source, args, state, write=True)
+            scan = state["sources"]["netlify"]["scan"]
+            check("H1 the refused record's URL is not committed as inspected; the written one is",
+                  record["source_url"] not in scan["inspected"] and good["source_url"] in scan["inspected"],
+                  str(scan))
+            with contextlib.redirect_stderr(io.StringIO()):
+                second = patch_ingest.run_source(source, args, state, write=True)
+            bucket = state["sources"]["netlify"]
+            check("H2 the next check refetches it, so its refusal still shows while it is missing",
+                  [s["record_id"] for s in second["skipped"] if s.get("reason") == "refused-invalid-publication-date"]
+                  == ["html:netlify:bad"] and bucket.get("refused_record_count") == 1
+                  and not patch_ingest.is_seen(state, "netlify", "html:netlify:bad"), str(bucket))
     finally:
         patch_ingest.adapter_module = original_module
 
@@ -281,6 +344,7 @@ def run() -> int:
         patch_ingest.adapter_module = original_module
 
     refusals_reach_source_health(source, record, good)
+    refused_url_stays_uninspected(source, record, good)
 
     print("E. re-ingesting the repaired record creates no second page")
     with tempfile.TemporaryDirectory() as td:
