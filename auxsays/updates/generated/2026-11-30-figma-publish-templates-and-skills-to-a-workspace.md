@@ -17,8 +17,8 @@ update_version: Publish templates and skills to a workspace
 update_logo_text: FIG
 update_published_at: '2026-11-30T00:00:00.000Z'
 update_last_checked: '2026-11-30T19:12:54Z'
-source_last_checked: '2026-12-02T18:33:57Z'
-official_body_last_checked: '2026-12-02T18:33:57Z'
+source_last_checked: '2026-12-02T21:55:06Z'
+official_body_last_checked: '2026-12-02T21:55:06Z'
 record_last_updated: '2026-11-30T19:12:54Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-02T18:33:57Z'
+  url: https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-02T21:55:06Z'
   url: https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace
   status: captured-from-rss-feed
   body_captured: true

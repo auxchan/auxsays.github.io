@@ -17,8 +17,8 @@ update_version: Visually edit previews in the Netlify dashboard
 update_logo_text: NET
 update_published_at: '2026-12-01T00:00:00Z'
 update_last_checked: '2026-12-02T05:46:48Z'
-source_last_checked: '2026-12-02T18:34:31Z'
-official_body_last_checked: '2026-12-02T18:34:31Z'
+source_last_checked: '2026-12-02T21:55:48Z'
+official_body_last_checked: '2026-12-02T21:55:48Z'
 record_last_updated: '2026-12-02T05:46:48Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -77,6 +77,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-02T18:34:31Z'
+  url: https://www.netlify.com/changelog/visually-edit-previews/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-02T21:55:48Z'
   url: https://www.netlify.com/changelog/visually-edit-previews/
   status: captured-from-official-html
   body_captured: true
