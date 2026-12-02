@@ -101969,8 +101969,8 @@ evidence:
   patch_version_matched: true
   matched_version: 33.0.1
   match_basis: body
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: hotkey regression
   workflow_area: keyboard shortcuts
   platform: windows
@@ -102051,8 +102051,8 @@ evidence:
   patch_version_matched: true
   matched_version: 32.0.3
   match_basis: body
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: freeze / hang
   workflow_area: application stability
   platform: linux

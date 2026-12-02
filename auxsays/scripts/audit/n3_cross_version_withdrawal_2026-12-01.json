@@ -1,0 +1,122 @@
+{
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-obs-forum-thread-196954",
+   "source_url": "https://obsproject.com/forum/threads/33-0-2-crashes.196954/",
+   "block_sha256_before_run": "2638227b7fed97a096fbc709e8c37058840a3c1f6fe03eb7c737d4e006e5c031",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "obs-studio",
+   "update_version": "32.0.3",
+   "target_build": "",
+   "id": "obs-studio-32-0-3-github-issue-14238",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14238",
+   "block_sha256_before_run": "c6740ae2f3eda13c373e9a368e5d13d8b5643d4e57c03ebebd1fac105efbad76",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  }
+ ],
+ "withdrawn_now": 2,
+ "counted_population": {
+  "microsoft-windows-11": [
+   589,
+   589
+  ],
+  "obs-studio": [
+   335,
+   333
+  ]
+ },
+ "per_patch": [
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.0.3",
+   "target_build": "",
+   "before": 1,
+   "after": 0
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "before": 54,
+   "after": 53
+  }
+ ],
+ "newly_counted_rows": [],
+ "same_report_rows_on_other_identities": [
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.2",
+   "target_build": "",
+   "id": "obs-studio-33-0-2-github-issue-14238",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14238",
+   "counted": true,
+   "exclusion_reason": null,
+   "unchanged": true
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.2",
+   "target_build": "",
+   "id": "obs-studio-33-0-2-obs-forum-thread-196954",
+   "source_url": "https://obsproject.com/forum/threads/33-0-2-crashes.196954/",
+   "counted": true,
+   "exclusion_reason": null,
+   "unchanged": true
+  }
+ ],
+ "product_scope": [
+  "microsoft-windows-11",
+  "obs-studio"
+ ],
+ "generated_at": "2026-12-02T05:22:25Z",
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "store_sha256_before": "b182e1d7cb07f0ca98a50ef76bfb025c07d78ffd75e137db4c28ea0d1006893d",
+ "store_sha256_after": "95d4c8826b65fdb23550a17c0aa3de8b8083c20435e8b922cee29c52c021727a",
+ "manifest_sha256": "57c65e7aca137751540eef372126c54030a427b0209cb913f08d6b8fea88f4cd",
+ "baseline_sha256": "b378fa62c22c9e6a7e7de5e6383d799349d9fc1c1eed9ddd4059f7bfb9192248",
+ "written": true,
+ "writers": [
+  {
+   "command": "build_consensus_from_evidence.py --product-id microsoft-windows-11 --product-id obs-studio --reconcile-only",
+   "returncode": 0,
+   "output": [
+    "Reconciled report counts on 2 record(s) to final counted evidence (scoped to microsoft-windows-11, obs-studio).",
+    "  2025-12-05-obs-studio-32-0-3.md: obs-studio 32.0.3 1 -> 0 (retracted: consensus_report, quick_verdict, update_consensus_label, update_consensus_summary, accepted_report_sources, evidence_samples, evidence_sample_visible_limit, evidence_source_limitations, update_decision_label, update_decision_body, practical_recommendations)",
+    "  2026-10-29-obs-studio-33-0-1.md: obs-studio 33.0.1 54 -> 53",
+    "  2025-12-05-obs-studio-32-0-3.md: maturity pilot -> official (below_high_rung:0, exclusive_below_high_rung:0)"
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id microsoft-windows-11 --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 62 group(s); 62 would write; 0 blocked; 589 included; 60 excluded."
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id obs-studio --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 17 group(s); 17 would write; 0 blocked; 333 included; 29 excluded."
+   ]
+  }
+ ],
+ "parent_commit": "ff94dfa53a17c6b950030a7a6eab8a715621ac70"
+}
