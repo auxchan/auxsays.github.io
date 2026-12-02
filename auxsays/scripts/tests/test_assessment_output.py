@@ -10,6 +10,9 @@ with a synthetic stand-in output (no real weighing is in this repository or in t
       release (or an unordered page) of the same product, the tracker records of the page's own rows or the reference
       date gives another; another product's page, a later release, another train and another page's tracker records
       do not (C1)
+  [P] the page's own product catalog entry (`_data/patch_products.yml`, D1): an edit to it changes the fingerprint
+      and takes a current page to the count-based fallback; another product's entry does not; a missing, ambiguous
+      or unreadable entry gives no fingerprint at all (fail closed: never current)
   [D] the decision: no file, a stale entry and an invalid entry each give EXACTLY the count-based result plus the
       pending line; a current entry decides by its stored basis, scope and wording; official facts outrank it; an
       entry that keeps the rest of the page leaves the volume WAIT standing with the stored reason
@@ -267,6 +270,118 @@ def check_fingerprint() -> None:
             population=pop2) != base2,
     }
     check("F5 and still changes with each of: " + ", ".join(kept), all(kept.values()), str(kept))
+
+
+# ------------------------------------------------------------------------------------------------ [P]
+
+def catalog_entry(pid: str, **over) -> dict:
+    e = {"id": pid, "product_id": pid, "product_name": f"Product {pid}", "priority": "Core",
+         "source_url": f"https://example.com/{pid}/release-notes", "consensus_method": ["Official notes first."]}
+    e.update(over)
+    return e
+
+
+def use_catalog(tmp: Path, name: str, entries) -> None:
+    """Point the reader at a synthetic product catalog, one file per variant (`None`: no file at all). Set through
+    the module's path constant, so a module that does not read the catalog FAILS these checks instead of crashing."""
+    path = tmp / f"{name}.yml"
+    if entries is not None:
+        text = entries if isinstance(entries, str) else yaml.safe_dump(entries, sort_keys=False)
+        path.write_text(text, encoding="utf-8")
+    ao.PRODUCTS_PATH = path
+
+
+def check_product_config(tmp: Path) -> None:
+    section("[P] the page's own product catalog entry (D1)")
+    saved = ao.__dict__.get("PRODUCTS_PATH")
+    try:
+        _product_config(tmp)
+    finally:
+        if saved is None:
+            ao.__dict__.pop("PRODUCTS_PATH", None)
+        else:
+            ao.PRODUCTS_PATH = saved
+        ao.reset()
+
+
+def _product_config(tmp: Path) -> None:
+    r, rs = rec(), rows(N)
+    other, other_rows = rec("1.0", pid=OTHER), rows(N, pid=OTHER, version="1.0")
+    with_population((r, rs), (other, other_rows))
+    pop = ao.population_from([(r, rs), (other, other_rows)])
+    mine, theirs, spare = catalog_entry(PID), catalog_entry(OTHER), catalog_entry("unrelated-tool")
+    base_catalog = [mine, theirs, spare]
+
+    def fp(name: str, entries, record: dict = r) -> str:
+        use_catalog(tmp, name, entries)
+        return ao.fingerprint(record, rs, source_facts=FACTS, population=pop)
+
+    base = fp("base", base_catalog)
+    own = {
+        "a setting of the page's own entry": fp("own-setting", [catalog_entry(PID, priority="Low"), theirs, spare]),
+        "a list item of the page's own entry": fp("own-list", [catalog_entry(PID, consensus_method=["Changed."]),
+                                                               theirs, spare]),
+        "a setting added to the page's own entry": fp("own-added", [catalog_entry(PID, evidence_collection_status="x"),
+                                                                    theirs, spare]),
+    }
+    check("P1 the fingerprint changes with each of: " + ", ".join(own),
+          base.startswith("sha256:") and all(v != base and v.startswith("sha256:") for v in own.values()),
+          str({k: v == base for k, v in own.items()}))
+    unrelated = {
+        "another product's entry": fp("other-setting", [mine, catalog_entry(OTHER, priority="Low"), spare]),
+        "another product removed": fp("other-removed", [mine, theirs]),
+        "a product added": fp("other-added", [*base_catalog, catalog_entry("new-tool")]),
+        "the catalog's order": fp("reordered", [spare, theirs, mine]),
+    }
+    check("P2 and does not change with any of: " + ", ".join(unrelated),
+          all(v == base for v in unrelated.values()), str({k: v == base for k, v in unrelated.items()}))
+    use_catalog(tmp, "entry-base", base_catalog)
+    entry = stand_in([(r, rs, Stub(retain="collection_stale"))])["pages"][0]
+
+    def closed(v: str) -> bool:
+        return not v.startswith("sha256:") and v != base and ao.entry_errors({**entry, "fingerprint": v}) != []
+
+    missing = {
+        "no entry names the product": fp("no-entry", [theirs, spare]),
+        "no catalog file": fp("absent", None),
+        "a catalog that does not parse": fp("garbled", "- id: [unclosed\n  product_id: x\n"),
+        "a catalog that is not a list": fp("mapping", {"products": base_catalog}),
+        "a page with no product id": fp("blank-page", base_catalog, record={**r, "product_id": ""}),
+    }
+    check("P3 a missing or unreadable entry fails closed (no sha256 fingerprint, so it equals no stored entry and "
+          "an entry carrying it is refused): " + ", ".join(missing),
+          all(closed(v) for v in missing.values()), str(missing))
+    ambiguous = {
+        "two entries name it": fp("twice", [mine, catalog_entry(PID, product_name="Copy"), theirs]),
+        "a second entry differs only in case": fp("case", [mine, catalog_entry(PID.upper()), theirs]),
+        "an entry names it only under `id`": fp("id-only", [catalog_entry(PID, product_id=f"{PID}-desktop"), theirs]),
+        "its entry carries another `id`": fp("other-id", [catalog_entry(PID, id=f"{PID}-legacy"), theirs]),
+    }
+    check("P4 an ambiguous entry fails closed the same way: " + ", ".join(ambiguous),
+          all(closed(v) for v in ambiguous.values()), str(ambiguous))
+
+    # End to end, through the decision authority: the fallback verdict while the entry is stale.
+    use_catalog(tmp, "e2e-base", base_catalog)
+    with_population((r, rs), (other, other_rows))
+    wait = Stub("WAIT", ao.BASIS_SEVERE_REGRESSION, "until the reported regression is resolved", page_wide=True)
+    ao.use(stand_in([(r, rs, wait)]))
+    plain = _plain(r, rs)
+    states = {"stored": ao.page_state(r, rs, source_facts=FACTS)}
+    weighed = decide(r, rs)
+    use_catalog(tmp, "e2e-other", [mine, catalog_entry(OTHER, priority="Low"), spare])
+    states["another product edited"] = ao.page_state(r, rs, source_facts=FACTS)
+    use_catalog(tmp, "e2e-own", [catalog_entry(PID, priority="Low"), theirs, spare])
+    states["own entry edited"] = ao.page_state(r, rs, source_facts=FACTS)
+    own_outcome = outcome(r, rs)
+    use_catalog(tmp, "e2e-missing", [theirs, spare])
+    states["own entry missing"] = ao.page_state(r, rs, source_facts=FACTS)
+    missing_outcome = outcome(r, rs)
+    check("P5 a current stored WAIT stays current when another product's entry is edited, and goes stale when the "
+          "page's own entry is edited or missing: the page then gets exactly the count-based result (the fallback)",
+          states == {"stored": "current", "another product edited": "current", "own entry edited": "stale",
+                     "own entry missing": "stale"}
+          and (weighed.verdict, weighed.rule) == ("WAIT", "R3P") and plain[1] != "R3P"
+          and own_outcome == plain and missing_outcome == plain, f"{states} {weighed.rule} {plain[:2]}")
 
 
 # ------------------------------------------------------------------------------------------------ [D]
@@ -544,6 +659,8 @@ def run() -> int:
     try:
         check_schema()
         check_fingerprint()
+        with tempfile.TemporaryDirectory(prefix="aux137-") as td:
+            check_product_config(Path(td))
         check_decision()
         check_qa()
         with tempfile.TemporaryDirectory(prefix="aux137-") as td:

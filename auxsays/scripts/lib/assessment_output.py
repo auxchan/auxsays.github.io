@@ -15,11 +15,13 @@ nothing else reads the file. It returns the stored weighing ONLY when all of the
   * the entry's `fingerprint` equals `fingerprint(record, rows)` of the CURRENT tree: the page's identity fields,
     its counted rows, the stored tracker records of those rows, the counted rows and identity fields of every other
     page of the same product that can be an EARLIER release of the page (earlier releases are compared with it;
-    `_may_be_earlier`), the tracker vocabularies, the product's and the store's newest collection days, and the
-    source of the public modules the weighing calls. Any change to any of them makes the entry STALE until the step
-    runs again. A later release, a release of another train, and the tracker records of another page's rows are
-    not read by the weighing of this page, so a change to them leaves its entry current (C1, 2026-12-02: five of
-    eight stale pages were stale only through such a change, and their regenerated entries were identical).
+    `_may_be_earlier`), the tracker vocabularies, the product's and the store's newest collection days, the
+    page's OWN product entry in `_data/patch_products.yml` (whole, `product_entry`), and the source of the public
+    modules the weighing calls. Any change to any of them makes the entry STALE until the step runs again. A later
+    release, a release of another train, the tracker records of another page's rows and another product's catalog
+    entry are not read by the weighing of this page, so a change to them leaves its entry current (C1, 2026-12-02:
+    five of eight stale pages were stale only through such a change, and their regenerated entries were identical).
+    A product entry that is missing or ambiguous gives no fingerprint at all (`UNRESOLVED`, D1): never current.
 A missing, stale or invalid entry is never used in part, and a page whose weighing is not current is never
 published with a weighed verdict: it gets the count-based result and the pending line (patch_decision.
 ASSESS_PENDING). QA names every such page (`assessment_output_missing`, `assessment_output_stale`) and a broken
@@ -71,9 +73,16 @@ LINE_LABELS = ("Independent corroboration", "Maintainer response", "Recurring pr
 # C1 (2026-12-02): another page enters only when it can be an earlier release of this one (`_may_be_earlier`), and
 # only this page's own rows bring their tracker records in. The rule name is kept: the file header stays readable,
 # and every entry written before the change simply stops matching (stale, the safe fallback) until the step runs.
+# D1 (2026-12-02): the page's own product catalog entry is an input too (PRODUCTS_PATH); the name is kept likewise.
 RECORD_FIELDS = ("product_id", "update_version", "target_build", "update_product", "update_published_at")
 # The public modules whose code the weighing calls on these inputs; a change to one makes every entry stale.
 CODE_MODULES = ("assessment_facts.py", "evidence_facts.py", "source_segments.py")
+# D1 (2026-12-02): the product catalog. A page's fingerprint takes its own product's entry, whole (the safe superset
+# of the settings the weighing reads); another product's entry never enters it. When that entry cannot be named
+# exactly once the fingerprint is UNRESOLVED + the reason: not a `sha256:` value, so it equals no stored entry and
+# `entry_errors` refuses any entry carrying it (fail closed: the page keeps the count-based result).
+PRODUCTS_PATH = ROOT / "_data" / "patch_products.yml"
+UNRESOLVED = "unresolved:product-entry-"
 TEXT_FIELDS = ("recommendation", "body", "retained", "other_setups")
 ENTRY_KEYS = ("page", "fingerprint", "reports", "verdict", "scope", "basis", "retain", "page_wide",
               "version_conflicts", "lines", *TEXT_FIELDS)
@@ -225,6 +234,42 @@ def _file_digest(path: Path) -> str:
         return "missing"
 
 
+def _catalog() -> Any:
+    """The parsed product catalog at PRODUCTS_PATH (read once per path and process); None when it cannot be read."""
+    path = Path(PRODUCTS_PATH)
+    cached = _STATE.get("catalog")
+    if cached is None or cached[0] != path:
+        import yaml  # noqa: PLC0415
+        try:
+            value = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.SafeLoader)
+        except Exception:  # noqa: BLE001 - ANY read or parse failure is an unreadable catalog, never a crash
+            value = None
+        cached = _STATE["catalog"] = (path, value)
+    return cached[1]
+
+
+def product_entry(product_id: Any) -> tuple[str, Any]:
+    """('ok', entry) when exactly one catalog entry names the product, else (reason, None). Fail closed:
+      * 'unreadable': no file, a parse failure, or a catalog that is not a list of mappings;
+      * 'missing': an empty product id, or no entry names it;
+      * 'ambiguous': more than one entry names it (by `product_id` or `id`, ignoring case and surrounding spaces),
+        or the one that does carries another product under `product_id` or `id`.
+    An entry is the page's exactly when its `product_id` IS the page's product id (and its `id`, where present)."""
+    catalog = _catalog()
+    if not isinstance(catalog, list) or not all(isinstance(e, Mapping) for e in catalog):
+        return "unreadable", None
+    pid = _strip(product_id)
+    if not pid:
+        return "missing", None
+    folded = pid.casefold()
+    named = [e for e in catalog if folded in (_strip(e.get("product_id")).casefold(), _strip(e.get("id")).casefold())]
+    if not named:
+        return "missing", None
+    if len(named) > 1 or _strip(named[0].get("product_id")) != pid or _strip(named[0].get("id")) not in ("", pid):
+        return "ambiguous", None
+    return "ok", named[0]
+
+
 def _release_order(identity: Mapping[str, Any]) -> tuple[int, ...] | None:
     """A page's place in its train: its build, else its version, as a dotted number; None when it is not one."""
     value = _strip(identity.get("target_build")) or _strip(identity.get("update_version"))
@@ -253,6 +298,9 @@ def fingerprint(record: Mapping[str, Any] | None, rows: Any, *, source_facts: An
     and the reader call this same function on the same tree, so equal inputs give equal fingerprints."""
     rec = record or {}
     product = _strip(rec.get("product_id"))
+    found, product_config = product_entry(product)
+    if found != "ok":
+        return UNRESOLVED + found
     if population is None:
         population = _STATE.get("population_override")
     page_identity = _identity(rec)
@@ -275,6 +323,7 @@ def fingerprint(record: Mapping[str, Any] | None, rows: Any, *, source_facts: An
         "facts_as_of": as_of if as_of is not None else assessment_facts.stored_as_of(),
         "vocabularies": _file_digest(assessment_facts.VOCABULARY_PATH),
         "days": [days.get(product, ""), days.get("", "")],
+        "product_config": _digest(product_config),
         "code": _code_digest(),
     }
     return "sha256:" + _digest(doc)
