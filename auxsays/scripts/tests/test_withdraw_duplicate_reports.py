@@ -87,6 +87,10 @@ TIES = {"5769728", "1rvhlmx", "5956430", "5982769", "5983062"}
 # right reason and the kept row is on another patch (26300.9550). They stay counted.
 HELD = {(WIN, "25H2", "26200.7922", "5791250"), (WIN, "25H2", "26200.7922", "5794016"),
         (WIN, "26H2", "26300.9550", "6019205"), (WIN, "25H2", "26200.9550", "6014283")}
+# v3 held q6019205 out because its correct ground, identity_not_the_subject, had no second label. The C2 audit
+# (audit/c2_windows_attribution_withdrawal.json, 2026-12-02) supplied both labels and withdrew it on that ground; it
+# stays stored once. Every other held-out row must still count.
+HELD_LATER_WITHDRAWN = {(WIN, "26H2", "26300.9550", "6019205")}
 PER_PAGE = {(WIN, "25H2", "26200.7623"): 1, (DAV, "20.2", ""): 1, (WIN, "25H2", "26200.8894"): 1,
             (WIN, "25H2", "26200.8973"): 6, (OBS, "31.1.2", ""): 1, (OBS, "32.2.0", ""): 2, (OBS, "32.2.1", ""): 2}
 RECORDS = ("2026-01-13-windows-11-25h2-26200-7623.md", "2025-09-10-davinci-resolve-20-2.md",
@@ -692,8 +696,11 @@ def run() -> int:  # noqa: PLR0915
           all(len(live_rows.get(ident(e), [])) == 1 and live_parsed[ident(e)].get("counted") is True
               and sha(live_rows[ident(e)][0]) == e["block_sha256_before"] for e in retain))
     held_live = [r for r in live_parsed.values() if short(r) in HELD]
-    check("G3 every held-out row is still stored once and still counts",
-          len(held_live) == 4 and all(r.get("counted") is True for r in held_live)
+    check("G3 every held-out row is still stored once and still counts (or carries C2's later audited withdrawal)",
+          len(held_live) == 4
+          and all(r.get("counted") is True if short(r) not in HELD_LATER_WITHDRAWN
+                  else (r.get("counted") is False and r.get("exclusion_reason") == "identity_not_the_subject")
+                  for r in held_live)
           and all(len(live_rows[ident(r)]) == 1 for r in held_live))
     live_after = {str(p): sha(p.read_bytes()) for p in live_files if p.exists()}
     check("G4 the live store and the seven records are byte-identical after the suite",

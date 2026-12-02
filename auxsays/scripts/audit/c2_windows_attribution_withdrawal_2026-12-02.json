@@ -1,0 +1,120 @@
+{
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8875",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-how-to-stop-the-win-11-kb5094126-install",
+   "source_url": "https://techcommunity.microsoft.com/discussions/windows11/how-to-stop-the-win-11-kb5094126-installation-loop-and-safely-upgrade-from-march/4539047",
+   "block_sha256_before_run": "cdbeebb840ad695de3a1a7f977fa4eafab6b024a235e0d57c2393f928d863264",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9278",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-kb5101650-kb5121003-thunderbolt-4-nvme-c",
+   "source_url": "https://techcommunity.microsoft.com/discussions/windows11/kb5101650--kb5121003-thunderbolt-4-nvme-causes-whea-pcie-errors-bugcheck-or-hang/4550826",
+   "block_sha256_before_run": "102a45516b65eb0807da3d3e5face52ce19a23e105f0f0537c68c5b3540afd50",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9550",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6019205-file-explorer-stuck-in-legacy-classic",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6019205/file-explorer-stuck-in-legacy-classic-ui-no-tabs-w",
+   "block_sha256_before_run": "1bc2030d217b0932220215f55486c0bc63c567d4ee2d9678f532e4c0fddb7e4a",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  }
+ ],
+ "withdrawn_now": 3,
+ "counted_population": {
+  "microsoft-windows-11": [
+   590,
+   587
+  ],
+  "obs-studio": [
+   334,
+   334
+  ]
+ },
+ "per_patch": [
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8875",
+   "before": 15,
+   "after": 14
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9278",
+   "before": 6,
+   "after": 5
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9550",
+   "before": 4,
+   "after": 3
+  }
+ ],
+ "newly_counted_rows": [],
+ "same_report_rows_on_other_identities": [],
+ "product_scope": [
+  "microsoft-windows-11",
+  "obs-studio"
+ ],
+ "generated_at": "2026-12-02T19:03:23Z",
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "store_sha256_before": "9a901fb28c80d726b717f70f6513bc5595aa8f9764557e51737011a909a730e5",
+ "store_sha256_after": "ed85e7abd49e84e82181fe386f6aebe9d693e740f42f095954dabd361a8456d7",
+ "manifest_sha256": "174be588a74944d5b7a8b5b8263dd448a55d2d04344d77b388ef0bc3084117db",
+ "baseline_sha256": "b378fa62c22c9e6a7e7de5e6383d799349d9fc1c1eed9ddd4059f7bfb9192248",
+ "written": true,
+ "writers": [
+  {
+   "command": "build_consensus_from_evidence.py --product-id microsoft-windows-11 --product-id obs-studio --reconcile-only",
+   "returncode": 0,
+   "output": [
+    "Reconciled report counts on 3 record(s) to final counted evidence (scoped to microsoft-windows-11, obs-studio).",
+    "  2026-07-14-windows-11-25h2-26200-8875.md: microsoft-windows-11 25H2 15 -> 14",
+    "  2026-08-27-windows-11-25h2-26200-9278.md: microsoft-windows-11 25H2 6 -> 5",
+    "  2026-09-29-windows-11-26h2-26300-9550.md: microsoft-windows-11 26H2 4 -> 3"
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id microsoft-windows-11 --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 62 group(s); 62 would write; 0 blocked; 587 included; 63 excluded."
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id obs-studio --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 17 group(s); 17 would write; 0 blocked; 334 included; 29 excluded."
+   ]
+  }
+ ],
+ "parent_commit": "73da59c3a1b8bfbdb3c260df781b542215377fec"
+}
