@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "ledger": "C2 (Windows version-attribution audit, 2026-12-02)",
+ "version": 10,
+ "supplements": "auxsays/scripts/audit/live_citation_withdrawal.json, _v2.json through _v8.json and n3_cross_version_withdrawal.json, which stay unchanged",
+ "purpose": "Pinned audited withdrawal of three Windows 11 rows from the C2 audit of the 15 Windows rows check_version_attribution.py flags (other_version_only) at the parent commit. Each withdrawn row is a report counted on an update or servicing line it is not about. The rows are kept; only counted, exclusion_reason and evidence_valid_for_current_patch change.",
+ "selector": [
+  "product_id",
+  "update_version",
+  "target_build",
+  "id",
+  "source_url"
+ ],
+ "products": [
+  "microsoft-windows-11",
+  "obs-studio"
+ ],
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "edit": {
+  "counted": false,
+  "exclusion_reason": "per entry (closed vocabulary)",
+  "evidence_valid_for_current_patch": false,
+  "row_retained": true
+ },
+ "parent_commit": "b71c540efc5e27fbca2a0ca3617f0d88cae09b45",
+ "store_path": "auxsays/_data/consensus_evidence.yml",
+ "store_sha256_at_pin": "5d75263f80c607fce08b1fb8819c8f43fcd039d10b5497c89c19a3a88d7a6ec8",
+ "adjudication_packet": {
+  "packet_sha256": "bb3b4ea78c0382fc4091fe02863d4239152f060544d5d7f4deaba0d649d61bab",
+  "items": 10,
+  "targets": 4,
+  "controls": 6,
+  "note": "Packet of stored text (plus the recorded Tech Community page sentences for two cases), no labels shown; the reviewer labelled all four targets INCORRECT / identity_not_the_subject. Target C6 (q6081681 on 26H2 26300.10075) is NOT withdrawn: the PR #295 review (M1) found its exact_kb_feature_train basis means the unstored body names both the credited KB5132057 and '26H2', which the packet did not disclose, so the row is ambiguous and stays counted. Controls: one CORRECT and four UNRESOLVED, none withdrawn; one control (q6012629 on 25H2 26200.9550) was labelled INCORRECT by the reviewer and AMBIGUOUS by the audit, so it is NOT withdrawn (a disagreement stays counted)."
+ },
+ "basis": "A row is here only when the C2 audit (first_audit) and an independent blind reader of the packet (second_blind) both found the report is not about the credited Windows update, with the same closed reason. Every disagreement and every unsettled row stays counted (AUDIT.md lists all 15).",
+ "note": "The entry must match exactly one stored block whose sha256 equals block_sha256_before (to withdraw) or block_sha256_after (already withdrawn). No retain entries: none is a duplicate.",
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8875",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-how-to-stop-the-win-11-kb5094126-install",
+   "source_url": "https://techcommunity.microsoft.com/discussions/windows11/how-to-stop-the-win-11-kb5094126-installation-loop-and-safely-upgrade-from-march/4539047",
+   "record_file": "auxsays/updates/generated/2026-07-14-windows-11-25h2-26200-8875.md",
+   "target_kb": "KB5101650",
+   "target_os_build": "26200.8875",
+   "report_title": "How to Stop the Win 11 KB5094126 Installation Loop and Safely Upgrade From March Baseline Risk-Free",
+   "block_sha256_before": "cdbeebb840ad695de3a1a7f977fa4eafab6b024a235e0d57c2393f928d863264",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "65af939dd85d8836bc15c3b5d987954f93196ded69ccfea2e5790012cd678eb5",
+   "case": "C8",
+   "adjudication": {
+    "first_audit": {
+     "by": "C2 Windows attribution auditor (.claude/handoffs/2026-12-02_c2-windows-attribution-audit/AUDIT.md; stored text, plus 4 recorded Tech Community page reads)",
+     "label": "INCORRECT",
+     "reason": "identity_not_the_subject: the post is about the KB5094126 (June) install loop on a machine at '25H2 (OS Build 26200.8117 - March 2026 Baseline)'; KB5101650 is named only in a question asking whether the newly released July update is safe to install. The reporter never installed it."
+    },
+    "second_blind": {
+     "by": "c2-blind (.claude/handoffs/2026-12-02_c2-windows-attribution-audit/BLIND_REVIEW_c2-blind.md; packet only, no key, no labels shown)",
+     "case": "C8",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The reporter is on 'OS Build 26200.8117 - March 2026 Baseline'. They only ask whether 'the newly released July Cumulative Update (KB5101650)' is safe to install."
+    }
+   },
+   "basis": "A Tech Community thread about a June update (KB5094126) that will not install on a March-baseline machine. The credited July update KB5101650 is the one the reporter asks about and has not installed (page read 2026-12-02, recorded in AUDIT.md). Not stored on any other patch."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9278",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-kb5101650-kb5121003-thunderbolt-4-nvme-c",
+   "source_url": "https://techcommunity.microsoft.com/discussions/windows11/kb5101650--kb5121003-thunderbolt-4-nvme-causes-whea-pcie-errors-bugcheck-or-hang/4550826",
+   "record_file": "auxsays/updates/generated/2026-08-27-windows-11-25h2-26200-9278.md",
+   "target_kb": "KB5120998",
+   "target_os_build": "26200.9278",
+   "report_title": "KB5101650 / KB5121003: Thunderbolt 4 NVMe causes WHEA PCIe errors, bugcheck or hang, rollback fixes",
+   "block_sha256_before": "102a45516b65eb0807da3d3e5face52ce19a23e105f0f0537c68c5b3540afd50",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "6b273e5f143320ce06536c997b07d6f9ea6e133d8cbd652d2c640787bd7d7c62",
+   "case": "C4",
+   "adjudication": {
+    "first_audit": {
+     "by": "C2 Windows attribution auditor (.claude/handoffs/2026-12-02_c2-windows-attribution-audit/AUDIT.md; stored text, plus 4 recorded Tech Community page reads)",
+     "label": "INCORRECT",
+     "reason": "identity_not_the_subject: the title blames KB5101650 / KB5121003 and says rollback fixes it; the reporter is 'stuck on the June build with updates paused'. The credited KB5120998 appears once: 'The next preview (KB5120998) lists no related fix.' It was not installed; 26200.9278 is never named."
+    },
+    "second_blind": {
+     "by": "c2-blind (.claude/handoffs/2026-12-02_c2-windows-attribution-audit/BLIND_REVIEW_c2-blind.md; packet only, no key, no labels shown)",
+     "case": "C4",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The credited KB appears only as 'The next preview (KB5120998) lists no related fix.' The reporter also says 'stuck on the June build with updates paused', so they never installed it."
+    }
+   },
+   "basis": "A Tech Community thread blaming the July and August updates (KB5101650 / KB5121003), rolled back to the June build. The credited August preview KB5120998 is named only as an update whose notes list no fix (page read 2026-12-02, recorded in AUDIT.md). Not stored on any other patch."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9550",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6019205-file-explorer-stuck-in-legacy-classic",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6019205/file-explorer-stuck-in-legacy-classic-ui-no-tabs-w",
+   "record_file": "auxsays/updates/generated/2026-09-29-windows-11-26h2-26300-9550.md",
+   "target_kb": "KB5124010",
+   "target_os_build": "26300.9550",
+   "report_title": "File Explorer stuck in legacy/classic UI (no tabs), Windows 11 25H2, build 26200.9550 - Microsoft Q&A",
+   "block_sha256_before": "1bc2030d217b0932220215f55486c0bc63c567d4ee2d9678f532e4c0fddb7e4a",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "92bd2dd849e7289b43c0c32f0deda764dc7f91d71e3451ea60ded9f56a900734",
+   "case": "C2",
+   "adjudication": {
+    "first_audit": {
+     "by": "C2 Windows attribution auditor (.claude/handoffs/2026-12-02_c2-windows-attribution-audit/AUDIT.md; stored text, plus 4 recorded Tech Community page reads)",
+     "label": "INCORRECT",
+     "reason": "identity_not_the_subject: the title declares the reporter's machine, 'Windows 11 25H2, build 26200.9550', a 26200 (25H2) build that cannot be the credited 26H2 26300.9550; the row reaches the 26H2 line through KB5124010, a KB Microsoft ships for both lines (its exact_kb_feature_train basis means the unstored body also names '26H2', which does not change the declared machine). The same author's identical earlier post q6014283 (same title, 2026-09-25) is already counted on 25H2 26200.9550 (exact_os_build), so counting this re-post on 26H2 counts one incident twice. AUX-088 v3 held this row out (X1) for lack of a second label on exactly this ground."
+    },
+    "second_blind": {
+     "by": "c2-blind (.claude/handoffs/2026-12-02_c2-windows-attribution-audit/BLIND_REVIEW_c2-blind.md; packet only, no key, no labels shown)",
+     "case": "C2",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The title names 'Windows 11 25H2, build 26200.9550', so the reporter is on the 25H2 line, not 26H2; the KB number is shared, but the credited 26H2 line is not the subject."
+    }
+   },
+   "basis": "A Learn Q&A post about File Explorer on the reporter's declared machine, 25H2 build 26200.9550, counted on the 26H2 page through the shared KB5124010. The same author's earlier copy q6014283 is already counted on 25H2 26200.9550, the pairing live-citation v3 recorded (X1: 'its correct ground is identity_not_the_subject, and that ground has no second label'). This audit and the blind reader are those two labels. Re-attributing this row to 25H2 26200.9550 would duplicate q6014283."
+  }
+ ]
+}
