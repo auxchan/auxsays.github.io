@@ -13,10 +13,13 @@ nothing else reads the file. It returns the stored weighing ONLY when all of the
   * the file parses, its `schema_version` is SCHEMA_VERSION and its header is complete (`file_errors`);
   * the page has an entry and the entry passes `entry_errors` (closed vocabularies, plain text, bounded sizes);
   * the entry's `fingerprint` equals `fingerprint(record, rows)` of the CURRENT tree: the page's identity fields,
-    its counted rows, the counted rows and identity fields of every other page of the same product (earlier
-    releases are compared with it), the stored tracker records of all those rows, the tracker vocabularies, the
-    product's and the store's newest collection days, and the source of the public modules the weighing calls.
-    Any change to any of them makes the entry STALE until the step runs again.
+    its counted rows, the stored tracker records of those rows, the counted rows and identity fields of every other
+    page of the same product that can be an EARLIER release of the page (earlier releases are compared with it;
+    `_may_be_earlier`), the tracker vocabularies, the product's and the store's newest collection days, and the
+    source of the public modules the weighing calls. Any change to any of them makes the entry STALE until the step
+    runs again. A later release, a release of another train, and the tracker records of another page's rows are
+    not read by the weighing of this page, so a change to them leaves its entry current (C1, 2026-12-02: five of
+    eight stale pages were stale only through such a change, and their regenerated entries were identical).
 A missing, stale or invalid entry is never used in part, and a page whose weighing is not current is never
 published with a weighed verdict: it gets the count-based result and the pending line (patch_decision.
 ASSESS_PENDING). QA names every such page (`assessment_output_missing`, `assessment_output_stale`) and a broken
@@ -65,6 +68,9 @@ LINE_LABELS = ("Independent corroboration", "Maintainer response", "Recurring pr
                "Affected setups", "Positive outcomes", "Fixes and open problems", "Collection health")
 # The record fields the weighing reads. Its own tests pin that it reads no other.
 # assessment-inputs-2: the release date is an input as well.
+# C1 (2026-12-02): another page enters only when it can be an earlier release of this one (`_may_be_earlier`), and
+# only this page's own rows bring their tracker records in. The rule name is kept: the file header stays readable,
+# and every entry written before the change simply stops matching (stale, the safe fallback) until the step runs.
 RECORD_FIELDS = ("product_id", "update_version", "target_build", "update_product", "update_published_at")
 # The public modules whose code the weighing calls on these inputs; a change to one makes every entry stale.
 CODE_MODULES = ("assessment_facts.py", "evidence_facts.py", "source_segments.py")
@@ -219,6 +225,28 @@ def _file_digest(path: Path) -> str:
         return "missing"
 
 
+def _release_order(identity: Mapping[str, Any]) -> tuple[int, ...] | None:
+    """A page's place in its train: its build, else its version, as a dotted number; None when it is not one."""
+    value = _strip(identity.get("target_build")) or _strip(identity.get("update_version"))
+    return assessment_facts.version_tuple(value)
+
+
+def _train(identity: Mapping[str, Any]) -> tuple[str, str]:
+    """The release train: the product, and for a page identified by a build its version line (25H2, 26H2, ...)."""
+    build = _strip(identity.get("target_build"))
+    return _strip(identity.get("product_id")), _strip(identity.get("update_version")) if build else ""
+
+
+def _may_be_earlier(other: Mapping[str, Any], page: Mapping[str, Any]) -> bool:
+    """Can `other` (a page of the same product) be an earlier release of `page`, which the weighing compares with
+    it? Fail closed: only a page whose order AND the page's are both known, and which is on another train or not
+    strictly lower, is left out; an unordered page always enters."""
+    a, b = _release_order(other), _release_order(page)
+    if a is None or b is None:
+        return True
+    return _train(other) == _train(page) and a < b
+
+
 def fingerprint(record: Mapping[str, Any] | None, rows: Any, *, source_facts: Any = None,
                 population: Mapping[str, list] | None = None) -> str:
     """The fingerprint of every input the weighing of this page reads (see the module docstring). The private step
@@ -227,20 +255,20 @@ def fingerprint(record: Mapping[str, Any] | None, rows: Any, *, source_facts: An
     product = _strip(rec.get("product_id"))
     if population is None:
         population = _STATE.get("population_override")
-    pages = (population if population is not None else _population()).get(product, [])
+    page_identity = _identity(rec)
+    pages = [p for p in (population if population is not None else _population()).get(product, [])
+             if _may_be_earlier(p[0], page_identity)]
     facts = assessment_facts.stored() if source_facts is None else source_facts
     days = _STATE.get("days")
     if days is None:
         days = _STATE["days"] = _product_days(assessment_facts.EVIDENCE_PATH)
     as_of = getattr(source_facts, "as_of", None) if source_facts is not None else None
-    urls = set()
-    for row in list(rows or ()) + [r for _i, _d, page_rows in pages for r in page_rows]:
-        if isinstance(row, Mapping):
-            urls.add(_strip(row.get("source_url")))
+    # The tracker records of THIS page's rows: the weighing reads no other page's tracker records.
+    urls = {_strip(row.get("source_url")) for row in rows or () if isinstance(row, Mapping)}
     tracker = {u: facts.get(u) for u in sorted(urls) if isinstance(facts, Mapping) and u in facts}
     doc = {
         "rule": FINGERPRINT_RULE,
-        "page": _identity(rec),
+        "page": page_identity,
         "rows": _rows_digest(rows),
         "product": sorted([[_digest(i), d] for i, d, _r in pages]),
         "facts": _digest(tracker),

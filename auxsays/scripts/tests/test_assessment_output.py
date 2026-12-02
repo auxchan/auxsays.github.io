@@ -6,9 +6,10 @@ output file into this repository (design B2, approved by the owner on 2026-11-25
 with a synthetic stand-in output (no real weighing is in this repository or in this suite):
 
   [S] the file and entry checks: schema version, closed vocabularies, plain bounded text, tracker links only
-  [F] the fingerprint: equal inputs give equal fingerprints; a change to the page's rows, its identity, another page
-      of the same product, the tracker records of those rows or the reference date gives another; another product's
-      page does not
+  [F] the fingerprint: equal inputs give equal fingerprints; a change to the page's rows, its identity, an earlier
+      release (or an unordered page) of the same product, the tracker records of the page's own rows or the reference
+      date gives another; another product's page, a later release, another train and another page's tracker records
+      do not (C1)
   [D] the decision: no file, a stale entry and an invalid entry each give EXACTLY the count-based result plus the
       pending line; a current entry decides by its stored basis, scope and wording; official facts outrank it; an
       entry that keeps the rest of the page leaves the volume WAIT standing with the stored reason
@@ -216,6 +217,49 @@ def check_fingerprint() -> None:
                                "update_published_at")
           and ao.fingerprint({**r, "update_report_count": 99, "evidence_state": "x"}, rs, source_facts=FACTS,
                              population=pop) == base)
+    # C1 (2026-12-02): pages the weighing of this page never reads leave its entry current. A LATER release of the
+    # product, a release of ANOTHER train (a build-identified page of another version line), and the tracker records
+    # of another page's rows. An unordered page still enters (fail closed), and so does an earlier release.
+    later, later_rows = rec("9.8.8"), rows(N, version="9.8.8")
+    odd, odd_rows = rec("nightly"), rows(N, version="nightly")
+    sib2 = [vrow(i, version="9.8.6", source_url=f"https://{TRACKER}/issues/{100 + i}") for i in range(1, N + 1)]
+    pop2 = ao.population_from([(r, rs), (sibling, sib2), (later, later_rows), (odd, odd_rows)])
+    base2 = ao.fingerprint(r, rs, source_facts=FACTS, population=pop2)
+    win = rec("25H2", pid=OTHER, target_build="26200.7462")
+    win_rows = rows(N, pid=OTHER, version="25H2")
+    newer_train = rec("26H2", pid=OTHER, target_build="26300.10075")
+    earlier_build = rec("25H2", pid=OTHER, target_build="26200.7309")
+    wpop = lambda newer, earlier: ao.population_from(  # noqa: E731
+        [(win, win_rows), (newer_train, newer), (earlier_build, earlier)])
+    nrows = rows(N, pid=OTHER, version="26H2")
+    erows = rows(N, pid=OTHER, version="25H2-e")
+    wbase = ao.fingerprint(win, win_rows, source_facts=FACTS, population=wpop(nrows, erows))
+    ignored = {
+        "a row of a later release": ao.fingerprint(r, rs, source_facts=FACTS, population=ao.population_from(
+            [(r, rs), (sibling, sib2), (later, later_rows[:-1]), (odd, odd_rows)])) == base2,
+        "a later release appearing": ao.fingerprint(r, rs, source_facts=FACTS, population=ao.population_from(
+            [(r, rs), (sibling, sib2), (later, later_rows), (rec("9.9.0"), rows(N, version="9.9.0")),
+             (odd, odd_rows)])) == base2,
+        "a row of a higher build on another train": ao.fingerprint(
+            win, win_rows, source_facts=FACTS, population=wpop(nrows[:-1], erows)) == wbase,
+        "a tracker record of another page's row": ao.fingerprint(r, rs, source_facts=af.DatedFacts(
+            {sib2[0]["source_url"]: {"key": sib2[0]["source_url"], "state": "closed"}}, AS_OF),
+            population=pop2) == base2,
+    }
+    check("F4 the fingerprint does not change with any of: " + ", ".join(ignored), all(ignored.values()),
+          str(ignored))
+    kept = {
+        "a row of an earlier release": ao.fingerprint(r, rs, source_facts=FACTS, population=ao.population_from(
+            [(r, rs), (sibling, sib2[:-1]), (later, later_rows), (odd, odd_rows)])) != base2,
+        "a row of an unordered page": ao.fingerprint(r, rs, source_facts=FACTS, population=ao.population_from(
+            [(r, rs), (sibling, sib2), (later, later_rows), (odd, odd_rows[:-1])])) != base2,
+        "a row of an earlier build on the same train": ao.fingerprint(
+            win, win_rows, source_facts=FACTS, population=wpop(nrows, erows[:-1])) != wbase,
+        "a tracker record of the page's own row": ao.fingerprint(r, rs, source_facts=af.DatedFacts(
+            {rs[0]["source_url"]: {"key": rs[0]["source_url"], "state": "closed"}}, AS_OF),
+            population=pop2) != base2,
+    }
+    check("F5 and still changes with each of: " + ", ".join(kept), all(kept.values()), str(kept))
 
 
 # ------------------------------------------------------------------------------------------------ [D]
