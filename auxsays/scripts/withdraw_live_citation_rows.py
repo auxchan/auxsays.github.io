@@ -4,6 +4,14 @@
 A citation audit of the six live-consensus pages (Windows 11 25H2 26200.7462, .7623, .7840; OBS Studio
 32.1.1, 32.1.2, 32.2.2) flagged stored rows that count against an update they are not about. A second
 reviewer then labelled the flagged rows and a set of controls BLIND, without seeing the first labels.
+WHAT A BLIND READER IS GIVEN (D4). Each independent reader receives, per case, the report's exact matching
+text, its source context (title, stored excerpt, source and post date), the version it is counted for, and
+the neutral factual match basis the collector recorded (for example "matched the KB AND the train token
+26H2 in the unstored part", or an exact-KB or exact-build match). A reader is NOT given the proposed
+KEEP/WITHDRAW disposition, the flag or audit that put the row in the packet, or any other reader's label
+or reasoning; flagged rows are mixed with unflagged controls and shuffled. Facts about the match stay in,
+because a packet that hides them steers the reader (the C2 review, S2); judgments stay out, because a
+reader who sees them is no longer independent.
 A row is withdrawn here only when BOTH said INCORRECT, with the concrete reason in the manifest beside
 it: another product, version or KB is the subject; the author withdrew the claim (their own fix, a
 setting, a driver, a damaged install); the credited version is the one that WORKS or the one the
@@ -101,7 +109,9 @@ ways and adds no route around any check above:
               manifest is read and again when the run is planned.
   two blind   besides the two labels above, every granted row needs two blind INCORRECT labels
               (second_blind, third_blind) from two different named reviewers, neither the first audit,
-              on one packet case, each with a reason, and the row's reason one that BOTH support.
+              on one packet case, each with a reason, and the row's reason one that BOTH support. Each
+              blind reader gets the packet described at the top (D4): exact matching text, source
+              context, version and neutral match basis, never the disposition or another label.
   writers     the reconcile scoped to the two products, then each product's own scoped promotion, the
               same two steps obs-evidence-collection.yml runs for them.
 
