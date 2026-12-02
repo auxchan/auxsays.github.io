@@ -2,7 +2,39 @@ schema_version: 1
 note: Update-linked user reports. These are REAL community reports about a PowerPoint update whose exact
   build was never stated. They are shown to readers and are deliberately NOT counted toward consensus.
 reports:
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-02'
+  report_excerpt: Powerpoint has run into an error that is preventing it from working correctly. PowerPoint
+    will need to close as a result. how will it get repaired Powerpoint has run into an error that is
+    preventing it from working correctly. PowerPoint will need to close as a result. how will...
+  report_id: microsoft-powerpoint:c56a6c65b1363141
+  report_title: Powerpoint has run into an error that is preventing it from working correctly. PowerPoint
+    will need to close as a result. how will it get repaired
+  source_family: Microsoft Q&A
+  source_report_id: '6089236'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089236/powerpoint-has-run-into-an-error-that-is-preventin
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-02T18:06:56Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-02'
+  report_excerpt: power point is not working power point is not working my power point isn't working properly,
+    its not opening the ppt .
+  report_id: microsoft-powerpoint:ab59bf02247cf9ab
+  report_title: power point is not working
+  source_family: Microsoft Q&A
+  source_report_id: '6089075'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089075/power-point-is-not-working
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -18,7 +50,24 @@ reports:
   source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/microsoft-365/powerpoint-captions-disappear-during-slideshow-playback-on-imac/4577935
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-01'
+  report_excerpt: PowerPoint reads older slides aloud from Speaker Notes but not newly created slides
+    - Microsoft Q&A Using Windows 11 26H2 PowerPoint slides created a week ago with Speaker Notes narrate
+    the notes when choosing Slide Show. To try to correct the problem, the device was restarted...
+  report_id: microsoft-powerpoint:4f1af094e96db1b8
+  report_title: PowerPoint reads older slides aloud from Speaker Notes but not newly created slides -
+    Microsoft Q&A
+  source_family: Microsoft Q&A
+  source_report_id: '6085918'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6085918/powerpoint-reads-older-slides-aloud-from-speaker-n
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -33,24 +82,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086479/i-am-unable-to-open-any-ppt-in-power-point
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
-  classification: unresolved
-  confirmation_state: not_confirmed
-  product_id: microsoft-powerpoint
-  promotion_eligible: true
-  report_date: '2026-11-30'
-  report_excerpt: PowerPoint reads older slides aloud from Speaker Notes but not newly created slides
-    - Microsoft Q&A Using Windows 11 26H2 PowerPoint slides created a week ago with Speaker Notes narrate
-    the notes when choosing Slide Show. To try to correct the problem, the device was restarted...
-  report_id: microsoft-powerpoint:4f1af094e96db1b8
-  report_title: PowerPoint reads older slides aloud from Speaker Notes but not newly created slides -
-    Microsoft Q&A
-  source_family: Microsoft Q&A
-  source_report_id: '6085918'
-  source_type: microsoft_learn_qna
-  source_url: https://learn.microsoft.com/en-us/answers/questions/6085918/powerpoint-reads-older-slides-aloud-from-speaker-n
-  strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -66,7 +98,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086616/power-point-asking-for-repair
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -82,7 +114,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086166/microsoft-powerpoint-keeps-crashing-on-ipad
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -113,7 +145,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6082698/power-point-2019
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -129,7 +161,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6084877/microsoft-powerpoint-online-text-skip-glitch
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -146,7 +178,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6083646/a-repair-option-is-appearing-in-powerpoint-how-can
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -162,7 +194,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6081448/error-will-open-the-power-point
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -195,7 +227,7 @@ reports:
   source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/microsoft-365/powerpoint-slide-show-ignores-animation-timings-advances-to-end/4575215
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -210,7 +242,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6077146/i-cant-open-my-powerpoint-application
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -227,7 +259,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6077993/need-to-close-an-empty-power-point-presentation-th
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -244,7 +276,7 @@ reports:
   source_type: github_officedev_issue
   source_url: https://github.com/OfficeDev/office-js/issues/7074
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -259,7 +291,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6076075/powerpoint-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -276,7 +308,7 @@ reports:
   source_type: github_officedev_issue
   source_url: https://github.com/OfficeDev/office-js/issues/7072
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -292,7 +324,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6052122/powerpoint-wont-save-to-pdf-or-save-sometimes
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -307,7 +339,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6075009/powerpoint-error
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -338,7 +370,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6073242/ipados-27-2-1-will-not-display-full-slide-in-ppt-o
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -354,7 +386,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6073732/the-sun-button-in-powerpoint-is-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -369,7 +401,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6072652/powerpoint-not-open
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -385,7 +417,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6073231/the-powerpoint-presentation-button-is-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -417,7 +449,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6070180/powerpoint-is-not-openining
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -433,7 +465,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6070877/i-cannot-open-the-powerpoint-file-an-error-occurre
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -515,7 +547,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6064785/i-have-a-corrupt-powerpoint-that-i-need-urgently-f
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-01T05:20:31Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -562,7 +594,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6057918/error-on-my-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -578,7 +610,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/1410588/can-t-export-pptx-to-pdf
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -679,7 +711,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6049633/powerpoint-for-mac-presenter-view-layout-changed-a
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -695,7 +727,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6050306/power-point-freezes
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1619,7 +1651,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5947549/powerpoint-copilot-not-able-to-connect-to-image-se
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1634,7 +1666,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5915246/power-point-and-microsoft-office-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1666,7 +1698,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5910460/i-cant-open-my-power-point-presentation
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1781,7 +1813,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5778776/video-lagging-in-power-point
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1798,7 +1830,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79867745/powerpoint-vsto-add-in-is-very-slow-when-creating-multiple-textboxes-after-openi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1815,7 +1847,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5706825/powerpoint-vsto-add-in-is-very-slow-when-creating
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1832,7 +1864,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1933442/powerpoint-reset-reapplying-layout-moves-certain-text-boxes-horizontally-to
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1848,7 +1880,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79802566/vba-powerpoint-sendkeys-fails-to-take-a-screenshot
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1864,7 +1896,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5566725/about-the-microsoft-power-point-app
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1880,7 +1912,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79759151/powerpoint-vba-display-the-icons-task-pane-on-macos
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1897,7 +1929,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79746502/is-there-any-way-or-method-to-convert-pdf-file-in-powerpoint-file-using-core-not
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1913,7 +1945,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79740832/last-save-time-property-is-not-updated-when-powerpoint-file-is-saved-in-sharepoi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1929,7 +1961,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79678508/set-shapes-language-in-powerpoint-365-for-macos
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1945,7 +1977,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79606751/apache-poi-4-1-2-powerpoint-file-corrupt-on-open-worked-with-apache-poi-3-17
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1961,7 +1993,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1888803/how-can-i-quickly-convert-a-large-pdf-file-with-many-pages-into-a-powerpoint-pp
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1978,7 +2010,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79421749/powerpoint-vba-code-is-inconsistent-when-running-in-attempt-to-export-ole-object
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1994,7 +2026,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1873586/changing-the-navigating-tabbing-order-of-objects-in-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2042,7 +2074,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5424377/power-point-crashes-when-i-try-to-present-a-presen
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2058,7 +2090,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1863734/hanging-indents-not-working-in-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2074,7 +2106,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5356962/office-for-mac-and-my-ppt-files-are-damaged
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2090,7 +2122,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1862205/finding-ghost-fonts-in-powerpoint-to-replace-them
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2107,7 +2139,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5373559/error-message-were-sorry-something-went-wrong-that
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2123,7 +2155,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5366687/powerpoint-crashing-on-windows-11-when-starting-an
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2139,7 +2171,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1861349/powerpoint-not-using-embedded-fonts-from-pptx-file
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2159,7 +2191,7 @@ reports:
   associated_target_build: '18025.20096'
   associated_update_version: '2409'
   association_basis: report_date_inside_release_window
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: update_linked
   confirmation_state: not_confirmed
   issue_summary: export failure
@@ -2197,7 +2229,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5343336/powerpoint-2013-is-not-working-key
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2213,7 +2245,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1855985/powerpoint-on-macos-equation-substitutions-dont-work
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2230,7 +2262,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5351747/in-a-specific-ppt-folder-it-is-impossible-to-open
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2246,7 +2278,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5359638/compare-feature-in-powerpoint-not-working-as-inten
   strict_exclusion_reason: bare_version_no_context
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2263,7 +2295,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/78811272/powerpoint-emits-an-error-when-trying-to-save-a-file-that-opens-without-problems
   strict_exclusion_reason: missing_exact_build
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2279,7 +2311,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1842885/cant-write-in-a-textbox-i-have-designed-in-powerpoint-slidemaster
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2295,7 +2327,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1841749/powerpoint-crashes-tried-everything-i-know
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2311,7 +2343,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1841269/what-is-the-fastest-way-to-apply-all-default-table-properties-to-a-pasted-table
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2386,7 +2418,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5276706/power-point-embedded-with-power-bi-doesnt-go-to-sl
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2434,7 +2466,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5252446/cannot-open-power-point-file-it-is-not-blocked
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2500,7 +2532,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5222159/i-cannot-save-a-power-point-presentation-because-i
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2598,7 +2630,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5202760/powerpoint-for-mac-exporting-presentation-to-an-mp
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2614,7 +2646,7 @@ reports:
   source_type: github_officedev_issue
   source_url: https://github.com/OfficeDev/office-js/issues/2756
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2679,7 +2711,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5148885/power-point-freezes-and-causes-alt-tab-to-slow-dow
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2727,7 +2759,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5093593/power-point-performance-on-mac-os
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2743,7 +2775,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5094442/365-power-point-worksheet-object-edit-vs-open-not
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2775,7 +2807,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5105450/power-point-start-inking-is-enabled-but-does-not-w
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2856,7 +2888,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5054077/embedding-video-after-latest-power-point-update
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2905,7 +2937,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5032799/how-to-remove-error-message-powerpoint-found-a-pro
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2954,7 +2986,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5030713/problem-with-font-rendering-on-word-and-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2970,7 +3002,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5017197/ppt-files-not-opening-using-double-click-on-the-fi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3034,7 +3066,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5003017/powerpoint-365-problem-with-copy-a-slide-with-vba
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3050,7 +3082,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4988904/power-point-wont-save-or-save-as
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3130,7 +3162,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4957650/power-point-presentation-keeps-shutting-down
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3243,7 +3275,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4870485/combining-diacritics-positioned-incorrectly-in-pow
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3259,7 +3291,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4885196/problem-adding-comments-to-power-point-2013
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3276,7 +3308,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4875657/power-point-with-audio-plays-fine-in-ppt-but-gets
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3420,7 +3452,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4801893/no-text-converter-is-installed-for-this-type-of-fi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3469,7 +3501,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4766879/want-to-retreive-a-power-point-file-lost-after-err
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3485,7 +3517,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4765297/power-point-presentations-statistics-in-office-200
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-02T05:24:21Z'
+- captured_at: '2026-12-02T18:06:56Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint

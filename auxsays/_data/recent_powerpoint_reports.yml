@@ -4,7 +4,47 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
+  classification: recent_report
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  release_window_key: microsoft-powerpoint|2611|20625.20174
+  report_date: '2026-12-02'
+  report_excerpt: Powerpoint has run into an error that is preventing it from working correctly. PowerPoint
+    will need to close as a result. how will it get repaired Powerpoint has run into an error that is
+    preventing it from working correctly. PowerPoint will need to close as a result. how will...
+  report_id: microsoft-powerpoint:c56a6c65b1363141
+  report_title: Powerpoint has run into an error that is preventing it from working correctly. PowerPoint
+    will need to close as a result. how will it get repaired
+  source_family: Microsoft Q&A
+  source_report_id: '6089236'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089236/powerpoint-has-run-into-an-error-that-is-preventin
+  strict_exclusion_reason: missing_powerpoint_version
+  window_build: '20625.20174'
+  window_start: '2026-12-01'
+  window_version: '2611'
+- attribution_state: not_established
+  captured_at: '2026-12-02T18:06:56Z'
+  classification: recent_report
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  release_window_key: microsoft-powerpoint|2611|20625.20174
+  report_date: '2026-12-02'
+  report_excerpt: power point is not working power point is not working my power point isn't working properly,
+    its not opening the ppt .
+  report_id: microsoft-powerpoint:ab59bf02247cf9ab
+  report_title: power point is not working
+  source_family: Microsoft Q&A
+  source_report_id: '6089075'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089075/power-point-is-not-working
+  strict_exclusion_reason: missing_powerpoint_version
+  window_build: '20625.20174'
+  window_start: '2026-12-01'
+  window_version: '2611'
+- attribution_state: not_established
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -20,10 +60,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086479/i-am-unable-to-open-any-ppt-in-power-point
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20142'
+  window_end: '2026-12-01'
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -39,10 +80,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6085273/my-ppt-is-not-opening-iam-unable-to-open-any-ppt-i
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20142'
+  window_end: '2026-12-01'
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -59,10 +101,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6081448/error-will-open-the-power-point
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20142'
+  window_end: '2026-12-01'
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -80,6 +123,7 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6080659/i-cannot-open-microsoft-office-powerpoint-and-word
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20142'
+  window_end: '2026-12-01'
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
@@ -104,7 +148,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -124,7 +168,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -144,7 +188,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -183,7 +227,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -204,7 +248,7 @@ reports:
   window_start: '2026-11-17'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -224,7 +268,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -265,7 +309,7 @@ reports:
   window_start: '2026-11-10'
   window_version: '2610'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -995,7 +1039,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1017,7 +1061,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1060,7 +1104,7 @@ reports:
   window_start: '2025-01-30'
   window_version: '2501'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1081,7 +1125,7 @@ reports:
   window_start: '2024-12-05'
   window_version: '2411'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1145,7 +1189,7 @@ reports:
   window_start: '2024-11-12'
   window_version: '2410'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1166,7 +1210,7 @@ reports:
   window_start: '2024-05-14'
   window_version: '2404'
 - attribution_state: not_established
-  captured_at: '2026-12-02T05:24:21Z'
+  captured_at: '2026-12-02T18:06:56Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
