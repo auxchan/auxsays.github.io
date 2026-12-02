@@ -234,6 +234,11 @@ def check_fingerprint() -> None:
     nrows = rows(N, pid=OTHER, version="26H2")
     erows = rows(N, pid=OTHER, version="25H2-e")
     wbase = ao.fingerprint(win, win_rows, source_facts=FACTS, population=wpop(nrows, erows))
+    # A LOWER build on another train: only the train comparison keeps it out (C1 review SHOULD-1).
+    older_train = rec("24H2", pid=OTHER, target_build="26100.4946")
+    orows = rows(N, pid=OTHER, version="24H2")
+    opop = lambda older: ao.population_from([(win, win_rows), (older_train, older)])  # noqa: E731
+    obase = ao.fingerprint(win, win_rows, source_facts=FACTS, population=opop(orows))
     ignored = {
         "a row of a later release": ao.fingerprint(r, rs, source_facts=FACTS, population=ao.population_from(
             [(r, rs), (sibling, sib2), (later, later_rows[:-1]), (odd, odd_rows)])) == base2,
@@ -242,6 +247,8 @@ def check_fingerprint() -> None:
              (odd, odd_rows)])) == base2,
         "a row of a higher build on another train": ao.fingerprint(
             win, win_rows, source_facts=FACTS, population=wpop(nrows[:-1], erows)) == wbase,
+        "a row of a lower build on another train": ao.fingerprint(
+            win, win_rows, source_facts=FACTS, population=opop(orows[:-1])) == obase,
         "a tracker record of another page's row": ao.fingerprint(r, rs, source_facts=af.DatedFacts(
             {sib2[0]["source_url"]: {"key": sib2[0]["source_url"], "state": "closed"}}, AS_OF),
             population=pop2) == base2,
