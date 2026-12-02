@@ -705,7 +705,7 @@ auxsays/scripts/tests/test_assessment_facts.py = 55
 # basis and wording under the authority's precedence; QA's output codes never block a deploy; the single-writer rule
 # of the shared writeback in a real git round trip; the publish gate's refusal of compiled files and the private
 # component's names; one call site, no live weigher and only the import lane naming the file. Offline; needs git.
-auxsays/scripts/tests/test_assessment_output.py = 32
+auxsays/scripts/tests/test_assessment_output.py = 34
 # The import lane of that file (R3-SEC): installed only when every independent check passes (whole file refused for
 # one bad entry, byte-canonical, no private names, never older than the installed file), a refusal never touches the
 # tracked file, bare-script run with
