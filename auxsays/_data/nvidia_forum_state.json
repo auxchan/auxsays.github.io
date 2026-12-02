@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-11-30T17:26:58Z",
+    "at": "2026-12-02T03:50:05Z",
     "outcome": "ok",
-    "requests": 9
+    "requests": 11
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,12 +117,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
-      "deferred": {
-        "first_deferred_at": "2026-11-30T05:13:52Z",
-        "queued_at": "2026-11-30T05:13:52Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -144,35 +138,11 @@
         ]
       ]
     },
-    "588913": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1785317555,
-      "deferred": {
-        "first_deferred_at": "2026-11-30T17:26:58Z",
-        "queued_at": "2026-11-30T17:26:58Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
-      "title_versions": [
-        "610.62"
-      ],
-      "window": []
-    },
     "590188": {
       "community_id": 39,
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
-      "deferred": {
-        "first_deferred_at": "2026-11-30T05:13:52Z",
-        "queued_at": "2026-11-30T05:13:52Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -194,6 +164,24 @@
         ]
       ]
     },
+    "590228": {
+      "community_id": 13,
+      "community_slug": "game-ready-drivers",
+      "created": 1788259998,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T03:50:05Z",
+        "queued_at": "2026-12-02T03:50:05Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "Hitman: World of Assassination (Steam) started crashing after NVIDIA driver 616.56",
+      "title_versions": [
+        "616.56"
+      ],
+      "window": []
+    },
     "590373": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -202,6 +190,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T03:50:05Z",
+        "queued_at": "2026-12-02T03:50:05Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -320,6 +314,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T03:50:05Z",
+        "queued_at": "2026-12-02T03:50:05Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -353,7 +353,7 @@
         "first_deferred_at": "2026-11-30T17:26:58Z",
         "queued_at": "2026-11-30T17:26:58Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -371,6 +371,12 @@
         "replies_not_embedded"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T03:50:05Z",
+        "queued_at": "2026-12-02T03:50:05Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1795920875,
@@ -492,22 +498,16 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-11-30T17:26:58Z",
-        "queued_at": "2026-11-30T17:26:58Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
-      "last_activity": 1795562125,
-      "last_read_at": "2026-11-24T23:35:40Z",
+      "last_activity": 1796065076,
+      "last_read_at": "2026-12-02T03:50:38Z",
       "staff": true,
       "title": "GeForce GRD 621.14 Feedback Thread (Released 11/4/26)",
       "title_versions": [
         "621.14"
       ],
-      "total_rows": 99,
+      "total_rows": 96,
       "window": [
         [
           3635059,
@@ -524,14 +524,6 @@
         [
           3633608,
           1794522610
-        ],
-        [
-          3633524,
-          1794492989
-        ],
-        [
-          3633521,
-          1794492482
         ],
         [
           3633501,
@@ -608,6 +600,14 @@
         [
           3633066,
           1794154118
+        ],
+        [
+          3633062,
+          1794153267
+        ],
+        [
+          3633052,
+          1794147778
         ]
       ]
     },
@@ -672,12 +672,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-11-30T17:26:58Z",
-        "queued_at": "2026-11-30T17:26:58Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -959,6 +953,12 @@
         "replies_not_embedded"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T03:50:05Z",
+        "queued_at": "2026-12-02T03:50:05Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796056502,
@@ -1104,6 +1104,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
+      "deferred": {
+        "first_deferred_at": "2026-12-02T03:50:05Z",
+        "queued_at": "2026-12-02T03:50:05Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,

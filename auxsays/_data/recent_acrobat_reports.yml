@@ -844,6 +844,25 @@ reports:
   window_start: '2020-02-11'
   window_version: 20.006.20034
 - attribution_state: not_established
+  captured_at: '2026-12-02T02:17:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.021.20056|19.021.20056
+  report_date: '2019-11-14'
+  report_excerpt: Acrobat Pro DC keeps crashing with the most recent update It crashed when PDF was created
+    (from INDD) - not responding
+  report_id: adobe-acrobat-pro:942999442a85f5db
+  report_title: Acrobat Pro DC keeps crashing with the most recent update
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-keeps-crashing-with-the-most-recent-update-1241682
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20056
+  window_end: '2019-12-10'
+  window_start: '2019-11-13'
+  window_version: 19.021.20056
+- attribution_state: not_established
   captured_at: '2026-09-09T03:32:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -1717,6 +1736,26 @@ reports:
   source_family: adobe community bug report
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-64bit-cannot-print-after-jan-update-1525190
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.011.20039
+  window_end: '2022-03-07'
+  window_start: '2022-01-11'
+  window_version: 21.011.20039
+- attribution_state: not_established
+  captured_at: '2026-12-02T02:42:04Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.011.20039|21.011.20039
+  report_date: '2022-01-13'
+  report_excerpt: Adobe Acrobat 2020 Opening Old Files If I go to open a new file and Adobe is not already
+    open, Adobe will freeze and open files that I have not opened in months. It is specifcally two files
+    that open every single time I do this. Is there a way to prevent this from happening...
+  report_id: adobe-acrobat-reader:03dd2c191d61bedf
+  report_title: Adobe Acrobat 2020 Opening Old Files
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-2020-opening-old-files-1525188
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 21.011.20039
   window_end: '2022-03-07'

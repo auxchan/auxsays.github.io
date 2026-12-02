@@ -122950,3 +122950,815 @@ evidence:
   title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-19-021-20061-adobe-community-bug-report-https-community-adobe-com-questions-9-there-was-a-raise-without-a-handler-acrobat-pro-dc-19-021
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20061
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/there-was-a-raise-without-a-handler-acrobat-pro-dc-19-021-20061-1243694
+  parent_title: There was a RAISE without a handler - Acrobat Pro DC 19.021.20061
+  report_title: There was a RAISE without a handler - Acrobat Pro DC 19.021.20061
+  report_text_excerpt: There was a RAISE without a handler - Acrobat Pro DC 19.021.20061 I am getting this error in Acrobat Pro DC 19.021.20061, then the application just quits. Doing a search in the forum, I see this issue multiple times and each of them say that the issue is fixed with an update...
+  captured_at: '2026-12-02T02:17:19Z'
+  source_date: '2020-02-04'
+  target_release_date: '2019-12-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20061
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 78affc5d39b9ad495115bf18da99def0a0d2a55a160a05c81e297592544aa74f
+  title_dedup_sha256: dbe11a8b4e73a32513b6986a2ca8cd6bf177d0f32ef645a79808b1fa24839dce
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-19-021-20056-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-after-newest-update-19-021-20056-when-addi
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-after-newest-update-19-021-20056-when-adding-more-than-one-pdf-file-to-another-1241871
+  parent_title: Acrobat crashes after newest update (19.021.20056) when adding more than one PDF file to another.
+  report_title: Acrobat crashes after newest update (19.021.20056) when adding more than one PDF file to another.
+  report_text_excerpt: Acrobat crashes after newest update (19.021.20056) when adding more than one PDF file to another. Adobe Acrobat keeps crashing generally every other time I attempt to insert a file, and I wonder if it's Adobe or a Windows update that's causing the problem. I can't find any...
+  captured_at: '2026-12-02T02:17:19Z'
+  source_date: '2019-11-22'
+  target_release_date: '2019-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20056
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7c87822c4917b70ef8ae7c3b83a25cc80cdc57fcf84e34f40a872ac2867f336e
+  title_dedup_sha256: a17ffb0889029e54c8fe4b3ed72584288d4a0db3a27b9c081fe855e37e0ab5f2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20099-adobe-community-bug-report-https-community-adobe-com-questions-9-reader-dc-unable-to-print-some-pdfs-since-21-007-20099-upd
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20099
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/reader-dc-unable-to-print-some-pdfs-since-21-007-20099-update-1266219
+  parent_title: Reader DC Unable to Print Some PDFs since 21.007.20099 update
+  report_title: Reader DC Unable to Print Some PDFs since 21.007.20099 update
+  report_text_excerpt: Reader DC Unable to Print Some PDFs since 21.007.20099 update We have mulitple Win10 machines trying to print and some documents fail to print and some print. I have tried printing the documents with issues from chrome and they print just fine. Is there a resolution to this or...
+  captured_at: '2026-12-02T02:42:04Z'
+  source_date: '2021-12-13'
+  target_release_date: '2021-10-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20099
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d0a72fc311df2a8fcb3b96a18955080c2dc22c2450ec8cb8bc4f7b46422adec6
+  title_dedup_sha256: 19d0854626e44dbb7d8379d0ecfd8ec084a16560237abc792d627f36719fe01d
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-007-20099-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-and-reader-october-21-updates-are-live-issu
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20099
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-and-reader-october-21-updates-are-live-issues-1524566
+  parent_title: Adobe Acrobat and Reader - October' 21 updates are Live! - Issues
+  report_title: Adobe Acrobat and Reader - October' 21 updates are Live! - Issues
+  report_text_excerpt: '...completely? So i thought fair enough the 64bit update from today has probably fixed the issues. Nope. Downloaded and installed 21.007.20099, within a minute of opening adobe reader the computer BSOD again. No i dont have the option to go to 32 bit. I''m not sure what...'
+  captured_at: '2026-12-02T02:42:04Z'
+  source_date: '2021-10-12'
+  target_release_date: '2021-10-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20099
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7a3530fd12c773c0c593845638f39054a29c285700e37765a510537ca68e53d7
+  title_dedup_sha256: fd2c065ca228390806fa7a93ff199b5a53673455f24723125f56d11f7956127b
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20099-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-crash-when-attaching-module-to-pr
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20099
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-crash-when-attaching-module-to-provide-the-dylib-path-for-my-etoken-1524603
+  parent_title: Adobe Acrobat Reader DC crash when attaching module to provide the dylib path for my etoken
+  report_title: Adobe Acrobat Reader DC crash when attaching module to provide the dylib path for my etoken
+  report_text_excerpt: '...Acrobat Reader DC.app/Contents/MacOS/AdobeReader Identifier: com.adobe.Reader Version: 21.007.20099 (21.007.20099) Code Type: X86-64 (Translated) Parent Process: ??? [1] User ID: 501 Date/Time: 2021-10-16 19:28:57.688 +0300 OS Version: macOS 11.6 (20G165) Report Version:...'
+  captured_at: '2026-12-02T02:42:04Z'
+  source_date: '2021-10-16'
+  target_release_date: '2021-10-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20099
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 996719e01f978b1c1579b97d1043af5d3269e7ddadb7b580b522246d8898bd76
+  title_dedup_sha256: c13937cc9bf06e96f1d1015caa67a75bea27ecae39a07f4fb821264a533ead96
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20099-adobe-community-bug-report-https-community-adobe-com-questions-12-3d-rendering-regression-with-21-007-20099-1524664
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20099
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/3d-rendering-regression-with-21-007-20099-1524664
+  parent_title: 3d rendering regression  with 21.007.20099
+  report_title: 3d rendering regression  with 21.007.20099
+  report_text_excerpt: '3d rendering regression with 21.007.20099 1) macOS: Adobe Reader DC 21.007.20099 does not handle correctly retina resolution when displaying a PDF containing a 3D annotation when OpenGL 1.4 is used. When the software rendering is used, there is no problem but we loose hardware...'
+  captured_at: '2026-12-02T02:42:04Z'
+  source_date: '2021-10-26'
+  target_release_date: '2021-10-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20099
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3a3cac98a8040abbb1b4f824ed4fc3ebc963a0a7dbcdfd5ee1217c39b898a230
+  title_dedup_sha256: 4477661974ffd44afa86e3b12d79f27ce447d200c65bc22ff51bb2521d40a345
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-20-004-30017-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-event-1000-errors-1266504
+  product_id: adobe-acrobat-reader
+  update_version: 20.004.30017
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-event-1000-errors-1266504
+  parent_title: Acrobat Event 1000 Errors
+  report_title: Acrobat Event 1000 Errors
+  report_text_excerpt: Acrobat Event 1000 Errors I'm experiencing issues with Acrobat Std 2020 (Release (Classic) | Version 2020.004.30017) I have many events over the last month, EVENT 1000, detail below with troubleshooting steps taken so far. Symptom 1 If I try to quick print from Outlook 2010,...
+  captured_at: '2026-12-02T02:42:04Z'
+  source_date: '2021-12-27'
+  target_release_date: '2021-10-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.004.30017
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6f3a252293d01be4949ee9481da4a8e650a76edf774aa7fe3a9236a24ed14d87
+  title_dedup_sha256: 8ec275addc5540c57876591c2102f7df25fc8a5b6484e28e55c701f7b58c21db
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: comfyui-0-46-0-github-issue-18086
+  product_id: comfyui
+  update_version: 0.46.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18086
+  parent_title: Dynamic VRAM pins the text encoder to GPU, leaving nothing for the diffusion model (MiniMax H3, 24 GB)
+  report_title: Dynamic VRAM pins the text encoder to GPU, leaving nothing for the diffusion model (MiniMax H3, 24 GB)
+  report_text_excerpt: 'Dynamic VRAM pins the text encoder to GPU, leaving nothing for the diffusion model (MiniMax H3, 24 GB) ### Expected Behavior A MiniMax H3 fl2va workflow that fits in 24 GB loads the diffusion model to GPU and samples normally. ### Actual Behavior The text encoder is loaded to...'
+  captured_at: '2026-12-02T03:14:28Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-11-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.46.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.46.0
+  matched_field: report_text
+  matched_context: '...### Other - Windows 11, RTX 4090 24 GB (24,564 MB total), 128 GB RAM - ComfyUI 0.46.0 (18a5c7661), comfy-aimdo 0.6.0 - PyTorch 2.7.0+cu128'
+  excerpt_norm_sha256: 926bed9c0e4893993b7a525596d6041d52ebe0afada25e679feb224394a204a2
+  title_dedup_sha256: 06136676c0da545ea6d514744ae28faeff9c71013378905405c4c8242610aa58
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-45-0-github-issue-18087
+  product_id: comfyui
+  update_version: 0.45.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18087
+  parent_title: RAM pressure cache can cause cgroup OOM before the first uncached node
+  report_title: RAM pressure cache can cause cgroup OOM before the first uncached node
+  report_text_excerpt: 'RAM pressure cache can cause cgroup OOM before the first uncached node ### Expected Behavior When a prompt starts under RAM pressure, give the executor a chance to reclaim unused outputs from earlier prompts before running the first uncached node. If a workflow still cannot...'
+  captured_at: '2026-12-02T03:14:28Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.45.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: out of memory
+  workflow_area: GPU and system memory
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.45.0
+  matched_field: report_text
+  matched_context: '...execution/caching.py#L531-L562) ### Steps to Reproduce Observed on ComfyUI **v0.45.0 (`989d93d`)**, Linux/Kubernetes with cgroup v2, a 200 GiB memory cap, no swap,...'
+  excerpt_norm_sha256: 800597297993f9c0402a9593a1ab3bd1838c7a61b315491e0357db0b8c275365
+  title_dedup_sha256: fbca013f1fb329f7c5175bd6b1859a26497bce3b814aca18a8dfa2fb1dcbff6a
+  issue_bucket: out of memory
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-02T03:18:05Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6087342-question-6087342
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087342/windows-11-show-desktop-button-at-the-far-right-of
+  parent_title: Windows 11 "Show Desktop" Button at the Far Right of the Taskbar Stops Working Properly - Microsoft Q&A
+  report_title: Windows 11 "Show Desktop" Button at the Far Right of the Taskbar Stops Working Properly - Microsoft Q&A
+  report_text_excerpt: Windows 11 "Show Desktop" Button at the Far Right of the Taskbar Stops Working Properly - Microsoft Q&A I encountered an issue with the "Show Desktop" button located at the far-right corner of the Windows 11 taskbar. Normally, clicking this small area at the far-right end of...
+  captured_at: '2026-12-02T03:25:12Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ad679740dffa6b62ec13a06fdf0e1d80b47477805e6213db28c26db87279f47e
+  title_dedup_sha256: 59334fa0640ac0ce958687817f9a45ab99818199e19e15521fbf0549b2556ff5
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6087438-question-6087438
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087438/microsoft-family-safety-second-windows-11-pc-not-d
+  parent_title: Microsoft Family Safety – second Windows 11 PC not detected, screen time limits not working, Event ID 454 (0x86000002) - Microsoft Q&A
+  report_title: Microsoft Family Safety – second Windows 11 PC not detected, screen time limits not working, Event ID 454 (0x86000002) - Microsoft Q&A
+  report_text_excerpt: Microsoft Family Safety – second Windows 11 PC not detected, screen time limits not working, Event ID 454 (0x86000002) - Microsoft Q&A Hello, I have two Windows 11 computers used by my 14-year-old son. Microsoft Family Safety works correctly on the first computer, but the...
+  captured_at: '2026-12-02T03:25:12Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10075'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f8524b1fe0135c9868815d308b5b4ede55dc589d7727e781d0957f4ca2335132
+  title_dedup_sha256: 6925e86694678879d04999dca5141e16c8e8c52ccf7170eb61fcc968ab4be8a9
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3633052
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592433/geforce-grd-62114-feedback-thread-released-11426/?comment=3633052
+  parent_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_text_excerpt: I recently encountered a multi monitor wake up issue after updating my NVIDIA graphics driver to version 621.01 and then 621.14. I thought 621.14 would fix it but it won't. The problem is that when my monitors wakes up from lock screen, only my secondary monitor turns on....
+  captured_at: '2026-12-02T03:50:46Z'
+  source_date: '2026-11-08T14:22:58Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...multi monitor wake up issue after updating my NVIDIA graphics driver to version 621.01 and then 621.14. I thought 621.14 would fix it but it won''t. The problem is tha...'
+  excerpt_norm_sha256: 0566c8761576b2957adfb557e052d1fe230780c72f970c29935db3dfc23ec685
+  title_dedup_sha256: 5ed9045128af1fb603384e902a5e090ca835b2503a4677d30f78c0aaa8a49239
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3633052
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592433/geforce-grd-62114-feedback-thread-released-11426/?comment=3633052
+  parent_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_text_excerpt: I recently encountered a multi monitor wake up issue after updating my NVIDIA graphics driver to version 621.01 and then 621.14. I thought 621.14 would fix it but it won't. The problem is that when my monitors wakes up from lock screen, only my secondary monitor turns on....
+  captured_at: '2026-12-02T03:50:46Z'
+  source_date: '2026-11-08T14:22:58Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...y troubleshooting by just returning to older graphics driver version, and it is 617.42. I did not have this issue a few weeks ago on older driver versions until the d...'
+  excerpt_norm_sha256: 0566c8761576b2957adfb557e052d1fe230780c72f970c29935db3dfc23ec685
+  title_dedup_sha256: 5ed9045128af1fb603384e902a5e090ca835b2503a4677d30f78c0aaa8a49239
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3633316
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592433/geforce-grd-62114-feedback-thread-released-11426/?comment=3633316
+  parent_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_text_excerpt: There is a issue with the 620 drivers and display ports, I have tried the different versions of 620 and all had similar results. HDMI is non issue on my tests. I rolled back to 617.42 also made sure Clean Install all good with that version. Maybe take some guys off doing AI...
+  captured_at: '2026-12-02T03:50:46Z'
+  source_date: '2026-11-10T17:08:44Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...20 and all had similar results. HDMI is non issue on my tests. I rolled back to 617.42 also made sure Clean Install all good with that version. Maybe take some guys o...'
+  excerpt_norm_sha256: 715dc5e4e73fd9cef624268abf811841aea1cd4c609ff82b32b3f71742c38411
+  title_dedup_sha256: 5ed9045128af1fb603384e902a5e090ca835b2503a4677d30f78c0aaa8a49239
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3633052
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592433/geforce-grd-62114-feedback-thread-released-11426/?comment=3633052
+  parent_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_text_excerpt: I recently encountered a multi monitor wake up issue after updating my NVIDIA graphics driver to version 621.01 and then 621.14. I thought 621.14 would fix it but it won't. The problem is that when my monitors wakes up from lock screen, only my secondary monitor turns on....
+  captured_at: '2026-12-02T03:52:01Z'
+  source_date: '2026-11-08T14:22:58Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...y troubleshooting by just returning to older graphics driver version, and it is 617.42. I did not have this issue a few weeks ago on older driver versions until the d...'
+  excerpt_norm_sha256: 0566c8761576b2957adfb557e052d1fe230780c72f970c29935db3dfc23ec685
+  title_dedup_sha256: 5ed9045128af1fb603384e902a5e090ca835b2503a4677d30f78c0aaa8a49239
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3633316
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592433/geforce-grd-62114-feedback-thread-released-11426/?comment=3633316
+  parent_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_title: GeForce GRD 621.14 Feedback Thread (Released 11/4/26)
+  report_text_excerpt: There is a issue with the 620 drivers and display ports, I have tried the different versions of 620 and all had similar results. HDMI is non issue on my tests. I rolled back to 617.42 also made sure Clean Install all good with that version. Maybe take some guys off doing AI...
+  captured_at: '2026-12-02T03:52:01Z'
+  source_date: '2026-11-10T17:08:44Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...20 and all had similar results. HDMI is non issue on my tests. I rolled back to 617.42 also made sure Clean Install all good with that version. Maybe take some guys o...'
+  excerpt_norm_sha256: 715dc5e4e73fd9cef624268abf811841aea1cd4c609ff82b32b3f71742c38411
+  title_dedup_sha256: 5ed9045128af1fb603384e902a5e090ca835b2503a4677d30f78c0aaa8a49239
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14278
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14278
+  parent_title: Audio monitor doesn't reflect advanced audio adjustments
+  report_title: Audio monitor doesn't reflect advanced audio adjustments
+  report_text_excerpt: '7 ### Other OS _No response_ ### OBS Studio Version 33.0.1 ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL N/A ### OBS Studio Crash Log URL _No response_ ### Expected Behavior The monitoring of audio output should match whatever configuration and filters is set to it'
+  captured_at: '2026-12-02T03:57:07Z'
+  source_date: '2026-12-01'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 5f272758c1f8067d7fba1c13f5ea87e22be35744635d3b26792dbb887e2a4757
+  title_dedup_sha256: 9cd33563a7ec93d5c14f5d2e70fa872720d56831bbc70a56091edfe5edbda231
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-1-github-issue-14278
+  product_id: obs-studio
+  update_version: 33.0.1
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14278
+  parent_title: Audio monitor doesn't reflect advanced audio adjustments
+  report_title: Audio monitor doesn't reflect advanced audio adjustments
+  report_text_excerpt: '### Operating System Info macOS 27 ### Other OS _No response_ ### OBS Studio Version 33.0.1 ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL N/A ### OBS Studio Crash Log URL _No response_ ### Expected Behavior The monitoring of audio output should match whatever'
+  captured_at: '2026-12-02T04:03:36Z'
+  source_date: '2026-12-01'
+  patch_version_matched: true
+  matched_version: 33.0.1
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 0b72f46e77c29e2368ab528e6b6dc7bde8473d09c63ee11a14bff57d0925a8b2
+  title_dedup_sha256: 9cd33563a7ec93d5c14f5d2e70fa872720d56831bbc70a56091edfe5edbda231
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
