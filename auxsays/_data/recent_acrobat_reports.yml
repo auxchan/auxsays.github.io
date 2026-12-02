@@ -844,7 +844,7 @@ reports:
   window_start: '2020-02-11'
   window_version: 20.006.20034
 - attribution_state: not_established
-  captured_at: '2026-12-02T02:17:19Z'
+  captured_at: '2026-12-02T11:01:16Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -862,6 +862,45 @@ reports:
   window_end: '2019-12-10'
   window_start: '2019-11-13'
   window_version: 19.021.20056
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:01:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.021.20049|19.021.20049
+  report_date: '2019-10-25'
+  report_excerpt: Acrobat pro DC freeze at startup Windows 7 professional Happens everytime now. Screenshot
+    from when I´m shutting down. Help?
+  report_id: adobe-acrobat-pro:8e23b06ace069e6c
+  report_title: Acrobat pro DC freeze at startup Windows 7 professional
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-freeze-at-startup-windows-7-professional-1240970
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20049
+  window_end: '2019-11-13'
+  window_start: '2019-10-24'
+  window_version: 19.021.20049
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:01:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.021.20048|19.021.20048
+  report_date: '2019-10-22'
+  report_excerpt: Acrobat Pro DC running very slowly All of a sudden this week, my Acrobat Pro DC started
+    running very slowly. It hangs up and I have to wait forever for the program to become responsive again.
+    Didnt have this issue until just very recently. Any suggestions? I tried "Repair...
+  report_id: adobe-acrobat-pro:cc3723a1783892f4
+  report_title: Acrobat Pro DC running very slowly
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-running-very-slowly-1240839
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20048
+  window_end: '2019-10-24'
+  window_start: '2019-10-17'
+  window_version: 19.021.20048
 - attribution_state: not_established
   captured_at: '2026-09-09T03:32:08Z'
   classification: recent_report
@@ -1121,7 +1160,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-01T03:02:29Z'
+  captured_at: '2026-12-02T11:24:19Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1642,6 +1681,27 @@ reports:
   window_start: '2023-10-17'
   window_version: 23.006.20360
 - attribution_state: not_established
+  captured_at: '2026-12-02T11:24:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.003.20322|22.003.20322
+  report_date: '2023-02-28'
+  report_excerpt: 'Interactive PDF Acrobat Reader error: You cannot save a completed copy of this form
+    on your computer Hi guys I have created an interactive form in Adobe InDesign 2023. The form opens
+    to full screen and is designed to get the viewer to enter details in four steps/pages....'
+  report_id: adobe-acrobat-reader:44230c97baa737e7
+  report_title: 'Interactive PDF Acrobat Reader error: You cannot save a completed copy of this form on
+    your computer'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/interactive-pdf-acrobat-reader-error-you-cannot-save-a-completed-copy-of-this-form-on-your-computer-1279457
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20322
+  window_end: '2023-03-22'
+  window_start: '2023-02-16'
+  window_version: 22.003.20322
+- attribution_state: not_established
   captured_at: '2026-11-30T04:03:18Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -1761,6 +1821,46 @@ reports:
   window_end: '2022-03-07'
   window_start: '2022-01-11'
   window_version: 21.011.20039
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:24:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.007.20091|21.007.20091
+  report_date: '2021-09-22'
+  report_excerpt: 'RdrServicesUpdater.exe error 0xc0000142 when Reader exits It seems that there are lots
+    of problems lately with Reader and updater, but no clear patterns emerging. We are seeing this for
+    a single Server 2012R2 RDS server, and the process appears to be as follows: Open Adobe...'
+  report_id: adobe-acrobat-reader:94b29c4e94c2c89e
+  report_title: RdrServicesUpdater.exe error 0xc0000142 when Reader exits
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/rdrservicesupdater-exe-error-0xc0000142-when-reader-exits-1524397
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.007.20091
+  window_end: '2021-09-29'
+  window_start: '2021-09-14'
+  window_version: 21.007.20091
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:24:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.005.20054|21.005.20054
+  report_date: '2021-06-24'
+  report_excerpt: 'Adobe Reader 2020 classic track crashes when printing multiple documents via Windows
+    Explorer Hi all, I am wondering if anyone has experienced the following issue: When I select multiple
+    documents in windows explorer (max 15), rightclick them and then choose Print, Adobe...'
+  report_id: adobe-acrobat-reader:7c602bb1912eb475
+  report_title: Adobe Reader 2020 classic track crashes when printing multiple documents via Windows Explorer
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-2020-classic-track-crashes-when-printing-multiple-documents-via-windows-explorer-1523933
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.005.20054
+  window_end: '2021-07-13'
+  window_start: '2021-06-23'
+  window_version: 21.005.20054
 - attribution_state: not_established
   captured_at: '2026-09-09T10:35:29Z'
   classification: recent_report

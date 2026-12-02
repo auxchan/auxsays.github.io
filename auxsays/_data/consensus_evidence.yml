@@ -123762,3 +123762,662 @@ evidence:
   title_dedup_sha256: 9cd33563a7ec93d5c14f5d2e70fa872720d56831bbc70a56091edfe5edbda231
   issue_bucket: audio mixer or routing issues
   facts_rule_version: v1
+- id: acrobat-19-021-20049-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-crashes-attempting-to-create-pdf-using-micr
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20049
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-attempting-to-create-pdf-using-microsoft-office-365-1241427
+  parent_title: Acrobat Pro DC crashes attempting to create PDF using Microsoft Office 365
+  report_title: Acrobat Pro DC crashes attempting to create PDF using Microsoft Office 365
+  report_text_excerpt: '...iteration of Microsoft Office 365''s Outlook or Word simply crash Acrobat Pro DC Version 2019.021.20049. One file-saving progress bar increment is seen, then poof! All signs of Acrobat disappear. Trying it the other way around, a Word .docx file can be imported into...'
+  captured_at: '2026-12-02T11:01:16Z'
+  source_date: '2019-11-07'
+  target_release_date: '2019-10-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20049
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6b0b101457485b0451e03fedd5bf87fc79020616c80dc0ed220f633aaedd291e
+  title_dedup_sha256: 75d98132f3f9c7f541351f88dbb47203848e5aac36be57fed5b279500d7e85a3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20049-adobe-community-bug-report-https-community-adobe-com-questions-9-export-pdf-to-ms-word-work-on-some-and-not-others-1241382
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20049
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/export-pdf-to-ms-word-work-on-some-and-not-others-1241382
+  parent_title: Export PDF to MS Word work on some and not others
+  report_title: Export PDF to MS Word work on some and not others
+  report_text_excerpt: Export PDF to MS Word work on some and not others Hi Community, I just received Acrobat Pro DC version 2019.021.20049, version file version 19.021.20049.27333 I have a lot of PDF files that I need to convert to MS Word. I am able to convert some of the PDF files but some...
+  captured_at: '2026-12-02T11:01:16Z'
+  source_date: '2019-11-05'
+  target_release_date: '2019-10-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20049
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cc5c8f9859f9df5e4a48b12e94de1dbde0e3d127e0d9b348bd804e94df7c06c4
+  title_dedup_sha256: 15e15a65d3155c62c1f19f31e3524d6447a09c794db8f28453990d4527061d32
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-19-021-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-std-dc-addin-keeps-crashing-outlook-1240913
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-std-dc-addin-keeps-crashing-outlook-1240913
+  parent_title: Acrobat Std DC addin keeps crashing Outlook
+  report_title: Acrobat Std DC addin keeps crashing Outlook
+  report_text_excerpt: '...Verions used: MS Office 365 ProPlus version 16.0.12026.20334 Adobe Acrobat DC version 19.021.20048 Both of the above software have been fully updated, and the laptop is brand new (ie: a clean installation of Windows 10 Pro x64, a new profile, etc). The event log error...'
+  captured_at: '2026-12-02T11:01:16Z'
+  source_date: '2019-10-24'
+  target_release_date: '2019-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: aa213cb26292e49e941dc25555b283f38deea0d2f10b1534d704b5561afb7e91
+  title_dedup_sha256: 23983ab9ea426e621b4bd7d61611937c173e83ff16ba9fc3fbf1ed14a066b13f
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20036-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-error-installation-error-1239619
+  product_id: adobe-acrobat-pro
+  update_version: 19.012.20036
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-error-installation-error-1239619
+  parent_title: Acrobat DC Error installation Error
+  report_title: Acrobat DC Error installation Error
+  report_text_excerpt: '...----------- Payload: Adobe Acrobat DC 19.12.20036.0 Acrobat DC/Acrobat DC Installer.pkg_19.012.20036 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer Acrobat DC/Acrobat DC Installer.pkg failed with exit...'
+  captured_at: '2026-12-02T11:01:16Z'
+  source_date: '2019-09-18'
+  target_release_date: '2019-08-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.012.20036
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6f82b257b619cfaeb2d5a348f804adf1a1dd0d934e3b13f9959c8a1221b7af5a
+  title_dedup_sha256: a386c72673482a6b555316a29d030622c5994470bbc2de57086349e21038202b
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20099-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-on-macos-still-crashing-with-multiple-monitors-123
+  product_id: adobe-acrobat-pro
+  update_version: 19.010.20099
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-on-macos-still-crashing-with-multiple-monitors-1235865
+  parent_title: 'Acrobat on macOS: still crashing with multiple monitors'
+  report_title: 'Acrobat on macOS: still crashing with multiple monitors'
+  report_text_excerpt: 'Acrobat on macOS: still crashing with multiple monitors Hello guys, Acrobat is STILL crashing when using monitors... When are you fixing this? Sorry but I have to use another PDF program... macOS: 10.14.1 Acrobat Pro DC: 19.010.20099 Thanks!'
+  captured_at: '2026-12-02T11:01:16Z'
+  source_date: '2019-04-10'
+  target_release_date: '2019-04-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.010.20099
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7137cfb85d4ea287a355b158b44a8d49e64ef59a14f75eff03203bc9966d15af
+  title_dedup_sha256: de32e165f262a3a023ed3229528c6f18fa3cdd1cc24390c9cb92b8616ea872c7
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20095-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-freezes-when-password-protecting-windows
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20095
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-freezes-when-password-protecting-windows-10-1264158
+  parent_title: adobe acrobat dc freezes when password protecting windows 10
+  report_title: adobe acrobat dc freezes when password protecting windows 10
+  report_text_excerpt: '...to close the frozen program. Publisher: Adobe Systems Incorporated, Installed Date: Sep 30, 2021 Size: 6.7 GB Version: 21.007.20095 Adobe Acrobat DC Note: When the issue happens the Password Protect is completely whited out. Publisher: Adobe Systems Incorporated,...'
+  captured_at: '2026-12-02T11:24:19Z'
+  source_date: '2021-10-07'
+  target_release_date: '2021-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20095
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ff42feed69de831f9efa3799a00c2c0f6e05e6a317dff9084d8e673efff91913
+  title_dedup_sha256: 593d73f49a302259cf12bfcefd4a26d750ecc7a581939d92fcd5b5951f215051
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20095-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-cannot-open-in-protected-mode-due-to-an-inco
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20095
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-cannot-open-in-protected-mode-due-to-an-incompatibility-with-your-system-configuration-1524539
+  parent_title: adobe reader cannot open in protected mode due to an incompatibility with your system configuration.
+  report_title: adobe reader cannot open in protected mode due to an incompatibility with your system configuration.
+  report_text_excerpt: '...to proceed?" this is then backed up by two radio buttons. This is installed on WS2016 machine with Adobe Acrobat Reader DC (21.007.20095) (there are no further updates to apply) We would like Protected mode to remain in place and don''t wish to disable just to sort the issue...'
+  captured_at: '2026-12-02T11:24:19Z'
+  source_date: '2021-10-08'
+  target_release_date: '2021-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20095
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 54058b9a9fc0d642ce9adfe4600f71b8c3c46ceab9918f9ee998df3ffd797dc8
+  title_dedup_sha256: cddae1ab79855bc2e5f7e6f638bdbe4e4272c268bab2b154cbed2e668150a667
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-9-big-sur-11-6-and-acrobat-21-007-20091-crashing-anytime-sca
+  product_id: adobe-acrobat-reader
+  update_version: 21.007.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/big-sur-11-6-and-acrobat-21-007-20091-crashing-anytime-scanner-selected-to-create-a-pdf-1263468
+  parent_title: Big Sur 11.6 and Acrobat 21.007.20091 -- crashing anytime "scanner" selected to create a PDF
+  report_title: Big Sur 11.6 and Acrobat 21.007.20091 -- crashing anytime "scanner" selected to create a PDF
+  report_text_excerpt: Big Sur 11.6 and Acrobat 21.007.20091 -- crashing anytime "scanner" selected to create a PDF As soon as the "scanner" option is clicked when trying to create a new PDF, Acrobat crashes. Running Mac OS Big Sur 11.6 and Acrobat 21.007.20091. Unfortunately have already tried...
+  captured_at: '2026-12-02T11:24:19Z'
+  source_date: '2021-09-18'
+  target_release_date: '2021-09-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.007.20091
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e692ec1ba887cd507abd19b47c84df16cbd4bbfe646539839faf23d03f8d040a
+  title_dedup_sha256: 8cf777b2c00e6eb300df44dc3da3e83d52b6585cfb2a995ff9e5bdfea115e8f3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20145-adobe-community-bug-report-https-community-adobe-com-questions-12-i-can-t-install-the-fontpack-for-the-21-001-20145-adobe-a
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20145
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/i-can-t-install-the-fontpack-for-the-21-001-20145-adobe-acrobat-reader-dc-1523774
+  parent_title: I can't install the fontpack for the 21.001.20145 Adobe Acrobat reader DC.
+  report_title: I can't install the fontpack for the 21.001.20145 Adobe Acrobat reader DC.
+  report_text_excerpt: 'I can''t install the fontpack for the 21.001.20145 Adobe Acrobat reader DC. When I try to run the FontPack2100120135_XtdAlf, I get this error: I tried the adobe acrocleaner tool to removed any previous version and reinstalled Adobe Acrobat Reader but still keep getting the same...'
+  captured_at: '2026-12-02T11:24:19Z'
+  source_date: '2021-05-25'
+  target_release_date: '2021-03-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20145
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1ce872235cbdd8a01a2955eba27964cc603def9ab3fa592d63cec650420a83d0
+  title_dedup_sha256: c8a0d24520a76cec8dbb5366a9461b70b7f61e06bcea308d98bfd105a45354ee
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18112
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18112
+  parent_title: BiRefNet RemoveBackground – MIOpen BatchNorm Error (miopenStatusUnknownError) on AMD RX 6600 XT (ROCm)
+  report_title: BiRefNet RemoveBackground – MIOpen BatchNorm Error (miopenStatusUnknownError) on AMD RX 6600 XT (ROCm)
+  report_text_excerpt: 'BiRefNet RemoveBackground – MIOpen BatchNorm Error (miopenStatusUnknownError) on AMD RX 6600 XT (ROCm) ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-...'
+  captured_at: '2026-12-02T11:52:21Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...on RX 6600 XT (8GB VRAM) - ROCm: 7.14.0 - PyTorch: 2.12.0+rocm7.14.0 - ComfyUI: 0.47.0 ### Debug Logs ```powershell Node threw an error during execution. # ComfyU...'
+  excerpt_norm_sha256: f61e0a63379d7c4598db9fc05c9bee65fa5c290577858c1af8146fcabf907d6e
+  title_dedup_sha256: d39ac2bb009733440af0e6a0c482c44fdb22d0de09655c18477018fd3355fe3a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18118
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18118
+  parent_title: 'Wan VACE: skip the VACE blocks when every VACE strength is 0'
+  report_title: 'Wan VACE: skip the VACE blocks when every VACE strength is 0'
+  report_text_excerpt: 'Wan VACE: skip the VACE blocks when every VACE strength is 0 ### Feature Idea > This issue was written by Claude (AI). `VaceWanModel.forward_orig` (`comfy/ldm/wan/model.py`) runs the VACE branch on every forward pass: the VACE patch embedding and all VACE blocks (8 extra full...'
+  captured_at: '2026-12-02T11:52:21Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...aken on v0.46.4. `comfy/ldm/wan/model.py` has not changed since 2026-10-08, so v0.47.0 and current master (2026-12-02) run the same code path. This belongs in core b...'
+  excerpt_norm_sha256: e9e978aadf334229c727de97e25ef0d32fcb06895632cb8f0bf528fe2cae6404
+  title_dedup_sha256: 4cb6430102b4bbd9ed822d029b75cdbdd0b5727ba33601b113d715084f2c6ee5
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088285-how-can-i-appeal-a-microsoft-rewards-s
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088285/how-can-i-appeal-a-microsoft-rewards-suspension-an
+  parent_title: How can I appeal a Microsoft Rewards suspension and recover my points? - Microsoft Q&A
+  report_title: How can I appeal a Microsoft Rewards suspension and recover my points? - Microsoft Q&A
+  report_text_excerpt: How can I appeal a Microsoft Rewards suspension and recover my points? Hello, My Microsoft Rewards account has been suspended, and I do not know the specific reason. I have 56,020 points and a 304-day streak accumulated over approximately two years. I submitted support...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7f1b332774e53501437ef0d418eef6228af8d9c9a03c10a82cfcdd597e9e3d0e
+  title_dedup_sha256: de7bde5959495d395a832e765477dbf4fbf9c235c8b4c82803e76e06ffbba533
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-02T11:54:21Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6087622-question-6087622
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087622/severe-eye-strain-and-reduced-text-clarity-on-wind
+  parent_title: Severe eye strain and reduced text clarity on Windows 11 with NVIDIA RTX 5070 Ti compared to Intel Iris Xe - Microsoft Q&A
+  report_title: Severe eye strain and reduced text clarity on Windows 11 with NVIDIA RTX 5070 Ti compared to Intel Iris Xe - Microsoft Q&A
+  report_text_excerpt: Severe eye strain and reduced text clarity on Windows 11 with NVIDIA RTX 5070 Ti compared to Intel Iris Xe - Microsoft Q&A Hi everyone, I recently purchased a new desktop PC and have been experiencing significant eye strain and visual discomfort, even during ordinary desktop...
+  captured_at: '2026-12-02T12:03:16Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10075'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: network regression
+  workflow_area: networking
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 01d1ffa86f541268e1da62b48036e8aca53781d9fc46b73e88a7e3c6f0e5278d
+  title_dedup_sha256: a48771bad74a7a79d8dc4f2be31d304ece9612ef9a52b9705e06ae73c058df41
+  issue_bucket: network regression
+  facts_rule_version: v1

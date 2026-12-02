@@ -2,7 +2,7 @@
 layout: aux-update
 title: DaVinci Resolve 21 official update breakdown
 description: User reports matched to the DaVinci Resolve 21 release line, not to one exact release. They can be
-  about any release from 21 to 21.2; each exact release has its own page.
+  about any release from 21 to 21.2.1; each exact release has its own page.
 permalink: /updates/blackmagic-design/davinci-resolve/21/
 update_entry: true
 feed_hidden: false
@@ -35,7 +35,7 @@ official_patch_notes_capture_status: captured-from-official-blackmagic-support-a
 official_source_classification_note: Blackmagic's source is a vendor release page for the DaVinci Resolve 21 announcement.
   AUXSAYS links it as the official source, but has not captured a full structured patch-note body from that page.
 patch_file_size_status: not_provided_by_source
-update_channel_label: 'Release line: 21 to 21.2'
+update_channel_label: 'Release line: 21 to 21.2.1'
 quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 21 has 65 user reports found.'
 update_decision_label: INSUFFICIENT DATA
 update_decision_body: 'No verdict yet: 65 user reports are matched to this release line, but no problem in them
@@ -43,7 +43,7 @@ update_decision_body: 'No verdict yet: 65 user reports are matched to this relea
   this update.'
 source_freshness_note: ''
 record_note: This page is the 21 release line, not one exact update. Its user reports were matched to "DaVinci Resolve
-  21" by the name of the line, so they can be about any release from 21 to 21.2. No report counted here is also
+  21" by the name of the line, so they can be about any release from 21 to 21.2.1. No report counted here is also
   counted on an exact release's page, and a report known to name an exact release is not counted here. Beta reports
   are excluded.
 official_summary: 'DaVinci Resolve 21 is tracked here as the stable/Studio release line: user reports that name
@@ -293,7 +293,7 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 evidence_last_checked: '2026-10-31T22:24:20Z'
-record_last_updated: '2026-12-02T04:42:40.257305Z'
+record_last_updated: '2026-12-02T12:58:43.753662Z'
 intelligence_stage: pilot
 evidence_samples:
 - source_name: r/davinciresolve
