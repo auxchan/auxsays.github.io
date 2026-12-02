@@ -911,6 +911,12 @@ auxsays/scripts/tests/test_withdraw_g75_obs_source_tag_row.py = 37
 # product, an ungranted row) fails closed and writes nothing; exactly 2 lines, idempotent; no lane promotes the reason
 # back. Bare script on the AUX-088 fixture plus two synthetic 32.1.1 rows; the live store is read only.
 auxsays/scripts/tests/test_withdraw_g87_obs_prerelease_row.py = 43
+# N3 (2026-12-01): the cross-version audit withdraws exactly two OBS rows (forum 196954 on 33.0.1, GitHub #14238 on
+# 32.0.3; identity_not_the_subject) through the AUX-088 tool, unchanged, with a ninth manifest, first_audit plus a
+# second_blind INCORRECT label each. Pins the two identities, the run audit's manifest hash, the withdrawn rows at
+# their after-hash, the two 33.0.2 twins and all 60 KEEP/AMBIGUOUS rows still counting, the two-label refusal, and a
+# dry run that plans nothing. Reads the committed tree; the tool runs as a subprocess in dry-run mode only.
+auxsays/scripts/tests/test_withdraw_n3_cross_version_rows.py = 30
 # AUX-092: the OBS producer now stores that same day on every NEW row. source_date = the UTC day of the
 # creation stamp the release-date gate already reads (an issue's created_at, the opening post's own <time>),
 # directly after captured_at, no key when the stamp gives no UTC day; equal to every AUX-090 pin. A frozen

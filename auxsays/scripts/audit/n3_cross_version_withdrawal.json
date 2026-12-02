@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "ledger": "N3 (cross-version audit, 2026-12-01)",
+ "version": 9,
+ "supplements": "auxsays/scripts/audit/live_citation_withdrawal.json and live_citation_withdrawal_v2.json through _v8.json, which stay unchanged",
+ "purpose": "Pinned audited withdrawal of two OBS Studio rows from the N3 audit of every report counted on two or more versions (30 reports, 62 rows at the parent commit). Each withdrawn row is the occurrence of a report on a version it is not about; the same report's row on the version it is about stays counted. The rows are kept; only counted and exclusion_reason change.",
+ "selector": [
+  "product_id",
+  "update_version",
+  "target_build",
+  "id",
+  "source_url"
+ ],
+ "products": [
+  "microsoft-windows-11",
+  "obs-studio"
+ ],
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "edit": {
+  "counted": false,
+  "exclusion_reason": "per entry (closed vocabulary)",
+  "evidence_valid_for_current_patch": "not present on OBS rows; a block carrying it refuses",
+  "row_retained": true
+ },
+ "parent_commit": "ff94dfa53a17c6b950030a7a6eab8a715621ac70",
+ "store_path": "auxsays/_data/consensus_evidence.yml",
+ "store_sha256_at_pin": "b182e1d7cb07f0ca98a50ef76bfb025c07d78ffd75e137db4c28ea0d1006893d",
+ "adjudication_packet": {
+  "packet_sha256": "09bd02224ff3fd817d989f716b1fcf5687a040e2b6f2042d8c3c6c251d14f2dd",
+  "items": 8,
+  "targets": 2,
+  "controls": 6,
+  "note": "Packet of stored text, no labels shown; the reviewer agreed INCORRECT on both targets. Controls: three CORRECT and two UNRESOLVED, as the audit judged them; one control (DaVinci 1tybsea on 20.3) was labelled INCORRECT by the reviewer and AMBIGUOUS by the audit, so it is NOT withdrawn (a disagreement stays counted)."
+ },
+ "basis": "A row is here only when the N3 audit (first_audit) and an independent reader of the stored text alone (second_blind) both found the report is not about the credited version, with the same closed reason. Every disagreement and every unsettled row stays counted (AUDIT.md lists them).",
+ "note": "The entry must match exactly one stored block whose sha256 equals block_sha256_before (to withdraw) or block_sha256_after (already withdrawn). No retain entries: neither is a duplicate.",
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-obs-forum-thread-196954",
+   "source_url": "https://obsproject.com/forum/threads/33-0-2-crashes.196954/",
+   "record_file": "auxsays/updates/generated/2026-10-29-obs-studio-33-0-1.md",
+   "block_sha256_before": "2638227b7fed97a096fbc709e8c37058840a3c1f6fe03eb7c737d4e006e5c031",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "fc19f5626146a814bc3157160dbc8c54500685658ad38f1129707a806e034a16",
+   "case": "C1",
+   "adjudication": {
+    "first_audit": {
+     "by": "N3 cross-version auditor (.claude/handoffs/2026-12-01_n3-cross-version-audit/AUDIT.md; stored text only)",
+     "label": "INCORRECT",
+     "reason": "identity_not_the_subject: the post is titled '33.0.2 crashes' and its crash log reads 'libobs version: 33.0.2'; 33.0.1 is named only as the version being updated from ('updating with obs 33.0.1 and after update'). The same post is counted on 33.0.2, which stays."
+    },
+    "second_blind": {
+     "by": "n3-blind-2 (.claude/handoffs/2026-12-01_n3-cross-version-audit/BLIND_REVIEW_n3-blind-2.md; packet only, no key, no labels shown)",
+     "case": "C1",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The title is '33.0.2 crashes' and the crash log shows 'libobs version: 33.0.2'. 33.0.1 is only the version the reporter was updating from."
+    }
+   },
+   "basis": "One forum post, counted on 33.0.1 and 33.0.2. The crash it reports happened after the update, on 33.0.2 (title and crash log). 33.0.1 is the state the reporter updated from: AUX-079 Track B's 'credited build is only the state the reporter was updating from' ground. The 33.0.2 row stays counted and byte-identical."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "obs-studio",
+   "update_version": "32.0.3",
+   "target_build": "",
+   "id": "obs-studio-32-0-3-github-issue-14238",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14238",
+   "record_file": "auxsays/updates/generated/2025-12-05-obs-studio-32-0-3.md",
+   "block_sha256_before": "c6740ae2f3eda13c373e9a368e5d13d8b5643d4e57c03ebebd1fac105efbad76",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "8cf80e42d48f05a63872a9717bfdb8b69d974f8769ccd9f94f274e047a88bf21",
+   "case": "C4",
+   "adjudication": {
+    "first_audit": {
+     "by": "N3 cross-version auditor (.claude/handoffs/2026-12-01_n3-cross-version-audit/AUDIT.md; stored text only)",
+     "label": "INCORRECT",
+     "reason": "identity_not_the_subject: the issue is a hang on quit in OBS 33.0.2 Flatpak (title, version field); 32.0.3 occurs in the related-issues list, describing a different issue: '#12944 (browser sources broken on Flatpak after shutdown-logic changes in 32.0.3)'. lib.target_outcome's reference_only role; no failure on 32.0.3 is reported."
+    },
+    "second_blind": {
+     "by": "n3-blind-2 (.claude/handoffs/2026-12-01_n3-cross-version-audit/BLIND_REVIEW_n3-blind-2.md; packet only, no key, no labels shown)",
+     "case": "C4",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "32.0.3 appears only in a reference to another issue (#12944). The subject is a hang on quit in 33.0.2."
+    }
+   },
+   "basis": "One GitHub issue, counted on 32.0.3 and 33.0.2. The reporter ran 33.0.2 (title, version field, Flatpak build of 2026-11-20). 32.0.3 is named once, inside a parenthesis describing a different issue (#12944); the reporter does not say they ran 32.0.3 or saw this hang on it. The 33.0.2 row stays counted and byte-identical."
+  }
+ ]
+}

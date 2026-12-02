@@ -50,8 +50,10 @@ ADAPTER = "github_releases"
 SOURCE_TYPE = "github-release"
 FIELDS = ("official_patch_notes_body", "release_summary")
 # The widths the record writers use (lib/write_update_record._dump_record: 120;
-# apply_consensus_to_records: 110). A file is re-serialised only with the one that reproduces it.
-WIDTHS = (120, 110)
+# apply_consensus_to_records: 110; patch_collectors/base.write_front_matter_and_body: 1000, which
+# lib/report_counts writes through when a count reaches zero). A file is re-serialised only with the
+# one that reproduces it.
+WIDTHS = (120, 110, 1000)
 
 
 def github_release_products(sources_path: Path = SOURCES_PATH) -> set[str]:
