@@ -585,9 +585,16 @@ def run() -> int:  # noqa: PLR0915
         if r.get("product_id") == READER and short(r) in (*READMIT, HELD, SIBLING):
             live_short.setdefault(short(r), []).append(r)
     target_live = (live_short.get(("18.009.20044", "1511973")) or [{}])[0]
-    check("H2 the sibling and the held row stay withdrawn; 1511973 carries the corrected labels, its platform and tone",
+    # The held row may count only once a LATER audited re-admission manifest names it (the 2026-12-03 version-2
+    # manifest, gated by the shipped collector replayed on the stored row); otherwise it stays withdrawn.
+    later = yaml.safe_load((SCRIPTS / "audit" / "k3_acrobat_readmission.json").read_text(encoding="utf-8"))
+    held_later = any((e["product_id"], e["update_version"], e["source_url"].rsplit("-", 1)[-1]) == (READER, *HELD)
+                     for e in later.get("entries") or [])
+    check("H2 the sibling stays withdrawn and the held row too, unless a later audited re-admission names it; "
+          "1511973 carries the corrected labels, its platform and tone",
           [(r["counted"], r["exclusion_reason"]) for r in live_short.get(SIBLING, [])] == [(False, ROLL)]
-          and [(r["counted"], r["exclusion_reason"]) for r in live_short.get(HELD, [])] == [(False, MULTI)]
+          and [(r["counted"], r["exclusion_reason"]) for r in live_short.get(HELD, [])]
+          == ([(True, None)] if held_later else [(False, MULTI)])
           and {k: target_live.get(k) for k in TO_LABELS} == TO_LABELS
           and target_live.get("platform") == "windows" and target_live.get("sentiment") == "negative")
     live_dry = subprocess.run([sys.executable, str(TOOL)], capture_output=True, text=True, encoding="utf-8",

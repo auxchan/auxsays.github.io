@@ -118,6 +118,11 @@ ways and adds no route around any check above:
 Both products have no build contract (target_build empty) and take the two-line edit; a block carrying a
 validity line refuses, as for DaVinci.
 
+ACROBAT READER AND ACROBAT PRO. A fourth scope, exactly (adobe-acrobat-reader, adobe-acrobat-pro), for a shared
+Reader/Pro build stored on both editions. It adds nothing but the scope and its grants: Acrobat Pro is a granted
+product like Reader, so every Pro row also needs its exact five-field grant and the two blind INCORRECT labels
+above, and the writers are the reconcile and the promotion scoped to the two editions.
+
 A DERIVED REASON, NOT A LABEL (G87, AUX-127). Every reason above rests on two agreeing human labels. One
 withdrawal does not need them, because the store already holds everything that decides it: a counted OBS
 row whose report was posted BEFORE the release it is counted against. The OBS acceptance gate refuses such
@@ -185,21 +190,29 @@ OBS_PRODUCT_ID = "obs-studio"
 DAVINCI_PRODUCT_ID = "blackmagic-davinci"
 READER_PRODUCT_ID = "adobe-acrobat-reader"
 PREMIERE_PRODUCT_ID = "adobe-premiere-pro"
+PRO_PRODUCT_ID = "adobe-acrobat-pro"
 PRODUCTS = (WINDOWS_PRODUCT_ID, OBS_PRODUCT_ID)  # AUX-088's scope; its two manifests pin it
 EXTENDED_PRODUCTS = PRODUCTS + (DAVINCI_PRODUCT_ID,)  # AUX-098
 ADOBE_PRODUCTS = (READER_PRODUCT_ID, PREMIERE_PRODUCT_ID)  # AUX-111, bound to PRODUCT_GRANTS
+ACROBAT_PRODUCTS = (READER_PRODUCT_ID, PRO_PRODUCT_ID)  # the two Acrobat editions, bound to PRODUCT_GRANTS
 SCOPES = {PRODUCTS: "Windows or OBS", EXTENDED_PRODUCTS: "Windows, OBS or DaVinci",
-          ADOBE_PRODUCTS: "Acrobat Reader or Premiere Pro"}
+          ADOBE_PRODUCTS: "Acrobat Reader or Premiere Pro", ACROBAT_PRODUCTS: "Acrobat Reader or Acrobat Pro"}
 ALL_PRODUCTS = tuple(dict.fromkeys(product for scope in SCOPES for product in scope))
 # A product listed here may be withdrawn ONLY at these five-field identities (product_id, update_version,
 # target_build, id, source_url), under any scope: the rows AUX-111's blind adjudication found counted against
 # a version the report is not about. A new row needs its own audited grant here, not a wider manifest.
+_LAST_GOOD_1282639_ID = ("acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-"
+                         "to-install-acrobat-enterprise-updates-1282639")
+_LAST_GOOD_1282639_URL = "https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639"
 PRODUCT_GRANTS: dict[str, frozenset[tuple[str, ...]]] = {
     READER_PRODUCT_ID: frozenset({(
         READER_PRODUCT_ID, "15.020.20039", "",
         "acrobat-15-020-20039-adobe-community-bug-report-https-community-adobe-com-questions-12-failed-to-patch-"
         "from-15-020-20039-to-15-020-2042-1510656",
-        "https://community.adobe.com/questions-12/failed-to-patch-from-15-020-20039-to-15-020-2042-1510656")}),
+        "https://community.adobe.com/questions-12/failed-to-patch-from-15-020-20039-to-15-020-2042-1510656"),
+        # A shared Reader/Pro build named only as the last update that installed (both editions, two blind labels).
+        (READER_PRODUCT_ID, "22.002.20212", "", _LAST_GOOD_1282639_ID, _LAST_GOOD_1282639_URL)}),
+    PRO_PRODUCT_ID: frozenset({(PRO_PRODUCT_ID, "22.002.20212", "", _LAST_GOOD_1282639_ID, _LAST_GOOD_1282639_URL)}),
     PREMIERE_PRODUCT_ID: frozenset({(
         PREMIERE_PRODUCT_ID, "26.2.2", "",
         "adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-"
@@ -347,7 +360,7 @@ def manifest_scope(doc: dict[str, Any]) -> tuple[str, ...]:
     scope = tuple(doc.get("products") or ())
     if scope not in SCOPES:
         raise Refusal("manifest: the product scope differs from the tool's (Windows and OBS, or Windows, OBS "
-                      "and DaVinci, or Acrobat Reader and Premiere Pro)")
+                      "and DaVinci, or Acrobat Reader and Premiere Pro, or Acrobat Reader and Acrobat Pro)")
     return scope
 
 

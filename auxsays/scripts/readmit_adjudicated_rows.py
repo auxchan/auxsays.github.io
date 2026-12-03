@@ -41,6 +41,13 @@ start counting besides the named ones, an evidence loss, or a store that differs
 `lib.single_writer.guarded_write` with the fingerprint of the bytes read, so a store that changed
 during the run refuses instead of being overwritten.
 
+A REPLAYED FROM-REASON. A manifest that declares version 2 may also list
+`multiple_builds_named_target_not_blamed` (REPLAYED_FROM_REASONS) and nothing else besides the reason above. A
+row stored with that reason is re-admitted only when, on top of the two CORRECT labels, the shipped Acrobat
+collector, replayed on the STORED row alone (title, stored excerpt, URL, date: `collector_replay`), counts it
+today. A label cannot stand in for the replay, and the replay cannot stand in for the labels. Every manifest of
+version 1 keeps exactly the one reason and is read byte-for-byte as before.
+
 LATER AUDITED CHANGES. A re-admitted block may legitimately change afterwards through another
 audited tool (AUX-110 corrects one row's theme through recompute_evidence_classification.py). The pins
 are never rewritten: an entry lists `successors`, each naming the hash it starts from, the hash it
@@ -97,6 +104,9 @@ MANIFEST = SCRIPTS / "audit" / "acrobat_reader_readmission.json"
 PRODUCT = "adobe-acrobat-reader"
 SELECTOR = aux072.SELECTOR
 FROM_REASONS = frozenset({"version_named_but_working"})
+# Valid only in a manifest that declares REPLAY_VOCABULARY_VERSION, and only with a passing collector replay.
+REPLAYED_FROM_REASONS = frozenset({"multiple_builds_named_target_not_blamed"})
+REPLAY_VOCABULARY_VERSION = 2
 CORRECT = "CORRECT"
 VALIDITY_FIELD = "evidence_valid_for_current_patch"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -166,14 +176,41 @@ def _successors(entry: dict[str, Any]) -> list[dict[str, Any]]:
     return chain
 
 
+def manifest_vocabulary(doc: dict[str, Any]) -> frozenset[str]:
+    """FROM_REASONS for every manifest, exactly as before; FROM_REASONS | REPLAYED_FROM_REASONS only for one that
+    declares version REPLAY_VOCABULARY_VERSION and lists exactly that."""
+    declared = sorted(doc.get("readmit_from_reasons") or [])
+    if doc.get("version") == REPLAY_VOCABULARY_VERSION and declared == sorted(FROM_REASONS | REPLAYED_FROM_REASONS):
+        return FROM_REASONS | REPLAYED_FROM_REASONS
+    if declared != sorted(FROM_REASONS):
+        raise Refusal("manifest: the from-reasons differ from the tool's closed vocabulary")
+    return FROM_REASONS
+
+
+def collector_replay(row: dict[str, Any]) -> tuple[bool, str]:
+    """(counted, exclusion_reason) of the shipped Acrobat collector, replayed on the stored row alone: its title,
+    stored excerpt, URL and date against the tracked record of its version. Nothing is fetched."""
+    from patch_collectors import adobe_acrobat_community as acrobat  # noqa: PLC0415 - only for a replayed reason
+    from patch_collectors.base import generated_records  # noqa: PLC0415
+
+    product, version = str(row.get("product_id") or ""), str(row.get("update_version") or "")
+    found = [r for r in generated_records(product, {version}) if r.update_version == version]
+    if len(found) != 1:
+        return False, f"{len(found)} tracked records for {product} {version}"
+    candidate = {key: row.get(key) for key in ("source_type", "source_name", "source_url", "parent_title", "report_title")}
+    candidate["report_text"] = str(row.get("report_text_excerpt") or "").rstrip(".").rstrip()
+    candidate["source_date"] = str(row.get("source_date") or "")
+    new = acrobat.row_from_candidate(product, found[0], candidate, str(row.get("captured_at") or ""))
+    return new.get("counted") is True, str(new.get("exclusion_reason") or "")
+
+
 def manifest_entries(doc: dict[str, Any]) -> list[dict[str, Any]]:  # noqa: PLR0912
     """The pinned entries, refusing a manifest that could select ambiguously or widen the scope."""
     if list(doc.get("selector") or []) != list(SELECTOR):
         raise Refusal("manifest: the selector is not the five-field identity")
     if list(doc.get("products") or []) != [PRODUCT]:
         raise Refusal("manifest: the product scope differs from the tool's (Acrobat Reader only)")
-    if sorted(doc.get("readmit_from_reasons") or []) != sorted(FROM_REASONS):
-        raise Refusal("manifest: the from-reasons differ from the tool's closed vocabulary")
+    vocabulary = manifest_vocabulary(doc)
     adjudication = doc.get("adjudication")
     if not isinstance(adjudication, dict) or not all(
             SHA256_RE.match(str(adjudication.get(key) or "")) for key in ("packet_sha256", "brief_sha256")) \
@@ -195,7 +232,7 @@ def manifest_entries(doc: dict[str, Any]) -> list[dict[str, Any]]:  # noqa: PLR0
         seen.add(ident)
         if ident in held:
             raise Refusal(f"manifest: a held row is named as an entry: {ident[3]}")
-        if entry.get("exclusion_reason_before") not in FROM_REASONS:
+        if entry.get("exclusion_reason_before") not in vocabulary:
             raise Refusal(f"manifest: reason {entry.get('exclusion_reason_before')!r} is outside the closed "
                           f"from-vocabulary: {ident[3]}")
         if not all(SHA256_RE.match(str(entry.get(key) or "")) for key in ("block_sha256_before", "block_sha256_after")):
@@ -228,7 +265,8 @@ def _population(rows: list[dict[str, Any]]) -> dict[tuple[str, str, str], list[d
                                  windows_targets={})
 
 
-def plan(text: str, entries: list[dict[str, Any]], records: dict) -> dict[str, Any]:  # noqa: PLR0912, PLR0915
+def plan(text: str, entries: list[dict[str, Any]], records: dict,  # noqa: PLR0912, PLR0915
+         replay=collector_replay) -> dict[str, Any]:
     """Decide every entry and prove the resulting text, without writing. Raises Refusal."""
     blocks = aux072.store_blocks(text)
     by_identity: dict[tuple[str, ...], list[int]] = {}
@@ -271,6 +309,13 @@ def plan(text: str, entries: list[dict[str, Any]], records: dict) -> dict[str, A
                             f"{row.get('exclusion_reason')!r}): {label}")
             continue
         else:
+            if entry["exclusion_reason_before"] in REPLAYED_FROM_REASONS:
+                counts, why = replay(row)
+                if not counts:
+                    refusals.append(f"the shipped collector, replayed on the stored row, does not count {label} "
+                                    f"({why or 'no reason'})")
+                    continue
+                item["collector_replay"] = "counted"
             try:
                 new_block = readmit_block(block, entry["exclusion_reason_before"])
             except Refusal as exc:
@@ -362,7 +407,7 @@ def run(store: Path, generated_dir: Path, manifest: Path, write: bool,
     result.update({
         "product_scope": [PRODUCT],
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "readmit_from_reasons": sorted(FROM_REASONS),
+        "readmit_from_reasons": sorted(manifest_vocabulary(doc)),
         "adjudication": {k: doc["adjudication"].get(k) for k in ("packet_sha256", "brief_sha256", "basis")},
         "store_sha256_before": digest,
         "store_sha256_after": sha(new_text),

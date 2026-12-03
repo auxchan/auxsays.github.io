@@ -17653,8 +17653,8 @@ evidence:
   match_basis: exact_version_text
   matched_product_alias: acrobat reader
   applicability: adobe-acrobat-reader
-  counted: false
-  exclusion_reason: multiple_builds_named_target_not_blamed
+  counted: true
+  exclusion_reason: null
   issue_theme: install/update failure
   workflow_area: deployment
   platform: windows
@@ -117188,8 +117188,8 @@ evidence:
   match_basis: exact_version_text
   matched_product_alias: acrobat (shared DC build)
   applicability: adobe-acrobat-reader,adobe-acrobat-pro
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: version_named_but_working
   issue_theme: install/update failure
   workflow_area: deployment
   platform: unknown
@@ -121278,8 +121278,8 @@ evidence:
   match_basis: exact_version_text
   matched_product_alias: acrobat (shared DC build)
   applicability: adobe-acrobat-reader,adobe-acrobat-pro
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: version_named_but_working
   issue_theme: install/update failure
   workflow_area: deployment
   platform: unknown

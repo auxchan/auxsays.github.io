@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "ledger": "K3b (Acrobat stored-row apply, 2026-12-03)",
+ "version": 12,
+ "supplements": "every earlier manifest in auxsays/scripts/audit, which stays unchanged",
+ "purpose": "Pinned audited withdrawal of one Acrobat report stored on both editions (shared build 22.002.20212) that names that build only as the last update that installed. Rows are kept; only counted and exclusion_reason change.",
+ "selector": [
+  "product_id",
+  "update_version",
+  "target_build",
+  "id",
+  "source_url"
+ ],
+ "products": [
+  "adobe-acrobat-reader",
+  "adobe-acrobat-pro"
+ ],
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "edit": {
+  "counted": false,
+  "exclusion_reason": "version_named_but_working",
+  "row_retained": true
+ },
+ "parent_commit": "5dc2ce0a25b287b128ca8773bf1f628d9dbb5b5f",
+ "store_path": "auxsays/_data/consensus_evidence.yml",
+ "store_sha256_at_pin": "8397d7f521fdfe1844fa4f91e55cc81c91e3f3dab5d881941cddb8b130007303",
+ "adjudication_packet": {
+  "k3_blind_packet_sha256": "69988d14b5ad19a190eb33de3053464012206b6e6921f82b1479f79387a064ad",
+  "labels_a_sha256": "a070d674a84fd2610974bbefe7230e70da49a95d2f893b11d7bd403623cd0e29",
+  "labels_b_sha256": "650a86dda46ba4cf4a83b3aceb1376c0fb8e360c59823e7932a110294035ac34",
+  "blind_key_sha256": "43d92084872ff3e5b3d47ee844d246eb9257b754cfd630e293f94c1e433e0aaf",
+  "packet_entries": 84,
+  "instructions": "For each case decide whether the text reports a concrete problem the author attributes to the exact named product version. Label CORRECT (it does), INCORRECT (it does not: the version is named as working, as the last good or rollback build, as the fix, only as a reference, or the text is not a problem report), or UNCLEAR. Give a one-line reason. Judge the text alone."
+ },
+ "d4_rule": "Strict D4 (the rule that held WIN-007 in K6): a row moves only when its blind labels judged STORED text that carries the match. The K3 packet gave each reader the product, version, title, URL, post date and the opening post; it gave no match_basis (the store records exact_version_text for every row named here).",
+ "label_mapping": "The K3 labels carry genuine / blames_version / note. blames_version = no from both readers is recorded as INCORRECT; the closed reason is the one both notes state (the last good build = version_named_but_working). The verbatim notes are the reasons.",
+ "basis": "Each entry has a first audit and two blind INCORRECT labels that both support version_named_but_working.",
+ "held": [
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "26.001.21691",
+   "target_build": "",
+   "id": "acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-support-request-regression-in-shared-review-webdav-r",
+   "source_url": "https://community.adobe.com/questions-9/adobe-support-request-regression-in-shared-review-webdav-registration-collab-registerreview-1636630",
+   "case": "K3-005",
+   "why": "held under strict D4: the stored excerpt is the opening 275 characters and names no build; both blind labels (last known-working build) rest on the unstored part of the opening post, so they judged text that is not stored. The shipped collector replays the stored row as missing_product_attribution. It stays counted unless relabelled on stored text (same class as WIN-007 in K6)."
+  }
+ ],
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.002.20212",
+   "target_build": "",
+   "id": "acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-enterprise-updates-1282639",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639",
+   "record_file": "auxsays/updates/generated/2022-09-09-adobe-acrobat-reader-22-002-20212.md",
+   "block_sha256_before": "02a276221fc7be5ca64d6e6756b48ac6b8b83b41cce8b168ecda94cb8318604c",
+   "exclusion_reason": "version_named_but_working",
+   "block_sha256_after": "fbeb36fdf07fe0ae2a7c6d6a511c60f234b7be73fca5789ac19f90a825fc0686",
+   "captured_at": "2026-11-30T16:22:30Z",
+   "case": "K3-078",
+   "adjudication": {
+    "first_audit": {
+     "by": "K3 implementer baseline audit (2026-12-03_w4-k3-acrobat/RESULT.md section 1; the shipped collector now rejects the stored text as version_named_but_rollback_target)",
+     "case": "K3-078",
+     "label": "INCORRECT",
+     "counts_toward_the_two": false,
+     "reason": "22.002.20212 is named only as the last update that installed successfully; the failure is installing the later updates."
+    },
+    "second_blind": {
+     "by": "K3 blind labeler A (2026-12-03_w4-k3-acrobat/LABELS_A.json; packet only, no key, no other label)",
+     "case": "K3-078",
+     "label": "INCORRECT",
+     "reason_class": "version_named_but_working",
+     "reason": "22.002.20212 last successful install; Enterprise updates suggest Pro not Reader",
+     "label_fields": {
+      "genuine": "yes",
+      "blames_version": "no"
+     }
+    },
+    "third_blind": {
+     "by": "K3 blind labeler B (2026-12-03_w4-k3-acrobat/LABELS_B.json; packet only, no key, no other label)",
+     "case": "K3-078",
+     "label": "INCORRECT",
+     "reason_class": "version_named_but_working",
+     "reason": "target is the last update that installed successfully",
+     "label_fields": {
+      "genuine": "yes",
+      "blames_version": "no"
+     }
+    }
+   },
+   "basis": "The stored excerpt itself carries the match: \"The last updates which I am able to install successfully is 22.002.20212\". The build is the last good one; nobody rolled back to it and nothing reports it broken. Both blind labels say blames_version = no for that reason; the closed reason is mapped from their notes."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.002.20212",
+   "target_build": "",
+   "id": "acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-enterprise-updates-1282639",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639",
+   "record_file": "auxsays/updates/generated/2022-09-09-adobe-acrobat-pro-22-002-20212.md",
+   "block_sha256_before": "b383ee2def8da8e9d6db7f7ec9ad9c68b2e07a9f3d2fd97b1ddb3ecf07a1dfe6",
+   "exclusion_reason": "version_named_but_working",
+   "block_sha256_after": "9faede0c3c9e4ee56cb908fa761e0e5f044767ef2c7164bc0e74a5614510926d",
+   "captured_at": "2026-11-29T02:42:45Z",
+   "case": "K3-010",
+   "adjudication": {
+    "first_audit": {
+     "by": "K3 implementer baseline audit (2026-12-03_w4-k3-acrobat/RESULT.md section 1; the shipped collector now rejects the stored text as version_named_but_rollback_target)",
+     "case": "K3-010",
+     "label": "INCORRECT",
+     "counts_toward_the_two": false,
+     "reason": "22.002.20212 is named only as the last update that installed successfully; the failure is installing the later updates."
+    },
+    "second_blind": {
+     "by": "K3 blind labeler A (2026-12-03_w4-k3-acrobat/LABELS_A.json; packet only, no key, no other label)",
+     "case": "K3-010",
+     "label": "INCORRECT",
+     "reason_class": "version_named_but_working",
+     "reason": "22.002.20212 is the last update that installed successfully; later updates fail",
+     "label_fields": {
+      "genuine": "yes",
+      "blames_version": "no"
+     }
+    },
+    "third_blind": {
+     "by": "K3 blind labeler B (2026-12-03_w4-k3-acrobat/LABELS_B.json; packet only, no key, no other label)",
+     "case": "K3-010",
+     "label": "INCORRECT",
+     "reason_class": "version_named_but_working",
+     "reason": "target is the last update that installed successfully (last good)",
+     "label_fields": {
+      "genuine": "yes",
+      "blames_version": "no"
+     }
+    }
+   },
+   "basis": "The stored excerpt itself carries the match: \"The last updates which I am able to install successfully is 22.002.20212\". The build is the last good one; nobody rolled back to it and nothing reports it broken. Both blind labels say blames_version = no for that reason; the closed reason is mapped from their notes."
+  }
+ ]
+}

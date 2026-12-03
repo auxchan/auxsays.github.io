@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "ledger": "K3b (Acrobat stored-row apply, 2026-12-03)",
+ "version": 2,
+ "purpose": "Pinned audited re-admission of a stored Acrobat Reader row that the multi-build rule withdrew although the post blames that build. Two blind readers labelled it CORRECT on text that includes the stored excerpt carrying the match, and the shipped collector counts the stored row. Only counted and exclusion_reason change; the row is kept.",
+ "selector": [
+  "product_id",
+  "update_version",
+  "target_build",
+  "id",
+  "source_url"
+ ],
+ "products": [
+  "adobe-acrobat-reader"
+ ],
+ "readmit_from_reasons": [
+  "multiple_builds_named_target_not_blamed",
+  "version_named_but_working"
+ ],
+ "edit": {
+  "counted": "false -> true",
+  "exclusion_reason": "multiple_builds_named_target_not_blamed -> null",
+  "row_retained": true
+ },
+ "parent_commit": "5dc2ce0a25b287b128ca8773bf1f628d9dbb5b5f",
+ "store_path": "auxsays/_data/consensus_evidence.yml",
+ "store_sha256_at_pin": "8397d7f521fdfe1844fa4f91e55cc81c91e3f3dab5d881941cddb8b130007303",
+ "adjudication": {
+  "question": "For each case decide whether the text reports a concrete problem the author attributes to the exact named product version. Label CORRECT (it does), INCORRECT (it does not: the version is named as working, as the last good or rollback build, as the fix, only as a reference, or the text is not a problem report), or UNCLEAR. Give a one-line reason. Judge the text alone.",
+  "packet_sha256": "69988d14b5ad19a190eb33de3053464012206b6e6921f82b1479f79387a064ad",
+  "brief_sha256": "41973e8c5bf51e82a77481a064ae6f33c32e615b50b59edca149da97b9944369",
+  "labels_a_sha256": "a070d674a84fd2610974bbefe7230e70da49a95d2f893b11d7bd403623cd0e29",
+  "labels_b_sha256": "650a86dda46ba4cf4a83b3aceb1376c0fb8e360c59823e7932a110294035ac34",
+  "packet_entries": 84,
+  "basis": "Both K3 blind readers: genuine = yes, blames_version = yes, recorded as CORRECT. Strict D4 (the rule that held WIN-007 in K6): a row moves only when its blind labels judged STORED text that carries the match. The K3 packet gave each reader the product, version, title, URL, post date and the opening post; it gave no match_basis (the store records exact_version_text for every row named here).",
+  "gate": "Two CORRECT labels AND a passing collector replay on the stored row; either alone refuses."
+ },
+ "held": [
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "26.001.21771",
+   "target_build": "",
+   "id": "acrobat-26-001-21771-adobe-community-bug-report-https-community-adobe-com-questions-9-recent-acrobat-update-causes-print-failures-when-choose-pa",
+   "source_url": "https://community.adobe.com/questions-9/recent-acrobat-update-causes-print-failures-when-choose-paper-source-by-pdf-page-size-is-enabled-1635555",
+   "case": "K3-054",
+   "why": "deferred under strict D4 (owner item): the stored excerpt names no build; the build and its role are only in the unstored part of the opening post, which the K3 labels judged. The shipped collector replays the stored row as missing_exact_patch_version_match."
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "26.001.21771",
+   "target_build": "",
+   "id": "acrobat-26-001-21771-adobe-community-bug-report-https-community-adobe-com-questions-9-recent-acrobat-update-causes-print-failures-when-choose-pa",
+   "source_url": "https://community.adobe.com/questions-9/recent-acrobat-update-causes-print-failures-when-choose-paper-source-by-pdf-page-size-is-enabled-1635555",
+   "case": "K3-042",
+   "why": "deferred under strict D4 (owner item): the stored excerpt names no build; the build and its role are only in the unstored part of the opening post, which the K3 labels judged. The shipped collector replays the stored row as missing_exact_patch_version_match."
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "26.001.21745",
+   "target_build": "",
+   "id": "acrobat-26-001-21745-adobe-community-bug-report-https-community-adobe-com-questions-9-recent-acrobat-update-causes-print-failures-when-choose-pa",
+   "source_url": "https://community.adobe.com/questions-9/recent-acrobat-update-causes-print-failures-when-choose-paper-source-by-pdf-page-size-is-enabled-1635555",
+   "case": "K3-027",
+   "why": "deferred under strict D4 (owner item): the stored excerpt names no build; the build and its role are only in the unstored part of the opening post, which the K3 labels judged. The shipped collector replays the stored row as missing_exact_patch_version_match."
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "26.001.21745",
+   "target_build": "",
+   "id": "acrobat-26-001-21745-adobe-community-bug-report-https-community-adobe-com-questions-9-recent-acrobat-update-causes-print-failures-when-choose-pa",
+   "source_url": "https://community.adobe.com/questions-9/recent-acrobat-update-causes-print-failures-when-choose-paper-source-by-pdf-page-size-is-enabled-1635555",
+   "case": "K3-083",
+   "why": "deferred under strict D4 (owner item): the stored excerpt names no build; the build and its role are only in the unstored part of the opening post, which the K3 labels judged. The shipped collector replays the stored row as missing_exact_patch_version_match."
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "26.001.21651",
+   "target_build": "",
+   "id": "acrobat-26-001-21651-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-fails-to-launch-after-silent-reader-update-when-us",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-fails-to-launch-after-silent-reader-update-when-user-license-switches-to-pro-std-1627235",
+   "case": "K3-061",
+   "why": "deferred under strict D4 (owner item): the stored excerpt names no build; the build and its role are only in the unstored part of the opening post, which the K3 labels judged. The shipped collector replays the stored row as missing_exact_patch_version_match."
+  }
+ ],
+ "entries": [
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "25.001.21111",
+   "target_build": "",
+   "id": "acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-reader-in-windows-11-1548715",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-install-acrobat-reader-in-windows-11-1548715",
+   "record_file": "2026-01-20-adobe-acrobat-reader-25-001-21111.md",
+   "exclusion_reason_before": "multiple_builds_named_target_not_blamed",
+   "block_sha256_before": "32cf37891f76d23b6ca4184a968df0d83962450e46ff2a55f437cdbe57657b30",
+   "block_sha256_after": "409665135dc9e55df1e112f54182744a655698d8cc4fd1d731d2852611f6d495",
+   "labels": [
+    {
+     "by": "k3_blind_labeler_a",
+     "packet_id": "K3-021",
+     "label": "CORRECT",
+     "reason": "installer of 25.001.21111 completes but installs nothing"
+    },
+    {
+     "by": "k3_blind_labeler_b",
+     "packet_id": "K3-021",
+     "label": "CORRECT",
+     "reason": "installer of target finishes but nothing is installed"
+    }
+   ],
+   "stored_text_carries_the_match": "the stored excerpt: \"downloaded intall file of latest version ( 25.001.21111), I start installation. It seems completed successfully but there is no any software in the pc.\"",
+   "veto_misread": "Stored before the multi-build rule could tell the failing build from a contrast build; the shipped collector (#306), replayed on this stored row alone, counts it."
+  }
+ ]
+}

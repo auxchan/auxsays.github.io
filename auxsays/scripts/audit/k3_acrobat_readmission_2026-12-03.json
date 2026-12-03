@@ -1,0 +1,83 @@
+{
+ "entries": [
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "25.001.21111",
+   "target_build": "",
+   "id": "acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-reader-in-windows-11-1548715",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-install-acrobat-reader-in-windows-11-1548715",
+   "block_sha256_before_run": "32cf37891f76d23b6ca4184a968df0d83962450e46ff2a55f437cdbe57657b30",
+   "counted_before_run": false,
+   "exclusion_reason_before": "multiple_builds_named_target_not_blamed",
+   "labels": [
+    {
+     "by": "k3_blind_labeler_a",
+     "packet_id": "K3-021",
+     "label": "CORRECT"
+    },
+    {
+     "by": "k3_blind_labeler_b",
+     "packet_id": "K3-021",
+     "label": "CORRECT"
+    }
+   ],
+   "collector_replay": "counted",
+   "action": "readmit"
+  }
+ ],
+ "readmitted_now": 1,
+ "counted_population": [
+  257,
+  258
+ ],
+ "per_patch": [
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "25.001.21111",
+   "target_build": "",
+   "before": 0,
+   "after": 1
+  }
+ ],
+ "newly_counted_rows": [
+  "adobe-acrobat-reader 25.001.21111  acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-reader-in-windows-11-1548715"
+ ],
+ "evidence_losses": [],
+ "same_report_rows_on_other_identities": [],
+ "product_scope": [
+  "adobe-acrobat-reader"
+ ],
+ "generated_at": "2026-12-03T15:28:08Z",
+ "readmit_from_reasons": [
+  "multiple_builds_named_target_not_blamed",
+  "version_named_but_working"
+ ],
+ "adjudication": {
+  "packet_sha256": "69988d14b5ad19a190eb33de3053464012206b6e6921f82b1479f79387a064ad",
+  "brief_sha256": "41973e8c5bf51e82a77481a064ae6f33c32e615b50b59edca149da97b9944369",
+  "basis": "Both K3 blind readers: genuine = yes, blames_version = yes, recorded as CORRECT. Strict D4 (the rule that held WIN-007 in K6): a row moves only when its blind labels judged STORED text that carries the match. The K3 packet gave each reader the product, version, title, URL, post date and the opening post; it gave no match_basis (the store records exact_version_text for every row named here)."
+ },
+ "store_sha256_before": "8397d7f521fdfe1844fa4f91e55cc81c91e3f3dab5d881941cddb8b130007303",
+ "store_sha256_after": "c5d60e026779bd6fd91528d591fbb95692cf2da2041ea9254944767274004d93",
+ "manifest_sha256": "8ed8d459d2f88e929c2c298937d5c7ae3c1170ee79afd000f9be7aeff61bbe65",
+ "written": true,
+ "writers": [
+  {
+   "command": "build_consensus_from_evidence.py --product-id adobe-acrobat-reader --reconcile-only",
+   "returncode": 0,
+   "output": [
+    "Reconciled report counts on 1 record(s) to final counted evidence (scoped to adobe-acrobat-reader).",
+    "  2026-01-20-adobe-acrobat-reader-25-001-21111.md: adobe-acrobat-reader 25.001.21111 0 -> 1",
+    "  2026-01-20-adobe-acrobat-reader-25-001-21111.md: maturity official -> pilot (below_high_rung:1, exclusive_below_high_rung:1, monitoring:missing_method_telemetry:adobe_community_search, monitoring:missing_method_telemetry:reddit_search, monitoring:stale:adobe_community_algolia_search, monitoring:no_healthy_method, monitoring:contributing_family_unhealthy:adobe_community_bug_report)"
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id adobe-acrobat-reader --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 121 group(s); 121 would write; 0 blocked; 258 included; 20 excluded."
+   ]
+  }
+ ],
+ "parent_commit": "5dc2ce0a25b287b128ca8773bf1f628d9dbb5b5f"
+}
