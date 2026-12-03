@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import urllib.parse
 from typing import Any
 
 from lib.http import fetch_text
@@ -60,6 +61,36 @@ MONTHS = {
     "jan": "01", "feb": "02", "mar": "03", "apr": "04", "jun": "06", "jul": "07",
     "aug": "08", "sep": "09", "sept": "09", "oct": "10", "nov": "11", "dec": "12",
 }
+# A DATED release row whose build Adobe has not filled in: "26.002.2xxxx Planned update, Oct 06, 2026".
+# ACROBAT_VERSION_RE cannot match it, and before K4 the row was dropped with no trace while the source
+# read "Fetch succeeded." -- which is how Continuous 26.002.21996 (shipped 2026-10-06) never got a page.
+# The vendor index and the release's own heading still carry the placeholder (2026-12-02); only that
+# release's detail page names the builds, in its installer captions.
+PLACEHOLDER_VERSION_RE = re.compile(r"\b(\d{2}\.\d{3}\.\d{0,5}[xX]{1,6})(?![\w.])")
+# The installer tables on a release detail page: "Windows installers (32-bit) (26.002.21996)",
+# "Macintosh installers (Unified) (26.002.22008)". The build is the LAST parenthesised group.
+INSTALLER_BUILD_RE = re.compile(
+    r"\b(Windows|Macintosh|macOS)\s+installers\b(?:\s*\([^()]*\))*?\s*\((\d{2}\.\d{3}\.\d{4,6})\)", re.I)
+CAPTION_RE = re.compile(r"<caption\b[^>]*>(.*?)</caption>|<h[1-6]\b[^>]*>(.*?)</h[1-6]>", re.I | re.S)
+HREF_RE = re.compile(r"""href\s*=\s*["']([^"'#]+)""", re.I)
+# Detail pages ONE fetch() may request to resolve placeholder rows. Off (0) unless a source opts in
+# with `ingestion.placeholder_detail_fetch_limit`: with no follow the row is refused, never dropped.
+# Clamped, so configuration cannot widen it past MAX.
+DEFAULT_PLACEHOLDER_DETAIL_FETCHES = 0
+MAX_PLACEHOLDER_DETAIL_FETCHES = 1
+# Every detail page read -- resolved OR refused -- is remembered in the source's persisted scan state,
+# so no page is requested twice and each run moves on to the next unread placeholder. Steady state is
+# the one index request a run made before this change. The limit sits well above the 22 dated
+# placeholder rows the index carried on 2026-12-02; past it the oldest entry is re-read, still at most
+# MAX_PLACEHOLDER_DETAIL_FETCHES per run.
+PLACEHOLDER_MEMO_KEY = "placeholder_builds"
+PLACEHOLDER_MEMO_LIMIT = 64
+# Refusal reasons a listing row can carry. A refusal is REPORTED (probe -> source health), never silent.
+REFUSE_PLACEHOLDER_UNRESOLVED = "placeholder_build_unresolved"
+REFUSE_PLACEHOLDER_AMBIGUOUS = "placeholder_build_ambiguous"
+REFUSE_PLACEHOLDER_NO_LINK = "placeholder_build_no_detail_link"
+REFUSE_PLACEHOLDER_NOT_FETCHED = "placeholder_build_detail_not_fetched"
+REFUSE_PLACEHOLDER_FETCH_FAILED = "placeholder_build_detail_fetch_failed"
 # Headings (set the current track/platform section) or table rows / list items (a release).
 SECTION_TOKEN_RE = re.compile(
     r"<h[1-6]\b[^>]*>(?P<heading>.*?)</h[1-6]>"
@@ -75,6 +106,15 @@ _PRODUCT_LABELS = {READER_ID: "Adobe Acrobat Reader", PRO_ID: "Adobe Acrobat Pro
 
 # Process-lifetime fetch cache so the Reader and Pro sources (same URL) fetch once.
 _FETCH_CACHE: dict[str, str] = {}
+# Placeholder detail requests sent in THIS process (one ingest run serves Reader and Pro), so the
+# follow bound is per run, not per source: a failing detail page cannot be requested once per edition.
+_FOLLOWS = {"sent": 0}
+
+
+def reset_process_state() -> None:
+    """Forget the per-process fetch cache and follow count (tests; a new run starts clean anyway)."""
+    _FETCH_CACHE.clear()
+    _FOLLOWS["sent"] = 0
 
 
 def _request_options(source: dict[str, Any]) -> dict[str, Any]:
@@ -238,10 +278,18 @@ def _records_from_acrobat_release_notes(
     html: str,
     limit: int,
     product_id: str,
+    *,
+    resolver: Any = None,
+    refusals: list[dict[str, str]] | None = None,
+    stats: dict[str, int] | None = None,
 ) -> list[dict[str, Any]]:
     """Pure parser (no network): Adobe Acrobat DC release notes -> official-only records for
     ``product_id``. Only releases whose track + version + date are established, and whose
-    applicability includes ``product_id``, are emitted. Returns [] on DOM-miss (no fabrication)."""
+    applicability includes ``product_id``, are emitted. Returns [] on DOM-miss (no fabrication).
+
+    A dated placeholder row ("26.002.2xxxx Planned update, Oct 06, 2026") is handed to ``resolver``
+    (row html, placeholder token) -> ([(build, platform), ...], refusal reason). Without a resolver,
+    or when it establishes no build, the row is appended to ``refusals`` -- never silently dropped."""
     html = html or ""
     ingestion = source.get("ingestion", {}) or {}
     configured = ingestion.get("applicability")
@@ -272,15 +320,46 @@ def _records_from_acrobat_release_notes(
         if not text:
             continue
         vmatch = ACROBAT_VERSION_RE.search(text)
+        track = (TRACK_RE.search(text).group(1) if TRACK_RE.search(text) else current_track)
+        published = _date_from_text(text)
         if not vmatch:
+            pmatch = PLACEHOLDER_VERSION_RE.search(text)
+            # A placeholder on a DATED row of a NAMED track is a release we cannot see the build of.
+            # Undated rows (the system-requirements table) are not release entries, and rows under an
+            # unnamed track stay out of scope by design, exactly as their versioned siblings do.
+            if not pmatch or not track or not published:
+                continue
+            if stats is not None:
+                stats["listed_rows"] = stats.get("listed_rows", 0) + 1
+            token = pmatch.group(1)
+            builds, reason = (resolver(block, token) if resolver is not None
+                              else ({}, REFUSE_PLACEHOLDER_NOT_FETCHED))
+            if not builds:
+                if refusals is not None:
+                    refusals.append({"record_id": f"adobe:{product_id}:{track.lower()}:{token}",
+                                     "reason": reason or REFUSE_PLACEHOLDER_UNRESOLVED,
+                                     "detail": text[:160]})
+                continue
+            for build, build_platform in builds:
+                key = (track.lower(), build)
+                if key in seen:
+                    continue
+                applicability = _applicability_for(text, configured)
+                if product_id not in applicability:
+                    continue
+                seen.add(key)
+                records.append(_record(source, source_url, product_id, build, track, build_platform,
+                                       published, applicability, "", "security" in text.lower()))
+            if len(records) >= max(1, int(limit)):
+                break
             continue
         version = vmatch.group(1)
 
-        track = (TRACK_RE.search(text).group(1) if TRACK_RE.search(text) else current_track)
-        published = _date_from_text(text)
         # Fail closed: a release must establish track, version, and release date.
         if not track or not version or not published:
             continue
+        if stats is not None:
+            stats["listed_rows"] = stats.get("listed_rows", 0) + 1
 
         key = (track.lower(), version)
         if key in seen:
@@ -308,15 +387,112 @@ def _records_from_acrobat_release_notes(
     return records
 
 
-def fetch(source: dict[str, Any], limit: int = 3) -> list[dict[str, Any]]:
+def builds_from_detail(html: str, token: str) -> tuple[list[tuple[str, str]], str]:
+    """The builds a release detail page names for placeholder ``token``, from its installer captions.
+
+    Each build must fit the placeholder digit for digit (``26.002.2xxxx`` -> ``26.002.2dddd``); a
+    caption naming any other build is ignored. One build per platform or nothing: two different
+    Windows builds for one release is ambiguous and refused. Identical builds on both platforms are
+    one release ("Windows, macOS"); different ones are kept apart, each on its own platform, as the
+    adapter keeps every platform-specific release."""
+    pattern = re.compile("^" + re.sub(r"[xX]", r"\\d", re.escape(token)) + "$")
+    found: dict[str, set[str]] = {"Windows": set(), "macOS": set()}
+    for match in CAPTION_RE.finditer(html or ""):
+        text = re.sub(r"\s+", " ", strip_tags(match.group(1) or match.group(2) or "")).strip()
+        for cap in INSTALLER_BUILD_RE.finditer(text):
+            if pattern.match(cap.group(2)):
+                found["Windows" if cap.group(1).lower() == "windows" else "macOS"].add(cap.group(2))
+    if any(len(builds) > 1 for builds in found.values()):
+        return [], REFUSE_PLACEHOLDER_AMBIGUOUS
+    win, mac = sorted(found["Windows"]), sorted(found["macOS"])
+    if not win and not mac:
+        return [], REFUSE_PLACEHOLDER_UNRESOLVED
+    if win == mac:
+        return [(win[0], "Windows, macOS")], ""
+    return [(b, "Windows") for b in win] + [(b, "macOS") for b in mac], ""
+
+
+def _detail_url(row_html: str, index_url: str) -> str:
+    """The row's own link, only when it stays inside the index's directory on the same host: the
+    follow can reach the release notes this source already reads, nothing else."""
+    match = HREF_RE.search(row_html or "")
+    if not match:
+        return ""
+    url = urllib.parse.urljoin(index_url, match.group(1).strip())
+    base, target = urllib.parse.urlsplit(index_url), urllib.parse.urlsplit(url)
+    folder = base.path.rsplit("/", 1)[0] + "/"
+    if (target.scheme, target.netloc) != (base.scheme, base.netloc) or not target.path.startswith(folder) \
+            or target.query or ".." in target.path:
+        return ""
+    return urllib.parse.urlunsplit((target.scheme, target.netloc, target.path, "", ""))
+
+
+def placeholder_fetch_limit(source: dict[str, Any]) -> int:
+    raw = (source.get("ingestion", {}) or {}).get("placeholder_detail_fetch_limit")
+    if raw is None:
+        return DEFAULT_PLACEHOLDER_DETAIL_FETCHES
+    try:
+        value = int(raw)
+    except (TypeError, ValueError):
+        return DEFAULT_PLACEHOLDER_DETAIL_FETCHES
+    return max(0, min(value, MAX_PLACEHOLDER_DETAIL_FETCHES))
+
+
+def _make_resolver(index_url: str, options: dict[str, Any], scan_state: dict[str, Any] | None,
+                   limit: int):
+    """A resolver for the parser. Order: the persisted memo (no request), the process cache (no
+    request), then a real request only while this PROCESS has sent fewer than ``limit``."""
+    memo = scan_state.setdefault(PLACEHOLDER_MEMO_KEY, {}) if isinstance(scan_state, dict) else {}
+
+    def resolve(row_html: str, token: str) -> tuple[list[tuple[str, str]], str]:
+        url = _detail_url(row_html, index_url)
+        if not url:
+            return [], REFUSE_PLACEHOLDER_NO_LINK
+        stored = memo.get(url)
+        if isinstance(stored, dict) and stored.get("token") == token:
+            builds = [(str(b), str(p)) for b, p in (stored.get("builds") or [])]
+            return builds, ("" if builds else str(stored.get("reason") or REFUSE_PLACEHOLDER_UNRESOLVED))
+        html = _FETCH_CACHE.get(url)
+        if html is None:
+            if _FOLLOWS["sent"] >= limit:
+                return [], REFUSE_PLACEHOLDER_NOT_FETCHED
+            _FOLLOWS["sent"] += 1
+            try:
+                # One request per follow: no retries, so a follow cannot multiply on a failing page.
+                html = fetch_text(url, **{**options, "retries": 0}).text or ""
+            except Exception:  # noqa: BLE001 - a failed follow is a reported refusal, not a crash
+                return [], REFUSE_PLACEHOLDER_FETCH_FAILED
+            _FETCH_CACHE[url] = html
+        builds, reason = builds_from_detail(html, token)
+        if isinstance(scan_state, dict):
+            # A page that names no build is remembered too, with its reason: re-reading it every run
+            # would spend the one follow on it and starve the placeholders behind it.
+            memo[url] = ({"token": token, "builds": [[b, p] for b, p in builds]} if builds
+                         else {"token": token, "builds": [], "reason": reason})
+            while len(memo) > PLACEHOLDER_MEMO_LIMIT:
+                memo.pop(next(iter(memo)))
+        return builds, reason
+
+    return resolve
+
+
+def fetch(source: dict[str, Any], limit: int = 3, *, scan_state: dict[str, Any] | None = None,
+          probe: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    """Fetch and parse. ``probe`` (filled when the runner passes one) reports what source health needs:
+    ``primary_source_error`` ("" when the release-notes index answered), ``listing_refusals`` (dated
+    release rows that produced no record, with the reason), ``upstream_candidates`` and
+    ``extraction_mismatch``. A refusal or a failed primary therefore cannot read as healthy."""
     product_id = str(source.get("product_id") or "").strip()
     if product_id not in DEFAULT_APPLICABILITY:
         return []
     options = _request_options(source)
     candidates = _source_candidates(source)
     fetch_errors: list[str] = []
+    follow_limit = placeholder_fetch_limit(source)
+    probe = probe if probe is not None else {}
+    probe["listing_refusals"] = []
 
-    for url in candidates:
+    for index, url in enumerate(candidates):
         html = _FETCH_CACHE.get(url)
         final_url = url
         if html is None:
@@ -331,7 +507,19 @@ def fetch(source: dict[str, Any], limit: int = 3) -> list[dict[str, Any]]:
                 fetch_errors.append(f"{url}: empty response")
                 continue
             _FETCH_CACHE[url] = html
-        records = _records_from_acrobat_release_notes(source, final_url, html, limit, product_id)
+        if index == 0:
+            probe["primary_source_error"] = ""
+        elif "primary_source_error" not in probe:
+            probe["primary_source_error"] = (fetch_errors[0] if fetch_errors else "primary returned no records")[:300]
+        refusals: list[dict[str, str]] = []
+        stats: dict[str, int] = {}
+        records = _records_from_acrobat_release_notes(
+            source, final_url, html, limit, product_id,
+            resolver=_make_resolver(final_url, options, scan_state, follow_limit), refusals=refusals, stats=stats)
+        probe["listing_refusals"] = probe["listing_refusals"] + refusals
+        probe["upstream_candidates"] = max(int(probe.get("upstream_candidates") or 0), int(stats.get("listed_rows", 0)))
+        probe["extraction_mismatch"] = bool(probe["upstream_candidates"]) and not records
+        probe["placeholder_detail_requests_this_process"] = _FOLLOWS["sent"]
         if records:
             return records
         # Fetched OK but nothing parsed for this product: try the next official URL.

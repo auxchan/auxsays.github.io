@@ -112,6 +112,10 @@ def status_for(source: dict[str, Any], source_state: dict[str, Any], last_error:
     # The primary failed and only a fallback answered (Premiere Pro: HelpX refuses, a pinned
     # one-release announcement answers). Never "Active": that is what this source published while
     # it could see nothing newer than the pinned release.
+    listed_refused = int(source_state.get("listing_refused_count") or 0)
+    if explicit == "partial" and listed_refused and not source_state.get("primary_source_error"):
+        # K4: the source answered and listed a release whose build could not be established.
+        return "Partial", f"{listed_refused} listed release(s) refused: build not established"
     if explicit == "partial":
         return "Partial", "Primary official source failed; fallback source only"
     # The source answered, but a release it listed was refused: what is published may be incomplete.

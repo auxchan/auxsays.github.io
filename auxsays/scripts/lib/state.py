@@ -110,6 +110,17 @@ def refusal_note(count: int) -> str:
             "date. Nothing was written for them.")
 
 
+def listing_refusal_note(count: int) -> str:
+    """The one sentence for releases the official source LISTED but the adapter could not establish
+    (K4). Shared by the persisted bucket and the health row, like `refusal_note`."""
+    return (f"{int(count)} release(s) listed by the official source produced no record on this check: "
+            "the build could not be established. They are refused and listed, not dropped.")
+
+
+# Written only when a check refused a listed release (K4); same retention rule as REFUSAL_FIELDS.
+LISTING_REFUSAL_FIELDS = ("listing_refused_count", "listing_refused")
+
+
 # Written only when a check refused something, so the other buckets stay byte-identical; at most
 # this many refusals are kept by name, the count is always complete.
 REFUSAL_FIELDS = ("refused_record_count", "refused_records")
@@ -141,7 +152,8 @@ def classify_success(fetched: int, written: int, skipped: int,
                      tolerance: int = DEFAULT_EMPTY_EXTRACTION_TOLERANCE,
                      ever_extracted: bool = False,
                      extraction_mismatch: bool = False,
-                     primary_failed: bool = False) -> str:
+                     primary_failed: bool = False,
+                     listing_refused: bool = False) -> str:
     """Classify a successful adapter run without pretending every success is equal.
 
     A FETCH that succeeds is not an EXTRACTION that succeeded, and the difference is the whole
@@ -174,8 +186,11 @@ def classify_success(fetched: int, written: int, skipped: int,
                 26.2.2 announcement answered every run, and the lane read `healthy` while it could
                 see nothing newer than May.
     """
+    # listing_refused (K4): the source LISTED a release the adapter could not turn into a record (an
+    # Acrobat "26.002.2xxxx" placeholder build). The check answered but did not cover the source, so
+    # it reads `partial` like a primary failure -- never `healthy` while a listed release is missing.
     if fetched > 0:
-        return "partial" if primary_failed else "healthy"
+        return "partial" if (primary_failed or listing_refused) else "healthy"
     # STRUCTURAL EVIDENCE BEATS THE CLOCK. `extraction_mismatch` means the adapter looked at the
     # upstream listing, recognised entries that belong to this source, and mapped NONE of them --
     # Netlify's 9 changelog entries against a detail pattern that requires a date path, or an
@@ -198,7 +213,7 @@ def classify_success(fetched: int, written: int, skipped: int,
     if consecutive_empty > max(0, int(tolerance)):
         return "stale" if ever_extracted else "broken"
     # A quiet check is only "quiet" when the source that would show a new release answered.
-    return "partial" if primary_failed else "no_results"
+    return "partial" if (primary_failed or listing_refused) else "no_results"
 
 
 def update_source_success(
@@ -216,8 +231,13 @@ def update_source_success(
     upstream_candidates: int = 0,
     primary_source_error: str | None = None,
     refused_records: list[dict[str, str]] | None = None,
+    listing_refusals: list[dict[str, str]] | None = None,
 ) -> None:
     """Persist a run that did not raise.
+
+    `listing_refusals` are releases the source listed that the adapter could not establish (K4). Unlike
+    the write guard's refusals they DO change the status: the check did not cover the source, so it is
+    `partial`, never `healthy`.
 
     `refused_records` are candidates the write guard refused (nothing was written for them). They are
     recorded beside the status, which they do not change.
@@ -233,7 +253,8 @@ def update_source_success(
                               consecutive_empty=consecutive_empty, tolerance=tolerance,
                               ever_extracted=has_ever_extracted(bucket),
                               extraction_mismatch=extraction_mismatch,
-                              primary_failed=bool(primary_source_error))
+                              primary_failed=bool(primary_source_error),
+                              listing_refused=bool(listing_refusals))
     bucket.update({
         "status": status,
         "last_checked_at": checked_at,
@@ -263,7 +284,7 @@ def update_source_success(
     if fetched > 0:
         bucket["last_extraction_at"] = checked_at
         bucket["last_extraction_records"] = int(fetched)
-    if status == "partial":
+    if status == "partial" and primary_source_error:
         # Never "Fetch succeeded.": the fetch that succeeded was the fallback.
         bucket["last_health_note"] = partial_note(bucket.get("primary_source_error_type"))
     elif fetched > 0:
@@ -290,6 +311,14 @@ def update_source_success(
         bucket["last_health_note"] = f"{bucket['last_health_note']} {refusal_note(len(refused))}"
     else:
         for key in REFUSAL_FIELDS:
+            bucket.pop(key, None)
+    listed = list(listing_refusals or [])
+    if listed:
+        bucket["listing_refused_count"] = len(listed)
+        bucket["listing_refused"] = listed[:REFUSALS_LISTED]
+        bucket["last_health_note"] = f"{bucket['last_health_note']} {listing_refusal_note(len(listed))}"
+    else:
+        for key in LISTING_REFUSAL_FIELDS:
             bucket.pop(key, None)
 
 
@@ -347,7 +376,7 @@ def update_source_error(
     bucket = source_state(state, product_id)
     failures = int(bucket.get("consecutive_failures") or 0) + 1
     # A failed fetch inspected no record, so an earlier run's refusals are not restated.
-    for key in REFUSAL_FIELDS:
+    for key in REFUSAL_FIELDS + LISTING_REFUSAL_FIELDS:
         bucket.pop(key, None)
     # A failed fetch produced no record, so it advances the no-record streak as well. Resetting it
     # only on a real extraction is what keeps a mode-change (blocked -> fetches-but-parses-nothing)

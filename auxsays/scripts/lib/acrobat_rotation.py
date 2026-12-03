@@ -23,6 +23,16 @@ The walk state is the `last_run` the collector already writes on each record's
 `adobe_community_algolia_search` row in `_data/evidence_method_health.yml`. No new file and no new
 writer: the store the writeback already commits IS the rotation cursor.
 
+STALE FAILURES ARE RETRIED (K4). A failed attempt is a check, so a record whose search broke sits in the
+least-recently-checked queue like any other -- and when the failure is older than the queue is long it
+waits behind every record checked before it. Measured 2026-12-02: 33 Pro rows stuck `broken` for 35
+days from ONE run (2026-10-28, 32 network errors, 1 invalid JSON), positions 51-83 of the next order.
+A record whose newest primary row is `broken`/`blocked` and older than `RETRY_FAILED_AFTER_DAYS` is
+RETRY-DUE: it takes up to `retry_slots_for(cap)` slots ahead of the fill, oldest failure first. The
+slots are carved out of the SAME cap, never added to it, and are at most half the fill, so a refusing
+source cannot starve the rest of the corpus, and a retried failure is stamped again and is not due for
+another `RETRY_FAILED_AFTER_DAYS`. Requests per run are unchanged: the walk still stops at the cap.
+
 DETERMINISM. Every order is a sort on (last check, release date, version) -- never on array position,
 whose ties are arbitrary (memory array-position-is-not-chronology). A missing, unparseable or future
 timestamp counts as "never checked", which sorts first: a record whose telemetry is unusable is the one
@@ -53,6 +63,9 @@ DELIVERED_RUNS_PER_DAY = 2.0
 # constants are what bound it, and the replay test pins that the two agree.
 MAX_REQUESTS_PER_RECORD = 5
 NEVER = float("-inf")
+# A failed primary search older than this is retried ahead of the least-recently-checked fill.
+RETRY_FAILED_AFTER_DAYS = 7
+FAILED_STATUSES = frozenset({"broken", "blocked"})
 
 
 def max_records_per_run(env: Mapping[str, str] | None = None) -> int:
@@ -93,6 +106,35 @@ def last_checked(product_id: str, rows: Iterable[Mapping[str, Any]], now: dateti
     return out
 
 
+def retry_due(product_id: str, rows: Iterable[Mapping[str, Any]], now: datetime, *,
+              after_days: float = RETRY_FAILED_AFTER_DAYS) -> dict[tuple[str, str, str], float]:
+    """{patch key: epoch of its failed check} for records whose NEWEST usable primary-method row is a
+    failure (`broken`/`blocked`) older than `after_days`. Only the newest row speaks: a record that
+    failed once and then succeeded is not due, and a record that failed again yesterday is not due."""
+    newest: dict[tuple[str, str, str], tuple[float, str]] = {}
+    for row in rows:
+        if str(row.get("product_id") or "") != product_id or row.get("method_id") != PRIMARY_METHOD:
+            continue
+        key = patch_key(product_id, row.get("update_version"), row.get("target_build"))
+        stamp = _epoch(row.get("last_run"), now)
+        if stamp == NEVER:
+            continue
+        status = str(row.get("status") or "").strip().lower()
+        if key not in newest or stamp > newest[key][0]:
+            newest[key] = (stamp, status)
+    limit = now.timestamp() - after_days * 86400
+    return {key: stamp for key, (stamp, status) in newest.items()
+            if status in FAILED_STATUSES and stamp < limit}
+
+
+def retry_slots_for(cap: int | None, picks: int) -> int:
+    """Slots a run gives retry-due records: at most HALF of what the recent picks leave, so the
+    least-recently-checked fill always keeps the other half (0 at caps of 3 or less, where the fill
+    alone still reaches every record within the revisit bound). Carved out of the cap, never added."""
+    cap = DEFAULT_MAX_RECORDS_PER_RUN if cap is None else int(cap)
+    return max(0, (cap - picks) // 2)
+
+
 def _key(record: Any) -> tuple[str, str, str]:
     return patch_key(record.product_id, record.update_version, getattr(record, "target_build", ""))
 
@@ -131,21 +173,37 @@ def rotation_order(records: Sequence[Any], rows: Iterable[Mapping[str, Any]], no
     successful one, and the rotation does not move failed records to the front: a failure here is
     almost always the source refusing or an outage, and re-trying the same records first would spend a
     capped budget against a refusing source while the tail stalls. The failed row stays visible as
-    broken/blocked, and the record is retried within one revisit bound."""
+    broken/blocked, and the record is retried within one revisit bound.
+
+    EXCEPT A STALE FAILURE (K4): once a failure is older than `RETRY_FAILED_AFTER_DAYS` the record is
+    retry-due and takes one of `retry_slots_for(cap, picks)` slots ahead of the fill, oldest failure
+    first. The order is still every record exactly once, so the cap alone bounds the requests."""
     if not records:
         return []
     product_id = records[0].product_id
+    rows = list(rows)
     checked = last_checked(product_id, rows, now)
+    due = retry_due(product_id, rows, now)
     picks_n = recent_slots_for(cap, slots)
     if picks_n == 0 and cap is not None:
-        return _lru_sorted(list(records), checked)
+        return _with_retries(_lru_sorted(list(records), checked), due, retry_slots_for(cap, 0))
     newest = sorted(records, key=_release_desc, reverse=True)
     recent = newest[:max(0, window)]
     recent_ids = {id(r) for r in recent}
     recent_lru = _lru_sorted(recent, checked)
     picks, held = recent_lru[:picks_n], recent_lru[picks_n:]
     fill = _lru_sorted([r for r in records if id(r) not in recent_ids], checked)
-    return picks + fill + held
+    return picks + _with_retries(fill, due, retry_slots_for(cap, picks_n)) + held
+
+
+def _with_retries(fill: list[Any], due: Mapping[tuple[str, str, str], float], slots: int) -> list[Any]:
+    """`fill` with up to `slots` retry-due members moved to its front, oldest failure first (ties keep
+    the fill's own deterministic order). Nothing is added or dropped."""
+    if slots <= 0 or not due:
+        return fill
+    ranked = sorted((r for r in fill if _key(r) in due), key=lambda r: due[_key(r)])[:slots]
+    chosen = {id(r) for r in ranked}
+    return ranked + [r for r in fill if id(r) not in chosen]
 
 
 def revisit_bound_runs(total: int, cap: int, *, window: int = RECENT_WINDOW,

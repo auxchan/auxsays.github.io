@@ -112,7 +112,9 @@ def observed_status(result: dict[str, Any] | None, error: dict[str, Any] | None,
         # extraction against the last write run's evidence.
         extraction_mismatch=bool(result.get("extraction_mismatch")),
         # Observed this run too: the primary failed and only a fallback answered.
-        primary_failed=bool(result.get("primary_source_error")))
+        primary_failed=bool(result.get("primary_source_error")),
+        # Observed this run too (K4): a listed release that produced no record is not healthy.
+        listing_refused=bool(result.get("listing_refusals")))
 
 
 def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
@@ -130,7 +132,8 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
     since the source last actually produced a record -- which is NOT the same question as when the
     fetch last succeeded, and conflating the two is what let Netlify look current for months.
     """
-    from lib.state import REFUSALS_LISTED, classify_error, mismatch_note, partial_note, refusal_note
+    from lib.state import (REFUSALS_LISTED, classify_error, listing_refusal_note, mismatch_note,
+                           partial_note, refusal_note)
     by_result = {str(r.get("product_id") or ""): r for r in (results or [])}
     by_error = {str(e.get("product_id") or ""): e for e in (errors or [])}
     rows: list[dict[str, Any]] = []
@@ -154,7 +157,7 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
         # The same rule for a primary that failed behind a fallback that answered: the stored note
         # of a dry run, or of the first partial run, would still say "Fetch succeeded."
         primary_error = (res or {}).get("primary_source_error")
-        if status == "partial":
+        if status == "partial" and primary_error:
             note = partial_note(classify_error(str(primary_error or "")))
         extra = {} if primary_error is None else {"primary_source_error": str(primary_error)}
         # Refusals observed this run (a dry run persists none, so they are read from the result).
@@ -165,6 +168,13 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
                 note = f"{note} {said}".strip()
             extra["records_refused"] = len(refused)
             extra["refused_records"] = refused[:REFUSALS_LISTED]
+        listed = (res or {}).get("listing_refusals") or []
+        if listed:
+            said = listing_refusal_note(len(listed))
+            if said not in note:
+                note = f"{note} {said}".strip()
+            extra["listing_refused_count"] = len(listed)
+            extra["listing_refused"] = listed[:REFUSALS_LISTED]
         rows.append({
             "source_id": pid,
             "product_id": pid,

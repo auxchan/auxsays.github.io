@@ -3269,6 +3269,9 @@
     update_detection_method: Shared Acrobat DC release-note attribution (track + version + release date required; applies to both editions unless explicitly restricted)
     file_size_status_when_missing: creative_cloud_managed
     request: {timeout_seconds: 40, retries: 2, backoff_seconds: 3, max_bytes: 1500000}
+    # K4: a dated "26.002.2xxxx" placeholder row is resolved from that release's own detail page in the
+    # same release-notes folder; at most this many detail pages per check, each read once (memoised).
+    placeholder_detail_fetch_limit: 1
     extractable_fields: {version: true, release_date: true, title: true, release_note_body: true, download_url: false, file_size: false, checksum: false, known_issues: true, platform_specific_installers: false, archived_release_history: true}
     keywords: [release, update, security, planned update, Acrobat, Reader, Continuous, Classic]
   generated_record:
@@ -3306,6 +3309,9 @@
     update_detection_method: Shared Acrobat DC release-note attribution (track + version + release date required; applies to both editions unless explicitly restricted)
     file_size_status_when_missing: creative_cloud_managed
     request: {timeout_seconds: 40, retries: 2, backoff_seconds: 3, max_bytes: 1500000}
+    # K4: a dated "26.002.2xxxx" placeholder row is resolved from that release's own detail page in the
+    # same release-notes folder; at most this many detail pages per check, each read once (memoised).
+    placeholder_detail_fetch_limit: 1
     extractable_fields: {version: true, release_date: true, title: true, release_note_body: true, download_url: false, file_size: false, checksum: false, known_issues: true, platform_specific_installers: false, archived_release_history: true}
     keywords: [release, update, security, planned update, Acrobat, Pro, Continuous, Classic]
   generated_record:
