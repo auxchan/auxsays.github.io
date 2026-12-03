@@ -40,6 +40,13 @@
                            prints no assessment or one that names another verdict than the gate
                            (evidence_overview.assessment_problems).
 
+           'explain' -- what breaks, who is affected and what you can do (K7): three labelled slots in
+                           a fixed order, each holding the projection's cited lines (with their report or
+                           official links) or exactly "Not established." Every line is written by
+                           lib/patch_decision.explanation from a stored structured fact; QA refuses a deploy
+                           whose line cites nothing, cites a report the page does not count, or uses a
+                           forbidden word (patch_decision.explanation_problems). It decides nothing.
+
   FAIL CLOSED. No projection (a local render, a fresh checkout) or no row for this page: nothing is
   printed. The page keeps its verdict, its count and every source link; it only loses the overview.
 
@@ -102,6 +109,24 @@
   {%- if peo_next_lines.size > 0 %}
       <aside class="update-evidence-freshness-notice update-way-forward" role="note" aria-label="Other versions">
         <p><strong>Other versions:</strong>{% for peo_line in peo_next_lines %} {{ peo_line | escape }}{% endfor %}</p>
+      </aside>
+  {%- endif -%}
+{%- elsif peo_part == 'explain' -%}
+  {%- assign peo_ex_slots = peo_row.explanation.slots | default: empty -%}
+  {%- if peo_ex_slots.size == 3 %}
+      <aside class="update-evidence-freshness-notice update-explanation" role="note" aria-label="What breaks, who is affected, what you can do">
+        {%- for peo_ex_slot in peo_ex_slots %}
+        {%- assign peo_ex_label = peo_ex_slot.label | default: '' | strip -%}
+        {%- assign peo_ex_lines = peo_ex_slot.lines | default: empty -%}
+        {%- if peo_ex_label != '' and peo_ex_lines.size > 0 %}
+        <p class="update-explanation__slot"><strong>{{ peo_ex_label | escape }}:</strong>
+          {%- for peo_ex_line in peo_ex_lines %}
+          {%- assign peo_ex_text = peo_ex_line.text | default: '' | strip -%}
+          {%- assign peo_ex_links = peo_ex_line.links | default: empty -%}
+          {%- if peo_ex_text != '' %} {{ peo_ex_text | escape }}{% if peo_ex_links.size > 1 %} (counted reports:{% for peo_ex_link in peo_ex_links %} <a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}){% elsif peo_ex_links.size == 1 %}{% assign peo_ex_link = peo_ex_links | first %} (<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>){% endif %}{% endif %}
+          {%- endfor %}</p>
+        {%- endif %}
+        {%- endfor %}
       </aside>
   {%- endif -%}
 {%- elsif peo_part == 'assessment' -%}

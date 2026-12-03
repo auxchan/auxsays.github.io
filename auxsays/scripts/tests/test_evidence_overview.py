@@ -432,12 +432,12 @@ def run() -> int:  # noqa: PLR0915
     nu = project_one(unnamed, {})[key0]["newer"]
     check("N13 the NEWER record declares a known issue in its release notes (official_notes_known_issue: declared): "
           "the vendor's caution, on every page that points to it",
-          nd[key0]["newer"]["caution"] == "Vendor has documented a known issue affecting this version. Review the "
-                                          "official release notes before upgrading."
+          nd[key0]["newer"]["caution"] == "Vendor's release notes for Tool 1.0.2 identify a known issue in that "
+                                          "release. Review the official release notes before upgrading."
           and nd[key0]["newer"]["known_issue"] is True
           and nd[verdict_projection.page_key(recs_obs[1])]["newer"]["known_issue"] is True
-          and nu["caution"] == "The vendor has documented a known issue affecting this version. Review the official "
-                               "release notes before upgrading.", (nd.get(key0), nu))
+          and nu["caution"] == "The vendor's release notes for Tool 1.0.2 identify a known issue in that release. "
+                               "Review the official release notes before upgrading.", (nd.get(key0), nu))
     not_safer = ("Newer is not necessarily safer. Check its official release notes, including any known issues, "
                  "before upgrading.")
     plain = first
@@ -452,9 +452,9 @@ def run() -> int:  # noqa: PLR0915
     rh = project_one(recs_obs[:2] + [dict(recs_obs[2], official_known_issues_present=True)], {})[key0]["newer"]
     rh_false = project_one(recs_obs[:2] + [dict(recs_obs[2], official_known_issues_present=False)], {})[key0]["newer"]
     check("N15 Release Health's official_known_issues_present: true on the NEWER record gives the vendor's caution "
-          "(a synthetic non-Windows record, since Windows 11 gets no note); false gives none",
-          rh["caution"] == "Vendor has documented a known issue affecting this version. Review the official release "
-                           "notes before upgrading." and rh["known_issue"] is True
+          "naming that release (a synthetic non-Windows record: no servicing line to name); false gives none",
+          rh["caution"] == "Vendor's release-health status lists known issues for Tool 1.0.2. Review the official "
+                           "release notes before upgrading." and rh["known_issue"] is True
           and rh_false["caution"] == not_safer and rh_false["known_issue"] is False, (rh, rh_false))
     reports_here = project_one([rec("1.0.0", n_reports=2)] + recs_obs[1:], {ident(recs_obs[0]): [row(1), row(2)]})
     check("N10 'not matched to these reports' appears only on a page that has reports",
@@ -566,7 +566,8 @@ def run() -> int:  # noqa: PLR0915
     check("G5 a newer-release verdict line in any other shape is caught",
           bool(eo.public_text_problems({"newer": {"verdict_line": "Safe to install."}}, [])))
     ok_note = {"verdict_line": eo.NO_VERDICT_YET, "known_issue": False, "caution": eo.NEWER_NOT_SAFER, "match_note": ""}
-    decl_note = dict(ok_note, known_issue=True, caution="Vendor" + eo.KNOWN_ISSUE_CAUTION)
+    decl_note = dict(ok_note, known_issue=True, caution="Vendor's release notes for Tool 1.0.2 identify a known issue "
+                                                        "in that release." + eo.KNOWN_ISSUE_CAUTION)
     check("G5b the guard refuses a newer-release note whose caution is missing, reassuring, or not the one its "
           "known-issue flag names, or that says 'available'/'addresses'/'fixes'/'resolves'",
           not eo.public_text_problems({"newer": ok_note}, []) and not eo.public_text_problems({"newer": decl_note}, [])
@@ -574,6 +575,10 @@ def run() -> int:  # noqa: PLR0915
           and bool(eo.public_text_problems({"newer": dict(ok_note, caution="Safe to upgrade.")}, []))
           and bool(eo.public_text_problems({"newer": dict(ok_note, known_issue=True)}, []))
           and bool(eo.public_text_problems({"newer": dict(decl_note, known_issue=False)}, []))
+          # K7: the old caution named no release ("affecting this version" under another build's name): refused
+          and bool(eo.public_text_problems({"newer": dict(decl_note, caution="Vendor has documented a known issue "
+                                            "affecting this version. Review the official release notes before "
+                                            "upgrading.")}, []))
           and bool(eo.public_text_problems({"newer": dict(ok_note, match_note="Its changes address the reports; "
                                                                                "it resolves them.")}, []))
           and bool(eo.public_text_problems({"newer": dict(ok_note, fix_source="the fixes available")}, []))
@@ -743,7 +748,8 @@ def run() -> int:  # noqa: PLR0915
         {"fix_lines": ["Fixed a crash."], "fix_source": "Vendor's release notes"})
     site_decl = copy.deepcopy(site_with)
     site_decl["data"]["evidence_overview_projection"]["pages"]["tool|1.0.0|"]["newer"].update(
-        {"known_issue": True, "caution": "OBS Project" + eo.KNOWN_ISSUE_CAUTION})
+        {"known_issue": True, "caution": "OBS Project's release notes for Tool 1.0.2 identify a known issue in that "
+                                         "release." + eo.KNOWN_ISSUE_CAUTION})
     site_nocaution = copy.deepcopy(site_with)
     site_nocaution["data"]["evidence_overview_projection"]["pages"]["tool|1.0.0|"]["newer"]["caution"] = ""
     # A newer release WITH a printed verdict: the include prints the row's verdict sentence, so a template that
@@ -810,10 +816,10 @@ def run() -> int:  # noqa: PLR0915
           (nw_html[:700], out.get("nw_verdict", "")[:700]))
     check("T3b a newer release whose vendor documented a known issue: the vendor's caution, emphasised, BEFORE any "
           "link or verdict sentence",
-          declt.startswith("Newer release: Tool 1.0.2 (released Oct 20, 2026). OBS Project has documented a known "
-                           "issue affecting this version. Review the official release notes before upgrading. "
-                           "AUXSAYS has not established an installation verdict for this release.")
-          and before_links(decl_html, "OBS Project has documented a known issue")
+          declt.startswith("Newer release: Tool 1.0.2 (released Oct 20, 2026). OBS Project&#39;s release notes for Tool "
+                           "1.0.2 identify a known issue in that release. Review the official release notes before "
+                           "upgrading. AUXSAYS has not established an installation verdict for this release.")
+          and before_links(decl_html, "OBS Project&#39;s release notes for Tool 1.0.2 identify a known issue")
           and 'class="update-newer-release__caution update-newer-release__caution--declared"' in decl_html,
           decl_html[:700])
     check("T3c FAIL CLOSED: a row with no caution prints no newer-release note at all",

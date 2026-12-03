@@ -41,6 +41,10 @@ from lib import verdict_reasons as vr  # noqa: E402
 SHADOW_LIB = _AUX / "scripts" / "lib" / "producer_shadow.py"
 SCRIPT = _AUX / "scripts" / "producer_shadow.py"
 PAGES = _REPO / ".github" / "workflows" / "pages.yml"
+# The producer's parse-only grammar that lib/patch_decision may import by name (see PS-N1). Written out here, so a
+# new name -- a candidate builder, the artifact writer -- fails PS-N1 until someone decides to list it.
+PRODUCER_GRAMMAR_NAMES = frozenset({"_WIN_HEADER_RE", "_WIN_ROW_RE", "windows_install_row", "acrobat_install_row",
+                                    "same_reporter"})
 
 _PASS = 0
 _FAIL = 0
@@ -312,6 +316,13 @@ def check_never_public() -> None:
         for node in ast.walk(tree):
             names = ([a.name for a in node.names] if isinstance(node, (ast.Import, ast.ImportFrom)) else [])
             mod = node.module if isinstance(node, ast.ImportFrom) and node.module else ""
+            # The one exception (K7): patch_decision's explanation block reuses the producer's closed GRAMMAR -- the
+            # Release Health roll-up regexes, the install-context readers and the copy detector -- imported BY NAME.
+            # Those read a record or a counted row and return a parse; none reads, writes or returns a candidate.
+            # Importing the module itself, or any other name from it, is still a reader.
+            if (path.name == "patch_decision.py" and mod.split(".")[-1] == "verdict_reason_producer"
+                    and names and set(names) <= PRODUCER_GRAMMAR_NAMES):
+                continue
             if any(n.split(".")[-1] in ("verdict_reason_producer", "producer_shadow") for n in names + [mod]):
                 readers.append(path.name)
     check("PS-N1 no template, include, layout or page reads the producer's artifact or the shadow ledger, and no "
