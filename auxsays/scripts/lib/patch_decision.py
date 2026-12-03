@@ -1568,6 +1568,58 @@ def resolved_spans(status: Mapping[str, Any] | None, page_build: str) -> list[di
     return out
 
 
+# A "What you can do" line that points to an update (a KB or a build) never sends a reader into a still-ACTIVE
+# Release Health issue on the same servicing line without saying so in that same line: every active issue that began
+# AT or BEFORE the update's build is named by its build and KB, from the roll-up's structured fields only (never
+# Microsoft's title or description: see vendor_line_status above). When that cannot be decided -- no readable
+# roll-up for the line, a cut-short roll-up, an active issue with no build or KB or on another build branch, or an
+# update whose build on the line is unknown -- the line is not printed at all (fails closed).
+EXPLAIN_REMEDY_CAUTION = (" Caution: {vendor}'s release-health status lists {issues} for this version that began at or "
+                          "before Build {target}: {builds}; check the official release notes before installing {kb}.")
+REMEDY_TOKEN_RE = re.compile(r"\bKB\d+\b|\b\d{5}\.\d+\b", re.ASCII)
+
+
+def remedy_caution(status: Mapping[str, Any] | None, remedy_build: str, remedy_kb: str, vendor: str) -> str | None:
+    """The caution a "What you can do" line pointing to `remedy_kb` (Build `remedy_build`) must carry: "" when the
+    line's roll-up lists no active issue that began at or before that build; the EXPLAIN_REMEDY_CAUTION sentence
+    naming each one that did; None when it cannot be decided (the caller then prints no such line)."""
+    st = status or {}
+    if not st:
+        return None
+    active = [i for i in st.get("issues") or [] if isinstance(i, Mapping) and i.get("state") == "active"]
+    if not active and int(st.get("active") or 0) == 0:
+        return ""
+    if not st.get("origins_complete"):
+        return None
+    target = _BUILD_RE.match(_text(remedy_build))
+    if not target or not _text(remedy_kb):
+        return None
+    hits = []
+    for issue in active:
+        began = _BUILD_RE.match(_text(issue.get("build")))
+        if not began or not _text(issue.get("kb")) or began.group(1) != target.group(1):
+            return None
+        if int(began.group(2)) <= int(target.group(2)):
+            hits.append(issue)
+    if not hits:
+        return ""
+    parts = [f"Build {_text(i.get('build'))} ({_text(i.get('kb'))})" for i in hits]
+    return EXPLAIN_REMEDY_CAUTION.format(
+        vendor=vendor, issues="an active known issue" if len(hits) == 1 else f"{len(hits)} active known issues",
+        target=_text(remedy_build), kb=_text(remedy_kb),
+        builds=parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1])
+
+
+def _remedy_cites(status: Mapping[str, Any] | None, remedy_build: str, remedy_kb: str,
+                  vendor: str) -> dict[str, Any]:
+    """What a remedy line cites so the guard can re-derive its caution: the update it points to and every active
+    issue the line's roll-up lists (build and KB only)."""
+    return {"remedy": {"build": _text(remedy_build), "kb": _text(remedy_kb), "vendor": vendor},
+            "active_on_line": [{"build": _text(i.get("build")), "kb": _text(i.get("kb"))}
+                               for i in (status or {}).get("issues") or []
+                               if isinstance(i, Mapping) and i.get("state") == "active"]}
+
+
 CAUTION_TAIL = " Review the official release notes before upgrading."
 CAUTION_LINE = ("{vendor}'s release-health status lists {issues} for {product} {line} as a whole, the version of this "
                 "page's build and of the newer one.")
@@ -1697,7 +1749,10 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
     verdict = _text((printed or {}).get("verdict"))
     # The roll-up must be this page's OWN servicing line's (the caller's keying is not trusted), and every resolved
     # issue's span over this build must be decidable; otherwise no Release Health line at all (fails closed).
-    spans = resolved_spans(line_status, page_build) if status_on_line(line_status, rec) else None
+    # The roll-up the remedy lines are checked against: this page's own line's, read even when a span is undecidable
+    # (the active issues do not depend on it). None on a Windows page = no remedy line that names an update.
+    own_status = line_status if status_on_line(line_status, rec) else None
+    spans = resolved_spans(line_status, page_build) if own_status else None
     if spans is None:
         line_status = None
     status_link = [{"url": line_status["url"], "text": f"{vendor} release-health status"}] if line_status else []
@@ -1783,25 +1838,45 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
                                                             fixed_in=_text(entry.get("fixed_in")))
             else:
                 continue  # several findings and no scope that names this one alone: no line (fails closed)
-            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_REVIEWED_FINDING, text,
-                               cites={"reasons": [_text(entry.get("id"))], "fixed_in": _text(entry.get("fixed_in"))}))
+            cites = {"reasons": [_text(entry.get("id"))], "fixed_in": _text(entry.get("fixed_in"))}
+            if pid == WINDOWS:
+                # A Windows fixed-in names an update: it carries the active-issue check (undecidable: no line).
+                caution = remedy_caution(own_status, _text(entry.get("fixed_in")), _text(entry.get("fixed_in")),
+                                         vendor)
+                if caution is None:
+                    continue
+                text += caution
+                cites.update(_remedy_cites(own_status, _text(entry.get("fixed_in")), _text(entry.get("fixed_in")),
+                                           vendor))
+            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_REVIEWED_FINDING, text, cites=cites))
     if life and life_url.startswith("https://") and _text(life.get("replacement_kb")):
         branch = page_build.split(".")[0] if page_build else ""
         builds = [b for b in life.get("replacement_builds") or [] if branch and _text(b).split(".")[0] == branch]
         replacement = _text(life.get("replacement_kb")) + (f" (Build {_text(builds[0])})" if len(builds) == 1 else "")
-        lines.append(_line(EXPLAIN_SLOTS[2], BASIS_WITHDRAWAL,
-                           EXPLAIN_WITHDRAWAL_DO.format(vendor=vendor, replacement=replacement),
-                           links=link, cites=dict(cite, replacement_kb=_text(life.get("replacement_kb")))))
+        text = EXPLAIN_WITHDRAWAL_DO.format(vendor=vendor, replacement=replacement)
+        cites = dict(cite, replacement_kb=_text(life.get("replacement_kb")))
+        caution = ""
+        if pid == WINDOWS:
+            target = _text(builds[0]) if len(builds) == 1 else ""
+            caution = remedy_caution(own_status, target, _text(life.get("replacement_kb")), vendor)
+            cites.update(_remedy_cites(own_status, target, _text(life.get("replacement_kb")), vendor))
+        if caution is not None:
+            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_WITHDRAWAL, text + caution, links=link, cites=cites))
     for span in (spans or []) if line_status else []:
         issue = span["issue"]
         if issue["resolved_by"]:
+            target = issue["resolved_build"] if span["fixed"] else ""
+            caution = remedy_caution(own_status, target, issue["resolved_by"], vendor)
+            if caution is None:
+                continue  # where the resolving KB stands against the line's active issues is unknown: no line
             kb = issue["resolved_by"] + (f" (Build {issue['resolved_build']})" if span["fixed"] else "")
             lines.append(_line(EXPLAIN_SLOTS[2], BASIS_LINE_STATUS,
                                EXPLAIN_LINE_RESOLVED_DO.format(vendor=vendor, build=issue["build"],
-                                                               relation=span["began"], kb=kb),
+                                                               relation=span["began"], kb=kb) + caution,
                                links=status_link,
-                               cites={"record": line_status["record"], "field": "official_patch_notes_body",
-                                      "checked": line_status["checked"], "issues": [_issue_fields(issue)]}))
+                               cites=dict({"record": line_status["record"], "field": "official_patch_notes_body",
+                                           "checked": line_status["checked"], "issues": [_issue_fields(issue)]},
+                                          **_remedy_cites(own_status, target, issue["resolved_by"], vendor))))
 
     slots = []
     for label in EXPLAIN_SLOTS:
@@ -1869,4 +1944,39 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
                                     f"cited rows': {text[:80]!r}")
             elif basis in (BASIS_LINE_STATUS, BASIS_WITHDRAWAL) and not (line.get("links") and _text(cites.get("checked"))):
                 problems.append(f"{label}: a {basis} line without its official link and checked date")
+    problems += _remedy_problems(slots)
+    return problems
+
+
+def _remedy_problems(slots: list[Any]) -> list[str]:
+    """The remedy rule, re-derived from each line's own citation: a "What you can do" line that names an update (a
+    KB or a dotted build) must cite the update and the line's active issues, and its text must end with exactly the
+    caution remedy_caution words from them (none when none applies; an undecidable one is never printed). Its active
+    issues must be the ones the page's Release Health line cites."""
+    problems: list[str] = []
+    stated = {tuple(sorted((_text(i.get("build")), _text(i.get("kb"))) for i in (line.get("cites") or {}).get("issues")
+                           or [] if isinstance(i, Mapping)))
+              for line in (slots[0].get("lines") or []) if isinstance(line, Mapping)
+              and line.get("basis") == BASIS_LINE_STATUS and _text((line.get("cites") or {}).get("header"))}
+    for line in slots[2].get("lines") or []:
+        if not isinstance(line, Mapping) or not _text(line.get("basis")):
+            continue
+        text = _text(line.get("text"))
+        cites = line.get("cites") if isinstance(line.get("cites"), Mapping) else {}
+        remedy = cites.get("remedy")
+        if not isinstance(remedy, Mapping):
+            if REMEDY_TOKEN_RE.search(text):
+                problems.append(f"What you can do: names an update without its active-issue check: {text[:80]!r}")
+            continue
+        active = [dict(i, state="active") for i in cites.get("active_on_line") or [] if isinstance(i, Mapping)]
+        want = remedy_caution({"active": len(active), "origins_complete": True, "issues": active},
+                              _text(remedy.get("build")), _text(remedy.get("kb")), _text(remedy.get("vendor")))
+        if want is None:
+            problems.append(f"What you can do: an update whose place against the active issues is unknown: {text[:80]!r}")
+        elif (want and not text.endswith(want)) or (not want and "Caution:" in text):
+            problems.append(f"What you can do: an update at or after an active issue's start without the caution "
+                            f"naming it: {text[:80]!r}")
+        mine = tuple(sorted((_text(i.get("build")), _text(i.get("kb"))) for i in active))
+        if stated and stated != {mine}:
+            problems.append(f"What you can do: cites other active issues than the Release Health line: {text[:80]!r}")
     return problems

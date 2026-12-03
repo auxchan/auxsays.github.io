@@ -10,7 +10,9 @@ WHAT IS PINNED, and the guarantee each section protects:
       Health is read from the servicing line's NEWEST record only (never a frozen per-record counter or an older
       roll-up), fails closed on a tie, on an unreadable bullet and, for the originating builds, on a cut-short
       roll-up. Reviewed findings, the official withdrawal and the vendor-notes warning are pointers to what the
-      verdict box prints.
+      verdict box prints. A "What you can do" line that points to an update (KB or build) at or after the start of
+      a still-ACTIVE Release Health issue on the same servicing line names that issue's build and KB in the same
+      line (a caution from structured fields only); where that cannot be decided the line is not printed.
   [C] the newer-release caution names WHICH release its known issue belongs to (K7 fix): the newer release's own
       notes, or the servicing line as a whole with the builds Microsoft says the active issues began in, each placed
       relative to the READER's build. The old wording ("affecting this version" under another build's name) is
@@ -109,6 +111,26 @@ def line_records(**newest_extra):
             # The newest record's own frozen counter (5) differs from its roll-up's header (2): only the header is read.
             win("26200.300", "KB5000300", "2026-12-01T00:00:00Z", body=ROLLUP, checked="2026-12-03T09:00:11Z",
                 official_known_issues_present=True, official_active_issue_count=5, **newest_extra)]
+
+
+def rollup(active, resolved=()):
+    """A 25H2 roll-up in the adapter's shape: `active` [(build, kb)], `resolved` [(build, kb, resolving kb)]."""
+    head = (f"Microsoft Release Health status (official) for Windows 11 25H2: {len(active)} active known issue(s), "
+            f"{len(resolved)} resolved, 0 safeguard hold(s). Source: official Microsoft Windows release-health status "
+            "page. This is vendor-published operational status, not user reports.")
+    rows = [f"- Active: Issue {i} might happen Something happens. — status Confirmed; originating OS Build {b} {kb}; "
+            "last updated 2026-12-02 19:18 PT." for i, (b, kb) in enumerate(active)]
+    rows += [f"- Resolved: Old issue {i} might happen Something happened. — status Resolved {by}; originating OS Build "
+             f"{b} {kb}; last updated 2026-11-10 10:27 PT; resolved by {by}." for i, (b, kb, by) in enumerate(resolved)]
+    return "\n".join([head] + rows)
+
+
+def remedy_page(active, resolved=(("26200.100", "KB5000100", "KB5000300"),), page="26200.100"):
+    """The 'What you can do' lines of `page` on a 25H2 line whose newest record (26200.300) carries this roll-up."""
+    recs = line_records()
+    recs[2]["official_patch_notes_body"] = "Windows 11 25H2 cumulative update.\n\n" + rollup(active, resolved)
+    expl = project_pages(recs, {})[f"microsoft-windows-11|25H2|{page}"]["explanation"]
+    return expl, texts(expl, "What you can do")
 
 
 def wrow(i, title, excerpt="", *, build="26200.200", url=None):
@@ -241,18 +263,23 @@ def run() -> int:
     span = ("Microsoft's release-health status also lists a resolved known issue that began in Build 26200.100 "
             "(KB5000100, {rel}); Microsoft marks it resolved by KB5000300{at}.")
     span_do = "Microsoft marks the known issue that began in Build 26200.100 ({rel}) as resolved by KB5000300{at}."
+    # Both active issues of ROLLUP began at or before Build 26200.300, the build of the resolving KB: the remedy names them.
+    both = (" Caution: Microsoft's release-health status lists 2 active known issues for this version that began at or "
+            "before Build 26200.300: Build 26200.200 (KB5000200) and Build 26200.100 (KB5000100); check the official "
+            "release notes before installing KB5000300.")
     p300 = pages["microsoft-windows-11|25H2|26200.300"]["explanation"]
     check("E17 a resolved issue that began IN this build is stated under 'What breaks' (began here, resolved by a KB "
           "whose build is later) and its resolving KB under 'What you can do'",
           texts(p100, "What breaks")[-1] == span.format(rel="this build", at=" (Build 26200.300, after this build)")
-          and texts(p100, "What you can do") == [span_do.format(rel="this build", at=" (Build 26200.300)")],
+          and texts(p100, "What you can do") == [span_do.format(rel="this build", at=" (Build 26200.300)") + both],
           texts(p100))
     check("E18 a resolved issue that began EARLIER on this build line and is resolved by a KB whose build on this line "
           "is LATER spans this build: stated under 'What breaks' and 'What you can do'; on the build that resolves it "
           "(or a later one) it is not stated",
           texts(p200, "What breaks")[-1] == span.format(rel="before this build",
                                                         at=" (Build 26200.300, after this build)")
-          and texts(p200, "What you can do") == [span_do.format(rel="before this build", at=" (Build 26200.300)")]
+          and texts(p200, "What you can do") == [span_do.format(rel="before this build", at=" (Build 26200.300)")
+                                                 + both]
           and not [t for t in texts(p300) if "resolved" in t] and texts(p300, "What you can do") == [NE],
           (texts(p200), texts(p300)))
     unknown = line_records()
@@ -260,13 +287,13 @@ def run() -> int:
     up = project_pages(unknown, {})
     check("E19 FAIL CLOSED: an issue that began earlier on this line, whose resolving KB has no build on this line, "
           "removes every Release Health line from the page (the active-issue line alone could read as the whole "
-          "story); one that began in this build still says which KB resolves it, without a build",
+          "story); one that began in this build still says which KB resolves it under 'What breaks', without a "
+          "build, and gets no 'What you can do' line (where that KB stands against the active issues is unknown)",
           not [t for t in eo.explanation_texts(up.get("microsoft-windows-11|25H2|26200.200") or {}) if "release" in t]
           and not [t for t in eo.explanation_texts(up.get("microsoft-windows-11|25H2|26200.300") or {}) if "release" in t]
           and texts(up["microsoft-windows-11|25H2|26200.100"]["explanation"], "What breaks")[-1]
           == span.format(rel="this build", at="")
-          and texts(up["microsoft-windows-11|25H2|26200.100"]["explanation"], "What you can do")
-          == [span_do.format(rel="this build", at="")],
+          and texts(up["microsoft-windows-11|25H2|26200.100"]["explanation"], "What you can do") == [NE],
           {k: eo.explanation_texts(v) for k, v in up.items()})
     foreign = line_records()
     foreign[2]["official_patch_notes_body"] = foreign[2]["official_patch_notes_body"].replace(
@@ -386,12 +413,42 @@ def run() -> int:
                     lifecycle_entry=life)
     sec = explain(page200, [], printed={"verdict": "SECURITY UPDATE", "scope": "", "reasons": []},
                   lifecycle_entry=life)
+    late = line_records()
+    late[2]["official_patch_notes_body"] = "Windows 11 25H2 cumulative update.\n\n" + rollup([("26200.300", "KB5000300")])
+    st_late = eo.line_statuses({WIN: eo.product_payload(late)})[(WIN, "25H2", "26200")]
+    avoid_st = explain(page200, [], printed={"verdict": "AVOID", "scope": "for new installations", "reasons": []},
+                       lifecycle_entry=life, line_status=st_late)
     check("E14 an official withdrawal behind a printed AVOID: whom it covers and the replacement on this page's build "
           "line, with the support article; 'What breaks' stays not established (no reason is stored); no AVOID, "
           "no line",
-          texts(avoid) == [NE, "Microsoft's withdrawal applies to new installations of KB5000200.",
-                           "Microsoft names KB5000201 (Build 26200.201) as its replacement."]
-          and texts(sec) == [NE, NE, NE] and not pd.explanation_problems(avoid, []), texts(avoid))
+          texts(avoid_st)[1:] == ["Microsoft's withdrawal applies to new installations of KB5000200.",
+                                  "Microsoft names KB5000201 (Build 26200.201) as its replacement."]
+          and texts(sec) == [NE, NE, NE] and not pd.explanation_problems(avoid_st, []), texts(avoid_st))
+    remedy = span_do.format(rel="this build", at=" (Build 26200.300)")
+    at_expl, at_build = remedy_page([("26200.300", "KB5000300")])
+    check("E25 an active issue that began EXACTLY at the build of the remedy KB: the remedy line names it, by build and "
+          "KB, in the same line (structured fields only, never Microsoft's title), and the guard passes it",
+          at_build == [remedy + " Caution: Microsoft's release-health status lists an active known issue for this "
+                                "version that began at or before Build 26200.300: Build 26200.300 (KB5000300); check "
+                                "the official release notes before installing KB5000300."]
+          and not pd.explanation_problems(at_expl, []), at_build)
+    in_expl, inside = remedy_page([("26200.200", "KB5000200")])
+    check("E26 an active issue that began BEFORE the remedy build (the remedy is later, inside the active issue's "
+          "window): the remedy line names it in the same line",
+          inside == [remedy + " Caution: Microsoft's release-health status lists an active known issue for this "
+                              "version that began at or before Build 26200.300: Build 26200.200 (KB5000200); check "
+                              "the official release notes before installing KB5000300."]
+          and not pd.explanation_problems(in_expl, []), inside)
+    _e, later = remedy_page([("26200.400", "KB5000400")])
+    _e, none_active = remedy_page([])
+    no_status = explain(page200, [], printed={"verdict": "AVOID", "scope": "for new installations", "reasons": []},
+                        lifecycle_entry=life)
+    cut_do = texts(project_pages(cut, {})["microsoft-windows-11|25H2|26200.200"]["explanation"], "What you can do")
+    check("E27 no caution when every active issue began after the remedy build or none is active; FAIL CLOSED where it "
+          "cannot be decided: a Windows replacement with no readable roll-up, or a cut-short roll-up, gets no 'What "
+          "you can do' line that names an update",
+          later == [remedy] and none_active == [remedy] and texts(no_status, "What you can do") == [NE]
+          and cut_do == [NE], (later, none_active, texts(no_status), cut_do))
     declared = dict(obs, official_notes_known_issue="declared",
                     official_patch_notes_source_url="https://github.com/obsproject/obs-studio/releases/tag/32.2.2")
     check("E15 a vendor release-notes warning on THIS release: a pointer to the warning the verdict box prints, with "
@@ -492,6 +549,27 @@ def run() -> int:
           said == ["What breaks: an install-code line cites rows this page does not count: "
                    f"{[R1['id'], 'elsewhere']}"], said)
 
+    def remedy_mutant(expl, fn):
+        x = copy.deepcopy(expl)
+        fn(next(ln for ln in x["slots"][2]["lines"] if ln.get("basis")))
+        return pd.explanation_problems(x, [])
+    clean = remedy_page([])[0]
+    g6 = {
+        "caution removed": remedy_mutant(at_expl, lambda ln: ln.update(text=ln["text"].split(" Caution:")[0])),
+        "caution names another build": remedy_mutant(in_expl, lambda ln: ln.update(
+            text=ln["text"].replace("Build 26200.200 (KB5000200)", "Build 26200.250 (KB5000250)"))),
+        "remedy check removed": remedy_mutant(at_expl, lambda ln: [ln["cites"].pop(k) for k in
+                                                                    ("remedy", "active_on_line")]),
+        "active issue dropped from the citation": remedy_mutant(at_expl, lambda ln: ln["cites"].update(
+            active_on_line=[])),
+        "caution where none applies": remedy_mutant(clean, lambda ln: ln.update(text=ln["text"] + " Caution: x")),
+    }
+    check("G6 the guard re-derives the remedy rule from each line's citation: it refuses a remedy line whose caution is "
+          "missing or names another build, one naming an update with no active-issue check, one citing other active "
+          "issues than the Release Health line, and a caution where none applies; the rule's own lines pass",
+          all(g6.values()) and not pd.explanation_problems(clean, [])
+          and not pd.explanation_problems(at_expl, []), {k: v[:1] for k, v in g6.items()})
+
     section("[T] the shipped include and layout")
     ex_row = {"url": "/x/", "explanation": p200}
     site = {"data": {"evidence_overview_projection": {"schema_version": 1, "pages": {
@@ -513,8 +591,10 @@ def run() -> int:
                   "known issue that began in Build 26200.100 (KB5000100, before this build); Microsoft marks it "
                   "resolved by KB5000300 (Build 26200.300, after this build). (Microsoft release-health status) Who is "
                   "affected: Not established. What you can do: Microsoft marks the known issue that began in Build "
-                  "26200.100 (before this build) as resolved by KB5000300 (Build 26200.300). (Microsoft release-health "
-                  "status)")
+                  "26200.100 (before this build) as resolved by KB5000300 (Build 26200.300). Caution: Microsoft&#39;s "
+                  "release-health status lists 2 active known issues for this version that began at or before Build "
+                  "26200.300: Build 26200.200 (KB5000200) and Build 26200.100 (KB5000100); check the official release "
+                  "notes before installing KB5000300. (Microsoft release-health status)")
           and f'href="{R1["source_url"]}"' in html and 'aria-label="What breaks, who is affected, what you can do"'
           in html, vis if html else out)
     check("T2 FAIL CLOSED: no projection or no row for the page -> the include prints nothing at all",
@@ -595,6 +675,29 @@ def run() -> int:
               if any(re.search(rf"\b{re.escape(lab)}\b", t.lower()) for lab in labels[k] if len(lab) > 3)]
     check("K6 no explanation line repeats a row's issue bucket, theme or severity label (excluded bases)",
           not leaked, leaked[:5])
+
+    statuses = eo.line_statuses({WIN: eo.product_payload([r for r in records if r.get("product_id") == WIN])})
+    unwarned, remedies = [], 0
+    for k, row in proj.items():
+        for ln in (row.get("explanation") or {"slots": [{}, {}, {}]})["slots"][2].get("lines") or []:
+            if not pd.REMEDY_TOKEN_RE.search(ln.get("text", "")):
+                continue
+            remedies += 1
+            st = statuses.get(eo.line_key(by_key[k]))
+            build = (ln.get("cites") or {}).get("remedy", {}).get("build", "")
+            if st is None or not re.fullmatch(r"\d+\.\d+", build or ""):
+                unwarned.append((k, "no roll-up or no build", ln["text"][:60]))
+                continue
+            due = [i for i in st["issues"] if i["state"] == "active"
+                   and i["build"].split(".")[0] == build.split(".")[0]
+                   and int(i["build"].split(".")[1]) <= int(build.split(".")[1])]
+            if any(f"Build {i['build']} ({i['kb']})" not in ln["text"] for i in due) or bool(due) != ("Caution:" in
+                                                                                                    ln["text"]):
+                unwarned.append((k, ln["text"][-120:]))
+    check("K7 every 'What you can do' line on this tree that names an update names, in the same line, each active "
+          "Release Health issue of its servicing line that began at or before that update's build (re-read here "
+          "from the line's newest record), and no other line carries a caution", remedies and not unwarned,
+          (remedies, unwarned[:3]))
 
     print()
     print("=" * 96)

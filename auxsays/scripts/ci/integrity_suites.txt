@@ -754,7 +754,7 @@ auxsays/scripts/tests/test_fixed_in_placement_g95.py = 27
 # forbidden word written out, non-https links on every line kind, an uncounted row reported); the shipped include
 # and layout rendered with the liquid gem; the status-link template; and this tree (one check per property, so
 # evidence growth cannot change this count). Needs ruby + liquid.
-auxsays/scripts/tests/test_explanation_k7.py = 44
+auxsays/scripts/tests/test_explanation_k7.py = 49
 # The Vendor Known Issues card agrees with that block's Release Health line: a superseded Windows record's own
 # counters froze, so the card reads the same roll-up the block printed (evidence_overview.vendor_card) and keeps the
 # record's counters otherwise (fails closed); the five pages that said "No active" beside active issues; the shipped
