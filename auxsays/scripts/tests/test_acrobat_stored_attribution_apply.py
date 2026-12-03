@@ -156,7 +156,7 @@ def main() -> int:
     failed = [r for r in results if not r[1]]
     for label, ok, detail in results:
         print(("PASS " if ok else "FAIL ") + label + ("" if ok or not detail else f" -- {detail[:300]}"))
-    print(f"Results: {len(results) - len(failed)}/{len(results)} passed")
+    print(f"Results: {len(results) - len(failed)}/{len(results)} passed, {len(failed)} failed")
     return 1 if failed else 0
 
 
