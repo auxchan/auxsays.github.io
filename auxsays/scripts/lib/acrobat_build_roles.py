@@ -123,6 +123,16 @@ _FIXED_AFTER = [
 _CURRENT_CUES = [
     (rf"{_T}{_STOP}{{0,45}}?\b(?:will\s+not|cannot|can\s+not|refuses?\s+to|refused\s+to|fails?\s+to|failed\s+to)"
      rf"\s+(?:launch|open|start|install|print|load|save)\b", "target_then_launch_failure"),
+    # "Reader won't open after automatically updating to version 26.003.22110": the mirror direction.
+    (rf"\b(?:will\s+not|cannot|can\s+not|refuses?\s+to|fails?\s+to|failed\s+to)\s+(?:launch|open|start|print|load)\b"
+     rf"{_STOP}{{0,40}}?\b(?:after|since|with|in|on)\b(?:(?!\bfrom\b){_STOP}){{0,45}}?{_T}",
+     "launch_failure_then_target"),
+    # "upgraded from 25.1.20813.0 to 25.1.20982.0": the build upgraded TO is the one the report is on;
+    # the build upgraded FROM gets no role (and so never counts when both are named).
+    (rf"\b(?:updat\w*|upgrad\w*|went|moved?)\s+(?:\w+\s+){{0,3}}?from\s+(?:(?:version|build|v)\s*)?"
+     rf"\d{{2,4}}\.\d{{1,3}}\.\d{{4,6}}(?:\.0)?\s+to\s+(?:(?:version|build|v)\s*)?{_T}", "upgraded_to_target"),
+    # "It was already in build 23.8.20458.0 the same": the problem was present in that build too.
+    (rf"\balready\s+(?:in|on|with)\s+(?:(?:build|version|v)\s*)?{_T}", "already_in_target"),
     (rf"\b(?:stopped\s+working|no\s+longer\s+works?|stopped\s+(?:print|open|load|launch)\w*)"
      rf"{_STOP}{{0,20}}?\b(?:since|after|with|in|on)\b{_STOP}{{0,20}}?{_T}", "stopped_since_target"),
     # "I also tried 2025.001.20997, it also didn't work" (written out: "did not work").
@@ -288,17 +298,22 @@ def acrobat_target_outcome(text: str, target: str, tracked: Iterable[str],
     # 3. The shared classifier, on the normalized text with the collaboration idiom neutralised.
     shared_view = _COLLAB_IDIOM.sub(lambda m: m.group(1) + " assisting", body)
     shared = classify_target_outcome(shared_view, identity)
+    current = next(((basis, match) for basis, match in _find(_CURRENT_CUES, body, identity)
+                    if not _is_question(body, match.end())), None)
     if shared.vetoes:
+        # R3, as the shared module applies it to its own cues: an explicit failure statement about
+        # the target beats an excluding one. "will not open in Protected Mode on 26.001.21771, works on
+        # 26.001.21745" read as "21771, works" -- the shared cue reaches the NEXT clause's verb.
+        if current is not None:
+            return Outcome(AFFECTED, current[0], " ".join(current[1].group(0).split())[:160])
         if not (shared.basis == "works_on_target" and _RUNNING_FRAME.search(shared.excerpt)):
             return shared
     elif shared.outcome == AFFECTED and not _NEGATED_FAILURE.search(shared.excerpt):
         return shared
 
     # 4. Failure statements the shared list lacks.
-    for basis, match in _find(_CURRENT_CUES, body, identity):
-        if _is_question(body, match.end()):
-            continue
-        return Outcome(AFFECTED, basis, " ".join(match.group(0).split())[:160])
+    if current is not None:
+        return Outcome(AFFECTED, current[0], " ".join(current[1].group(0).split())[:160])
     for match in re.finditer(_LATEST.replace(_T, re.escape(identity)), body, re.I):
         sentence_end = re.search(r"[.!?](?=\s|$)", body[match.end():])
         rest = body[match.end():match.end() + (sentence_end.start() if sentence_end else len(body))]

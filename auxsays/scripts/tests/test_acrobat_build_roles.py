@@ -31,7 +31,8 @@ _PASS = 0
 _FAIL = 0
 _ERRORS: list[str] = []
 
-TRACKED = ["26.001.21691", "26.001.21745", "26.001.21771", "26.001.21789", "26.001.21563",
+TRACKED = ["26.001.21691", "26.001.21745", "26.001.21771", "26.001.21789", "26.001.21563", "26.003.22110",
+           "26.001.21431", "23.008.20470", "23.008.20458", "25.001.20813",
            "26.001.21651", "25.001.21111", "25.001.20997", "25.001.20982", "22.002.20212"]
 URL = "https://community.adobe.com/questions-9/x-1234567"
 
@@ -220,6 +221,14 @@ def _run() -> None:
     counted, reason = verdict("Acrobat shared review stopped working since 26.001.21771. 26.001.21745 "
                               "was before that.", "26.001.21771")
     check("C10 'stopped working since X' blames X when another build is named", counted, reason)
+    counted, reason = verdict("Acrobat Reader will not open after automatically updating to version "
+                              "26.003.22110; rolling back to version 26.001.21431 lets PDFs open.",
+                              "26.003.22110", pid=ac.READER_ID)
+    check("C13 'will not open after updating to X' blames X when a rollback build is also named",
+          counted, reason)
+    counted, reason = verdict("Application crash in Version 23.8.20470.0 with AcroCEF.exe. Acrobat "
+                              "crashes. It was already in build 23.8.20458.0 the same.", "23.008.20458")
+    check("C14 'it was already in build X' blames X too", counted, reason)
     counted, reason = verdict("Acrobat printing fails: 26.001.21745, then 26.001.21789 did not work.",
                               "26.001.21745")
     check("C11 a failure cue never reaches across another build to blame this one",
@@ -227,6 +236,22 @@ def _run() -> None:
     counted, reason = verdict("Acrobat crashed on 26.001.21789. I am on the latest version "
                               "26.001.21745, no more crashes since then.", "26.001.21745")
     check("C12 'the latest version X, no more crashes' does not count on X", not counted, reason)
+    protected = "Acrobat Reader will not open in Protected Mode on 26.001.21771, works on 26.001.21745"
+    counted, reason = verdict(protected, "26.001.21771", pid=ac.READER_ID)
+    check("C15 an explicit failure statement about X beats a working cue that reaches the next clause "
+          "(R3)", counted, reason)
+    counted, reason = verdict(protected, "26.001.21745", pid=ac.READER_ID)
+    check("C16 ... and the build named as working there still does not count", not counted, reason)
+    upgrade = ("Adobe Reader 25.1.20982.0 problem. We upgraded Adobe Reader x86 from 25.1.20813.0 to "
+               "25.1.20982.0. After that most clients can't open Adobe Reader.")
+    counted, reason = verdict(upgrade, "25.001.20982", pid=ac.READER_ID)
+    check("C17 (1623724) the build upgraded TO counts", counted, reason)
+    counted, reason = verdict(upgrade, "25.001.20813", pid=ac.READER_ID)
+    check("C18 (1623724) the build upgraded FROM does not (it counted before: its alias was invisible)",
+          not counted and reason == "multiple_builds_named_target_not_blamed", reason)
+    counted, reason = verdict("Acrobat Reader will not open after updating from 26.001.21745 to "
+                              "26.001.21771", "26.001.21745", pid=ac.READER_ID)
+    check("C19 'will not open after updating FROM X' does not blame X", not counted, reason)
 
     print()
     print("=" * 60)
