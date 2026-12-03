@@ -231,8 +231,12 @@ def section_d() -> None:
         return
     want = (f"{cov.COMMUNITY_LABELS['limited']}: "
             f"{cov.COMMUNITY_LIMITATIONS['main_sources_not_collected']}.")
-    check("D1 the limited page prints the label and its measured reason, and never 'Community reports monitored'",
-          want in limited and cov.COMMUNITY_LABELS["operating"] not in limited, want)
+    line = re.search(r"<strong>Coverage:</strong>(.*?)</div>", limited, flags=re.S)
+    card = re.search(r"<h3>Consensus method</h3>(.*?)</ul>", limited, flags=re.S)
+    check("D1 the limited page's Coverage line AND its consensus-method card each print the label and its measured "
+          "reason, and the page never says 'Community reports monitored'",
+          line is not None and want in line.group(1) and card is not None and want in card.group(1)
+          and cov.COMMUNITY_LABELS["operating"] not in limited, want)
     check("D2 the operating page still prints 'Community reports monitored' (the render is not vacuous)",
           f"{cov.COMMUNITY_LABELS['operating']}." in operating and cov.COMMUNITY_LABELS["limited"] not in operating)
     late = render_product({**row, "community_limitation": "latest_release_not_checked"})
