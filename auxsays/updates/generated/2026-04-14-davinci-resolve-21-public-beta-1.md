@@ -19,10 +19,10 @@ update_status: current
 update_feed_title: DaVinci Resolve 21 Public Beta 1
 update_detail_title: DaVinci Resolve 21 Public Beta 1
 update_consensus_label: Negative
-update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 21 Public Beta 1. 15 user reports are matched to this
-  exact update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports
-  alone sets a verdict only for some products, at 30 or more separate accepted reports; this product is not one
-  of them. If one matches your setup, test before relying on this update.'
+update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 21 Public Beta 1. 15 user reports are matched to this exact
+  update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict
+  only for some products, at 30 or more separate accepted reports; this product is not one of them. If one matches your setup,
+  test before relying on this update.'
 update_report_count: 15
 update_consensus_confidence: Low-Medium
 status_change_type: new
