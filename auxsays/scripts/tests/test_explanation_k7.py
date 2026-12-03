@@ -266,7 +266,8 @@ def run() -> int:
                        "version as a whole, checked Dec 3, 2026."]
           and not [t for row in bad_pages.values() for t in eo.explanation_texts(row) if "release-health" in t],
           (cut_line, list(bad_pages)))
-    other = line_records() + [win("26100.400", "KB5000400", "2026-12-02T00:00:00Z", version="24H2")]
+    # The 24H2 release is OLDER than the 25H2 line's newest, so a rule that merged the lines would hand it 25H2's.
+    other = line_records() + [win("26100.400", "KB5000400", "2026-11-15T00:00:00Z", version="24H2")]
     tool = {"update_entry": True, "product_id": "tool", "update_product": "Tool", "update_version": "1.0",
             "update_published_at": "2026-12-01T00:00:00Z", "official_patch_notes_body": ROLLUP,
             "official_body_last_checked": "2026-12-03T00:00:00Z", "permalink": "/updates/v/tool/1.0/"}
