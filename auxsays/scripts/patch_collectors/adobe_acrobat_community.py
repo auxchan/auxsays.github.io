@@ -40,6 +40,7 @@ from lib.reddit_access_policy import (
 )
 from . import runtime_budget as rb
 from lib import evidence_classification as ec
+from lib.rejection_ledger import attach_rejections
 from lib.target_outcome import (
     AFFECTED as OUTCOME_AFFECTED,
     classify_target_outcome,
@@ -1471,7 +1472,7 @@ class AdobeAcrobatCollector(ProductCollector):
                 accepted_urls.add(url)
                 all_accepted.append(row)
             all_rejected.extend(rejected)
-            method_health.append(method_health_row(
+            method_health.append(attach_rejections(method_health_row(
                 product_id=self.product_id,
                 update_version=record.update_version,
                 method_id=method_id,
@@ -1487,7 +1488,7 @@ class AdobeAcrobatCollector(ProductCollector):
                 duration_ms=duration_ms,
                 requests=requests_sent,
                 rejection_reasons=rejection_reason_counts(rejected),
-            ))
+            ), rejected))
         # Each retired method still reports, with the one status that says what is true:
         # implemented, deliberately not executed. This is what stops its last real row from
         # freezing at `blocked` and reading as a current failure forever. `disabled` is

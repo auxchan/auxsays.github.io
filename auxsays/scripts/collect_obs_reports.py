@@ -826,6 +826,10 @@ def collect_one(
 
     github_accepted_count = len(accepted)
     github_rejected_count = len(rejected)
+    # GitHub's own refusals, kept apart from the forum's so each method's health row (and the
+    # rejection ledger derived from it, lib.rejection_ledger) names only its own candidates.
+    github_rejected = [{"source_url": item.get("source_url"), "reason": item.get("reason")}
+                       for item in rejected]
     accepted = accepted + extra_accepted
     rejected = rejected + extra_rejected
 
@@ -835,6 +839,7 @@ def collect_one(
     result["github_status"] = "failed" if github_error else "ok"
     result["github_accepted_count"] = github_accepted_count
     result["github_rejected_count"] = github_rejected_count
+    result["github_rejected"] = github_rejected
     if github_error:
         result["github_error"] = github_error
     if write:

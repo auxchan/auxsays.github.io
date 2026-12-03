@@ -21,6 +21,7 @@ from typing import Any
 
 import collect_obs_reports as legacy_obs
 from lib import github_api
+from lib.rejection_ledger import attach_rejections
 
 from .base import CollectorContext, ProductCollector, load_method_health, method_health_row, utc_now
 from . import obs_forum_source as forum
@@ -302,7 +303,7 @@ class ObsCollector(ProductCollector):
                           "pool of %d threads." % int(pool_stats.get("threads_in_pool") or 0))
 
             result["method_health"] = [
-                method_health_row(
+                attach_rejections(method_health_row(
                     product_id=self.product_id,
                     update_version=version,
                     method_id=GITHUB_METHOD_ID,
@@ -317,8 +318,8 @@ class ObsCollector(ProductCollector):
                     last_run=last_run,
                     notes="obsproject/obs-studio GitHub Issues, exact version matching."
                           + (f" {github_api.stop_note()}" if github_status == "blocked" else ""),
-                ),
-                method_health_row(
+                ), result.get("github_rejected") or []),
+                attach_rejections(method_health_row(
                     product_id=self.product_id,
                     update_version=version,
                     method_id=FORUM_METHOD_ID,
@@ -332,7 +333,7 @@ class ObsCollector(ProductCollector):
                     blocked_reason=pool_error or "",
                     last_run=last_run,
                     notes=forum_note,
-                ),
+                ), forum_rejected),
             ]
 
             result["method_health"].append(

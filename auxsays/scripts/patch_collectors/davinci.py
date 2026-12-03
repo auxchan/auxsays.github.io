@@ -33,6 +33,7 @@ from lib.davinci_release_line import (
 from lib.normalize_davinci_version import normalize_davinci_version
 from lib import acquisition_methods as _registry
 from lib import method_routing as _routing
+from lib.rejection_ledger import attach_rejections
 
 from .base import (
     GENERATED_DIR,
@@ -1183,7 +1184,7 @@ def collect_for_record(record: PatchRecord, context: CollectorContext,
             service.stop("refused_in_this_run")        # one refusal ends this method's run
         if method_id == "vendor_forum_search" and status in {"blocked", "low_confidence"}:
             notes = f"Blackmagic forum acquisition did not return usable forum content. No unusable source checks were counted as reports. {blocked_reason}"
-        health.append(method_health_row(
+        health.append(attach_rejections(method_health_row(
             product_id=PRODUCT_ID,
             update_version=record.update_version,
             method_id=method_id,
@@ -1198,7 +1199,7 @@ def collect_for_record(record: PatchRecord, context: CollectorContext,
             duration_ms=_cost.duration_ms,
             requests=_cost.requests,
             rejection_reasons=rejection_reason_counts(method_rejected),
-        ))
+        ), method_rejected))
 
     return accepted, rejected, health
 

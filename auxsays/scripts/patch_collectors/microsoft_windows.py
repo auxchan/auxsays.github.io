@@ -66,6 +66,7 @@ from .base import (
 )
 from lib.patch_identity import patch_key
 from lib.source_segments import learn_report_key
+from lib.rejection_ledger import attach_rejections
 from . import elevenforum_source as elevenforum
 from . import microsoft_learn_qna_source as learn_qna
 from . import runtime_budget as rb
@@ -1022,7 +1023,7 @@ def techcommunity_health(record: PatchRecord, captured_at: str, pool: TechCommun
         notes += f" Hydration truncated at {TECHCOMMUNITY_MAX_HYDRATIONS} or by the run budget."
     if pool.errors:
         notes += f" Fetch failures: {blocked_reason_from_errors(pool.errors)}."
-    return method_health_row(
+    return attach_rejections(method_health_row(
         product_id=PRODUCT_ID,
         update_version=record.update_version,
         target_build=record.target_build,
@@ -1035,7 +1036,7 @@ def techcommunity_health(record: PatchRecord, captured_at: str, pool: TechCommun
         blocked_reason=blocked_reason_from_errors(pool.errors),
         last_run=captured_at,
         notes=notes,
-    )
+    ), rejected)
 
 
 # --- Windows 11 Forum discovery (disabled by default) -------------------------
@@ -1125,7 +1126,7 @@ def elevenforum_health(record: PatchRecord, captured_at: str, pool: ElevenForumP
         notes += f" Walk stopped early: {t.get('abort_reason') or 'unknown'}."
     if pool.errors:
         notes += f" Fetch failures: {blocked_reason_from_errors(pool.errors)}."
-    return method_health_row(
+    return attach_rejections(method_health_row(
         product_id=PRODUCT_ID,
         update_version=record.update_version,
         target_build=record.target_build,
@@ -1138,7 +1139,7 @@ def elevenforum_health(record: PatchRecord, captured_at: str, pool: ElevenForumP
         blocked_reason=blocked_reason_from_errors(pool.errors),
         last_run=captured_at,
         notes=notes,
-    )
+    ), rejected)
 
 
 # --- method health -----------------------------------------------------------
@@ -1191,7 +1192,7 @@ def build_notes(target: dict[str, Any], candidates: list[dict[str, Any]], accept
 
 
 def health_for_method(record: PatchRecord, target: dict[str, Any], captured_at: str, candidates: list[dict[str, Any]], accepted: list[dict[str, Any]], rejected: list[dict[str, Any]], errors: list[dict[str, Any]], query_terms: list[str]) -> dict[str, Any]:
-    return method_health_row(
+    return attach_rejections(method_health_row(
         product_id=PRODUCT_ID,
         update_version=record.update_version,
         # Method health is stored per EXACT patch, and Windows is build-aware, so the row must
@@ -1210,7 +1211,7 @@ def health_for_method(record: PatchRecord, target: dict[str, Any], captured_at: 
         blocked_reason=blocked_reason_from_errors(errors),
         last_run=captured_at,
         notes=build_notes(target, candidates, accepted, rejected, errors, query_terms),
-    )
+    ), rejected)
 
 
 # --- collection --------------------------------------------------------------
