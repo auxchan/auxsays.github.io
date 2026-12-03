@@ -1,0 +1,1316 @@
+{
+ "schema": 1,
+ "ledger": "K6 (non-report audit, 2026-12-03)",
+ "version": 11,
+ "supplements": "every earlier manifest in auxsays/scripts/audit, which stays unchanged",
+ "purpose": "Pinned audited withdrawal of counted Windows 11 and DaVinci Resolve rows that are not reports of a problem on the credited version (how-to and feature questions, licence/activation, other-product or other-update subjects, public-beta posts on the stable 21 page). Rows are kept; only the withdrawal fields change.",
+ "selector": [
+  "product_id",
+  "update_version",
+  "target_build",
+  "id",
+  "source_url"
+ ],
+ "products": [
+  "microsoft-windows-11",
+  "obs-studio",
+  "blackmagic-davinci"
+ ],
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "edit": {
+  "counted": false,
+  "exclusion_reason": "per entry (closed vocabulary)",
+  "evidence_valid_for_current_patch": "False on Windows rows; not present on DaVinci rows",
+  "row_retained": true
+ },
+ "parent_commit": "21388c5e590eaa669a37db86b5c6618f4af5d43d",
+ "store_path": "auxsays/_data/consensus_evidence.yml",
+ "store_sha256_at_pin": "ed85e7abd49e84e82181fe386f6aebe9d693e740f42f095954dabd361a8456d7",
+ "adjudication_packet": {
+  "seed": 20261205,
+  "per_family": {
+   "OBS": {
+    "packet_sha256": "e7165c919011339f794f6d669d8becd8b8e2919168fc59eb1366dccef7ccc9e8",
+    "labels_a_sha256": "67c9884ad1c27dac58bc93165598ebb92110b3205b0ddbefa7d27d30109df513",
+    "labels_b_sha256": "6cf6633dbb1e1bc12d18b514ff160bdeccb86aa1a8db26a66879b5d22e787d36",
+    "adjudication_sha256": "5434cdcb734f8b942a044b0565e92fa9fc1ad02c059ed6fe7c7a2281ca6b1f75"
+   },
+   "WIN": {
+    "packet_sha256": "59d209fc24b862cc34d953d969a3ed022a10009e8cdf294a1a605c6778104f32",
+    "labels_a_sha256": "bf11f9e3cdc6b4367727b0b7af1a12047ae49cecd9dd169c1b08c4ca83734e67",
+    "labels_b_sha256": "6e17c43d8ee24be0cfa8fbb4b7635d365d46818675fc58175fb015aee376d2cf",
+    "adjudication_sha256": "62d134acdccc9fee3595d2a1b905cd722303f31c81b89404fd9747ce5644be4f"
+   },
+   "ACR": {
+    "packet_sha256": "33305ab222ef30ff5b6335158e62da35f4d6201a0bd37f65d2127867b56eda9d",
+    "labels_a_sha256": "761ae0f51bc45bc5069ebd978828652efd0e57a568bbe5f4b8cbdbc57292acd6",
+    "labels_b_sha256": "4dc5a25f64513f3ab59cc492258f5dd51c37dd359cfcd3fc0294d570c30b45c5",
+    "adjudication_sha256": "6667b0904be4e5b04117db62baaabe85bf8f20abad7f4f122d6cd22f47d14e1a"
+   },
+   "DAV": {
+    "packet_sha256": "8996b48ffba1973bb90b808cd94d0aac39c24a65218631cd8aa6e1f04988c2ac",
+    "labels_a_sha256": "354ad507af7847b092f5099f99bd79d4db6c77591fc9a26aa15a76fddca51d98",
+    "labels_b_sha256": "cb8d25613491be5401275ebb726326532b7d358d1fbf00104b920d769a7fa56a",
+    "adjudication_sha256": "7a61e997b3d3c6d65a0ea2323b244570b682c92df33506b3349e0f55485ce496"
+   }
+  },
+  "note": "Blind packets: stored title, excerpt, matched text/context, source, date, credited version, neutral match basis; never the counted state, the exclusion reason, the known-case tag or another label. Blind-sample rows were drawn from rows no earlier judgement file names; known cases (benchmark F03/F04) were shuffled in untagged. Rule fixed before the draw: withdraw only when both blind labelers AND the adjudicator say INCORRECT with a shared closed reason."
+ },
+ "basis": "Every entry has two blind INCORRECT labels (first_audit = labeler A, second_blind = labeler B) and an INCORRECT adjudication. Every disagreement, UNCLEAR and CORRECT row stays counted, and so do the three held rows (fixtures/k6_non_report/kept_rows.json). The packets' departures from the D4 rule are in d4_deviations.",
+ "deferred_acrobat": [
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "21.007.20091",
+   "id": "acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-12-can-t-open-a-custom-link-in-adobe-acrobat-reader-dc-15244",
+   "source_url": "https://community.adobe.com/questions-12/can-t-open-a-custom-link-in-adobe-acrobat-reader-dc-1524458",
+   "reason": "identity_not_the_subject",
+   "case": "ACR-002"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "24.004.20272",
+   "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-macos-while-installing-25-001-2047",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-update-fails-on-macos-while-installing-25-001-2047x-optional-update-apr-28-2025-1302625",
+   "reason": "version_named_but_working",
+   "case": "ACR-019"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "23.008.20533",
+   "id": "acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-constant-embarrassing-errors-now-a-serious-acrobat-install",
+   "source_url": "https://community.adobe.com/questions-9/constant-embarrassing-errors-now-a-serious-acrobat-installation-problem-1290403",
+   "reason": "identity_not_the_subject",
+   "case": "ACR-022"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "21.005.20058",
+   "id": "acrobat-21-005-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-get-new-comments-on-pdfs-shared-for-review-hoste",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-get-new-comments-on-pdfs-shared-for-review-hosted-on-sharepoint-1288217",
+   "reason": "not_a_real_issue_report",
+   "case": "ACR-030"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "19.008.20080",
+   "id": "acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-9-reader-works-but-cannot-open-some-files-in-acrobat-2017-12",
+   "source_url": "https://community.adobe.com/questions-9/reader-works-but-cannot-open-some-files-in-acrobat-2017-1232788",
+   "reason": "version_named_but_working",
+   "case": "ACR-046"
+  }
+ ],
+ "held": [
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.9278",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5997567-unusual-windows-update-experience-has",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5997567/unusual-windows-update-experience-has-anyone-else",
+   "case": "WIN-007",
+   "why": "held under the D4 blind-packet rule: the row's basis is exact_os_build with matched text 26100.9278, a token the stored excerpt does not contain (the excerpt names 26H2 26300.9278), so the unstored body names the credited build. The packet did not say the match lies outside the excerpt, so both labels and the adjudicator judged text that is not the match basis; same class as the held C2 KEEP. It stays counted unless relabelled with a D4-compliant packet"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8116",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5841503-i-havent-received-kb5079391-update-wha",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5841503/i-havent-received-kb5079391-update-what-happened",
+   "case": "WIN-027",
+   "why": "held for stored-field consistency, not for the published verdict: the page's only counted row. At zero reports the gate verdict (R1) still renders AVOID for new installations (Microsoft withdrew this update; replacement KB5086672), but the record's stored update_decision_label (AVOID -> none), quick_verdict and evidence_state would take the zero-count official_only shape and disagree with that published verdict. It stays counted until the zero-count path keeps those stored fields in line with the gate"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6081681-question-6081681",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6081681/problems-with-installing-kb5132061",
+   "case": "WIN-060",
+   "why": "an earlier audit's reviewed KEEP (C2, PR #295 review M1: the exact_kb_feature_train basis means the unstored body names the credited KB and 26H2); a disagreement with it stays counted"
+  }
+ ],
+ "d4_deviations": {
+  "note": "Two departures from the D4 blind-packet rule (withdraw_live_citation_rows.py docstring), recorded here. (1) The packets gave match_basis and matched_version_text but did not state whether that match lies inside the stored excerpt. Per entry below (case-insensitive substring of the matched text in the stored excerpt), for the entries where it does not, the subject is clear from the title and excerpt either way; the one row where the unstored match is the credited build itself (WIN-007, 26100.9278) is held, not an entry. (2) DaVinci packets for the '21' page carried an added version_fact ('DaVinci Resolve 21 stable was released 2026-06-03; 21 Public Beta 1 (2026-04-14) has its own separate record. The stored record date for 21 is 2026-04-14.'), true per the repo records auxsays/updates/generated/2026-06-03-davinci-resolve-21-0.md and 2026-04-14-davinci-resolve-21-public-beta-1.md.",
+  "per_entry": [
+   {
+    "case": "WIN-013",
+    "matched_version_text": "26300.9974",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "WIN-016",
+    "matched_version_text": "26300.10075",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "WIN-056",
+    "matched_version_text": "26300.10075",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "WIN-058",
+    "matched_version_text": "26200.7462",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-001",
+    "matched_version_text": "Resolve 21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-002",
+    "matched_version_text": "20.3.2",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-003",
+    "matched_version_text": "Resolve Studio 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-006",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-009",
+    "matched_version_text": "version 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-013",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-016",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-024",
+    "matched_version_text": "21.0.2",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-026",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-027",
+    "matched_version_text": "20.3.1",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-029",
+    "matched_version_text": "20.2.3",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-034",
+    "matched_version_text": "20.3.2",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-037",
+    "matched_version_text": "20",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-038",
+    "matched_version_text": "DaVinci Resolve 21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-040",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-052",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-058",
+    "matched_version_text": "DaVinci Resolve 21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-060",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-061",
+    "matched_version_text": "21.0.2",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-062",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-065",
+    "matched_version_text": "DaVinci Resolve Studio 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-066",
+    "matched_version_text": "DaVinci Resolve Studio 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-069",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   }
+  ]
+ },
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072059-question-6072059",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6072059/zbook-x-g1i-ac-battery-flapping-after-x97-01-06-05",
+   "record_file": "auxsays/updates/generated/2026-11-10-windows-11-26h2-26300-9974.md",
+   "target_kb": "KB5132061",
+   "target_os_build": "26300.9974",
+   "block_sha256_before": "be9d389019d300f943e8c4d9f28c1261aae88c202e6ba6db5a622c48857b0dfb",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "a50a21049ac3f77da4bcc708f09da7c0d75c3ed5298b872e3af6d122f07e8100",
+   "case": "WIN-013",
+   "sample_origin": "blind_counted",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-013",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "identity_not_the_subject: AC/battery flapping 'after X97 01.06.05' is an HP ZBook firmware issue, seeking 'confirmation from HP firmware engineering'."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-013",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "AC/battery flapping is attributed to HP ZBook firmware \"X97 01.06.05\" with Samsung TB3 power and the author seeks HP firmware engineering confirmation."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "AC/battery flapping is attributed to HP ZBook firmware \"X97 01.06.05\" with Samsung TB3 power, and the author seeks \"confirmation from HP firmware engineering\"."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085912-question-6085912",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6085912/unable-to-transfer-windows-11-pro-retail-digital-l",
+   "record_file": "auxsays/updates/generated/2026-11-19-windows-11-26h2-26300-10075.md",
+   "target_kb": "KB5132057",
+   "target_os_build": "26300.10075",
+   "block_sha256_before": "fd28b3b6af06fc1ba33546cf9ce980bb57dab8a52fc4dac2119a060d15f7b6f8",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "2d25424dc313670f95644376ce9a73b6b556d04ac26a833e91deb45aeb870a1a",
+   "case": "WIN-016",
+   "sample_origin": "known_F04",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-016",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: Licence transfer question: 'unable to transfer my existing digital license' (0x803F7001)."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-016",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Transferring a Windows 11 Pro Retail digital license to a new PC (0x803F7001) is a licence/activation question."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "\"unable to transfer my existing digital license\" (0x803F7001) to a new PC is a licence/activation question."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F04); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6079966-question-6079966",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6079966/supported-windows-11-integration-for-remote-assist",
+   "record_file": "auxsays/updates/generated/2026-11-19-windows-11-26h2-26300-10075.md",
+   "target_kb": "KB5132057",
+   "target_os_build": "26300.10075",
+   "block_sha256_before": "ac1d28f7ca872bdf1e399fe96c9fb5e8a833828b320823fe0435dacf74fc68c6",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "ac922b9600c38d87fdb5940b15b68d35075942a2585c86fe966834a4874786e2",
+   "case": "WIN-056",
+   "sample_origin": "known_F04",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-056",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: Developer asks for a 'Supported Windows 11 integration for remote assistance'; nothing is broken."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-056",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A developer asks for \"Supported Windows 11 integration for remote assistance at the physical console lock screen\"; nothing is reported broken."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A developer asks for a \"Supported Windows 11 integration for remote assistance at the physical console lock screen\"; nothing is reported broken."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F04); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-learn-6079513-question-6079513",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6079513/window-11-version-26h2-fails",
+   "record_file": "auxsays/updates/generated/2025-12-09-windows-11-25h2-26200-7462.md",
+   "target_kb": "KB5072033",
+   "target_os_build": "26200.7462",
+   "block_sha256_before": "e9141b0dc38c45c4675505f971e2fa66c6bb564ed5ed3f794269ff9a7a7398e3",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "da551c2b7b423024c08b36f29b352d23babe8492268a01b2e0ac0e19135fa58c",
+   "case": "WIN-058",
+   "sample_origin": "known_F04",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-058",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "identity_not_the_subject: The failure is 'version 26H2 fails to install with ... 0x80070801'; 25H2 26200.7462 is only the author's current version."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (WIN packet only; no key, no stored state, no other label)",
+     "case": "WIN-058",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The failure is \"version 26H2 fails to install\" (0x80070801); 26200.7462 is only the author's current working version, not the subject."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The failure is \"version 26H2 fails to install\" (0x80070801); 25H2 26200.7462 is only the author's current version, not the subject."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 known F04); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1w3otmy-is-the-resolve-site-broken",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1w3otmy/is_the_resolve_site_broken/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "c306703a7f30286c973aeacbc820696ff72f714503ad4d46cfe9d70f229cff25",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "e0ba0f7e633dbba1a5b8a39be864e3f75d6a3348624bf3b4e203773c766ed9d8",
+   "case": "DAV-001",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-001",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "alternative_reason_class": "not_a_real_issue_report",
+     "reason": "identity_not_the_subject: The malfunction is the Blackmagic website ('the download link goes nowhere', '502 Bad Gateway'), not Resolve 21 itself."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-001",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "alternative_reason_class": "not_a_real_issue_report",
+     "reason": "The broken thing is the Blackmagic download website ('download link goes nowhere', '502 Bad Gateway'), not Resolve 21 itself."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The broken thing is the Blackmagic download site ('the download link goes nowhere', '502 Bad Gateway'), not Resolve 21 itself."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ts3sc8-hdr-monitoring-in-davinci-resolve-on-mac",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ts3sc8/hdr_monitoring_in_davinci_resolve_on_mac/",
+   "record_file": "auxsays/updates/generated/2026-02-12-davinci-resolve-20-3-2.md",
+   "block_sha256_before": "78b3eeed3af539b7c8d41d5d2a94400b3071c23f20a6f4e5c3ba8a7d3531ffec",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "0cebd207f3df5a9880c541f2b5a40d89d1148a2ca52b66eb0eb9b1668506de8d",
+   "case": "DAV-002",
+   "sample_origin": "blind_counted",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-002",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to guide ('Why Your Viewer Doesn't Match YouTube/QuickTime (and the Fix)') listing 20.3.2 as setup, not a malfunction report."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-002",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A guide post ('Why Your Viewer Doesn't Match YouTube/QuickTime (and the Fix)') explaining an HDR monitoring setup, with no product malfunction reported."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A guide post ('Why Your Viewer Doesn't Match YouTube/QuickTime (and the Fix)') listing 20.3.2 as setup; no malfunction reported."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1vywcqr-vst-plugins-now-work-in-fairlight-on-linu",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1vywcqr/vst_plugins_now_work_in_fairlight_on_linux_i/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "5907711bca18fdf06118318e339fdda31b142f864a4e5b3d24840bd3222bf262",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "1ea360f82cb834221ce919aaf6ad178281e1b51da98902891fc1b110398437f7",
+   "case": "DAV-003",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-003",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: Explicit self-promotion of an open-source VST host ('Self-promotion, and I'm the author')."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-003",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Self-described 'Self-promotion' of a free open-source VST host the author built."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Self-described 'Self-promotion, and I'm the author' of a free VST host."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1u2ves0-best-workflow-for-extreme-red-stage-light",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1u2ves0/best_workflow_for_extreme_red_stage_lighting_in/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "d25373208d787dbe592384c728fd7a6b739547f9d21bbcb1461026464ceff457",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "8230361feab2169375a1623114808e5a5881f78dc6148e713de0287904358439",
+   "case": "DAV-006",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-006",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A 'Best workflow' grading question for red stage lighting, nothing broken."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-006",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A 'Best workflow' grading question about red stage-lit footage; nothing in Resolve is broken."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A 'Best workflow' grading question for red stage-lit footage; nothing in Resolve is broken."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wq5cuj-adjusting-overall-brightness-and-contrast",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wq5cuj/adjusting_overall_brightness_and_contrast_for/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "8be08c570ab5658dfe630796d229b95797122e8f688278b15403e304ddf0b04c",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "52ed0bdb1f97cc1b1e16242bf24862c23565fbf7f17499635d54908817623095",
+   "case": "DAV-009",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-009",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to question about adjusting brightness/contrast for a photo slideshow."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-009",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about adjusting brightness and contrast for a photo slideshow."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about adjusting brightness and contrast for a photo slideshow."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ucntqq-smoothness-on-a-slowed-down-clip",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ucntqq/smoothness_on_a_slowed_down_clip/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "15d1262807dcdfb044d04b0b225a51897001f5e6411816d9afcbf667b86ab068",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "261ba3a6b452f45f578d4c842349cb2cc794f25723aaded2bcb4dc6cadbc535f",
+   "case": "DAV-013",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-013",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A technique question about making a slowed-down clip look smooth."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-013",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A technique question about making a slowed-down clip look smooth; no malfunction."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A technique question about making a slowed-down clip look smooth."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ui3ldj-how-to-automate-dji-mic-2-workflow-in-dav",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ui3ldj/how_to_automate_dji_mic_2_workflow_in_davinci/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "4fd2f1f7015f68f1ec314a7c5dd50801cb6f2c8435455bbf7d028442dca2a5b9",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "d958e5a26d384647644136750c8943bc0361fe0092d2fc346c15955f9ec729a1",
+   "case": "DAV-016",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-016",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to/script share for automating a DJI Mic 2 workflow."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-016",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to post sharing a free Python script for a DJI Mic 2 workflow."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to post sharing a free Python script for a DJI Mic 2 workflow."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1umjhgo-should-i-upgrade-to-davinci-resolve-2102",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1umjhgo/should_i_upgrade_to_davinci_resolve_2102/",
+   "record_file": "auxsays/updates/generated/2026-07-02-davinci-resolve-21-0-2.md",
+   "block_sha256_before": "33c80f08c775c4d7532df032921f0c91a8470dbc1c250745ea7d567e4e05776b",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "665e68daa80e76723e97969d2982d73ff190d0a8eb9a0f6544b80ac2bda58981",
+   "case": "DAV-024",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-024",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: 'Should I Upgrade to Davinci Resolve 21.0.2?' asks about others' experiences; author reports no problem of their own."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-024",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "'Should I Upgrade to 21.0.2?' asks about others' experiences; the author reports no problem of their own."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "'Should I Upgrade to Davinci Resolve 21.0.2?' asks about others' experiences; no problem of the author's own."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tc8hvq-video-breaks-when-i-export-it",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tc8hvq/video_breaks_when_i_export_it/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "031f97470d3a4fb6826530e3d92dba06ae08806cbc3a1891d749f4a32db4737c",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "4ce8a7e85ca6e1843b691f5b2ed398c748560a9393a661318206263be65d2acb",
+   "case": "DAV-026",
+   "sample_origin": "known_F03_beta_period",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-026",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "identity_not_the_subject: Export breakage on 'davinci resolve 21' posted 2026-05-13, before the 2026-06-03 stable release, so it is the public beta."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-026",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The export break was posted 2026-05-13 while using 'davinci resolve 21', before the 21 stable release (2026-06-03), so the subject is the public beta."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "Export breakage on 'davinci resolve 21' posted 2026-05-13, before the 2026-06-03 stable release, so the subject is the public beta."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 known F03 beta period); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tdykoa-timeline-playback-popping-sound-between-a",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tdykoa/timeline_playback_popping_sound_between_audio/",
+   "record_file": "auxsays/updates/generated/2025-12-18-davinci-resolve-20-3-1.md",
+   "block_sha256_before": "e2467a768ea078841714c5a542f8d90dc7ace51c914405e4857b5ef2ff3f4c68",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "008beca83ce879a152865360f00ef5a4a173f02e3ced00319d0f90e8a18f8377",
+   "case": "DAV-027",
+   "sample_origin": "blind_counted",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-027",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: 'FIXED' - the pop was a 'jump cut pop' between dissimilar clips solved with a crossfade, not a malfunction."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-027",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Marked FIXED: the pop was a 'jump cut pop' from dissimilar clips, solved with a cross-fade. No product malfunction."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Marked 'FIXED': the pop was a 'jump cut pop' between dissimilar clips, solved with a cross-fade; no product malfunction."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1uq4pio-subs-regions-problem-what-are-they-for",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1uq4pio/subs_regions_problem_what_are_they_for/",
+   "record_file": "auxsays/updates/generated/2025-11-05-davinci-resolve-20-2-3.md",
+   "block_sha256_before": "d73672daba6cf5a484da426e0d8679bceec88ba9f7ce9b85a90e6da4b255224b",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "3632c8bcf8d0fc29dbebb3d003e7d32b952a397388cc1d41be3320ab014bb0d3",
+   "case": "DAV-029",
+   "sample_origin": "blind_counted",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-029",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A question about what subtitle regions are for and why export only includes Region 1, a feature-behavior question."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-029",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A question about what subtitle regions are for, and an expectation ('It should merge them... Right?'), not a reported defect."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A question about what subtitle regions are for ('What are they for?', 'It should merge them... Right?'), not a reported defect."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1t0q5a6-how-to-move-a-plate-clip-inside-a-poly-ma",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1t0q5a6/how_to_move_a_plate_clip_inside_a_poly_mask/",
+   "record_file": "auxsays/updates/generated/2026-02-12-davinci-resolve-20-3-2.md",
+   "block_sha256_before": "e6d5ac52d41a914194cef6910aefd3b792ae80dd826a05955a1fc3837a42e871",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "634fdd32560c81227c2451b0c5332286f3788eebc4eaf913be03e87daa3e64d4",
+   "case": "DAV-034",
+   "sample_origin": "blind_counted",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-034",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to question about moving a plate clip inside a poly mask."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-034",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about moving a plate clip inside a polygon mask."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about moving a plate clip inside a polygon mask."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1uctwky-got-tuxedo-drivers-davinci-resolve-studio",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1uctwky/got_tuxedo_drivers_davinci_resolve_studio_fully/",
+   "record_file": "auxsays/updates/generated/2025-05-28-davinci-resolve-20.md",
+   "block_sha256_before": "871aa3e140295a922e1e65b0b4cf13d189f258405a254e087f729d9f31ccc860",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "782573ba42376efa49ee6f3ac0b7768e6bbcea4ea77b1e231b31e75d50ed0658",
+   "case": "DAV-037",
+   "sample_origin": "blind_counted",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-037",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "alternative_reason_class": "version_named_but_working",
+     "reason": "not_a_real_issue_report: A showcase of getting Resolve Studio 'fully working' on Fedora, sharing scripts."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-037",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A showcase sharing scripts after getting Resolve Studio 'fully working' on Fedora."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A showcase sharing scripts after getting Resolve Studio 'fully working' on Fedora."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wvqy29-is-their-closed-captions-possible-for-me",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wvqy29/is_their_closed_captions_possible_for_me_the/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "216fde37428ab538bc2ca74881aa990a1a00508ae08d2e35c2f9a555826fbe71",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "e14ec09138189bb3f94d0419c0168cfc46a336953332116eeccc35c8cee8de58",
+   "case": "DAV-038",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-038",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: An accessibility feature question about closed captions for the editor."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-038",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "An accessibility feature question about closed captions while editing; nothing is broken."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "An accessibility feature question about closed captions while editing; nothing is broken."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1u55niv-fusion-fastnoise-displace-mask-hiding-the",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1u55niv/fusion_fastnoise_displace_mask_hiding_the/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "6449d36db3ccfeb129df1d3ac488e98a83a5452ec1d7e29a75a5899b95a2be4b",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "0b5b76c4ab32e15adba393ff2a370c1d86d797296ea8eeabf487ff8df950feeb",
+   "case": "DAV-040",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-040",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A Fusion node-workflow help question about FastNoise + Displace masking."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-040",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A Fusion node-workflow question about setting up a FastNoise/Displace mask; it is about building the effect, not a defect."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A Fusion node-workflow question ('I need help with a node workflow') about building a FastNoise/Displace effect."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1skz03l-davinci-resolve-21-problem",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1skz03l/davinci_resolve_21_problem/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "364c85a71197e3d907dd8095d250ce4ba520184b633324f2b72fcdd6bc39feca",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "d7cdf2f33db78ce782687ade720b30bab1fd3e8b7ab4d8878d73c7cbb6162b83",
+   "case": "DAV-052",
+   "sample_origin": "known_F03_beta_period",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-052",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "identity_not_the_subject: Photo export problem in 'Davinci Resolve 21' posted 2026-04-14, the public beta date, before the 2026-06-03 stable."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-052",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "A Resolve 21 photo-export problem posted 2026-04-14 (Public Beta 1 day), before the 2026-06-03 stable release, so the subject is the beta."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "A Resolve 21 photo-export problem posted 2026-04-14 (Public Beta 1 day), before the 2026-06-03 stable release."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 known F03 beta period); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1xd8b42-how-to-combine-multiple-text-zoom-effects",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1xd8b42/how_to_combine_multiple_text_zoom_effects_and/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "04cb59429af20d864d308de64b37b17f0e5288fd865b892fe3224db91c8e62a2",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "5d448c78e103d6bd9d0da3d8942a3317e4d4a84cc0d89a295fd9717adfbd2a5a",
+   "case": "DAV-058",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-058",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to question about combining effects into a reusable setup."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-058",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about combining Text+ zoom and frame freeze effects into a reusable effect."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about combining Text+ zoom and freeze-frame effects into a reusable effect."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ui1kiz-the-fastest-freeze-frame-character-intro",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ui1kiz/the_fastest_freeze_frame_character_intro_effect/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "1b963c743ecd2c255e467ac37ad56be260108023ea04e4170a4bf1ffaabdf970",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "12e9db3353afe64631324e64b44493426e1d7d87e0aa5ac83ab45f590f4d7fc7",
+   "case": "DAV-060",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-060",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A tutorial link post."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-060",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A link to a 'DaVinci Resolve 21 Tutorial'."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A link to a 'DaVinci Resolve 21 Tutorial'."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1x4we9j-is-there-no-good-way-of-speedramping-a-cl",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1x4we9j/is_there_no_good_way_of_speedramping_a_clip_from/",
+   "record_file": "auxsays/updates/generated/2026-07-02-davinci-resolve-21-0-2.md",
+   "block_sha256_before": "546c8087c778b5f428a9f30d55fe30a6fbbc32e2bb381edfc2a350c683f923a8",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "03d0f73b87636cf8541b5fde0825fbb061589686727600186732d14c40f8762c",
+   "case": "DAV-061",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-061",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A technique question about speed-ramping into a freeze frame."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-061",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A technique question about speed-ramping into a freeze frame."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A technique question about speed-ramping into a freeze frame."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ui00dt-how-to-automatically-trim-and-rippledelet",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ui00dt/how_to_automatically_trim_and_rippledelete_raw/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "4ebb37c1250da5a09c60acac282b6489fdb421fae041b3240bde7d9e9244e5ff",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "99f0d5dd62a1bc944e8d5e014bf801707e37ac7665e70d4ac492b34d5a6526d3",
+   "case": "DAV-062",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-062",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to workflow post about trimming footage with clip markers."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-062",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to post about trimming footage with clip markers."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to post about trimming footage with clip markers."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wh4w9b-how-to-perfectly-sync-path-displacement-w",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wh4w9b/how_to_perfectly_sync_path_displacement_with/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "5eae34da10cd1efda9da513cfedc083ab28637c470b233ac1ad6aa832c5c999c",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "c2493cebbb3b9a9e5de3efee45cc5efa410a839ab68710765a1206aa7a568997",
+   "case": "DAV-065",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-065",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: A how-to question about syncing Path Displacement with Write-On."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-065",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about syncing path displacement with write-on in Fusion."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "A how-to question about syncing path displacement with write-on in Fusion."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1vz4s9x-how-would-you-fix-this-exposure-shiftpump",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1vz4s9x/how_would_you_fix_this_exposure_shiftpumping_in/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "557c7118a0002a7312188895d806bb5f65bd8b688dc6ab7969c314d0ada36d4d",
+   "exclusion_reason": "not_a_real_issue_report",
+   "block_sha256_after": "7543e68ee7d5a19a65aaa27dc842d98352a515d6b9a397b53d227414b49d9116",
+   "case": "DAV-066",
+   "sample_origin": "known_F03_not_problem_report",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-066",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "not_a_real_issue_report: Asks how to fix exposure pumping in footage, a grading question, not a Resolve malfunction."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-066",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Advice on correcting exposure pumping in the footage itself; nothing is wrong with Resolve."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "not_a_real_issue_report",
+     "reason": "Asks 'How would you fix this exposure shift/pumping' in the footage; advice on grading a shot, not a Resolve malfunction."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / not_a_real_issue_report on its stored text (K6 known F03 not problem report); the row is kept, only the withdrawal fields change."
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1thh603-problem-with-keyframe-tab-in-fusion",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1thh603/problem_with_keyframe_tab_in_fusion/",
+   "record_file": "auxsays/updates/generated/2026-04-14-davinci-resolve-21.md",
+   "block_sha256_before": "8d0ac9593581d4a89d450645b0fa615c0ab9e9fecef4c27113a44f82b8bee254",
+   "exclusion_reason": "identity_not_the_subject",
+   "block_sha256_after": "6f52c3fb10c79c95d13067aa7eff8f12304b764ddc4165a95b80e7cffcc0a14f",
+   "case": "DAV-069",
+   "sample_origin": "known_F03_beta_period",
+   "adjudication": {
+    "first_audit": {
+     "by": "k6-blind-A (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-069",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "identity_not_the_subject: Black keyframe window on 'davincy resolve 21' posted 2026-05-19, before the 2026-06-03 stable release, so the public beta."
+    },
+    "second_blind": {
+     "by": "k6-blind-B (DAV packet only; no key, no stored state, no other label)",
+     "case": "DAV-069",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The black keyframe tab on 'davincy resolve 21' was posted 2026-05-19, before the 21 stable release (2026-06-03), so the subject is the public beta."
+    },
+    "adjudicator": {
+     "by": "k6-adjudicator (both labels + packet; no stored state)",
+     "label": "INCORRECT",
+     "reason_class": "identity_not_the_subject",
+     "reason": "The black keyframe tab on 'davincy resolve 21' was posted 2026-05-19, before the 2026-06-03 stable release, so the subject is the public beta."
+    }
+   },
+   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 known F03 beta period); the row is kept, only the withdrawal fields change."
+  }
+ ]
+}

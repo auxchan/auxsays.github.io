@@ -1,0 +1,1670 @@
+{
+ "note": "K6 labelled counted rows that must stay counted (CORRECT, UNCLEAR, held, or deferred Acrobat).",
+ "rows": [
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-13364",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13364",
+   "case": "OBS-001",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13870",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13870",
+   "case": "OBS-002",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-13318",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13318",
+   "case": "OBS-003",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13823",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13823",
+   "case": "OBS-004",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-14067",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14067",
+   "case": "OBS-005",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.0",
+   "target_build": "",
+   "id": "obs-studio-32-1-0-github-issue-13713",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13713",
+   "case": "OBS-006",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13578",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13578",
+   "case": "OBS-007",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14211",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14211",
+   "case": "OBS-008",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14144",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14144",
+   "case": "OBS-009",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13533",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13533",
+   "case": "OBS-010",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14234",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14234",
+   "case": "OBS-011",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14174",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14174",
+   "case": "OBS-012",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13830",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13830",
+   "case": "OBS-013",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-13669",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13669",
+   "case": "OBS-014",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.0",
+   "target_build": "",
+   "id": "obs-studio-33-0-0-github-issue-14165",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14165",
+   "case": "OBS-015",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14193",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14193",
+   "case": "OBS-016",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-13329",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13329",
+   "case": "OBS-017",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13366",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13366",
+   "case": "OBS-018",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13970",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13970",
+   "case": "OBS-019",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13548",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13548",
+   "case": "OBS-020",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-14036",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14036",
+   "case": "OBS-021",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13389",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13389",
+   "case": "OBS-022",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13391",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13391",
+   "case": "OBS-023",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14153",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14153",
+   "case": "OBS-024",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-14229",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14229",
+   "case": "OBS-025",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-14142",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14142",
+   "case": "OBS-026",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14147",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14147",
+   "case": "OBS-027",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-14094",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14094",
+   "case": "OBS-028",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13902",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13902",
+   "case": "OBS-029",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13411",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13411",
+   "case": "OBS-030",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-13334",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13334",
+   "case": "OBS-031",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14182",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14182",
+   "case": "OBS-032",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13512",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13512",
+   "case": "OBS-033",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13934",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13934",
+   "case": "OBS-034",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14220",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14220",
+   "case": "OBS-035",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13807",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13807",
+   "case": "OBS-036",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.2.2",
+   "target_build": "",
+   "id": "obs-studio-32-2-2-github-issue-13856",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13856",
+   "case": "OBS-037",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "33.0.1",
+   "target_build": "",
+   "id": "obs-studio-33-0-1-github-issue-14192",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/14192",
+   "case": "OBS-038",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.1",
+   "target_build": "",
+   "id": "obs-studio-32-1-1-github-issue-13317",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13317",
+   "case": "OBS-039",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "obs-studio",
+   "update_version": "32.1.2",
+   "target_build": "",
+   "id": "obs-studio-32-1-2-github-issue-13494",
+   "source_url": "https://github.com/obsproject/obs-studio/issues/13494",
+   "case": "OBS-040",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6087622-question-6087622",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6087622/severe-eye-strain-and-reduced-text-clarity-on-wind",
+   "case": "WIN-001",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072040-question-6072040",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6072040/how-to-fix-2026-11-security-update-kb5132061-26300",
+   "case": "WIN-002",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6075715-question-6075715",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6075715/kb5132061-breaks-peachtree-accounting-8-crashes-wh",
+   "case": "WIN-004",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8457",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5899841-security-update-issue",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5899841/security-update-issue",
+   "case": "WIN-005",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8246",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5868971-kb5083769-26200-8246-discord-and-outlo",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5868971/(kb5083769)-(26200-8246)-discord-and-outlook-broke",
+   "case": "WIN-006",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.9278",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5997567-unusual-windows-update-experience-has",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5997567/unusual-windows-update-experience-has-anyone-else",
+   "case": "WIN-007",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9974",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-learn-6069109-question-6069109",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6069109/how-to-fix-2026-11-security-update-kb5132061-26200",
+   "case": "WIN-008",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8973",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5961591-mirroring-from-phone-to-pc-lagging-dis",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5961591/mirroring-from-phone-to-pc-lagging-display",
+   "case": "WIN-009",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5694210-cant-install-media-feature-pack-on-win",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5694210/cant-install-media-feature-pack-on-windows-11-pro",
+   "case": "WIN-010",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9711",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6061272-question-6061272",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6061272/org-wide-kernel-memory-leak-in-luafv-sys-luaf-tag",
+   "case": "WIN-011",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8655",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5916680-vba-fails-after-recent-windows-update",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5916680/vba-fails-after-recent-windows-update",
+   "case": "WIN-012",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5684821-built-in-display-not-working-surface-l",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5684821/built-in-display-not-working-surface-laptop-7th-ed",
+   "case": "WIN-014",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8246",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5863488-2026-04-security-update-kb5083769-2620",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5863488/2026-04-security-update-(kb5083769)-(26200-8246)-i",
+   "case": "WIN-015",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9168",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5984873-2026-08-security-update-kb5121003-2620",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5984873/2026-08-security-update-kb5121003-26200-9168-not-i",
+   "case": "WIN-017",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9445",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5998351-always-on-vpn-fails-after-installing-k",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5998351/always-on-vpn-fails-after-installing-kb5124008-on",
+   "case": "WIN-018",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9168",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-kb5121003-breaks-amd-x470-usb-xhci-drive",
+   "source_url": "https://techcommunity.microsoft.com/discussions/windows11/kb5121003-breaks-amd-x470-usb-xhci-driver-power-state-failure-0x9f/4546438",
+   "case": "WIN-019",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.7623",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5856710-securityheathsystray-bad-image-error-w",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5856710/securityheathsystray-bad-image-error-window-securi",
+   "case": "WIN-020",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.7840",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5776152-2026-02-security-update-kb5077181-2610",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5776152/2026-02-security-update-(kb5077181)-(26100-7840)-i",
+   "case": "WIN-021",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.7462",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5653925-cant-sign-in-the-microsoft-defender-ap",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5653925/cant-sign-in-the-microsoft-defender-app-after-upda",
+   "case": "WIN-022",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6087342-question-6087342",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6087342/windows-11-show-desktop-button-at-the-far-right-of",
+   "case": "WIN-023",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9974",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-learn-6084992-question-6084992",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6084992/windows-11-task-manager-and-start-menu-won-t-open",
+   "case": "WIN-024",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6083831-question-6083831",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6083831/hoe-los-ik-het-installeren-van-2026-11-beveiliging",
+   "case": "WIN-025",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.8457",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5941103-how-to-fix-0x80070005",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5941103/how-to-fix-0x80070005",
+   "case": "WIN-026",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8116",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5841503-i-havent-received-kb5079391-update-wha",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5841503/i-havent-received-kb5079391-update-what-happened",
+   "case": "WIN-027",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8973",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5966064-windows-11-25h2-kernel-pool-leak-fmfn",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5966064/windows-11-25h2-kernel-pool-leak-fmfn-and-file-all",
+   "case": "WIN-028",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5701812-how-to-fix-error-0x80070005-when-insta",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5701812/how-to-fix-error-0x80070005-when-installing-updati",
+   "case": "WIN-029",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9974",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-learn-6083669-question-6083669",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6083669/issue-with-safenet-etoken-authentication-after-nov",
+   "case": "WIN-030",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.8973",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5988390-dism-suddenly-cant-repair-my-windows-1",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5988390/dism-suddenly-cant-repair-my-windows-11-install-re",
+   "case": "WIN-031",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.7623",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5742397-mobile-hotspot-is-not-working",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5742397/mobile-hotspot-is-not-working",
+   "case": "WIN-032",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9711",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-learn-6070993-question-6070993",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6070993/dns-problems",
+   "case": "WIN-033",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6076858-question-6076858",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6076858/window-11-version-26h2-file-corruption-with-wpd-fi",
+   "case": "WIN-034",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8655",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5917715-mouse-clicks-stop-working-system-wide",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5917715/mouse-clicks-stop-working-system-wide-after-kb5094",
+   "case": "WIN-035",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067961-question-6067961",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6067961/2026-11-security-update-kb5132061-26300-9974-faile",
+   "case": "WIN-037",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6068248-question-6068248",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6068248/windows-update-2026-11-security-update-kb5132061-2",
+   "case": "WIN-038",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8246",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5882515-external-monitors-flickering-across-mu",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5882515/external-monitors-flickering-across-multiple-devic",
+   "case": "WIN-039",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067664-question-6067664",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6067664/2026-11-security-update-26300-9974-hasnt-completed",
+   "case": "WIN-040",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8875",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5962150-2026-07-security-update-kb5101650-2620",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5962150/2026-07-security-update-kb5101650-26200-8875",
+   "case": "WIN-041",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H1",
+   "target_build": "28000.2608",
+   "id": "microsoft-windows-11-26h1-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5962557-windows-update-upgraded-my-windows-11",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5962557/windows-update-upgraded-my-windows-11-enterprise-i",
+   "case": "WIN-042",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8246",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5866883-i-cannot-install-update-25h2-error-cod",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5866883/i-cannot-install-update-25h2-error-code-0x80070003",
+   "case": "WIN-043",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7309",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5648790-2025-11-update-error-kb5070311-26200-7",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5648790/2025-11-update-error-(kb5070311)-(26200-7309)-give",
+   "case": "WIN-044",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5759687-wsl-docker-and-edition-windows-11-home",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5759687/wsl-docker-and-edition-windows-11-home-single-lang",
+   "case": "WIN-045",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067407-question-6067407",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6067407/kb5132061-26300-9974-will-not-install-on-window11",
+   "case": "WIN-046",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9818",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6065914-question-6065914",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6065914/windows-11-26h2-bootloop-nach-installation-von-kb5",
+   "case": "WIN-048",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8973",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5965983-windows-11-component-store-cbs-winsxs",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5965983/windows-11-component-store-cbs-winsxs-corruption-o",
+   "case": "WIN-050",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8973",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5960137-windows-11-build-26200-8973-25h2-langu",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5960137/windows-11-build-26200-8973-25h2-language-pack-err",
+   "case": "WIN-051",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7309",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5648086-desktop-icons-left-side-only-do-not-wo",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5648086/desktop-icons-left-side-only-do-not-work-at-startu",
+   "case": "WIN-052",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.9278",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5988811-slideshow-not-available-after-update",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5988811/slideshow-not-available-after-update",
+   "case": "WIN-053",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6083828-question-6083828",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6083828/how-to-fix-2026-11-security-update-kb5132061-26300",
+   "case": "WIN-054",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8973",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5970143-store-start-menu-and-aad-brokerplugin",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5970143/store-start-menu-and-aad-brokerplugin-all-crash-in",
+   "case": "WIN-055",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5688370-new-start-menu",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5688370/new-start-menu",
+   "case": "WIN-057",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8457",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5893967-uac-popup-appears-for-some-self-develo",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5893967/uac-popup-appears-for-some-self-developed-applicat",
+   "case": "WIN-059",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6081681-question-6081681",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6081681/problems-with-installing-kb5132061",
+   "case": "WIN-060",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8037",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5818989-2026-03-security-update-kb5079473-2620",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5818989/2026-03-security-update-(kb5079473)-(26200-8037)-u",
+   "case": "WIN-061",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8457",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5895130-kb5089549-install-error-0x800f0845",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5895130/kb5089549-install-error-0x800f0845",
+   "case": "WIN-062",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6087438-question-6087438",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6087438/microsoft-family-safety-second-windows-11-pc-not-d",
+   "case": "WIN-063",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.8117",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5851722-file-explorer-broken-after-march-2026",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5851722/file-explorer-broken-after-march-2026-updates-(kb5",
+   "case": "WIN-064",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "19.021.20049",
+   "target_build": "",
+   "id": "acrobat-19-021-20049-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-install-acrobat-adobe-reader-dc-i-have-tried-all-th",
+   "source_url": "https://community.adobe.com/questions-9/cannot-install-acrobat-adobe-reader-dc-i-have-tried-all-the-solutions-1241257",
+   "case": "ACR-001",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "21.007.20091",
+   "target_build": "",
+   "id": "acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-12-can-t-open-a-custom-link-in-adobe-acrobat-reader-dc-15244",
+   "source_url": "https://community.adobe.com/questions-12/can-t-open-a-custom-link-in-adobe-acrobat-reader-dc-1524458",
+   "case": "ACR-002",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "24.003.20054",
+   "target_build": "",
+   "id": "acrobat-24-003-20054-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-reader-crashing-during-save-as-or-print-to-pdf-129",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-reader-crashing-during-save-as-or-print-to-pdf-1296250",
+   "case": "ACR-004",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "17.012.20098",
+   "target_build": "",
+   "id": "acrobat-17-012-20098-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-installation-failure-error-exit-code-7-mac",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-pro-dc-installation-failure-error-exit-code-7-mac-os-sierra-1312349",
+   "case": "ACR-006",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "18.009.20044",
+   "target_build": "",
+   "id": "acrobat-18-009-20044-adobe-community-bug-report-https-community-adobe-com-questions-12-neozhidannoe-zavershenie-raboty-programmy-acrobat-reader",
+   "source_url": "https://community.adobe.com/questions-12/neozhidannoe-zavershenie-raboty-programmy-acrobat-reader-1513068",
+   "case": "ACR-007",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.006.20360",
+   "target_build": "",
+   "id": "acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-18-crashing-of-adobe-acrobat-on-sonoma-14-1-1-609923",
+   "source_url": "https://community.adobe.com/questions-18/crashing-of-adobe-acrobat-on-sonoma-14-1-1-609923",
+   "case": "ACR-008",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "21.005.20060",
+   "target_build": "",
+   "id": "acrobat-21-005-20060-adobe-community-bug-report-https-community-adobe-com-questions-12-disable-online-comments-feature-in-adobe-acrobat-reader-d",
+   "source_url": "https://community.adobe.com/questions-12/disable-online-comments-feature-in-adobe-acrobat-reader-dc-1524292",
+   "case": "ACR-009",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "19.021.20048",
+   "target_build": "",
+   "id": "acrobat-19-021-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-std-dc-addin-keeps-crashing-outlook-1240913",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-std-dc-addin-keeps-crashing-outlook-1240913",
+   "case": "ACR-010",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "25.001.20756",
+   "target_build": "",
+   "id": "acrobat-25-001-20756-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-freezes-after-performing-any-operations-1506925",
+   "source_url": "https://community.adobe.com/questions-12/acrobat-freezes-after-performing-any-operations-1506925",
+   "case": "ACR-011",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "21.001.20145",
+   "target_build": "",
+   "id": "acrobat-21-001-20145-adobe-community-bug-report-https-community-adobe-com-questions-12-i-can-t-install-the-fontpack-for-the-21-001-20145-adobe-a",
+   "source_url": "https://community.adobe.com/questions-12/i-can-t-install-the-fontpack-for-the-21-001-20145-adobe-acrobat-reader-dc-1523774",
+   "case": "ACR-012",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.006.20320",
+   "target_build": "",
+   "id": "acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-closes-crashes-when-ocr-optimize-starts-1285",
+   "source_url": "https://community.adobe.com/questions-9/adobe-acrobat-closes-crashes-when-ocr-optimize-starts-1285607",
+   "case": "ACR-013",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "20.009.20074",
+   "target_build": "",
+   "id": "acrobat-20-009-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-on-a-mac-constant-pinwheel-and-not-respondin",
+   "source_url": "https://community.adobe.com/questions-9/adobe-acrobat-on-a-mac-constant-pinwheel-and-not-responding-1249851",
+   "case": "ACR-014",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "20.009.20063",
+   "target_build": "",
+   "id": "acrobat-20-009-20063-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-crashes-when-processing-digital-signatures",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-processing-digital-signatures-1249697",
+   "case": "ACR-015",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "25.001.20623",
+   "target_build": "",
+   "id": "acrobat-25-001-20623-adobe-community-bug-report-https-community-adobe-com-questions-12-seeking-help-adobe-reader-error-message-on-exit-1506870",
+   "source_url": "https://community.adobe.com/questions-12/seeking-help-adobe-reader-error-message-on-exit-1506870",
+   "case": "ACR-017",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.003.20282",
+   "target_build": "",
+   "id": "acrobat-22-003-20282-adobe-community-bug-report-https-community-adobe-com-questions-12-issues-with-certificates-1526846",
+   "source_url": "https://community.adobe.com/questions-12/issues-with-certificates-1526846",
+   "case": "ACR-018",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "24.004.20272",
+   "target_build": "",
+   "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-macos-while-installing-25-001-2047",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-update-fails-on-macos-while-installing-25-001-2047x-optional-update-apr-28-2025-1302625",
+   "case": "ACR-019",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.006.20360",
+   "target_build": "",
+   "id": "acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-crashing-when-exiting-application-1504645",
+   "source_url": "https://community.adobe.com/questions-12/adobe-acrobat-crashing-when-exiting-application-1504645",
+   "case": "ACR-020",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.003.20322",
+   "target_build": "",
+   "id": "acrobat-22-003-20322-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-64-bit-version-22-003-20322-not-respondin",
+   "source_url": "https://community.adobe.com/questions-9/adobe-acrobat-dc-64-bit-version-22-003-20322-not-responding-error-occurred-1279174",
+   "case": "ACR-021",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "23.008.20533",
+   "target_build": "",
+   "id": "acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-constant-embarrassing-errors-now-a-serious-acrobat-install",
+   "source_url": "https://community.adobe.com/questions-9/constant-embarrassing-errors-now-a-serious-acrobat-installation-problem-1290403",
+   "case": "ACR-022",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "15.010.20056",
+   "target_build": "",
+   "id": "acrobat-15-010-20056-adobe-community-bug-report-https-community-adobe-com-questions-18-windows-7-scanner-that-works-with-photoshop-fine-crashes",
+   "source_url": "https://community.adobe.com/questions-18/windows-7-scanner-that-works-with-photoshop-fine-crashes-with-latest-acrobat-pro-dc-605820",
+   "case": "ACR-023",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "24.003.20112",
+   "target_build": "",
+   "id": "acrobat-24-003-20112-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-reader-crashing-1296989",
+   "source_url": "https://community.adobe.com/questions-9/adobe-acrobat-reader-crashing-1296989",
+   "case": "ACR-024",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.002.20191",
+   "target_build": "",
+   "id": "acrobat-22-002-20191-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-extremely-slow-1526339",
+   "source_url": "https://community.adobe.com/questions-12/acrobat-reader-dc-extremely-slow-1526339",
+   "case": "ACR-026",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "21.007.20091",
+   "target_build": "",
+   "id": "acrobat-21-007-20091-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-21-007-20091-1263454",
+   "source_url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-21-007-20091-1263454",
+   "case": "ACR-028",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "23.008.20533",
+   "target_build": "",
+   "id": "acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-preview-pdfs-from-file-explorer-1293750",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-preview-pdfs-from-file-explorer-1293750",
+   "case": "ACR-029",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "21.005.20058",
+   "target_build": "",
+   "id": "acrobat-21-005-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-get-new-comments-on-pdfs-shared-for-review-hoste",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-get-new-comments-on-pdfs-shared-for-review-hosted-on-sharepoint-1288217",
+   "case": "ACR-030",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "20.012.20041",
+   "target_build": "",
+   "id": "acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-extremely-slow-after-recent-update-1250448",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-pro-dc-extremely-slow-after-recent-update-1250448",
+   "case": "ACR-032",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.003.20258",
+   "target_build": "",
+   "id": "acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-having-trouble-uninstalling-adobe-acrobat-desktop-app-v-22",
+   "source_url": "https://community.adobe.com/questions-9/having-trouble-uninstalling-adobe-acrobat-desktop-app-v-22-003-20258-1284719",
+   "case": "ACR-033",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "15.023.20053",
+   "target_build": "",
+   "id": "acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-617-cannot-install-acrobat-pro-dc-windows-10-545456",
+   "source_url": "https://community.adobe.com/questions-617/cannot-install-acrobat-pro-dc-windows-10-545456",
+   "case": "ACR-035",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.001.20142",
+   "target_build": "",
+   "id": "acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-22-001-20142-not-responding-issue-1526047",
+   "source_url": "https://community.adobe.com/questions-12/adobe-reader-22-001-20142-not-responding-issue-1526047",
+   "case": "ACR-036",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.003.20258",
+   "target_build": "",
+   "id": "acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-will-not-allow-organize-pages-1275688",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-pro-will-not-allow-organize-pages-1275688",
+   "case": "ACR-037",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "24.002.20759",
+   "target_build": "",
+   "id": "acrobat-24-002-20759-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-s-installation-stuck-at-90-and-exits-with-an-error",
+   "source_url": "https://community.adobe.com/questions-12/reader-s-installation-stuck-at-90-and-exits-with-an-error-1505570",
+   "case": "ACR-038",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.003.20310",
+   "target_build": "",
+   "id": "acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-fails-to-install-from-creative-cloud-1278914",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-fails-to-install-from-creative-cloud-1278914",
+   "case": "ACR-039",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.008.20470",
+   "target_build": "",
+   "id": "acrobat-23-008-20470-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crash-randomly-after-update-23-008-20470-1289731",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-crash-randomly-after-update-23-008-20470-1289731",
+   "case": "ACR-040",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.003.20310",
+   "target_build": "",
+   "id": "acrobat-22-003-20310-adobe-community-bug-report-https-community-adobe-com-questions-9-exception-access-violation-adobe-acrobat-1278785",
+   "source_url": "https://community.adobe.com/questions-9/exception-access-violation-adobe-acrobat-1278785",
+   "case": "ACR-041",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "19.012.20036",
+   "target_build": "",
+   "id": "acrobat-19-012-20036-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-error-installation-error-1239619",
+   "source_url": "https://community.adobe.com/questions-9/acrobat-dc-error-installation-error-1239619",
+   "case": "ACR-043",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.008.20533",
+   "target_build": "",
+   "id": "acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-constant-embarrassing-errors-now-a-serious-acrobat-install",
+   "source_url": "https://community.adobe.com/questions-9/constant-embarrassing-errors-now-a-serious-acrobat-installation-problem-1290403",
+   "case": "ACR-044",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "23.008.20533",
+   "target_build": "",
+   "id": "acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-acrordrdc-2300820533-mu-i-crash-with-sonom",
+   "source_url": "https://community.adobe.com/questions-12/acrobat-reader-acrordrdc-2300820533-mu-i-crash-with-sonoma-14-3-1-1505160",
+   "case": "ACR-045",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "19.008.20080",
+   "target_build": "",
+   "id": "acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-9-reader-works-but-cannot-open-some-files-in-acrobat-2017-12",
+   "source_url": "https://community.adobe.com/questions-9/reader-works-but-cannot-open-some-files-in-acrobat-2017-1232788",
+   "case": "ACR-046",
+   "adjudicated": "INCORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.001.20143",
+   "target_build": "",
+   "id": "acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-23-001-20143-freezes-when-converting-a-jpg-v",
+   "source_url": "https://community.adobe.com/questions-9/adobe-acrobat-23-001-20143-freezes-when-converting-a-jpg-via-context-menu-to-pdf-1281634",
+   "case": "ACR-047",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "23.001.20143",
+   "target_build": "",
+   "id": "acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-creative-cloude-acrobat-dc-error-136-1281187",
+   "source_url": "https://community.adobe.com/questions-9/adobe-creative-cloude-acrobat-dc-error-136-1281187",
+   "case": "ACR-048",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.0.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-0-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1m7vwut-power-bin-presets-crashingnot-working",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1m7vwut/power_bin_presets_crashingnot_working/",
+   "case": "DAV-004",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1om0ws3-help-flickering-on-color-graded-footage-g",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1om0ws3/help_flickering_on_color_graded_footage_going_on/",
+   "case": "DAV-005",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1vz43jt-crashing-when-sending-video-over-decklink",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1vz43jt/crashing_when_sending_video_over_decklink_8k_pro/",
+   "case": "DAV-007",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tjqajq-server-connection-interrupted-when-render",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tjqajq/server_connection_interrupted_when_rendering/",
+   "case": "DAV-008",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1t2vhf6-whats-going-on-with-these-captions",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1t2vhf6/whats_going_on_with_these_captions/",
+   "case": "DAV-010",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wd9wok-davinci-resolve-fusion-cache-rendering-to",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wd9wok/davinci_resolve_fusion_cache_rendering_too_long/",
+   "case": "DAV-011",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wgm2a5-cannot-for-the-life-of-me-get-a-clean-exp",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wgm2a5/cannot_for_the_life_of_me_get_a_clean_export_in/",
+   "case": "DAV-012",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1sdvq2u-text-follower-shading-bug-options-showing",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1sdvq2u/text_follower_shading_bug_options_showing_without/",
+   "case": "DAV-014",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1pk75hq-davinci-is-crashing-my-computer-when-pull",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1pk75hq/davinci_is_crashing_my_computer_when_pulling/",
+   "case": "DAV-015",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1x6lczv-solved-davinci-resolve-21-unsupported-gpu",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1x6lczv/solved_davinci_resolve_21_unsupported_gpu/",
+   "case": "DAV-017",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1p34673-fps-playback-speed-dropped-out-of-nowhere",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1p34673/fps_playback_speed_dropped_out_of_nowhere_1_3_fps/",
+   "case": "DAV-018",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1t4snpl-keeps-crashing-what-to-fix",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1t4snpl/keeps_crashing_what_to_fix/",
+   "case": "DAV-019",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1w927vk-why-isnt-my-gpu-being-recognized-resolve",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1w927vk/why_isnt_my_gpu_being_recognized_resolve_21/",
+   "case": "DAV-020",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1rjr2x7-resolve-keeps-crashing-the-minute-i-click",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1rjr2x7/resolve_keeps_crashing_the_minute_i_click_render/",
+   "case": "DAV-021",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1w5hgz9-waveforms-on-log-footage-looks-weird-it-a",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1w5hgz9/waveforms_on_log_footage_looks_weird_it_appears/",
+   "case": "DAV-022",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ukwyid-color-difference-when-exporting-photos",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ukwyid/color_difference_when_exporting_photos/",
+   "case": "DAV-023",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ve00ll-davinci-resolve-21-free-version",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ve00ll/davinci_resolve_21_free_version/",
+   "case": "DAV-025",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ucuoyj-i-need-help-with-my-audio-track-and-expor",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ucuoyj/i_need_help_with_my_audio_track_and_export_issue/",
+   "case": "DAV-028",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wadm4j-export-seemingly-is-a-much-larger-file-th",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wadm4j/export_seemingly_is_a_much_larger_file_that/",
+   "case": "DAV-030",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ssp7xa-davinci-resolve-gpu-render-failing-everyw",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ssp7xa/davinci_resolve_gpu_render_failing_everywhere/",
+   "case": "DAV-031",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1slsb48-freeze-pink-screen-hard-reboot",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1slsb48/freeze_pink_screen_hard_reboot/",
+   "case": "DAV-032",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tdgyqx-davinci-resolve-studio-2032-failed-to-ope",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tdgyqx/davinci_resolve_studio_2032_failed_to_open/",
+   "case": "DAV-033",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "19",
+   "target_build": "",
+   "id": "blackmagic-davinci-19-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1t5m9c4-help-im-not-sure-what-im-missing",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1t5m9c4/help_im_not_sure_what_im_missing/",
+   "case": "DAV-035",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1szgkt3-davinci-resolve-20-crashing-when-i-attemp",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1szgkt3/davinci_resolve_20_crashing_when_i_attempt_to/",
+   "case": "DAV-036",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1p6sq35-question-how-to-fix-media-offline-error-o",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1p6sq35/question_how_to_fix_media_offline_error_on_mac/",
+   "case": "DAV-039",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.1.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-1-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1n1nd3s-performance-issues-with-recent-updates",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1n1nd3s/performance_issues_with_recent_updates/",
+   "case": "DAV-041",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tzqxgt-help-text-macro-animation-scales-to-the-f",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tzqxgt/help_text_macro_animation_scales_to_the_full/",
+   "case": "DAV-042",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "19.1.4",
+   "target_build": "",
+   "id": "blackmagic-davinci-19-1-4-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ncsnqk-when-changing-the-position-of-an-image-it",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ncsnqk/when_changing_the_position_of_an_image_its_not/",
+   "case": "DAV-043",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "19.1.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-19-1-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1n271hl-video-frame-rate-cannot-speed-up",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1n271hl/video_frame_rate_cannot_speed_up/",
+   "case": "DAV-044",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ns67ug-help-davinci-resolve-crashes-at-100-proje",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ns67ug/help_davinci_resolve_crashes_at_100_project_load/",
+   "case": "DAV-045",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1v7jx8b-why-when-i-import-an-fbx-model-it-just-do",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1v7jx8b/why_when_i_import_an_fbx_model_it_just_doesnt/",
+   "case": "DAV-046",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1u0ms8b-collaborative-prjct-not-working",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1u0ms8b/collaborative_prjct_not_working/",
+   "case": "DAV-047",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1qiedqf-mono-audio-wont-play",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1qiedqf/mono_audio_wont_play/",
+   "case": "DAV-048",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.1.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-1-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1n1ohgn-media-offline-10bit-h265-420-whevc-extens",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1n1ohgn/media_offline_10bit_h265_420_whevc_extension/",
+   "case": "DAV-049",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "19",
+   "target_build": "",
+   "id": "blackmagic-davinci-19-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1pd6oa7-issue-with-hdr-phone-videos",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1pd6oa7/issue_with_hdr_phone_videos/",
+   "case": "DAV-050",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wcsevh-screen-going-black-and-back-on",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wcsevh/screen_going_black_and_back_on/",
+   "case": "DAV-051",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1v0lrf3-fusion-speed-ramps-gets-laggy",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1v0lrf3/fusion_speed_ramps_gets_laggy/",
+   "case": "DAV-053",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1slhj55-resolve-not-rendering-on-delivery-page",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1slhj55/resolve_not_rendering_on_delivery_page/",
+   "case": "DAV-054",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "16",
+   "target_build": "",
+   "id": "blackmagic-davinci-16-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1s70jkk-why-is-resolve-not-rendering-my-image-par",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1s70jkk/why_is_resolve_not_rendering_my_image_particles/",
+   "case": "DAV-055",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wjrlst-resolve-211-immediately-crashes",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wjrlst/resolve_211_immediately_crashes/",
+   "case": "DAV-056",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tn4w1x-fusion-issue-with-paper-unfolding-macro-w",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tn4w1x/fusion_issue_with_paper_unfolding_macro_what/",
+   "case": "DAV-057",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ovcpm4-snapping-isnt-reacting-magnetically",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ovcpm4/snapping_isnt_reacting_magnetically/",
+   "case": "DAV-059",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tqg03a-10bit-alli-244-mov-vlog-file-does-not-ren",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tqg03a/10bit_alli_244_mov_vlog_file_does_not_render/",
+   "case": "DAV-063",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ntelng-fusion-page-glitching-and-flickering",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ntelng/fusion_page_glitching_and_flickering/",
+   "case": "DAV-064",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wmwgbt-audio-and-lip-sync-lag-with-blackmagic-ca",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wmwgbt/audio_and_lip_sync_lag_with_blackmagic_camera_app/",
+   "case": "DAV-067",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1u2sm5h-how-to-save-fusion-effect-to-power-bins-w",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1u2sm5h/how_to_save_fusion_effect_to_power_bins_without/",
+   "case": "DAV-068",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1x2ttin-a-second-preview-panel-has-hit-my-screen",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1x2ttin/a_second_preview_panel_has_hit_my_screen_and_i/",
+   "case": "DAV-070",
+   "adjudicated": "UNCLEAR"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1uw8woi-incorrect-colors-in-project-and-export",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1uw8woi/incorrect_colors_in_project_and_export/",
+   "case": "DAV-071",
+   "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1uek2z0-audio-doesnt-work-at-all",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1uek2z0/audio_doesnt_work_at_all/",
+   "case": "DAV-072",
+   "adjudicated": "CORRECT"
+  }
+ ]
+}
