@@ -125377,3 +125377,1532 @@ evidence:
   title_dedup_sha256: 74eff4fd78ab780cd4571fe42014308b364a19d15e434aba1a88aa81850a92fc
   issue_bucket: capture-source issues
   facts_rule_version: v1
+- id: acrobat-26-002-22008-adobe-community-bug-report-https-community-adobe-com-questions-9-crashes-generales-compare-files-macos-1650554
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.22008
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/crashes-generales-compare-files-macos-1650554
+  parent_title: crashes generales + Compare Files macOS
+  report_title: crashes generales + Compare Files macOS
+  report_text_excerpt: '...Air 15-inch, M4, 2025 Apple M4 24 GB RAM macOS Golden Gate 27.0.1 Adobe Acrobat Pro 26.002.22008 I also reproduced the issue while running Adobe Acrobat Diagnostics with Advanced Logging enabled. Acrobat was running when diagnostics started, but it crashed during the...'
+  captured_at: '2026-12-03T19:30:10Z'
+  source_date: '2026-10-11'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.002.22008
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a638300c65b347179c3ee2a2313bd2d557777aed69c17ab49d71bf3c62e8aa51
+  title_dedup_sha256: c6e6122c290d64a139d70256ec2d79cec61d3d77e303f388ad5ac29588c54197
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-002-22008-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-won-t-open-since-update-1646239
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.22008
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-won-t-open-since-update-1646239
+  parent_title: Acrobat won't open since update
+  report_title: Acrobat won't open since update
+  report_text_excerpt: '...message stating the application cannot be opened. Re-starting the computer did not resolve the issue. Mac software is up-to date: 26.7.1 Is this caused by the recent Adobe update? App info states it was modified yesterday on 10/7/2026 and is showing version 26.002.22008...'
+  captured_at: '2026-12-03T19:30:10Z'
+  source_date: '2026-10-08'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.002.22008
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5fb7e51c96cdd7bf2f5925f664215f1f15cd9a3c18c9bd21615c063d5c541030
+  title_dedup_sha256: a2513221140c023ded491ff45bf2fedd018e4f0a56b8642857ed5111ec5d109d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-002-22008-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-won-t-open-since-update-1646239
+  product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-won-t-open-since-update-1646239
+  parent_title: Acrobat won't open since update
+  report_title: Acrobat won't open since update
+  report_text_excerpt: '...message stating the application cannot be opened. Re-starting the computer did not resolve the issue. Mac software is up-to date: 26.7.1 Is this caused by the recent Adobe update? App info states it was modified yesterday on 10/7/2026 and is showing version 26.002.22008...'
+  captured_at: '2026-12-03T19:52:27Z'
+  source_date: '2026-10-08'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.002.22008
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5fb7e51c96cdd7bf2f5925f664215f1f15cd9a3c18c9bd21615c063d5c541030
+  title_dedup_sha256: a2513221140c023ded491ff45bf2fedd018e4f0a56b8642857ed5111ec5d109d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-002-21996-adobe-community-bug-report-https-community-adobe-com-questions-9-starting-oct-6-2026-acrobat-reader-version-26-2-21996-is-p
+  product_id: adobe-acrobat-reader
+  update_version: 26.002.21996
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/starting-oct-6-2026-acrobat-reader-version-26-2-21996-is-prompting-for-a-login-everytime-a-pdf-is-opened-1646139
+  parent_title: Starting Oct 6, 2026 Acrobat reader version 26.2.21996 is prompting for a login everytime a pdf is opened.
+  report_title: Starting Oct 6, 2026 Acrobat reader version 26.2.21996 is prompting for a login everytime a pdf is opened.
+  report_text_excerpt: Starting Oct 6, 2026 Acrobat reader version 26.2.21996 is prompting for a login everytime a pdf is opened. The staff have not experienced this before and it is only 1 person that has notified us about it. Reinstalling the app did not fix the issue. It is very convenient that...
+  captured_at: '2026-12-03T19:52:27Z'
+  source_date: '2026-10-08'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.2.21996
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 92ace848526f0375c00c2ca410d3c80cc97cfb791a582cb6f397a60e526bc2ee
+  title_dedup_sha256: 5239b0801023946477766f0ab3a60cd6cfd5494b791c06da2f5bd63b00abb037
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18147
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18147
+  parent_title: 'TextGenerateV2: CUDA-graph decode aborts with "Cannot copy between CPU and CUDA tensors ... unless pinned" (official qwen3.5_9b_int8_convrot TE, DynamicVRAM + --fast-disk)'
+  report_title: 'TextGenerateV2: CUDA-graph decode aborts with "Cannot copy between CPU and CUDA tensors ... unless pinned" (official qwen3.5_9b_int8_convrot TE, DynamicVRAM + --fast-disk)'
+  report_text_excerpt: 'TextGenerateV2: CUDA-graph decode aborts with "Cannot copy between CPU and CUDA tensors ... unless pinned" (official qwen3.5_9b_int8_convrot TE, DynamicVRAM + --fast-disk) ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists Not yet with...'
+  captured_at: '2026-12-03T20:19:58Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...ve. ### Debug Logs `/system_stats` on the same run: ```text comfyui_version: 0.47.0 python_version: 3.13.17 pytorch_version: 2.16.0a0+rocm10.3.0a20261201 comfy-aim...'
+  excerpt_norm_sha256: 37a05159e11a4f0f65cad9eba19e033e49f476d5181ac5c8416c6b14618a4129
+  title_dedup_sha256: 1a85ae586893897e6879d1c9d3bfcc747ae167ad480b2813059059f77ac296e7
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18140
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18140
+  parent_title: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording`'
+  report_title: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording`'
+  report_text_excerpt: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording` ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see...'
+  captured_at: '2026-12-03T20:19:58Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: core_version_untagged_build
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...h the error shown under Debug Logs. 4. Run the same workflow on v0.44.0, or on v0.47.0 with the workaround under Other: it completes. Quicker check without loading a...'
+  excerpt_norm_sha256: 275e4668220b7cb08c4dad4cb07a18b7389e4d82a7299adadebabd45cb754f1a
+  title_dedup_sha256: 3bf52d8a37d19ba64b1982a0e369cb90ba50b0c396437f14b1eaf1c90b29badc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-45-0-github-issue-18140
+  product_id: comfyui
+  update_version: 0.45.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18140
+  parent_title: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording`'
+  report_title: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording`'
+  report_text_excerpt: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording` ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see...'
+  captured_at: '2026-12-03T20:19:58Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.45.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.45.0
+  matched_field: report_text
+  matched_context: '...the same comfy-aimdo 0.6.0, runs fine on v0.44.0. ### Actual Behavior Since v0.45.0 (#17562, commit `dd196a9ce7` "Get Video Components: hold the decoded frames onc...'
+  excerpt_norm_sha256: 275e4668220b7cb08c4dad4cb07a18b7389e4d82a7299adadebabd45cb754f1a
+  title_dedup_sha256: 3bf52d8a37d19ba64b1982a0e369cb90ba50b0c396437f14b1eaf1c90b29badc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-44-0-github-issue-18140
+  product_id: comfyui
+  update_version: 0.44.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18140
+  parent_title: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording`'
+  report_title: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording`'
+  report_text_excerpt: '[Windows][aimdo] `HostFrames` reserves RAM+swap of address space per decode (including every `LoadImage`), exhausting CUDA VA → `aimdo memory compile error: could not start recording` ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see...'
+  captured_at: '2026-12-03T20:19:58Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.44.0
+  matched_field: report_text
+  matched_context: '...me workflow, with the same models and the same comfy-aimdo 0.6.0, runs fine on v0.44.0. ### Actual Behavior Since v0.45.0 (#17562, commit `dd196a9ce7` "Get Video Co...'
+  excerpt_norm_sha256: 275e4668220b7cb08c4dad4cb07a18b7389e4d82a7299adadebabd45cb754f1a
+  title_dedup_sha256: 3bf52d8a37d19ba64b1982a0e369cb90ba50b0c396437f14b1eaf1c90b29badc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6089815-axis-streaming-assistant-integration-w
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089815/axis-streaming-assistant-integration-with-desktop
+  parent_title: Axis Streaming Assistant Integration with desktop Teams - Microsoft Q&A
+  report_title: Axis Streaming Assistant Integration with desktop Teams - Microsoft Q&A
+  report_text_excerpt: 'Axis Streaming Assistant Integration with desktop Teams Hello All, Sorry if this is a bit niche: I was recently trying to help someone get desktop Teams to show streamed camera feeds from Axis Streaming Assistant I am limited in reproducing this or sharing screenshots as it''s...'
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26304.1207.5384.858
+  match_basis: 26304.1207.5384.858
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1d0c5343be8624edde2173b67dcefa4c03718612adff7a207dcf00d0379ebf9d
+  title_dedup_sha256: 22c1c3234b248a49a020d88f6564922a031faed5bd9415ad20637fd64a2affce
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6089815-axis-streaming-assistant-integration-w
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089815/axis-streaming-assistant-integration-with-desktop
+  parent_title: Axis Streaming Assistant Integration with desktop Teams - Microsoft Q&A
+  report_title: Axis Streaming Assistant Integration with desktop Teams - Microsoft Q&A
+  report_text_excerpt: 'Axis Streaming Assistant Integration with desktop Teams Hello All, Sorry if this is a bit niche: I was recently trying to help someone get desktop Teams to show streamed camera feeds from Axis Streaming Assistant I am limited in reproducing this or sharing screenshots as it''s...'
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26288.2004.5269.3420
+  match_basis: 26288.2004.5269.3420
+  counted: false
+  exclusion_reason: version_is_working_reference
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d0c5343be8624edde2173b67dcefa4c03718612adff7a207dcf00d0379ebf9d
+  title_dedup_sha256: 22c1c3234b248a49a020d88f6564922a031faed5bd9415ad20637fd64a2affce
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-03T20:22:48Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6088872-question-6088872
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088872/trying-to-download-and-install-2026-11-preview-upd
+  parent_title: trying to download and install, 2026-11 Preview Update (KB5132057) (26300.10075) - Microsoft Q&A
+  report_title: trying to download and install, 2026-11 Preview Update (KB5132057) (26300.10075) - Microsoft Q&A
+  report_text_excerpt: trying to download and install, 2026-11 Preview Update (KB5132057) (26300.10075) - Microsoft Q&A I have tried to download and install, 2026-11 Preview Update (KB5132057) (26300.10075) update, and always get an error message, Install error - 0x800f081f. I have tried few times...
+  captured_at: '2026-12-03T20:34:10Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: c61ca4089990e39b87f09fa97f460e250a51178b41f0ec680ea635a035e29da8
+  title_dedup_sha256: 554f60125b58f1c9f8461262ebd3ace0ccd7ec4c859028e21e603ceab920b718
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6089977-question-6089977
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089977/sign-in-fails-with-error-1317-error-no-such-user-o
+  parent_title: Sign-in fails with Error 1317 (ERROR_NO_SUCH_USER) on legacy local admin account after 26H2 upgrade (Administrator Protection / ShadowAdminPairs issue) - Microsoft Q&A
+  report_title: Sign-in fails with Error 1317 (ERROR_NO_SUCH_USER) on legacy local admin account after 26H2 upgrade (Administrator Protection / ShadowAdminPairs issue) - Microsoft Q&A
+  report_text_excerpt: Sign-in fails with Error 1317 (ERROR_NO_SUCH_USER) on legacy local admin account after 26H2 upgrade (Administrator Protection / ShadowAdminPairs issue) - Microsoft Q&A Hello everyone, I am looking for either a permanent fix/workaround (such as a way to force Windows to...
+  captured_at: '2026-12-03T20:34:37Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5132061
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5132061
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f1b2fa3805d2e08112e64203c6dc40c5779176ded7ed3b1479efd50b9eb4eab6
+  title_dedup_sha256: ba8bd647dd69db1f1b8e305926d3e379db793f21df6512f75adc0d19eb9608b8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6089468-question-6089468
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089468/installvirtualprinterasync-returns-status-3-e-unex
+  parent_title: InstallVirtualPrinterAsync returns Status 3 / E_UNEXPECTED (0x8000FFFF) for both packaged and non-packaged callers - Microsoft Q&A
+  report_title: InstallVirtualPrinterAsync returns Status 3 / E_UNEXPECTED (0x8000FFFF) for both packaged and non-packaged callers - Microsoft Q&A
+  report_text_excerpt: InstallVirtualPrinterAsync returns Status 3 / E_UNEXPECTED (0x8000FFFF) for both packaged and non-packaged callers - Microsoft Q&A We are developing a Windows Print Support App with virtual printers. An original developer-signed package (0.1.1.0) successfully created a queue...
+  captured_at: '2026-12-03T20:34:37Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5660527974b8d7e94f67fdc32eee0b83e8bcb0072842796d0d11933f436f4fcb
+  title_dedup_sha256: 14e5844b7268829e69f314faa07f003db0656272344856cadf65b4261efb99df
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6089789-question-6089789
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6089789/windows-11-25h2-build-26200-9974-wont-boot-error-0
+  parent_title: Windows 11 25H2 build 26200.9974 won't boot – Error 0xc0000001 and DISM 0x800f0915 - Microsoft Q&A
+  report_title: Windows 11 25H2 build 26200.9974 won't boot – Error 0xc0000001 and DISM 0x800f0915 - Microsoft Q&A
+  report_text_excerpt: Windows 11 25H2 build 26200.9974 won't boot – Error 0xc0000001 and DISM 0x800f0915 - Microsoft Q&A Dell hardware diagnostics Startup Repair and uninstalling updates CHKDSK – no file system errors reported SFC – detected corruption but could not repair it Offline DISM – fails...
+  captured_at: '2026-12-03T20:34:56Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26200.9974'
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: boot failure
+  workflow_area: startup / boot
+  platform: windows
+  severity: critical
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 080cdd9312545e3a38c42781cdc0d5f79346ddaa9356ece9457e6a665b6d693e
+  title_dedup_sha256: 17c57ea1deb7434f2f8ed8cb1b9a517baf8f4e48d4b130530a740919ca38477d
+  issue_bucket: boot failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3636263
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636263
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: this 621.47 directx shader cache create huge amount MB nearly reach a half GB
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T15:05:13Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: this 621.47 directx shader cache create huge amount MB nearly reach a half GB
+  excerpt_norm_sha256: c3c7f3acc5696ca1bd419bb2b23c072a8542f2412db2c87f3ba8812cd5e2ad0e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3636277
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636277
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 測試平台 處理器 U9-285K 顯示卡 5090 FE 記憶體 64G 電源 ROG THOR III 1600W 鈦金牌 SSD 美光 金士頓 M.2 5.0 4TB X2 驅動 621.01 - 621.47 系列 有問題遊戲 戰爭機器 4 啟動遊戲卡黑屏 目前跳回 617.70 戰爭機器 4 啟動遊戲 不卡黑屏了
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T16:50:34Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...5090 FE 記憶體 64G 電源 ROG THOR III 1600W 鈦金牌 SSD 美光 金士頓 M.2 5.0 4TB X2 驅動 621.01 - 621.47 系列 有問題遊戲 戰爭機器 4 啟動遊戲卡黑屏 目前跳回 617.70 戰爭機器 4 啟動遊戲 不卡黑屏了'
+  excerpt_norm_sha256: 3ec3c3a8ced01e71ca84b1b0948be881d7b9e858fef25cd28c31ef26800e862c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3636351
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...s gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduc...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3636351
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...ER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every driver since I got the laptop. I reported it i...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3636351
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every driver since I got the laptop. I reported it in the 62...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3636277
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636277
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 測試平台 處理器 U9-285K 顯示卡 5090 FE 記憶體 64G 電源 ROG THOR III 1600W 鈦金牌 SSD 美光 金士頓 M.2 5.0 4TB X2 驅動 621.01 - 621.47 系列 有問題遊戲 戰爭機器 4 啟動遊戲卡黑屏 目前跳回 617.70 戰爭機器 4 啟動遊戲 不卡黑屏了
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T16:50:34Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...285K 顯示卡 5090 FE 記憶體 64G 電源 ROG THOR III 1600W 鈦金牌 SSD 美光 金士頓 M.2 5.0 4TB X2 驅動 621.01 - 621.47 系列 有問題遊戲 戰爭機器 4 啟動遊戲卡黑屏 目前跳回 617.70 戰爭機器 4 啟動遊戲 不卡黑屏了'
+  excerpt_norm_sha256: 3ec3c3a8ced01e71ca84b1b0948be881d7b9e858fef25cd28c31ef26800e862c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3636351
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every driver since I got the laptop. I reported it in the 621.24 and 62...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3636271
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636271
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'To : NVIDIA staff You haven’t mentioned any fixes for issues such as the "black screen," the GPU fan spinning at 100% speed accompanied by a "Kernel-Power" error, the "nvlddmkm Event 153" error, or the decline in stability and performance while gaming. These black screen...'
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T16:19:39Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...looks like I won’t be installing this driver update And I will continue using v617.42, which is truly stable and free of any issues. User : Strix RTX 4090 OC Editio...'
+  excerpt_norm_sha256: 91d17d21d75ae025909b96443773b15536e2ca7db67e92827b9058eee5bcbbd2
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3636343
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636343
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: Nvidia Geforce RTX 4070 Ti Super CPU: Intel Core i7 14700K Display Configuration: LG UltraGear 27GR93U-B, 4K, 144HZ, HDMI Operating System: Windows 11 26H2 Driver Regression: This issue is not new and persisted for a few driver releases already. Worked fine in 617.42 at...'
+  captured_at: '2026-12-03T20:55:53Z'
+  source_date: '2026-12-01T22:47:32Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ssue is not new and persisted for a few driver releases already. Worked fine in 617.42 at least. Affected Applications/Games: Control Resonant Issue Description: Nvid...'
+  excerpt_norm_sha256: e26495045460035e2303482a46b49f377e318de2056e79190b5aece3356dc87a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3636263
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636263
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: this 621.47 directx shader cache create huge amount MB nearly reach a half GB
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T15:05:13Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: this 621.47 directx shader cache create huge amount MB nearly reach a half GB
+  excerpt_norm_sha256: c3c7f3acc5696ca1bd419bb2b23c072a8542f2412db2c87f3ba8812cd5e2ad0e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3636277
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636277
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 測試平台 處理器 U9-285K 顯示卡 5090 FE 記憶體 64G 電源 ROG THOR III 1600W 鈦金牌 SSD 美光 金士頓 M.2 5.0 4TB X2 驅動 621.01 - 621.47 系列 有問題遊戲 戰爭機器 4 啟動遊戲卡黑屏 目前跳回 617.70 戰爭機器 4 啟動遊戲 不卡黑屏了
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T16:50:34Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...5090 FE 記憶體 64G 電源 ROG THOR III 1600W 鈦金牌 SSD 美光 金士頓 M.2 5.0 4TB X2 驅動 621.01 - 621.47 系列 有問題遊戲 戰爭機器 4 啟動遊戲卡黑屏 目前跳回 617.70 戰爭機器 4 啟動遊戲 不卡黑屏了'
+  excerpt_norm_sha256: 3ec3c3a8ced01e71ca84b1b0948be881d7b9e858fef25cd28c31ef26800e862c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3636351
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...s gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduc...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3636351
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...ER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every driver since I got the laptop. I reported it i...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3636351
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636351
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX 5080 Laptop: screen capture of fullscreen/borderless games gets a stale frame every ~3rd frame (Independent Flip only). Still present on 621.47 DRIVER Still reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every...'
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T23:54:48Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...reproduces on 621.47 (32.0.16.2147, released 12/1). Also reproduced on 621.40, 621.24 and 621.01, and on every driver since I got the laptop. I reported it in the 62...'
+  excerpt_norm_sha256: ddbc557db624ee8e7ce622eaec947ffde98b1f1bd0f515f429614798de1c396f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3636271
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636271
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'To : NVIDIA staff You haven’t mentioned any fixes for issues such as the "black screen," the GPU fan spinning at 100% speed accompanied by a "Kernel-Power" error, the "nvlddmkm Event 153" error, or the decline in stability and performance while gaming. These black screen...'
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T16:19:39Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...looks like I won’t be installing this driver update And I will continue using v617.42, which is truly stable and free of any issues. User : Strix RTX 4090 OC Editio...'
+  excerpt_norm_sha256: 91d17d21d75ae025909b96443773b15536e2ca7db67e92827b9058eee5bcbbd2
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3636343
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636343
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: Nvidia Geforce RTX 4070 Ti Super CPU: Intel Core i7 14700K Display Configuration: LG UltraGear 27GR93U-B, 4K, 144HZ, HDMI Operating System: Windows 11 26H2 Driver Regression: This issue is not new and persisted for a few driver releases already. Worked fine in 617.42 at...'
+  captured_at: '2026-12-03T20:56:50Z'
+  source_date: '2026-12-01T22:47:32Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ssue is not new and persisted for a few driver releases already. Worked fine in 617.42 at least. Affected Applications/Games: Control Resonant Issue Description: Nvid...'
+  excerpt_norm_sha256: e26495045460035e2303482a46b49f377e318de2056e79190b5aece3356dc87a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14288
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14288
+  parent_title: 'Media Source: short sounds (< 2 s) played after the source sat idle arrive late, "audio is lagging" and audio buffering maxes out'
+  report_title: 'Media Source: short sounds (< 2 s) played after the source sat idle arrive late, "audio is lagging" and audio buffering maxes out'
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/jpoDt5MRwXKu8x2t ### OBS Studio Crash Log URL _No response_ ### Expected Behavior Playing (or restarting) a Media Source whose file'
+  captured_at: '2026-12-03T21:01:38Z'
+  source_date: '2026-12-02'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 6c84fa9f8ebba5c1f2d154deb7423d6f0cd10027e647aedc720529da452a08cf
+  title_dedup_sha256: c732f4bff437bd3343a07b9b28ead17d6780dbb1ece5639169c5f402e143ec07
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-32-1-1-github-issue-14283
+  product_id: obs-studio
+  update_version: 32.1.1
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14283
+  parent_title: 'WHIP: turns: ICE servers in Link headers are ignored (TURN over TLS unusable)"'
+  report_title: 'WHIP: turns: ICE servers in Link headers are ignored (TURN over TLS unusable)"'
+  report_text_excerpt: '10 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 32.1.1 ### OBS Studio Log URL https://obsproject.com/logs/COlNRBZWNPTiBTlv ### OBS Studio Crash Log URL _No response_ ### Expected Behavior The turns urls should not be ignored and emptied.'
+  captured_at: '2026-12-03T21:10:22Z'
+  source_date: '2026-12-02'
+  patch_version_matched: true
+  matched_version: 32.1.1
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: af11491d709d12d05796ee4cd83400364c0c8fa6d4bb1152ddc954c7a28b51c7
+  title_dedup_sha256: 3fc05359891faa6dc996fb0393d98103af35f6f3a3aa4056b5937cdfdb98d3ef
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-32-2-0-github-issue-14286
+  product_id: obs-studio
+  update_version: 32.2.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14286
+  parent_title: Screen capture (Pipewire) selector popups on every startup
+  report_title: Screen capture (Pipewire) selector popups on every startup
+  report_text_excerpt: '.04 ### Other OS elementaryOS ### OBS Studio Version Other ### OBS Studio Version (Other) 32.2.0 ### OBS Studio Log URL https://obsproject.com/logs/fqCw7lSd4BTOhSXA ### OBS Studio Crash Log URL _No response_ ### Expected Behavior I expect pipewire screen capture selectors to only'
+  captured_at: '2026-12-03T21:13:45Z'
+  source_date: '2026-12-02'
+  patch_version_matched: true
+  matched_version: 32.2.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: screen capture regression
+  workflow_area: screen/window capture
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 17731d2f2cff742be9541662029aff08e79c1754fb875d5c38644526a67f628b
+  title_dedup_sha256: 74eff4fd78ab780cd4571fe42014308b364a19d15e434aba1a88aa81850a92fc
+  issue_bucket: capture-source issues
+  facts_rule_version: v1

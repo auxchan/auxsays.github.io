@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-02T16:29:44Z",
+    "at": "2026-12-03T20:55:21Z",
     "outcome": "ok",
-    "requests": 14
+    "requests": 9
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -121,7 +121,7 @@
         "first_deferred_at": "2026-12-02T16:29:44Z",
         "queued_at": "2026-12-02T16:29:44Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
@@ -152,7 +152,7 @@
         "first_deferred_at": "2026-12-02T16:29:44Z",
         "queued_at": "2026-12-02T16:29:44Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -171,7 +171,7 @@
         "first_deferred_at": "2026-12-02T16:29:44Z",
         "queued_at": "2026-12-02T16:29:44Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
@@ -199,6 +199,12 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1788259998,
+      "deferred": {
+        "first_deferred_at": "2026-12-03T20:55:21Z",
+        "queued_at": "2026-12-03T20:55:21Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-02T16:30:36Z",
       "gap_reasons": [],
       "last_activity": 1796081547,
@@ -260,6 +266,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-03T20:55:21Z",
+        "queued_at": "2026-12-03T20:55:21Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -378,12 +390,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T03:50:05Z",
-        "queued_at": "2026-12-02T03:50:05Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -409,6 +415,42 @@
         ]
       ]
     },
+    "590759": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1789403037,
+      "deferred": {
+        "first_deferred_at": "2026-12-03T20:55:21Z",
+        "queued_at": "2026-12-03T20:55:21Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
+      "title_versions": [
+        "616.92"
+      ],
+      "window": []
+    },
+    "591391": {
+      "community_id": 13,
+      "community_slug": "game-ready-drivers",
+      "created": 1791291602,
+      "deferred": {
+        "first_deferred_at": "2026-12-03T20:55:21Z",
+        "queued_at": "2026-12-03T20:55:21Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": true,
+      "title": "GeForce GRD 617.42 Feedback Thread (Released 10/6/26)",
+      "title_versions": [
+        "617.42"
+      ],
+      "window": []
+    },
     "591981": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -417,6 +459,12 @@
         "replies_not_embedded"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-03T20:55:21Z",
+        "queued_at": "2026-12-03T20:55:21Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1795920875,
@@ -538,12 +586,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T16:29:44Z",
-        "queued_at": "2026-12-02T16:29:44Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -718,12 +760,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T16:29:44Z",
-        "queued_at": "2026-12-02T16:29:44Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -1004,6 +1040,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-03T20:55:21Z",
+        "queued_at": "2026-12-03T20:55:21Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796157791,
@@ -1149,12 +1191,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T03:50:05Z",
-        "queued_at": "2026-12-02T03:50:05Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1175,20 +1211,123 @@
     "593486": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
+      "coverage": [
+        "older_comments_outside_window",
+        "replies_not_embedded"
+      ],
       "created": 1796133662,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T16:29:44Z",
-        "queued_at": "2026-12-02T16:29:44Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-03T20:55:49Z",
+      "gap_reasons": [],
+      "last_activity": 1796329614,
+      "last_read_at": "2026-12-03T20:55:49Z",
       "staff": true,
       "title": "GeForce GRD 621.47 Feedback Thread (Released 12/1/26)",
       "title_versions": [
         "621.47"
       ],
-      "window": []
+      "total_rows": 53,
+      "window": [
+        [
+          3636370,
+          1796193644
+        ],
+        [
+          3636359,
+          1796184359
+        ],
+        [
+          3636351,
+          1796169288
+        ],
+        [
+          3636343,
+          1796165252
+        ],
+        [
+          3636338,
+          1796163537
+        ],
+        [
+          3636331,
+          1796162725
+        ],
+        [
+          3636323,
+          1796160707
+        ],
+        [
+          3636318,
+          1796159330
+        ],
+        [
+          3636315,
+          1796158929
+        ],
+        [
+          3636296,
+          1796151761
+        ],
+        [
+          3636289,
+          1796147378
+        ],
+        [
+          3636288,
+          1796147202
+        ],
+        [
+          3636287,
+          1796146654
+        ],
+        [
+          3636286,
+          1796145981
+        ],
+        [
+          3636282,
+          1796145540
+        ],
+        [
+          3636281,
+          1796145476
+        ],
+        [
+          3636280,
+          1796145274
+        ],
+        [
+          3636277,
+          1796143834
+        ],
+        [
+          3636274,
+          1796142439
+        ],
+        [
+          3636271,
+          1796141979
+        ],
+        [
+          3636269,
+          1796141109
+        ],
+        [
+          3636267,
+          1796140290
+        ],
+        [
+          3636263,
+          1796137513
+        ],
+        [
+          3636256,
+          1796135394
+        ],
+        [
+          3636138,
+          1796058797
+        ]
+      ]
     }
   }
 }

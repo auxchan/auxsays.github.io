@@ -19,7 +19,7 @@ update_published_at: '2025-08-26T00:00:00Z'
 update_last_checked: '2026-07-21T19:55:13Z'
 source_last_checked: '2026-07-21T19:55:13Z'
 official_body_last_checked: '2026-07-21T19:55:13Z'
-record_last_updated: '2026-12-02T17:14:32.552887Z'
+record_last_updated: '2026-12-03T21:41:24.104693Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -178,9 +178,10 @@ accepted_report_sources:
 evidence_source_limitations:
 - Current reports are Reddit-heavy, so production users should test before updating.
 update_decision_label: INSUFFICIENT DATA
-update_decision_body: 'No verdict yet: 3 user reports are matched to this exact update, but no problem in them is
-  confirmed as reported independently by two or more users. If one matches your setup, test before relying on this
-  update.'
+update_decision_body: 'No verdict yet: 3 user reports are matched to this exact update, but no problem in them has
+  been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products,
+  at 30 or more separate accepted reports; this product is not one of them. If one matches your setup, test before
+  relying on this update.'
 practical_recommendations:
 - Test on copied projects before moving client work to this version.
 - Keep a known-good Resolve version available.

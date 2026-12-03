@@ -4,6 +4,25 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
+  captured_at: '2026-12-03T19:30:10Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22182|26.003.22182
+  report_date: '2026-12-02'
+  report_excerpt: 'My adobe acrobat program reports a crash when I attempt to open a file? Is there a
+    fix? Acrobat Helper crashes on file open (macOS 27.2.1), traced to the Spelling plug-in; workaround:
+    turn off "Check spelling while typing"'
+  report_id: adobe-acrobat-pro:501d28edb2845305
+  report_title: My adobe acrobat program reports a crash when I attempt to open a file? Is there a fix?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22182
+  window_start: '2026-12-01'
+  window_version: 26.003.22182
+- attribution_state: not_established
   captured_at: '2026-11-19T07:19:39Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -284,7 +303,7 @@ reports:
   window_start: '2026-05-18'
   window_version: 26.001.21563
 - attribution_state: not_established
-  captured_at: '2026-09-27T21:19:11Z'
+  captured_at: '2026-12-03T19:30:10Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1121,6 +1140,25 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
+  captured_at: '2026-12-03T19:52:27Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.003.22182|26.003.22182
+  report_date: '2026-12-02'
+  report_excerpt: 'My adobe acrobat program reports a crash when I attempt to open a file? Is there a
+    fix? Acrobat Helper crashes on file open (macOS 27.2.1), traced to the Spelling plug-in; workaround:
+    turn off "Check spelling while typing"'
+  report_id: adobe-acrobat-reader:dded2742cedaa215
+  report_title: My adobe acrobat program reports a crash when I attempt to open a file? Is there a fix?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22182
+  window_start: '2026-12-01'
+  window_version: 26.003.22182
+- attribution_state: not_established
   captured_at: '2026-11-29T20:50:07Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -1180,7 +1218,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-02T11:24:19Z'
+  captured_at: '2026-12-03T19:52:27Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
