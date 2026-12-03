@@ -1242,14 +1242,18 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
     if n == 1:
         return (f"No verdict yet: one user report is matched to {matched_to}, and one report does "
                 "not show a pattern. If it matches your setup, test before relying on this update.")
-    # K7 (benchmark F08): this line used to say no problem was "confirmed as reported independently by two or
-    # more users" -- beside some 30 counted reports of the same install failure. That is not the rule. What
-    # actually decides is a reviewed, validated reason entry, or (VOLUME_PRODUCTS only) the volume rule; this
-    # line states exactly that. _includes/patch-verdict-gate.html carries the identical sentence (pinned).
+    # K7: this line used to say no problem was "confirmed as reported independently by two or more users" --
+    # beside some 30 counted reports of the same install failure. That is not the rule. What actually decides
+    # is a reviewed, validated reason entry, or (VOLUME_PRODUCTS only) the volume rule; this line states
+    # exactly that, and on a product outside VOLUME_PRODUCTS says the count rule does not apply to it (a page
+    # with 65 reports must not read "65 >= 30, so why no verdict?"). _includes/patch-verdict-gate.html carries
+    # the identical sentence and the same product list (both pinned by test_community_coverage_honesty).
+    not_in_scope = ("" if _text(rec.get("product_id")) in VOLUME_PRODUCTS
+                    else "; this product is not one of them")
     return (f"No verdict yet: {n} user reports are matched to {matched_to}, but no problem in them has been "
             "reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some "
-            f"products, at {VOLUME_MIN_INDEPENDENT} or more separate accepted reports. If one matches your "
-            "setup, test before relying on this update.")
+            f"products, at {VOLUME_MIN_INDEPENDENT} or more separate accepted reports{not_in_scope}. If one "
+            "matches your setup, test before relying on this update.")
 
 
 def panel_text(decision: Decision) -> str:

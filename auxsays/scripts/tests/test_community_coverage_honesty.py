@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""K8 honest community coverage + K7 "no verdict yet" wording (wave 1, benchmark F01 and F08).
+"""K8 honest community coverage + K7 "no verdict yet" wording.
 
 K8. DaVinci's product page said "Community reports monitored" while the method behind 308 of its 318
 counted reports (Reddit) and every other method but one were switched off: one method reporting fresh
@@ -8,7 +8,7 @@ reasons (latest-release coverage, source availability), and never because a meth
 
 K7. A page with many counted reports and no verdict said no problem was "confirmed as reported
 independently by two or more users", which is not the rule that decides. The Python line and the Liquid
-gate now state the actual rule, identically.
+gate now state the actual rule, identically, and say so when the product is outside the count rule.
 
 Deterministic and offline. The Liquid renders use the liquid gem (CI pins 4.0.4); a missing renderer FAILS.
 """
@@ -57,13 +57,14 @@ def mrow(method: str, status: str, version: str = "2.0", last_run: str = FRESH, 
             "last_run": last_run, **extra}
 
 
-def classify(rows: list[dict], *, latest: str | None = "2.0", counted: dict | None = None) -> tuple[str, str | None]:
+def classify(rows: list[dict], *, latest: str | None = "2.0", counted: dict | None = None,
+             published: datetime | None = None) -> tuple[str, str | None]:
     """(community state, limitation) exactly as build() derives them for one product."""
     state = cov.community_state(rows, now=NOW, max_age_days=MAX_AGE)
     if state != "operating":
         return state, None
     why = cov.community_limitation(rows, now=NOW, max_age_days=MAX_AGE, latest_version=latest,
-                                   counted_by_source=counted or {})
+                                   counted_by_source=counted or {}, latest_published=published)
     return ("limited", why) if why else ("operating", None)
 
 
@@ -78,7 +79,7 @@ def section_a() -> None:
                mrow("known_watchlist", "disabled"), mrow("web_search", "disabled")]
     got = classify(davinci, counted={"reddit_community_report": 308, "creator_forum_report": 4,
                                      "blackmagic_forum": 6})
-    check("A1 the F01 shape (one working method; most counted reports from switched-off sources) is limited, "
+    check("A1 the DaVinci shape (one working method; most counted reports from switched-off sources) is limited, "
           "main_sources_not_collected", got == ("limited", "main_sources_not_collected"), str(got))
 
     quiet = [mrow("github_issues", "no_results", candidates_found=40, accepted_reports=0)]
@@ -116,6 +117,31 @@ def section_a() -> None:
           classify([mrow("github_issues", "broken")], counted={"reddit_community_report": 9}) == ("impaired", None)
           and classify([mrow("github_issues", "disabled")], counted={"reddit_community_report": 9})
           == ("absent", None))
+
+    gh = [mrow("github_issues", "success"), mrow("reddit_search", "disabled")]
+    check("A12 a counted report with no source type is unknown, never uncollected: it cannot make a product limited",
+          classify(gh, counted={"github_issue": 2, cov.UNKNOWN_SOURCE: 9}) == ("operating", None))
+    check("A13 ...and it is left out of the total too, so it cannot dilute a real majority of switched-off sources",
+          classify(gh, counted={"github_issue": 2, "reddit_community_report": 3, cov.UNKNOWN_SOURCE: 5})[1]
+          == "main_sources_not_collected")
+    unversioned = [mrow("github_issues", "success", version="")]
+    check("A14 a working method whose rows carry no version leaves latest-release coverage unknown: not limited",
+          classify(unversioned, latest="2.0", counted={"github_issue": 3}) == ("operating", None))
+    mixed_versions = [mrow("github_issues", "success", version="1.9"), mrow("obs_forum", "success", version="")]
+    check("A15 ...even beside another working method that only has older versions",
+          classify(mixed_versions, latest="2.0", counted={"github_issue": 3}) == ("operating", None))
+    check("A16 a different spelling of the same version (case, a leading v) still counts as checked",
+          classify([mrow("github_issues", "success", version="V2.0")], latest="2.0",
+                   counted={"github_issue": 3}) == ("operating", None))
+    grace = cov.LATEST_RELEASE_GRACE_DAYS
+    check("A17 a newest release younger than the grace period is not yet 'not checked'",
+          classify(old_only, latest="2.0", counted={"github_issue": 5},
+                   published=NOW - timedelta(days=grace) + timedelta(hours=1)) == ("operating", None))
+    check("A18 once the grace period has passed, the same product is limited, latest_release_not_checked",
+          classify(old_only, latest="2.0", counted={"github_issue": 5},
+                   published=NOW - timedelta(days=grace)) == ("limited", "latest_release_not_checked"))
+    check("A19 the grace period is a stated, bounded number of days (one 6-hour cycle < grace < freshness window)",
+          isinstance(grace, int) and 1 <= grace < MAX_AGE)
 
 
 # ------------------------------------------------------------------------------------------------
@@ -170,6 +196,37 @@ def section_c() -> None:
               for r in rows))
     check("C4 the K8 inputs load from the repository (newest record versions, counted source types)",
           bool(inputs.latest_versions) and bool(inputs.counted_sources))
+
+
+def section_f() -> None:
+    print("\n[F] build() itself applies the rule (a constructed catalog, not live data)")
+    pids = ("p-sources", "p-latest", "p-fine", "p-new")
+    products = [{"id": pid, "company_id": "co"} for pid in pids]
+    official = [{"product_id": pid, "state": "healthy"} for pid in pids]
+
+    def r(pid, method, status, version="2.0"):
+        return {**mrow(method, status, version=version), "product_id": pid}
+    methods = [r("p-sources", "creative_cow_forum_search", "success"), r("p-sources", "reddit_search", "disabled"),
+               r("p-latest", "github_issues", "success", version="1.9"),
+               r("p-fine", "github_issues", "success"), r("p-new", "github_issues", "success", version="1.9")]
+    k8 = cov.Inputs(products, [{"id": "co"}], [], official, methods, [], MAX_AGE,
+                    {pid: "2.0" for pid in pids},
+                    {"p-sources": {"reddit_community_report": 9, "creator_forum_report": 1},
+                     "p-latest": {"github_issue": 4}, "p-fine": {"github_issue": 4}, "p-new": {"github_issue": 4}},
+                    {**{pid: NOW - timedelta(days=30) for pid in pids}, "p-new": NOW - timedelta(hours=12)})
+    got = {row["product_id"]: (row["community"], row.get("community_limitation"))
+           for row in cov.build(k8, now=NOW)[0]}
+    check("F1 build() labels each constructed product with its own state and limitation code",
+          got == {"p-sources": ("limited", "main_sources_not_collected"),
+                  "p-latest": ("limited", "latest_release_not_checked"), "p-fine": ("operating", None),
+                  "p-new": ("operating", None)}, str(got))
+    check("F3 build() passes the newest record's publication date: a release out for 12 hours (p-new, same rows "
+          "as p-latest) is inside the grace period", got.get("p-new") == ("operating", None), str(got.get("p-new")))
+    plain = cov.Inputs(products, [{"id": "co"}], [], official, methods, [], MAX_AGE, None, None, None)
+    base = {row["product_id"]: row["community"] for row in cov.build(plain, now=NOW)[0]}
+    moved = {pid for pid, (comm, _why) in got.items() if comm != base.get(pid)}
+    check("F2 the K8 inputs move at least one product, and only operating -> limited (C2 is not vacuous)",
+          moved == {"p-sources", "p-latest"} and all(base[pid] == "operating" for pid in moved), f"{moved} {base}")
 
 
 # ------------------------------------------------------------------------------------------------
@@ -253,24 +310,50 @@ GATE = _AUX / "_includes" / "patch-verdict-gate.html"
 OLD_CLAIM = "independently by two or more users"
 
 
+def _liquid_line(src: str, *, release_line: bool, in_scope: bool, count: int) -> str:
+    """The gate's count > 1 sentence with its two Liquid conditions resolved by hand."""
+    m = re.search(r"\{%-?\s*elsif pvg_count > 1\s*-?%\}.*?\{%-?\s*capture gate_body\s*-?%\}(.*?)\{%-?\s*endcapture",
+                  src, flags=re.S)
+    liquid = m.group(1) if m else ""
+    scope = re.compile(r"\{% if pvg_record\.update_identity_scope == 'release_line' %\}this release line"
+                       r"\{% else %\}this exact update\{% endif %\}")
+    unless = re.compile(r"\{% unless pvg_volume_products contains pvg_record\.product_id %\}(.*?)\{% endunless %\}",
+                        re.S)
+    if not scope.search(liquid) or not unless.search(liquid):
+        return ""
+    flat = scope.sub("this release line" if release_line else "this exact update", liquid)
+    flat = unless.sub(lambda u: "" if in_scope else u.group(1), flat)
+    return flat.replace("{{ pvg_count }}", str(count))
+
+
 def section_e() -> None:
     print("\n[E] K7: the no-verdict line states the actual rule, identically in both copies")
     body = pd.public_body(pd.Decision(pd.INSUFFICIENT_DATA, "R5"), {"update_identity_scope": ""}, 7)
-    line = pd.public_body(pd.Decision(pd.INSUFFICIENT_DATA, "R5"), {"update_identity_scope": "release_line"}, 65)
+    line = pd.public_body(pd.Decision(pd.INSUFFICIENT_DATA, "R5"),
+                          {"update_identity_scope": "release_line", "product_id": "blackmagic-davinci"}, 65)
+    member = sorted(pd.VOLUME_PRODUCTS)[0]
+    scoped = pd.public_body(pd.Decision(pd.INSUFFICIENT_DATA, "R5"), {"product_id": member}, 40)
+    tail = "; this product is not one of them."
     check("E1 the Python line names the actual rule (reviewed + confirmed, or the volume minimum) and no longer "
           "claims a two-user confirmation test",
           OLD_CLAIM not in body and "has been reviewed and confirmed for a verdict" in body
           and f"at {pd.VOLUME_MIN_INDEPENDENT} or more separate accepted reports" in body
           and body.startswith("No verdict yet: 7 user reports are matched to this exact update")
           and "this release line" in line, body)
+    check("E5 a product outside the count rule is told so (a 65-report DaVinci page), a product inside it is not",
+          tail in line and "blackmagic-davinci" not in pd.VOLUME_PRODUCTS and tail in body
+          and tail not in scoped and f"at {pd.VOLUME_MIN_INDEPENDENT} or more separate accepted reports." in scoped,
+          f"{line!r} / {scoped!r}")
     src = GATE.read_text(encoding="utf-8")
-    m = re.search(r"\{%-?\s*elsif pvg_count > 1\s*-?%\}\s*\{%-?\s*capture gate_body\s*-?%\}(.*?)\{%-?\s*endcapture",
-                  src, flags=re.S)
-    liquid = m.group(1) if m else ""
-    scope = re.compile(r"\{% if pvg_record\.update_identity_scope == 'release_line' %\}this release line"
-                       r"\{% else %\}this exact update\{% endif %\}")
-    flat = scope.sub("this exact update", liquid).replace("{{ pvg_count }}", "7")
-    check("E2 the Liquid gate's sentence is byte-identical to the Python line", flat == body, f"{flat!r}")
+    pairs = [(_liquid_line(src, release_line=False, in_scope=False, count=7), body),
+             (_liquid_line(src, release_line=True, in_scope=False, count=65), line),
+             (_liquid_line(src, release_line=False, in_scope=True, count=40), scoped)]
+    check("E2 the Liquid gate's sentence is byte-identical to the Python line (in and out of the count rule)",
+          all(a == b and a for a, b in pairs), str([a for a, b in pairs if a != b])[:400])
+    listed = re.search(r'assign pvg_volume_products = "([^"]*)" \| split: ","', src)
+    check("E6 the gate's product list is exactly lib/patch_decision.VOLUME_PRODUCTS",
+          listed is not None and set(listed.group(1).split(",")) == set(pd.VOLUME_PRODUCTS),
+          listed.group(1) if listed else "no list")
     sec = pd.public_body(pd.Decision(pd.SECURITY_UPDATE, "R2", security=True), {}, 4)
     check("E3 the security line no longer claims the two-user test either",
           OLD_CLAIM not in sec and "has been reviewed and confirmed" in sec, sec)
@@ -282,7 +365,7 @@ def section_e() -> None:
 
 
 def main() -> int:
-    for section in (section_a, section_b, section_c, section_d, section_e):
+    for section in (section_a, section_b, section_c, section_f, section_d, section_e):
         try:
             section()
         except Exception:  # noqa: BLE001 -- a crash is a failure, never a pass
