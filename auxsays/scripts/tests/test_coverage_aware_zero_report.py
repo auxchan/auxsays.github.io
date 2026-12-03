@@ -256,7 +256,8 @@ def section_a(pairs: dict, out: dict) -> None:
     communities = {c for _s, c in pairs}
     check("A1 the render covers every coverage state and every community state the authority defines",
           states == set(cov.COVERAGE_STATES) and communities == set(cov.COMMUNITY_STATES)
-          and tuple(cov.COMMUNITY_STATES) == ("operating", "impaired", "absent"), (sorted(pairs), cov.COMMUNITY_STATES))
+          and tuple(cov.COMMUNITY_STATES) == ("operating", "limited", "impaired", "absent"),
+          (sorted(pairs), cov.COMMUNITY_STATES))
     decision_src = DECISION.read_text(encoding="utf-8")
     layout_src = LAYOUT.read_text(encoding="utf-8")
     check("A2 the shipped words are exactly the disclosed sentences, each written once, in the include and the layout",

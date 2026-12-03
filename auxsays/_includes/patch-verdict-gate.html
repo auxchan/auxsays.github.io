@@ -105,5 +105,6 @@
 {%- elsif pvg_count == 1 -%}
   {%- capture gate_body -%}No verdict yet: one user report is matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, and one report does not show a pattern. If it matches your setup, test before relying on this update.{%- endcapture -%}
 {%- elsif pvg_count > 1 -%}
-  {%- capture gate_body -%}No verdict yet: {{ pvg_count }} user reports are matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, but no problem in them is confirmed as reported independently by two or more users. If one matches your setup, test before relying on this update.{%- endcapture -%}
+  {%- assign pvg_volume_products = "adobe-acrobat-pro,adobe-acrobat-reader,adobe-premiere-pro,comfyui,microsoft-powerpoint,microsoft-teams,microsoft-windows-11,nvidia-geforce-game-ready,nvidia-studio-driver,obs-studio" | split: "," -%}
+  {%- capture gate_body -%}No verdict yet: {{ pvg_count }} user reports are matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products, at 30 or more separate accepted reports{% unless pvg_volume_products contains pvg_record.product_id %}; this product is not one of them{% endunless %}. If one matches your setup, test before relying on this update.{%- endcapture -%}
 {%- endif -%}

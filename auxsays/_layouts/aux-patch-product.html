@@ -34,7 +34,14 @@ layout: aux-base
 {% assign coverage_state = coverage.state | default: "unknown" %}
 {% assign coverage_label = coverage.label | default: "Coverage status unknown" %}
 {% assign coverage_community = coverage.community | default: "unknown" %}
-{% if coverage_community == 'operating' %}{% assign community_label = 'Community reports monitored' %}{% elsif coverage_community == 'impaired' %}{% assign community_label = 'Community report collection impaired' %}{% elsif coverage_community == 'absent' %}{% assign community_label = 'Community reports not monitored' %}{% else %}{% assign community_label = 'Community report monitoring status unknown' %}{% endif %}
+{% if coverage_community == 'operating' %}{% assign community_label = 'Community reports monitored' %}{% elsif coverage_community == 'limited' %}{% assign community_label = 'Community report collection limited' %}{% elsif coverage_community == 'impaired' %}{% assign community_label = 'Community report collection impaired' %}{% elsif coverage_community == 'absent' %}{% assign community_label = 'Community reports not monitored' %}{% else %}{% assign community_label = 'Community report monitoring status unknown' %}{% endif %}
+{%- comment -%}
+  K8: `limited` means a community method works but the projection measured why that is not "monitored"
+  (build_coverage_projection.COMMUNITY_LIMITATIONS, one closed code). The note is that code's sentence.
+{%- endcomment -%}
+{% assign coverage_limitation = coverage.community_limitation | default: '' %}
+{% assign community_limit_note = '' %}
+{% if coverage_community == 'limited' %}{% if coverage_limitation == 'latest_release_not_checked' %}{% assign community_limit_note = 'no working community method has checked the newest release' %}{% elsif coverage_limitation == 'main_sources_not_collected' %}{% assign community_limit_note = 'most counted reports came from sources that are no longer collected' %}{% endif %}{% endif %}
 {% assign cadence_label = product.cadence | default: '' %}
 {% if cadence_label == 'High' %}
   {% assign cadence_label = 'Frequent updates' %}
@@ -164,10 +171,11 @@ layout: aux-base
       <div class="patch-dossier-card" data-coverage-prose>
         <h3>Consensus method</h3>
         <ul>
-          {% if coverage_community == 'operating' %}
+          {% if coverage_community == 'operating' or coverage_community == 'limited' %}
           {% for method in product.consensus_method %}
           <li>{{ method }}</li>
           {% endfor %}
+          {% if coverage_community == 'limited' %}<li>{{ community_label }}{% if community_limit_note != '' %}: {{ community_limit_note }}{% endif %}.</li>{% endif %}
           {% else %}
           <li>{{ community_label }} for {{ product.product_name }}, so no community reports are counted.</li>
           {% endif %}
@@ -198,7 +206,7 @@ layout: aux-base
     <div class="patch-monitor-card"><strong>Signal:</strong> {{ product.signal_notes }}</div>
     <div class="patch-monitor-card"><strong>Impact:</strong> {{ product.impact }}</div>
     <div class="patch-monitor-card" data-coverage-prose><strong>Status:</strong> {% if product_updates.size > 0 %}{{ product_updates.size }} official patch record{% if product_updates.size != 1 %}s{% endif %} tracked{% else %}No patch records yet{% endif %} &mdash; {{ monitoring_label }}{% if monitoring_state != 'healthy' %}{% if monitoring_last_success != '' %}, last successful check {{ monitoring_last_success }}{% else %}, no successful check recorded{% endif %}{% endif %}</div>
-    <div class="patch-monitor-card" data-coverage-prose><strong>Coverage:</strong> {{ coverage_label }}. {{ community_label }}. Product-level issue signals are not monitored.</div>
+    <div class="patch-monitor-card" data-coverage-prose><strong>Coverage:</strong> {{ coverage_label }}. {{ community_label }}{% if community_limit_note != '' %}: {{ community_limit_note }}{% endif %}. Product-level issue signals are not monitored.</div>
   </details>
 
   {%- comment -%} Progressive enhancement: sortable column headers + a compact mobile Sort control.

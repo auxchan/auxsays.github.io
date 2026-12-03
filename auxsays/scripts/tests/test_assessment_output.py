@@ -346,6 +346,8 @@ def _product_config(tmp: Path) -> None:
         "no catalog file": fp("absent", None),
         "a catalog that does not parse": fp("garbled", "- id: [unclosed\n  product_id: x\n"),
         "a catalog that is not a list": fp("mapping", {"products": base_catalog}),
+        # One stray non-mapping item anywhere in the list closes every page, never crashes.
+        "a catalog with one item that is not a mapping": fp("stray-item", [*base_catalog, None]),
         "a page with no product id": fp("blank-page", base_catalog, record={**r, "product_id": ""}),
     }
     check("P3 a missing or unreadable entry fails closed (no sha256 fingerprint, so it equals no stored entry and "

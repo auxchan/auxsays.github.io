@@ -140,8 +140,9 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 19. 11 user reports are matched to this release line,
-  but no problem in them is confirmed as reported independently by two or more users. If one matches your setup,
-  test before relying on this update.'
+  but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict
+  only for some products, at 30 or more separate accepted reports; this product is not one of them. If one matches
+  your setup, test before relying on this update.'
 evidence_samples:
 - source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1mcyld8/issue_with_black_frames_appearing_in_render/

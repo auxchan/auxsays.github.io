@@ -133,8 +133,8 @@ def official_reason(official_state: str, entry: Mapping | None) -> str | None:
 
 
 def community_reason(community_state: str, rows: list[Mapping], *, readable: bool) -> str | None:
-    """The reason community discovery is missing, or None when it operates."""
-    if community_state == "operating":
+    """The reason community discovery is missing, or None when it operates (`limited` operates: K8)."""
+    if community_state in cov.COMMUNITY_COLLECTING:
         return None
     if not readable:
         return "method_health_unreadable"

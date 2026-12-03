@@ -60,6 +60,8 @@ PRODUCTS_PATH = ROOT / "_data" / "patch_products.yml"
 COMPANIES_PATH = ROOT / "_data" / "patch_companies.yml"
 METHOD_HEALTH_PATH = ROOT / "_data" / "evidence_method_health.yml"
 DEBT_PATH = ROOT / "_data" / "coverage_debt.yml"
+EVIDENCE_PATH = ROOT / "_data" / "consensus_evidence.yml"
+RECORDS_DIR = ROOT / "updates" / "generated"
 CONFIG_PATH = ROOT / "_config.yml"
 OUTPUT_PATH = ROOT / "_data" / "coverage_state.yml"
 
@@ -81,11 +83,60 @@ UNKNOWN_LABEL = "Coverage status unknown"
 # States in which at least one capability is actually operating.
 OPERATING_STATES = ("full", "official_only")
 
-COMMUNITY_STATES = ("operating", "impaired", "absent")
+COMMUNITY_STATES = ("operating", "limited", "impaired", "absent")
 COMMUNITY_LABELS = {
     "operating": "Community reports monitored",
+    "limited": "Community report collection limited",
     "impaired": "Community report collection impaired",
     "absent": "Community reports not monitored",
+}
+# States in which at least one community method is actually collecting (K8). `limited` collects, so its
+# reports are counted, but the page must not call the product's community reports "monitored".
+COMMUNITY_COLLECTING = ("operating", "limited")
+
+# K8 (2026-12-02): DaVinci read "Community reports monitored" because ONE method (Creative
+# COW) reported fresh successes, while the method that produced 308 of its 318 counted reports (Reddit) and
+# every other method were switched off. A working method is necessary for "monitored", not sufficient.
+# `limited` names WHY with one closed code, checked in this order. Neither looks at how many reports a
+# method ACCEPTED: zero accepted reports alone never makes a product limited or impaired (a quiet release is
+# not a broken collector), and a product with no counted reports at all can never be limited by (b).
+COMMUNITY_LIMITATIONS = {
+    # (a) latest-release coverage: no working method has a health row for the product's newest release.
+    "latest_release_not_checked": "no working community method has checked the newest release",
+    # (b) source availability: most counted reports came from sources no working method collects.
+    "main_sources_not_collected": "most counted reports came from sources that are no longer collected",
+}
+# Rule (a) waits this long after the newest patch record's publication date before it may limit a product.
+# The community collection cycle runs every 6 hours (obs-evidence-collection.yml, `17 */6 * * *`), some
+# collectors keep their own 12-hour cadence, and scheduled runs arrive hours late or are recovered by
+# missed-run-recovery.yml. Two days covers several missed cycles, so a release published since the last
+# community run does not flip the label until collection had a normal chance to check it.
+LATEST_RELEASE_GRACE_DAYS = 2
+# The bucket a counted evidence row with no `source_type` falls in. Unknown is not evidence either way: rule
+# (b) leaves such rows out of both the uncollected count and the total.
+UNKNOWN_SOURCE = "unknown"
+# Which stored evidence `source_type` each community method can DISCOVER. Explicit, not inferred: a method
+# missing here (or one that only re-checks known URLs: watchlists, archive rechecks, generic web search)
+# discovers nothing for rule (b), which can only make a product LESS affirmative -- never more.
+METHOD_SOURCE_TYPES = {
+    "reddit_search": ("reddit_community_report",),
+    "creative_cow_forum_search": ("creator_forum_report",),
+    "vendor_forum_search": ("blackmagic_forum",),
+    "github_issues": ("github_issue",),
+    "obs_forum": ("obs_forum_thread",),
+    "learn_qna_search_rss": ("microsoft_learn_qna",),
+    "learn_qna_segment_context": ("microsoft_learn_qna",),
+    "learn_qna_powerpoint_tags": ("microsoft_learn_qna",),
+    "tech_community_discussions": ("microsoft_tech_community",),
+    "techcommunity_windows_sitemap": ("microsoft_tech_community",),
+    "stack_exchange_search": ("stack_exchange_question",),
+    "github_officedev_issues": ("github_officedev_issue",),
+    "adobe_community_algolia_search": ("adobe_community_bug_report",),
+    "adobe_community_search": ("adobe_community_bug_report",),
+    "adobe_community_bug_tab_index": ("adobe_community_bug_report", "adobe_community_listing_card"),
+    "creativecow_forum_index": ("creativecow_forum_report",),
+    "creativecow_brave_search": ("creativecow_forum_report",),
+    "nvidia_forum_default_views": ("nvidia_forum_comment",),
 }
 
 # Official states that mean "switched off by configuration" (including a manual-only source, which
@@ -111,6 +162,14 @@ def parse_instant(value: Any) -> datetime | None:
     return official.parse_instant(value)
 
 
+def _count(value: Any) -> int:
+    """A non-negative int from a stored count; anything unreadable is 0 (a measurement, never a claim)."""
+    try:
+        return max(int(value or 0), 0)
+    except (TypeError, ValueError):
+        return 0
+
+
 # ---------------------------------------------------------------------------------------------
 # Community report discovery
 # ---------------------------------------------------------------------------------------------
@@ -124,6 +183,27 @@ def community_state(rows: Iterable[Mapping[str, Any]], *, now: datetime, max_age
     published freshness window (`monitoring_max_age_days`) and not in the future. Active methods with
     none of that are `impaired`; no active method at all is `absent`.
     """
+    newest = _newest_by_method(rows)
+    active = {m: r for m, r in newest.items()
+              if str(r.get("status") or "").strip().lower() != DISABLED}
+    if not active:
+        return "absent"
+    return "operating" if working_methods(active, now=now, max_age_days=max_age_days) else "impaired"
+
+
+def working_methods(newest: Mapping[str, Mapping[str, Any]], *, now: datetime, max_age_days: int) -> set[str]:
+    """The methods whose newest row is a healthy status that ran within the freshness window (not ahead)."""
+    window = timedelta(days=max_age_days)
+    out = set()
+    for method, row in newest.items():
+        status = str(row.get("status") or "").strip().lower()
+        at = parse_instant(row.get("last_run"))
+        if status in HEALTHY_STATUSES and at is not None and at <= now and now - at <= window:
+            out.add(method)
+    return out
+
+
+def _newest_by_method(rows: Iterable[Mapping[str, Any]]) -> dict[str, Mapping[str, Any]]:
     newest: dict[str, Mapping[str, Any]] = {}
     newest_at: dict[str, datetime] = {}
     for row in rows:
@@ -133,17 +213,60 @@ def community_state(rows: Iterable[Mapping[str, Any]], *, now: datetime, max_age
         at = parse_instant(row.get("last_run")) or datetime.min.replace(tzinfo=timezone.utc)
         if method not in newest or at > newest_at[method]:
             newest[method], newest_at[method] = row, at
-    active = {m: r for m, r in newest.items()
-              if str(r.get("status") or "").strip().lower() != DISABLED}
-    if not active:
-        return "absent"
-    window = timedelta(days=max_age_days)
-    for method, row in active.items():
-        status = str(row.get("status") or "").strip().lower()
-        at = parse_instant(row.get("last_run"))
-        if status in HEALTHY_STATUSES and at is not None and at <= now and now - at <= window:
-            return "operating"
-    return "impaired"
+    return newest
+
+
+def _version_key(value: Any) -> str:
+    """A version compared for rule (a): trimmed, case-folded, without a leading "v"."""
+    text = str(value or "").strip().lower()
+    return text[1:] if text.startswith("v") and text[1:2].isdigit() else text
+
+
+def community_limitation(rows: list[Mapping[str, Any]], *, now: datetime, max_age_days: int,
+                         latest_version: str | None, counted_by_source: Mapping[str, int],
+                         latest_published: datetime | None = None) -> str | None:
+    """K8: why an OPERATING product's community collection is only `limited`, or None.
+
+    Called only for a product `community_state` calls operating. Unknown inputs never limit.
+    (a) The newest release (`latest_version`, the newest patch record; None when unknown) has no row from
+        any working method. Not checked while that record is younger than LATEST_RELEASE_GRACE_DAYS (from
+        `latest_published`), nor when some working method's rows carry no version at all (whether it
+        checked the newest release is then unknown). A working method's row counts however old it is
+        within the freshness window: the method is working and has checked that release.
+    (b) More than half of the product's COUNTED reports (`counted_by_source`, source_type -> count) are of
+        source types no working method discovers (METHOD_SOURCE_TYPES). Rows of unknown source type
+        (UNKNOWN_SOURCE) are left out of both sides. No accepted-report count is read: a working method that
+        accepts nothing for the newest release leaves the product `operating`.
+    """
+    working = working_methods(_newest_by_method(rows), now=now, max_age_days=max_age_days)
+    latest = _version_key(latest_version)
+    in_grace = latest_published is not None and now - latest_published < timedelta(days=LATEST_RELEASE_GRACE_DAYS)
+    working_rows = [r for r in rows if str(r.get("method_id") or "").strip() in working]
+    versioned = {str(r.get("method_id") or "").strip() for r in working_rows if _version_key(r.get("update_version"))}
+    if latest and not in_grace and working and versioned == working \
+            and not any(_version_key(r.get("update_version")) == latest for r in working_rows):
+        return "latest_release_not_checked"
+    collected = {t for m in working for t in METHOD_SOURCE_TYPES.get(m, ())}
+    known = {t: _count(n) for t, n in counted_by_source.items() if str(t).strip() != UNKNOWN_SOURCE}
+    total = sum(known.values())
+    uncollected = sum(n for t, n in known.items() if t not in collected)
+    if total > 0 and uncollected * 2 > total:
+        return "main_sources_not_collected"
+    return None
+
+
+def collection_measurement(rows: Iterable[Mapping[str, Any]]) -> dict[str, int]:
+    """Measured collection, recorded beside the label and never deciding it: summed over the product's
+    method-health rows, candidates evaluated and reports accepted, plus active vs configured methods."""
+    rows = list(rows)
+    newest = _newest_by_method(rows)
+    return {
+        "methods_configured": len(newest),
+        "methods_active": sum(1 for r in newest.values()
+                              if str(r.get("status") or "").strip().lower() != DISABLED),
+        "candidates_evaluated": sum(_count(r.get("candidates_found")) for r in rows),
+        "reports_accepted": sum(_count(r.get("accepted_reports")) for r in rows),
+    }
 
 
 # ---------------------------------------------------------------------------------------------
@@ -155,16 +278,17 @@ def derive_coverage(official_state: str, community: str, *, planned: bool) -> st
 
     `healthy` is checked first and is the only path to an affirmative state. An official lane that is
     switched off is never "monitored" whatever else is configured; it is impaired only when community
-    discovery still operates for it (partial coverage is not none).
+    discovery still operates for it (partial coverage is not none). A `limited` community collects, so it
+    reads like an operating one here; the community line, not this label, says it is limited (K8).
     """
     if official_state == "healthy":
-        if community == "operating":
+        if community in COMMUNITY_COLLECTING:
             return "full"
         if community == "absent":
             return "official_only"
         return "impaired"            # community methods exist and none is working
     if official_state in OFFICIAL_OFF:
-        if community == "operating":
+        if community in COMMUNITY_COLLECTING:
             return "impaired"
         return "planned" if planned else "not_monitored"
     # stale, blocked, unreachable, broken, unverified -- or anything this file does not recognise:
@@ -172,16 +296,20 @@ def derive_coverage(official_state: str, community: str, *, planned: bool) -> st
     return "impaired"
 
 
-def company_coverage(children: list[tuple[str, str]]) -> tuple[str, str]:
-    """(state, label) for a company from its products' (coverage state, official state) pairs."""
+def company_coverage(children: list[tuple[str, ...]]) -> tuple[str, str]:
+    """(state, label) for a company from its products' (coverage state, official state[, community]) tuples.
+
+    A product counts as community-monitored only when its coverage is `full` AND its community state, when
+    given, is `operating` -- a `limited` product is never counted as monitored (K8)."""
     total = len(children)
     if total == 0:
         return "not_monitored", COVERAGE_LABELS["not_monitored"]
-    states = [s for s, _o in children]
+    states = [c[0] for c in children]
     if len(set(states)) == 1:
         return states[0], COVERAGE_LABELS.get(states[0], UNKNOWN_LABEL)
     official_ok = sum(1 for s in states if s in OPERATING_STATES)
-    community_ok = sum(1 for s in states if s == "full")
+    community_ok = sum(1 for c in children
+                       if c[0] == "full" and (len(c) < 3 or c[2] == "operating"))
     if official_ok == total:
         return "mixed", (f"Official updates monitored; community reports monitored for "
                          f"{community_ok} of {total} products")
@@ -258,6 +386,11 @@ class Inputs:
     method_rows: list[dict] | None  # None when the method-health file could not be read
     debt: list[dict]
     max_age_days: int
+    # K8 inputs. None = unknown, which never limits a product (fail toward the existing state, never toward
+    # "monitored": `limited` is only ever reachable FROM operating).
+    latest_versions: dict[str, str] | None = None        # product_id -> newest patch record's version
+    counted_sources: dict[str, dict[str, int]] | None = None  # product_id -> source_type -> counted rows
+    latest_published: dict[str, datetime] | None = None   # product_id -> that record's publication instant
 
 
 def load_inputs(*, now: datetime) -> Inputs:
@@ -273,8 +406,56 @@ def load_inputs(*, now: datetime) -> Inputs:
         print(f"WARNING: method health unreadable, community discovery reads impaired: {exc!r}"[:300])
         method_rows = None
     thresholds = load_thresholds(CONFIG_PATH)
+    latest = load_latest_releases()
     return Inputs(products, companies, sources, official_rows, method_rows, load_debt(),
-                  thresholds.max_age_days)
+                  thresholds.max_age_days,
+                  None if latest is None else {pid: v for pid, (v, _at) in latest.items()},
+                  load_counted_sources(),
+                  None if latest is None else {pid: at for pid, (_v, at) in latest.items()})
+
+
+def load_latest_versions(records_dir: Path = RECORDS_DIR) -> dict[str, str] | None:
+    """product_id -> version of its newest patch record (by `update_published_at`); None if unreadable."""
+    latest = load_latest_releases(records_dir)
+    return None if latest is None else {pid: v for pid, (v, _at) in latest.items()}
+
+
+def load_latest_releases(records_dir: Path = RECORDS_DIR) -> dict[str, tuple[str, datetime]] | None:
+    """product_id -> (version, published) of its newest patch record; None if unreadable."""
+    try:
+        import assess_coverage  # lazy: assess_coverage imports this module
+        records = assess_coverage.load_records(records_dir)
+    except Exception as exc:  # noqa: BLE001 -- unknown never limits; say so
+        print(f"WARNING: patch records unreadable, latest-release coverage not checked: {exc!r}"[:300])
+        return None
+    out = {}
+    floor = datetime.min.replace(tzinfo=timezone.utc)
+    for pid, recs in records.items():
+        dated = [r for r in recs if r.get("published") is not None and r.get("version")]
+        if dated:
+            newest = max(dated, key=lambda r: (r["published"], r["version"]))
+            out[pid] = (newest["version"], newest["published"])
+    return out
+
+
+def load_counted_sources(path: Path = EVIDENCE_PATH) -> dict[str, dict[str, int]] | None:
+    """product_id -> {source_type: COUNTED evidence rows}; None when the store is unreadable."""
+    try:
+        payload = load_yaml(path) or {}
+        rows = payload.get("evidence") if isinstance(payload, dict) else payload
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARNING: evidence store unreadable, source availability not checked: {exc!r}"[:300])
+        return None
+    out: dict[str, dict[str, int]] = {}
+    for row in rows or []:
+        if not isinstance(row, dict) or row.get("counted") is not True:
+            continue
+        pid = str(row.get("product_id") or "").strip()
+        kind = str(row.get("source_type") or "").strip() or UNKNOWN_SOURCE
+        if pid:
+            out.setdefault(pid, {})
+            out[pid][kind] = out[pid].get(kind, 0) + 1
+    return out
 
 
 def product_id_of(product: Mapping[str, Any]) -> str:
@@ -296,19 +477,34 @@ def build(inputs: Inputs, *, now: datetime) -> tuple[list[dict], list[dict]]:
         if not pid:
             continue
         off = official_by_pid.get(pid, "unverified")
+        limitation = None
         if inputs.method_rows is None:
             comm = "impaired"
         else:
             comm = community_state(rows_by_pid.get(pid, []), now=now,
                                    max_age_days=inputs.max_age_days)
+            if comm == "operating":
+                latest = (inputs.latest_versions or {}).get(pid)
+                counted = (inputs.counted_sources or {}).get(pid, {})
+                limitation = community_limitation(rows_by_pid.get(pid, []), now=now,
+                                                  max_age_days=inputs.max_age_days,
+                                                  latest_version=latest, counted_by_source=counted,
+                                                  latest_published=(inputs.latest_published or {}).get(pid))
+                if limitation:
+                    comm = "limited"
         state = derive_coverage(off, comm, planned=pid in planned)
         if state not in COVERAGE_STATES:      # belt: derive_coverage must never do this
             state = "impaired"
-        product_rows.append({"product_id": pid, "state": state, "label": COVERAGE_LABELS[state],
-                             "official": off, "community": comm})
+        row = {"product_id": pid, "state": state, "label": COVERAGE_LABELS[state],
+               "official": off, "community": comm}
+        if limitation:
+            row["community_limitation"] = limitation
+        if inputs.method_rows is not None and rows_by_pid.get(pid):
+            row["community_measured"] = collection_measurement(rows_by_pid[pid])
+        product_rows.append(row)
         cid = str(product.get("company_id") or "").strip()
         if cid:
-            children.setdefault(cid, []).append((state, off))
+            children.setdefault(cid, []).append((state, off, comm))
     product_rows.sort(key=lambda r: r["product_id"])
 
     company_rows = []
@@ -319,7 +515,7 @@ def build(inputs: Inputs, *, now: datetime) -> tuple[list[dict], list[dict]]:
         kids = children.get(cid, [])
         state, label = company_coverage(kids)
         company_rows.append({"company_id": cid, "state": state, "label": label,
-                             "official_monitored": sum(1 for s, _o in kids if s in OPERATING_STATES),
+                             "official_monitored": sum(1 for k in kids if k[0] in OPERATING_STATES),
                              "total": len(kids)})
     company_rows.sort(key=lambda r: r["company_id"])
     return product_rows, company_rows

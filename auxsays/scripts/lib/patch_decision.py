@@ -1210,7 +1210,7 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
             return (f"{SECURITY_LEAD} One user report is matched to this update, and one report does "
                     "not show a pattern; it is listed below.")
         return (f"{SECURITY_LEAD} {n} user reports are matched to this update, and no problem in them "
-                "is confirmed as reported independently by two or more users; they are listed below.")
+                "has been reviewed and confirmed; they are listed below.")
     if decision.verdict in (WAIT, TEST_FIRST) and decision.reasons:
         head = decision.reasons[0]
         install = _text(head.get("reason_class")) == "corroborated_install_problem"
@@ -1242,9 +1242,18 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
     if n == 1:
         return (f"No verdict yet: one user report is matched to {matched_to}, and one report does "
                 "not show a pattern. If it matches your setup, test before relying on this update.")
-    return (f"No verdict yet: {n} user reports are matched to {matched_to}, but no problem in "
-            "them is confirmed as reported independently by two or more users. If one matches your "
-            "setup, test before relying on this update.")
+    # K7: this line used to say no problem was "confirmed as reported independently by two or more users" --
+    # beside some 30 counted reports of the same install failure. That is not the rule. What actually decides
+    # is a reviewed, validated reason entry, or (VOLUME_PRODUCTS only) the volume rule; this line states
+    # exactly that, and on a product outside VOLUME_PRODUCTS says the count rule does not apply to it (a page
+    # with 65 reports must not read "65 >= 30, so why no verdict?"). _includes/patch-verdict-gate.html carries
+    # the identical sentence and the same product list (both pinned by test_community_coverage_honesty).
+    not_in_scope = ("" if _text(rec.get("product_id")) in VOLUME_PRODUCTS
+                    else "; this product is not one of them")
+    return (f"No verdict yet: {n} user reports are matched to {matched_to}, but no problem in them has been "
+            "reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some "
+            f"products, at {VOLUME_MIN_INDEPENDENT} or more separate accepted reports{not_in_scope}. If one "
+            "matches your setup, test before relying on this update.")
 
 
 def panel_text(decision: Decision) -> str:
