@@ -23,6 +23,7 @@ from patch_collectors.base import (  # noqa: E402
     GENERATED_DIR,
 )
 from lib.collector_txn import CollectorTransaction, UnexpectedMutation, GitUnavailable  # noqa: E402
+from lib import rejection_ledger  # noqa: E402
 from lib import collector_ownership as ownership  # noqa: E402
 from lib.log_redaction import log_safe  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
@@ -534,8 +535,14 @@ def main(argv: list[str] | None = None) -> int:
 
     method_health_changed = 0
     method_health_total = 0
+    ledger_rows_this_run = 0
+    ledger_rows_total = 0
     if context.write and method_health:
         method_health_changed, method_health_total, _rows = upsert_method_health(method_health)
+        # K1: one bounded ledger row per rejected candidate, derived from the SAME health rows
+        # (successful, ownership-validated collectors only) and written by this same writer, in
+        # write mode only. Diagnostics: nothing reads it to accept, count or publish.
+        ledger_rows_this_run, ledger_rows_total = rejection_ledger.record_run(method_health)
 
     runtime = {"total_runtime_s": total_runtime_s, "attempted": attempted,
                "completed": completed, "failed": len(failed)}
@@ -563,6 +570,8 @@ def main(argv: list[str] | None = None) -> int:
         "method_health_rows": len(method_health),
         "method_health_rows_changed": method_health_changed,
         "method_health_rows_total": method_health_total,
+        "rejection_ledger_rows_this_run": ledger_rows_this_run,
+        "rejection_ledger_rows_total": ledger_rows_total,
     }
     # Printed into the public run log. Each collector returns its own free-form result dicts, so a
     # stored report title or excerpt riding along in one is removed here, at the one place they are

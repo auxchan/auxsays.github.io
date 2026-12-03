@@ -121,6 +121,7 @@ jobs:
             --message "Update DaVinci evidence collection" \
             --allow auxsays/_data/consensus_evidence.yml \
             --allow auxsays/_data/evidence_method_health.yml \
+            --allow auxsays/_data/rejection_ledger.yml \
             --allow 'auxsays/updates/generated/*.md' \
             --validate 'python auxsays/scripts/qa_patch_records.py' \
             --validate 'python auxsays/scripts/audit_consensus_evidence.py' \
