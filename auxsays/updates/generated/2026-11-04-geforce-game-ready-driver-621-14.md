@@ -153,8 +153,9 @@ source_origin: NVIDIA official
 collection_method: public driver-lookup endpoint
 collection_authorization: owner risk acceptance; NVIDIA permission not established
 update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 621.14. 8 user reports are matched to this
-  exact update, but no problem in them is confirmed as reported independently by two or more users. If one matches
-  your setup, test before relying on this update.'
+  exact update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports
+  alone sets a verdict only for some products, at 30 or more separate accepted reports. If one matches your setup,
+  test before relying on this update.'
 evidence_samples:
 - source_name: NVIDIA GeForce forum (user reports)
   source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/592433/geforce-grd-62114-feedback-thread-released-11426/?comment=3633451

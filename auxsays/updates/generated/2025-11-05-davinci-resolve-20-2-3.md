@@ -137,8 +137,9 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20.2.3. 17 user reports are matched to this exact
-  update, but no problem in them is confirmed as reported independently by two or more users. If one matches your
-  setup, test before relying on this update.'
+  update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone
+  sets a verdict only for some products, at 30 or more separate accepted reports; this product is not one of them.
+  If one matches your setup, test before relying on this update.'
 evidence_samples:
 - source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1opemam/davinci_resolve_studio_2023_mkv_files_audio_bug/

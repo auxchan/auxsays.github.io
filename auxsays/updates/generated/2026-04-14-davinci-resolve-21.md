@@ -21,8 +21,9 @@ update_feed_title: DaVinci Resolve 21
 update_detail_title: DaVinci Resolve 21
 update_consensus_label: Negative
 update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 21. 65 user reports are matched to this release line,
-  but no problem in them is confirmed as reported independently by two or more users. If one matches your setup,
-  test before relying on this update.'
+  but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict
+  only for some products, at 30 or more separate accepted reports; this product is not one of them. If one matches
+  your setup, test before relying on this update.'
 update_report_count: 65
 update_consensus_confidence: High
 status_change_type: new
