@@ -1090,7 +1090,7 @@ auxsays/scripts/tests/test_teams_classification.py = 46
 # name, even when configured), that the source fails visibly, and that health records it end to end.
 auxsays/scripts/tests/test_microsoft_office_updates_adapter.py = 88
 auxsays/scripts/tests/test_microsoft_powerpoint_collector.py = 101
-auxsays/scripts/tests/test_microsoft_release_health_adapter.py = 84
+auxsays/scripts/tests/test_microsoft_release_health_adapter.py = 89
 auxsays/scripts/tests/test_microsoft_windows_collector.py = 78
 # The Windows 11 Forum discovery adapter ships DISABLED. This suite pins that disabled means disabled
 # (no request, no pool, no health row, no ownership entry), the 9-page / 40-hydration / 1.5 s request
