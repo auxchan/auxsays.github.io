@@ -5,10 +5,12 @@
 # for new installations. Replacement: KB5086672" on its pages (decision 2, 2026-11-06). It applies
 # to INSTALLING the withdrawn update, not to devices that already installed it.
 #
-# It is NOT how lifecycle facts will be maintained. The general "newer update available" links (74
-# Windows pages) are not built: they wait for the Microsoft KB source assessment (rights and
-# production reachability), exact KB/build applicability checks and a deterministic
-# source-to-record writer. Every entry must pass lib/verdict_reasons.lifecycle_errors and is added only
+# It is NOT how lifecycle facts will be maintained. A general "newer update available" link built
+# from Microsoft KB articles is not built: it waits for the Microsoft KB source assessment (rights and
+# production reachability) and a deterministic source-to-record writer. What IS shown since K5
+# (2026-12-03) is narrower and comes from stored records only: a superseded Windows page names the
+# newest record on its OWN servicing line (same version, same OS build branch), never another train
+# (lib/evidence_overview.SERVICING_LINE_PRODUCTS). Every entry must pass lib/verdict_reasons.lifecycle_errors and is added only
 # by a reviewed pull request. A further withdrawal is kept beside this one: until G94 (AUX-131) a second
 # entry was refused, which emptied the file and took this AVOID with it.
 #

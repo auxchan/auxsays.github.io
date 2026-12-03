@@ -661,7 +661,7 @@ auxsays/scripts/tests/test_publication_title_minimisation.py = 36
 # the count stated as a count (no strength word), the universal clause on pages that print no
 # verdict, the reviewed OBS 33.0.1 finding ONLY while its counted population is the assessed one, the
 # newer release by My Installed Versions' rule (the port run against the shipped installedState over
-# every corpus record in node; none for Windows 11, which waits for the KB applicability checks) with
+# every corpus record in node; Windows 11 only on its own servicing line since K5, N12) with
 # its caution first (the newer record's vendor-declared known issue, else "Newer is not necessarily
 # safer") and its verdict as the projection prints it (amendment A1), vendor fix lines off with no
 # permission on record, the public-text guard, QA's missing/failed/stale/malformed errors, and real
@@ -669,6 +669,14 @@ auxsays/scripts/tests/test_publication_title_minimisation.py = 36
 # description. Corpus-wide properties are one check each, so evidence growth cannot change this
 # count. Needs ruby + liquid and node; fails without them.
 auxsays/scripts/tests/test_evidence_overview.py = 86
+# K5: Windows 11 newer-release guidance on the reader's own servicing line. One November-2026-shaped
+# fixture: each of 23H2/24H2/25H2/26H2/26H1 gets its own line's newest build, a 24H2 build whose shared KB
+# moved on only on 25H2/26H2 gets none, a 25H2 reader never gets the same-day same-KB 26H2 build; the
+# build-branch guard (SERVICING_LINE_PRODUCTS) refuses a mislabelled branch and a build-less record; the
+# shipped installedState agrees in node; the projection carries the note (caution first) and a WAIT page's
+# way forward is that note; over this tree no Windows target is on another line (one check per corpus
+# property). Needs node; fails without it.
+auxsays/scripts/tests/test_windows_same_line_newer.py = 15
 # AUX-127 (G87): the volume-based WAIT precaution (30 accepted / 30 unique URLs, owner-approved 2026-11-21,
 # provisional) and the mandatory way forward. Pins the 29/30 report and URL boundaries, duplicate and unpublishable
 # rows, the ten promotion products, maturity / sentiment / stored count / collection health never inputs, SECURITY
@@ -1082,7 +1090,7 @@ auxsays/scripts/tests/test_teams_classification.py = 46
 # name, even when configured), that the source fails visibly, and that health records it end to end.
 auxsays/scripts/tests/test_microsoft_office_updates_adapter.py = 88
 auxsays/scripts/tests/test_microsoft_powerpoint_collector.py = 101
-auxsays/scripts/tests/test_microsoft_release_health_adapter.py = 80
+auxsays/scripts/tests/test_microsoft_release_health_adapter.py = 89
 auxsays/scripts/tests/test_microsoft_windows_collector.py = 78
 # The Windows 11 Forum discovery adapter ships DISABLED. This suite pins that disabled means disabled
 # (no request, no pool, no health row, no ownership entry), the 9-page / 40-hydration / 1.5 s request

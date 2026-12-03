@@ -12,6 +12,7 @@ trailing end-of-servicing table whose old versions must never be ingested.
 """
 from __future__ import annotations
 
+import inspect
 import sys
 import traceback
 from pathlib import Path
@@ -126,6 +127,82 @@ WIN11_HTML = """
 </table>
 </body></html>
 """
+
+# K5: November 2026 on the 23H2 line. KB5136483's build cell names the 22H2 and the 23H2 build; a current
+# version's row on a non-GA channel, an LTSC-only row, a hotpatch row and an ambiguous two-build cell.
+K5_HTML = """
+<html><body>
+<table>
+<thead><tr><th>Version</th><th>Servicing option</th><th>Availability date</th><th>Latest revision date</th><th>Latest build</th></tr></thead>
+<tbody>
+<tr><td>25H2</td><td>General Availability Channel</td><td>2025-09-30</td><td>2026-11-19</td><td>26200.10075</td></tr>
+<tr><td>23H2</td><td>General Availability Channel</td><td>2023-10-31</td><td>2026-11-13</td><td>22631.7714</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Servicing option</th><th>Update type</th><th>Availability date</th><th>Build</th><th>KB article</th></tr></thead>
+<tbody>
+<tr><td>General Availability Channel</td><td>2026-11 D</td><td>2026-11-22</td><td>26200.10100 and 22631.7800</td><td>KB5999999</td></tr>
+<tr><td>Enterprise and Education</td><td>2026-11 OOB</td><td>2026-11-20</td><td>22631.7720</td><td>KB5999998</td></tr>
+<tr><td>Long-Term Servicing Channel (LTSC)</td><td>2026-11 B</td><td>2026-11-21</td><td>26200.9999</td><td>KB5999997</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 D</td><td>2026-11-19</td><td>26200.10075</td><td>KB5132057</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-13</td><td>22621.7714, 22631.7714</td><td>KB5136483</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 B</td><td>2026-11-10</td><td>22631.7711</td><td>KB5131087</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Month</th><th>Update type</th><th>Type</th><th>Availability date</th><th>Build</th><th>KB article</th></tr></thead>
+<tbody>
+<tr><td>November</td><td>2026.11 B</td><td>Hotpatch</td><td>2026-11-10</td><td>26200.8600 (hotpatch)</td><td>KB5999996</td></tr>
+</tbody>
+</table>
+</body></html>
+"""
+
+# K5 review (2026-12-10): 24H2 and 25H2 produced 2026-12-09; 23H2 (end of servicing 2026-11-10) produced up to
+# 2026-11-12 and its 2026-11-13 row is refused. Every refusal here is OLDER than (or the same day as) the newest
+# release produced for the product, so none may change the status. Also: two-KB cells, an LTSC-only and a hotpatch
+# row with ambiguous build cells, an out-of-window ambiguous row and an undated row. <!--NEWER--> takes an extra row.
+K5R_HTML = """
+<html><body>
+<table>
+<thead><tr><th>Version</th><th>Servicing option</th><th>Availability date</th><th>Latest revision date</th><th>Latest build</th></tr></thead>
+<tbody>
+<tr><td>25H2</td><td>General Availability Channel</td><td>2025-09-30</td><td>2026-12-09</td><td>26200.10200</td></tr>
+<tr><td>24H2</td><td>General Availability Channel</td><td>2024-10-01</td><td>2026-12-09</td><td>26100.10200</td></tr>
+<tr><td>23H2</td><td>General Availability Channel</td><td>2023-10-31</td><td>2026-11-13</td><td>22631.7714</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Servicing option</th><th>Update type</th><th>Availability date</th><th>Build</th><th>KB article</th></tr></thead>
+<tbody>
+<!--NEWER-->
+<tr><td>General Availability Channel</td><td>2026-12 B</td><td>2026-12-09</td><td>26200.10200</td><td>KB5140001</td></tr>
+<tr><td>General Availability Channel</td><td>2026-12 B</td><td>2026-12-09</td><td>26100.10200</td><td>KB5140002</td></tr>
+<tr><td>Enterprise and Education</td><td>2026-12 OOB</td><td>2026-12-09</td><td>26100.10201</td><td>KB5140003</td></tr>
+<tr><td>Long-Term Servicing Channel (LTSC)</td><td>2026-11 B</td><td>2026-11-21</td><td>26100.10210, 26200.10210</td><td>KB5999990</td></tr>
+<tr><td>Enterprise and Education</td><td>2026-11 OOB</td><td>2026-11-13</td><td>22631.7714</td><td>KB5136483</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-12</td><td>22621.7712, 22631.7712</td><td>KB5136480 (22H2), KB5136481 (23H2)</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-12</td><td>22621.7713, 22631.7713</td><td>KB5136479 (23H2), KB5136478 (22H2)</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-11</td><td>22621.7717, 22631.7717</td><td>KB5136492, KB5136493</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-11</td><td>22631.7716</td><td>KB5136490, KB5136491</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-11</td><td>22621.7718, 22631.7718</td><td>22H2: KB5136494, 23H2: KB5136495</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 B</td><td>2026-11-10</td><td>22631.7711</td><td>KB5131087</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 D</td><td>To be announced</td><td>22631.7799</td><td>KB5999991</td></tr>
+<tr><td>General Availability Channel</td><td>2025-10 B</td><td>2025-10-14</td><td>26100.5000, 26200.5000</td><td>KB5999992</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Month</th><th>Update type</th><th>Type</th><th>Availability date</th><th>Build</th><th>KB article</th></tr></thead>
+<tbody>
+<tr><td>November</td><td>2026.11 B</td><td>Hotpatch</td><td>2026-11-10</td><td>26100.8600, 26200.8600</td><td>KB5999996</td></tr>
+</tbody>
+</table>
+</body></html>
+"""
+
+K5R_NEWER_ROW = ("<tr><td>Enterprise and Education</td><td>2026-12 OOB</td><td>2026-12-10</td>"
+                 "<td>26200.10201</td><td>KB5140004</td></tr>")
 
 LANDING_ONLY_HTML = """
 <html><body>
@@ -444,6 +521,131 @@ def run() -> int:
     finally:
         mrh.fetch_text = _orig3
     check("known_issues_capture unset -> no status fetch, base records returned", {r.get("version") for r in no_capture} == {"26H1", "25H2", "24H2"}, str(sorted({r.get("version") for r in no_capture})))
+
+    # --- K5: a listed release is recovered or REPORTED, never silently dropped ----------------------
+    # The 23H2 out-of-band update KB5136483 (22631.7714, 2026-11-13) went 19 days without a page while
+    # the run log named nothing. A build cell that names more than a bare build yields its ONE current
+    # build; a row that cannot be established is a listing refusal with its reason and date.
+    k5_html = K5_HTML
+    k5_refusals: list = []
+    k5 = mrh._records_from_release_history(source(), URL, k5_html, "2025-12-01", 0, k5_refusals)
+    k5_by = {(r["version"], r["target_build"]): r for r in k5}
+    oob = k5_by.get(("23H2", "22631.7714"), {})
+    check("K5a a 23H2 out-of-band row whose build cell names the 22H2 and 23H2 builds yields the 23H2 record "
+          "(version, build, KB, OOB type, date) through the normal record path",
+          oob.get("target_kb") == "KB5136483" and oob.get("update_type") == "2026-11 OOB"
+          and oob.get("published_at") == "2026-11-13T00:00:00Z" and oob.get("target_build") == "22631.7714"
+          and ("23H2", "22621.7714") not in k5_by, sorted(k5_by))
+    by_reason = {r["reason"]: r for r in k5_refusals}
+    na = by_reason.get("servicing_not_general_availability", {})
+    check("K5b a current version's in-window row on no General Availability channel is a listing refusal "
+          "with its version, build, date and reason; an LTSC-only row and a hotpatch row stay silent",
+          na.get("record_id") == "23H2:22631.7720" and na.get("release_date") == "2026-11-20"
+          and not any("26200.9999" in r["record_id"] or "26200.8600" in r["record_id"] for r in k5_refusals),
+          k5_refusals)
+    amb = by_reason.get("build_cell_ambiguous", {})
+    check("K5c a build cell naming two current builds is refused by name, not guessed, and yields no record",
+          amb.get("release_date") == "2026-11-22" and ("25H2", "26200.10100") not in k5_by
+          and ("23H2", "22631.7800") not in k5_by, (amb, sorted(k5_by)))
+    _orig5 = mrh.fetch_text
+    k5_probe: dict = {}
+    try:
+        mrh.fetch_text = _fake_http({RELEASE_URL: k5_html})
+        k5_fetched = mrh.fetch(source(), limit=6, probe=k5_probe)
+    finally:
+        mrh.fetch_text = _orig5
+    lr = {r["reason"]: r for r in k5_probe.get("listing_refusals") or []}
+    check("K5d fetch() hands the runner its listing refusals (patch_ingest passes probe to adapters that "
+          "declare it); one newer than every produced record (11-20 after 25H2's 11-19) is flagged newer_than_produced",
+          "probe" in inspect.signature(mrh.fetch).parameters
+          and any(r.get("target_build") == "22631.7714" for r in k5_fetched)
+          and lr.get("servicing_not_general_availability", {}).get("newer_than_produced") is True
+          and set(lr) == {"servicing_not_general_availability", "build_cell_ambiguous"}, k5_probe)
+
+    # --- K5 review: the refusal floor is the PRODUCT's newest release; channel rules; KB pairing -----------
+    def k5r_fetch(html: str) -> tuple[list, list]:
+        src = source()
+        src["ingestion"] = {**src["ingestion"], "history_since": "2025-12-01"}
+        probe: dict = {}
+        orig = mrh.fetch_text
+        try:
+            mrh.fetch_text = _fake_http({RELEASE_URL: html})
+            recs = mrh.fetch(src, limit=6, probe=probe)
+        finally:
+            mrh.fetch_text = orig
+        return recs, list(probe.get("listing_refusals") or [])
+
+    k5r_recs, k5r_refs = k5r_fetch(K5R_HTML)
+    k5r_by = {(r["version"], r["target_build"]): r for r in k5r_recs}
+    k5r_ref = {(r["record_id"], r["reason"]): r for r in k5r_refs}
+    k5r_expected = {
+        ("24H2:26100.10201", "servicing_not_general_availability"),
+        ("23H2:22631.7714", "servicing_not_general_availability"),
+        ("23H2:22631.7716", "kb_cell_ambiguous"),
+        ("23H2:22631.7718", "kb_cell_ambiguous"),
+        ("23H2:22631.7799", "availability_date_unparseable"),
+    }
+    check("K5e (review MUST-1) a 23H2 row of 2026-11-13, the newest on its line, is refused while 24H2/25H2 produced "
+          "2026-12-09: it is listed but NOT newer_than_produced (the floor is the product's newest release, not the "
+          "line's)", k5r_ref.get(("23H2:22631.7714", "servicing_not_general_availability"), {}).get("release_date")
+          == "2026-11-13"
+          and k5r_ref[("23H2:22631.7714", "servicing_not_general_availability")].get("newer_than_produced") is False
+          and max(r["published_at"] for r in k5r_recs if r["version"] == "23H2") == "2026-11-12T00:00:00Z", k5r_refs)
+    check("K5f (review A5 + A8) a refusal dated the SAME day as the newest release produced (24H2, 2026-12-09) and an "
+          "undated one are not newer; no refusal of this fixture is newer_than_produced",
+          k5r_ref.get(("24H2:26100.10201", "servicing_not_general_availability"), {}).get("newer_than_produced")
+          is False and len(k5r_refs) == 5
+          and all(r.get("newer_than_produced") is False for r in k5r_refs), k5r_refs)
+    check("K5g (review SHOULD-2, A2, A3, A7) exactly the expected refusals: an LTSC-only row and a hotpatch row with an "
+          "ambiguous build cell and an ambiguous row older than history_since stay silent; an undated GA row of a "
+          "current version is reported", set(k5r_ref) == k5r_expected
+          and k5r_ref.get(("23H2:22631.7799", "availability_date_unparseable"), {}).get("release_date") == "",
+          sorted(k5r_ref))
+    check("K5h (review SHOULD-1) a two-KB cell is paired with the chosen build: by each KB's own version label in "
+          "either order, else by the same position as the build; a label in another form or unequal counts is "
+          "refused (kb_cell_ambiguous), never the first KB",
+          k5r_by.get(("23H2", "22631.7712"), {}).get("target_kb") == "KB5136481"
+          and k5r_by.get(("23H2", "22631.7713"), {}).get("target_kb") == "KB5136479"
+          and k5r_by.get(("23H2", "22631.7717"), {}).get("target_kb") == "KB5136493"
+          and ("23H2", "22631.7716") not in k5r_by and ("23H2", "22631.7718") not in k5r_by
+          and mrh._row_kb("KB5136482 (22H2), KB5136483 (23H2)", "22621.7714, 22631.7714", "22631.7714", "23H2")
+          == ("KB5136483", "")
+          and mrh._row_kb("KB5136483 (23H2), KB5136482 (22H2)", "22621.7714, 22631.7714", "22631.7714", "23H2")
+          == ("KB5136483", "")
+          and mrh._row_kb("KB5136482 (22H2), KB5136484 (22H2)", "22621.7714, 22631.7714", "22631.7714", "23H2")
+          == ("", "kb_cell_ambiguous")
+          and mrh._row_kb("KB5136483", "22631.7714", "22631.7714", "23H2") == ("KB5136483", ""),
+          sorted((k, v.get("target_kb")) for k, v in k5r_by.items()))
+
+    def consumer_label(refs: list) -> tuple[str, dict]:
+        """The REAL state writer and public-state reader over Windows' own configured source."""
+        import yaml
+        import build_monitoring_projection as mon
+        from datetime import datetime, timezone
+        from lib import state as st
+        sources = yaml.load((_REPO / "auxsays" / "_data" / "patch_ingestion_sources.yml").read_text(encoding="utf-8"),
+                            Loader=yaml.SafeLoader)
+        win = next(s for s in sources if isinstance(s, dict) and s.get("product_id") == "microsoft-windows-11")
+        state: dict = {}
+        st.update_source_success(state, "microsoft-windows-11", checked_at="2026-12-10T09:00:00Z", duration_ms=1,
+                                 adapter="microsoft_release_health", fetched=len(k5r_recs), written=0,
+                                 skipped=len(k5r_recs), listing_refusals=refs)
+        bucket = state["sources"]["microsoft-windows-11"]
+        now = datetime(2026, 12, 10, 10, 0, tzinfo=timezone.utc)
+        return mon.STATE_LABELS[mon.derive_state(win, bucket, now=now)], bucket
+
+    older_label, older_bucket = consumer_label(k5r_refs)
+    _newer_recs, newer_refs = k5r_fetch(K5R_HTML.replace("<!--NEWER-->", K5R_NEWER_ROW))
+    newer_label, _nb = consumer_label(newer_refs)
+    check("K5i (review MUST-1, consumer side) with only older refusals the real update_source_success + derive_state "
+          "keep Windows at 'Official updates monitored' and the bucket still lists all five refusals with the "
+          "'older release(s)' note; a refusal dated after the newest release produced (2026-12-10) is not "
+          "'monitored'", older_label == "Official updates monitored"
+          and older_bucket.get("status") == "healthy" and older_bucket.get("listing_refused_count") == 5
+          and "older release(s)" in str(older_bucket.get("last_health_note"))
+          and newer_label != "Official updates monitored"
+          and any(r.get("newer_than_produced") is True and r.get("release_date") == "2026-12-10" for r in newer_refs),
+          (older_label, newer_label, older_bucket.get("last_health_note")))
 
     print()
     print("=" * 60)

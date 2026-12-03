@@ -38,7 +38,9 @@ WHAT A ROW HOLDS (keyed like the verdict projection: product_id|update_version|t
                   volume-based precaution's label (verdict_projection.printed_qualifier) -- or that AUXSAYS has
                   not established one. It
                   never assigns a verdict and never says that its changes match a report on this page.
-                  Windows 11 gets no note (NEWER_NOTE_EXCLUDED_PRODUCTS).
+                  Windows 11 gets the note ONLY on its own servicing line (K5): a build-aware product's target
+                  must carry the reader's own update_version, so a 23H2 page names a 23H2 build and never the
+                  24H2/25H2/26H2 build that shares its KB (enablement-package lines, SERVICING_LINE_PRODUCTS).
 
   * next_action   on every page whose printed verdict is WAIT (any reason), the way forward (G87, AUX-127),
                   chosen in this order and from stored facts only: the release is ARCHIVED ("This release
@@ -172,11 +174,23 @@ OTHER_FAMILY = ("other public report", "other public reports")
 PUBLICATION_PERMITTED_HOSTS: frozenset[str] = frozenset()
 MAX_FIX_LINES = 5
 
-# Products that get no newer-release note. Windows 11: auxsays/_data/patch_lifecycle.yml records that the
-# general Windows "newer update available" links are not built and wait for the Microsoft KB source
-# assessment and exact KB/build applicability checks, and this note must not contradict that recorded hold
-# (an owner question, not done). Its overview is unchanged.
-NEWER_NOTE_EXCLUDED_PRODUCTS: frozenset[str] = frozenset({"microsoft-windows-11"})
+# Products that get no newer-release note. EMPTY since K5 (2026-12-03): Windows 11 was listed here while
+# the general Windows "newer update available" links waited for exact KB/build applicability checks. The
+# approved rule (GPT 2026-12-03, K5) is narrower than a general link: name a newer release ONLY on the
+# reader's own servicing line, never a different train as though it were a direct upgrade. That rule is
+# `update_available`'s same-train restriction for build-aware products, and SERVICING_LINE_PRODUCTS below
+# pins that Windows 11 is one of them, so the exclusion is no longer needed. The mechanism stays (a product
+# listed here gets no note, and its WAIT page says no better-supported alternative is established).
+NEWER_NOTE_EXCLUDED_PRODUCTS: frozenset[str] = frozenset()
+
+# Products whose releases run on PARALLEL SERVICING LINES that share one update (Windows 11: 24H2 26100.x,
+# 25H2 26200.x and 26H2 26300.x take the same KB as enablement-package lines of one servicing branch, beside
+# 23H2 22631.x and 26H1 28000.x). For these the newer release must be on the reader's own line -- the same
+# non-empty update_version and the same OS build branch (the build's first component) -- whatever the KB,
+# the date or the build-awareness of the rest of the product. A record with no version or no build names
+# nothing and is named by nothing (fail closed). Enforced in `update_available`; installedState
+# (assets/js/auxsays.js) applies the same-version half to every build-aware product.
+SERVICING_LINE_PRODUCTS: frozenset[str] = frozenset({"microsoft-windows-11"})
 
 # The way forward on a WAIT page (G87, AUX-127). Kinds, in selection order, and the lines each one writes.
 NEXT_ARCHIVED = "archived"
@@ -515,6 +529,21 @@ def _track(record: Mapping[str, Any]) -> str:
     return _text(record.get("target_track"))
 
 
+def _build_branch(record: Mapping[str, Any]) -> str:
+    """The OS build branch: the build's first dotted component (26100 of 26100.9974), or "" when the build
+    is not a dotted number."""
+    m = re.fullmatch(r"(\d+)\.\d+", _build(record).strip())
+    return m.group(1) if m else ""
+
+
+def same_servicing_line(mine: Mapping[str, Any], other: Mapping[str, Any]) -> bool:
+    """Whether `other` is on `mine`'s servicing line (SERVICING_LINE_PRODUCTS): the same non-empty
+    update_version AND the same non-empty OS build branch. A shared KB never makes two lines one."""
+    version = _ver(mine).strip()
+    branch = _build_branch(mine)
+    return bool(version) and bool(branch) and _ver(other).strip() == version and _build_branch(other) == branch
+
+
 def update_available(record: Mapping[str, Any], recs: list[Mapping[str, Any]], *,
                      split: bool) -> Mapping[str, Any] | None:
     """installedState's UPDATE AVAILABLE target for a reader on `record`, or None for every other state."""
@@ -543,6 +572,8 @@ def update_available(record: Mapping[str, Any], recs: list[Mapping[str, Any]], *
     if build_aware and not same_train:
         return None
     applicable = same_train if build_aware else newer_stable
+    if _text(record.get("product_id")) in SERVICING_LINE_PRODUCTS:
+        applicable = [r for r in applicable if same_servicing_line(recs[index], r)]
     if _text(record.get("product_id")) in TRACK_SCOPED_PRODUCTS:
         my_track = _track(recs[index])
         applicable = [r for r in applicable if my_track and _track(r) == my_track]

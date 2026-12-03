@@ -334,12 +334,65 @@ def _version_by_build_prefix(html: str) -> dict[str, str]:
     return {p: v for p, v in prefixes.items() if v}
 
 
+def _row_build(cell: str, prefix_map: dict[str, str]) -> tuple[str, str]:
+    """(build, refusal reason) for a release-history Build cell.
+
+    A bare build ("22631.7714") is the build. A cell holding more than a bare build (two builds, a
+    footnote, a channel note) yields its ONE build whose branch a current version claims; none or more
+    than one is refused by name rather than guessed. A cell with no build at all is not a release row.
+    """
+    cell = (cell or "").strip()
+    if BUILD_RE.fullmatch(cell):
+        return cell, ""
+    found = list(dict.fromkeys(m.group(0) for m in BUILD_RE.finditer(cell)))
+    if not found:
+        return "", ""
+    mapped = [b for b in found if b.split(".")[0] in prefix_map]
+    if len(mapped) == 1:
+        return mapped[0], ""
+    return "", ("build_cell_ambiguous" if mapped else "build_branch_not_current")
+
+
+KB_LABELLED_RE = re.compile(r"(KB\d{6,7})\s*\(\s*(\d{2}H\d)\s*\)", re.I)
+VERSION_LABEL_RE = re.compile(r"\b\d{2}H\d\b", re.I)
+
+
+def _row_kb(kb_cell: str, build_cell: str, build: str, version: str) -> tuple[str, str]:
+    """(KB, refusal reason) for the row's chosen build.
+
+    One distinct KB is the KB. A cell naming several KBs is paired with the chosen build, never read
+    first-KB-wins: when EVERY KB carries its own version label ("KB5136482 (22H2), KB5136483 (23H2)") the
+    KB labelled with this row's version; when the cell names no version at all, the KB in the same
+    position as the chosen build in the Build cell, if both cells name the same number of items. Anything
+    else (labels in another form, a missing or repeated label, unequal counts) is refused by name.
+    """
+    kbs = list(dict.fromkeys(m.upper() for m in KB_RE.findall(kb_cell or "")))
+    if len(kbs) <= 1:
+        return (kbs[0] if kbs else ""), ""
+    labelled = KB_LABELLED_RE.findall(kb_cell)
+    if len(labelled) == len(KB_RE.findall(kb_cell)):
+        picks = {kb.upper() for kb, label in labelled if label.upper() == (version or "").upper()}
+        return (picks.pop(), "") if len(picks) == 1 else ("", "kb_cell_ambiguous")
+    if VERSION_LABEL_RE.search(kb_cell):
+        return "", "kb_cell_ambiguous"
+    builds = list(dict.fromkeys(m.group(0) for m in BUILD_RE.finditer(build_cell or "")))
+    if len(builds) == len(kbs) and build in builds:
+        return kbs[builds.index(build)], ""
+    return "", "kb_cell_ambiguous"
+
+
+def _refusal(version: str, build: str, published: str, reason: str, detail: str) -> dict[str, Any]:
+    return {"record_id": f"{version or 'unknown'}:{build}", "reason": reason,
+            "release_date": (published or "")[:10], "detail": detail[:200]}
+
+
 def _records_from_release_history(
     source: dict[str, Any],
     source_url: str,
     html: str,
     since: str,
     limit: int,
+    refusals: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Per-build release-history tables -> ONE official record per cumulative update.
 
@@ -383,8 +436,25 @@ def _records_from_release_history(
             cells = _row_cells(row.group("row"))
             if idx_build >= len(cells) or idx_date >= len(cells):
                 continue
-            build = cells[idx_build]
-            if not BUILD_RE.fullmatch(build):
+            build, build_refusal = _row_build(cells[idx_build], prefix_map)
+            if build_refusal:
+                # A row that names a build we cannot establish is REPORTED, never silently dropped: a
+                # 23H2 out-of-band update (22631.7714, 2026-11-13) went 19 days without a page and the run
+                # log could not say why (K5).
+                # The same channel rules as an established row: a hotpatch row and an LTSC-only row are
+                # other channels by rule and stay silent, as does a row outside the history window.
+                published = _iso(cells[idx_date])
+                hotpatch = (idx_row_type is not None and idx_row_type < len(cells)
+                            and "hotpatch" in cells[idx_row_type].lower())
+                serv = (cells[idx_serv] if (idx_serv is not None and idx_serv < len(cells)) else "").lower()
+                ltsc_only = ("general availability" not in serv
+                             and any(t in serv for t in SKIP_SERVICING_TOKENS))
+                if (refusals is not None and published and not hotpatch and not ltsc_only
+                        and not (since and published[:10] < since)):
+                    refusals.append(_refusal("", cells[idx_build], published, build_refusal,
+                                             f"build cell {cells[idx_build]!r}"))
+                continue
+            if not build:
                 continue
             # Hotpatch is a DIFFERENT SERVICING CHANNEL, not another presentation of the same
             # update: restart-free monthly security updates for Windows 11 Enterprise / Windows 365,
@@ -406,17 +476,34 @@ def _records_from_release_history(
             # update serving BOTH channels -- and a substring veto dropped every one of them,
             # including 24H2's own current build. A row ships to ordinary users when it names the
             # General Availability Channel, whatever else it also serves.
-            if "general availability" not in servicing.lower():
-                continue
-            published = _iso(cells[idx_date])
-            if not published or (since and published[:10] < since):
-                continue
             version = prefix_map.get(build.split(".")[0], "")
+            published = _iso(cells[idx_date])
+            in_window = bool(published) and not (since and published[:10] < since)
+            if "general availability" not in servicing.lower():
+                # A CURRENT version's in-window row on no General Availability channel is reported (an
+                # LTSC-only row is a different channel by rule and stays silent).
+                if (refusals is not None and version and in_window
+                        and not any(t in servicing.lower() for t in SKIP_SERVICING_TOKENS)):
+                    refusals.append(_refusal(version, build, published, "servicing_not_general_availability",
+                                             f"servicing option {servicing!r}"))
+                continue
+            if not published:
+                if refusals is not None and version:
+                    refusals.append(_refusal(version, build, "", "availability_date_unparseable",
+                                             f"availability date {cells[idx_date]!r}"))
+                continue
+            if not in_window:
+                continue
             if not version:
                 continue
             kb_cell = cells[idx_kb] if (idx_kb is not None and idx_kb < len(cells)) else ""
-            kb_found = KB_RE.search(kb_cell)
-            kb = kb_found.group(0) if kb_found else ""
+            kb, kb_refusal = _row_kb(kb_cell, cells[idx_build], build, version)
+            if kb_refusal:
+                # The KB gates counted evidence (report_counts windows targets): a guessed KB would count
+                # another line's reports on this page, so the row is reported instead.
+                if refusals is not None:
+                    refusals.append(_refusal(version, build, published, kb_refusal, f"KB cell {kb_cell!r}"))
+                continue
             key = (version, build)
             if key in seen:
                 continue
@@ -608,7 +695,26 @@ def _enrich_records_with_status(source: dict[str, Any], records: list[dict[str, 
         record["body"] = (str(record.get("body") or "").rstrip() + "\n\n" + _issue_rollup_text(software, version, issues)).strip()
 
 
-def fetch(source: dict[str, Any], limit: int = 3) -> list[dict[str, Any]]:
+def _mark_newer_than_produced(refusals: list[dict[str, Any]], records: list[dict[str, Any]]) -> None:
+    """A refusal is NEWER than what the run produced only when it is dated after the newest release the
+    check produced for the PRODUCT, on any servicing line (patch_ingest K4 contract, as for Acrobat).
+    Only those make the source partial; older ones stay listed in the bucket, the run log and the
+    snapshot text and change no status.
+
+    Deliberately not per servicing line: a line reaches end of servicing (23H2 on 2026-11-10) and ships
+    no further build, so a per-line floor let one older refusal on that line hold Windows' public label
+    at "status unknown" for good while every other line was monitored. An undated refusal is never
+    newer. With no record at all every dated refusal counts."""
+    newest = max((str(r.get("published_at") or "")[:10] for r in records), default="")
+    for refusal in refusals:
+        date = str(refusal.get("release_date") or "")
+        refusal["newer_than_produced"] = bool(date) and (not newest or date > newest)
+
+
+def fetch(source: dict[str, Any], limit: int = 3, *, probe: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    """Fetch and parse. ``probe`` (filled when the runner passes one): ``listing_refusals``, the in-window
+    release-history rows of a current version this adapter saw LISTED but could not turn into a record,
+    each with its reason and date, so a listed release can never again vanish without a log line."""
     ingestion = source.get("ingestion", {}) or {}
     profile = str(ingestion.get("parser_profile") or "").strip()
     if profile not in SUPPORTED_PROFILES:
@@ -633,8 +739,12 @@ def fetch(source: dict[str, Any], limit: int = 3) -> list[dict[str, Any]]:
         # summary parser when the history tables are absent or unparseable, so a page change
         # degrades to the previous behaviour rather than emitting nothing.
         since = str((source.get("ingestion", {}) or {}).get("history_since") or "").strip()
+        refusals: list[dict[str, Any]] = []
         records = _records_from_release_history(source, result.final_url or url, html, since,
-                                                int(ingestion.get("history_limit") or 0))
+                                                int(ingestion.get("history_limit") or 0), refusals)
+        if probe is not None and records:
+            _mark_newer_than_produced(refusals, records)
+            probe["listing_refusals"] = refusals
         if not records:
             records = _records_from_windows_release_information(source, result.final_url or url, html, limit)
         if records:

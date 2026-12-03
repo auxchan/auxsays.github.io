@@ -11,7 +11,7 @@ WHAT IS PINNED, and the mechanism each section protects:
   [N] the newer release: a port of My Installed Versions' installedState (UPDATE AVAILABLE only),
       run against the SHIPPED JavaScript over every record of the corpus so the two cannot part; the
       newer release's verdict is its page's own, or "not established"; changelog headlines get none,
-      and so does Windows 11 (patch_lifecycle.yml's recorded KB applicability hold). Newer is never
+      and Windows 11 gets one only on its own servicing line (K5). Newer is never
       presented as safer (amendment A1): the vendor's known-issue caution when the NEWER record
       declares one (G85's contract: official_notes_known_issue: declared, or Release Health's
       official_known_issues_present: true), else "Newer is not necessarily safer"; never
@@ -482,22 +482,29 @@ def run() -> int:  # noqa: PLR0915
           f"the corpus's {len(py)} dated, unarchived records",
           isinstance(js, dict) and "__error__" not in js and not diff and len(py) > 100,
           (js or {}).get("__error__") if isinstance(js, dict) else diff[:5])
-    # Windows 11 is excluded from the note: patch_lifecycle.yml records that the general Windows "newer update
-    # available" links wait for the Microsoft KB source assessment and exact KB/build applicability checks.
+    # K5 (2026-12-03): Windows 11 gets the note, but ONLY on its own servicing line. The exclusion that held
+    # every Windows page back is empty, and lib/evidence_overview.SERVICING_LINE_PRODUCTS pins Windows 11 to
+    # same-version, same-build-branch targets. test_windows_same_line_newer pins the line cases one by one.
     win11 = [dict(r, product_id="microsoft-windows-11") for r in win]
     win_tool = project_one(win, {})
-    win_excl = project_one(win11, {ident(win11[0]): [row(1, pid="microsoft-windows-11", version="25H2")]})
+    win_line = project_one(win11, {ident(win11[0]): [row(1, pid="microsoft-windows-11", version="25H2")]})
     real_newer = eo.project(real_records, real_groups, {}, [], reviewed, split)["pages"]
     real_win = [k for k, rw in real_newer.items() if k.startswith("microsoft-windows-11|")]
-    check("N12 Windows 11 gets no newer-release note (the recorded KB applicability hold): not in this tree, and "
-          "not for a build line that gets one under another product; its overview stays, PowerPoint keeps the note",
-          eo.NEWER_NOTE_EXCLUDED_PRODUCTS == frozenset({"microsoft-windows-11"})
+    real_win_newer = [k for k in real_win if "newer" in real_newer[k]]
+    off_line = [k for k in real_win_newer
+                if f" {k.split('|')[1]} (Build {k.split('|')[2].split('.')[0]}."
+                not in str(real_newer[k]["newer"].get("identity") or "")]
+    check("N12 Windows 11 gets a newer-release note on its own servicing line only (K5): nothing is excluded, "
+          "a superseded 25H2 page names the newest 25H2 build, never the newer 26H1 one; in this tree "
+          "Windows pages carry the note and every one names a page of the reader's own line; PowerPoint keeps it",
+          eo.NEWER_NOTE_EXCLUDED_PRODUCTS == frozenset()
+          and "microsoft-windows-11" in eo.SERVICING_LINE_PRODUCTS
           and "newer" in win_tool.get(verdict_projection.page_key(win[0]), {})
-          and not any("newer" in rw for rw in win_excl.values())
-          and "count_line" in win_excl.get(verdict_projection.page_key(win11[0]), {})
-          and bool(real_win) and not any("newer" in real_newer[k] for k in real_win)
+          and "26200.180" in str(win_line.get(verdict_projection.page_key(win11[0]), {}).get("newer", {}).get("identity"))
+          and "count_line" in win_line.get(verdict_projection.page_key(win11[0]), {})
+          and len(real_win_newer) > 10 and not off_line
           and any(k.startswith("microsoft-powerpoint|") and "newer" in rw for k, rw in real_newer.items()),
-          (sorted(win_excl), [k for k in real_win if "newer" in real_newer[k]][:3]))
+          (sorted(win_line), len(real_win_newer), off_line[:3]))
     banned = re.compile(r"\b(available|addresses|fixes|resolves)\b", re.I)
     notes_here = [rw["newer"] for rw in real_newer.values() if "newer" in rw]
     notes_here += [first, wv, sv, nd[key0]["newer"], nu, rh,
