@@ -17,9 +17,9 @@ update_version: Visually edit previews in the Netlify dashboard
 update_logo_text: NET
 update_published_at: '2026-12-01T00:00:00Z'
 update_last_checked: '2026-12-02T05:46:48Z'
-source_last_checked: '2026-12-03T16:14:48Z'
-official_body_last_checked: '2026-12-03T16:14:48Z'
-record_last_updated: '2026-12-02T05:46:48Z'
+source_last_checked: '2026-12-03T22:45:50Z'
+official_body_last_checked: '2026-12-03T22:45:50Z'
+record_last_updated: '2026-12-03T22:45:50Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-02T05:46:48Z'
-  url: https://www.netlify.com/changelog/visually-edit-previews/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-02T18:34:31Z'
   url: https://www.netlify.com/changelog/visually-edit-previews/
   status: captured-from-official-html
@@ -96,6 +91,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-03T22:45:50Z'
+  url: https://www.netlify.com/changelog/visually-edit-previews/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 1, 2026 Visually edit previews in the Netlify dashboard agent\
   \ runners Until now, changing a preview meant describing the change in a prompt. Now you can make the change on the page\
   \ itself. Move elements where you want them, draw on the page to call something out, or leave a note right where a change\
@@ -104,8 +104,9 @@ official_patch_notes_body: "← All changelog entries December 1, 2026 Visually 
   \ into words, like layouts, dashboards, and workflow builders.\n\n\n To start, open any version of your app from the Netlify\
   \ dashboard and select the edit icon (a pencil or cursor arrow) above the preview. Your edits always produce a new preview,\
   \ so nothing changes on your live app until you publish.\n\n\n Learn more in the docs →\n\n\n Previous: November 23, 2026\
-  \ Improved formatting for pull requests from Agent Runners Changelog\n\n Every Netlify release, in your inbox One short\
-  \ email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ Improved formatting for pull requests from Agent Runners Next: December 3, 2026 Amazon Ergo now available in Agent Runners\
+  \ Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\n Email address Subscribe\n\
+  Prefer a feed? Follow the changelog via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---

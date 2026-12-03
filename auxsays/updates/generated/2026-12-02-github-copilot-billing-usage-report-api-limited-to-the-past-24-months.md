@@ -18,8 +18,8 @@ update_version: Billing usage report API limited to the past 24 months
 update_logo_text: GIT
 update_published_at: '2026-12-02T16:31:54Z'
 update_last_checked: '2026-12-02T18:34:14Z'
-source_last_checked: '2026-12-03T16:14:48Z'
-official_body_last_checked: '2026-12-03T16:14:48Z'
+source_last_checked: '2026-12-03T22:45:20Z'
+official_body_last_checked: '2026-12-03T22:45:20Z'
 record_last_updated: '2026-12-02T18:34:14Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -90,6 +90,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-03T16:14:48Z'
+  url: https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-03T22:45:20Z'
   url: https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/
   status: captured-from-rss-feed
   body_captured: true

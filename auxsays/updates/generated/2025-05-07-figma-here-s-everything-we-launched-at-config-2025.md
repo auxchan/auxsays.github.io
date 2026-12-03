@@ -17,8 +17,8 @@ update_version: Here's everything we launched at Config 2025
 update_logo_text: FIG
 update_published_at: '2025-05-07T00:00:00.000Z'
 update_last_checked: '2026-08-16T08:09:21Z'
-source_last_checked: '2026-10-20T19:34:13Z'
-official_body_last_checked: '2026-10-20T19:34:13Z'
+source_last_checked: '2026-12-03T22:44:54Z'
+official_body_last_checked: '2026-12-03T22:44:54Z'
 record_last_updated: '2026-08-16T08:09:21Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -81,6 +81,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-20T19:34:13Z'
+  url: https://www.figma.com/release-notes/?title=config-2025
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-03T22:44:54Z'
   url: https://www.figma.com/release-notes/?title=config-2025
   status: captured-from-rss-feed
   body_captured: true
