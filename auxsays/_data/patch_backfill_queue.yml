@@ -152,9 +152,11 @@
   category_key: workplace-critical
   source_url: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
   source_label: Acrobat Enterprise release notes
-  documented_update_count: 200
+  documented_update_count: 202
   coverage_state: documented
-  backfill_status: complete
+  backfill_status: queued
+  backfill_executor: official_ingest_lane
+  backfill_blocker: records_deferred
 - product_id: adobe-acrobat-pro
   company_id: adobe
   product_name: Acrobat Pro
@@ -163,9 +165,11 @@
   category_key: workplace-critical
   source_url: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
   source_label: Acrobat Enterprise release notes
-  documented_update_count: 200
+  documented_update_count: 202
   coverage_state: documented
-  backfill_status: complete
+  backfill_status: queued
+  backfill_executor: official_ingest_lane
+  backfill_blocker: records_deferred
 - product_id: adobe-after-effects
   company_id: adobe
   product_name: After Effects

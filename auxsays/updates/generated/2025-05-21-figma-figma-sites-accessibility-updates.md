@@ -17,8 +17,8 @@ update_version: Figma Sites accessibility updates
 update_logo_text: FIG
 update_published_at: '2025-05-21T00:00:00.000Z'
 update_last_checked: '2026-08-16T03:08:27Z'
-source_last_checked: '2026-10-20T07:33:50Z'
-official_body_last_checked: '2026-10-20T07:33:50Z'
+source_last_checked: '2026-12-03T16:14:37Z'
+official_body_last_checked: '2026-12-03T16:14:37Z'
 record_last_updated: '2026-08-16T03:08:27Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -80,6 +80,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-20T07:33:50Z'
+  url: https://www.figma.com/release-notes/?title=accessibility-updates
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-03T16:14:37Z'
   url: https://www.figma.com/release-notes/?title=accessibility-updates
   status: captured-from-rss-feed
   body_captured: true

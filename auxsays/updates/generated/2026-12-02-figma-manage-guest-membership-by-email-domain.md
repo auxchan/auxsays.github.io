@@ -17,8 +17,8 @@ update_version: Manage guest membership by email domain
 update_logo_text: FIG
 update_published_at: '2026-12-02T00:00:00.000Z'
 update_last_checked: '2026-12-02T18:33:57Z'
-source_last_checked: '2026-12-03T08:59:41Z'
-official_body_last_checked: '2026-12-03T08:59:41Z'
+source_last_checked: '2026-12-03T16:14:37Z'
+official_body_last_checked: '2026-12-03T16:14:37Z'
 record_last_updated: '2026-12-02T18:33:57Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -81,6 +81,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-03T08:59:41Z'
+  url: https://www.figma.com/release-notes/?title=manage-guest-membership-by-email-domain
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-03T16:14:37Z'
   url: https://www.figma.com/release-notes/?title=manage-guest-membership-by-email-domain
   status: captured-from-rss-feed
   body_captured: true
