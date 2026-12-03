@@ -1,5 +1,5 @@
 {
- "note": "K6 labelled counted rows that must stay counted (CORRECT, UNCLEAR, or deferred Acrobat).",
+ "note": "K6 labelled counted rows that must stay counted (CORRECT, UNCLEAR, held, or deferred Acrobat).",
  "rows": [
   {
    "product_id": "obs-studio",
@@ -405,6 +405,15 @@
    "source_url": "https://learn.microsoft.com/en-us/answers/questions/5868971/(kb5083769)-(26200-8246)-discord-and-outlook-broke",
    "case": "WIN-006",
    "adjudicated": "CORRECT"
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.9278",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5997567-unusual-windows-update-experience-has",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5997567/unusual-windows-update-experience-has-anyone-else",
+   "case": "WIN-007",
+   "adjudicated": "INCORRECT"
   },
   {
    "product_id": "microsoft-windows-11",

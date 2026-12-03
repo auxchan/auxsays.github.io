@@ -62,7 +62,7 @@
   },
   "note": "Blind packets: stored title, excerpt, matched text/context, source, date, credited version, neutral match basis; never the counted state, the exclusion reason, the known-case tag or another label. Blind-sample rows were drawn from rows no earlier judgement file names; known cases (benchmark F03/F04) were shuffled in untagged. Rule fixed before the draw: withdraw only when both blind labelers AND the adjudicator say INCORRECT with a shared closed reason."
  },
- "basis": "Every entry has two blind INCORRECT labels (first_audit = labeler A, second_blind = labeler B) and an INCORRECT adjudication. Every disagreement, UNCLEAR and CORRECT row stays counted (fixtures/k6_non_report/kept_rows.json).",
+ "basis": "Every entry has two blind INCORRECT labels (first_audit = labeler A, second_blind = labeler B) and an INCORRECT adjudication. Every disagreement, UNCLEAR and CORRECT row stays counted, and so do the three held rows (fixtures/k6_non_report/kept_rows.json). The packets' departures from the D4 rule are in d4_deviations.",
  "deferred_acrobat": [
   {
    "product_id": "adobe-acrobat-pro",
@@ -108,12 +108,21 @@
  "held": [
   {
    "product_id": "microsoft-windows-11",
+   "update_version": "24H2",
+   "target_build": "26100.9278",
+   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5997567-unusual-windows-update-experience-has",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5997567/unusual-windows-update-experience-has-anyone-else",
+   "case": "WIN-007",
+   "why": "held under the D4 blind-packet rule: the row's basis is exact_os_build with matched text 26100.9278, a token the stored excerpt does not contain (the excerpt names 26H2 26300.9278), so the unstored body names the credited build. The packet did not say the match lies outside the excerpt, so both labels and the adjudicator judged text that is not the match basis; same class as the held C2 KEEP. It stays counted unless relabelled with a D4-compliant packet"
+  },
+  {
+   "product_id": "microsoft-windows-11",
    "update_version": "25H2",
    "target_build": "26200.8116",
    "id": "microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5841503-i-havent-received-kb5079391-update-wha",
    "source_url": "https://learn.microsoft.com/en-us/answers/questions/5841503/i-havent-received-kb5079391-update-what-happened",
    "case": "WIN-027",
-   "why": "verdict guard: the page's only counted row; applying it in a scratch tree turned the vendor-withdrawal AVOID (replacement KB5086672) into no verdict through the zero-count official_only shape, so it stays counted until that path keeps an official withdrawal"
+   "why": "held for stored-field consistency, not for the published verdict: the page's only counted row. At zero reports the gate verdict (R1) still renders AVOID for new installations (Microsoft withdrew this update; replacement KB5086672), but the record's stored update_decision_label (AVOID -> none), quick_verdict and evidence_state would take the zero-count official_only shape and disagree with that published verdict. It stays counted until the zero-count path keeps those stored fields in line with the gate"
   },
   {
    "product_id": "microsoft-windows-11",
@@ -125,46 +134,174 @@
    "why": "an earlier audit's reviewed KEEP (C2, PR #295 review M1: the exact_kb_feature_train basis means the unstored body names the credited KB and 26H2); a disagreement with it stays counted"
   }
  ],
- "entries": [
-  {
-   "role": "withdraw",
-   "product_id": "microsoft-windows-11",
-   "update_version": "24H2",
-   "target_build": "26100.9278",
-   "id": "microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5997567-unusual-windows-update-experience-has",
-   "source_url": "https://learn.microsoft.com/en-us/answers/questions/5997567/unusual-windows-update-experience-has-anyone-else",
-   "record_file": "auxsays/updates/generated/2026-08-27-windows-11-24h2-26100-9278.md",
-   "target_kb": "KB5120998",
-   "target_os_build": "26100.9278",
-   "block_sha256_before": "d7c85a101cc79bf74cc73d4f0a518564ebdaa0cb9679c258b09eeb445e835a0f",
-   "exclusion_reason": "identity_not_the_subject",
-   "block_sha256_after": "66fcb17543e081c0027c688e6e0794f045135522e384ca0a93f526a6fb88b39f",
-   "case": "WIN-007",
-   "sample_origin": "blind_counted",
-   "adjudication": {
-    "first_audit": {
-     "by": "k6-blind-A (WIN packet only; no key, no stored state, no other label)",
-     "case": "WIN-007",
-     "label": "INCORRECT",
-     "reason_class": "identity_not_the_subject",
-     "reason": "identity_not_the_subject: Author was 'running Windows 26H2 26300.9278' with the snapshot problem since upgrading to 26H2, not the credited 24H2 26100.9278."
-    },
-    "second_blind": {
-     "by": "k6-blind-B (WIN packet only; no key, no stored state, no other label)",
-     "case": "WIN-007",
-     "label": "INCORRECT",
-     "reason_class": "identity_not_the_subject",
-     "reason": "The author was \"running Windows 26H2 26300.9278\", a different feature train/build from the credited 24H2 26100.9278."
-    },
-    "adjudicator": {
-     "by": "k6-adjudicator (both labels + packet; no stored state)",
-     "label": "INCORRECT",
-     "reason_class": "identity_not_the_subject",
-     "reason": "The author was \"running Windows 26H2 26300.9278\" with the snapshot problem \"since I upgraded to 26H2\", a different feature train from the credited 24H2 26100.9278."
-    }
+ "d4_deviations": {
+  "note": "Two departures from the D4 blind-packet rule (withdraw_live_citation_rows.py docstring), recorded here. (1) The packets gave match_basis and matched_version_text but did not state whether that match lies inside the stored excerpt. Per entry below (case-insensitive substring of the matched text in the stored excerpt), for the entries where it does not, the subject is clear from the title and excerpt either way; the one row where the unstored match is the credited build itself (WIN-007, 26100.9278) is held, not an entry. (2) DaVinci packets for the '21' page carried an added version_fact ('DaVinci Resolve 21 stable was released 2026-06-03; 21 Public Beta 1 (2026-04-14) has its own separate record. The stored record date for 21 is 2026-04-14.'), true per the repo records auxsays/updates/generated/2026-06-03-davinci-resolve-21-0.md and 2026-04-14-davinci-resolve-21-public-beta-1.md.",
+  "per_entry": [
+   {
+    "case": "WIN-013",
+    "matched_version_text": "26300.9974",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
    },
-   "basis": "Two blind labelers and the adjudicator all labelled this row INCORRECT / identity_not_the_subject on its stored text (K6 blind counted); the row is kept, only the withdrawal fields change."
-  },
+   {
+    "case": "WIN-016",
+    "matched_version_text": "26300.10075",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "WIN-056",
+    "matched_version_text": "26300.10075",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "WIN-058",
+    "matched_version_text": "26200.7462",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-001",
+    "matched_version_text": "Resolve 21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-002",
+    "matched_version_text": "20.3.2",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-003",
+    "matched_version_text": "Resolve Studio 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-006",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-009",
+    "matched_version_text": "version 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-013",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-016",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-024",
+    "matched_version_text": "21.0.2",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-026",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-027",
+    "matched_version_text": "20.3.1",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-029",
+    "matched_version_text": "20.2.3",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-034",
+    "matched_version_text": "20.3.2",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-037",
+    "matched_version_text": "20",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-038",
+    "matched_version_text": "DaVinci Resolve 21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-040",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-052",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-058",
+    "matched_version_text": "DaVinci Resolve 21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-060",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-061",
+    "matched_version_text": "21.0.2",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": false
+   },
+   {
+    "case": "DAV-062",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-065",
+    "matched_version_text": "DaVinci Resolve Studio 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-066",
+    "matched_version_text": "DaVinci Resolve Studio 21",
+    "match_text_in_stored_excerpt": false,
+    "packet_had_version_fact": true
+   },
+   {
+    "case": "DAV-069",
+    "matched_version_text": "21",
+    "match_text_in_stored_excerpt": true,
+    "packet_had_version_fact": true
+   }
+  ]
+ },
+ "entries": [
   {
    "role": "withdraw",
    "product_id": "microsoft-windows-11",
