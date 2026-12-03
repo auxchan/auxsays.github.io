@@ -110,11 +110,27 @@ def refusal_note(count: int) -> str:
             "date. Nothing was written for them.")
 
 
-def listing_refusal_note(count: int) -> str:
+def listing_refusal_note(count: int, blocking: bool = True) -> str:
     """The one sentence for releases the official source LISTED but the adapter could not establish
-    (K4). Shared by the persisted bucket and the health row, like `refusal_note`."""
-    return (f"{int(count)} release(s) listed by the official source produced no record on this check: "
-            "the build could not be established. They are refused and listed, not dropped.")
+    (K4). Shared by the persisted bucket and the health row, like `refusal_note`. ``blocking`` says
+    whether one of them is newer than the newest release the check produced (see
+    `listing_refusals_block`); when none is, the sentence says so instead of implying a gap at the top."""
+    if blocking:
+        return (f"{int(count)} release(s) listed by the official source produced no record on this check: "
+                "the build could not be established. They are refused and listed, not dropped.")
+    return (f"{int(count)} older release(s) listed by the official source produced no record: the build "
+            "could not be established. They are refused and listed, not dropped; the newest listed "
+            "release was produced.")
+
+
+def listing_refusals_block(listing_refusals: list[dict[str, Any]] | None) -> bool:
+    """MUST-1: does a listing refusal keep this check short of `healthy`? Only one NEWER than the
+    newest release the check produced (`newer_than_produced`, set by the adapter) -- then the newest
+    release really is missing. A known historical refusal (Acrobat 25.001.20xx, a mask no real build
+    fits) never does, or it would hold the public labels at "checks failing" for good. A refusal that
+    does not say is read as newer (fail closed)."""
+    return any(bool(r.get("newer_than_produced", True)) for r in (listing_refusals or [])
+               if isinstance(r, dict))
 
 
 # Written only when a check refused a listed release (K4); same retention rule as REFUSAL_FIELDS.
@@ -254,7 +270,7 @@ def update_source_success(
                               ever_extracted=has_ever_extracted(bucket),
                               extraction_mismatch=extraction_mismatch,
                               primary_failed=bool(primary_source_error),
-                              listing_refused=bool(listing_refusals))
+                              listing_refused=listing_refusals_block(listing_refusals))
     bucket.update({
         "status": status,
         "last_checked_at": checked_at,
@@ -316,7 +332,8 @@ def update_source_success(
     if listed:
         bucket["listing_refused_count"] = len(listed)
         bucket["listing_refused"] = listed[:REFUSALS_LISTED]
-        bucket["last_health_note"] = f"{bucket['last_health_note']} {listing_refusal_note(len(listed))}"
+        bucket["last_health_note"] = (f"{bucket['last_health_note']} "
+                                      f"{listing_refusal_note(len(listed), listing_refusals_block(listed))}")
     else:
         for key in LISTING_REFUSAL_FIELDS:
             bucket.pop(key, None)

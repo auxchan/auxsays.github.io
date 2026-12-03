@@ -13,6 +13,13 @@ a stubbed transport that counts (and refuses) every request, and temporary state
   H  a check that did not cover its source is not healthy: a listed-but-refused release or a failed
      primary makes the source `partial` in the persisted bucket, in a dry run's health row and on the
      public snapshot
+  M  (review MUST-1 + GPT 2026-12-03) only a refusal NEWER than the newest release produced changes the
+     STATUS; an older one (25.001.20xx) leaves the public labels -- product, coverage, Adobe company --
+     exactly as a clean check, and stays visible in the bucket note, the dry-run row, the run log and the
+     snapshot's diagnostic text
+  S  (review SHOULD-1..4 + NITs) a failed detail request backs off and the walk moves on; a no-build page
+     is re-read after its interval; the follow refuses off-host redirects; the reviewer's surviving
+     mutants X5 X9 X10 X14 X16 X19 are pinned; a sibling's build or a two-link row is refused, not skipped
 
 Run with: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_acrobat_health_truth.py
 """
@@ -205,10 +212,11 @@ class Transport:
     """A stub fetch_text: serves registered pages, counts every request, raises for anything else."""
 
     def __init__(self, pages: dict[str, str]):
-        self.pages, self.sent = pages, []
+        self.pages, self.sent, self.kw = pages, [], []
 
     def __call__(self, url, **kw):
         self.sent.append((url, kw.get("retries")))
+        self.kw.append((url, kw))
         if url not in self.pages:
             raise RuntimeError(f"HTTP 403 while fetching {url}")
         return type("Result", (), {"text": self.pages[url], "final_url": url})()
@@ -416,14 +424,291 @@ def part_h() -> None:
     check("H7 the real runner carries the adapter's refusals into its result (dry run, nothing written)", end_to_end)
 
 
+# --- M. only a refusal newer than the newest release changes the status; older ones stay visible ----------
+_ORIGINAL_NOW = getattr(aa, "_now", None)  # absent on pre-review code: its checks FAIL, not crash
+OLD = li("25.001.20xx Planned update, Sept 03, 2025", "continuous/dccontinuoussep2025sec.html")
+SEP = li("25.001.20693 Planned update, Sep 09, 2025", "continuous/dccontinuoussep2025.html")
+
+
+def refusal_row(date: str, newer: bool) -> dict:
+    return {"record_id": f"adobe:{P}:continuous:25.001.20xx", "reason": aa.REFUSE_PLACEHOLDER_UNRESOLVED,
+            "release_date": date, "newer_than_produced": newer, "detail": "25.001.20xx Planned update"}
+
+
+def bucket_after(refs: list, pid: str = P) -> dict:
+    state: dict = {"sources": {}}
+    st.update_source_success(state, pid, checked_at="2026-12-02T18:00:00Z", duration_ms=1, adapter="adobe_acrobat",
+                             fetched=3, written=0, skipped=3, primary_source_error="", listing_refusals=refs)
+    return state["sources"][pid]
+
+
+def projections(refs: list | None) -> tuple:
+    """(product rows, company rows, coverage product rows, coverage company rows) from the REAL projection
+    code over the repo's own state, with both Acrobat buckets rewritten by update_source_success."""
+    import json
+    import build_coverage_projection as cov
+    import build_monitoring_projection as mon
+    now = datetime.now(timezone.utc)
+    state = json.loads(mon.STATE_PATH.read_text(encoding="utf-8"))
+    for pid in (P, R):
+        st.update_source_success(state, pid, checked_at=iso(now), duration_ms=1, adapter="adobe_acrobat",
+                                 fetched=3, written=0, skipped=3, primary_source_error="",
+                                 listing_refusals=copy.deepcopy(refs))
+    tmp = Path(tempfile.mkdtemp(prefix="k4-proj-"))
+    original = mon.STATE_PATH
+    try:
+        mon.STATE_PATH = tmp / "patch_ingest_state.json"
+        mon.STATE_PATH.write_text(json.dumps(state), encoding="utf-8")
+        rows = mon.build_rows(now=now)
+        companies = mon.build_company_rows(rows)
+        cov_rows, cov_companies = cov.build(cov.load_inputs(now=now), now=now)
+        return rows, companies, cov_rows, cov_companies
+    finally:
+        mon.STATE_PATH = original
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def part_m() -> None:
+    print("\n-- M. an older refusal never flips the public labels, and is never hidden --")
+
+    def adapter_marks():
+        older, _t = run_fetch({INDEX: index_html([NORMAL, OCT])}, pids=(P,), limit=None)
+        newer, _t = run_fetch({INDEX: index_html([OCT, SEP])}, pids=(P,), limit=None)
+        return ([r["newer_than_produced"] for r in older[P][1]["listing_refusals"]] == [False]
+                and [r["newer_than_produced"] for r in newer[P][1]["listing_refusals"]] == [True]
+                and older[P][1]["listing_refusals"][0]["release_date"] == "2026-10-06")
+    check("M1 the adapter marks a refusal older than the newest release produced (Oct 06 behind Oct 14) and one "
+          "newer than it (Oct 06 ahead of Sep 09)", adapter_marks)
+
+    def stored_both_halves():
+        old, new = bucket_after([refusal_row("2025-09-03", False)]), bucket_after([refusal_row("2026-10-06", True)])
+        return (old["status"] == "healthy" and old["listing_refused_count"] == 1
+                and "older release(s)" in old["last_health_note"] and "25.001.20xx" in str(old["listing_refused"])
+                and new["status"] == "partial")
+    check("M2 STATUS ignores an older refusal (healthy) while the bucket keeps it listed with its note; a newer one "
+          "is `partial`", stored_both_halves)
+
+    def dry_row_both_halves():
+        def row(newer):
+            result = {"product_id": P, "candidate_count": 3, "written": [], "primary_source_error": "",
+                      "listing_refusals": [refusal_row("2025-09-03", newer)], "adapter": "adobe_acrobat"}
+            return ih.source_rows({"sources": {P: {"last_health_note": "Fetch succeeded."}}},
+                                  [{"product_id": P, "enabled": True, "ingestion": {"adapter": "adobe_acrobat"}}],
+                                  [result], [])
+        old = row(False)
+        return (old[0]["status"] == "healthy" and old[0]["listing_refused_count"] == 1
+                and "older release(s)" in old[0]["health_note"] and ih.classify_run(old) == ih.RUN_HEALTHY
+                and row(True)[0]["status"] == "partial")
+    check("M3 a dry run's health row: an older refusal is listed in the row detail but the row and the run stay "
+          "healthy; a newer one is `partial`", dry_row_both_halves)
+
+    def snapshot_visible():
+        import source_health_snapshot as shs
+        label = shs.status_for({"enabled": True, "ingestion": {"adapter": "adobe_acrobat"}},
+                               {"status": "healthy", "listing_refused_count": 1, "last_records_fetched": 3,
+                                "last_checked_at": "2026-12-02T18:00:00Z", "last_success_at": "2026-12-02T18:00:00Z",
+                                "primary_source_error": ""}, "")
+        return label[0] == "Active" and "older listed release" in label[1]
+    check("M4 the public snapshot keeps the status `Active` for an older refusal and still names it in its "
+          "diagnostic text", snapshot_visible)
+
+    def consumers():
+        clean = projections([])
+        old = projections([refusal_row("2025-09-03", False)])
+        new = projections([refusal_row("2026-10-06", True)])
+        label = lambda rows, pid: next(r["label"] for r in rows if r["product_id"] == pid)  # noqa: E731
+        adobe = lambda rows: [r for r in rows if r["company_id"] == "adobe"]  # noqa: E731
+        return (old == clean and label(old[0], P) == label(old[0], R) == "Official updates monitored"
+                and adobe(old[1]) == adobe(clean[1]) and adobe(old[3]) == adobe(clean[3])
+                and label(new[0], P) != "Official updates monitored")
+    check("M5 CONSUMERS (derive_state, derive_coverage, company rows) over the repo's state: with only an older "
+          "refusal Acrobat Pro/Reader keep 'Official updates monitored' and every row, Adobe's included, equals a "
+          "clean check; a newer refusal is not 'monitored'", consumers)
+
+    def run_log():
+        import contextlib
+        import io
+        import patch_ingest
+        tmp = Path(tempfile.mkdtemp(prefix="k4-log-"))
+        err = io.StringIO()
+        try:
+            aa.reset_process_state()
+            aa.fetch_text = Transport({INDEX: index_html([NORMAL, OCT])})
+            args = argparse.Namespace(limit=5, output=tmp / "generated", updates_dir=tmp / "updates",
+                                      overwrite_existing=False)
+            src = copy.deepcopy(source(P, None))
+            src["ingestion"]["adapter"] = "adobe_acrobat"
+            with contextlib.redirect_stderr(err):
+                result = patch_ingest.run_source(src, args, {"sources": {}}, write=False)
+            return (result["listing_refusals"][0]["newer_than_produced"] is False
+                    and "26.002.2xxxx" in err.getvalue() and "older than the newest release produced" in err.getvalue()
+                    and ih.observed_status(result, None, {}) == "healthy")
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+    check("M6 the real runner logs an older refusal in the run log and its observed status stays healthy",
+          run_log)
+
+
+# --- S. the follow backs off, re-reads, stays on host; surviving mutants pinned -----------------------
+def at(moment: datetime) -> None:
+    aa._now = lambda: moment
+
+
+def part_s() -> None:
+    print("\n-- S. review SHOULD-1..4 and the never-silent NITs --")
+    oct_url, jan_url = FOLDER + "continuous/dccontinuousoct2026.html", FOLDER + "continuous/dccontinuousjan2026qfe2.html"
+    jan_page = detail_html("25.001.21151", "25.001.21145").replace("26.002.2xxxx", "25.001.211xx")
+    split = detail_html("26.002.21996", "26.002.22008")
+    details = lambda t: [u for u, _ in t.sent if u != INDEX]  # noqa: E731
+
+    def backoff():
+        scan: dict = {}
+        pages = {INDEX: index_html([NORMAL, OCT, JAN]), jan_url: jan_page}       # the Oct detail page fails
+        at(NOW)
+        o1, t1 = run_fetch(pages, scan=scan)
+        at(NOW + timedelta(days=1))
+        _o2, t2 = run_fetch(pages, scan=scan)
+        at(NOW + timedelta(days=2))
+        _o3, t3 = run_fetch(pages, scan=scan)
+        at(NOW + timedelta(days=aa.PLACEHOLDER_FETCH_RETRY_DAYS + 1))
+        _o4, t4 = run_fetch(pages, scan=scan)
+        return (details(t1) == [oct_url] and details(t2) == [jan_url] and details(t3) == [] and len(t3.sent) == 1
+                and details(t4) == [oct_url] and aa.PLACEHOLDER_FETCH_RETRY_DAYS == 7
+                and scan[R][aa.PLACEHOLDER_MEMO_KEY][oct_url]["reason"] == aa.REFUSE_PLACEHOLDER_FETCH_FAILED
+                and o1[P][1]["listing_refusals"][0]["reason"] == aa.REFUSE_PLACEHOLDER_FETCH_FAILED)
+    check("S1 SHOULD-1 three runs: a failed detail request is remembered (both editions), run 2 moves on to the next "
+          "placeholder, run 3 sends only the index; the failure is retried after 7 days", backoff)
+
+    def reread():
+        no_build = "<html><h1>no installers yet</h1></html>"
+        # (a) alone: not re-read before 14 days, re-read after, and the filled-in page then resolves.
+        scan: dict = {}
+        alone = {INDEX: index_html([NORMAL, OCT]), oct_url: no_build}
+        at(NOW)
+        _o1, t1 = run_fetch(alone, scan=scan)
+        filled = dict(alone, **{oct_url: split})
+        at(NOW + timedelta(days=aa.PLACEHOLDER_REREAD_DAYS - 1))
+        _o2, t2 = run_fetch(filled, scan=scan)
+        at(NOW + timedelta(days=aa.PLACEHOLDER_REREAD_DAYS + 1))
+        o3, t3 = run_fetch(filled, scan=scan)
+        # (b) an expired page waits while an unread placeholder is pending.
+        scan2: dict = {}
+        at(NOW)
+        run_fetch(alone, scan=scan2)
+        both = {INDEX: index_html([NORMAL, OCT, JAN]), oct_url: split, jan_url: jan_page}
+        at(NOW + timedelta(days=aa.PLACEHOLDER_REREAD_DAYS + 1))
+        _o4, t4 = run_fetch(both, scan=scan2)
+        _o5, t5 = run_fetch(both, scan=scan2)
+        return (details(t1) == [oct_url] and details(t2) == [] and details(t3) == [oct_url]
+                and ("26.002.21996", "Windows") in versions(o3[P][0])
+                and details(t4) == [jan_url] and details(t5) == [oct_url] and aa.PLACEHOLDER_REREAD_DAYS == 14)
+    check("S2 SHOULD-2: a page remembered as naming no build is re-read after 14 days (not before), and only once "
+          "no unread placeholder is waiting", reread)
+
+    def redirect_bound():
+        _o, t = run_fetch({INDEX: index_html([OCT]), oct_url: split}, pids=(P,))
+        follow = [kw for u, kw in t.kw if u == oct_url]
+        return len(follow) == 1 and follow[0].get("redirect_hosts") == frozenset({"www.adobe.com"})
+    check("S3 SHOULD-3: the detail request may only be redirected on the index's own host", redirect_bound)
+
+    def x5_host():
+        bad = {INDEX: index_html([li("26.002.2xxxx Planned update, Oct 06, 2026",
+                                     "https://evil.example/devnet-docs/acrobatetk/tools/ReleaseNotesDC/c/x.html"),
+                                  li("25.001.211xx Planned update, Feb 02, 2026",
+                                     "http://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/c/y.html")])}
+        out, t = run_fetch(bad, pids=(P,))
+        return not [u for u in details(t) if "helpx" not in u] and \
+            [r["reason"] for r in out[P][1]["listing_refusals"]] == [aa.REFUSE_PLACEHOLDER_NO_LINK] * 2
+    check("S4 X5: a link with the release-notes PATH on another host, or over http, is never followed", x5_host)
+
+    def x9_token():
+        scan = {P: {aa.PLACEHOLDER_MEMO_KEY: {oct_url: {"token": "25.001.211xx", "builds": [["25.001.21151", "Windows"]],
+                                                         "read_at": iso(NOW)}}}}
+        at(NOW)
+        out, t = run_fetch({INDEX: index_html([OCT]), oct_url: split}, pids=(P,), scan=scan)
+        return details(t) == [oct_url] and ("25.001.21151", "Windows") not in versions(out[P][0]) \
+            and ("26.002.21996", "Windows") in versions(out[P][0])
+    check("S5 X9: a page remembered for a DIFFERENT placeholder token is not used to answer this one", x9_token)
+
+    def x10_error_clears():
+        state: dict = {"sources": {}}
+        st.update_source_success(state, P, checked_at="2026-12-02T18:00:00Z", duration_ms=1, adapter="adobe_acrobat",
+                                 fetched=3, written=0, skipped=3, primary_source_error="",
+                                 listing_refusals=[refusal_row("2026-10-06", True)])
+        st.update_source_error(state, P, checked_at="2026-12-03T18:00:00Z", duration_ms=1, adapter="adobe_acrobat",
+                               error="HTTP 503")
+        return not any(k in state["sources"][P] for k in st.LISTING_REFUSAL_FIELDS)
+    check("S6 X10: a failed check does not restate an earlier check's listing refusals", x10_error_clears)
+
+    def x14_note():
+        result = {"product_id": P, "candidate_count": 3, "written": [], "primary_source_error": "",
+                  "listing_refusals": [refusal_row("2026-10-06", True)], "adapter": "adobe_acrobat"}
+        rows = ih.source_rows({"sources": {P: {"last_health_note": "Fetch succeeded."}}},
+                              [{"product_id": P, "enabled": True, "ingestion": {"adapter": "adobe_acrobat"}}],
+                              [result], [])
+        return "produced no record" in rows[0]["health_note"] and "primary" not in rows[0]["health_note"].lower()
+    check("S7 X14: a dry run's row note for a listing refusal never blames a failed primary", x14_note)
+
+    def x16_primary():
+        import source_health_snapshot as shs
+        label = shs.status_for({"enabled": True, "ingestion": {"adapter": "adobe_acrobat"}},
+                               {"status": "partial", "listing_refused_count": 3, "last_records_fetched": 3,
+                                "last_checked_at": "2026-12-02T18:00:00Z", "primary_source_error": "HTTP 403"}, "")
+        return label == ("Partial", "Primary official source failed; fallback source only")
+    check("S8 X16: when the primary really failed the snapshot says so, whatever refusals are listed", x16_primary)
+
+    def x19_fallback_keeps():
+        fallback = "https://helpx.adobe.com/security/products/acrobat.html"
+        out, _t = run_fetch({INDEX: index_html([OCT]), fallback: index_html([NORMAL])}, pids=(P,), limit=None)
+        records, probe = out[P]
+        return versions(records) == [("26.002.22031", "Windows, macOS")] and \
+            [r["record_id"] for r in probe["listing_refusals"]] == [f"adobe:{P}:continuous:26.002.2xxxx"]
+    check("S9 X19: the primary index's refusals survive when a fallback candidate answers", x19_fallback_keeps)
+
+    def sibling_refused():
+        # Two placeholder rows whose pages (remembered) name the SAME build: the second row used to vanish as
+        # `seen` with neither record nor refusal.
+        early_url = FOLDER + "continuous/dccontinuousoct2026early.html"
+        early = li("26.002.2xxxx Planned update, Oct 01, 2026", "continuous/dccontinuousoct2026early.html")
+        memo = {u: {"token": "26.002.2xxxx", "builds": [["26.002.21996", "Windows, macOS"]], "read_at": iso(NOW)}
+                for u in (oct_url, early_url)}
+        at(NOW)
+        out, t = run_fetch({INDEX: index_html([NORMAL, OCT, early])}, pids=(P,), scan={P: {aa.PLACEHOLDER_MEMO_KEY: memo}})
+        records, probe = out[P]
+        return (versions(records) == [("26.002.22031", "Windows, macOS"), ("26.002.21996", "Windows, macOS")]
+                and details(t) == [] and [(r["reason"], r["release_date"]) for r in probe["listing_refusals"]]
+                == [(aa.REFUSE_PLACEHOLDER_NAMES_LISTED, "2026-10-01")])
+    check("S10 NIT (was silent): a placeholder whose build an earlier row already produced is REFUSED with a reason, "
+          "not skipped as seen", sibling_refused)
+
+    def mac_sibling_refused():
+        # The placeholder row comes FIRST, so the listed 22031 is not yet `seen`: only the listed-build rule catches it.
+        mixed = detail_html("26.002.21996", "26.002.22031")
+        out, _t = run_fetch({INDEX: index_html([OCT, NORMAL]), oct_url: mixed}, pids=(P,))
+        return ("26.002.21996", "Windows") not in versions(out[P][0]) and             [r["reason"] for r in out[P][1]["listing_refusals"]] == [aa.REFUSE_PLACEHOLDER_NAMES_LISTED]
+    check("S11 NIT: a macOS table naming a build the index lists for another release refuses the row", mac_sibling_refused)
+
+    def two_links():
+        row = ('<li><p><a href="continuous/dccontinuousoct2026qfe.html">26.002.2xxxx Planned update, Oct 06, 2026</a> '
+               '<a href="continuous/dccontinuousoct2026.html">notes</a></p></li>')
+        out, t = run_fetch({INDEX: index_html([row]), oct_url: split}, pids=(P,))
+        return not [u for u in details(t) if "helpx" not in u] and \
+            [r["reason"] for r in out[P][1]["listing_refusals"]] == [aa.REFUSE_PLACEHOLDER_LINKS]
+    check("S12 NIT: a row linking two different pages is refused (no first-href guess, no request)", two_links)
+
+
 def run() -> int:
     original = aa.fetch_text
     try:
         part_r()
         part_p()
         part_h()
+        part_m()
+        part_s()
     finally:
         aa.fetch_text = original
+        if _ORIGINAL_NOW is not None:
+            aa._now = _ORIGINAL_NOW
         aa_reset = getattr(aa, "reset_process_state", None)
         if aa_reset:
             aa_reset()

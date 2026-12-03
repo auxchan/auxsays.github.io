@@ -122,6 +122,10 @@ def status_for(source: dict[str, Any], source_state: dict[str, Any], last_error:
     refused = int(source_state.get("refused_record_count") or 0)
     if refused:
         return "Partial", f"{refused} official record(s) refused: invalid publication date"
+    if listed_refused and explicit in ("healthy", "no_results"):
+        # K4 / MUST-1: refusals OLDER than the newest release produced leave the status alone but stay
+        # visible here (e.g. Acrobat 25.001.20xx, whose placeholder mask no real build fits).
+        return "Active", f"{listed_refused} older listed release(s) refused: build not established"
 
     if checked and fetched == 0 and written == 0:
         # A successful run with no extracted/written records is not a degraded

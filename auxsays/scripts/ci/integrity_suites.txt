@@ -1044,7 +1044,7 @@ auxsays/scripts/tests/test_acrobat_rotation_coverage.py = 61
 # is resolved from its own detail page or refused with a reason, the follow off by default, <= 1 request a run,
 # inside the release-notes folder, memoised; a listed-but-refused release or a failed primary reads `partial` in
 # the bucket, a dry run and the public snapshot. Old code: 3/27. One mutant per guarantee (listed in the PR).
-auxsays/scripts/tests/test_acrobat_health_truth.py = 27
+auxsays/scripts/tests/test_acrobat_health_truth.py = 45
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
