@@ -341,14 +341,87 @@ def likely_developer_only(issue: dict[str, Any]) -> bool:
     return any(term in combined for term in developer_terms) and not any(term in combined for term in end_user_terms)
 
 
+# --- The bug-report form as structural evidence of a concrete problem -------------------------------
+#
+# Every obs-studio issue is filed through ONE issue form (obsproject/.github, ISSUE_TEMPLATE/
+# bug_report.yaml; blank issues are disabled). GitHub renders each answer under its field label as a
+# `### <label>` heading, and an empty optional field as `_No response_`. Two of the form's fields
+# make a report concrete by what they ARE, not by the words in them:
+#   - "OBS Studio Log URL": "the obsproject.com URL ... to the OBS log file where this issue
+#     occurred" (the crash-log field likewise). An obsproject.com/logs/ link there is the log of
+#     the session the reporter says it happened in, uploaded from OBS's own Help menu.
+#   - "Current Behavior": "What actually happened?" -- the reporter's own account of the observed
+#     behaviour, a separate answer from "Expected Behavior". Older issues carry one "Behavior" field.
+# The keyword list alone missed reports that describe a real, logged malfunction in ordinary words
+# ("I am signed out of Twitch", "only update every 3 or 4 seconds", "a pop happens in audio"): 6 of
+# 60 valid benchmark reports, and 9 of 26 counted reference issues admitted before the list existed.
+# Nothing here reads WHICH words the answers use: only that the answers exist, where the form puts
+# them. The length floor is a count of letters in any script, so it does not favour English.
+#
+# A forum post never reaches this path: obs_forum_source collapses all whitespace, so a forum body
+# has no line that starts a `###` heading.
+_FORM_SECTION_RE = re.compile(r"^###[ \t]+(.+?)[ \t]*$", re.M)
+_FORM_LOG_FIELDS = ("obs studio log url", "obs studio crash log url")
+_FORM_OBSERVED_FIELDS = ("current behavior", "behavior")
+_FORM_EXPECTED_FIELD = "expected behavior"
+_OBS_LOG_LINK_RE = re.compile(r"https?://(?:www\.)?obsproject\.com/logs/[A-Za-z0-9_-]{6,}", re.I)
+_FORM_NO_RESPONSE_RE = re.compile(r"_no response_", re.I)
+_FORM_MARKUP_RE = re.compile(r"<[^>]*>|!?\[[^\]]*\]\([^)]*\)|https?://\S+", re.I)
+_LETTER_RE = re.compile(r"[^\W\d_]", re.U)
+# "i dont have this option" has 18 letters; "n/a", ".", "no need" and an image-only answer have
+# fewer than 12, and none of them states what happened.
+MIN_OBSERVED_LETTERS = 12
+
+
+def form_sections(body: str) -> dict[str, str]:
+    """The issue form's answers, keyed by lower-cased field label. The FIRST heading of a label
+    wins, so a reporter's later `### Behavior` heading inside an answer cannot replace the form's."""
+    text = str(body or "").replace("\r\n", "\n")
+    marks = list(_FORM_SECTION_RE.finditer(text))
+    sections: dict[str, str] = {}
+    for index, mark in enumerate(marks):
+        end = marks[index + 1].start() if index + 1 < len(marks) else len(text)
+        sections.setdefault(mark.group(1).strip().lower(), text[mark.end():end].strip())
+    return sections
+
+
+def _answer_letters(answer: str) -> str:
+    """The letters of a form answer once the form's empty marker, HTML tags (an attached
+    image), markdown images/links and bare URLs are removed: what the reporter actually wrote."""
+    text = _FORM_NO_RESPONSE_RE.sub(" ", answer or "")
+    text = _FORM_MARKUP_RE.sub(" ", text)
+    return "".join(_LETTER_RE.findall(text)).casefold()
+
+
+def form_states_logged_observation(issue: dict[str, Any]) -> bool:
+    """True when the issue is a filled bug-report form whose log field links the obsproject.com
+    log of the session the problem occurred in AND whose observed-behaviour answer states, in at
+    least MIN_OBSERVED_LETTERS letters, something other than its expected-behaviour answer."""
+    sections = form_sections(str(issue.get("body") or ""))
+    if not any(_OBS_LOG_LINK_RE.search(sections.get(field, "")) for field in _FORM_LOG_FIELDS):
+        return False
+    observed = next((sections[field] for field in _FORM_OBSERVED_FIELDS if field in sections), "")
+    observed_letters = _answer_letters(observed)
+    if len(observed_letters) < MIN_OBSERVED_LETTERS:
+        return False
+    return observed_letters != _answer_letters(sections.get(_FORM_EXPECTED_FIELD, ""))
+
+
 def describes_concrete_issue(issue: dict[str, Any]) -> bool:
-    """True only when the report names a concrete user-facing problem (crash, install/
-    update failure, capture/encoder/audio/hotkey/plugin regression, performance
-    regression, workflow breakage, etc.). Generic questions ("anyone having issues?",
-    "is this safe?"), generic dislike ("this version sucks"), release announcements, and
-    changelog/official-notes text carry no problem indicator and return False."""
+    """True when the report names a concrete user-facing problem, by either of two routes:
+
+    - its title or body uses the problem vocabulary (CONCRETE_ISSUE_TERMS: crash, install/update
+      failure, capture/encoder/audio/hotkey/plugin regression, performance regression, ...); or
+    - it is a filled bug-report form that links the session log and says what actually happened
+      (`form_states_logged_observation`), whatever words it uses to say so.
+
+    Generic questions ("anyone having issues?", "is this safe?"), generic dislike ("this version
+    sucks"), release announcements, and changelog/official-notes text satisfy neither and return
+    False. The second route only ADDS reports: it never refuses one the first route accepts."""
     title, body, labels, scrubbed_body = issue_text(issue)
-    return bool(CONCRETE_ISSUE_RE.search(f"{title} {scrubbed_body}"))
+    if CONCRETE_ISSUE_RE.search(f"{title} {scrubbed_body}"):
+        return True
+    return form_states_logged_observation(issue)
 
 
 def release_date_gate(issue: dict[str, Any], release_date) -> str | None:

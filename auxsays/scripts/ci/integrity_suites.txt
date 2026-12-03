@@ -309,6 +309,13 @@ auxsays/scripts/tests/test_live_promotion.py = 52
 auxsays/scripts/tests/test_frontmatter_roundtrip.py = 99
 auxsays/scripts/tests/test_normalize_davinci_version.py = 53
 auxsays/scripts/tests/test_obs_consensus_acceptance.py = 27
+# The OBS concreteness gate refused real, logged reports written without a word from its list. A
+# filled bug-report form now counts as concrete by structure: an obsproject.com session log in the
+# log or crash-log field plus a substantive "What actually happened?" answer that differs from the
+# expected one. Pins the route, each of its conditions, markup and placeholder answers, the first
+# heading winning, letters in any script, the forum never reaching it, the word route unchanged,
+# and the later gates still applying.
+auxsays/scripts/tests/test_obs_form_observation_gate.py = 32
 auxsays/scripts/tests/test_obs_consensus_projection.py = 50
 # AUX-129: the audited-withdrawal tool labelled OBS #13518 (an install failure, still counted) "version
 # works". Pins that a hoped-for, expected, conditional or requested outcome is not a working claim for
