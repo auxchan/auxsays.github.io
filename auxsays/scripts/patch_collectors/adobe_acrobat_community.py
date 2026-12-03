@@ -133,7 +133,7 @@ def _tracked_builds_named(text: str, product_id: str, target: str,
     numbers -- dates, error codes, OS versions -- and only a real patch identity should make a
     report ambiguous about which patch it is about.
 
-    Alias-aware (K3): the version matcher accepts a build through its spellings ("26.1.21691",
+    Alias-aware: the version matcher accepts a build through its spellings ("26.1.21691",
     "2026.001.21771"), so this set must see the same spellings. Reading only the canonical string
     let a report that named a SECOND build in installer form pass as a single-build report.
     """
@@ -328,7 +328,7 @@ ACROBAT_STRONG_ISSUE_RE = re.compile(
     r"|regression|broke\s+after|broken\s+after|stopped\s+working\s+after|no\s+longer\s+works)\b",
     re.I,
 )
-# K3 (benchmark F07). Three real post-update reports passed every other gate and were refused as
+# Three real post-update reports passed every other gate and were refused as
 # not-a-real-issue: a performance regression ("incredibly laggy" scrolling), a present-tense failure
 # ("the Share window constantly stops working") and a persistence report ("updated to 26.001.21691
 # but this hasn't fixed this issue"). "a new bug has occurred" is the reporter naming a regression in
@@ -443,7 +443,7 @@ _ADOBE_BUG_RE = re.compile(r"/bug-reports?[-\w]*/[\w%-]+/\d+", re.I)
 # segments, trailing numeric topic id). Board roots (/questions-9) and categories (/acrobat-7)
 # have no second slug-id segment and are correctly rejected.
 #
-# K3: the board segment may itself contain hyphens ("/bug-reports-601/", the Adobe bug board the
+# The board segment may itself contain hyphens ("/bug-reports-601/", the Adobe bug board the
 # Premiere lane already accepts) or be a percent-encoded localized board name ("/%E8%B3%AA%E5%95%8F-114/",
 # the Japanese questions board). Both are thread URLs of the same platform; the old segment rule
 # (letters and digits only) refused them as unspecific. A member profile ("/members/<name>-<id>")

@@ -41,16 +41,12 @@ from .target_outcome import (
     AFFECTED,
     FIXED,
     NONE,
+    REFERENCE,
     ROLLBACK,
     WORKING,
     Outcome,
     classify_target_outcome,
 )
-
-# A build position the header scan treats as a contrast that is NOT a veto: "Initial version: X"
-# names where an upgrade started. It never blames X and never clears it either; X simply has no
-# failing role, so a report that also names the updated build does not count on X.
-BASELINE = "baseline_reference"
 
 _SEP = r"\s*(?::|\s[-–]\s)"          # "Label: X" or "Label - X"
 
@@ -71,11 +67,20 @@ _ROLLBACK_LABEL = re.compile(
     r"\b(?:(?:previous|prior|older|earlier|last)\s+(?:known\s+)?(?:good|working)\s+(?:versions?|builds?)"
     r"|(?:previous|prior|older|earlier|last)\s+(?:versions?|builds?)\s+(?:working|ok|okay|fine|good))"
     + _SEP, re.I)
-_BASELINE_LABEL = re.compile(
-    r"\b(?:initial|original|old|starting)\s+(?:versions?|builds?|installation|install)" + _SEP, re.I)
 
-_LABELS = ((_ROLLBACK_LABEL, ROLLBACK), (_WORKING_LABEL, WORKING),
-           (_CURRENT_LABEL, AFFECTED), (_BASELINE_LABEL, BASELINE))
+_LABELS = ((_ROLLBACK_LABEL, ROLLBACK), (_WORKING_LABEL, WORKING), (_CURRENT_LABEL, AFFECTED))
+
+# ANY label-shaped token ("Unaffected: ", "Fine on: ", "Last known good: ", "Initial version: ",
+# "Windows - ") ends the scope of the header before it. The scope must not depend on recognising the
+# next label: a cue list of label names would let "Affected versions: A  Unaffected: B" blame B
+# because "Unaffected:" is not on the list. An unrecognised label gives its builds no role at all.
+_ANY_LABEL = re.compile(r"(?:^|(?<=[\s,;(]))[A-Za-z][A-Za-z' ]{0,30}?(?::|\s[-–])\s")
+# "Updated version:" / "New version:" / "Current version:" blames only in a post that does not say the
+# problem is resolved: "Crashed on A. Issue resolved. Updated version: B" names B as the fix.
+_STATE_LABEL = re.compile(r"^(?:updated|new|newer|current)\b", re.I)
+_RESOLVED = re.compile(
+    r"(?<!not )(?<!never )(?<!not been )\b(?:fixed|resolved|solved|works\s+(?:again|now)|working\s+again"
+    r"|(?:is|are|was|were)\s+gone|went\s+away)\b", re.I)
 
 # A header governs builds only this far after it: a list, not the rest of the post.
 _LABEL_REACH = 200
@@ -86,6 +91,19 @@ _NEGATION = re.compile(r"\b(?:no|none|nothing|not|never|neither|nor)\b", re.I)
 
 _STOP = r"[^.;!?\n]"
 _T = "%T"
+# The gap after the target in a target-first failure cue. It never crosses into another clause: a
+# comma (unless the clause goes on about the same subject, ", it ..."), a subordinating or contrastive
+# conjunction, or a new subject ("the new update"). "Rolled back to X because the new update will not
+# launch" and "X runs fine, the new update will not launch" say nothing failing about X.
+_CLAUSE_BREAK = (r"(?:,(?!\s*(?:and\s+)?it\b)"
+                 r"|\b(?:because|since|as|so|while|but|whereas|although|though)\b"
+                 r"|\bthe\s+(?:new|newer|newest|latest|next|other)\b)")
+_GAP = rf"(?:(?!{_CLAUSE_BREAK}){_STOP})"
+# Reported speech: a failure someone ELSE describes is not the author's report about that build.
+# "Someone in another thread said X will not launch. Mine is Y" never assigns X a failing role.
+_REPORTED = re.compile(
+    r"\b(?:said|says|saying|mentioned|mentions|claim(?:s|ed)?|according\s+to|another\s+(?:user|thread|post)"
+    r"|other\s+(?:users|threads|posts)|someone\s+else|(?<!i )(?<!we )reported)\b", re.I)
 
 # --- inline cues the shared classifier does not hold ---------------------------------------------
 
@@ -121,7 +139,7 @@ _FIXED_AFTER = [
 ]
 # Failure statements the shared cue list lacks: launch failures and "stopped working since X".
 _CURRENT_CUES = [
-    (rf"{_T}{_STOP}{{0,45}}?\b(?:will\s+not|cannot|can\s+not|refuses?\s+to|refused\s+to|fails?\s+to|failed\s+to)"
+    (rf"{_T}{_GAP}{{0,45}}?\b(?:will\s+not|cannot|can\s+not|refuses?\s+to|refused\s+to|fails?\s+to|failed\s+to)"
      rf"\s+(?:launch|open|start|install|print|load|save)\b", "target_then_launch_failure"),
     # "Reader won't open after automatically updating to version 26.003.22110": the mirror direction.
     (rf"\b(?:will\s+not|cannot|can\s+not|refuses?\s+to|fails?\s+to|failed\s+to)\s+(?:launch|open|start|print|load)\b"
@@ -136,12 +154,14 @@ _CURRENT_CUES = [
     (rf"\b(?:stopped\s+working|no\s+longer\s+works?|stopped\s+(?:print|open|load|launch)\w*)"
      rf"{_STOP}{{0,20}}?\b(?:since|after|with|in|on)\b{_STOP}{{0,20}}?{_T}", "stopped_since_target"),
     # "I also tried 2025.001.20997, it also didn't work" (written out: "did not work").
-    (rf"\btried\b{_STOP}{{0,20}}?{_T}{_STOP}{{0,30}}?\b(?:did|does|do|was|is)\s+not\s+(?:work|install|launch|open)\w*",
+    (rf"\btried\b{_STOP}{{0,20}}?{_T}{_GAP}{{0,30}}?\b(?:did|does|do|was|is)\s+not\s+(?:work|install|launch|open)\w*",
      "tried_target_did_not_work"),
-    (rf"{_T}{_STOP}{{0,30}}?\b(?:did|was|is|were)\s+not\s+work(?:ing)?\b", "target_did_not_work"),
+    (rf"{_T}{_GAP}{{0,30}}?\b(?:did|was|is|were)\s+not\s+work(?:ing)?\b", "target_did_not_work"),
 ]
 # "the latest version (25.001.21111)" in a problem report names the build the author runs. Never
-# when the same sentence says it fixed or cleared the problem.
+# in a question ("Should I install the latest version (X)?"), never under negation ("I have not
+# installed the latest version (X) yet"), and never when that sentence or the next says it fixed or
+# cleared the problem.
 _LATEST = rf"\b(?:latest|current|newest)\s+(?:versions?|builds?|update)\s*\(?\s*{_T}"
 _LATEST_CLEARED = re.compile(
     r"\b(?:fix\w*|resolv\w*|solv\w*|gone|works?\s+(?:fine|again|now|ok)|no\s+(?:longer|more)|cleared)\b",
@@ -157,6 +177,15 @@ _RUNNING_FRAME = re.compile(r"\b(?:is|am|are|was|were)\s+(?:on|running|using)\b"
 _NEGATED_FAILURE = re.compile(
     r"\b(?:not|never|no\s+longer|no\s+more)\s+(?:\w+\s+)?(?:crash\w*|fail\w*|hang\w*|freez\w*|break\w*|broke\w*)",
     re.I)
+# "Version attempting to install: 25.0 (e.g. 2500121208)": the example spells out the author's OWN
+# build, so it is not an illustrative reference (the shared "(e.g. X)" cue, written for "(e.g.
+# 32.2.0)" in a how-to). Exempt only a parenthetical "(e.g. X)" that follows, in the same sentence,
+# the author's own shorter version of X's major line or an install/update failure statement.
+_EG_PAREN = r"\(\s*(?:e\.?\s?g\.?|for\s+example)\s*[,:]?\s*"
+_OWN_FAMILY = re.compile(r"\b(\d{1,4})(?:\.\d{1,3})?\s*$")
+_INSTALL_FAILURE = re.compile(
+    r"\b(?:(?:fails?|failed|failing|unable|cannot|can\s+not|will\s+not|refuses?)\s+(?:to\s+)?"
+    r"(?:install|update|deploy)\w*|install(?:ation|er|s)?\s+(?:fails?|failed|errors?))\b", re.I)
 
 _CONTRACTIONS = (
     (re.compile(r"\bwon['’]t\b", re.I), "will not"),
@@ -225,14 +254,41 @@ def _is_question(text: str, end: int) -> bool:
     return bool(closer) and closer.group(0) == "?"
 
 
+def _sentence_lead(text: str, start: int) -> str:
+    """The part of the sentence before ``start``."""
+    return re.split(r"[.;!?\n](?=\s|$)", text[:start])[-1]
+
+
+def _is_reported(text: str, start: int) -> bool:
+    return bool(_REPORTED.search(_sentence_lead(text, start)))
+
+
+def _example_is_own_build(text: str, target: str) -> bool:
+    """True when a "(e.g. X)" spells out the author's own build rather than illustrating one."""
+    major = target.split(".", 1)[0].lstrip("0") or "0"
+    for match in re.finditer(_EG_PAREN + re.escape(target), text, re.I):
+        if _is_question(text, match.end()):
+            continue
+        lead = _sentence_lead(text, match.start())
+        family = _OWN_FAMILY.search(lead)
+        if family and (family.group(1).lstrip("0") or "0") in (major, "20" + major):
+            return True
+        if _INSTALL_FAILURE.search(lead):
+            return True
+    return False
+
+
 def header_role(text: str, target: str) -> tuple[str, str]:
     """(role, excerpt) that a structured header gives ``target``, or (NONE, "").
 
     Every occurrence of the target is checked; contradictory roles across occurrences give NONE.
     """
     labels = []
+    resolved = bool(_RESOLVED.search(text))
     for pattern, role in _LABELS:
         for match in pattern.finditer(text):
+            if role == AFFECTED and resolved and _STATE_LABEL.match(match.group(0)):
+                continue        # still label-shaped: it ends the scope of the header before it
             labels.append((match.start(), match.end(), role))
     if not labels:
         return NONE, ""
@@ -248,7 +304,7 @@ def header_role(text: str, target: str) -> tuple[str, str]:
             if occ.start() >= next_start:
                 continue
             scope = text[end:occ.start()]
-            if len(scope) > _LABEL_REACH or _SENTENCE_END.search(scope):
+            if len(scope) > _LABEL_REACH or _SENTENCE_END.search(scope) or _ANY_LABEL.search(scope):
                 continue
             first = re.search(r"(?<![0-9.])\d{2,4}\.\d{1,3}\.\d{4,6}", text[end:])
             if first is None or first.start() > _LABEL_FIRST_BUILD:
@@ -298,13 +354,18 @@ def acrobat_target_outcome(text: str, target: str, tracked: Iterable[str],
     # 3. The shared classifier, on the normalized text with the collaboration idiom neutralised.
     shared_view = _COLLAB_IDIOM.sub(lambda m: m.group(1) + " assisting", body)
     shared = classify_target_outcome(shared_view, identity)
+    if shared.outcome == REFERENCE and _example_is_own_build(body, identity):
+        shared = Outcome(NONE, "example_spells_own_build", shared.excerpt)
     current = next(((basis, match) for basis, match in _find(_CURRENT_CUES, body, identity)
-                    if not _is_question(body, match.end())), None)
+                    if not _is_question(body, match.end()) and not _is_reported(body, match.start())),
+                   None)
     if shared.vetoes:
         # R3, as the shared module applies it to its own cues: an explicit failure statement about
-        # the target beats an excluding one. "will not open in Protected Mode on 26.001.21771, works on
-        # 26.001.21745" read as "21771, works" -- the shared cue reaches the NEXT clause's verb.
-        if current is not None:
+        # the target beats a WORKING cue. "will not open in Protected Mode on 26.001.21771, works on
+        # 26.001.21745" read as "21771, works" -- the shared cue reaches the NEXT clause's verb. Only
+        # a working cue: a rollback, fix or reference statement is never overridden ("Rolled back to
+        # X because the new update will not launch" keeps X a rollback target).
+        if current is not None and shared.outcome == WORKING:
             return Outcome(AFFECTED, current[0], " ".join(current[1].group(0).split())[:160])
         if not (shared.basis == "works_on_target" and _RUNNING_FRAME.search(shared.excerpt)):
             return shared
@@ -315,14 +376,18 @@ def acrobat_target_outcome(text: str, target: str, tracked: Iterable[str],
     if current is not None:
         return Outcome(AFFECTED, current[0], " ".join(current[1].group(0).split())[:160])
     for match in re.finditer(_LATEST.replace(_T, re.escape(identity)), body, re.I):
-        sentence_end = re.search(r"[.!?](?=\s|$)", body[match.end():])
-        rest = body[match.end():match.end() + (sentence_end.start() if sentence_end else len(body))]
+        lead = _sentence_lead(body, match.start())
+        if _is_question(body, match.end()) or _NEGATION.search(lead) or _REPORTED.search(lead):
+            continue
+        # The rest of this sentence and the whole next one: "The latest version (X) is out. It fixed
+        # the crash." names X as the fix.
+        ends = list(re.finditer(r"[.!?](?=\s|$)", body[match.end():]))
+        stop = ends[1].start() if len(ends) > 1 else len(body) - match.end()
+        rest = body[match.end():match.end() + stop]
         if not _LATEST_CLEARED.search(rest):
             return Outcome(AFFECTED, "latest_version_is_target", " ".join(match.group(0).split())[:160])
 
     # 5. A failing-role header ("Affected versions:", "Updated version:").
     if header == AFFECTED:
         return Outcome(AFFECTED, "header_affected", header_excerpt)
-    if header == BASELINE:
-        return Outcome(NONE, "header_baseline", header_excerpt)
     return Outcome(NONE, "no_outcome_language", "")
