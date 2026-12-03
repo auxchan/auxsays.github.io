@@ -980,14 +980,20 @@ def reddit_search_candidates(
 
 # --- acceptance ---------------------------------------------------------------
 
-def _target_role(report_text: str, product_id: str, target: str):
+def _tracked_versions(product_id: str) -> list[str]:
+    """Every build this product tracks. `generated_records` parses the front matter of the whole
+    generated corpus on every call, so a candidate reads it ONCE and hands the list to each gate."""
+    return [str(record.update_version or "").strip() for record in generated_records(product_id)]
+
+
+def _target_role(report_text: str, product_id: str, target: str, tracked: list[str] | None = None):
     """The role the report gives ``target`` (lib/acrobat_build_roles.py), read over every spelling
     of every build this product tracks. Naming the build is not the same as blaming it:
     "26.001.21745 works fine, it is .21789 that crashes", "rolled back to 26.001.21745", "The
     integration worked correctly with: ... 26.1.21691" and "the last update I was able to install
     successfully is 22.002.20212" all name a build as the one that WORKS. This is the defect PR #79
     fixed for OBS and DaVinci; the Acrobat role rules sit on top of that shared classifier."""
-    tracked = [str(record.update_version or "").strip() for record in generated_records(product_id)]
+    tracked = list(tracked) if tracked is not None else _tracked_versions(product_id)
     return acrobat_target_outcome(report_text, target, tracked, acrobat_version_aliases)
 
 
@@ -1099,7 +1105,8 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     # and both say the OPPOSITE of what counting them would publish. This is the defect PR #79
     # fixed for OBS and DaVinci; the shared-build relaxation above widens acceptance, so the veto
     # has to be in place with it, not after it. Silence and any affirmative statement pass through.
-    elif (role := _target_role(report_text, product_id, record.update_version)).vetoes:
+    elif (role := _target_role(report_text, product_id, record.update_version,
+                               tracked := _tracked_versions(product_id))).vetoes:
         reason = f"version_named_but_{role.outcome}"
     # MULTIPLE BUILDS NAMED. A person comparing versions names several: the one that broke, the one
     # they want to revert to, the one a release note mentions, the one they were on before. The
@@ -1110,7 +1117,7 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     # named, silence is no longer enough: the report has to say THIS build is the one failing --
     # inline, or by listing it under a failing-role header ("Affected versions:", "Updated
     # version:"). A report that blames two builds counts on each; a contrast build counts on none.
-    elif (len(_tracked_builds_named(report_text, product_id, record.update_version)) > 1
+    elif (len(_tracked_builds_named(report_text, product_id, record.update_version, tracked)) > 1
           and role.outcome != OUTCOME_AFFECTED):
         reason = "multiple_builds_named_target_not_blamed"
     elif not _url_specific(str(row.get("source_url") or ""), source_type):
