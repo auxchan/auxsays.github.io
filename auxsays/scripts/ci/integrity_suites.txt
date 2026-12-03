@@ -740,6 +740,17 @@ auxsays/scripts/tests/test_import_assessment_output.py = 32
 # nothing safer or recommended, nothing in the note's four checked fields, no third caution. The way forward keeps
 # its G87 variants. Corpus-wide properties are one check each. Needs ruby + liquid.
 auxsays/scripts/tests/test_fixed_in_placement_g95.py = 27
+# K7: the fail-closed "what breaks / who is affected / what you can do" block. Pins three slots in a fixed order with
+# cited lines or exactly "Not established."; the install-code line (the same code in two or more counted rows read by
+# the install-context readers, copies dropped, every row a separate report by its stored fact, crash/bugcheck context
+# and another update's failure refused; Acrobat's specific installer code; DaVinci none); Windows Release Health read
+# from the servicing line's newest record only (frozen counters and older roll-ups ignored, a tie and an unreadable
+# bullet fail closed, a cut-short roll-up lists no originating builds, each line its own); the reviewed-finding,
+# withdrawal and vendor-notes pointers; the newer-release caution naming whose release it is (the old wording
+# refused, the known-issue flag unchanged); the guard QA runs (each refusal and each forbidden word written out);
+# the shipped include and layout rendered with the liquid gem; the status-link template; and this tree (one check
+# per property, so evidence growth cannot change this count). Needs ruby + liquid.
+auxsays/scripts/tests/test_explanation_k7.py = 34
 
 # Premiere discovery ROUTING, and the health semantics that keep it honest. The nine-method flat
 # loop cost 546.8s over 219 HTTP requests for two records; wayback alone was 408.5s and reddit

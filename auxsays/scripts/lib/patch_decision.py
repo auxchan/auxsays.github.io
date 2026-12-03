@@ -65,7 +65,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from typing import Any
+from typing import Any, Mapping
 
 # Three leaves of `lib`, standard library only: the report-URL identity every count and live check uses, the
 # vocabularies a row must carry to be published, and the stored duplicate-group fact of a row (G68). None
@@ -1358,3 +1358,414 @@ def decision_label(product_id: str, version: str, consensus_label: str = "", cou
     rec.setdefault("product_id", product_id)
     rec.setdefault("update_version", version)
     return decide(rec, valid_reasons=valid_reasons, lifecycle=lifecycle, counted_rows=counted_rows).verdict
+
+
+# ===================================================================================== K7: the explanation block
+# WHAT A VISITOR CAN ACT ON (benchmark F08: 1 of 18 pages said what breaks, who is affected and what to do). Three
+# fixed slots, in this order, each holding only lines that cite a STORED STRUCTURED FACT, or exactly "Not
+# established.". Nothing here summarises report text, nothing reads issue_bucket, theme, severity, platform,
+# sentiment, a stored title or a producer candidate, and nothing here decides or changes a verdict or a count: the
+# block is worded from the decision the gate already prints and from the page's canonical counted rows.
+#
+# The closed list of bases (anything else is "Not established."):
+#   install_error_code    the SAME install error code, read by the install-context readers
+#                         (verdict_reason_producer.windows_install_row / acrobat_install_row: the row names this
+#                         update, install wording owns the code, crash and bugcheck context refused), in
+#                         EXPLAIN_MIN_ROWS or more of the page's counted rows that are separate reports
+#                         (verdict_reason_producer.same_reporter finds no copy among them, and independent_reports
+#                         counts each one). Worded as a count of counted reports, never of users or incidents:
+#                         no reporter identity is stored, so nothing here can say who or how many people.
+#   reviewed_finding      a pointer to the reviewed reason the verdict line prints, with its reviewed scope and,
+#                         where the verdict box prints it, where the problem was fixed.
+#   official_withdrawal   the verified lifecycle entry behind an AVOID: whom the withdrawal covers (new
+#                         installations) and the replacement the vendor names. Its reason is not stored, so it
+#                         never fills "What breaks".
+#   vendor_line_status    Windows Release Health for the page's SERVICING LINE, read from the roll-up stored on that
+#                         line's newest record (the only record the adapter keeps it on): the active-issue count
+#                         for the version as a whole, the date it was checked, the builds Microsoft says the active
+#                         issues began in (each placed relative to this page's build), and a resolved issue that
+#                         began in this build. Never an issue title or description: publication of Microsoft's
+#                         text is not permitted on record (evidence_overview.PUBLICATION_PERMITTED_HOSTS). Never the
+#                         per-record counters: they freeze when a record stops being the newest.
+#   vendor_notes_declared a pointer to the vendor warning the verdict box already prints (G85).
+EXPLAIN_RULE = "explanation-1"
+EXPLAIN_SLOTS = ("What breaks", "Who is affected", "What you can do")
+EXPLAIN_NOT_ESTABLISHED = "Not established."
+BASIS_INSTALL_CODE = "install_error_code"
+BASIS_REVIEWED_FINDING = "reviewed_finding"
+BASIS_WITHDRAWAL = "official_withdrawal"
+BASIS_LINE_STATUS = "vendor_line_status"
+BASIS_NOTES_DECLARED = "vendor_notes_declared"
+EXPLAIN_BASES = (BASIS_INSTALL_CODE, BASIS_REVIEWED_FINDING, BASIS_WITHDRAWAL, BASIS_LINE_STATUS,
+                 BASIS_NOTES_DECLARED)
+EXPLAIN_MIN_ROWS = 2
+EXPLAIN_MAX_CODES = 3
+ACROBAT_PRODUCTS = frozenset({"adobe-acrobat-pro", "adobe-acrobat-reader"})
+EXPLAIN_CODE = {
+    WINDOWS: "{k} of the {n} counted reports say installing this update fails with error {code}.",
+    "acrobat": "{k} of the {n} counted reports say installing this version fails with installer error {code}.",
+}
+EXPLAIN_REVIEWED_WHAT = "A reviewed finding about this release is stated with the verdict above."
+EXPLAIN_REVIEWED_WHAT_MANY = "Reviewed findings about this release are stated with the verdict above."
+EXPLAIN_REVIEWED_WHO = "The reviewed finding stated with the verdict above applies {scope}."
+EXPLAIN_REVIEWED_FIXED = "The verdict above states that the reviewed problem was fixed in {product} {fixed_in}."
+EXPLAIN_WITHDRAWAL_WHO = "{vendor}'s withdrawal applies to new installations of {kb}."
+EXPLAIN_WITHDRAWAL_DO = "{vendor} names {replacement} as its replacement."
+EXPLAIN_LINE_STATUS = ("{vendor}'s release-health status for {product} {line} lists {issues} for that version as a "
+                       "whole, checked {date}.")
+EXPLAIN_LINE_ORIGINS = "By {vendor}'s account, {pronoun} began in {builds}."
+EXPLAIN_LINE_RESOLVED_HERE = "{vendor} marks a known issue that began in this build as resolved by {kb}."
+EXPLAIN_NOTES_DECLARED = ("{vendor}'s release notes for this release identify a known issue; see the vendor warning "
+                          "with the verdict above.")
+# Words no explanation line may use (K7 contract): a count of reports is not a count of people or incidents, and
+# AUXSAYS has not established that an update causes, or is safe from, anything.
+EXPLAIN_FORBIDDEN_RE = re.compile(r"\b(?:users?|people|persons?|independent(?:ly)?|confirmed|incidents?|safe|safer|"
+                                  r"causes?|caused|fixes|guarantee\w*)\b", re.I)
+# The Release Health status page of a Windows 11 version. The same template as the adapter's
+# `status_url_template` in _data/patch_ingestion_sources.yml (pinned equal by test_explanation_k7): a plain link,
+# never fetched here.
+RH_STATUS_URL = "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-{version_slug}"
+_RH_COUNTS_RE = re.compile(r"^Microsoft Release Health status \(official\) for Windows 11 (?P<line>[0-9]{2}H[12]): "
+                           r"(?P<active>\d+) active known issue\(s\), (?P<resolved>\d+) resolved, "
+                           r"(?P<safeguard>\d+) safeguard hold\(s\)\.", re.M | re.ASCII)
+_RH_MORE_RE = re.compile(r"^- …and \d+ more known issue", re.M)
+_BUILD_RE = re.compile(r"^(\d+)\.(\d+)$", re.ASCII)
+_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def _date_text(value: Any) -> str:
+    """"Dec 3, 2026" from a stored ISO timestamp, or "" (fails closed)."""
+    m = _ISO_DATE_RE.match(_text(value.isoformat() if hasattr(value, "isoformat") else value))
+    if not m:
+        return ""
+    year, month, day = m.group(1).split("-")
+    return f"{_MONTHS[int(month) - 1]} {int(day)}, {year}"
+
+
+def _issues_phrase(n: int, word: str = "active known issue") -> str:
+    return f"no {word}" if n == 0 else f"{n} {word}{'' if n == 1 else 's'}"
+
+
+def release_health_line_status(record: dict[str, Any] | None) -> dict[str, Any] | None:
+    """The Release Health roll-up stored on `record` (the NEWEST record of its servicing line: the caller decides
+    that), parsed with the producer's closed grammar, or None (fails closed). None when: no roll-up for exactly
+    this record's version, its header counts unreadable, no check date, or a bullet line that the row grammar
+    does not read. `origins_complete` is False when the roll-up was cut short or an active row is missing, so no
+    sentence may list where the active issues began."""
+    from . import verdict_reason_producer as producer  # noqa: PLC0415 - the one copy of the roll-up grammar
+    rec = record or {}
+    body = str(rec.get("official_patch_notes_body") or "")
+    version = _text(rec.get("update_version"))
+    header = producer._WIN_HEADER_RE.search(body)  # noqa: SLF001 - the producer's grammar, reused not copied
+    counts = _RH_COUNTS_RE.search(body)
+    checked = _date_text(rec.get("official_body_last_checked"))
+    if not header or not counts or header.start() != counts.start() or header.group(1) != version or not checked:
+        return None
+    tail = body[header.end():]
+    bullets = [line for line in tail.splitlines() if line.startswith("- ")]
+    rows = list(producer._WIN_ROW_RE.finditer(body, header.end()))  # noqa: SLF001
+    truncated = bool(_RH_MORE_RE.search(tail))
+    if len(rows) + (1 if truncated else 0) != len(bullets):
+        return None
+    issues = [{"state": m.group("state").lower(), "build": m.group("build") or "", "kb": m.group("kb") or "",
+               "resolved_by": m.group("resolved") or "", "statement": re.sub(r"\s+", " ", m.group(0)).strip()}
+              for m in rows]
+    active = int(counts.group("active"))
+    return {
+        "line": version,
+        "active": active,
+        "resolved": int(counts.group("resolved")),
+        "safeguard": int(counts.group("safeguard")),
+        "issues": issues,
+        "origins_complete": not truncated and sum(1 for i in issues if i["state"] == "active") == active,
+        "checked": checked,
+        "url": RH_STATUS_URL.format(version_slug=version.lower()),
+        "record": _text(rec.get("permalink") or rec.get("url")),
+        "header": re.sub(r"\s+", " ", body[counts.start():counts.end()]).strip(),
+    }
+
+
+def _build_relation(build: str, page_build: str) -> str:
+    """Where Microsoft's originating build stands relative to this page's build: on the same build line only."""
+    a, b = _BUILD_RE.match(build or ""), _BUILD_RE.match(page_build or "")
+    if not a or not b or a.group(1) != b.group(1):
+        return "another build line"
+    x, y = int(a.group(2)), int(b.group(2))
+    return "this build" if x == y else "before this build" if x < y else "after this build"
+
+
+def line_origins(status: dict[str, Any], page_build: str) -> str:
+    """"Build 26300.9818 (KB5127936, this build) and Build 26300.9711 (KB5127648, before this build)", or "" when
+    the roll-up does not state an originating build for every active issue (fails closed)."""
+    if not status or not status.get("origins_complete"):
+        return ""
+    active = [i for i in status.get("issues") or [] if i.get("state") == "active"]
+    if not active or any(not (i.get("build") and i.get("kb")) for i in active):
+        return ""
+    parts = [f"Build {i['build']} ({i['kb']}, {_build_relation(i['build'], page_build)})" for i in active]
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+CAUTION_TAIL = " Review the official release notes before upgrading."
+CAUTION_LINE = ("{vendor}'s release-health status lists {issues} for {product} {line} as a whole, the version of this "
+                "page's build and of the newer one.")
+CAUTION_LINE_UNREAD = ("{vendor}'s release-health status lists known issues for {product} {line} as a whole, the "
+                       "version of this page's build and of the newer one.")
+CAUTION_ORIGINS = " By {vendor}'s account, {pronoun} began in {builds}."
+CAUTION_NOTES = "{vendor}'s release notes for {identity} identify a known issue in that release."
+# Release Health on a product that is not published per servicing line (none in the corpus today): the release only.
+CAUTION_RELEASE = "{vendor}'s release-health status lists known issues for {identity}."
+_CAUTION_SHAPES = (
+    re.compile(r"^.+'s release-health status lists (?:no active known issue|\d+ active known issues?|known issues) for "
+               r".+ as a whole, the version of this page's build and of the newer one\."
+               r"(?: By .+'s account, (?:it|they) began in Build .+\.)?"
+               + re.escape(CAUTION_TAIL) + r"$"),
+    re.compile(r"^.+'s release notes for .+ identify a known issue in that release\." + re.escape(CAUTION_TAIL) + r"$"),
+    re.compile(r"^.+'s release-health status lists known issues for [^,]+\." + re.escape(CAUTION_TAIL) + r"$"),
+)
+
+
+def known_issue_caution(target: dict[str, Any] | None, reader_build: str = "",
+                        line_status: dict[str, Any] | None = None) -> str:
+    """The newer-release note's caution when the NEWER record declares a known issue (vendor_known_issue), naming
+    WHICH release it belongs to (K7): the release notes of the newer release itself, or -- Windows Release Health,
+    which is published per VERSION -- the whole version, which is this page's build's version too, with the builds
+    Microsoft says the active issues began in placed relative to this page's build. "" when it declares none."""
+    rec = target or {}
+    if not vendor_known_issue(rec):
+        return ""
+    vendor = _vendor(rec)
+    product = _text(rec.get("update_product")) or _text(rec.get("product_id"))
+    build = _text(rec.get("target_build"))
+    line = _text(rec.get("update_version"))
+    identity = f"{product} {line}{f' (Build {build})' if build else ''}".strip()
+    if _text(rec.get("official_notes_known_issue")) == "declared":
+        return CAUTION_NOTES.format(vendor=vendor, identity=identity) + CAUTION_TAIL
+    if _text(rec.get("product_id")) != WINDOWS or not line or not build:
+        return CAUTION_RELEASE.format(vendor=vendor, identity=identity) + CAUTION_TAIL
+    if not line_status:
+        return CAUTION_LINE_UNREAD.format(vendor=vendor, product=product, line=line) + CAUTION_TAIL
+    text = CAUTION_LINE.format(vendor=vendor, issues=_issues_phrase(line_status["active"]), product=product,
+                               line=line)
+    builds = line_origins(line_status, reader_build)
+    if builds:
+        text += CAUTION_ORIGINS.format(vendor=vendor, pronoun="it" if line_status["active"] == 1 else "they",
+                                       builds=builds)
+    return text + CAUTION_TAIL
+
+
+def caution_shape_ok(caution: str) -> bool:
+    return any(rx.match(caution or "") for rx in _CAUTION_SHAPES)
+
+
+def install_code_groups(record: dict[str, Any] | None, counted_rows: Any = ()) -> list[dict[str, Any]]:
+    """The install error codes stated in EXPLAIN_MIN_ROWS or more of this page's counted rows, as separate reports:
+    [{code, rows}] sorted by row count then code, at most EXPLAIN_MAX_CODES. Windows 11 and Acrobat only. A group
+    loses a row that same_reporter finds to be a copy of an earlier one; a group whose rows are not each a
+    separate report by independent_reports (distinct link, distinct stored excerpt fact, no unreadable fact) is
+    dropped whole (fails closed)."""
+    from . import verdict_reason_producer as producer  # noqa: PLC0415
+    rec = record or {}
+    pid = _text(rec.get("product_id"))
+    if pid != WINDOWS and pid not in ACROBAT_PRODUCTS:
+        return []
+    rows = [r for r in (counted_rows or ()) if isinstance(r, dict)]
+    if len(rows) < EXPLAIN_MIN_ROWS:
+        return []
+    by_code: dict[str, list[dict[str, Any]]] = {}
+    for row in rows:
+        if pid == WINDOWS:
+            info = producer.windows_install_row(row, rec)
+        else:
+            info = producer.acrobat_install_row(row, pid, _text(rec.get("update_version")))
+        for code in (info.get("codes") or []) if info.get("ok") else []:
+            by_code.setdefault(code, []).append(row)
+    out = []
+    for code, group in by_code.items():
+        kept: list[dict[str, Any]] = []
+        for row in sorted(group, key=lambda r: _text(r.get("id"))):
+            if not any(producer.same_reporter(k, row, pid) for k in kept):
+                kept.append(row)
+        separate, unavailable = independent_reports(kept)
+        if len(kept) >= EXPLAIN_MIN_ROWS and unavailable == 0 and separate == len(kept):
+            out.append({"code": code, "rows": kept})
+    out.sort(key=lambda g: (-len(g["rows"]), g["code"]))
+    return out[:EXPLAIN_MAX_CODES]
+
+
+def _issue_fields(issue: Mapping[str, Any]) -> dict[str, str]:
+    """A roll-up row's structured fields only: never Microsoft's title or description (not publishable)."""
+    return {k: _text(issue.get(k)) for k in ("state", "build", "kb", "resolved_by")}
+
+
+def _line(slot: str, basis: str, text: str, *, links: list[dict[str, str]] | None = None,
+          cites: dict[str, Any]) -> dict[str, Any]:
+    return {"slot": slot, "basis": basis, "text": text, "links": list(links or []), "cites": cites}
+
+
+def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None = None, reasons: Any = (),
+                fixed_reason_ids: Any = (), lifecycle_entry: dict[str, Any] | None = None, counted_rows: Any = (),
+                line_status: dict[str, Any] | None = None) -> dict[str, Any]:
+    """THE explanation block for one page: {"rule", "slots": [{"label", "lines": [{text, basis, links, cites}]}]}
+    in EXPLAIN_SLOTS order, every slot holding cited lines or exactly one "Not established." line.
+
+    Inputs are what the page already prints or counts: `printed` the verdict row the gate prints (None: no verdict),
+    `reasons` the reviewed entries it names (in its order), `fixed_reason_ids` those whose fixed-in line the verdict
+    box prints, `lifecycle_entry` the verified withdrawal behind a printed AVOID, `counted_rows` the canonical counted
+    population, `line_status` the servicing line's Release Health roll-up (release_health_line_status of that line's
+    newest record). Decides nothing."""
+    rec = record or {}
+    rows = [r for r in (counted_rows or ()) if isinstance(r, dict)]
+    n = len(rows)
+    pid = _text(rec.get("product_id"))
+    vendor = _vendor(rec)
+    product = _text(rec.get("update_product")) or pid
+    page_build = _text(rec.get("target_build"))
+    lines: list[dict[str, Any]] = []
+    verdict = _text((printed or {}).get("verdict"))
+
+    # What breaks
+    template = EXPLAIN_CODE[WINDOWS] if pid == WINDOWS else EXPLAIN_CODE["acrobat"]
+    for group in install_code_groups(rec, rows):
+        cited = group["rows"]
+        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_INSTALL_CODE,
+                           template.format(k=len(cited), n=n, code=group["code"]),
+                           links=[{"url": _text(r.get("source_url")), "text": str(i + 1)} for i, r in enumerate(cited)],
+                           cites={"rows": [_text(r.get("id")) for r in cited], "count": len(cited), "of": n,
+                                  "code": group["code"]}))
+    reasons = [dict(e) for e in reasons or () if isinstance(e, Mapping)]
+    if printed is not None and reasons:
+        ids = [_text(e.get("id")) for e in reasons]
+        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REVIEWED_FINDING,
+                           EXPLAIN_REVIEWED_WHAT if len(reasons) == 1 else EXPLAIN_REVIEWED_WHAT_MANY,
+                           cites={"reasons": ids}))
+    if line_status:
+        text = EXPLAIN_LINE_STATUS.format(vendor=vendor, product=product, line=line_status["line"],
+                                          issues=_issues_phrase(line_status["active"]), date=line_status["checked"])
+        if line_status["safeguard"]:
+            text = text[:-1] + f", and {_issues_phrase(line_status['safeguard'], 'safeguard hold')}."
+        builds = line_origins(line_status, page_build)
+        if builds:
+            text += " " + EXPLAIN_LINE_ORIGINS.format(vendor=vendor, builds=builds,
+                                                      pronoun="it" if line_status["active"] == 1 else "they")
+        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS, text,
+                           links=[{"url": line_status["url"], "text": f"{vendor} release-health status"}],
+                           cites={"record": line_status["record"], "field": "official_patch_notes_body",
+                                  "checked": line_status["checked"], "header": line_status["header"],
+                                  "issues": [_issue_fields(i) for i in line_status["issues"] if i["state"] == "active"]}))
+    if _text(rec.get("official_notes_known_issue")) == "declared":
+        url = _text(rec.get("official_patch_notes_source_url")) or _text(rec.get("update_source_url"))
+        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_NOTES_DECLARED, EXPLAIN_NOTES_DECLARED.format(vendor=vendor),
+                           links=[{"url": url, "text": f"{vendor} release notes"}] if url else [],
+                           cites={"record": _text(rec.get("permalink")), "field": "official_notes_known_issue"}))
+
+    # Who is affected
+    if printed is not None:
+        seen: set[str] = set()
+        for entry in reasons:
+            scope = _text(entry.get("scope"))
+            if scope and scope not in seen:
+                seen.add(scope)
+                lines.append(_line(EXPLAIN_SLOTS[1], BASIS_REVIEWED_FINDING, EXPLAIN_REVIEWED_WHO.format(scope=scope),
+                                   cites={"reasons": [_text(entry.get("id"))], "scope": scope}))
+    life = lifecycle_entry if verdict == AVOID and isinstance(lifecycle_entry, dict) else None
+    life_url = _text((life or {}).get("official_url"))
+    if life and life_url.startswith("https://") and _text(life.get("kb")):
+        link = [{"url": life_url, "text": f"{vendor} support article for {_text(life.get('kb'))}"}]
+        cite = {"lifecycle": _text(life.get("id")), "checked": _text(life.get("verified_at")),
+                "relationship": _text(life.get("relationship"))}
+        lines.append(_line(EXPLAIN_SLOTS[1], BASIS_WITHDRAWAL,
+                           EXPLAIN_WITHDRAWAL_WHO.format(vendor=vendor, kb=_text(life.get("kb"))),
+                           links=link, cites=cite))
+
+    # What you can do
+    fixed = {str(x) for x in fixed_reason_ids or ()}
+    for entry in reasons:
+        if printed is not None and _text(entry.get("id")) in fixed and _text(entry.get("fixed_in")):
+            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_REVIEWED_FINDING,
+                               EXPLAIN_REVIEWED_FIXED.format(product=product, fixed_in=_text(entry.get("fixed_in"))),
+                               cites={"reasons": [_text(entry.get("id"))], "fixed_in": _text(entry.get("fixed_in"))}))
+    if life and life_url.startswith("https://") and _text(life.get("replacement_kb")):
+        branch = page_build.split(".")[0] if page_build else ""
+        builds = [b for b in life.get("replacement_builds") or [] if branch and _text(b).split(".")[0] == branch]
+        replacement = _text(life.get("replacement_kb")) + (f" (Build {_text(builds[0])})" if len(builds) == 1 else "")
+        lines.append(_line(EXPLAIN_SLOTS[2], BASIS_WITHDRAWAL,
+                           EXPLAIN_WITHDRAWAL_DO.format(vendor=vendor, replacement=replacement),
+                           links=link, cites=dict(cite, replacement_kb=_text(life.get("replacement_kb")))))
+    if line_status:
+        for issue in line_status["issues"]:
+            if issue["state"] == "resolved" and issue["build"] and issue["build"] == page_build \
+                    and issue["resolved_by"]:
+                lines.append(_line(EXPLAIN_SLOTS[2], BASIS_LINE_STATUS,
+                                   EXPLAIN_LINE_RESOLVED_HERE.format(vendor=vendor, kb=issue["resolved_by"]),
+                                   links=[{"url": line_status["url"], "text": f"{vendor} release-health status"}],
+                                   cites={"record": line_status["record"], "field": "official_patch_notes_body",
+                                          "checked": line_status["checked"], "issues": [_issue_fields(issue)]}))
+
+    slots = []
+    for label in EXPLAIN_SLOTS:
+        mine = [{k: v for k, v in line.items() if k != "slot"} for line in lines if line["slot"] == label]
+        slots.append({"label": label, "lines": mine or [{"text": EXPLAIN_NOT_ESTABLISHED}]})
+    return {"rule": EXPLAIN_RULE, "slots": slots}
+
+
+def explanation_established(expl: Any) -> bool:
+    """Whether any slot carries a cited line."""
+    return isinstance(expl, Mapping) and any(
+        _text(line.get("basis")) for slot in expl.get("slots") or [] if isinstance(slot, Mapping)
+        for line in slot.get("lines") or [] if isinstance(line, Mapping))
+
+
+def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
+    """Why an explanation block may not be printed (fail closed): another slot order; an empty slot; a line with no
+    basis or one outside EXPLAIN_BASES; a "Not established." line beside a cited one; a line with no citation; an
+    install-code line whose rows are not all counted on this page, number fewer than EXPLAIN_MIN_ROWS, or whose
+    count, total, code or links disagree with them; a link that is not https; a forbidden word."""
+    if not isinstance(expl, Mapping):
+        return ["the explanation is not a mapping"]
+    problems: list[str] = []
+    slots = expl.get("slots")
+    if not isinstance(slots, list) or [_text(s.get("label")) if isinstance(s, Mapping) else "" for s in slots] \
+            != list(EXPLAIN_SLOTS):
+        return [f"the explanation's slots are not {list(EXPLAIN_SLOTS)} in that order"]
+    rows = {_text(r.get("id")): r for r in (counted_rows or ()) if isinstance(r, dict)}
+    for slot in slots:
+        label = _text(slot.get("label"))
+        lines = slot.get("lines")
+        if not isinstance(lines, list) or not lines or not all(isinstance(x, Mapping) for x in lines):
+            problems.append(f"{label}: no lines")
+            continue
+        plain = [x for x in lines if not _text(x.get("basis"))]
+        if plain and (len(lines) != 1 or _text(plain[0].get("text")) != EXPLAIN_NOT_ESTABLISHED or plain[0].get("links")):
+            problems.append(f"{label}: a line without a cited basis that is not exactly {EXPLAIN_NOT_ESTABLISHED!r}")
+        for line in lines:
+            text, basis = _text(line.get("text")), _text(line.get("basis"))
+            bad = EXPLAIN_FORBIDDEN_RE.search(text)
+            if bad:
+                problems.append(f"{label}: says {bad.group(0)!r}: {text[:80]!r}")
+            for link in line.get("links") or []:
+                if not isinstance(link, Mapping) or not _text(link.get("url")).startswith("https://") \
+                        or not _text(link.get("text")):
+                    problems.append(f"{label}: a link that is not an https URL with text")
+            if not basis:
+                continue
+            cites = line.get("cites")
+            if basis not in EXPLAIN_BASES:
+                problems.append(f"{label}: basis {basis!r} is not one this rule writes")
+            elif not isinstance(cites, Mapping) or not cites:
+                problems.append(f"{label}: a {basis} line cites nothing")
+            elif basis == BASIS_INSTALL_CODE:
+                ids = [_text(i) for i in cites.get("rows") or []]
+                code = _text(cites.get("code"))
+                urls = [_text(link.get("url")) for link in line.get("links") or [] if isinstance(link, Mapping)]
+                template = EXPLAIN_CODE[WINDOWS] if text.endswith(f"with error {code}.") else EXPLAIN_CODE["acrobat"]
+                if len(ids) < EXPLAIN_MIN_ROWS or len(set(ids)) != len(ids) or any(i not in rows for i in ids):
+                    problems.append(f"{label}: an install-code line cites rows this page does not count: {ids}")
+                elif cites.get("count") != len(ids) or cites.get("of") != len(rows) \
+                        or text != template.format(k=len(ids), n=len(rows), code=code) \
+                        or urls != [_text(rows[i].get("source_url")) for i in ids] or not code:
+                    problems.append(f"{label}: an install-code line whose count, total, code or links are not its "
+                                    f"cited rows': {text[:80]!r}")
+            elif basis in (BASIS_LINE_STATUS, BASIS_WITHDRAWAL) and not (line.get("links") and _text(cites.get("checked"))):
+                problems.append(f"{label}: a {basis} line without its official link and checked date")
+    return problems

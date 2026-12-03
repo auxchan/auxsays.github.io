@@ -504,7 +504,8 @@ def check_way_forward() -> None:
           "known-issue caution, its verdict, links), with the reviewed fixed_in line in the reviewed scope",
           nxt["obs-studio|90.0.0|"]["kind"] == "newer_release" and nxt["obs-studio|90.0.0|"]["lines"] == []
           and p90["newer"]["identity"] == "OBS Studio 90.1.0"
-          and p90["newer"]["caution"] == "OBS Project" + eo.KNOWN_ISSUE_CAUTION
+          and p90["newer"]["caution"] == ("OBS Project's release notes for OBS Studio 90.1.0 identify a known issue in "
+                                          "that release. Review the official release notes before upgrading.")
           and nxt["obs-studio|90.0.0|"]["fixed"]
           == ["The reviewed problem that applies if you use the test setup was fixed in OBS Studio 90.0.5."]
           and eo.has_next_action(raw.get("obs-studio|90.0.0|")), json.dumps(nxt.get("obs-studio|90.0.0|")))
@@ -806,7 +807,13 @@ WF_NEWEST = ("AUXSAYS has no record of a newer release. If your current version 
              "one is.")
 WF_KEEP = "If your current version works, consider keeping it."
 WF_FIXED = "The reviewed problem that applies {scope} was fixed in {product} {fixed_in}."
-WF_DECLARED = " has documented a known issue affecting this version."
+# K7: the vendor caution names whose release it is -- the newer release's own notes, or, for Windows Release
+# Health (published per version), the version both builds belong to.
+WF_DECLARED_NOTES = "{vendor}'s release notes for {identity} identify a known issue in that release."
+WF_DECLARED_RE = re.compile(r"(?:'s release notes for .+? identify a known issue in that release\.|'s release-health "
+                            r"status lists .+? as a whole, the version of this page's build and of the newer one\.(?: By .+?)?"
+                            r"|'s release-health status lists known issues for [^,]+?\.) Review the official release "
+                            r"notes before upgrading\.")
 WF_NOT_SAFER = "Newer is not necessarily safer."
 WF_LINKS = "See its AUXSAYS page"
 
@@ -887,7 +894,13 @@ def way_forward_problems(records: list[dict], verdict_pages: dict, reasons: list
             declared = (str(target.get("official_notes_known_issue") or "").strip() == "declared"
                         or target.get("official_known_issues_present") is True)
             vendor = str(target.get("update_source_name") or "").strip() or "The vendor"
-            caution = f"{vendor}{eo.KNOWN_ISSUE_CAUTION}" if declared else eo.NEWER_NOT_SAFER
+            if not declared:
+                caution = eo.NEWER_NOT_SAFER
+            elif str(target.get("official_notes_known_issue") or "").strip() == "declared":
+                caution = WF_DECLARED_NOTES.format(vendor=vendor, identity=eo.identity_text(target))
+            else:
+                found = WF_DECLARED_RE.search(newer)
+                caution = (vendor + newer[found.start():found.end()]) if found else "\x00no release-health caution"
             day = released_day(target)
             head = f"Newer release: {eo.identity_text(target)}" + (f" (released {day})" if day else "") + "."
             tp = vp.printed_row(target, verdict_pages)
@@ -900,7 +913,7 @@ def way_forward_problems(records: list[dict], verdict_pages: dict, reasons: list
                 problems.append(f"{k}: the note does not open {head!r}: {newer[:120]!r}")
             if -1 in at or at != sorted(at):
                 problems.append(f"{k}: the note is not release, caution, verdict, then links {at}: {newer!r}")
-            if (WF_DECLARED in newer) != declared or (WF_NOT_SAFER in newer) == declared:
+            if (WF_DECLARED_RE.search(newer) is not None) != declared or (WF_NOT_SAFER in newer) == declared:
                 problems.append(f"{k}: the caution does not follow whether {head!r} declares a known issue "
                                 f"(declared={declared}): {newer!r}")
             if tail != links and not eo.publication_permitted(eo.notes_url(target)):

@@ -75,8 +75,8 @@ FINDING_3222 = "Also WAIT if you use macOS 27.2: "
 # the expectation with it. WHICH release it names, that release's date, vendor and known-issue status, its verdict
 # and whether this page has reports are read from the data, as G96 derives G87's R6 (AUX-133): the bot ingests new
 # releases and the note follows them (OBS 33.0.3 moved it off 33.0.2), so no release is named here.
-NOTE_DECLARED = ("{vendor} has documented a known issue affecting this version. Review the official release notes "
-                 "before upgrading.")
+NOTE_DECLARED = ("{vendor}'s release notes for {identity} identify a known issue in that release. Review the official "
+                 "release notes before upgrading.")
 NOTE_NOT_SAFER = ("Newer is not necessarily safer. Check its official release notes, including any known issues, "
                   "before upgrading.")
 NOTE_NO_VERDICT = "AUXSAYS has not established an installation verdict for this release."
@@ -261,7 +261,7 @@ def newer_note(record: dict, records: list[dict], verdict_pages: dict, groups: d
     printed = vp.printed_row(target, verdict_pages)
     day = g87.released_day(target)
     parts = [f"Newer release: {eo.identity_text(target)}" + (f" (released {day})" if day else "") + ".",
-             NOTE_DECLARED.format(vendor=vendor) if declared else NOTE_NOT_SAFER,
+             NOTE_DECLARED.format(vendor=vendor, identity=eo.identity_text(target)) if declared else NOTE_NOT_SAFER,
              NOTE_NO_VERDICT if printed is None else
              NOTE_VERDICT.format(phrase=vp.phrase(str(printed.get("verdict")), vp.printed_qualifier(printed))),
              NOTE_NOT_MATCHED if groups.get(vr.record_identity(record)) else "",
@@ -722,8 +722,7 @@ def run() -> int:
                                                                        "verdict_line")
               if any(s in str((row.get("newer") or {}).get(f) or "") for s in ("was fixed in", "record a fix"))]
     cautions = {str((row.get("newer") or {}).get("caution") or "") for row in overview["pages"].values()} - {""}
-    third = [c for c in cautions if c != eo.NEWER_NOT_SAFER
-             and not (c.endswith(eo.KNOWN_ISSUE_CAUTION) and len(c) > len(eo.KNOWN_ISSUE_CAUTION))]
+    third = [c for c in cautions if c != eo.NEWER_NOT_SAFER and not pd.caution_shape_ok(c)]
     check("N3 no fixed or credit string reaches the newer-release note's four checked fields (caution, match_note, "
           "fix_source, verdict_line) on any page, and no third caution string exists",
           not leaked and not third and cautions, f"{leaked[:3]} {third[:3]}")
