@@ -29,6 +29,8 @@ THE CONTRACT THIS PINS:
   [10] every workflow step that runs the collection runner with --write is followed, in the same
       job, by an automation_writeback.py command that allows auxsays/_data/rejection_ledger.yml
       (read from the parsed run: scalars, comments stripped quote-aware, not grepped).
+  [11] the ledger is re-read and written only inside the write lock, and merged rows are ordered by
+      identity then URL key.
 
 Offline and deterministic: temp files only; the repository's data files are never written.
 
@@ -543,6 +545,54 @@ def section_10_workflow_allow() -> None:
           ["--allow", "z#.yml"] in cmds, repr(cmds))
 
 
+def section_11_lock_and_order() -> None:
+    print("\n[11] read-merge-write happens inside the write lock; the file order is canonical")
+    if L is None:
+        check("[11] lib.rejection_ledger exists", False, "module missing")
+        return
+    state = {"inside": False}
+    seen: list[tuple[str, bool]] = []
+    real = (L.write_lock, L.load, L.atomic_replace)
+
+    @contextlib.contextmanager
+    def spy_lock(path, *a, **k):
+        with real[0](path, *a, **k):
+            state["inside"] = True
+            try:
+                yield
+            finally:
+                state["inside"] = False
+
+    def spy_load(*a, **k):
+        seen.append(("load", state["inside"]))
+        return real[1](*a, **k)
+
+    def spy_replace(*a, **k):
+        seen.append(("write", state["inside"]))
+        return real[2](*a, **k)
+
+    row = L.attach_rejections(_health(rejected_reports=1), [_rejected_evidence_row("https://github.com/o/r/issues/5", "gate_a")])
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "rejection_ledger.yml"
+        L.write_lock, L.load, L.atomic_replace = spy_lock, spy_load, spy_replace
+        try:
+            L.record_run([row], path=path, run_id="r", run_date="2026-12-03")
+        finally:
+            L.write_lock, L.load, L.atomic_replace = real
+    check("[11] the ledger is re-read and written only while the write lock is held",
+          ("load", True) in seen and ("write", True) in seen and ("write", False) not in seen
+          and ("load", False) not in seen, repr(seen))
+    # Stored rows (older) and this run's rows interleave by URL; the result must still be
+    # ordered by identity then URL key, whatever tier a row was kept from.
+    older = [_ledger_row("https://o/a", "2026-11-20"), _ledger_row("https://o/c", "2026-11-25")]
+    fresh = [_ledger_row("https://o/b", "2026-12-03"), _ledger_row("https://o/d", "2026-12-03"),
+             _ledger_row("https://o/e", "2026-12-03", version="32.1.1")]
+    kept = _merge(older, fresh, run_date="2026-12-03")
+    order = [(L.identity(r), r["source_url"]) for r in kept]
+    check("[11] merged rows are ordered by identity, then URL key (deterministic file order)",
+          len(kept) == 5 and order == sorted(order), repr(order))
+
+
 def run() -> int:
     print("=" * 78)
     print("Rejection ledger")
@@ -556,6 +606,7 @@ def run() -> int:
     section_8_future_row()
     section_9_learn_count_only()
     section_10_workflow_allow()
+    section_11_lock_and_order()
     print()
     print("=" * 78)
     print(f"Results: {_PASS}/{_PASS + _FAIL} passed, {_FAIL} failed")

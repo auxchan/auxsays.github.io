@@ -240,8 +240,9 @@ auxsays/scripts/tests/test_evidence_method_health_dupes.py = 4
 auxsays/scripts/tests/test_method_health_append_delta.py = 61
 # One bounded, text-free ledger row per rejected candidate; per-gate counts in health. 33 -> 57: the
 # ledger is fail-soft, quiet on re-runs (byte-identical), clocked by the run date, stores no Learn Q&A
-# URL (counts only), and its --allow lines are pinned from the parsed workflow run: scalars.
-auxsays/scripts/tests/test_rejection_ledger.py = 57
+# URL (counts only), and its --allow lines are pinned from the parsed workflow run: scalars. 57 -> 59:
+# the merge runs inside the write lock, and the file order is identity then URL key.
+auxsays/scripts/tests/test_rejection_ledger.py = 59
 auxsays/scripts/tests/test_evidence_strength_thresholds.py = 38
 # +2 (C3.6): a stored live claim the deploy-time projection does not list is still hedged (AUX-055).
 auxsays/scripts/tests/test_consensus_sample_honesty.py = 90
