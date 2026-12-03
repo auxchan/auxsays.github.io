@@ -366,8 +366,13 @@ def run() -> int:
           "row, a wrong total, links that are not the cited rows' and a non-https link; the rule's own output passes",
           not missed and not pd.explanation_problems(good, rows200), missed)
     words = ["users", "people", "independently", "confirmed", "incidents", "safe", "caused", "causes"]
-    let_through = [w for w in words if not mutate(lambda x, w=w: x["slots"][0]["lines"][code_at].update(
-        text=x["slots"][0]["lines"][code_at]["text"][:-1] + f", {w}."))]
+    # On a pointer line, which no template check covers, so ONLY the word check can refuse it.
+    pointer = {"text": "The reviewed finding stated with the verdict above applies when installing it.",
+               "basis": pd.BASIS_REVIEWED_FINDING, "cites": {"reasons": ["r"]}}
+    let_through = [w for w in words if not mutate(lambda x, w=w: x["slots"][1].update(
+        lines=[dict(pointer, text=pointer["text"][:-1] + f" for {w}.")]))]
+    let_through += ["(the clean pointer itself was refused)"] if mutate(
+        lambda x: x["slots"][1].update(lines=[dict(pointer)])) else []
     check("G2 each forbidden word, written out here, is refused: a count of reports is not a count of people or "
           "incidents, and nothing is called safe or caused", not let_through, let_through)
     leak = {"url": "/x/", "explanation": copy.deepcopy(good)}
