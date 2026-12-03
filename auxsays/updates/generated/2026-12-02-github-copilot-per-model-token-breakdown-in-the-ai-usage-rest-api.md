@@ -18,8 +18,8 @@ update_version: Per-model token breakdown in the AI usage REST API
 update_logo_text: GIT
 update_published_at: '2026-12-02T18:22:05Z'
 update_last_checked: '2026-12-02T21:55:19Z'
-source_last_checked: '2026-12-02T21:55:19Z'
-official_body_last_checked: '2026-12-02T21:55:19Z'
+source_last_checked: '2026-12-03T08:59:54Z'
+official_body_last_checked: '2026-12-03T08:59:54Z'
 record_last_updated: '2026-12-02T21:55:19Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-02T21:55:19Z'
+  url: https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-03T08:59:54Z'
   url: https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/
   status: captured-from-rss-feed
   body_captured: true
