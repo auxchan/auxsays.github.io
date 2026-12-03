@@ -929,6 +929,13 @@ auxsays/scripts/tests/test_withdraw_n3_cross_version_rows.py = 30
 # 26300.10075 among them, kept after review M1; a later withdrawal of one of them must edit kept_rows.json, by
 # design), the two-label refusal, and a dry run that plans nothing.
 auxsays/scripts/tests/test_withdraw_c2_windows_attribution_rows.py = 37
+# K6 (2026-12-03): the proposed audited withdrawal of 28 counted non-reports (5 Windows, 23 DaVinci: how-to and
+# feature questions, licence, never-received, other-product subjects, public-beta posts on the stable 21 page) through
+# the AUX-088 tool, unchanged, with an eleventh manifest; each row has two blind INCORRECT labels and an INCORRECT
+# adjudication. Pins the identities, no overlap with earlier audits, the held C2 KEEP and five deferred Acrobat rows,
+# the 184 labelled kept rows still counting, pinned before/after hashes, an exact per-page delta on a temporary copy,
+# idempotence, and the two-label refusal. The committed store is never written.
+auxsays/scripts/tests/test_withdraw_k6_non_report_rows.py = 22
 # AUX-092: the OBS producer now stores that same day on every NEW row. source_date = the UTC day of the
 # creation stamp the release-date gate already reads (an issue's created_at, the opening post's own <time>),
 # directly after captured_at, no key when the stamp gives no UTC day; equal to every AUX-090 pin. A frozen
