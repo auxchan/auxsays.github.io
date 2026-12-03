@@ -1006,6 +1006,12 @@ auxsays/scripts/tests/test_coverage_aware_zero_report.py = 26
 # real Liquid renders of the product, company and latest-signals templates, and the daily assessment's
 # flags, missing-capability reasons, detection latency and no-false-alarm cases.
 auxsays/scripts/tests/test_coverage_governance.py = 101
+# K8 + K7 wording (wave 1, benchmark F01/F08): DaVinci said "Community reports monitored" while the method
+# behind 308 of its 318 counted reports was switched off. Pins the `limited` community state (latest-release
+# coverage, source availability; never zero accepted alone), that it never reads as monitored (label,
+# company count, assessment), the real build (limited only replaces operating), a real Liquid render of the
+# product page, and the "no verdict yet" line stating the actual rule identically in Python and the gate.
+auxsays/scripts/tests/test_community_coverage_honesty.py = 27
 # R4-FIX: an official record is written only with an ISO publication date. 3c107ec0 wrote
 # "November 1-netlify-....md" from "November 18, 2026" (normalize_date passes unparseable text
 # through) and turned main red at dashboard IV2. Pins the Netlify adapter's conversion on the real
