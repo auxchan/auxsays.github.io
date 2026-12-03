@@ -41,11 +41,12 @@ from lib.reddit_access_policy import (
 from . import runtime_budget as rb
 from lib import evidence_classification as ec
 from lib.rejection_ledger import attach_rejections
-from lib.target_outcome import (
-    AFFECTED as OUTCOME_AFFECTED,
-    classify_target_outcome,
-    target_is_contradicted,
+from lib.acrobat_build_roles import (
+    acrobat_target_outcome,
+    builds_named as _builds_named,
+    normalize_builds as _normalize_builds,
 )
+from lib.target_outcome import AFFECTED as OUTCOME_AFFECTED
 
 # Active RuntimeBudget for the collector currently running (set by AdobeAcrobatCollector.collect). Safe as
 # a module global because collectors run strictly serially (no concurrent repository writes / requests).
@@ -124,19 +125,24 @@ _STANDARD_PRODUCT_RE = re.compile(
     r"\b(?:adobe\s+)?acrobat\s+standard\b(?!\s+licen)", re.I)
 
 
-def _tracked_builds_named(text: str, product_id: str, target: str) -> set[str]:
-    """Every build AUXSAYS tracks for this product that appears in the report.
+def _tracked_builds_named(text: str, product_id: str, target: str,
+                          tracked: list[str] | None = None) -> set[str]:
+    """Every build AUXSAYS tracks for this product that appears in the report, in ANY spelling.
 
     Deliberately scoped to TRACKED builds rather than anything version-shaped: a post is full of
     numbers -- dates, error codes, OS versions -- and only a real patch identity should make a
     report ambiguous about which patch it is about.
+
+    Alias-aware (K3): the version matcher accepts a build through its spellings ("26.1.21691",
+    "2026.001.21771"), so this set must see the same spellings. Reading only the canonical string
+    let a report that named a SECOND build in installer form pass as a single-build report.
     """
-    found = {str(target or "").strip()} if str(target or "").strip() in (text or "") else set()
-    for record in generated_records(product_id):
-        version = str(record.update_version or "").strip()
-        if version and version in (text or ""):
-            found.add(version)
-    return found
+    versions = list(tracked) if tracked is not None else [
+        str(record.update_version or "").strip() for record in generated_records(product_id)]
+    target = str(target or "").strip()
+    if target and target not in versions:
+        versions.append(target)
+    return _builds_named(_normalize_builds(text or "", versions, acrobat_version_aliases), versions)
 
 def _newest_first(records: list[Any]) -> list[Any]:
     """Most recently released patch first.
@@ -322,6 +328,22 @@ ACROBAT_STRONG_ISSUE_RE = re.compile(
     r"|regression|broke\s+after|broken\s+after|stopped\s+working\s+after|no\s+longer\s+works)\b",
     re.I,
 )
+# K3 (benchmark F07). Three real post-update reports passed every other gate and were refused as
+# not-a-real-issue: a performance regression ("incredibly laggy" scrolling), a present-tense failure
+# ("the Share window constantly stops working") and a persistence report ("updated to 26.001.21691
+# but this hasn't fixed this issue"). "a new bug has occurred" is the reporter naming a regression in
+# so many words. These terms count only in a STATEMENT: "Does 26.001.21691 fix the stutter?" asks,
+# it does not report, and the question form was the one false accept the probes found. A wider
+# variant -- "(tool|option) missing/gone", "window blank" -- was measured and rejected: it accepted
+# a UI-relocation question and a sign-in tip.
+ACROBAT_STATEMENT_ISSUE_RE = re.compile(
+    r"\b(?:lagg(?:y|ing)|sluggish|stutter(?:s|ing)?"
+    r"|stops\s+(?:print|work|respond|open|load|sav)\w*"
+    r"|(?:has|have|did)n['’]?t\s+fix(?:ed)?|(?:did|has|have)\s+not\s+fix(?:ed)?"
+    r"|new\s+bug\s+(?:has\s+)?(?:occurred|appeared|been\s+introduced|was\s+introduced))\b",
+    re.I,
+)
+_SENTENCE_RE = re.compile(r"[^.!?]+[.!?]*")
 ACROBAT_NON_REPORT_RE = re.compile(
     r"\b(release\s+notes|what'?s\s+new|announcing|announcement|new\s+feature|feature\s+request|"
     r"please\s+add|would\s+be\s+nice|pric(?:e|ing)|subscription\s+cost|too\s+expensive|refund|"
@@ -420,7 +442,14 @@ _ADOBE_BUG_RE = re.compile(r"/bug-reports?[-\w]*/[\w%-]+/\d+", re.I)
 # New inSided platform: a specific thread is /{board}-{boardId}/{slug}-{topicId} (two path
 # segments, trailing numeric topic id). Board roots (/questions-9) and categories (/acrobat-7)
 # have no second slug-id segment and are correctly rejected.
-_ADOBE_QUESTIONS_RE = re.compile(r"^/[a-z][a-z0-9]*-\d+/[a-z0-9%\-]+-\d+/?$", re.I)
+#
+# K3: the board segment may itself contain hyphens ("/bug-reports-601/", the Adobe bug board the
+# Premiere lane already accepts) or be a percent-encoded localized board name ("/%E8%B3%AA%E5%95%8F-114/",
+# the Japanese questions board). Both are thread URLs of the same platform; the old segment rule
+# (letters and digits only) refused them as unspecific. A member profile ("/members/<name>-<id>")
+# and a category root ("/acrobat-7") still have no second slug-id segment and are still refused.
+_ADOBE_QUESTIONS_RE = re.compile(
+    r"^/(?:[a-z][a-z0-9]*(?:-[a-z][a-z0-9]*)*|(?:%[0-9a-f]{2})+)-\d+/[a-z0-9%\-]+-\d+/?$", re.I)
 _HREF_RE = re.compile(r'href=["\'](https?://community\.adobe\.com[^"\']+)["\']', re.I)
 _TAG_RE = re.compile(r"(?is)<(script|style|noscript).*?</\1>|<[^>]+>")
 _OG_TITLE_RE = re.compile(r"""<meta\s+property=["']og:title["']\s+content=["']([^"']+)["']""", re.I)
@@ -479,7 +508,9 @@ def acrobat_edition_attribution(text: str, product_id: str) -> tuple[bool, str, 
 
 def acrobat_strong_issue_match(text: str) -> bool:
     lowered = (text or "").lower()
-    if not ACROBAT_STRONG_ISSUE_RE.search(lowered):
+    if not ACROBAT_STRONG_ISSUE_RE.search(lowered) and not any(
+            ACROBAT_STATEMENT_ISSUE_RE.search(sentence) and not sentence.rstrip().endswith("?")
+            for sentence in _SENTENCE_RE.findall(lowered)):
         return False
     if ACROBAT_NON_REPORT_RE.search(lowered) and not _GENUINE_FAILURE_RE.search(lowered):
         return False
@@ -491,7 +522,10 @@ def acrobat_url_is_specific(url: str) -> bool:
     if "community.adobe.com" not in parsed.netloc.lower():
         return False
     path = parsed.path.lower()
-    if "/announcement" in path or path.rstrip("/").endswith(("/search", "/searchpage")):
+    # "/product-announcements-12/..." does not contain the substring "/announcement", and the wider
+    # board rule above would otherwise admit it; a vendor announcement board is never a member report.
+    if ("/announcement" in path or "announcements-" in path
+            or path.rstrip("/").endswith(("/search", "/searchpage"))):
         return False
     return bool(_ADOBE_THREAD_RE.search(path) or _ADOBE_BUG_RE.search(path) or _ADOBE_QUESTIONS_RE.match(path))
 
@@ -946,6 +980,17 @@ def reddit_search_candidates(
 
 # --- acceptance ---------------------------------------------------------------
 
+def _target_role(report_text: str, product_id: str, target: str):
+    """The role the report gives ``target`` (lib/acrobat_build_roles.py), read over every spelling
+    of every build this product tracks. Naming the build is not the same as blaming it:
+    "26.001.21745 works fine, it is .21789 that crashes", "rolled back to 26.001.21745", "The
+    integration worked correctly with: ... 26.1.21691" and "the last update I was able to install
+    successfully is 22.002.20212" all name a build as the one that WORKS. This is the defect PR #79
+    fixed for OBS and DaVinci; the Acrobat role rules sit on top of that shared classifier."""
+    tracked = [str(record.update_version or "").strip() for record in generated_records(product_id)]
+    return acrobat_target_outcome(report_text, target, tracked, acrobat_version_aliases)
+
+
 def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str, Any], captured_at: str) -> dict[str, Any]:
     # De-duplicate the parts before joining. Every Adobe candidate sets parent_title and
     # report_title to the SAME thread title, so the naive join repeated it, and repetition is not
@@ -1054,17 +1099,19 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     # and both say the OPPOSITE of what counting them would publish. This is the defect PR #79
     # fixed for OBS and DaVinci; the shared-build relaxation above widens acceptance, so the veto
     # has to be in place with it, not after it. Silence and any affirmative statement pass through.
-    elif (contradiction := target_is_contradicted(report_text, record.update_version)) is not None:
-        reason = f"version_named_but_{contradiction.outcome}"
+    elif (role := _target_role(report_text, product_id, record.update_version)).vetoes:
+        reason = f"version_named_but_{role.outcome}"
     # MULTIPLE BUILDS NAMED. A person comparing versions names several: the one that broke, the one
     # they want to revert to, the one a release note mentions, the one they were on before. The
     # directional veto above only catches phrasings it has cues for, and it missed all of these --
     # one live thread was published as a confirmed report against THREE builds, two of which its
     # author explicitly did not blame ("Can I get the installer for 26.001.21771 to revert in the
     # meantime?" and a release-note citation of 26.001.21651). Where more than one tracked build is
-    # named, silence is no longer enough: the report has to say THIS build is the one failing.
-    elif len(_tracked_builds_named(report_text, product_id, record.update_version)) > 1 and \
-            classify_target_outcome(report_text, record.update_version).outcome != OUTCOME_AFFECTED:
+    # named, silence is no longer enough: the report has to say THIS build is the one failing --
+    # inline, or by listing it under a failing-role header ("Affected versions:", "Updated
+    # version:"). A report that blames two builds counts on each; a contrast build counts on none.
+    elif (len(_tracked_builds_named(report_text, product_id, record.update_version)) > 1
+          and role.outcome != OUTCOME_AFFECTED):
         reason = "multiple_builds_named_target_not_blamed"
     elif not _url_specific(str(row.get("source_url") or ""), source_type):
         reason = "source_url_not_specific_report"

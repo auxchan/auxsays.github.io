@@ -1046,6 +1046,18 @@ auxsays/scripts/tests/test_acrobat_rotation_coverage.py = 61
 # the bucket, a dry run and the public snapshot. Old code: 3/27. One mutant per guarantee (listed in the PR).
 auxsays/scripts/tests/test_acrobat_health_truth.py = 45
 
+# --- K3: Acrobat build roles, multi-build attribution, F07 gate misses ----------------
+# A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a
+# report that blamed two builds under "Affected versions:" counted on neither; "the last update I was able
+# to install successfully is 22.002.20212" counted against the last GOOD build; "the user I am working
+# with is on 2026.001.21691" vetoed a launch failure as a working claim. Pins (lib/acrobat_build_roles.py,
+# Acrobat-only; lib/target_outcome.py unchanged): role reads see every spelling of every tracked build;
+# role headers govern only their own list (sentence end, next header, negation); each blamed build counts
+# and a contrast build never does; the inverse phrasing of every new cue; statement-only issue terms
+# (lag, "stops working", "hasn't fixed"); hyphenated and localized board URLs, announcement boards
+# refused. Old code: exit 1 (no role module); old collector with the module present: 26/52. One mutant per guarantee, 23 killed.
+auxsays/scripts/tests/test_acrobat_build_roles.py = 52
+
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
 # "diagnostic" names the domain, not a weaker guarantee.

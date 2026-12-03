@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""Which role does an Acrobat report give ONE named build: the one failing, or a contrast?
+
+THE DEFECTS THIS CLOSES (Acrobat lane only):
+
+  1. Alias blindness. The version matcher accepts a build through its spellings ("26.1.21691",
+     "2026.001.21771", "2500121208"), but the direction veto and the multi-build gate read only the
+     canonical string. A report that named 26.001.21691 as the build that WORKED, spelled
+     "26.1.21691", was counted as a failure report on it; neither rule could see the build at all.
+  2. Role headers. Admins write structured reports: "Affected versions: A, B  Previous version
+     working: C", "Initial version: X  Updated version: Y", "worked correctly with: X  stopped
+     working after updating to: Y". The shared outcome cues are inline phrases that do not cross a
+     header, so every build in such a list read as silence: a two-build report counted on the build
+     that worked, and a report blaming two builds counted on neither.
+  3. Phrasings the shared cues do not hold: "the last update I was able to install successfully is
+     X" (X is the last GOOD build), "was working on X but broke after Y", "tried X, it also didn't
+     work", and the collaboration idiom "the user I am working with is on X", which the shared
+     ``works_on_target`` cue read as a claim that X works.
+
+WHAT THIS IS NOT. It does not change ``lib/target_outcome.py``, which the OBS, DaVinci and Windows
+lanes share; every Acrobat-specific rule lives here and runs only for Acrobat. It reuses the shared
+classifier unchanged as one input, on a view of the text in which every spelling of a tracked build
+is written canonically and contractions are written out ("didn't" -> "did not": the shared polarity
+inverter's ``\\bn't`` can never match inside a contraction).
+
+THE DOCTRINE is ``lib/build_claims.py``'s (PowerPoint R2/R3), applied to Acrobat builds:
+  * only the author's own explicit language assigns a role -- no first/last build, no chronology;
+  * a header governs only the builds after it, up to the next header or the end of the sentence,
+    and never across a negation ("Previous version working: no, X also fails");
+  * a build given two contradictory roles by headers has no role;
+  * no role is ever transferred from one build to another.
+
+Deterministic, offline, no network, no model.
+"""
+from __future__ import annotations
+
+import re
+from typing import Callable, Iterable
+
+from .target_outcome import (
+    AFFECTED,
+    FIXED,
+    NONE,
+    ROLLBACK,
+    WORKING,
+    Outcome,
+    classify_target_outcome,
+)
+
+# A build position the header scan treats as a contrast that is NOT a veto: "Initial version: X"
+# names where an upgrade started. It never blames X and never clears it either; X simply has no
+# failing role, so a report that also names the updated build does not count on X.
+BASELINE = "baseline_reference"
+
+_SEP = r"\s*(?::|\s[-–]\s)"          # "Label: X" or "Label - X"
+
+# Header families. Each label is a structured statement of the role of the builds listed after it.
+_CURRENT_LABEL = re.compile(
+    r"\b(?:(?<!not )(?<!un)(?:affected|broken|impacted|failing|faulty|problem(?:atic)?|bad)"
+    r"\s+(?:versions?|builds?|releases?)"
+    r"|(?:updated|new|newer|current)\s+(?:versions?|builds?)"
+    r"|(?:stopped\s+working|broke|broken|fails?|failed|failing|crash(?:es|ed|ing)?"
+    r"|(?:issues?|problems?)\s+(?:started|began))"
+    r"\s+(?:after|since|with|in|on)(?:\s+(?:updating|upgrading|installing|the\s+update))?"
+    r"(?:\s+to)?)" + _SEP, re.I)
+_WORKING_LABEL = re.compile(
+    r"\b(?:work(?:s|ed|ing)?(?:\s+(?:correctly|fine|well|properly|ok|okay))?\s+(?:with|on|in)"
+    r"|(?:working|good|stable|unaffected)\s+(?:versions?|builds?)"
+    r"|not\s+affected(?:\s+(?:versions?|builds?))?)" + _SEP, re.I)
+_ROLLBACK_LABEL = re.compile(
+    r"\b(?:(?:previous|prior|older|earlier|last)\s+(?:known\s+)?(?:good|working)\s+(?:versions?|builds?)"
+    r"|(?:previous|prior|older|earlier|last)\s+(?:versions?|builds?)\s+(?:working|ok|okay|fine|good))"
+    + _SEP, re.I)
+_BASELINE_LABEL = re.compile(
+    r"\b(?:initial|original|old|starting)\s+(?:versions?|builds?|installation|install)" + _SEP, re.I)
+
+_LABELS = ((_ROLLBACK_LABEL, ROLLBACK), (_WORKING_LABEL, WORKING),
+           (_CURRENT_LABEL, AFFECTED), (_BASELINE_LABEL, BASELINE))
+
+# A header governs builds only this far after it: a list, not the rest of the post.
+_LABEL_REACH = 200
+_LABEL_FIRST_BUILD = 100
+# A sentence end. A version's own dots are followed by a digit, never by whitespace.
+_SENTENCE_END = re.compile(r"[.!?;](?=\s|$)")
+_NEGATION = re.compile(r"\b(?:no|none|nothing|not|never|neither|nor)\b", re.I)
+
+_STOP = r"[^.;!?\n]"
+_T = "%T"
+
+# --- inline cues the shared classifier does not hold ---------------------------------------------
+
+# "The last updates which I am able to install successfully is 22.002.20212": the last GOOD build.
+# Requires an explicit success adverb, so "the last update I installed is X and it fails" stays
+# what it says.
+_LAST_GOOD = [
+    (rf"\blast\s+(?:updates?|versions?|builds?|patch(?:es)?)\b{_STOP}{{0,40}}?"
+     rf"\b(?:install(?:ed)?|ran|run|work(?:ed|s)?)\s+(?:successfully|fine|correctly|properly|ok|okay)\b"
+     rf"{_STOP}{{0,30}}?{_T}", "last_good_install"),
+    (rf"{_T}{_STOP}{{0,25}}?\b(?:is|was)\s+the\s+last\s+(?:updates?|versions?|builds?|patch)\b"
+     rf"{_STOP}{{0,30}}?\b(?:install(?:ed|s)?|ran|runs|work(?:ed|s)?)\b", "target_was_last_good"),
+]
+# "Printing was working on 26.001.21691 but broke after 26.001.21771": the build before the
+# contrastive conjunction is the one that worked. The shared cue reads "21691 but broke" as affected.
+_WORKED_BEFORE_CONTRAST = [
+    (rf"\b(?:work(?:s|ed|ing)?|ran|run(?:s|ning)?)(?:\s+(?:fine|well|correctly|properly|ok|okay|perfectly))?"
+     rf"\s+(?:in|on|with|under)\s+(?:(?:version|build|v)\s*)?{_T}\s*,?\s*(?:but|however|until|whereas)\b",
+     "worked_on_target_before_contrast"),
+    (rf"{_T}\s*,?\s*(?:was|were|is)\s+(?:fine|ok|okay|working|stable)\s*,?\s*(?:but|however|whereas)\b",
+     "target_fine_before_contrast"),
+]
+_POLARITY_LEAD = re.compile(r"\b(?:stopped|no\s+longer|never|not|ceased|quit)\b\s*$", re.I)
+# "I updated to 26.001.21745 and it fixed the crash": the build is the FIX. Never under negation
+# ("has not fixed this issue" is a persistence report) and never in a question.
+_FIXED_AFTER = [
+    (rf"{_T}{_STOP}{{0,40}}?\b(?:fix(?:ed|es)|resolv(?:ed|es)|solv(?:ed|es))\s+(?:it|this|that|the|my|our)\b",
+     "target_then_fixed"),
+    # "I am on 26.001.21745 now and the crash is gone": the shared cue reads "21745 ... the crash" as
+    # affected, because a failure NOUN sits next to the build.
+    (rf"{_T}{_STOP}{{0,40}}?\b(?:crash\w*|issues?|problems?|bugs?|errors?)\s+(?:is|are|was|were|has\s+been|have\s+been)"
+     rf"\s+(?:gone|fixed|resolved)\b", "target_then_problem_gone"),
+]
+# Failure statements the shared cue list lacks: launch failures and "stopped working since X".
+_CURRENT_CUES = [
+    (rf"{_T}{_STOP}{{0,45}}?\b(?:will\s+not|cannot|can\s+not|refuses?\s+to|refused\s+to|fails?\s+to|failed\s+to)"
+     rf"\s+(?:launch|open|start|install|print|load|save)\b", "target_then_launch_failure"),
+    (rf"\b(?:stopped\s+working|no\s+longer\s+works?|stopped\s+(?:print|open|load|launch)\w*)"
+     rf"{_STOP}{{0,20}}?\b(?:since|after|with|in|on)\b{_STOP}{{0,20}}?{_T}", "stopped_since_target"),
+    # "I also tried 2025.001.20997, it also didn't work" (written out: "did not work").
+    (rf"\btried\b{_STOP}{{0,20}}?{_T}{_STOP}{{0,30}}?\b(?:did|does|do|was|is)\s+not\s+(?:work|install|launch|open)\w*",
+     "tried_target_did_not_work"),
+    (rf"{_T}{_STOP}{{0,30}}?\b(?:did|was|is|were)\s+not\s+work(?:ing)?\b", "target_did_not_work"),
+]
+# "the latest version (25.001.21111)" in a problem report names the build the author runs. Never
+# when the same sentence says it fixed or cleared the problem.
+_LATEST = rf"\b(?:latest|current|newest)\s+(?:versions?|builds?|update)\s*\(?\s*{_T}"
+_LATEST_CLEARED = re.compile(
+    r"\b(?:fix\w*|resolv\w*|solv\w*|gone|works?\s+(?:fine|again|now|ok)|no\s+(?:longer|more)|cleared)\b",
+    re.I)
+
+# The collaboration idiom: "the user I am working with is on X" is about a PERSON, not the build.
+_COLLAB_IDIOM = re.compile(
+    r"\b((?:i|we|you|they)\s+(?:am|are|was|were|have\s+been|had\s+been)|i['’]m|we['’]re)\s+working\s+with\b",
+    re.I)
+# A running-statement frame between the work verb and the target: "working with is on version X".
+_RUNNING_FRAME = re.compile(r"\b(?:is|am|are|was|were)\s+(?:on|running|using)\b", re.I)
+# A failure verb under negation inside an affected excerpt: "26.001.21745 did not crash".
+_NEGATED_FAILURE = re.compile(
+    r"\b(?:not|never|no\s+longer|no\s+more)\s+(?:\w+\s+)?(?:crash\w*|fail\w*|hang\w*|freez\w*|break\w*|broke\w*)",
+    re.I)
+
+_CONTRACTIONS = (
+    (re.compile(r"\bwon['’]t\b", re.I), "will not"),
+    (re.compile(r"\bcan['’]t\b", re.I), "can not"),
+    (re.compile(r"\b(\w+)n['’]t\b", re.I), r"\1 not"),
+)
+
+
+def normalize_builds(text: str, tracked: Iterable[str],
+                     aliases: Callable[[str], Iterable[str]]) -> str:
+    """``text`` with every spelling of every tracked build written in its canonical form.
+
+    An alias is replaced only where it stands alone: not inside a longer number, not after a dot or
+    a letter (a ``v`` / ``ver`` / ``version`` / ``build`` prefix excepted), and not followed by a
+    further version component. The canonical form itself is left as it is.
+    """
+    table: dict[str, str] = {}
+    for version in tracked:
+        version = str(version or "").strip()
+        for alias in aliases(version) if version else ():
+            if alias and alias != version:
+                table.setdefault(alias, version)
+    if not table:
+        return str(text or "")
+    pattern = re.compile(
+        "(" + "|".join(re.escape(a) for a in sorted(table, key=len, reverse=True)) + r")(?![A-Za-z0-9])(?!\.\d)",
+        re.I)
+    body = str(text or "")
+
+    def _swap(match: re.Match) -> str:
+        before = body[:match.start()]
+        if before and (before[-1].isdigit() or before[-1] == "."):
+            return match.group(0)
+        if before and before[-1].isalpha() and not re.search(r"(?:^|[^A-Za-z])(?:v|ver|version|build)$", before, re.I):
+            return match.group(0)
+        return table[match.group(1)]
+
+    return pattern.sub(_swap, body)
+
+
+def builds_named(normalized: str, tracked: Iterable[str]) -> set[str]:
+    """Every tracked build the (normalized) text names. A plain containment test, as before, so the
+    set can only grow: an alias spelling now names its build too."""
+    body = normalized or ""
+    return {str(v).strip() for v in tracked if str(v or "").strip() and str(v).strip() in body}
+
+
+def _expand(text: str) -> str:
+    for pattern, repl in _CONTRACTIONS:
+        text = pattern.sub(repl, text)
+    return text
+
+
+def _find(cues, text: str, target: str):
+    escaped = re.escape(target)
+    for pattern, basis in cues:
+        # A cue never reaches across ANOTHER build (R2) without a separate check: every gap is
+        # _STOP, which excludes '.', and after normalization every tracked build is dotted. So a
+        # gap that would cross a build ends at that build's first dot.
+        for match in re.finditer(pattern.replace(_T, escaped), text, re.I):
+            yield basis, match
+
+
+def _is_question(text: str, end: int) -> bool:
+    closer = re.search(r"[.!?\n]", text[end:])
+    return bool(closer) and closer.group(0) == "?"
+
+
+def header_role(text: str, target: str) -> tuple[str, str]:
+    """(role, excerpt) that a structured header gives ``target``, or (NONE, "").
+
+    Every occurrence of the target is checked; contradictory roles across occurrences give NONE.
+    """
+    labels = []
+    for pattern, role in _LABELS:
+        for match in pattern.finditer(text):
+            labels.append((match.start(), match.end(), role))
+    if not labels:
+        return NONE, ""
+    labels.sort()
+    roles: set[str] = set()
+    excerpt = ""
+    for occ in re.finditer(r"(?<![0-9])" + re.escape(target) + r"(?![0-9])(?!\.\d)", text):
+        governing = None
+        for idx, (start, end, role) in enumerate(labels):
+            if end > occ.start():
+                break
+            next_start = labels[idx + 1][0] if idx + 1 < len(labels) else len(text)
+            if occ.start() >= next_start:
+                continue
+            scope = text[end:occ.start()]
+            if len(scope) > _LABEL_REACH or _SENTENCE_END.search(scope):
+                continue
+            first = re.search(r"(?<![0-9.])\d{2,4}\.\d{1,3}\.\d{4,6}", text[end:])
+            if first is None or first.start() > _LABEL_FIRST_BUILD:
+                continue
+            if _NEGATION.search(scope):
+                continue
+            governing = (start, end, role)
+        if governing is not None:
+            roles.add(governing[2])
+            excerpt = " ".join(text[governing[0]:occ.end()].split())[:160]
+    if len(roles) == 1:
+        return roles.pop(), excerpt
+    return NONE, ""
+
+
+def acrobat_target_outcome(text: str, target: str, tracked: Iterable[str],
+                           aliases: Callable[[str], Iterable[str]]) -> Outcome:
+    """What an Acrobat report says about ``target``, with the role rules above applied.
+
+    Outcomes use ``lib.target_outcome``'s vocabulary, so callers keep its veto set and its reason
+    names: WORKING / ROLLBACK / FIXED / REFERENCE veto; AFFECTED blames; NONE is silence.
+    """
+    identity = str(target or "").strip()
+    tracked = list(tracked)
+    if identity and identity not in tracked:
+        tracked.append(identity)
+    body = _expand(normalize_builds(str(text or ""), tracked, aliases))
+    if not identity or identity not in body:
+        return Outcome(NONE, "target_not_in_text", "")
+
+    # 1. A structured header that names the target as working or last-good is the author's own
+    #    explicit role statement. It outranks proximity cues.
+    header, header_excerpt = header_role(body, identity)
+    if header in (WORKING, ROLLBACK):
+        return Outcome(header, f"header_{header}", header_excerpt)
+
+    # 2. Acrobat contrast phrasings the shared list does not hold.
+    for cues, outcome in ((_LAST_GOOD, ROLLBACK), (_WORKED_BEFORE_CONTRAST, WORKING), (_FIXED_AFTER, FIXED)):
+        for basis, match in _find(cues, body, identity):
+            lead = re.split(r"[.;!?\n]", body[max(0, match.start() - 28):match.start()])[-1]
+            if _POLARITY_LEAD.search(lead) or _is_question(body, match.end()):
+                continue
+            if outcome == FIXED and _NEGATION.search(match.group(0)):
+                continue
+            return Outcome(outcome, basis, " ".join(match.group(0).split())[:160])
+
+    # 3. The shared classifier, on the normalized text with the collaboration idiom neutralised.
+    shared_view = _COLLAB_IDIOM.sub(lambda m: m.group(1) + " assisting", body)
+    shared = classify_target_outcome(shared_view, identity)
+    if shared.vetoes:
+        if not (shared.basis == "works_on_target" and _RUNNING_FRAME.search(shared.excerpt)):
+            return shared
+    elif shared.outcome == AFFECTED and not _NEGATED_FAILURE.search(shared.excerpt):
+        return shared
+
+    # 4. Failure statements the shared list lacks.
+    for basis, match in _find(_CURRENT_CUES, body, identity):
+        if _is_question(body, match.end()):
+            continue
+        return Outcome(AFFECTED, basis, " ".join(match.group(0).split())[:160])
+    for match in re.finditer(_LATEST.replace(_T, re.escape(identity)), body, re.I):
+        sentence_end = re.search(r"[.!?](?=\s|$)", body[match.end():])
+        rest = body[match.end():match.end() + (sentence_end.start() if sentence_end else len(body))]
+        if not _LATEST_CLEARED.search(rest):
+            return Outcome(AFFECTED, "latest_version_is_target", " ".join(match.group(0).split())[:160])
+
+    # 5. A failing-role header ("Affected versions:", "Updated version:").
+    if header == AFFECTED:
+        return Outcome(AFFECTED, "header_affected", header_excerpt)
+    if header == BASELINE:
+        return Outcome(NONE, "header_baseline", header_excerpt)
+    return Outcome(NONE, "no_outcome_language", "")
