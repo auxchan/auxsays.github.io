@@ -20,7 +20,7 @@ update_published_at: '2025-12-18T00:00:00Z'
 update_last_checked: '2026-05-14T04:15:50Z'
 source_last_checked: '2026-05-20T20:31:58Z'
 official_body_last_checked: '2026-05-20T20:31:58Z'
-record_last_updated: '2026-12-02T17:14:47.169145Z'
+record_last_updated: '2026-12-03T12:42:52.782508Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -28,21 +28,21 @@ update_status: current
 update_feed_title: DaVinci Resolve 20.3.1
 update_detail_title: DaVinci Resolve 20.3.1
 update_consensus_label: Negative
-update_report_count: 14
+update_report_count: 13
 update_consensus_confidence: Low-Medium
-quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.1 has 14 user reports found.'
+quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.1 has 13 user reports found.'
 official_summary: DaVinci Resolve 20.3.1 stable/Studio reports are tracked separately from DaVinci Resolve 21 Public
   Beta 1. The official source capture should be refreshed before relying on this page for full release-note detail.
 release_summary: DaVinci Resolve 20.3.1 stable/Studio reports are tracked separately from DaVinci Resolve 21 Public
   Beta 1. Use this page for stable/Studio evidence and the beta page for beta-build risk.
-consensus_report: '14 user reports found for DaVinci Resolve 20.3.1. Current reports mention render/export failures,
+consensus_report: '13 user reports found for DaVinci Resolve 20.3.1. Current reports mention render/export failures,
   startup or application crashes, and compatibility issue. Current reports are Reddit-heavy, so production users
   should test before updating. Sources represented: r/davinciresolve and Creative COW DaVinci Resolve.'
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 intelligence_stage: pilot
 official_source_captured: true
-confirmed_patch_specific_report_count: 14
+confirmed_patch_specific_report_count: 13
 evidence_last_checked: '2026-09-27T17:55:19Z'
 known_issues_present: null
 consensus_collection_status: pilot_initial_sample
@@ -101,6 +101,9 @@ status_events:
 - at: '2026-09-27T18:30:33.770697Z'
   label: User reports found
   note: User report count updated to 14.
+- at: '2026-12-03T12:42:52.782508Z'
+  label: User reports found
+  note: User report count updated to 13.
 official_patch_notes_source_type: download_portal
 primary_official_source: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 fallback_official_sources:
@@ -172,7 +175,7 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
   AUXSAYS note: this is official download-portal metadata, not broad community consensus.'
 official_checksums_body: ''
 official_checksums_capture_status: not-present
-update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.1. 14 user reports are matched to this exact
+update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.1. 13 user reports are matched to this exact
   update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone
   sets a verdict only for some products, at 30 or more separate accepted reports; this product is not one of them.
   If one matches your setup, test before relying on this update.'
@@ -222,9 +225,10 @@ status_change_type: new
 notification_message: ''
 update_channel_label: Stable / Studio evidence record
 update_decision_label: INSUFFICIENT DATA
-update_decision_body: 'No verdict yet: 14 user reports are matched to this exact update, but no problem in them
-  is confirmed as reported independently by two or more users. If one matches your setup, test before relying on
-  this update.'
+update_decision_body: 'No verdict yet: 13 user reports are matched to this exact update, but no problem in them
+  has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products,
+  at 30 or more separate accepted reports; this product is not one of them. If one matches your setup, test before
+  relying on this update.'
 record_note: This page covers DaVinci Resolve 20.3.1. Beta reports are excluded from this record.
 evidence_sample_visible_limit: 5
 accepted_report_sources:
@@ -323,15 +327,6 @@ accepted_report_sources:
   source_url: https://creativecow.net/forums/thread/ai-magic-mask-not-rendering/
   source_title: Creative Communities of the World Forums
   source_date: '2026-03-30'
-  version_matched: 20.3.1
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1tdykoa/timeline_playback_popping_sound_between_audio/
-  source_title: Timeline playback popping sound between audio clips
-  source_date: '2026-05-15'
   version_matched: 20.3.1
   patch_version_matched: true
   issue: render/export failures

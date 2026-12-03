@@ -20,7 +20,7 @@ update_published_at: '2025-05-28T00:00:00Z'
 update_last_checked: '2026-07-22T08:47:09Z'
 source_last_checked: '2026-07-22T08:47:09Z'
 official_body_last_checked: '2026-07-22T08:47:09Z'
-record_last_updated: '2026-12-02T17:14:25.174498Z'
+record_last_updated: '2026-12-03T12:42:39.332310Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -28,23 +28,23 @@ update_status: current
 update_feed_title: DaVinci Resolve 20
 update_detail_title: DaVinci Resolve 20
 update_consensus_label: Negative
-update_report_count: 27
+update_report_count: 26
 update_consensus_confidence: Medium
-quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 20 has 27 user reports found.'
+quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 20 has 26 user reports found.'
 official_summary: Blackmagic Design lists DaVinci Resolve Studio 20 in its official support downloads feed.
 release_summary: This software update installs the final release of DaVinci Resolve Studio 20 which adds support
   for over 100 new features and AI tools such as AI IntelliScript, AI Animated Subtitles, AI Multicam SmartSwitch
   and AI Audio Assistant, as well as keyframe editing, voice over palette, multi layer compositing tools, new optical
   flow vector tools and major updates to Magic Mask and depth map. This version requires a DaVinci Resolve Studio
   license dongle or software activation code.
-consensus_report: '27 user reports found for DaVinci Resolve 20. Current reports mention render/export failures,
-  startup or application crashes, and performance slowdowns. Current reports are Reddit-heavy, so production users
+consensus_report: '26 user reports found for DaVinci Resolve 20. Current reports mention render/export failures,
+  startup or application crashes, and Magic Mask crashes. Current reports are Reddit-heavy, so production users
   should test before updating. Sources represented: r/davinciresolve.'
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 intelligence_stage: pilot
 official_source_captured: true
-confirmed_patch_specific_report_count: 27
+confirmed_patch_specific_report_count: 26
 evidence_last_checked: '2026-11-04T00:18:43Z'
 known_issues_present: null
 consensus_collection_status: pilot_initial_sample
@@ -106,6 +106,9 @@ status_events:
 - at: '2026-11-24T09:28:39.909114Z'
   label: User reports found
   note: User report count updated to 27.
+- at: '2026-12-03T12:42:39.332310Z'
+  label: User reports found
+  note: User report count updated to 26.
 official_patch_notes_source_type: download_portal
 primary_official_source: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 fallback_official_sources:
@@ -158,7 +161,7 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
   AUXSAYS note: this is official download-portal metadata, not broad community consensus.'
 official_checksums_body: ''
 official_checksums_capture_status: not-present
-update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20. 27 user reports are matched to this release line,
+update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20. 26 user reports are matched to this release line,
   but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict
   only for some products, at 30 or more separate accepted reports; this product is not one of them. If one matches
   your setup, test before relying on this update.'
@@ -180,15 +183,6 @@ evidence_samples:
   issue: startup or application crashes in application stability
   outcome: high
 - source_name: r/davinciresolve
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1uctwky/got_tuxedo_drivers_davinci_resolve_studio_fully/
-  source_title: Got Tuxedo drivers + DaVinci Resolve Studio fully working on Fedora 44 KDE (XMG/Schenker Pro 16
-    VE M25) . Sharing my scripts
-  counted: true
-  version_matched: '20'
-  patch_version_matched: true
-  issue: performance slowdowns in timeline / GPU performance
-  outcome: medium
-- source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1t4snpl/keeps_crashing_what_to_fix/
   source_title: Keeps crashing, what to fix?
   counted: true
@@ -196,6 +190,14 @@ evidence_samples:
   patch_version_matched: true
   issue: Magic Mask crashes in color grading / Magic Mask
   outcome: high
+- source_name: r/davinciresolve
+  source_url: https://www.reddit.com/r/davinciresolve/comments/1w95can/ui_feels_low_fps_and_video_in_the_viewer_is_also/
+  source_title: Ui feels low fps, and video in the viewer is also jittery
+  counted: true
+  version_matched: DaVinci Resolve 20
+  patch_version_matched: true
+  issue: performance slowdowns in timeline / GPU performance
+  outcome: medium
 - source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1skmihy/sick_of_the_crashing_how_do_i_fix_it/
   source_title: Sick of the crashing! How do I fix it
@@ -370,16 +372,6 @@ accepted_report_sources:
   workflow_area: application stability
 - source_name: r/davinciresolve
   source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1uctwky/got_tuxedo_drivers_davinci_resolve_studio_fully/
-  source_title: Got Tuxedo drivers + DaVinci Resolve Studio fully working on Fedora 44 KDE (XMG/Schenker Pro 16
-    VE M25) . Sharing my scripts
-  source_date: '2026-06-22'
-  version_matched: '20'
-  patch_version_matched: true
-  issue: performance slowdowns in timeline / GPU performance
-  workflow_area: timeline / GPU performance
-- source_name: r/davinciresolve
-  source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1su1r06/rtx_5060_ti_black_screen_signal_loss_under_heavy/
   source_title: RTX 5060 Ti black screen / signal loss under heavy GPU load in DaVinci Resolve — BIOS update fixed
     it but still crashing after system restore [Help]
@@ -454,9 +446,10 @@ accepted_report_sources:
 evidence_source_limitations:
 - Current reports are Reddit-heavy, so production users should test before updating.
 update_decision_label: INSUFFICIENT DATA
-update_decision_body: 'No verdict yet: 27 user reports are matched to this release line, but no problem in them
-  is confirmed as reported independently by two or more users. If one matches your setup, test before relying on
-  this update.'
+update_decision_body: 'No verdict yet: 26 user reports are matched to this release line, but no problem in them
+  has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products,
+  at 30 or more separate accepted reports; this product is not one of them. If one matches your setup, test before
+  relying on this update.'
 practical_recommendations:
 - Test on copied projects before moving client work to this version.
 - Keep a known-good Resolve version available.

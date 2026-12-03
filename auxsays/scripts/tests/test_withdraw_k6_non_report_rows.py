@@ -230,15 +230,20 @@ def main() -> int:
         check("C3 each kept row still counts", not stopped, str(stopped[:3]))
     else:
         # The evidence-loss rule, not the live state: a kept row stops counting only as a withdrawal entry of another
-        # audited manifest, with that entry's exclusion reason stored on the row. A file that merely names the row
-        # (a dating ledger, a kept list) does not count.
+        # audited manifest, with that entry's exclusion reason stored on the row. The other file must pass the tool's
+        # own manifest reader (five-field selector, closed reasons, two labels and a basis per entry); a file that
+        # merely names the row (a dating ledger, a kept list, a run receipt, an unlabelled list) does not count.
         withdrawn_by: dict[tuple[str, str], set[str]] = {}
         for p in sorted(AUDIT.glob("*.json")):
             if p == MANIFEST:
                 continue
-            other = json.loads(p.read_text(encoding="utf-8"))
-            for e in (other.get("entries") if isinstance(other, dict) else None) or []:
-                if isinstance(e, dict) and e.get("exclusion_reason") and e.get("role", "withdraw") == "withdraw":
+            try:
+                other = json.loads(p.read_text(encoding="utf-8"))
+                audited = tool.manifest_entries(other) if isinstance(other, dict) else []
+            except (tool.Refusal, ValueError, TypeError, KeyError, AttributeError):
+                continue
+            for e in audited:
+                if isinstance(e, dict) and e.get("exclusion_reason") and e.get("role") == "withdraw":
                     withdrawn_by.setdefault((str(e.get("id") or ""), str(e.get("source_url") or "")), set()).add(
                         str(e["exclusion_reason"]))
         unaudited = [k for k in stopped
