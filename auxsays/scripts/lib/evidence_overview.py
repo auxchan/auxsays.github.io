@@ -642,12 +642,12 @@ def vendor_known_issue(record: Mapping[str, Any]) -> bool:
 
 
 def caution_line(target: Mapping[str, Any], reader_build: str = "",
-                 line_status: Mapping[str, Any] | None = None) -> str:
+                 line_status: Mapping[str, Any] | None = None, reader_version: str = "") -> str:
     """The newer-release note's caution: the vendor's known-issue caution naming whose release it is
     (patch_decision.known_issue_caution) when the newer record declares one, else NEWER_NOT_SAFER."""
     if vendor_known_issue(target):
         return patch_decision.known_issue_caution(dict(target), reader_build,
-                                                  dict(line_status) if line_status else None)
+                                                  dict(line_status) if line_status else None, reader_version)
     return NEWER_NOT_SAFER
 
 
@@ -670,7 +670,7 @@ def newer_row(record: Mapping[str, Any], target: Mapping[str, Any], verdict_rows
         "published_at": _text(target.get("update_published_at")),
         "notes_url": url,
         "known_issue": vendor_known_issue(target),
-        "caution": caution_line(target, _build(record), line_status),
+        "caution": caution_line(target, _build(record), line_status, _ver(record).strip()),
         "verdict_line": verdict_line,
         "match_note": NOT_MATCHED if reports_here > 0 else "",
         "fix_lines": lines,
@@ -1005,15 +1005,27 @@ def line_statuses(payloads: Mapping[str, list[Mapping[str, Any]]]) -> dict[tuple
     out: dict[tuple[str, str, str], dict[str, Any]] = {}
     for pid in sorted(SERVICING_LINE_PRODUCTS):
         newest: dict[tuple[str, str, str], list[Mapping[str, Any]]] = {}
+        # Each line's KBs and the builds its records give them: where a resolved issue's resolving KB lands on
+        # this line (one pass over the payload, never a per-page read).
+        kb_builds: dict[tuple[str, str, str], dict[str, set[str]]] = {}
         for rec in payloads.get(pid, []):
             key = line_key(rec)
             if key is None or _beta(rec):
                 continue
+            kb = _text(rec.get("target_kb")).upper()
+            if kb:
+                kb_builds.setdefault(key, {}).setdefault(kb, set()).add(_build(rec).strip())
+            # The newest release time is chosen HERE, whatever order the caller passes (never "the first one seen").
+            date = _text(rec.get("update_published_at"))
             have = newest.setdefault(key, [])
-            if not have or _text(have[0].get("update_published_at")) == _text(rec.get("update_published_at")):
+            mine = _text(have[0].get("update_published_at")) if have else ""
+            if not have or date > mine:
+                newest[key] = [rec]
+            elif date == mine:
                 have.append(rec)
         for key, recs in newest.items():
-            status = patch_decision.release_health_line_status(dict(recs[0])) if len(recs) == 1 else None
+            status = (patch_decision.release_health_line_status(dict(recs[0]), kb_builds.get(key, {}))
+                      if len(recs) == 1 and _text(recs[0].get("update_published_at")) else None)
             if status:
                 out[key] = status
     return out

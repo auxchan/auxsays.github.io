@@ -745,12 +745,16 @@ auxsays/scripts/tests/test_fixed_in_placement_g95.py = 27
 # the install-context readers, copies dropped, every row a separate report by its stored fact, crash/bugcheck context
 # and another update's failure refused; Acrobat's specific installer code; DaVinci none); Windows Release Health read
 # from the servicing line's newest record only (frozen counters and older roll-ups ignored, a tie and an unreadable
-# bullet fail closed, a cut-short roll-up lists no originating builds, each line its own); the reviewed-finding,
-# withdrawal and vendor-notes pointers; the newer-release caution naming whose release it is (the old wording
-# refused, the known-issue flag unchanged); the guard QA runs (each refusal and each forbidden word written out);
-# the shipped include and layout rendered with the liquid gem; the status-link template; and this tree (one check
-# per property, so evidence growth cannot change this count). Needs ruby + liquid.
-auxsays/scripts/tests/test_explanation_k7.py = 34
+# bullet fail closed, a cut-short roll-up lists no originating builds, each line its own, another version's roll-up
+# never cited, the newest record chosen by release time whatever the input order); a resolved issue that spans the
+# build (began in it, or earlier and resolved by a later build's KB) stated, an undecidable span removing every
+# Release Health line; the reviewed-finding (several findings each named by scope), withdrawal and vendor-notes
+# pointers; the rule and the caution not trusting their caller's line keying; the newer-release caution naming whose
+# release it is (the old wording refused, the known-issue flag unchanged); the guard QA runs (each refusal and each
+# forbidden word written out, non-https links on every line kind, an uncounted row reported); the shipped include
+# and layout rendered with the liquid gem; the status-link template; and this tree (one check per property, so
+# evidence growth cannot change this count). Needs ruby + liquid.
+auxsays/scripts/tests/test_explanation_k7.py = 44
 
 # Premiere discovery ROUTING, and the health semantics that keep it honest. The nine-method flat
 # loop cost 546.8s over 219 HTTP requests for two records; wayback alone was 408.5s and reddit

@@ -1383,8 +1383,10 @@ def decision_label(product_id: str, version: str, consensus_label: str = "", cou
 #   vendor_line_status    Windows Release Health for the page's SERVICING LINE, read from the roll-up stored on that
 #                         line's newest record (the only record the adapter keeps it on): the active-issue count
 #                         for the version as a whole, the date it was checked, the builds Microsoft says the active
-#                         issues began in (each placed relative to this page's build), and a resolved issue that
-#                         began in this build. Never an issue title or description: publication of Microsoft's
+#                         issues began in (each placed relative to this page's build), and each resolved issue that
+#                         spans this build (began in it, or earlier on this line and resolved by a KB whose build on
+#                         this line is later; undecidable spans print no Release Health line at all). Only for the
+#                         page's own servicing line. Never an issue title or description: publication of Microsoft's
 #                         text is not permitted on record (evidence_overview.PUBLICATION_PERMITTED_HOSTS). Never the
 #                         per-record counters: they freeze when a record stops being the newest.
 #   vendor_notes_declared a pointer to the vendor warning the verdict box already prints (G85).
@@ -1408,13 +1410,24 @@ EXPLAIN_CODE = {
 EXPLAIN_REVIEWED_WHAT = "A reviewed finding about this release is stated with the verdict above."
 EXPLAIN_REVIEWED_WHAT_MANY = "Reviewed findings about this release are stated with the verdict above."
 EXPLAIN_REVIEWED_WHO = "The reviewed finding stated with the verdict above applies {scope}."
+# A page whose verdict names several reviewed findings: each scope line and each fixed-in line says WHICH finding it
+# is about, so no line reads as covering them all (a fixed-in line with no scope to name it by is not printed).
+EXPLAIN_REVIEWED_WHO_MANY = "{k} of the {m} reviewed findings stated with the verdict above {verb} {scope}."
 EXPLAIN_REVIEWED_FIXED = "The verdict above states that the reviewed problem was fixed in {product} {fixed_in}."
+EXPLAIN_REVIEWED_FIXED_SCOPED = ("The verdict above states that the reviewed problem that applies {scope} was fixed in "
+                                 "{product} {fixed_in}.")
 EXPLAIN_WITHDRAWAL_WHO = "{vendor}'s withdrawal applies to new installations of {kb}."
 EXPLAIN_WITHDRAWAL_DO = "{vendor} names {replacement} as its replacement."
 EXPLAIN_LINE_STATUS = ("{vendor}'s release-health status for {product} {line} lists {issues} for that version as a "
                        "whole, checked {date}.")
 EXPLAIN_LINE_ORIGINS = "By {vendor}'s account, {pronoun} began in {builds}."
-EXPLAIN_LINE_RESOLVED_HERE = "{vendor} marks a known issue that began in this build as resolved by {kb}."
+# A RESOLVED issue that spans this build: it began in this build, or earlier on this build line and is marked
+# resolved by a KB whose build on this line is later than this build. Stated under "What breaks" (the active-issue
+# line alone would read as "everything Microsoft lists began after my build"), and its resolving KB under "What you
+# can do". Structured fields only: builds, KBs and their relation to this page's build.
+EXPLAIN_LINE_SPAN = ("{vendor}'s release-health status also lists a resolved known issue that began in Build {build} "
+                     "({kb}, {relation}); {vendor} marks it resolved{by}.")
+EXPLAIN_LINE_RESOLVED_DO = "{vendor} marks the known issue that began in Build {build} ({relation}) as resolved by {kb}."
 EXPLAIN_NOTES_DECLARED = ("{vendor}'s release notes for this release identify a known issue; see the vendor warning "
                           "with the verdict above.")
 # Words no explanation line may use (K7 contract): a count of reports is not a count of people or incidents, and
@@ -1446,12 +1459,15 @@ def _issues_phrase(n: int, word: str = "active known issue") -> str:
     return f"no {word}" if n == 0 else f"{n} {word}{'' if n == 1 else 's'}"
 
 
-def release_health_line_status(record: dict[str, Any] | None) -> dict[str, Any] | None:
+def release_health_line_status(record: dict[str, Any] | None,
+                               kb_builds: Mapping[str, Any] | None = None) -> dict[str, Any] | None:
     """The Release Health roll-up stored on `record` (the NEWEST record of its servicing line: the caller decides
     that), parsed with the producer's closed grammar, or None (fails closed). None when: no roll-up for exactly
-    this record's version, its header counts unreadable, no check date, or a bullet line that the row grammar
-    does not read. `origins_complete` is False when the roll-up was cut short or an active row is missing, so no
-    sentence may list where the active issues began."""
+    this record's version, its header counts unreadable, no check date, no dotted build on the record, or a bullet
+    line that the row grammar does not read. `origins_complete` is False when the roll-up was cut short or an active
+    row is missing, so no sentence may list where the active issues began. `kb_builds` maps a KB to the builds this
+    servicing line's records give it; a resolved issue's `resolved_build` is that build when there is exactly one,
+    else "" (unknown: a sentence that needs it fails closed)."""
     # The producer's closed roll-up GRAMMAR only, by name: never its candidates (test_producer_shadow PS-N1).
     from .verdict_reason_producer import _WIN_HEADER_RE, _WIN_ROW_RE  # noqa: PLC0415
     rec = record or {}
@@ -1460,7 +1476,9 @@ def release_health_line_status(record: dict[str, Any] | None) -> dict[str, Any] 
     header = _WIN_HEADER_RE.search(body)
     counts = _RH_COUNTS_RE.search(body)
     checked = _date_text(rec.get("official_body_last_checked"))
-    if not header or not counts or header.start() != counts.start() or header.group(1) != version or not checked:
+    own = _BUILD_RE.match(_text(rec.get("target_build")))
+    if not header or not counts or header.start() != counts.start() or header.group(1) != version or not checked \
+            or not own:
         return None
     tail = body[header.end():]
     bullets = [line for line in tail.splitlines() if line.startswith("- ")]
@@ -1468,12 +1486,19 @@ def release_health_line_status(record: dict[str, Any] | None) -> dict[str, Any] 
     truncated = bool(_RH_MORE_RE.search(tail))
     if len(rows) + (1 if truncated else 0) != len(bullets):
         return None
+
+    def resolved_build(kb: str) -> str:
+        builds = {_text(b) for b in (kb_builds or {}).get(kb) or ()} - {""}
+        return next(iter(builds)) if len(builds) == 1 else ""
     issues = [{"state": m.group("state").lower(), "build": m.group("build") or "", "kb": m.group("kb") or "",
-               "resolved_by": m.group("resolved") or "", "statement": re.sub(r"\s+", " ", m.group(0)).strip()}
+               "resolved_by": m.group("resolved") or "",
+               "resolved_build": resolved_build(m.group("resolved")) if m.group("resolved") else "",
+               "statement": re.sub(r"\s+", " ", m.group(0)).strip()}
               for m in rows]
     active = int(counts.group("active"))
     return {
         "line": version,
+        "branch": own.group(1),
         "active": active,
         "resolved": int(counts.group("resolved")),
         "safeguard": int(counts.group("safeguard")),
@@ -1507,6 +1532,42 @@ def line_origins(status: dict[str, Any], page_build: str) -> str:
     return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
 
 
+def status_on_line(status: Mapping[str, Any] | None, record: Mapping[str, Any] | None) -> bool:
+    """Whether a Release Health roll-up is `record`'s OWN servicing line's: the same Windows version and the same
+    OS build branch (24H2 and 25H2 share KBs, so a roll-up handed to the wrong line would read as this one's)."""
+    rec = record or {}
+    own = _BUILD_RE.match(_text(rec.get("target_build")))
+    return bool(status) and bool(own) and _text((status or {}).get("line")) == _text(rec.get("update_version")) \
+        and bool(_text(rec.get("update_version"))) and _text((status or {}).get("branch")) == own.group(1)
+
+
+def resolved_spans(status: Mapping[str, Any] | None, page_build: str) -> list[dict[str, Any]] | None:
+    """The RESOLVED issues of the roll-up that span `page_build`: each began in this build, or earlier on this build
+    line and is marked resolved by a KB whose build on this line is later than this build. [] when none; None when
+    it cannot be decided (an issue began earlier on this line and its resolving KB, or that KB's build on this line,
+    is unknown; or the stated builds contradict each other) -- the caller then prints no Release Health line at all,
+    since the active-issue line alone could read as the whole story (fails closed)."""
+    out: list[dict[str, Any]] = []
+    for issue in (status or {}).get("issues") or []:
+        if issue.get("state") != "resolved" or not issue.get("build"):
+            continue
+        began = _build_relation(issue["build"], page_build)
+        if began in ("after this build", "another build line"):
+            continue
+        fixed = _build_relation(issue.get("resolved_build") or "", page_build) if issue.get("resolved_by") else ""
+        if fixed == "another build line":
+            fixed = ""
+        if began == "before this build":
+            if not fixed:
+                return None
+            if fixed != "after this build":
+                continue
+        elif fixed and fixed != "after this build":
+            return None
+        out.append({"issue": issue, "began": began, "fixed": fixed})
+    return out
+
+
 CAUTION_TAIL = " Review the official release notes before upgrading."
 CAUTION_LINE = ("{vendor}'s release-health status lists {issues} for {product} {line} as a whole, the version of this "
                 "page's build and of the newer one.")
@@ -1527,11 +1588,15 @@ _CAUTION_SHAPES = (
 
 
 def known_issue_caution(target: dict[str, Any] | None, reader_build: str = "",
-                        line_status: dict[str, Any] | None = None) -> str:
+                        line_status: dict[str, Any] | None = None, reader_version: str = "") -> str:
     """The newer-release note's caution when the NEWER record declares a known issue (vendor_known_issue), naming
     WHICH release it belongs to (K7): the release notes of the newer release itself, or -- Windows Release Health,
     which is published per VERSION -- the whole version, which is this page's build's version too, with the builds
-    Microsoft says the active issues began in placed relative to this page's build. "" when it declares none."""
+    Microsoft says the active issues began in placed relative to this page's build. "" when it declares none.
+
+    It does not trust its caller's keying (fails closed): the "version of this page's build and of the newer one"
+    wording needs the reader (`reader_version`, `reader_build`) on the target's own servicing line, else only the
+    newer release is named; a `line_status` that is not the target's own line's is not read."""
     rec = target or {}
     if not vendor_known_issue(rec):
         return ""
@@ -1542,8 +1607,13 @@ def known_issue_caution(target: dict[str, Any] | None, reader_build: str = "",
     identity = f"{product} {line}{f' (Build {build})' if build else ''}".strip()
     if _text(rec.get("official_notes_known_issue")) == "declared":
         return CAUTION_NOTES.format(vendor=vendor, identity=identity) + CAUTION_TAIL
-    if _text(rec.get("product_id")) != WINDOWS or not line or not build:
+    reader = {"update_version": reader_version, "target_build": reader_build}
+    same_line = bool(_BUILD_RE.match(build)) and status_on_line(
+        {"line": line, "branch": build.split(".")[0]}, reader)
+    if _text(rec.get("product_id")) != WINDOWS or not line or not build or not same_line:
         return CAUTION_RELEASE.format(vendor=vendor, identity=identity) + CAUTION_TAIL
+    if line_status and not status_on_line(line_status, rec):
+        line_status = None
     if not line_status:
         return CAUTION_LINE_UNREAD.format(vendor=vendor, product=product, line=line) + CAUTION_TAIL
     text = CAUTION_LINE.format(vendor=vendor, issues=_issues_phrase(line_status["active"]), product=product,
@@ -1625,6 +1695,12 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
     page_build = _text(rec.get("target_build"))
     lines: list[dict[str, Any]] = []
     verdict = _text((printed or {}).get("verdict"))
+    # The roll-up must be this page's OWN servicing line's (the caller's keying is not trusted), and every resolved
+    # issue's span over this build must be decidable; otherwise no Release Health line at all (fails closed).
+    spans = resolved_spans(line_status, page_build) if status_on_line(line_status, rec) else None
+    if spans is None:
+        line_status = None
+    status_link = [{"url": line_status["url"], "text": f"{vendor} release-health status"}] if line_status else []
 
     # What breaks
     template = EXPLAIN_CODE[WINDOWS] if pid == WINDOWS else EXPLAIN_CODE["acrobat"]
@@ -1650,11 +1726,22 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
         if builds:
             text += " " + EXPLAIN_LINE_ORIGINS.format(vendor=vendor, builds=builds,
                                                       pronoun="it" if line_status["active"] == 1 else "they")
-        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS, text,
-                           links=[{"url": line_status["url"], "text": f"{vendor} release-health status"}],
+        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS, text, links=status_link,
                            cites={"record": line_status["record"], "field": "official_patch_notes_body",
                                   "checked": line_status["checked"], "header": line_status["header"],
                                   "issues": [_issue_fields(i) for i in line_status["issues"] if i["state"] == "active"]}))
+        for span in spans or []:
+            issue = span["issue"]
+            by = ""
+            if issue["resolved_by"]:
+                by = f" by {issue['resolved_by']}" + (f" (Build {issue['resolved_build']}, {span['fixed']})"
+                                                      if span["fixed"] else "")
+            lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS,
+                               EXPLAIN_LINE_SPAN.format(vendor=vendor, build=issue["build"], kb=issue["kb"],
+                                                        relation=span["began"], by=by),
+                               links=status_link,
+                               cites={"record": line_status["record"], "field": "official_patch_notes_body",
+                                      "checked": line_status["checked"], "issues": [_issue_fields(issue)]}))
     if _text(rec.get("official_notes_known_issue")) == "declared":
         url = _text(rec.get("official_patch_notes_source_url")) or _text(rec.get("update_source_url"))
         lines.append(_line(EXPLAIN_SLOTS[0], BASIS_NOTES_DECLARED, EXPLAIN_NOTES_DECLARED.format(vendor=vendor),
@@ -1668,8 +1755,12 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
             scope = _text(entry.get("scope"))
             if scope and scope not in seen:
                 seen.add(scope)
-                lines.append(_line(EXPLAIN_SLOTS[1], BASIS_REVIEWED_FINDING, EXPLAIN_REVIEWED_WHO.format(scope=scope),
-                                   cites={"reasons": [_text(entry.get("id"))], "scope": scope}))
+                same = [_text(e.get("id")) for e in reasons if _text(e.get("scope")) == scope]
+                text = EXPLAIN_REVIEWED_WHO.format(scope=scope) if len(reasons) == 1 else \
+                    EXPLAIN_REVIEWED_WHO_MANY.format(k="One" if len(same) == 1 else len(same), m=len(reasons),
+                                                     verb="applies" if len(same) == 1 else "apply", scope=scope)
+                lines.append(_line(EXPLAIN_SLOTS[1], BASIS_REVIEWED_FINDING, text,
+                                   cites={"reasons": same, "scope": scope}))
     life = lifecycle_entry if verdict == AVOID and isinstance(lifecycle_entry, dict) else None
     life_url = _text((life or {}).get("official_url"))
     if life and life_url.startswith("https://") and _text(life.get("kb")):
@@ -1684,8 +1775,15 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
     fixed = {str(x) for x in fixed_reason_ids or ()}
     for entry in reasons:
         if printed is not None and _text(entry.get("id")) in fixed and _text(entry.get("fixed_in")):
-            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_REVIEWED_FINDING,
-                               EXPLAIN_REVIEWED_FIXED.format(product=product, fixed_in=_text(entry.get("fixed_in"))),
+            scope = _text(entry.get("scope"))
+            if len(reasons) == 1:
+                text = EXPLAIN_REVIEWED_FIXED.format(product=product, fixed_in=_text(entry.get("fixed_in")))
+            elif scope and sum(1 for e in reasons if _text(e.get("scope")) == scope) == 1:
+                text = EXPLAIN_REVIEWED_FIXED_SCOPED.format(scope=scope, product=product,
+                                                            fixed_in=_text(entry.get("fixed_in")))
+            else:
+                continue  # several findings and no scope that names this one alone: no line (fails closed)
+            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_REVIEWED_FINDING, text,
                                cites={"reasons": [_text(entry.get("id"))], "fixed_in": _text(entry.get("fixed_in"))}))
     if life and life_url.startswith("https://") and _text(life.get("replacement_kb")):
         branch = page_build.split(".")[0] if page_build else ""
@@ -1694,15 +1792,16 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
         lines.append(_line(EXPLAIN_SLOTS[2], BASIS_WITHDRAWAL,
                            EXPLAIN_WITHDRAWAL_DO.format(vendor=vendor, replacement=replacement),
                            links=link, cites=dict(cite, replacement_kb=_text(life.get("replacement_kb")))))
-    if line_status:
-        for issue in line_status["issues"]:
-            if issue["state"] == "resolved" and issue["build"] and issue["build"] == page_build \
-                    and issue["resolved_by"]:
-                lines.append(_line(EXPLAIN_SLOTS[2], BASIS_LINE_STATUS,
-                                   EXPLAIN_LINE_RESOLVED_HERE.format(vendor=vendor, kb=issue["resolved_by"]),
-                                   links=[{"url": line_status["url"], "text": f"{vendor} release-health status"}],
-                                   cites={"record": line_status["record"], "field": "official_patch_notes_body",
-                                          "checked": line_status["checked"], "issues": [_issue_fields(issue)]}))
+    for span in (spans or []) if line_status else []:
+        issue = span["issue"]
+        if issue["resolved_by"]:
+            kb = issue["resolved_by"] + (f" (Build {issue['resolved_build']})" if span["fixed"] else "")
+            lines.append(_line(EXPLAIN_SLOTS[2], BASIS_LINE_STATUS,
+                               EXPLAIN_LINE_RESOLVED_DO.format(vendor=vendor, build=issue["build"],
+                                                               relation=span["began"], kb=kb),
+                               links=status_link,
+                               cites={"record": line_status["record"], "field": "official_patch_notes_body",
+                                      "checked": line_status["checked"], "issues": [_issue_fields(issue)]}))
 
     slots = []
     for label in EXPLAIN_SLOTS:
@@ -1765,7 +1864,7 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
                     problems.append(f"{label}: an install-code line cites rows this page does not count: {ids}")
                 elif cites.get("count") != len(ids) or cites.get("of") != len(rows) \
                         or text != template.format(k=len(ids), n=len(rows), code=code) \
-                        or urls != [_text(rows[i].get("source_url")) for i in ids] or not code:
+                        or urls != [_text((rows.get(i) or {}).get("source_url")) for i in ids] or not code:
                     problems.append(f"{label}: an install-code line whose count, total, code or links are not its "
                                     f"cited rows': {text[:80]!r}")
             elif basis in (BASIS_LINE_STATUS, BASIS_WITHDRAWAL) and not (line.get("links") and _text(cites.get("checked"))):
