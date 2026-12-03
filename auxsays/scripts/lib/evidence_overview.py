@@ -1051,6 +1051,24 @@ def page_explanation(record: Mapping[str, Any], rows: list[Mapping[str, Any]], p
                                       line_status=dict(line_status) if line_status else None)
 
 
+def vendor_card(expl: Mapping[str, Any] | None, status: Mapping[str, Any] | None) -> dict[str, Any] | None:
+    """The Vendor Known Issues card's counts on a page whose explanation block prints its servicing line's Release
+    Health roll-up: that SAME roll-up's counts, so the card beside the block never states another number (a
+    superseded record's own counters froze when it stopped being the line's newest). None -- the card keeps the
+    record's own counters and wording -- unless the block printed exactly this roll-up (same record, same header)."""
+    if not isinstance(expl, Mapping) or not status:
+        return None
+    printed = any(isinstance(line, Mapping) and line.get("basis") == patch_decision.BASIS_LINE_STATUS
+                  and (line.get("cites") or {}).get("record") == status.get("record")
+                  and (line.get("cites") or {}).get("header") == status.get("header")
+                  for slot in expl.get("slots") or [] if isinstance(slot, Mapping)
+                  for line in slot.get("lines") or [])
+    if not printed:
+        return None
+    return {"active": int(status["active"]), "resolved": int(status["resolved"]),
+            "safeguard": int(status["safeguard"]), "checked": _text(status.get("checked"))}
+
+
 def explanation_texts(row: Mapping[str, Any]) -> list[str]:
     expl = row.get("explanation") if isinstance(row, Mapping) else None
     if not isinstance(expl, Mapping):
@@ -1150,6 +1168,9 @@ def project(records: Iterable[Mapping[str, Any]],
                                 by_identity)
         if n > 0 or patch_decision.explanation_established(expl):
             row["explanation"] = expl
+            card = vendor_card(expl, statuses.get(line_key(rec)))
+            if card:
+                row["vendor_card"] = card
         if len(row) > 1:
             pages[verdict_projection.page_key(rec)] = row
     return {"schema_version": SCHEMA_VERSION, "rule_version": RULE_VERSION, "pages": dict(sorted(pages.items()))}

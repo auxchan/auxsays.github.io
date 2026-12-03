@@ -903,7 +903,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
       {% assign official_safeguard = page.official_safeguard_hold_count | default: 0 | plus: 0 %}
       {% assign vki_has_data = false %}
       {% if page.official_known_issues_present == true or page.official_known_issues_present == false or page.official_active_issue_count or page.official_resolved_issue_count or page.official_safeguard_hold_count %}{% assign vki_has_data = true %}{% endif %}
-      {% assign vki_source = page.update_source_url | default: page.official_patch_notes_source_url | default: page.primary_official_source %}
+      {% assign vki_source = page.update_source_url | default: page.official_patch_notes_source_url | default: page.primary_official_source %}{% assign vki_key = page.product_id | default: '' | strip | append: '|' %}{% assign vki_part = page.update_version | append: '' | strip %}{% assign vki_key = vki_key | append: vki_part | append: '|' %}{% assign vki_part = page.target_build | append: '' | strip %}{% assign vki_key = vki_key | append: vki_part %}{% assign vki_line = site.data.evidence_overview_projection.pages[vki_key].vendor_card %}{% if vki_line.active != nil and vki_line.resolved != nil and vki_line.safeguard != nil %}{% assign official_active = vki_line.active | plus: 0 %}{% assign official_resolved = vki_line.resolved | plus: 0 %}{% assign official_safeguard = vki_line.safeguard | plus: 0 %}{% assign vki_has_data = true %}{% endif %}
       {% include aux-vendor-known-issues.html active=official_active resolved=official_resolved safeguard=official_safeguard has_data=vki_has_data source_url=vki_source scope='patch' notes_notice=page.official_notes_known_issue %}
     </div>
   </section>

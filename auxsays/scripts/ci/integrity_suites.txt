@@ -755,6 +755,11 @@ auxsays/scripts/tests/test_fixed_in_placement_g95.py = 27
 # and layout rendered with the liquid gem; the status-link template; and this tree (one check per property, so
 # evidence growth cannot change this count). Needs ruby + liquid.
 auxsays/scripts/tests/test_explanation_k7.py = 44
+# The Vendor Known Issues card agrees with that block's Release Health line: a superseded Windows record's own
+# counters froze, so the card reads the same roll-up the block printed (evidence_overview.vendor_card) and keeps the
+# record's counters otherwise (fails closed); the five pages that said "No active" beside active issues; the shipped
+# card call rendered, with an in-suite mutant (override removed). Needs ruby + liquid.
+auxsays/scripts/tests/test_vendor_card_line_status.py = 12
 
 # Premiere discovery ROUTING, and the health semantics that keep it honest. The nine-method flat
 # loop cost 546.8s over 219 HTTP requests for two records; wayback alone was 408.5s and reddit
