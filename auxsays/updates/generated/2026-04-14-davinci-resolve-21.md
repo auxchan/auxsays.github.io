@@ -20,11 +20,11 @@ update_status: current
 update_feed_title: DaVinci Resolve 21
 update_detail_title: DaVinci Resolve 21
 update_consensus_label: Negative
-update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 21. 65 user reports are matched to this release line,
+update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 21. 49 user reports are matched to this release line,
   but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict
   only for some products, at 30 or more separate accepted reports; this product is not one of them. If one matches
   your setup, test before relying on this update.'
-update_report_count: 65
+update_report_count: 49
 update_consensus_confidence: High
 status_change_type: new
 notification_message: ''
@@ -37,11 +37,12 @@ official_source_classification_note: Blackmagic's source is a vendor release pag
   AUXSAYS links it as the official source, but has not captured a full structured patch-note body from that page.
 patch_file_size_status: not_provided_by_source
 update_channel_label: 'Release line: 21 to 21.2.1'
-quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 21 has 65 user reports found.'
+quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 21 has 49 user reports found.'
 update_decision_label: INSUFFICIENT DATA
-update_decision_body: 'No verdict yet: 65 user reports are matched to this release line, but no problem in them
-  is confirmed as reported independently by two or more users. If one matches your setup, test before relying on
-  this update.'
+update_decision_body: 'No verdict yet: 49 user reports are matched to this release line, but no problem in them
+  has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products,
+  at 30 or more separate accepted reports; this product is not one of them. If one matches your setup, test before
+  relying on this update.'
 source_freshness_note: ''
 record_note: This page is the 21 release line, not one exact update. Its user reports were matched to "DaVinci Resolve
   21" by the name of the line, so they can be about any release from 21 to 21.2.1. No report counted here is also
@@ -49,8 +50,8 @@ record_note: This page is the 21 release line, not one exact update. Its user re
   are excluded.
 official_summary: 'DaVinci Resolve 21 is tracked here as the stable/Studio release line: user reports that name
   21 without a point release. Public beta reports are excluded.'
-consensus_report: '65 user reports found for DaVinci Resolve 21. Current reports mention render/export failures,
-  startup or application crashes, and installation problems. Current reports are Reddit-heavy, so production users
+consensus_report: '49 user reports found for DaVinci Resolve 21. Current reports mention render/export failures,
+  startup or application crashes, and performance slowdowns. Current reports are Reddit-heavy, so production users
   should test before updating. Sources represented: r/davinciresolve.'
 status_events:
 - at: '2026-04-14T00:00:00Z'
@@ -224,6 +225,9 @@ status_events:
 - at: '2026-11-24T09:29:12.648166Z'
   label: User reports found
   note: User report count updated to 65.
+- at: '2026-12-03T12:42:57.382831Z'
+  label: User reports found
+  note: User report count updated to 49.
 legacy_consensus_score: 0
 legacy_consensus_score_percent: 50
 official_patch_notes_source_url: https://www.blackmagicdesign.com/media/release/20260414-01
@@ -260,7 +264,7 @@ consensus_collection_status: pilot_initial_sample
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 official_source_captured: true
-confirmed_patch_specific_report_count: 65
+confirmed_patch_specific_report_count: 49
 known_issues_present: null
 official_checksums_body: ''
 source_last_checked: '2026-07-01T15:14:39Z'
@@ -294,7 +298,7 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 evidence_last_checked: '2026-10-31T22:24:20Z'
-record_last_updated: '2026-12-02T17:15:13.142922Z'
+record_last_updated: '2026-12-03T12:42:57.382831Z'
 intelligence_stage: pilot
 evidence_samples:
 - source_name: r/davinciresolve
@@ -314,21 +318,14 @@ evidence_samples:
   issue: general workflow reports
   outcome: medium
 - source_name: r/davinciresolve
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1ucntqq/smoothness_on_a_slowed_down_clip/
-  source_title: Smoothness on a slowed down clip
+  source_url: https://www.reddit.com/r/davinciresolve/comments/1ull256/if_you_are_experiencing_crashes_in_resolve_21/
+  source_title: If you are experiencing crashes in Resolve 21, uninstall everything using Revo Uninstaller, perform
+    a full cleanup, and reinstall Resolve 21.
   counted: true
   version_matched: '21'
   patch_version_matched: true
   issue: startup or application crashes in application stability
   outcome: high
-- source_name: r/davinciresolve
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1thh603/problem_with_keyframe_tab_in_fusion/
-  source_title: Problem with keyframe tab in fusion
-  counted: true
-  version_matched: '21'
-  patch_version_matched: true
-  issue: installation problems
-  outcome: medium
 - source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1tzqxgt/help_text_macro_animation_scales_to_the_full/
   source_title: '[Help] Text macro animation scales to the full composition length inside the Fusion page (Resolve
@@ -338,35 +335,16 @@ evidence_samples:
   patch_version_matched: true
   issue: performance slowdowns in timeline / GPU performance
   outcome: medium
-evidence_sample_visible_limit: 5
-accepted_report_sources:
 - source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1tc8hvq/video_breaks_when_i_export_it/
-  source_title: Video breaks when i export it
-  source_date: '2026-05-13'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1skz03l/davinci_resolve_21_problem/
-  source_title: Davinci Resolve 21 problem
-  source_date: '2026-04-14'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1thh603/problem_with_keyframe_tab_in_fusion/
-  source_title: Problem with keyframe tab in fusion
-  source_date: '2026-05-19'
+  source_url: https://www.reddit.com/r/davinciresolve/comments/1u6q50e/davinci_resolve_21_will_not_load_after_a_reinstall/
+  source_title: Davinci Resolve 21 will not load after a reinstall.
+  counted: true
   version_matched: '21'
   patch_version_matched: true
   issue: installation problems
-  workflow_area: installation
+  outcome: medium
+evidence_sample_visible_limit: 5
+accepted_report_sources:
 - source_name: r/davinciresolve
   source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1tvu2zm/help_keyframe_mixer_not_working_in_fusion_page/
@@ -426,15 +404,6 @@ accepted_report_sources:
   workflow_area: application stability
 - source_name: r/davinciresolve
   source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1u2ves0/best_workflow_for_extreme_red_stage_lighting_in/
-  source_title: '**Best workflow for extreme red stage lighting in DaVinci Resolve 21 Studio — Panasonic V-Log footage**'
-  source_date: '2026-06-11'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
-- source_name: r/davinciresolve
-  source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1u3rzrl/resolve_21_keeps_crashing_on_render/
   source_title: Resolve 21 keeps crashing on render
   source_date: '2026-06-12'
@@ -447,16 +416,6 @@ accepted_report_sources:
   source_url: https://www.reddit.com/r/davinciresolve/comments/1u2sm5h/how_to_save_fusion_effect_to_power_bins_without/
   source_title: How to save fusion effect to power bins without it being distorted next time I want to use it?
   source_date: '2026-06-11'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1u55niv/fusion_fastnoise_displace_mask_hiding_the/
-  source_title: '[Fusion] FastNoise + Displace mask hiding the background image instead of affecting just the masked
-    area. How to fix?'
-  source_date: '2026-06-13'
   version_matched: '21'
   patch_version_matched: true
   issue: general workflow reports
@@ -501,15 +460,6 @@ accepted_report_sources:
   workflow_area: render/export
 - source_name: r/davinciresolve
   source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1ucntqq/smoothness_on_a_slowed_down_clip/
-  source_title: Smoothness on a slowed down clip
-  source_date: '2026-06-22'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: startup or application crashes in application stability
-  workflow_area: application stability
-- source_name: r/davinciresolve
-  source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1ucuoyj/i_need_help_with_my_audio_track_and_export_issue/
   source_title: I need help with my audio track and export issue.
   source_date: '2026-06-22'
@@ -517,35 +467,6 @@ accepted_report_sources:
   patch_version_matched: true
   issue: render/export failures
   workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1ui1kiz/the_fastest_freeze_frame_character_intro_effect/
-  source_title: The FASTEST Freeze Frame Character Intro Effect | DaVinci Resolve 21 Tutorial (Magic Mask edition)
-  source_date: '2026-06-28'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: Magic Mask crashes
-  workflow_area: general DaVinci Resolve workflow
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1ui00dt/how_to_automatically_trim_and_rippledelete_raw/
-  source_title: How to automatically trim and ripple-delete raw DJI/Camera footage using Clip Markers inside DaVinci
-    Resolve 21 (Zero Bin Clutter)
-  source_date: '2026-06-28'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1ui3ldj/how_to_automate_dji_mic_2_workflow_in_davinci/
-  source_title: How to Automate DJI Mic 2 Workflow in DaVinci Resolve 21 (Free Python Script to Delete Empty/Duplicate
-    2nd Mic Tracks)
-  source_date: '2026-06-28'
-  version_matched: '21'
-  patch_version_matched: true
-  issue: installation problems
-  workflow_area: installation
 - source_name: r/davinciresolve
   source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1uizkd7/gpu_failed_to_perform_image_processing_because_of/
@@ -693,16 +614,6 @@ accepted_report_sources:
   workflow_area: render/export
 - source_name: r/davinciresolve
   source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1vywcqr/vst_plugins_now_work_in_fairlight_on_linux_i/
-  source_title: VST plugins now work in Fairlight on Linux. I built the host that's missing, it's free and open
-    source.
-  source_date: '2026-08-26'
-  version_matched: Resolve Studio 21
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1vf9vvg/grade_shows_correctly_on_clip_thumbnails_but_not/
   source_title: Grade shows correctly on clip thumbnails but NOT in viewer or export — tried every known fix, still
     stuck
@@ -740,24 +651,6 @@ accepted_report_sources:
   workflow_area: render/export
 - source_name: r/davinciresolve
   source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1w3otmy/is_the_resolve_site_broken/
-  source_title: Is the Resolve site broken?
-  source_date: '2026-08-31'
-  version_matched: Resolve 21
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1vz4s9x/how_would_you_fix_this_exposure_shiftpumping_in/
-  source_title: How would you fix this exposure shift/pumping in DaVinci Resolve?
-  source_date: '2026-08-26'
-  version_matched: DaVinci Resolve Studio 21
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
-- source_name: r/davinciresolve
-  source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1we9yc4/variblur_creates_a_hard_vertical_edge_on/
   source_title: VariBlur creates a hard vertical edge on transparent imagePost a reply
   source_date: '2026-09-12'
@@ -774,15 +667,6 @@ accepted_report_sources:
   patch_version_matched: true
   issue: render/export failures
   workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1wh4w9b/how_to_perfectly_sync_path_displacement_with/
-  source_title: How to perfectly sync Path Displacement with Write-On/Mask Length? (Spatial vs Parametric mismatch)
-  source_date: '2026-09-15'
-  version_matched: DaVinci Resolve Studio 21
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
 - source_name: r/davinciresolve
   source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1wi57pb/resolve_21_free_crashing_constantly_on_rendering/
@@ -822,15 +706,6 @@ accepted_report_sources:
   workflow_area: general DaVinci Resolve workflow
 - source_name: r/davinciresolve
   source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1wq5cuj/adjusting_overall_brightness_and_contrast_for/
-  source_title: Adjusting overall brightness and contrast for photo slideshow
-  source_date: '2026-09-25'
-  version_matched: version 21
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1wr36zn/davinci_resolve_creates_artifacts_when_exporting/
   source_title: DaVinci Resolve creates artifacts when exporting – AMD RX 9060 XT
   source_date: '2026-09-26'
@@ -857,15 +732,6 @@ accepted_report_sources:
   patch_version_matched: true
   issue: startup or application crashes in application stability
   workflow_area: application stability
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1wvqy29/is_their_closed_captions_possible_for_me_the/
-  source_title: Is Their Closed Captions Possible For Me the Editor for Accessibility?
-  source_date: '2026-10-02'
-  version_matched: DaVinci Resolve 21
-  patch_version_matched: true
-  issue: performance slowdowns in timeline / GPU performance
-  workflow_area: timeline / GPU performance
 - source_name: r/davinciresolve
   source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1x0khcv/exporting_aaf_for_pro_tools_through_resolve/
@@ -921,16 +787,6 @@ accepted_report_sources:
   patch_version_matched: true
   issue: render/export failures
   workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1xd8b42/how_to_combine_multiple_text_zoom_effects_and/
-  source_title: How to Combine Multiple Text+ Zoom Effects and Frame Freeze into One Reusable Effect in DaVinci
-    Resolve 21?
-  source_date: '2026-10-23'
-  version_matched: DaVinci Resolve 21
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
 - source_name: r/davinciresolve
   source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1xj677h/davinci_resolve_studio_21_instant_crash_on_ai/

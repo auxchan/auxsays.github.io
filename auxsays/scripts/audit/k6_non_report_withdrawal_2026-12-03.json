@@ -1,0 +1,468 @@
+{
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072059-question-6072059",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6072059/zbook-x-g1i-ac-battery-flapping-after-x97-01-06-05",
+   "block_sha256_before_run": "be9d389019d300f943e8c4d9f28c1261aae88c202e6ba6db5a622c48857b0dfb",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085912-question-6085912",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6085912/unable-to-transfer-windows-11-pro-retail-digital-l",
+   "block_sha256_before_run": "fd28b3b6af06fc1ba33546cf9ce980bb57dab8a52fc4dac2119a060d15f7b6f8",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "id": "microsoft-windows-11-26h2-microsoft-learn-qna-learn-6079966-question-6079966",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6079966/supported-windows-11-integration-for-remote-assist",
+   "block_sha256_before_run": "ac1d28f7ca872bdf1e399fe96c9fb5e8a833828b320823fe0435dacf74fc68c6",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "id": "microsoft-windows-11-25h2-microsoft-learn-qna-learn-6079513-question-6079513",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6079513/window-11-version-26h2-fails",
+   "block_sha256_before_run": "e9141b0dc38c45c4675505f971e2fa66c6bb564ed5ed3f794269ff9a7a7398e3",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1w3otmy-is-the-resolve-site-broken",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1w3otmy/is_the_resolve_site_broken/",
+   "block_sha256_before_run": "c306703a7f30286c973aeacbc820696ff72f714503ad4d46cfe9d70f229cff25",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ts3sc8-hdr-monitoring-in-davinci-resolve-on-mac",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ts3sc8/hdr_monitoring_in_davinci_resolve_on_mac/",
+   "block_sha256_before_run": "78b3eeed3af539b7c8d41d5d2a94400b3071c23f20a6f4e5c3ba8a7d3531ffec",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1vywcqr-vst-plugins-now-work-in-fairlight-on-linu",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1vywcqr/vst_plugins_now_work_in_fairlight_on_linux_i/",
+   "block_sha256_before_run": "5907711bca18fdf06118318e339fdda31b142f864a4e5b3d24840bd3222bf262",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1u2ves0-best-workflow-for-extreme-red-stage-light",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1u2ves0/best_workflow_for_extreme_red_stage_lighting_in/",
+   "block_sha256_before_run": "d25373208d787dbe592384c728fd7a6b739547f9d21bbcb1461026464ceff457",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wq5cuj-adjusting-overall-brightness-and-contrast",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wq5cuj/adjusting_overall_brightness_and_contrast_for/",
+   "block_sha256_before_run": "8be08c570ab5658dfe630796d229b95797122e8f688278b15403e304ddf0b04c",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ucntqq-smoothness-on-a-slowed-down-clip",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ucntqq/smoothness_on_a_slowed_down_clip/",
+   "block_sha256_before_run": "15d1262807dcdfb044d04b0b225a51897001f5e6411816d9afcbf667b86ab068",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ui3ldj-how-to-automate-dji-mic-2-workflow-in-dav",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ui3ldj/how_to_automate_dji_mic_2_workflow_in_davinci/",
+   "block_sha256_before_run": "4fd2f1f7015f68f1ec314a7c5dd50801cb6f2c8435455bbf7d028442dca2a5b9",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1umjhgo-should-i-upgrade-to-davinci-resolve-2102",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1umjhgo/should_i_upgrade_to_davinci_resolve_2102/",
+   "block_sha256_before_run": "33c80f08c775c4d7532df032921f0c91a8470dbc1c250745ea7d567e4e05776b",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tc8hvq-video-breaks-when-i-export-it",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tc8hvq/video_breaks_when_i_export_it/",
+   "block_sha256_before_run": "031f97470d3a4fb6826530e3d92dba06ae08806cbc3a1891d749f4a32db4737c",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.1",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-1-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1tdykoa-timeline-playback-popping-sound-between-a",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1tdykoa/timeline_playback_popping_sound_between_audio/",
+   "block_sha256_before_run": "e2467a768ea078841714c5a542f8d90dc7ace51c914405e4857b5ef2ff3f4c68",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.3",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-2-3-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1uq4pio-subs-regions-problem-what-are-they-for",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1uq4pio/subs_regions_problem_what_are_they_for/",
+   "block_sha256_before_run": "d73672daba6cf5a484da426e0d8679bceec88ba9f7ce9b85a90e6da4b255224b",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-3-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1t0q5a6-how-to-move-a-plate-clip-inside-a-poly-ma",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1t0q5a6/how_to_move_a_plate_clip_inside_a_poly_mask/",
+   "block_sha256_before_run": "e6d5ac52d41a914194cef6910aefd3b792ae80dd826a05955a1fc3837a42e871",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "id": "blackmagic-davinci-20-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1uctwky-got-tuxedo-drivers-davinci-resolve-studio",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1uctwky/got_tuxedo_drivers_davinci_resolve_studio_fully/",
+   "block_sha256_before_run": "871aa3e140295a922e1e65b0b4cf13d189f258405a254e087f729d9f31ccc860",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wvqy29-is-their-closed-captions-possible-for-me",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wvqy29/is_their_closed_captions_possible_for_me_the/",
+   "block_sha256_before_run": "216fde37428ab538bc2ca74881aa990a1a00508ae08d2e35c2f9a555826fbe71",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1u55niv-fusion-fastnoise-displace-mask-hiding-the",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1u55niv/fusion_fastnoise_displace_mask_hiding_the/",
+   "block_sha256_before_run": "6449d36db3ccfeb129df1d3ac488e98a83a5452ec1d7e29a75a5899b95a2be4b",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1skz03l-davinci-resolve-21-problem",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1skz03l/davinci_resolve_21_problem/",
+   "block_sha256_before_run": "364c85a71197e3d907dd8095d250ce4ba520184b633324f2b72fcdd6bc39feca",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1xd8b42-how-to-combine-multiple-text-zoom-effects",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1xd8b42/how_to_combine_multiple_text_zoom_effects_and/",
+   "block_sha256_before_run": "04cb59429af20d864d308de64b37b17f0e5288fd865b892fe3224db91c8e62a2",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ui1kiz-the-fastest-freeze-frame-character-intro",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ui1kiz/the_fastest_freeze_frame_character_intro_effect/",
+   "block_sha256_before_run": "1b963c743ecd2c255e467ac37ad56be260108023ea04e4170a4bf1ffaabdf970",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-0-2-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1x4we9j-is-there-no-good-way-of-speedramping-a-cl",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1x4we9j/is_there_no_good_way_of_speedramping_a_clip_from/",
+   "block_sha256_before_run": "546c8087c778b5f428a9f30d55fe30a6fbbc32e2bb381edfc2a350c683f923a8",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1ui00dt-how-to-automatically-trim-and-rippledelet",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1ui00dt/how_to_automatically_trim_and_rippledelete_raw/",
+   "block_sha256_before_run": "4ebb37c1250da5a09c60acac282b6489fdb421fae041b3240bde7d9e9244e5ff",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1wh4w9b-how-to-perfectly-sync-path-displacement-w",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1wh4w9b/how_to_perfectly_sync_path_displacement_with/",
+   "block_sha256_before_run": "5eae34da10cd1efda9da513cfedc083ab28637c470b233ac1ad6aa832c5c999c",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1vz4s9x-how-would-you-fix-this-exposure-shiftpump",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1vz4s9x/how_would_you_fix_this_exposure_shiftpumping_in/",
+   "block_sha256_before_run": "557c7118a0002a7312188895d806bb5f65bd8b688dc6ab7969c314d0ada36d4d",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "not_a_real_issue_report"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "id": "blackmagic-davinci-21-reddit-community-report-https-www-reddit-com-r-davinciresolve-comments-1thh603-problem-with-keyframe-tab-in-fusion",
+   "source_url": "https://www.reddit.com/r/davinciresolve/comments/1thh603/problem_with_keyframe_tab_in_fusion/",
+   "block_sha256_before_run": "8d0ac9593581d4a89d450645b0fa615c0ab9e9fecef4c27113a44f82b8bee254",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "identity_not_the_subject"
+  }
+ ],
+ "withdrawn_now": 27,
+ "counted_population": {
+  "microsoft-windows-11": [
+   587,
+   583
+  ],
+  "obs-studio": [
+   334,
+   334
+  ],
+  "blackmagic-davinci": [
+   318,
+   295
+  ]
+ },
+ "per_patch": [
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20",
+   "target_build": "",
+   "before": 27,
+   "after": 26
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.2.3",
+   "target_build": "",
+   "before": 17,
+   "after": 16
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.1",
+   "target_build": "",
+   "before": 14,
+   "after": 13
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "20.3.2",
+   "target_build": "",
+   "before": 33,
+   "after": 31
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21",
+   "target_build": "",
+   "before": 65,
+   "after": 49
+  },
+  {
+   "product_id": "blackmagic-davinci",
+   "update_version": "21.0.2",
+   "target_build": "",
+   "before": 13,
+   "after": 11
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "25H2",
+   "target_build": "26200.7462",
+   "before": 49,
+   "after": 48
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.10075",
+   "before": 21,
+   "after": 19
+  },
+  {
+   "product_id": "microsoft-windows-11",
+   "update_version": "26H2",
+   "target_build": "26300.9974",
+   "before": 34,
+   "after": 33
+  }
+ ],
+ "newly_counted_rows": [],
+ "same_report_rows_on_other_identities": [],
+ "product_scope": [
+  "microsoft-windows-11",
+  "obs-studio",
+  "blackmagic-davinci"
+ ],
+ "generated_at": "2026-12-03T12:38:59Z",
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "store_sha256_before": "ed85e7abd49e84e82181fe386f6aebe9d693e740f42f095954dabd361a8456d7",
+ "store_sha256_after": "8397d7f521fdfe1844fa4f91e55cc81c91e3f3dab5d881941cddb8b130007303",
+ "manifest_sha256": "56aa495dde1ce43258a7c531d7757cc7a74234513d5029f6fccdaf47d4ad9e13",
+ "baseline_sha256": "b378fa62c22c9e6a7e7de5e6383d799349d9fc1c1eed9ddd4059f7bfb9192248",
+ "written": true,
+ "writers": [
+  {
+   "command": "build_consensus_from_evidence.py --product-id microsoft-windows-11 --product-id obs-studio --product-id blackmagic-davinci --reconcile-only",
+   "returncode": 0,
+   "output": [
+    "Reconciled report counts on 9 record(s) to final counted evidence (scoped to blackmagic-davinci, microsoft-windows-11, obs-studio).",
+    "  2025-05-28-davinci-resolve-20.md: blackmagic-davinci 20 27 -> 26",
+    "  2025-11-05-davinci-resolve-20-2-3.md: blackmagic-davinci 20.2.3 17 -> 16",
+    "  2025-12-09-windows-11-25h2-26200-7462.md: microsoft-windows-11 25H2 49 -> 48",
+    "  2025-12-18-davinci-resolve-20-3-1.md: blackmagic-davinci 20.3.1 14 -> 13",
+    "  2026-02-12-davinci-resolve-20-3-2.md: blackmagic-davinci 20.3.2 33 -> 31",
+    "  2026-04-14-davinci-resolve-21.md: blackmagic-davinci 21 65 -> 49",
+    "  2026-07-02-davinci-resolve-21-0-2.md: blackmagic-davinci 21.0.2 13 -> 11",
+    "  2026-11-10-windows-11-26h2-26300-9974.md: microsoft-windows-11 26H2 34 -> 33",
+    "  2026-11-19-windows-11-26h2-26300-10075.md: microsoft-windows-11 26H2 21 -> 19"
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id microsoft-windows-11 --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 62 group(s); 62 would write; 0 blocked; 583 included; 67 excluded."
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id obs-studio --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 17 group(s); 17 would write; 0 blocked; 334 included; 29 excluded."
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id blackmagic-davinci --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 28 group(s); 28 would write; 0 blocked; 295 included; 43 excluded."
+   ]
+  }
+ ],
+ "parent_commit": "cd0232220ab9a6936662494da8491bce604748a3"
+}

@@ -20,7 +20,7 @@ update_published_at: '2026-02-12T00:00:00Z'
 update_last_checked: '2026-05-14T04:15:50Z'
 source_last_checked: '2026-06-02T21:25:17Z'
 official_body_last_checked: '2026-06-02T21:25:17Z'
-record_last_updated: '2026-12-02T17:14:49.602476Z'
+record_last_updated: '2026-12-03T12:42:54.244766Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -28,21 +28,21 @@ update_status: current
 update_feed_title: DaVinci Resolve 20.3.2
 update_detail_title: DaVinci Resolve 20.3.2
 update_consensus_label: Negative
-update_report_count: 33
-update_consensus_confidence: High
-quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.2 has 33 user reports found.'
+update_report_count: 31
+update_consensus_confidence: Medium
+quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.2 has 31 user reports found.'
 official_summary: DaVinci Resolve 20.3.2 stable/Studio reports are tracked separately from DaVinci Resolve 21 Public
   Beta 1. The official source capture should be refreshed before relying on this page for full release-note detail.
 release_summary: DaVinci Resolve 20.3.2 stable/Studio reports are tracked separately from DaVinci Resolve 21 Public
   Beta 1. Use this page for stable/Studio evidence and the beta page for beta-build risk.
-consensus_report: '33 user reports found for DaVinci Resolve 20.3.2. Current reports mention render/export failures,
+consensus_report: '31 user reports found for DaVinci Resolve 20.3.2. Current reports mention render/export failures,
   startup or application crashes, and installation problems. Current reports are Reddit-heavy, so production users
   should test before updating. Sources represented: r/davinciresolve and Creative COW DaVinci Resolve.'
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 intelligence_stage: pilot
 official_source_captured: true
-confirmed_patch_specific_report_count: 33
+confirmed_patch_specific_report_count: 31
 evidence_last_checked: '2026-09-26T17:24:04Z'
 known_issues_present: null
 consensus_collection_status: pilot_initial_sample
@@ -122,6 +122,9 @@ status_events:
 - at: '2026-09-26T17:54:51.727363Z'
   label: User reports found
   note: User report count updated to 33.
+- at: '2026-12-03T12:42:54.244766Z'
+  label: User reports found
+  note: User report count updated to 31.
 official_patch_notes_source_type: download_portal
 primary_official_source: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 fallback_official_sources:
@@ -193,7 +196,7 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
   AUXSAYS note: this is official download-portal metadata, not broad community consensus.'
 official_checksums_body: ''
 official_checksums_capture_status: not-present
-update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.2. 33 user reports are matched to this exact
+update_consensus_summary: 'INSUFFICIENT DATA: DaVinci Resolve 20.3.2. 31 user reports are matched to this exact
   update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone
   sets a verdict only for some products, at 30 or more separate accepted reports; this product is not one of them.
   If one matches your setup, test before relying on this update.'
@@ -215,20 +218,20 @@ evidence_samples:
   issue: startup or application crashes in application stability
   outcome: high
 - source_name: r/davinciresolve
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1t1gyr9/can_somebody_help_me_please/
-  source_title: Can somebody help me please?
-  counted: true
-  version_matched: 20.3.2
-  patch_version_matched: true
-  issue: general workflow reports
-  outcome: medium
-- source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1sdvq2u/text_follower_shading_bug_options_showing_without/
   source_title: 'Text+ Follower Shading Bug: Options showing without enabling & no live updates (Resolve 20.3.2)'
   counted: true
   version_matched: 20.3.2
   patch_version_matched: true
   issue: installation problems
+  outcome: medium
+- source_name: r/davinciresolve
+  source_url: https://www.reddit.com/r/davinciresolve/comments/1t1gyr9/can_somebody_help_me_please/
+  source_title: Can somebody help me please?
+  counted: true
+  version_matched: 20.3.2
+  patch_version_matched: true
+  issue: general workflow reports
   outcome: medium
 - source_name: r/davinciresolve
   source_url: https://www.reddit.com/r/davinciresolve/comments/1slsb48/freeze_pink_screen_hard_reboot/
@@ -243,9 +246,10 @@ status_change_type: new
 notification_message: ''
 update_channel_label: Stable / Studio evidence record
 update_decision_label: INSUFFICIENT DATA
-update_decision_body: 'No verdict yet: 33 user reports are matched to this exact update, but no problem in them
-  is confirmed as reported independently by two or more users. If one matches your setup, test before relying on
-  this update.'
+update_decision_body: 'No verdict yet: 31 user reports are matched to this exact update, but no problem in them
+  has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products,
+  at 30 or more separate accepted reports; this product is not one of them. If one matches your setup, test before
+  relying on this update.'
 record_note: This page covers DaVinci Resolve 20.3.2. Beta reports are excluded from this record.
 evidence_sample_visible_limit: 5
 accepted_report_sources:
@@ -321,15 +325,6 @@ accepted_report_sources:
   patch_version_matched: true
   issue: render/export failures
   workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1t0q5a6/how_to_move_a_plate_clip_inside_a_poly_mask/
-  source_title: How to move a plate clip inside a poly mask independent of each other?
-  source_date: '2026-05-01'
-  version_matched: 20.3.2
-  patch_version_matched: true
-  issue: general workflow reports
-  workflow_area: general DaVinci Resolve workflow
 - source_name: r/davinciresolve
   source_type: reddit community report
   source_url: https://www.reddit.com/r/davinciresolve/comments/1t20mlc/resolve_studio_203_crash_on_launch_nobara_43/
@@ -471,15 +466,6 @@ accepted_report_sources:
   source_url: https://www.reddit.com/r/davinciresolve/comments/1tqg03a/10bit_alli_244_mov_vlog_file_does_not_render/
   source_title: 10bit All-I 2:4:4 .mov VLog file does not render cache (nothing worked!)
   source_date: '2026-05-28'
-  version_matched: 20.3.2
-  patch_version_matched: true
-  issue: render/export failures
-  workflow_area: render/export
-- source_name: r/davinciresolve
-  source_type: reddit community report
-  source_url: https://www.reddit.com/r/davinciresolve/comments/1ts3sc8/hdr_monitoring_in_davinci_resolve_on_mac/
-  source_title: HDR Monitoring in DaVinci Resolve on Mac
-  source_date: '2026-05-30'
   version_matched: 20.3.2
   patch_version_matched: true
   issue: render/export failures

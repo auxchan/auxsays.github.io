@@ -2088,8 +2088,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: render/export failure
   workflow_area: render/export
   platform: unknown
@@ -2116,8 +2116,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: render/export failure
   workflow_area: render/export
   platform: windows
@@ -2648,8 +2648,8 @@ evidence:
   patch_version_matched: true
   matched_version: 20.3.2
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: unknown
@@ -3096,8 +3096,8 @@ evidence:
   patch_version_matched: true
   matched_version: 20.3.1
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: render/export failure
   workflow_area: render/export
   platform: unknown
@@ -3376,8 +3376,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: install issue
   workflow_area: installation
   platform: unknown
@@ -4110,8 +4110,8 @@ evidence:
   patch_version_matched: true
   matched_version: 20.3.2
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: render/export failure
   workflow_area: render/export
   platform: macos
@@ -4840,8 +4840,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: unknown
@@ -5082,8 +5082,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: windows
@@ -5512,8 +5512,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: startup or application crash
   workflow_area: application stability
   platform: unknown
@@ -5678,8 +5678,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: unknown
@@ -5706,8 +5706,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: render/export failure
   workflow_area: render/export
   platform: windows
@@ -5734,8 +5734,8 @@ evidence:
   patch_version_matched: true
   matched_version: '21'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: install issue
   workflow_area: installation
   platform: windows
@@ -6008,8 +6008,8 @@ evidence:
   patch_version_matched: true
   matched_version: 21.0.2
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: startup or application crash
   workflow_area: application stability
   platform: unknown
@@ -7527,8 +7527,8 @@ evidence:
   patch_version_matched: true
   matched_version: 20.2.3
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: render/export failure
   workflow_area: render/export
   platform: windows
@@ -11405,8 +11405,8 @@ evidence:
   patch_version_matched: true
   matched_version: '20'
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: performance regression
   workflow_area: timeline / GPU performance
   platform: linux
@@ -35426,8 +35426,8 @@ evidence:
   patch_version_matched: true
   matched_version: Resolve Studio 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: render/export failure
   workflow_area: render/export
   platform: windows
@@ -36102,8 +36102,8 @@ evidence:
   patch_version_matched: true
   matched_version: Resolve 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: unknown
@@ -36130,8 +36130,8 @@ evidence:
   patch_version_matched: true
   matched_version: DaVinci Resolve Studio 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: windows
@@ -36780,8 +36780,8 @@ evidence:
   patch_version_matched: true
   matched_version: DaVinci Resolve Studio 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: unknown
@@ -39113,8 +39113,8 @@ evidence:
   patch_version_matched: true
   matched_version: version 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: render/export failure
   workflow_area: render/export
   platform: unknown
@@ -55148,8 +55148,8 @@ evidence:
   patch_version_matched: true
   matched_version: DaVinci Resolve 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: performance regression
   workflow_area: timeline / GPU performance
   platform: unknown
@@ -60306,8 +60306,8 @@ evidence:
   patch_version_matched: true
   matched_version: 21.0.2
   match_basis: exact_version_text
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: performance regression
   workflow_area: timeline / GPU performance
   platform: unknown
@@ -70272,8 +70272,8 @@ evidence:
   patch_version_matched: true
   matched_version: DaVinci Resolve 21
   match_basis: exact_version_alias
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified issue
   workflow_area: general DaVinci Resolve workflow
   platform: unknown
@@ -86675,10 +86675,10 @@ evidence:
   match_basis: exact_os_build
   matched_os_build: '26300.9974'
   matched_feature_version: 26H2
-  evidence_valid_for_current_patch: true
+  evidence_valid_for_current_patch: false
   stale_due_to_patch_rollover: false
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: display regression
   workflow_area: display / graphics
   platform: windows
@@ -105255,10 +105255,10 @@ evidence:
   match_basis: exact_os_build
   matched_os_build: '26300.10075'
   matched_feature_version: 26H2
-  evidence_valid_for_current_patch: true
+  evidence_valid_for_current_patch: false
   stale_due_to_patch_rollover: false
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: update/install failure
   workflow_area: windows update
   platform: windows
@@ -105355,10 +105355,10 @@ evidence:
   match_basis: exact_os_build
   matched_os_build: '26200.7462'
   matched_feature_version: 25H2
-  evidence_valid_for_current_patch: true
+  evidence_valid_for_current_patch: false
   stale_due_to_patch_rollover: false
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: identity_not_the_subject
   issue_theme: update/install failure
   workflow_area: windows update
   platform: windows
@@ -121688,10 +121688,10 @@ evidence:
   match_basis: exact_os_build
   matched_os_build: '26300.10075'
   matched_feature_version: 26H2
-  evidence_valid_for_current_patch: true
+  evidence_valid_for_current_patch: false
   stale_due_to_patch_rollover: false
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: update/install failure
   workflow_area: windows update
   platform: windows
