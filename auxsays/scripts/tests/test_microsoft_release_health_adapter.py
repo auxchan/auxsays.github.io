@@ -12,6 +12,7 @@ trailing end-of-servicing table whose old versions must never be ingested.
 """
 from __future__ import annotations
 
+import inspect
 import sys
 import traceback
 from pathlib import Path
@@ -122,6 +123,37 @@ WIN11_HTML = """
 </thead>
 <tbody>
 <tr><td>21H2</td><td>General Availability Channel</td><td>2021-10-04</td><td>2023-10-10</td><td>2024-10-08</td><td>Not applicable</td><td>2024-10-08</td><td>22000.3260</td></tr>
+</tbody>
+</table>
+</body></html>
+"""
+
+# K5: November 2026 on the 23H2 line. KB5136483's build cell names the 22H2 and the 23H2 build; a current
+# version's row on a non-GA channel, an LTSC-only row, a hotpatch row and an ambiguous two-build cell.
+K5_HTML = """
+<html><body>
+<table>
+<thead><tr><th>Version</th><th>Servicing option</th><th>Availability date</th><th>Latest revision date</th><th>Latest build</th></tr></thead>
+<tbody>
+<tr><td>25H2</td><td>General Availability Channel</td><td>2025-09-30</td><td>2026-11-19</td><td>26200.10075</td></tr>
+<tr><td>23H2</td><td>General Availability Channel</td><td>2023-10-31</td><td>2026-11-13</td><td>22631.7714</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Servicing option</th><th>Update type</th><th>Availability date</th><th>Build</th><th>KB article</th></tr></thead>
+<tbody>
+<tr><td>General Availability Channel</td><td>2026-11 D</td><td>2026-11-22</td><td>26200.10100 and 22631.7800</td><td>KB5999999</td></tr>
+<tr><td>Enterprise and Education</td><td>2026-11 OOB</td><td>2026-11-20</td><td>22631.7720</td><td>KB5999998</td></tr>
+<tr><td>Long-Term Servicing Channel (LTSC)</td><td>2026-11 B</td><td>2026-11-21</td><td>26200.9999</td><td>KB5999997</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 D</td><td>2026-11-19</td><td>26200.10075</td><td>KB5132057</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 OOB</td><td>2026-11-13</td><td>22621.7714, 22631.7714</td><td>KB5136483</td></tr>
+<tr><td>General Availability Channel</td><td>2026-11 B</td><td>2026-11-10</td><td>22631.7711</td><td>KB5131087</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Month</th><th>Update type</th><th>Type</th><th>Availability date</th><th>Build</th><th>KB article</th></tr></thead>
+<tbody>
+<tr><td>November</td><td>2026.11 B</td><td>Hotpatch</td><td>2026-11-10</td><td>26200.8600 (hotpatch)</td><td>KB5999996</td></tr>
 </tbody>
 </table>
 </body></html>
@@ -444,6 +476,46 @@ def run() -> int:
     finally:
         mrh.fetch_text = _orig3
     check("known_issues_capture unset -> no status fetch, base records returned", {r.get("version") for r in no_capture} == {"26H1", "25H2", "24H2"}, str(sorted({r.get("version") for r in no_capture})))
+
+    # --- K5: a listed release is recovered or REPORTED, never silently dropped ----------------------
+    # The 23H2 out-of-band update KB5136483 (22631.7714, 2026-11-13) went 19 days without a page while
+    # the run log named nothing. A build cell that names more than a bare build yields its ONE current
+    # build; a row that cannot be established is a listing refusal with its reason and date.
+    k5_html = K5_HTML
+    k5_refusals: list = []
+    k5 = mrh._records_from_release_history(source(), URL, k5_html, "2025-12-01", 0, k5_refusals)
+    k5_by = {(r["version"], r["target_build"]): r for r in k5}
+    oob = k5_by.get(("23H2", "22631.7714"), {})
+    check("K5a a 23H2 out-of-band row whose build cell names the 22H2 and 23H2 builds yields the 23H2 record "
+          "(version, build, KB, OOB type, date) through the normal record path",
+          oob.get("target_kb") == "KB5136483" and oob.get("update_type") == "2026-11 OOB"
+          and oob.get("published_at") == "2026-11-13T00:00:00Z" and oob.get("target_build") == "22631.7714"
+          and ("23H2", "22621.7714") not in k5_by, sorted(k5_by))
+    by_reason = {r["reason"]: r for r in k5_refusals}
+    na = by_reason.get("servicing_not_general_availability", {})
+    check("K5b a current version's in-window row on no General Availability channel is a listing refusal "
+          "with its version, build, date and reason; an LTSC-only row and a hotpatch row stay silent",
+          na.get("record_id") == "23H2:22631.7720" and na.get("release_date") == "2026-11-20"
+          and not any("26200.9999" in r["record_id"] or "26200.8600" in r["record_id"] for r in k5_refusals),
+          k5_refusals)
+    amb = by_reason.get("build_cell_ambiguous", {})
+    check("K5c a build cell naming two current builds is refused by name, not guessed, and yields no record",
+          amb.get("release_date") == "2026-11-22" and ("25H2", "26200.10100") not in k5_by
+          and ("23H2", "22631.7800") not in k5_by, (amb, sorted(k5_by)))
+    _orig5 = mrh.fetch_text
+    k5_probe: dict = {}
+    try:
+        mrh.fetch_text = _fake_http({RELEASE_URL: k5_html})
+        k5_fetched = mrh.fetch(source(), limit=6, probe=k5_probe)
+    finally:
+        mrh.fetch_text = _orig5
+    lr = {r["reason"]: r for r in k5_probe.get("listing_refusals") or []}
+    check("K5d fetch() hands the runner its listing refusals (patch_ingest passes probe to adapters that "
+          "declare it); one newer than every produced 23H2 record is flagged newer_than_produced",
+          "probe" in inspect.signature(mrh.fetch).parameters
+          and any(r.get("target_build") == "22631.7714" for r in k5_fetched)
+          and lr.get("servicing_not_general_availability", {}).get("newer_than_produced") is True
+          and set(lr) == {"servicing_not_general_availability", "build_cell_ambiguous"}, k5_probe)
 
     print()
     print("=" * 60)

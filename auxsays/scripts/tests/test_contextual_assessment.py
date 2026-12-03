@@ -457,8 +457,14 @@ def check_release_context() -> None:
     archived = lines_of(one(rec(update_status="archived"), rows(N))).get("Release and alternatives", "")
     newest = lines_of(one(rec(), rows(N))).get("Release and alternatives", "")
     windows = rec("25H2", pid=WIN, target_build="26200.1000", target_kb="KB5000001", update_type="2026-02 B")
-    excluded = lines_of(one(windows, rows(N, pid=WIN, version="25H2", target_build="26200.1000"))).get(
-        "Release and alternatives", "")
+    # The excluded-product sentence is a mechanism: K5 (2026-12-03) emptied the list, so Windows 11 is forced in.
+    saved = eo.NEWER_NOTE_EXCLUDED_PRODUCTS
+    eo.NEWER_NOTE_EXCLUDED_PRODUCTS = frozenset({WIN})
+    try:
+        excluded = lines_of(one(windows, rows(N, pid=WIN, version="25H2", target_build="26200.1000"))).get(
+            "Release and alternatives", "")
+    finally:
+        eo.NEWER_NOTE_EXCLUDED_PRODUCTS = saved
     check("R2 archived, proven newest and a product with no release comparison each get their own sentence",
           archived == "Released 2026-10-01. This release is archived."
           and newest == "Released 2026-10-01. AUXSAYS has no record of a newer release."

@@ -473,7 +473,14 @@ def way_forward_tree():
                entry("tf87", "TEST FIRST", "corroborated_issue", "87.0.0"),
                entry("rw86", "WAIT", "regression", "86.0.0")]
     verdict, _u = vp.project(records, groups, entries, [])
-    overview = eo.project(records, groups, verdict["pages"], entries, {}, [])
+    # The excluded-product variant is a mechanism: K5 (2026-12-03) emptied the list, so it is exercised here
+    # with Windows 11 forced back in, exactly as it read before.
+    saved = eo.NEWER_NOTE_EXCLUDED_PRODUCTS
+    eo.NEWER_NOTE_EXCLUDED_PRODUCTS = frozenset({WIN})
+    try:
+        overview = eo.project(records, groups, verdict["pages"], entries, {}, [])
+    finally:
+        eo.NEWER_NOTE_EXCLUDED_PRODUCTS = saved
     return records, groups, entries, verdict, overview
 
 
@@ -488,7 +495,7 @@ def check_way_forward() -> None:
     check("F1 archived: 'This release is archived.' then no better-supported alternative -- never 'no newer release'",
           nxt["obs-studio|89.0.0|"] == {"kind": "archived", "lines": [eo.ARCHIVED_LINE, eo.NO_BETTER_ALTERNATIVE],
                                         "fixed": []}, str(nxt.get("obs-studio|89.0.0|")))
-    check("F2 a product with no newer-release note (Windows 11): no better-supported alternative established",
+    check("F2 a product listed in NEWER_NOTE_EXCLUDED_PRODUCTS (Windows 11 forced in): no better-supported alternative established",
           vrows["microsoft-windows-11|25H2|26200.4000"]["verdict"] == "WAIT"
           and nxt["microsoft-windows-11|25H2|26200.4000"]["kind"] == "excluded_product"
           and nxt["microsoft-windows-11|25H2|26200.4000"]["lines"] == [eo.NO_BETTER_ALTERNATIVE])
@@ -1109,7 +1116,12 @@ def check_corpus_and_surfaces() -> None:
           and "32.1.1" not in recs, str(stack)[:300] or html[:200])
     live, live_seen = way_forward_problems(records, projection["pages"], reasons, out, sorted(FOUR),
                                            eo.split_products_from(_AUX))
-    synthetic, f_seen = way_forward_fixture()
+    saved = eo.NEWER_NOTE_EXCLUDED_PRODUCTS
+    eo.NEWER_NOTE_EXCLUDED_PRODUCTS = frozenset({WIN})  # the excluded variant, Windows forced in (K5 emptied it)
+    try:
+        synthetic, f_seen = way_forward_fixture()
+    finally:
+        eo.NEWER_NOTE_EXCLUDED_PRODUCTS = saved
     covered = ({v for _k, v, *_ in f_seen} == {"archived", "excluded", "newer", "newest", "not established"}
                and {d for _k, v, d, *_ in f_seen if v == "newer"} == {True, False}
                and any(v == "newer" and n for _k, v, _d, n, _kp in f_seen)

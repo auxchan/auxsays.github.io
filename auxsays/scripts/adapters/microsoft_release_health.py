@@ -334,12 +334,37 @@ def _version_by_build_prefix(html: str) -> dict[str, str]:
     return {p: v for p, v in prefixes.items() if v}
 
 
+def _row_build(cell: str, prefix_map: dict[str, str]) -> tuple[str, str]:
+    """(build, refusal reason) for a release-history Build cell.
+
+    A bare build ("22631.7714") is the build. A cell holding more than a bare build (two builds, a
+    footnote, a channel note) yields its ONE build whose branch a current version claims; none or more
+    than one is refused by name rather than guessed. A cell with no build at all is not a release row.
+    """
+    cell = (cell or "").strip()
+    if BUILD_RE.fullmatch(cell):
+        return cell, ""
+    found = list(dict.fromkeys(m.group(0) for m in BUILD_RE.finditer(cell)))
+    if not found:
+        return "", ""
+    mapped = [b for b in found if b.split(".")[0] in prefix_map]
+    if len(mapped) == 1:
+        return mapped[0], ""
+    return "", ("build_cell_ambiguous" if mapped else "build_branch_not_current")
+
+
+def _refusal(version: str, build: str, published: str, reason: str, detail: str) -> dict[str, Any]:
+    return {"record_id": f"{version or 'unknown'}:{build}", "reason": reason,
+            "release_date": (published or "")[:10], "detail": detail[:200]}
+
+
 def _records_from_release_history(
     source: dict[str, Any],
     source_url: str,
     html: str,
     since: str,
     limit: int,
+    refusals: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Per-build release-history tables -> ONE official record per cumulative update.
 
@@ -383,8 +408,18 @@ def _records_from_release_history(
             cells = _row_cells(row.group("row"))
             if idx_build >= len(cells) or idx_date >= len(cells):
                 continue
-            build = cells[idx_build]
-            if not BUILD_RE.fullmatch(build):
+            build, build_refusal = _row_build(cells[idx_build], prefix_map)
+            if build_refusal:
+                # A row that names a build we cannot establish is REPORTED, never silently dropped: a
+                # 23H2 out-of-band update (22631.7714, 2026-11-13) went 19 days without a page and the run
+                # log could not say why (K5).
+                published = _iso(cells[idx_date])
+                hotpatch = idx_row_type is not None and idx_row_type < len(cells) and                     "hotpatch" in cells[idx_row_type].lower()
+                if refusals is not None and published and not hotpatch and not (since and published[:10] < since):
+                    refusals.append(_refusal("", cells[idx_build], published, build_refusal,
+                                             f"build cell {cells[idx_build]!r}"))
+                continue
+            if not build:
                 continue
             # Hotpatch is a DIFFERENT SERVICING CHANNEL, not another presentation of the same
             # update: restart-free monthly security updates for Windows 11 Enterprise / Windows 365,
@@ -406,12 +441,24 @@ def _records_from_release_history(
             # update serving BOTH channels -- and a substring veto dropped every one of them,
             # including 24H2's own current build. A row ships to ordinary users when it names the
             # General Availability Channel, whatever else it also serves.
-            if "general availability" not in servicing.lower():
-                continue
-            published = _iso(cells[idx_date])
-            if not published or (since and published[:10] < since):
-                continue
             version = prefix_map.get(build.split(".")[0], "")
+            published = _iso(cells[idx_date])
+            in_window = bool(published) and not (since and published[:10] < since)
+            if "general availability" not in servicing.lower():
+                # A CURRENT version's in-window row on no General Availability channel is reported (an
+                # LTSC-only row is a different channel by rule and stays silent).
+                if (refusals is not None and version and in_window
+                        and not any(t in servicing.lower() for t in SKIP_SERVICING_TOKENS)):
+                    refusals.append(_refusal(version, build, published, "servicing_not_general_availability",
+                                             f"servicing option {servicing!r}"))
+                continue
+            if not published:
+                if refusals is not None and version:
+                    refusals.append(_refusal(version, build, "", "availability_date_unparseable",
+                                             f"availability date {cells[idx_date]!r}"))
+                continue
+            if not in_window:
+                continue
             if not version:
                 continue
             kb_cell = cells[idx_kb] if (idx_kb is not None and idx_kb < len(cells)) else ""
@@ -608,7 +655,27 @@ def _enrich_records_with_status(source: dict[str, Any], records: list[dict[str, 
         record["body"] = (str(record.get("body") or "").rstrip() + "\n\n" + _issue_rollup_text(software, version, issues)).strip()
 
 
-def fetch(source: dict[str, Any], limit: int = 3) -> list[dict[str, Any]]:
+def _mark_newer_than_produced(refusals: list[dict[str, Any]], records: list[dict[str, Any]]) -> None:
+    """A refusal is NEWER than what the run produced when no produced record of its version (of the
+    product, for an unmapped row) was released on or after its date. Only those make the source partial
+    (patch_ingest K4 contract); older ones are logged and change no status."""
+    newest_by_version: dict[str, str] = {}
+    newest_any = ""
+    for record in records:
+        date = str(record.get("published_at") or "")[:10]
+        version = str(record.get("version") or "")
+        newest_by_version[version] = max(newest_by_version.get(version, ""), date)
+        newest_any = max(newest_any, date)
+    for refusal in refusals:
+        version = str(refusal.get("record_id") or "").split(":")[0]
+        floor = newest_by_version.get(version, "") if version != "unknown" else newest_any
+        refusal["newer_than_produced"] = str(refusal.get("release_date") or "") > floor
+
+
+def fetch(source: dict[str, Any], limit: int = 3, *, probe: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    """Fetch and parse. ``probe`` (filled when the runner passes one): ``listing_refusals``, the in-window
+    release-history rows of a current version this adapter saw LISTED but could not turn into a record,
+    each with its reason and date, so a listed release can never again vanish without a log line."""
     ingestion = source.get("ingestion", {}) or {}
     profile = str(ingestion.get("parser_profile") or "").strip()
     if profile not in SUPPORTED_PROFILES:
@@ -633,8 +700,12 @@ def fetch(source: dict[str, Any], limit: int = 3) -> list[dict[str, Any]]:
         # summary parser when the history tables are absent or unparseable, so a page change
         # degrades to the previous behaviour rather than emitting nothing.
         since = str((source.get("ingestion", {}) or {}).get("history_since") or "").strip()
+        refusals: list[dict[str, Any]] = []
         records = _records_from_release_history(source, result.final_url or url, html, since,
-                                                int(ingestion.get("history_limit") or 0))
+                                                int(ingestion.get("history_limit") or 0), refusals)
+        if probe is not None and records:
+            _mark_newer_than_produced(refusals, records)
+            probe["listing_refusals"] = refusals
         if not records:
             records = _records_from_windows_release_information(source, result.final_url or url, html, limit)
         if records:
