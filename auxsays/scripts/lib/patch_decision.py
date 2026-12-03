@@ -1452,18 +1452,19 @@ def release_health_line_status(record: dict[str, Any] | None) -> dict[str, Any] 
     this record's version, its header counts unreadable, no check date, or a bullet line that the row grammar
     does not read. `origins_complete` is False when the roll-up was cut short or an active row is missing, so no
     sentence may list where the active issues began."""
-    from . import verdict_reason_producer as producer  # noqa: PLC0415 - the one copy of the roll-up grammar
+    # The producer's closed roll-up GRAMMAR only, by name: never its candidates (test_producer_shadow PS-N1).
+    from .verdict_reason_producer import _WIN_HEADER_RE, _WIN_ROW_RE  # noqa: PLC0415
     rec = record or {}
     body = str(rec.get("official_patch_notes_body") or "")
     version = _text(rec.get("update_version"))
-    header = producer._WIN_HEADER_RE.search(body)  # noqa: SLF001 - the producer's grammar, reused not copied
+    header = _WIN_HEADER_RE.search(body)
     counts = _RH_COUNTS_RE.search(body)
     checked = _date_text(rec.get("official_body_last_checked"))
     if not header or not counts or header.start() != counts.start() or header.group(1) != version or not checked:
         return None
     tail = body[header.end():]
     bullets = [line for line in tail.splitlines() if line.startswith("- ")]
-    rows = list(producer._WIN_ROW_RE.finditer(body, header.end()))  # noqa: SLF001
+    rows = list(_WIN_ROW_RE.finditer(body, header.end()))
     truncated = bool(_RH_MORE_RE.search(tail))
     if len(rows) + (1 if truncated else 0) != len(bullets):
         return None
@@ -1564,7 +1565,8 @@ def install_code_groups(record: dict[str, Any] | None, counted_rows: Any = ()) -
     loses a row that same_reporter finds to be a copy of an earlier one; a group whose rows are not each a
     separate report by independent_reports (distinct link, distinct stored excerpt fact, no unreadable fact) is
     dropped whole (fails closed)."""
-    from . import verdict_reason_producer as producer  # noqa: PLC0415
+    # The install-context readers and the copy detector only, by name: never the candidates (PS-N1).
+    from .verdict_reason_producer import acrobat_install_row, same_reporter, windows_install_row  # noqa: PLC0415
     rec = record or {}
     pid = _text(rec.get("product_id"))
     if pid != WINDOWS and pid not in ACROBAT_PRODUCTS:
@@ -1575,16 +1577,16 @@ def install_code_groups(record: dict[str, Any] | None, counted_rows: Any = ()) -
     by_code: dict[str, list[dict[str, Any]]] = {}
     for row in rows:
         if pid == WINDOWS:
-            info = producer.windows_install_row(row, rec)
+            info = windows_install_row(row, rec)
         else:
-            info = producer.acrobat_install_row(row, pid, _text(rec.get("update_version")))
+            info = acrobat_install_row(row, pid, _text(rec.get("update_version")))
         for code in (info.get("codes") or []) if info.get("ok") else []:
             by_code.setdefault(code, []).append(row)
     out = []
     for code, group in by_code.items():
         kept: list[dict[str, Any]] = []
         for row in sorted(group, key=lambda r: _text(r.get("id"))):
-            if not any(producer.same_reporter(k, row, pid) for k in kept):
+            if not any(same_reporter(k, row, pid) for k in kept):
                 kept.append(row)
         separate, unavailable = independent_reports(kept)
         if len(kept) >= EXPLAIN_MIN_ROWS and unavailable == 0 and separate == len(kept):
