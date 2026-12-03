@@ -1036,6 +1036,16 @@ auxsays/scripts/tests/test_official_publication_date_guard.py = 42
 # Nine single mutants each fail named checks (listed in the PR that added this suite).
 auxsays/scripts/tests/test_acrobat_rotation_coverage.py = 61
 
+# --- K4: Acrobat collection health that tells the truth ------------------------------
+# 33 Pro search rows sat `broken` for 35 days (one 2026-10-28 network outage) because the rotation counts a
+# failed attempt as a check; Continuous 26.002.21996 (and 21 other dated "2xxxx" placeholder rows) had no record
+# and no trace while the lane read "Fetch succeeded.". Pins: a failure older than 7 days is retried inside the
+# SAME cap (order stays a permutation; retry slots <= half the fill; a re-failure waits 7 days); a placeholder row
+# is resolved from its own detail page or refused with a reason, the follow off by default, <= 1 request a run,
+# inside the release-notes folder, memoised; a listed-but-refused release or a failed primary reads `partial` in
+# the bucket, a dry run and the public snapshot. Old code: 3/27. One mutant per guarantee (listed in the PR).
+auxsays/scripts/tests/test_acrobat_health_truth.py = 45
+
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
 # "diagnostic" names the domain, not a weaker guarantee.

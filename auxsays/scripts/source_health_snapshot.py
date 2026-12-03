@@ -112,12 +112,20 @@ def status_for(source: dict[str, Any], source_state: dict[str, Any], last_error:
     # The primary failed and only a fallback answered (Premiere Pro: HelpX refuses, a pinned
     # one-release announcement answers). Never "Active": that is what this source published while
     # it could see nothing newer than the pinned release.
+    listed_refused = int(source_state.get("listing_refused_count") or 0)
+    if explicit == "partial" and listed_refused and not source_state.get("primary_source_error"):
+        # K4: the source answered and listed a release whose build could not be established.
+        return "Partial", f"{listed_refused} listed release(s) refused: build not established"
     if explicit == "partial":
         return "Partial", "Primary official source failed; fallback source only"
     # The source answered, but a release it listed was refused: what is published may be incomplete.
     refused = int(source_state.get("refused_record_count") or 0)
     if refused:
         return "Partial", f"{refused} official record(s) refused: invalid publication date"
+    if listed_refused and explicit in ("healthy", "no_results"):
+        # K4 / MUST-1: refusals OLDER than the newest release produced leave the status alone but stay
+        # visible here (e.g. Acrobat 25.001.20xx, whose placeholder mask no real build fits).
+        return "Active", f"{listed_refused} older listed release(s) refused: build not established"
 
     if checked and fetched == 0 and written == 0:
         # A successful run with no extracted/written records is not a degraded

@@ -431,6 +431,22 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
     refused_records = [
         {"record_id": " ".join(str(s["record_id"]).split())[:200], "detail": " ".join(str(s["detail"]).split())[:200]}
         for s in skipped if s.get("reason") == "refused-invalid-publication-date"]
+    # K4: releases the adapter saw LISTED but could not establish (an Acrobat placeholder build). Same
+    # flattening and bound; reported beside the records. Only a refusal NEWER than the newest release
+    # the check produced makes the source `partial` (MUST-1); an absent flag is read as newer (fail closed).
+    listing_refusals = [
+        {"record_id": " ".join(str(r.get("record_id") or "").split())[:200],
+         "reason": " ".join(str(r.get("reason") or "").split())[:80],
+         "release_date": " ".join(str(r.get("release_date") or "").split())[:10],
+         "newer_than_produced": bool(r.get("newer_than_produced", True)),
+         "detail": " ".join(str(r.get("detail") or "").split())[:200]}
+        for r in (probe.get("listing_refusals") or []) if isinstance(r, dict)]
+    # Every refusal is in the run log, older ones too: only the STATUS ignores those (GPT 2026-12-03).
+    for r in listing_refusals:
+        print(f"[INFO] {product_id}: listed release refused {r['record_id']} ({r['reason']}, "
+              f"{r['release_date'] or 'undated'}"
+              f"{'' if r['newer_than_produced'] else ', older than the newest release produced'})",
+              file=sys.stderr)
     if write:
         # Reaching here means the per-source fetch/write loop completed without raising.
         # Promote any staged adapter scan-progression (e.g. the help-center inspected-URL
@@ -464,6 +480,7 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
             upstream_candidates=upstream_candidates,
             primary_source_error=primary_source_error,
             refused_records=refused_records,
+            listing_refusals=listing_refusals,
             **({"tolerance": int(tolerance)} if tolerance is not None else {}),
         )
         # Declared provenance rides on the health bucket (only for a source that declares it).
@@ -483,6 +500,7 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
         # present for an adapter that reports a primary/fallback chain.
         **({"primary_source_error": primary_source_error} if primary_source_error is not None else {}),
         **({"refused_records": refused_records} if refused_records else {}),
+        **({"listing_refusals": listing_refusals} if listing_refusals else {}),
         "created": created_count,
         "skipped_existing": len(skipped),
         "deferred_count": len(deferred),
