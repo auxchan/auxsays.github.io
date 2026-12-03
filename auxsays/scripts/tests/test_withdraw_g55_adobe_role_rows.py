@@ -317,13 +317,17 @@ def run() -> int:  # noqa: PLR0915
     check("A2 the withdrawn rows are exactly the two, each with the reason both blind reviews support",
           {short(e): e["exclusion_reason"] for e in withdraw} == WITHDRAW,
           str(sorted({short(e) for e in withdraw} ^ set(WITHDRAW))))
-    grant = {g for ids in wd.PRODUCT_GRANTS.values() for g in ids}
+    # The later (Acrobat Reader, Acrobat Pro) withdrawal of 2026-12-03 adds exactly the two 1282639 grants on
+    # 22.002.20212; every other grant is still this manifest's, nothing more.
+    last_good = {g for ids in wd.PRODUCT_GRANTS.values() for g in ids if g[3] == wd._LAST_GOOD_1282639_ID}
+    grant = {g for ids in wd.PRODUCT_GRANTS.values() for g in ids} - last_good
     check("A3 five-field identity with no build; the selector, the closed reasons and the scope (exactly Acrobat "
           "Reader, Premiere Pro) are the tool's own; the manifest's identities ARE the tool's grant, nothing more",
           all(all(str(e.get(k) or "") for k in SEL if k != "target_build") and e["target_build"] == "" for e in withdraw)
           and tuple(manifest["selector"]) == SEL and sorted(manifest["exclusion_reasons"]) == sorted(wd.REASONS)
           and tuple(manifest["products"]) == wd.ADOBE_PRODUCTS == (READER, PREMIERE)
-          and {ident(e) for e in withdraw} == grant and set(wd.PRODUCT_GRANTS) == {READER, PREMIERE}
+          and {(g[0], g[1]) for g in last_good} == {(READER, "22.002.20212"), (wd.PRO_PRODUCT_ID, "22.002.20212")}
+          and {ident(e) for e in withdraw} == grant and set(wd.PRODUCT_GRANTS) == {READER, PREMIERE, wd.PRO_PRODUCT_ID}
           and {short(dict(zip(SEL, g))) for g in grant} == set(WITHDRAW),
           str(sorted(short(dict(zip(SEL, g))) for g in grant)))
     check("A4 every row carries two blind INCORRECT labels from two different named reviewers that both support its "
@@ -601,7 +605,7 @@ def run() -> int:  # noqa: PLR0915
     check("S7 the older scopes are unchanged: their products and writers, no grant on any of their products, and the "
           "four earlier manifests still accepted",
           wd.PRODUCTS == (WIN, OBS) and wd.EXTENDED_PRODUCTS == (WIN, OBS, DAV)
-          and set(wd.SCOPES) == {wd.PRODUCTS, wd.EXTENDED_PRODUCTS, wd.ADOBE_PRODUCTS}
+          and set(wd.SCOPES) == {wd.PRODUCTS, wd.EXTENDED_PRODUCTS, wd.ADOBE_PRODUCTS, wd.ACROBAT_PRODUCTS}
           and wd.WRITERS == wd.writers_for(wd.PRODUCTS) and not (set(wd.PRODUCT_GRANTS) & set(wd.EXTENDED_PRODUCTS))
           and all(v == "" for v in prior_ok.values()), str(prior_ok))
 

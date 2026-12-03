@@ -1,0 +1,98 @@
+{
+ "entries": [
+  {
+   "role": "withdraw",
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.002.20212",
+   "target_build": "",
+   "id": "acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-enterprise-updates-1282639",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639",
+   "block_sha256_before_run": "02a276221fc7be5ca64d6e6756b48ac6b8b83b41cce8b168ecda94cb8318604c",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "version_named_but_working"
+  },
+  {
+   "role": "withdraw",
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.002.20212",
+   "target_build": "",
+   "id": "acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-install-acrobat-enterprise-updates-1282639",
+   "source_url": "https://community.adobe.com/questions-9/unable-to-install-acrobat-enterprise-updates-1282639",
+   "block_sha256_before_run": "b383ee2def8da8e9d6db7f7ec9ad9c68b2e07a9f3d2fd97b1ddb3ecf07a1dfe6",
+   "counted_before_run": true,
+   "action": "withdraw",
+   "exclusion_reason": "version_named_but_working"
+  }
+ ],
+ "withdrawn_now": 2,
+ "counted_population": {
+  "adobe-acrobat-reader": [
+   258,
+   257
+  ],
+  "adobe-acrobat-pro": [
+   214,
+   213
+  ]
+ },
+ "per_patch": [
+  {
+   "product_id": "adobe-acrobat-pro",
+   "update_version": "22.002.20212",
+   "target_build": "",
+   "before": 3,
+   "after": 2
+  },
+  {
+   "product_id": "adobe-acrobat-reader",
+   "update_version": "22.002.20212",
+   "target_build": "",
+   "before": 2,
+   "after": 1
+  }
+ ],
+ "newly_counted_rows": [],
+ "same_report_rows_on_other_identities": [],
+ "product_scope": [
+  "adobe-acrobat-reader",
+  "adobe-acrobat-pro"
+ ],
+ "generated_at": "2026-12-03T15:44:58Z",
+ "exclusion_reasons": [
+  "duplicate_existing_evidence",
+  "identity_not_the_subject",
+  "not_a_real_issue_report",
+  "version_is_rollback_target",
+  "version_named_but_working"
+ ],
+ "store_sha256_before": "c5d60e026779bd6fd91528d591fbb95692cf2da2041ea9254944767274004d93",
+ "store_sha256_after": "276fd9fe7893abb73fd5055261e2338552fd3e64a014f20175b4643da39852e5",
+ "manifest_sha256": "e6845172c79caf3cc06a36d3fd4ce49405f0948cadfdf848436c40e6932ad0f9",
+ "baseline_sha256": "b378fa62c22c9e6a7e7de5e6383d799349d9fc1c1eed9ddd4059f7bfb9192248",
+ "written": true,
+ "writers": [
+  {
+   "command": "build_consensus_from_evidence.py --product-id adobe-acrobat-reader --product-id adobe-acrobat-pro --reconcile-only",
+   "returncode": 0,
+   "output": [
+    "Reconcile-only: every record already matches its exact-patch evidence population."
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id adobe-acrobat-reader --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 121 group(s); 121 would write; 0 blocked; 257 included; 21 excluded."
+   ]
+  },
+  {
+   "command": "apply_consensus_to_records.py --product-id adobe-acrobat-pro --write-all --confirm-write",
+   "returncode": 0,
+   "output": [
+    "[apply_consensus_to_records] write_back: 111 group(s); 111 would write; 0 blocked; 213 included; 11 excluded."
+   ]
+  }
+ ],
+ "parent_commit": "5dc2ce0a25b287b128ca8773bf1f628d9dbb5b5f"
+}
