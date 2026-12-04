@@ -837,6 +837,18 @@ auxsays/scripts/tests/test_ingestion_run_health.py = 128
 # record without a title identity and a source date, and no inherited announcement URL.
 auxsays/scripts/tests/test_premiere_source_truth.py = 49
 auxsays/scripts/tests/test_version_outcome_attribution.py = 64
+# The shared classifier counted a version the author does not report failing in three phrasings:
+# "rolled back to X and the newer one still fails", "is it safe to update to X, or will it fail too?"
+# and "someone said X crashes". Pins (lib/target_outcome.py): a rollback target followed by a new
+# subject (with a newness word) or a reason word that reaches the failure is the rollback veto; a
+# failure verb governed by an inverted modal in a question, with only subject filler between them, is
+# silence; reported speech by someone other than the author that governs the failure is silence.
+# Pinned inverse phrasings that still count: "this version"/"that build" after a rollback, "as
+# suggested"/"since yesterday", "can someone tell me why X crashes?", "will Adobe fix the bug where X
+# crashes?", "I can confirm what others reported, X crashes", "they said to update to X and it
+# crashes", a next-sentence "Same here.", own statements and own environment. Old code: 31 of 94
+# fail. One mutant per guard, 25 killed.
+auxsays/scripts/tests/test_target_outcome_residuals.py = 94
 auxsays/scripts/tests/test_windows_count_authority.py = 116
 auxsays/scripts/tests/test_windows_evidence_recovery.py = 92
 auxsays/scripts/tests/test_windows_patch_identity.py = 30

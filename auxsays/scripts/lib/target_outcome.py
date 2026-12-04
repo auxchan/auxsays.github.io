@@ -411,6 +411,159 @@ def _is_question(text: str, start: int, end: int) -> bool:
     return clause.endswith("?") and bool(_INTERROGATIVE.match(clause))
 
 
+# --- Affected cues that match although the author does not report the target failing --------------
+# Three readings, each checked only when an AFFECTED cue matches. A skipped match is not evidence
+# either way: the scan resumes at the next character, so a later statement about the same target can
+# still be found, and the excluding cues run as before when nothing affected is left.
+_AFFECTED_BASES = frozenset(basis for _, basis in _AFFECTED_CUES)
+
+# The end of a clause. A dot ends one only before whitespace or the end of the text, so the dots
+# inside a version number never do.
+_CLAUSE_END = re.compile(r"[;!?\n]|\.(?=\s|$)")
+
+# 1. "Rolled back to X and the newer one still fails to open", "Went back to X because it kept
+#    crashing". The target is where the author went BACK to; the failure after it belongs to a new
+#    subject (another update) or to the reason for going back. Only when the target closes a rollback
+#    cue: elsewhere "X, the latest update, crashes on launch" is an apposition about X itself. "Rolled
+#    back to X and it still crashes" names no new subject and keeps counting: the problem followed the
+#    author onto X. A new subject needs a newness word ("the newer one", "a later build"): "this
+#    version", "that build" and a bare "the update" point back at X. A reason clause needs a causal
+#    word that reaches the failure: "since" and "as" are as often temporal or manner ("since
+#    yesterday", "as suggested"), and a comma, "and" or "but" after the reason word ends the reason
+#    ("because support told me to, and it still crashes").
+_OTHER_SUBJECT = re.compile(
+    r"\b(?:the|a)\s+(?:new|newer|newest|latest|next|current|recent|updated|later|other)\s+"
+    r"(?:one|update|version|build|release|patch|upgrade)\b", re.I)
+_CAUSAL_CLAUSE = re.compile(r"\b(?:because|cause|cuz|due\s+to)\b(?![^,]*(?:,|\band\b|\bbut\b))", re.I)
+
+
+def _rollback_target_then_other_failure(text: str, match: re.Match, target: str) -> bool:
+    """Does this target-first failure match run from a rollback target into another subject's failure?
+
+    A match that opens with its verb never qualifies: every rollback cue ends with the target, so
+    none can end where such a match's first len(target) characters end."""
+    head = match.start() + len(target)
+    tail = text[head:match.end()]
+    if not (_OTHER_SUBJECT.search(tail) or _CAUSAL_CLAUSE.search(tail)):
+        return False
+    escaped = re.escape(target)
+    floor = max(0, match.start() - _LEAD_REACH)
+    return any(re.compile(rf"(?:{pattern.replace(_T, escaped)})\Z", re.I).search(text, floor, head)
+               for pattern, _ in _ROLLBACK_CUES)
+
+
+# 2. "Is it safe to update to X, or will it fail to launch too?", "Will X crash on launch as well?".
+#    The failure verb is governed by an inverted modal in a question: the author asks what WOULD
+#    happen. Only an inverted modal at the start of its segment governs: "Why would X crash on
+#    launch?" presupposes the crash, "X crashes on launch, will there be a fix?" asks about the fix,
+#    and "X will crash if you open a large PDF" is no question. A question without a modal ("Does X
+#    crash for anyone else?", "Is it just me or does X crash?") is routinely a report and keeps
+#    counting. The modal must also govern the failure verb itself: only subject filler (the target,
+#    a pronoun, "the new update", "updating to") may stand between them. "Can someone tell me why X
+#    crashes?" and "Will Adobe fix the bug where X crashes?" ask about something else and presuppose
+#    the failure, and a comma or "or"/"and"/"but"/"so" between them ends the modal's segment.
+_INVERTED_MODAL = re.compile(
+    r"(?:^|[,(]|\b(?:or|and|so|but|then)\b)\s*"
+    r"(?:will|would|could|might|may|can|shall|should|won['’]?t|wouldn['’]?t|couldn['’]?t"
+    r"|can['’]?t)\s", re.I)
+# Words a target-first cue may put between the target and its failure verb ("X doesn't open").
+_VERB_AUX = frozenset({"doesn't", "doesnt", "does", "don't", "dont", "do", "not", "is", "same", "this", "black"})
+# The closed class of words that may stand between the modal and the failure verb.
+_MODAL_SUBJECT_WORDS = frozenset({
+    "x", "it", "this", "that", "they", "the", "a", "new", "newer", "latest", "next", "update", "version",
+    "build", "release", "patch", "one", "updating", "upgrading", "installing", "moving", "going", "to",
+    "also", "still", "then", "now", "just", "really", "probably", "definitely", "too"})
+
+
+def _asks_whether_it_fails(text: str, match: re.Match, target: str) -> bool:
+    """Is this match's failure verb asked about under an inverted modal rather than reported?"""
+    closer = _CLAUSE_END.search(text, match.end(), match.end() + _LEAD_REACH)
+    if closer is None or closer.group(0) != "?":
+        return False
+    # The cue's failure verb: last in a target-first match, first in the others.
+    verb = match.end() - 1 if text.startswith(target, match.start()) else match.start()
+    left = _lead_start(text, match.start())
+    clause = text[left:closer.start()]
+    for modal in _INVERTED_MODAL.finditer(clause):
+        start = left + modal.end()
+        if start <= verb < closer.start():
+            # The words between the modal and the failure verb, the target written as "x".
+            if verb == match.start():
+                words = text[start:verb].replace(target, " X ").lower().split()
+            else:
+                words = text[start:verb + 1].replace(target, " X ").lower().split()[:-1]
+                while words and words[-1] in _VERB_AUX:
+                    words.pop()
+            if all(w in _MODAL_SUBJECT_WORDS for w in words):
+                return True
+    return False
+
+
+# 3. "Someone in another thread said X crashes on launch", "Another user says X freezes", "According
+#    to a post on the forum, X crashes". Reported speech of someone other than the author: a
+#    stranger's build is never transferred to the author. The speaker must be someone else -- "As I
+#    said, X crashes", "I reported that X crashes" and "I said to my team X crashes" are the author's
+#    own statements, and "our users report X crashes" describes the author's own environment. It ends
+#    where the author speaks again: an endorsement ("As another user said, X crashes", "I can confirm
+#    what others reported, X crashes"), a first-person word in the failure's own clause ("Others
+#    report X crashes on launch for me as well") or an agreement opening the next sentence ("Someone
+#    said X crashes. Same here."). And the speech must govern the failure: only punctuation, "that"
+#    or a pronoun subject may stand between them. "They said to update to X and it crashes" relays
+#    advice and reports the failure first-hand; "A colleague said the update was fine, but X crashes"
+#    contrasts with the speech.
+_SPEAKER = (
+    r"(?:some(?:one|body)(?:\s+else)?"
+    r"|(?<!my\s)(?<!our\s)(?:people|users|folks|others)"
+    r"|(?:other|some|many|several|few|most|lots\s+of|a\s+lot\s+of)\s+(?:users|people|posters|members"
+    r"|folks|customers)"
+    r"|(?:another|a|one|the\s+other|some)\s+(?:user|person|poster|member|customer|colleague|co-?worker"
+    r"|friend|commenter|guy)"
+    r"|(?:a|another|one|the\s+other|some|the|this|that)\s+(?:post|thread|comment|reply|article)s?"
+    r"|they|he|she)")
+_SPEECH_VERB = (r"(?:said|says|say|saying|mention(?:s|ed|ing)?|claim(?:s|ed|ing)?|report(?:s|ed|ing)?"
+                r"|post(?:s|ed)|wrote|writes|stat(?:es|ed))")
+_REPORTED_SPEECH = re.compile(
+    rf"\b{_SPEAKER}\b(?:\s+(?:in|on|at|from|over|here|there)\b[^,.;:!?\n]{{0,40}}?)?"
+    rf"(?:\s+(?:are|were|is|was|have|has|had|keep|kept|also|already|just|even|all|too)){{0,2}}"
+    rf"\s+{_SPEECH_VERB}\b"
+    rf"|\baccording\s+to\s+{_SPEAKER}\b", re.I)
+_ENDORSING = re.compile(
+    r"\b(?:as|like|confirm\w*|agree\w*|echo\w*|second\w*|same\s+as)\b(?:\s+(?:with|what|that))*\s*$", re.I)
+# What may stand between the speech and the failure match it governs.
+_GOVERNS = re.compile(r"[\s,:\"'“]*(?:that\s+)?(?:(?:it|this|that)\s+)?(?:(?:also|still|even)\s+)?$", re.I)
+_GOVERNS_ACCORDING = re.compile(r"(?:\s+(?:in|on|at|from)\s+[^,.;:!?\n]{0,40}?)?[\s,:]*(?:that\s+)?$", re.I)
+_FIRST_PERSON = re.compile(r"\b(?:i|me|my|mine|we|us|our)\b", re.I)
+_AGREES_NEXT = re.compile(
+    r"\s*(?:same\s+here|me\s+too|same\s+for\s+me|same\s+issue\s+here|confirmed|i\s+can\s+confirm)\b", re.I)
+
+
+def _someone_elses_failure(text: str, match: re.Match) -> bool:
+    """Is this failure statement someone else's, relayed by the author?"""
+    left = _lead_start(text, match.start())
+    speech = None
+    for speech in _REPORTED_SPEECH.finditer(text, left, match.start()):
+        pass
+    if speech is None:
+        return False
+    if _ENDORSING.search(text, left, speech.start()):
+        return False
+    governs = _GOVERNS_ACCORDING if speech.group(0).lower().startswith("according") else _GOVERNS
+    if not governs.match(text[speech.end():match.start()]):
+        return False
+    closer = _CLAUSE_END.search(text, match.end(), match.end() + _LEAD_REACH)
+    end = closer.start() if closer else min(len(text), match.end() + _LEAD_REACH)
+    if _FIRST_PERSON.search(text, match.start(), end):
+        return False
+    return not (closer is not None and _AGREES_NEXT.match(text, closer.end()))
+
+
+def _not_the_authors_failure(text: str, match: re.Match, target: str) -> bool:
+    """Does this AFFECTED match fail to say that the AUTHOR saw the target fail?"""
+    return (_rollback_target_then_other_failure(text, match, target)
+            or _asks_whether_it_fails(text, match, target)
+            or _someone_elses_failure(text, match))
+
+
 def _mask_foreign_numbers(text: str, target: str) -> str:
     """Blank dotted numbers that cannot be a version of this product, preserving offsets.
 
@@ -439,7 +592,12 @@ def _first_hit(text: str, target: str, cues: list[tuple[str, str]]) -> tuple[str
     escaped = re.escape(target)
     scanned = _mask_foreign_numbers(text, target)
     for pattern, basis in cues:
-        for match in re.finditer(pattern.replace(_T, escaped), scanned, re.I):
+        compiled = re.compile(pattern.replace(_T, escaped), re.I)
+        pos = 0
+        # The same scan re.finditer makes (every cue match is non-empty), except that a match skipped
+        # as not the author's own failure resumes at its next character, not at its end.
+        while (match := compiled.search(scanned, pos)) is not None:
+            pos = match.end()
             if _spans_another_identity(match.group(0), target):
                 continue
             if basis in _HYPOTHESIS_SENSITIVE and _is_hypothetical(scanned, match, basis, target):
@@ -462,6 +620,9 @@ def _first_hit(text: str, target: str, cues: list[tuple[str, str]]) -> tuple[str
                 lead = re.split(r"[.;!?\n]", lead)[-1]
                 if _POLARITY_INVERTER.search(lead) or _POLARITY_INVERTER.search(match.group(0)):
                     continue
+            if basis in _AFFECTED_BASES and _not_the_authors_failure(scanned, match, target):
+                pos = match.start() + 1
+                continue
             # Report the ORIGINAL text, never the masked form, so the audit trail is verbatim.
             return basis, " ".join(text[match.start():match.end()].split())[:160]
     return None
