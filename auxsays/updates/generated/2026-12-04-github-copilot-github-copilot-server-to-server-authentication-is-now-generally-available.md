@@ -18,8 +18,8 @@ update_version: GitHub Copilot server-to-server authentication is now generally 
 update_logo_text: GIT
 update_published_at: '2026-12-04T01:29:34Z'
 update_last_checked: '2026-12-04T04:35:03Z'
-source_last_checked: '2026-12-04T04:35:03Z'
-official_body_last_checked: '2026-12-04T04:35:03Z'
+source_last_checked: '2026-12-04T10:11:04Z'
+official_body_last_checked: '2026-12-04T10:11:04Z'
 record_last_updated: '2026-12-04T04:35:03Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -79,6 +79,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-04T04:35:03Z'
+  url: https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-04T10:11:04Z'
   url: https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/
   status: captured-from-rss-feed
   body_captured: true
