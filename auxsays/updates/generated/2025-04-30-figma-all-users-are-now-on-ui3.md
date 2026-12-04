@@ -17,8 +17,8 @@ update_version: All users are now on UI3
 update_logo_text: FIG
 update_published_at: '2025-04-30T00:00:00.000Z'
 update_last_checked: '2026-08-16T08:09:21Z'
-source_last_checked: '2026-10-20T19:34:13Z'
-official_body_last_checked: '2026-10-20T19:34:13Z'
+source_last_checked: '2026-12-04T04:34:53Z'
+official_body_last_checked: '2026-12-04T04:34:53Z'
 record_last_updated: '2026-08-16T08:09:21Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -80,6 +80,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-20T19:34:13Z'
+  url: https://www.figma.com/release-notes/?title=all-ui3
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-04T04:34:53Z'
   url: https://www.figma.com/release-notes/?title=all-ui3
   status: captured-from-rss-feed
   body_captured: true

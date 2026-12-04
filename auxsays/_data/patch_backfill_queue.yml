@@ -152,7 +152,7 @@
   category_key: workplace-critical
   source_url: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
   source_label: Acrobat Enterprise release notes
-  documented_update_count: 202
+  documented_update_count: 204
   coverage_state: documented
   backfill_status: queued
   backfill_executor: official_ingest_lane
@@ -165,7 +165,7 @@
   category_key: workplace-critical
   source_url: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
   source_label: Acrobat Enterprise release notes
-  documented_update_count: 202
+  documented_update_count: 204
   coverage_state: documented
   backfill_status: queued
   backfill_executor: official_ingest_lane
@@ -391,7 +391,7 @@
   category_key: dev-web
   source_url: https://github.blog/changelog/
   source_label: GitHub changelog
-  documented_update_count: 489
+  documented_update_count: 491
   coverage_state: documented
   backfill_status: queued
   backfill_executor: official_ingest_lane
