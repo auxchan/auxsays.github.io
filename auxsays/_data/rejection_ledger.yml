@@ -23,6 +23,256 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/error-adobecollabsync-exe-entry-point-not-found-on-25-001-20756-in-windows-7-1506919
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/pdf-printing-1506903
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/printing-issues-with-acrobat-reader-v25-001-20744-on-windows-10-ltsc-1506907
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/recent-update-2025-001-20744-breaks-printing-from-acrobat-reader-in-windows-11-1506906
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-517/pdf-files-from-adobe-scan-only-print-the-top-of-the-page-from-acrobat-reader-13259
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
+  reason: missing_exact_patch_version_match
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-background-process-only-does-not-launch-1304913
+  reason: missing_exact_patch_version_match
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-planned-updates-1304866
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-access-sharepoint-from-latest-version-of-adobe-acrobat-dc-again-1304780
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-update-details-link-broken-1506949
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/cannot-drag-and-drop-documents-nor-paste-into-combine-files-into-a-single-pdf-in-acrobat-1506945
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/error-adobecollabsync-exe-entry-point-not-found-on-25-001-20756-in-windows-7-1506919
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/how-can-i-deploy-adobe-reader-64-bit-continuous-with-msp-updates-offline-in-an-enterprise-environm-1506965
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/issues-in-both-pro-and-reader-where-content-is-missing-in-pdf-forms-when-printing-1506910
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-pdf-only-print-the-first-file-after-combined-multiple-pdf-files-in-portfolio-mode-1305066
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/combine-files-process-never-finishes-1305034
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/critical-error-crashing-all-the-time-multimonitors-ui-scaling-windows-1304932
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-determine-adobe-reader-versus-adobe-pro-cloud-the-version-numbers-look-similar-1304953
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-get-text-to-show-up-over-a-solid-filled-in-box-1305520
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-freezing-when-using-fill-sign-1506951
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-update-details-link-broken-1506949
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-planned-updates-oct-17th-2025-1305268
+  reason: missing_product_attribution
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/after-microsoft-windows-11-update-version-24h2-has-been-applied-on-our-computers-the-stamp-feature-1305442
+  reason: missing_exact_patch_version_match
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/flickering-issue-in-adobe-acrobat-when-scrolling-last-version-1305380
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/inhaltsbearbeitung-bildbearbeitunsprogramm-bild-aenderungen-werden-nicht-gespeichert-1305496
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
   update_version: 25.001.20918
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -797,6 +1047,26 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-helper-crashes-sigabrt-in-nsmenubardisplaymanager-every-time-a-pdf-is-opened-macos-27-2-1-1658937
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-on-macos-opening-a-second-pdf-while-acrobat-is-running-fails-with-no-permission-to-access-downloads-app-sandbox-denies-file-read-data-1658992
+  reason: missing_exact_patch_version_match
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-unexpectedly-quits-when-exporting-pdf-from-indesign-1658812
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
@@ -812,6 +1082,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/hello-1659058
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -842,6 +1122,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/why-is-adobe-acrobat-26-003-22182-update-not-installing-via-third-party-updates-or-package-from-cm-1659059
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
   update_version: 20.001.30018
   target_build: ''
@@ -950,6 +1240,116 @@ rejections:
   source_url: https://community.adobe.com/questions-9/text-callout-1258293
   reason: wrong_product
   run_id: 47242221379-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/announcements-11/reader-acrobat-november-2020-release-dc-continuous-acrobat-2020-acrobat-2017-1521872
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-is-slow-1522069
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-protected-mode-issues-1522262
+  reason: missing_exact_patch_version_match
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/disable-paste-in-place-in-acrobat-1521946
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/it-is-displayed-that-the-update-failed-1522837
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/lotus-notes-pdf-datei-in-email-speichert-keine-aenderungen-1523070
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/preview-adobe-form-in-sap-is-very-slow-since-update-to-2001320064-1521953
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/sporadic-installation-failure-for-adobe-acrobat-reader-dc-error-1722-1523040
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/view-pdf-files-in-ie11-is-very-slow-30-sec-since-update-to-2001320064-1521981
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-20-013-20064-constant-20-second-freeze-when-input-data-in-prepared-pdf-documents-1253249
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/digital-signature-appearance-fields-to-display-1253438
+  reason: wrong_product
+  run_id: 47284853051-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
@@ -1140,6 +1540,26 @@ rejections:
   source_url: https://community.adobe.com/questions-9/trying-to-update-acrobat-dc-21-001-20135-1256862
   reason: not_a_real_issue_report
   run_id: 47242221379-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21151
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-vulnerabilities-v25-001-21111-1548246
+  reason: missing_exact_patch_version_match
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21151
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unsigned-file-in-recent-adobe-acrobat-update-1550312
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
@@ -1547,11 +1967,31 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-helper-crashes-sigabrt-in-nsmenubardisplaymanager-every-time-a-pdf-is-opened-macos-27-2-1-1658937
+  reason: wrong_product
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-unexpectedly-quits-when-exporting-pdf-from-indesign-1658812
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-standard-intermittent-error-14-after-applying-multiple-digital-signatures-to-pdfs-on-windows-network-share-1658863
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -1587,6 +2027,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/hello-1659058
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
@@ -1602,6 +2052,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/why-is-adobe-acrobat-26-003-22182-update-not-installing-via-third-party-updates-or-package-from-cm-1659059
+  reason: not_a_real_issue_report
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
 - product_id: blackmagic-davinci
   update_version: '20'
   target_build: ''
@@ -23043,6 +23503,16 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: obs-studio
+  update_version: 32.0.4
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14152
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
   update_version: 32.1.1
   target_build: ''
   method_id: github_issues
@@ -23132,6 +23602,266 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14061
+  reason: developer_or_build_only
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14065
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14068
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14076
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14082
+  reason: version_is_rollback_target
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14083
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14085
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14088
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14106
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14118
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14152
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14155
+  reason: version_is_rollback_target
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14193
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14223
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14276
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14281
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14282
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14296
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/accessing-screen-capture-setting-using-voiceover.196494
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/browser-source-firewalled.196493
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/cannot-run-obs-32-2-2-33-0-rc-on-macos-27-2-rc.196648
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/no-connect-account-for-twitch-and-no-chat-stream-information-twitch-activity-feed-docks.196660
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/nvenc-outdated_driver-with-580-x.196665
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/obs-32-2-2.196630
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/obs-33-hangs-switching-scenes.196756
+  reason: version_is_rollback_target
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 32.2.2
+  target_build: ''
+  method_id: obs_forum
+  source_type: obs_forum_thread
+  source_url: https://obsproject.com/forum/threads/obs-studio-32-2-2-missing-virtual-camera-option.196455
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
 - product_id: obs-studio
   update_version: 33.0.0
   target_build: ''
@@ -23533,6 +24263,16 @@ rejections:
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
 - product_id: obs-studio
+  update_version: 33.0.1
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14296
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: obs-studio
   update_version: 33.0.2
   target_build: ''
   method_id: github_issues
@@ -23592,6 +24332,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: obs-studio
+  update_version: 33.0.3
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14229
+  reason: missing_exact_version
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
 - product_id: obs-studio
   update_version: 33.0.3
   target_build: ''
@@ -23672,3 +24422,13 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: obs-studio
+  update_version: 33.0.3
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14297
+  reason: generic_or_no_concrete_issue
+  run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'

@@ -127270,3 +127270,127 @@ evidence:
   title_dedup_sha256: 2c73a936477f1c267c3163e505f2c759c5786fc96da21b0da970694d6b2f1e85
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-25-001-21151-adobe-community-bug-report-https-community-adobe-com-questions-9-some-pdf-attachments-on-outlook-not-opening-on-acrobat-154
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.21151
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/some-pdf-attachments-on-outlook-not-opening-on-acrobat-1548968
+  parent_title: Some PDF attachments on Outlook not opening on Acrobat
+  report_title: Some PDF attachments on Outlook not opening on Acrobat
+  report_text_excerpt: '...issue with the current version of Adobe Acrobat. The version is Adobe Acrobat (64-bit) (25.001.21151). It is installed on Windows 11 23H2. Some are not affected by this. We have already tried changing settings on Acrobat (such as Security, protected view etc). Settings...'
+  captured_at: '2026-12-04T07:15:26Z'
+  source_date: '2026-02-06'
+  target_release_date: '2026-02-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.21151
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1a898f4d0ac0585c6197a62d10c0e427d307a0a70893fb576df602b2941b03e9
+  title_dedup_sha256: ec817abcd85a4e81f0871e24c5ad1187432db346d55a9387f9d23a18a54f4401
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-pdf-quick-print-via-outlook-crashes-if-adobe-reader
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-pdf-quick-print-via-outlook-crashes-if-adobe-reader-already-open-1522082
+  parent_title: Adobe PDF Quick Print via Outlook Crashes if Adobe Reader Already Open
+  report_title: Adobe PDF Quick Print via Outlook Crashes if Adobe Reader Already Open
+  report_text_excerpt: '...already open it will crash the program, is there any way to resolve this? Reader Version 20.013.20064 Faulting application name: AcroRd32.exe, version: 20.13.20064.12623, time stamp: 0x5f91f992 Faulting module name: ntdll.dll, version: 10.0.14393.3630, time stamp:...'
+  captured_at: '2026-12-04T07:15:26Z'
+  source_date: '2020-11-23'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 94d7214a13644f89fa1edc332f63b68cfde41dccc04d60f362209030acf485bc
+  title_dedup_sha256: 6382e229129d53fbf18b087ededd6d53e60c0498fd60252f00bffe3618f7cf2a
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-has-stopped-working-1522025
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-has-stopped-working-1522025
+  parent_title: Adobe Acrobat Reader Has Stopped Working
+  report_title: Adobe Acrobat Reader Has Stopped Working
+  report_text_excerpt: '...and reinstalled and still getting this message. I am getting the message while doing quickprint from outlook emails. Does anyone have a solution to this problem, looks like there was same issue back in 2017 and this happened after updating to the version 20.013.20064...'
+  captured_at: '2026-12-04T07:15:26Z'
+  source_date: '2020-11-17'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f43c4ec8b1a2b5f588bc12705195078207671041adde3026292aeedc6f3f8e32
+  title_dedup_sha256: 465896da2498bfe5cbdc3054c2583f6646f068b15ab148ffffb5d94c9f397961
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-error-when-loading-documents-in-adobe-acrobat-dc-there-was
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/error-when-loading-documents-in-adobe-acrobat-dc-there-was-a-problem-reading-this-document-131-1253208
+  parent_title: Error when loading documents in Adobe Acrobat DC - There was a problem reading this document (131)
+  report_title: Error when loading documents in Adobe Acrobat DC - There was a problem reading this document (131)
+  report_text_excerpt: '...payment receipts. In some of those documents, users cannot open them in Adobe Acrobat DC (20.013.20064) but they CAN for other readers, such as Nuance, but the document also opens with no issue in web browsers (specifically Google Chrome and Firefox). I came across this...'
+  captured_at: '2026-12-04T07:15:26Z'
+  source_date: '2020-11-06'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1e3536233fd0cd18176d9792de04c3ed1b8b0196a330f71dc712c3cedc5d2986
+  title_dedup_sha256: 236e28b2c36cc938d839ee4f6d768f287ee955b2c09aa9b992b72a27d08224af
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1

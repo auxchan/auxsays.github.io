@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-03T19:30:10Z'
+  captured_at: '2026-12-04T06:53:56Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -323,7 +323,7 @@ reports:
   window_start: '2026-01-20'
   window_version: 25.001.21111
 - attribution_state: not_established
-  captured_at: '2026-12-04T01:18:34Z'
+  captured_at: '2026-12-04T06:53:56Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -342,6 +342,27 @@ reports:
   window_end: '2025-11-20'
   window_start: '2025-11-13'
   window_version: 25.001.20918
+- attribution_state: not_established
+  captured_at: '2026-12-04T06:53:56Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20813|25.001.20813
+  report_date: '2025-10-30'
+  report_excerpt: after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
+    stamp feature after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
+    stamp feature in Adobe Acrobat Pro no longer works
+  report_id: adobe-acrobat-pro:d439b8955f238879
+  report_title: after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
+    stamp feature
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/after-microsoft-windows-11-update-version-24h2-has-been-applied-on-our-computers-the-stamp-feature-1305442
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20813
+  window_end: '2025-11-13'
+  window_start: '2025-10-17'
+  window_version: 25.001.20813
 - attribution_state: not_established
   captured_at: '2026-10-28T12:49:03Z'
   classification: recent_report
@@ -1140,7 +1161,7 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
-  captured_at: '2026-12-03T19:52:27Z'
+  captured_at: '2026-12-04T07:15:26Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1218,7 +1239,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-03T19:52:27Z'
+  captured_at: '2026-12-04T07:15:26Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
