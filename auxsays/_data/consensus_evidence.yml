@@ -127680,3 +127680,124 @@ evidence:
   title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-25-001-20623-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-crashing-version-25-1-20623-0-1303918
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20623
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashing-version-25-1-20623-0-1303918
+  parent_title: Adobe Acrobat Crashing (Version 25.1.20623.0)
+  report_title: Adobe Acrobat Crashing (Version 25.1.20623.0)
+  report_text_excerpt: Adobe Acrobat Crashing (Version 25.1.20623.0) Hi Team , Recently we have identified the Adobe acrobat was crashing on Almost 1000+ devices during past 7 days. Based on the Nexthink (Data collected through Event ) We have identified below information as well. Crash exception...
+  captured_at: '2026-12-04T20:46:28Z'
+  source_date: '2025-08-12'
+  target_release_date: '2025-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.1.20623.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4717b8219650ad086bf8299462f17063c65975705e8be18180192bbfce7af53c
+  title_dedup_sha256: 2e2c42e6d3328da75b7560db22299f9a227146d9f4ac2e476214af40febecc6c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20043-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-reader-dc-20-012-20041-and-20-012-20043-crash-acrofo
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-reader-dc-20-012-20041-and-20-012-20043-crash-acroform-api-1251396
+  parent_title: Adobe Reader DC 20.012.20041 and 20.012.20043 crash AcroForm.api
+  report_title: Adobe Reader DC 20.012.20041 and 20.012.20043 crash AcroForm.api
+  report_text_excerpt: 'Adobe Reader DC 20.012.20041 and 20.012.20043 crash AcroForm.api Hello, since the rollout of Adobe Reader DC Update 20.012.20041 and even with optional Update 20.012.20043, the Reader crash when opening certain PDFs with forms. Windows Eventlog: Application Error 1000 Path of...'
+  captured_at: '2026-12-04T21:07:45Z'
+  source_date: '2020-09-11'
+  target_release_date: '2020-08-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20043
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6d55d863229629be3c3391daa4c8e5887568b392ab262ee7eb84f731487c994c
+  title_dedup_sha256: 064917b299698560241685fa582262c1033ec0e0e43136437ae141a303bf4102
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20043-adobe-community-bug-report-https-community-adobe-com-questions-9-issues-opeing-pdf-files-in-ms-outlook-by-double-clikcing-o
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/issues-opeing-pdf-files-in-ms-outlook-by-double-clikcing-or-saved-in-pc-1250978
+  parent_title: Issues opeing pdf files in Ms outlook by double clikcing or saved in pc
+  report_title: Issues opeing pdf files in Ms outlook by double clikcing or saved in pc
+  report_text_excerpt: '...by double clicking it hangs no response and we chcked in task manager the adobe appilcation shows running with the Adobe Acrobat Update Service and Adobe Genuine Software Integrity Service but the pdf don''t get opened . Adobe Acrobat Reader DC Version 20.012.20043...'
+  captured_at: '2026-12-04T21:07:45Z'
+  source_date: '2020-08-30'
+  target_release_date: '2020-08-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20043
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 53a223e31d9f39ac1abd32bf378730d97d59b569744e9a67cbd7f35152e227e1
+  title_dedup_sha256: 6bbbd9dd4ef6318d9b6684e5bcd943639d7ac2c1d42fc757e6a8131db4e177f2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6053992-screen-sharing-ms-teams-need-a-url-tha
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6053992/screen-sharing-ms-teams-need-a-url-that-works
+  parent_title: Screen sharing. MS Teams.  Need a URL that works. - Microsoft Q&A
+  report_title: Screen sharing. MS Teams.  Need a URL that works. - Microsoft Q&A
+  report_text_excerpt: 'Screen sharing. MS Teams. Need a URL that works. I want a url (that works) so I can log into and get screen sharing through microsoft teams. This is what I get now: {"error":"API_DEPRECATED","message":"This API endpoint has been deprecated and is no longer available."}'
+  captured_at: '2026-12-04T21:41:52Z'
+  source_date: '2026-10-28'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 6e74a5f1ceba2bc168dbb0b4df031aea3c1a464e9a5e8c0b0656391115493b6e
+  title_dedup_sha256: 503eaf05088e16668cfcdd3eb30c105c7e03f252bf730f8b5017b656ae48054d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

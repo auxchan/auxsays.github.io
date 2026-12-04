@@ -33,6 +33,56 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-pro
+  update_version: 25.001.20623
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/corrupt-color-profile-with-acrobat-reader-25-001-20623-on-certain-windows-11-environments-1506864
+  reason: wrong_product
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20623
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/seeking-help-adobe-reader-error-message-on-exit-1506870
+  reason: wrong_product
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20623
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/a-running-instance-of-acrobat-has-caused-an-error-1632340
+  reason: missing_exact_patch_version_match
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20623
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/an-internal-error-occurred-when-opening-downloaded-pdfs-1304037
+  reason: not_a_real_issue_report
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20623
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/xfa-signature-integrity-broken-25-001-20623-1304578
+  reason: wrong_product
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
   update_version: 25.001.20630
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -1237,6 +1287,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-save-as-defaults-to-last-used-folder-instead-of-current-pdf-s-folder-1659149
+  reason: not_a_real_issue_report
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-unexpectedly-quits-when-exporting-pdf-from-indesign-1658812
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
@@ -1430,6 +1490,106 @@ rejections:
   source_url: https://community.adobe.com/questions-9/text-callout-1258293
   reason: wrong_product
   run_id: 47242221379-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/error-adobe-acrobat-reader-dc-has-stopped-working-1521630
+  reason: missing_exact_patch_version_match
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/print-button-doesn-t-work-if-pdf-opened-in-ie-and-enable-protected-mode-at-startup-is-enabled-1521449
+  reason: not_a_real_issue_report
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/printing-with-adobe-reader-dc-version-20-012-20043-3217-1521202
+  reason: missing_exact_patch_version_match
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/sending-mapi-mail-via-send-button-still-works-but-when-closing-the-reader-it-will-crash-1521092
+  reason: missing_exact_patch_version_match
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-liste-aus-excel-oder-textdatei-zu-dropdownfeld-hinzufuegen-1251726
+  reason: wrong_product
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-pdfmaker-pdfs-no-longer-show-ms-word-file-s-tracked-changes-windows-10-acrobat-dc-20-012-1250972
+  reason: not_a_real_issue_report
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-adobe-acrobat-rader-dc-has-stopped-working-1252317
+  reason: missing_exact_patch_version_match
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/metadata-not-showing-in-windows-7-file-explorer-1251225
+  reason: version_named_but_working
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-option-to-stay-signed-it-having-to-put-my-email-and-password-in-everytime-i-open-a-pdf-1250990
+  reason: missing_product_attribution
+  run_id: 47421876133-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 20.012.20043
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pasting-page-numbers-into-the-pdf-print-dialog-box-from-word-1250702
+  reason: missing_exact_patch_version_match
+  run_id: 47421876133-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
@@ -2370,6 +2530,16 @@ rejections:
   source_url: https://community.adobe.com/questions-9/acrobat-helper-crashes-sigabrt-in-nsmenubardisplaymanager-every-time-a-pdf-is-opened-macos-27-2-1-1658937
   reason: wrong_product
   run_id: 47284853051-1
+  first_seen: '2026-12-04'
+  last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-save-as-defaults-to-last-used-folder-instead-of-current-pdf-s-folder-1659149
+  reason: not_a_real_issue_report
+  run_id: 47421876133-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
