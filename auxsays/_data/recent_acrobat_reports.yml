@@ -1199,7 +1199,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-11-24T22:43:22Z'
+  captured_at: '2026-12-04T17:34:37Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1217,6 +1217,7 @@ reports:
   source_url: https://community.adobe.com/questions-9/i-generate-reviews-through-the-acrobat-review-system-and-i-started-experiencing-an-issue-out-of-the-blue-where-it-is-telling-me-to-save-the-file-to-a-different-location-before-i-can-initiate-the-review-1656814
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 26.003.22110
+  window_end: '2026-12-01'
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established

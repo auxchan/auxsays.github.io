@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-03T20:55:21Z",
+    "at": "2026-12-04T18:31:15Z",
     "outcome": "ok",
-    "requests": 9
+    "requests": 12
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,12 +117,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T16:29:44Z",
-        "queued_at": "2026-12-02T16:29:44Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -144,35 +138,11 @@
         ]
       ]
     },
-    "588913": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1785317555,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T16:29:44Z",
-        "queued_at": "2026-12-02T16:29:44Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
-      "title_versions": [
-        "610.62"
-      ],
-      "window": []
-    },
     "590188": {
       "community_id": 39,
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
-      "deferred": {
-        "first_deferred_at": "2026-12-02T16:29:44Z",
-        "queued_at": "2026-12-02T16:29:44Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -203,7 +173,7 @@
         "first_deferred_at": "2026-12-03T20:55:21Z",
         "queued_at": "2026-12-03T20:55:21Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-02T16:30:36Z",
       "gap_reasons": [],
@@ -270,7 +240,7 @@
         "first_deferred_at": "2026-12-03T20:55:21Z",
         "queued_at": "2026-12-03T20:55:21Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -390,6 +360,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-04T18:31:15Z",
+        "queued_at": "2026-12-04T18:31:15Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -423,7 +399,7 @@
         "first_deferred_at": "2026-12-03T20:55:21Z",
         "queued_at": "2026-12-03T20:55:21Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -441,7 +417,7 @@
         "first_deferred_at": "2026-12-03T20:55:21Z",
         "queued_at": "2026-12-03T20:55:21Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": true,
@@ -455,26 +431,19 @@
       "community_id": 13,
       "community_slug": "game-ready-drivers",
       "coverage": [
-        "older_comments_outside_window",
-        "replies_not_embedded"
+        "older_comments_outside_window"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-03T20:55:21Z",
-        "queued_at": "2026-12-03T20:55:21Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
-      "last_activity": 1795920875,
-      "last_read_at": "2026-11-29T03:54:23Z",
+      "last_activity": 1796315132,
+      "last_read_at": "2026-12-04T18:31:59Z",
       "staff": true,
       "title": "GeForce GRD 621.01 Feedback Thread (Released 10/21/26)",
       "title_versions": [
         "621.01"
       ],
-      "total_rows": 174,
+      "total_rows": 173,
       "window": [
         [
           3633764,
@@ -511,10 +480,6 @@
         [
           3632315,
           1793643954
-        ],
-        [
-          3632285,
-          1793626366
         ],
         [
           3632267,
@@ -575,6 +540,10 @@
         [
           3631831,
           1793233938
+        ],
+        [
+          3631809,
+          1793226629
         ]
       ]
     },
@@ -586,6 +555,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-04T18:31:15Z",
+        "queued_at": "2026-12-04T18:31:15Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -760,6 +735,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-04T18:31:15Z",
+        "queued_at": "2026-12-04T18:31:15Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -1040,16 +1021,10 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-03T20:55:21Z",
-        "queued_at": "2026-12-03T20:55:21Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
-      "last_activity": 1796157791,
-      "last_read_at": "2026-12-02T16:30:20Z",
+      "last_activity": 1796233907,
+      "last_read_at": "2026-12-04T18:31:51Z",
       "staff": true,
       "title": "GeForce GRD 621.40 Feedback Thread (Released 11/24/26)",
       "title_versions": [
@@ -1191,6 +1166,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
+      "deferred": {
+        "first_deferred_at": "2026-12-04T18:31:15Z",
+        "queued_at": "2026-12-04T18:31:15Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1216,6 +1197,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-04T18:31:15Z",
+        "queued_at": "2026-12-04T18:31:15Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1796329614,

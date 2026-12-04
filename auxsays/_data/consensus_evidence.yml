@@ -127394,3 +127394,289 @@ evidence:
   title_dedup_sha256: 236e28b2c36cc938d839ee4f6d768f287ee955b2c09aa9b992b72a27d08224af
   issue_bucket: browser/plugin handoff failure
   facts_rule_version: v1
+- id: acrobat-20-001-30010-adobe-community-bug-report-https-community-adobe-com-questions-9-sap-logon-7-60-slowly-loading-pdf-files-acrobat-reader-202
+  product_id: adobe-acrobat-reader
+  update_version: 20.001.30010
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/sap-logon-7-60-slowly-loading-pdf-files-acrobat-reader-2020-classic-track-1261483
+  parent_title: SAP Logon 7.60 - slowly loading PDF-files (Acrobat Reader 2020 Classic track)
+  report_title: SAP Logon 7.60 - slowly loading PDF-files (Acrobat Reader 2020 Classic track)
+  report_text_excerpt: '...loaded. (see attachment) The issue started since we have installed Acrobat Reader 2020 v20.001.30010 and has not been resolved by updating to the latest patch within the 2020 classic track release unfortunately. We are able to open PDF-files normally if we downgrade to a...'
+  captured_at: '2026-12-04T17:34:37Z'
+  source_date: '2021-07-12'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.001.30010
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 58b5f21080c581600acb3590638f596ad4344d62c36d9fad528c735f9f46381d
+  title_dedup_sha256: 428b3c01c9ecffaa2ab27f634544c11c248d8de9540352f85a7076086f23648f
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-12-internet-explorer-freezes-when-viewing-embedded-pdfs-foll
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/internet-explorer-freezes-when-viewing-embedded-pdfs-following-adobe-reader-update-1522754
+  parent_title: Internet Explorer freezes when viewing embedded PDFs following Adobe Reader update
+  report_title: Internet Explorer freezes when viewing embedded PDFs following Adobe Reader update
+  report_text_excerpt: '...many things : Uninstall Adobe Reader and install an older version like 2020.006.20034 or 20.012.20048. We tested with the last version 2020.013.20074 Test with a new win10 with 20.012.20048 Restarting PCs, the issue may happen few minutes after a reboot I recorded a DUMP...'
+  captured_at: '2026-12-04T17:34:37Z'
+  source_date: '2021-02-02'
+  target_release_date: '2020-09-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ed62acb6d76f6b998385d77cc8816543191d64b2b24a20b61c9472ccce9823cd
+  title_dedup_sha256: 0e3aa9aab40d4c410cad5d2df8fe326fc64a2b8c9a4e5a1a3f419961de8b7017
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-617-os-x-catalina-with-creative-cloud-will-not-install-55183
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-617/os-x-catalina-with-creative-cloud-will-not-install-551837
+  parent_title: OS X Catalina with Creative Cloud will not install
+  report_title: OS X Catalina with Creative Cloud will not install
+  report_text_excerpt: '...----------- Payload: Adobe Acrobat DC 20.12.20048.0 Acrobat DC/Acrobat DC Installer.pkg_20.012.20048 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer...'
+  captured_at: '2026-12-04T17:34:37Z'
+  source_date: '2020-10-25'
+  target_release_date: '2020-09-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f87ed3cec0a39e6b0e9b13210cb8e35cbb05218f743291e44c40aa359b5e89f8
+  title_dedup_sha256: e37447313fd8c8bab0a68700ad879ce836e76d768c34c302896387e329808418
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6061244-toggling-between-2-screens-in-ms-teams
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6061244/toggling-between-2-screens-in-ms-teams
+  parent_title: Toggling between 2 screens in MS Teams - Microsoft Q&A
+  report_title: Toggling between 2 screens in MS Teams - Microsoft Q&A
+  report_text_excerpt: Toggling between 2 screens in MS Teams With the amount of online meetings being held, is MS going to release an update for Teams to be able to toggle between 2 screens when sharing screens?
+  captured_at: '2026-12-04T18:01:54Z'
+  source_date: '2026-11-04'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 088ff4fb5ca1fb5147bbbdcda1ae3165e0e468d4407e6ab2ae60d3e53116bcdd
+  title_dedup_sha256: 9af6d2044d8289a8021b2efa9940f80fef4e46c96e6dd20e5ae1d4323d64d9e5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6090421-question-6090421
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6090421/since-version-update-25h2-for-windows-11-the-slide
+  parent_title: Since version update 25H2 for Windows 11, the slideshow option for my desktop background has been bugged. How can I fix this? Is this something I need to wait for to be fixed in an update? - Microsoft Q&A
+  report_title: Since version update 25H2 for Windows 11, the slideshow option for my desktop background has been bugged. How can I fix this? Is this something I need to wait for to be fixed in an update? - Microsoft Q&A
+  report_text_excerpt: Since version update 25H2 for Windows 11, the slideshow option for my desktop background has been bugged. How can I fix this? Is this something I need to wait for to be fixed in an update? - Microsoft Q&A I have 3 monitors, and have used the settings in Personalization >...
+  captured_at: '2026-12-04T18:12:08Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5132057
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5132057
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: a1cbdf56c21ae836895785dc6d17a381b2dbfcea4dcec6c559c857e43d3c4e4d
+  title_dedup_sha256: dd57d3829d76e2b1c64cb572d03fecec4dc740251379ecd0fc3471861975f6a4
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6090650-question-6090650
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6090650/explorer-exe-crashes-0xc0000005-in-taskbar-view-dl
+  parent_title: Explorer.EXE crashes (0xc0000005 in Taskbar.View.dll) when pressing Win+<number> on uncombined taskbar buttons in 26H2 (26300.9974) - Microsoft Q&A
+  report_title: Explorer.EXE crashes (0xc0000005 in Taskbar.View.dll) when pressing Win+<number> on uncombined taskbar buttons in 26H2 (26300.9974) - Microsoft Q&A
+  report_text_excerpt: Explorer.EXE crashes (0xc0000005 in Taskbar.View.dll) when pressing Win+ on uncombined taskbar buttons in 26H2 (26300.9974) - Microsoft Q&A On Windows 11 version 26H2 (Build ), pressing to activate or cycle through a taskbar-pinned application causes to hang and restart with...
+  captured_at: '2026-12-04T18:12:33Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: c09cbf4c0cc7e0c7ba4aeed0ec1dd1bcb10343c9bddd2ae15ccd6c4b0506c73d
+  title_dedup_sha256: 30878977f3e77a0e7e64944f2d91316fa7dea651bd750c14b013cf980168e14e
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6090677-question-6090677
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6090677/amd-zen-5-srso-and-tsa-mitigations-on-windows-11-p
+  parent_title: AMD Zen 5 SRSO and TSA mitigations on Windows 11 Pro, Hyper-V and WSL2 - Microsoft Q&A
+  report_title: AMD Zen 5 SRSO and TSA mitigations on Windows 11 Pro, Hyper-V and WSL2 - Microsoft Q&A
+  report_text_excerpt: 'AMD Zen 5 SRSO and TSA mitigations on Windows 11 Pro, Hyper-V and WSL2 - Microsoft Q&A I am seeking technical clarification regarding effective SRSO and TSA mitigations in the following environment: System configuration: CPU: AMD Ryzen 9 9900X (Zen 5). Motherboard: ASUS ROG...'
+  captured_at: '2026-12-04T18:12:50Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26200.9974'
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: network regression
+  workflow_area: networking
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 59d1e189eec37363ea2971b996a45c7664f27fc062ee17f4ae38ff93b2f2344b
+  title_dedup_sha256: dc7d258ed23374cc5a41fbedcf8a81a226e1eec9e310e3521ae6bcad3c4ab22b
+  issue_bucket: network regression
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3636425
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636425
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: It was disabled all along! I am also on 610.88 now.
+  captured_at: '2026-12-04T18:31:59Z'
+  source_date: '2026-12-02T17:51:47Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: It was disabled all along! I am also on 610.88 now.
+  excerpt_norm_sha256: f85bd830a42ff69753b04616612f9e6ef73561a2cf19a2b890b93603f7a8b25e
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3636425
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3636425
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: It was disabled all along! I am also on 610.88 now.
+  captured_at: '2026-12-04T18:32:45Z'
+  source_date: '2026-12-02T17:51:47Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: It was disabled all along! I am also on 610.88 now.
+  excerpt_norm_sha256: f85bd830a42ff69753b04616612f9e6ef73561a2cf19a2b890b93603f7a8b25e
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
