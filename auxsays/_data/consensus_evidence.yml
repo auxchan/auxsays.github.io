@@ -126906,3 +126906,367 @@ evidence:
   title_dedup_sha256: 74eff4fd78ab780cd4571fe42014308b364a19d15e434aba1a88aa81850a92fc
   issue_bucket: capture-source issues
   facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-on-macos-opening-a-second-pdf-while-acrobat-is-run
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-on-macos-opening-a-second-pdf-while-acrobat-is-running-fails-with-no-permission-to-access-downloads-app-sandbox-denies-file-read-data-1658992
+  parent_title: 'Acrobat on macOS: opening a second PDF while Acrobat is running fails with "no permission to access Downloads" — App Sandbox denies file-read-data'
+  report_title: 'Acrobat on macOS: opening a second PDF while Acrobat is running fails with "no permission to access Downloads" — App Sandbox denies file-read-data'
+  report_text_excerpt: '...to access Downloads" — App Sandbox denies file-read-data Environment Adobe Acrobat 26.003.22110 (Acrobat DC, subscription), Apple Silicon (arm64) macOS 27.2.1 Problem When Acrobat is fully quit, double-clicking a PDF opens it normally. When Acrobat is already running...'
+  captured_at: '2026-12-04T01:18:34Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22110
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c0556734289695421a2b3f4aba407763b7f8b13bac88423c58d70e5cab9e2ce1
+  title_dedup_sha256: cafa3b22e2553070785751e8fb8dc2e3eed322f41a7bb2fc56d94a6307e5ab2f
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-reader-won-t-open-after-automatically-updati
+  product_id: adobe-acrobat-reader
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-won-t-open-after-automatically-updating-to-version-26-003-22110-1657460
+  parent_title: Adobe Acrobat Reader won't open after automatically updating to version 26.003.22110
+  report_title: Adobe Acrobat Reader won't open after automatically updating to version 26.003.22110
+  report_text_excerpt: Adobe Acrobat Reader won't open after automatically updating to version 26.003.22110 After Adobe Acrobat Reader automatically updated to 26.003.22110, clicking the main Reader executable or any PDF file does nothing. The OS is Windows 10 22H2. Rolling back to version...
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2026-11-23'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22110
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d0d26b69ed38b1b7712f9dddee9bd2b370c6319612e4c1119fa3a0cedfd72f56
+  title_dedup_sha256: 4cfaaa8bbba6177c1f4ff66b8a2ff204486030246754065ced17f1e3f65bad5e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-12-invalid-signatures-after-adobe-reader-update-26-003-22110
+  product_id: adobe-acrobat-reader
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/invalid-signatures-after-adobe-reader-update-26-003-22110-1657708
+  parent_title: Invalid signatures after Adobe Reader update (26.003.22110)
+  report_title: Invalid signatures after Adobe Reader update (26.003.22110)
+  report_text_excerpt: 'Invalid signatures after Adobe Reader update (26.003.22110) Since Adobe Acrobat updated from 26.002.22031 to 26.003.22110, PDFs with multiple digital signatures no longer validate correctly. The pattern is the same every time: - PDF with 4 signatures (one per page): signatures...'
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22110
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: dded940e3eac79f2697e40a209fc573721e6718acbedb8038faef5ee8f60ead9
+  title_dedup_sha256: 97ab96188f76fea07990f0afc5610566706143be0cd2087ffdcde684b7b1292a
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20135-adobe-community-bug-report-https-community-adobe-com-questions-12-the-ctrl-f-command-in-acrobat-reader-dc-in-21-001-20135-v
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20135
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/the-ctrl-f-command-in-acrobat-reader-dc-in-21-001-20135-version-does-not-find-the-searched-term-1522929
+  parent_title: The CTRL+F command in Acrobat Reader DC in 21.001.20135 version does not find the searched term
+  report_title: The CTRL+F command in Acrobat Reader DC in 21.001.20135 version does not find the searched term
+  report_text_excerpt: 'The CTRL+F command in Acrobat Reader DC in 21.001.20135 version does not find the searched term When type a search term into the search window and get the message: “Adobe Acrobat Reader has finished searching the document. No matches were found”. This is even though the search...'
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2021-02-15'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20135
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: abda1bac80b7742542a4f67cb70719867465e81e8dc82d42cdb8a1258413c029
+  title_dedup_sha256: 380e2c621d9b606c7595875c3aeaf195bde07dc32a1c4bd0c6a8ace7e4eead56
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20135-adobe-community-bug-report-https-community-adobe-com-questions-12-issue-with-the-latest-adobe-acrobat-reader-21-001-20135-1
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20135
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/issue-with-the-latest-adobe-acrobat-reader-21-001-20135-1523238
+  parent_title: Issue with the latest Adobe Acrobat Reader 21.001.20135
+  report_title: Issue with the latest Adobe Acrobat Reader 21.001.20135
+  report_text_excerpt: Issue with the latest Adobe Acrobat Reader 21.001.20135 We are using latest version of Adobe Acrobat Reader version 21.001.12135 for shared review commenting. There we noticed a bug, where if someone uses the Dynamic Reviewed/Approved stamp, the bin file created as part of it...
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2021-03-16'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20135
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 862a03f5b9bae69cb03f7ea5cfbffc4b76125e8eebf9a296b6ac0fe674774ff0
+  title_dedup_sha256: f4adc3c3fec96eb2610653785020ab49683d3370de33a8dfbbfaa18c3d775f48
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20135-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-is-unable-to-open-pdfs-in-onedrive-personal-vault
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20135
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/reader-is-unable-to-open-pdfs-in-onedrive-personal-vault-1522852
+  parent_title: Reader is unable to open pdfs in OneDrive Personal Vault
+  report_title: Reader is unable to open pdfs in OneDrive Personal Vault
+  report_text_excerpt: Reader is unable to open pdfs in OneDrive Personal Vault Since the installation of ver. 21.001.20135, on 2/9/2021, Acrobat Reader DC has been unable to open pdf files in my OneDrive Personal Vault. Reader can open pdfs copied to my PC and my other pdf program can open files in...
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2021-02-11'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20135
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1ad1fbecb5d2344d78d33af0c9fe1977d0fdcb0babc70e0edc52acec2633778a
+  title_dedup_sha256: 70c1e551eeac5fdab62fe0b96a7714c623a5f86ee5a4c7df3afa654f8a4b5ac1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20135-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-21-001-20135-preventing-users-to-con
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20135
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-21-001-20135-preventing-users-to-connect-to-global-protect-1522885
+  parent_title: Adobe Acrobat Reader 21.001.20135 preventing users to connect to Global Protect
+  report_title: Adobe Acrobat Reader 21.001.20135 preventing users to connect to Global Protect
+  report_text_excerpt: Adobe Acrobat Reader 21.001.20135 preventing users to connect to Global Protect We observed Adobe Acrobat Reader 21.001.20135 version is perventing users from connecting to global protect. If the users login in Global protect and the screen freezes and there is a background...
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2021-02-11'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20135
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b641b4768ba5c3432f0b48436201b8fe7156acc84dc8f96259a667ce26f6e0ce
+  title_dedup_sha256: 562c6722a10ad9da1f6456086635a2fed99307b2ad7e7e386d1afaa0d5c4ab80
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20066-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-20-013-20066-not-launching-1254159
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20066
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-20-013-20066-not-launching-1254159
+  parent_title: Adobe Acrobat DC 20.013.20066 not launching
+  report_title: Adobe Acrobat DC 20.013.20066 not launching
+  report_text_excerpt: Adobe Acrobat DC 20.013.20066 not launching A handful of users have updated to adobe acrobat DC 20.013.20066 this week and after the update is applied, they are unable to open Acrobat. I open Task Manager and can see Adobe.exe running, but the application does not appear...
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2020-12-08'
+  target_release_date: '2020-11-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20066
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 01fccb6d90dfa589a95c57573816bd88aeb89f16cf959941391976b8e866486b
+  title_dedup_sha256: d9c171c453628e4f86b03a0a471cf81f9d2c79d2d372975b0f75c67e1e679545
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-013-20066-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-20-013-20066-crashing-1522199
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20066
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-20-013-20066-crashing-1522199
+  parent_title: Acrobat Reader DC  (20.013.20066) Crashing
+  report_title: Acrobat Reader DC  (20.013.20066) Crashing
+  report_text_excerpt: Acrobat Reader DC (20.013.20066) Crashing My reader is always crashing when I try do locate (CTRL + F) some words on the text. I've already uninstalled and installed it, but it keeps crashing. What could be the cause?
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2020-12-03'
+  target_release_date: '2020-11-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20066
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 030c9f62eb00fe5fbda81abe65afcd317f98a9342fa69fdce8ae251062746870
+  title_dedup_sha256: 28a97fec213661a0490374aa3ced467bc81081c4c9edcacd4d228a4214ed2623
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20066-adobe-community-bug-report-https-community-adobe-com-questions-12-outlook-address-book-freezes-when-sending-file-from-acrob
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20066
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/outlook-address-book-freezes-when-sending-file-from-acrobat-reader-dc-1522108
+  parent_title: Outlook address book freezes when sending file from Acrobat Reader DC
+  report_title: Outlook address book freezes when sending file from Acrobat Reader DC
+  report_text_excerpt: 'Outlook address book freezes when sending file from Acrobat Reader DC Outlook address book freezes when sending file from Acrobat Reader DC. steps to reproduce the problem: 1. Open a pdf file in Acrobat Reader DC (Chinese Traditional 20.013.20066) 2. Click "Send file by email"...'
+  captured_at: '2026-12-04T01:41:07Z'
+  source_date: '2020-11-25'
+  target_release_date: '2020-11-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.013.20066
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f65d58d35478f520084993457c4b845da4c74a61564e5b82eca6bb9f6a54651f
+  title_dedup_sha256: 65186bf0f653fc530a2a9beac1810925987340db61ec8931176daf1dba5cf254
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14296
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14296
+  parent_title: 'Regression from 33.0.2+: webauthn not working (intentionally disabled in the code)'
+  report_title: 'Regression from 33.0.2+: webauthn not working (intentionally disabled in the code)'
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/2NfLEtwiW0XANeNA ### OBS Studio Crash Log URL _No response_ ### Expected Behavior When using webauthn, it should succeed. ### Curren'
+  captured_at: '2026-12-04T02:52:56Z'
+  source_date: '2026-12-03'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: fcda43c6a0ff483e1f3e6c2c3c0c429cbba2268d682e27de2d45640713c4a65b
+  title_dedup_sha256: 2c73a936477f1c267c3163e505f2c759c5786fc96da21b0da970694d6b2f1e85
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-2-github-issue-14296
+  product_id: obs-studio
+  update_version: 33.0.2
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14296
+  parent_title: 'Regression from 33.0.2+: webauthn not working (intentionally disabled in the code)'
+  report_title: 'Regression from 33.0.2+: webauthn not working (intentionally disabled in the code)'
+  report_text_excerpt: '### Operating System Info Windows 11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/2NfLEtwiW0XANeNA ### OBS Studio Crash Log URL _No response_ ### Expected Behavior When using...'
+  captured_at: '2026-12-04T02:54:49Z'
+  source_date: '2026-12-03'
+  patch_version_matched: true
+  matched_version: 33.0.2
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 71769a0171c4dc2ff8030cc5f16c92d72f37172657566d06c5b454401b23a518
+  title_dedup_sha256: 2c73a936477f1c267c3163e505f2c759c5786fc96da21b0da970694d6b2f1e85
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
