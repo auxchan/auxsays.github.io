@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: provisional-assessment-7
 fingerprint_rule: assessment-inputs-2
-generated_at: '2026-12-05T08:03:57Z'
-source_commit: ce3eda2c00fca2c9d59690c817e8ecb8d8099984
+generated_at: '2026-12-05T20:43:33Z'
+source_commit: 2207879788ffc20eaa4bb025f4a5a355a27cdbf4
 pages:
 - page: blackmagic-davinci|20.3.2|
   fingerprint: sha256:514bfd80f07c6d9d8b7576c9f1f8539a52d4199d579e716e33eef0fddc2fd806
@@ -132,7 +132,7 @@ pages:
   retained: The failure described is established for 0 of the 36 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.1|
-  fingerprint: sha256:6b67f993f1fed9147093c19a8c0ef31b00334bcdf35c02f546568639c1703b03
+  fingerprint: sha256:11a06b897477062a5e4450019554c8fbadec8fe885602ff5ac2d3715667b0369
   reports: 43
   verdict: ''
   scope: ''
@@ -154,7 +154,7 @@ pages:
   retained: The failure described is established for 5 of the 43 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.2|
-  fingerprint: sha256:aebbc536d110577c141cb848f54c89f96d3cac925abf07576cf54bf006b4fa6d
+  fingerprint: sha256:83afc97d479a04cca37bdadf8b0e38ae544230eff5098525c6e0d41ba9ca387a
   reports: 101
   verdict: ''
   scope: ''
