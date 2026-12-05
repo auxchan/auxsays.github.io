@@ -2022,6 +2022,26 @@ reports:
   window_start: '2020-05-21'
   window_version: 20.009.20065
 - attribution_state: not_established
+  captured_at: '2026-12-05T01:44:14Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.021.20058|19.021.20058
+  report_date: '2019-12-11'
+  report_excerpt: Acrobat crashing on launch - Invalid plugin detected In our enterprise, few users (60+)
+    are facing an issue while launching the shortcut Adobe acrobat reader DC, "Invalid Plugin detected.
+    Adobe Acrobat Reader DC will quit". As mentioned in the Adobe technical forum, downloaded...
+  report_id: adobe-acrobat-reader:da354e1846d359c8
+  report_title: Acrobat crashing on launch - Invalid plugin detected
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-crashing-on-launch-invalid-plugin-detected-1522679
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20058
+  window_end: '2019-12-19'
+  window_start: '2019-12-10'
+  window_version: 19.021.20058
+- attribution_state: not_established
   captured_at: '2026-09-09T04:36:20Z'
   classification: recent_report
   product_id: adobe-acrobat-reader

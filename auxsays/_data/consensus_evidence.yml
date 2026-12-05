@@ -127801,3 +127801,403 @@ evidence:
   title_dedup_sha256: 503eaf05088e16668cfcdd3eb30c105c7e03f252bf730f8b5017b656ae48054d
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-9-how-to-troubleshoot-acrobat-not-responding-or-freezing-130
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20577
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/how-to-troubleshoot-acrobat-not-responding-or-freezing-1303492
+  parent_title: How to troubleshoot Acrobat not responding or freezing
+  report_title: How to troubleshoot Acrobat not responding or freezing
+  report_text_excerpt: How to troubleshoot Acrobat not responding or freezing Good afternoon, There seems to be an issue after the latest update (25.001.20577) with Adobe Acrobat not responding. Sometimes Acrobat will freeze and we'll need to use task manager to close it out. Most of the time...
+  captured_at: '2026-12-05T01:21:27Z'
+  source_date: '2025-07-18'
+  target_release_date: '2025-07-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20577
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 260ed09f7dc3d46d1036090ed87f2de4d8a9d464cc5b50f8524dadebebf8c796
+  title_dedup_sha256: cf25fdb8c1a0196e4d05d4323e186e9adac852617eb62cc21b4cef38321645da
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-9-shared-comments-do-not-load-in-desktop-acrobat-app-1303849
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20577
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/shared-comments-do-not-load-in-desktop-acrobat-app-1303849
+  parent_title: Shared Comments do not load in desktop Acrobat app
+  report_title: Shared Comments do not load in desktop Acrobat app
+  report_text_excerpt: '...Acrobat Acrobat has been reinstalled multiple times and is currently on the version 25.001.20577 but there have been updates since the issue began that have not fixed the issue.'' Uninstalling using Revo Uninstaller to remove remaining files and reg keys and...'
+  captured_at: '2026-12-05T01:21:27Z'
+  source_date: '2025-08-07'
+  target_release_date: '2025-07-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20577
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 65142f4e9f1141db54282aa2cb5f8476b8557013baaa34b2994db03013758ae5
+  title_dedup_sha256: 36d7167d8fa807b01c8c4994256f7b09122bf3a1471fc1ab48f8af91b8d0ead1
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-x64-crashing-when-opening-pdfs-after-25
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20577
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-x64-crashing-when-opening-pdfs-after-25-001-20577-update-1303562
+  parent_title: Adobe Acrobat Pro (x64) crashing when opening PDFs after 25.001.20577 update
+  report_title: Adobe Acrobat Pro (x64) crashing when opening PDFs after 25.001.20577 update
+  report_text_excerpt: Adobe Acrobat Pro (x64) crashing when opening PDFs after 25.001.20577 update One of my end users sent the following message, "Each time I open a .pdf, it locks up, shows not responding, and then I have to close the file." No other Adobe Acrobat Pro x64 programs on other...
+  captured_at: '2026-12-05T01:21:27Z'
+  source_date: '2025-07-22'
+  target_release_date: '2025-07-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20577
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0f0a541902702a5c513cc585f7eef885bfde6da159bbc7b0dc2117b0d42f24e6
+  title_dedup_sha256: c0951b0df372fd0a0d6e4c684f7167897f53dbad2e172041c67d3024f3a77414
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20566-adobe-community-bug-report-https-community-adobe-com-questions-9-error-when-opening-pdf-attachment-from-new-old-outlook-130
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20566
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/error-when-opening-pdf-attachment-from-new-old-outlook-1303450
+  parent_title: error when opening pdf attachment from new/old Outlook
+  report_title: error when opening pdf attachment from new/old Outlook
+  report_text_excerpt: '...from New Outlook on machines running Windows 11 24H2. Acrobat Pro (v25.001.20531) & (v 25.001.20566) fails to load the libcef.dll component with the following message: The procedure entry point IsThirdPartyInitialized could not be located in the dynamic link library...'
+  captured_at: '2026-12-05T01:21:27Z'
+  source_date: '2025-07-16'
+  target_release_date: '2025-07-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20566
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1fb8f4a6c45b8da932d011d741bc28bb4fefcd65a684d82e3373749f9447b3d1
+  title_dedup_sha256: d3559b33a292ccc530b4a7ad4f6d7aeec01ab9fefb0e01d0b73c681b73f52494
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-002-21996-adobe-community-bug-report-https-community-adobe-com-questions-9-why-do-i-get-slower-and-more-sluggish-performance-with-eac
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.21996
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/why-do-i-get-slower-and-more-sluggish-performance-with-each-new-update-1645248
+  parent_title: Why do I get slower and more sluggish performance with each new update?
+  report_title: Why do I get slower and more sluggish performance with each new update?
+  report_text_excerpt: Why do I get slower and more sluggish performance with each new update? I'm running Acrobat Pro version 2026.002.21996 and have noticed a significant decline in performance over the last several releases. Acrobat feels progressively more sluggish with each update compared to...
+  captured_at: '2026-12-05T01:21:27Z'
+  source_date: '2026-10-06'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21996
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9cc3a65dcb0dbe5b1bdc6f5188973ea3c2a9a22f846f6a0d407e0d1b6cd377b1
+  title_dedup_sha256: a9107a8e29615d406e4d06a5ebf5169e3fdb3dcf498726d339f08462d0f2bd56
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-cd-stuck-in-retry-install-loop-1250260
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-cd-stuck-in-retry-install-loop-1250260
+  parent_title: Acrobat CD stuck in "Retry" install loop
+  report_title: Acrobat CD stuck in "Retry" install loop
+  report_text_excerpt: '...----------- Payload: Adobe Acrobat DC 20.12.20041.0 Acrobat DC/Acrobat DC Installer.pkg_20.012.20041 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer Acrobat DC/Acrobat DC Installer.pkg failed with exit...'
+  captured_at: '2026-12-05T01:44:14Z'
+  source_date: '2020-08-11'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 593bd0e74c8b691d5bcb3e8d3f8129abe2e668ac9d7daf839800f4d805e1265c
+  title_dedup_sha256: 6bf712de501e7930c82de594e6fc2e29e8c3b1116bcb1d11a6102fdf1569b9e7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-i-can-t-install-acrobat-dc-windows-1250764
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/i-can-t-install-acrobat-dc-windows-1250764
+  parent_title: I can't install Acrobat DC - Windows
+  report_title: I can't install Acrobat DC - Windows
+  report_text_excerpt: '...- 0 fatal error(s), 2 error(s) ----------- Payload: Adobe Acrobat DC 20.12.20041.0 Adobe Acrobat\Setup.exe_20.012.20041 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603...'
+  captured_at: '2026-12-05T01:44:14Z'
+  source_date: '2020-08-19'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c2fef2356c9aa34d5ffe63d41388598d47aa7a75ef1e393ef373e53dd3b18dac
+  title_dedup_sha256: cf16f6f6c1e86500842b556a4dd0fe11cc030cd38a6aac328119537c42cda821
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-crashes-20-012-20041-planned-update-aug-1
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-20-012-20041-planned-update-aug-11-2020-1250396
+  parent_title: Adobe Acrobat DC Crashes 20.012.20041 Planned update, Aug 11, 2020
+  report_title: Adobe Acrobat DC Crashes 20.012.20041 Planned update, Aug 11, 2020
+  report_text_excerpt: 'Adobe Acrobat DC Crashes 20.012.20041 Planned update, Aug 11, 2020 The recent patch released ( 20.012.20041 Planned update, Aug 11, 2020 ) some serious problem. and they are as follow so far: 1- Cant Convert the Picture (Specialiy JPEG has huge size) App Crashes 2- Books with...'
+  captured_at: '2026-12-05T01:44:14Z'
+  source_date: '2020-08-14'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.012.20041
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 74b8e8efb7d7aab7d9e7f44a1bbb3317c6dd2a9eaddc788543345e6ae86256a0
+  title_dedup_sha256: 20963430eda4cb863f589e325dbdbb0c821d482a37f1d64f2367928237e8eab3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-reader-dc-has-not-successfully-updating-since-oct
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-dc-has-not-successfully-updating-since-oct-2019-release-1242773
+  parent_title: Acrobat Reader DC Has Not Successfully Updating Since Oct 2019 Release
+  report_title: Acrobat Reader DC Has Not Successfully Updating Since Oct 2019 Release
+  report_text_excerpt: Acrobat Reader DC Has Not Successfully Updating Since Oct 2019 Release I've noticed unsuccessful updates of ReaderDC for several months (last update was 19.021.20048 and last upated on Oct 20/2019) and decided to a) try to do a direct update from Adobe. I tried both Chrome and...
+  captured_at: '2026-12-05T01:44:14Z'
+  source_date: '2020-01-03'
+  target_release_date: '2019-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1ca1ebd5544d951e1a05a184452c89ce1979027759c695514a6be121d6a595d7
+  title_dedup_sha256: 4844081665f4bf0ff46c170310b03e88ad62bd59c017c3ef0f91705958e9139d
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20048-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-2019-021-20048-freezes-1518553
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-2019-021-20048-freezes-1518553
+  parent_title: adobe acrobat reader dc 2019.021.20048 freezes
+  report_title: adobe acrobat reader dc 2019.021.20048 freezes
+  report_text_excerpt: adobe acrobat reader dc 2019.021.20048 freezes Quick question(s) for adobe community 1. With all the adobe reader releases that have been ongoing. This newest release freezes on majority of my end user base. Has anyone else seen this issue? It locks up just opening the...
+  captured_at: '2026-12-05T01:44:14Z'
+  source_date: '2019-10-23'
+  target_release_date: '2019-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20048
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f476190e0c9c4c5ae38c0c362d62da2c4f58ca06eaf8022c994661202d1867fa
+  title_dedup_sha256: 23eff310d9b75c3063948668091b5b59418b6a81c4d1bb7e91ba82e38f5c12b8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20048-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-crashes-when-opening-links-in-pdf-since-l
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-crashes-when-opening-links-in-pdf-since-last-update-to-19-021-20048-1518561
+  parent_title: Adobe Reader DC crashes when opening links in pdf, since last update to 19.021.20048
+  report_title: Adobe Reader DC crashes when opening links in pdf, since last update to 19.021.20048
+  report_text_excerpt: Adobe Reader DC crashes when opening links in pdf, since last update to 19.021.20048 Hi, We use Reader DC company wide, but it appears that since the last update, Adobe crashed (closes) after opening a PDF document and then click on a link in the pdf to a different PDF....
+  captured_at: '2026-12-05T01:44:14Z'
+  source_date: '2019-10-24'
+  target_release_date: '2019-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20048
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cd426131e79125cb32135e70f898198c8a8947377ecc3a077555c167809107fe
+  title_dedup_sha256: c6f4d0c01c6a81502a141976b927e1cd5c894e631fe89bca26e406b90fbe3c46
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18180
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18180
+  parent_title: Using Euler with Anima makes sampler's progress bar and preview stop working right
+  report_title: Using Euler with Anima makes sampler's progress bar and preview stop working right
+  report_text_excerpt: 'Using Euler with Anima makes sampler''s progress bar and preview stop working right ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-05T02:10:18Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...ain, Oct 27 2026, 01:09:10) [MSC v.1942 64 bit (AMD64)] [INFO] ComfyUI version: 0.47.0 [INFO] comfy-aimdo version: 0.6.0 [INFO] comfy-kitchen version: 0.2.42 [INFO] c...'
+  excerpt_norm_sha256: 9002e21505879f33a39c231c6ea074251cc6fc8dac2317a868ea7bc9efdd414b
+  title_dedup_sha256: 7c4ad0bd13e10909f65fbfd9f9b6f7142270ac32ba9724086f52c1194f4b24c7
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197058
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/flatpak-version-crashes-when-clicking-settings.197058/
+  parent_title: Flatpak version crashes when clicking Settings
+  report_title: Flatpak version crashes when clicking Settings
+  report_text_excerpt: I am no longer able to use the flatpak version of OBS. Currently attempting with version 33.0.3 and a fresh installation. Whenever I click the settings button OBS instantly crashes. Happens regardless of safe mode, using the auto configuration wizard, or deleting all my settings
+  captured_at: '2026-12-05T02:44:39Z'
+  source_date: '2026-12-04'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: unknown
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: e4440370539721cd038f0b08c1d0a7e677f7ec14840236fd7077b020a13addae
+  title_dedup_sha256: 8c8dd02cf5e417a0f9c1ea83ede48bca922f0cb8e620330a7956000fb2596423
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
