@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-04T20:46:28Z'
+  captured_at: '2026-12-05T07:29:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -383,6 +383,26 @@ reports:
   window_end: '2025-11-13'
   window_start: '2025-10-17'
   window_version: 25.001.20813
+- attribution_state: not_established
+  captured_at: '2026-12-05T07:29:47Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
+  report_date: '2025-04-19'
+  report_excerpt: 'Acrobat: unable to activate Despite my having a monthly subscription for Acrobat, I
+    am constantly prompted to activate/subscribe, spend yet more money for any type of operation I perform
+    within Acrobat (organise, combine, etc.). Please fix this - I am obviously paying for a...'
+  report_id: adobe-acrobat-pro:9692b9df4a92a30a
+  report_title: 'Acrobat: unable to activate'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-unable-to-activate-1301815
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20458
+  window_end: '2025-06-02'
+  window_start: '2025-04-15'
+  window_version: 25.001.20458
 - attribution_state: not_established
   captured_at: '2026-10-28T12:49:03Z'
   classification: recent_report
@@ -1181,7 +1201,7 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
-  captured_at: '2026-12-04T21:07:45Z'
+  captured_at: '2026-12-05T07:51:21Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1260,7 +1280,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-04T21:07:45Z'
+  captured_at: '2026-12-05T07:51:21Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1720,6 +1740,26 @@ reports:
   window_end: '2024-11-06'
   window_start: '2024-10-08'
   window_version: 20.005.30730
+- attribution_state: not_established
+  captured_at: '2026-12-05T07:51:21Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|24.002.20933|24.002.20933
+  report_date: '2024-07-17'
+  report_excerpt: The "Fill and sign" tool is crashing Adobe Acrobat reader Opening any PDF > Click "Fill
+    and sign" tool from the menu > The app crashes. I've read all possible solutions in this site and
+    none of them worked, including reseting my preferences and creating a new Windows user.
+  report_id: adobe-acrobat-reader:f7f0df74933d39f6
+  report_title: The "Fill and sign" tool is crashing Adobe Acrobat reader
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/the-fill-and-sign-tool-is-crashing-adobe-acrobat-reader-1505794
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.20933
+  window_end: '2024-08-05'
+  window_start: '2024-07-15'
+  window_version: 24.002.20933
 - attribution_state: not_established
   captured_at: '2026-11-29T07:45:31Z'
   classification: recent_report

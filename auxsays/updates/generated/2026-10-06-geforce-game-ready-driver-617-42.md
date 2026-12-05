@@ -19,7 +19,7 @@ update_published_at: '2026-10-06T00:00:00Z'
 update_last_checked: '2026-11-19T23:17:53Z'
 source_last_checked: '2026-11-19T23:17:53Z'
 official_body_last_checked: '2026-11-19T23:17:53Z'
-record_last_updated: '2026-12-03T21:45:41.464472Z'
+record_last_updated: '2026-12-05T10:03:23.573555Z'
 patch_file_size: 990.85 MB
 patch_file_size_note: Installer size as NVIDIA lists it for the Windows desktop DCH package.
 patch_file_size_status: captured
@@ -27,20 +27,21 @@ update_status: current
 update_feed_title: GeForce Game Ready Driver 617.42
 update_detail_title: GeForce Game Ready Driver 617.42
 update_consensus_label: Negative
-update_report_count: 1
+update_report_count: 2
 update_consensus_confidence: Low
 quick_verdict: GeForce Game Ready Driver 617.42 has an official AUXSAYS record. Confirmed patch-specific consensus
   is deferred until the consensus refresh pipeline is active.
 official_summary: NVIDIA published GeForce Game Ready Driver 617.42 on 2026-10-06.
 release_summary: NVIDIA lists GeForce Game Ready Driver 617.42 (branch R615) for Windows desktop, released 2026-10-06.
-consensus_report: '1 user report found for GeForce Game Ready Driver 617.42. Current reports mention black screen
-  or display loss. Too few reports for a firm verdict yet. Sources represented: NVIDIA GeForce forum (user reports).'
+consensus_report: '2 user reports found for GeForce Game Ready Driver 617.42. Current reports mention black screen
+  or display loss and crash or driver reset. Too few reports for a firm verdict yet. Sources represented: NVIDIA
+  GeForce forum (user reports).'
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 intelligence_stage: pilot
 official_source_captured: true
-confirmed_patch_specific_report_count: 1
-evidence_last_checked: '2026-11-20T21:29:41Z'
+confirmed_patch_specific_report_count: 2
+evidence_last_checked: '2026-12-05T09:02:27Z'
 known_issues_present: null
 consensus_collection_status: pilot_initial_sample
 consensus_match_policy: confirmed_patch_specific_reports_v1
@@ -59,6 +60,9 @@ status_events:
 - at: '2026-11-20T22:10:12.261155Z'
   label: User reports found
   note: User report count updated to 1.
+- at: '2026-12-05T10:03:23.573555Z'
+  label: User reports found
+  note: User report count updated to 2.
 official_patch_notes_source_type: download_portal
 primary_official_source: https://www.nvidia.com/en-us/geforce/drivers/
 fallback_official_sources: []
@@ -125,8 +129,10 @@ release_date_precision: day
 source_origin: NVIDIA official
 collection_method: public driver-lookup endpoint
 collection_authorization: owner risk acceptance; NVIDIA permission not established
-update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 617.42. One user report is matched to this
-  exact update, and one report does not show a pattern. If it matches your setup, test before relying on this update.'
+update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 617.42. 2 user reports are matched to this
+  exact update, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports
+  alone sets a verdict only for some products, at 30 or more separate accepted reports. If one matches your setup,
+  test before relying on this update.'
 evidence_samples:
 - source_name: NVIDIA GeForce forum (user reports)
   source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591981/geforce-grd-62101-feedback-thread-released-102126/?comment=3633156
@@ -135,6 +141,14 @@ evidence_samples:
   version_matched: '617.42'
   patch_version_matched: true
   issue: black screen or display loss in display output
+  outcome: high
+- source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/?comment=3630291
+  source_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  counted: true
+  version_matched: '617.42'
+  patch_version_matched: true
+  issue: crash or driver reset in system stability
   outcome: high
 evidence_sample_visible_limit: 5
 accepted_report_sources:
@@ -147,7 +161,15 @@ accepted_report_sources:
   patch_version_matched: true
   issue: black screen or display loss in display output
   workflow_area: display output
+- source_name: NVIDIA GeForce forum (user reports)
+  source_type: nvidia forum comment
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/?comment=3630291
+  source_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  source_date: '2026-10-19'
+  version_matched: '617.42'
+  patch_version_matched: true
+  issue: crash or driver reset in system stability
+  workflow_area: system stability
 evidence_source_limitations:
 - Too few reports for a firm verdict yet.
-- Some community sources were unavailable during the last check; unavailable sources were not counted as reports.
 ---

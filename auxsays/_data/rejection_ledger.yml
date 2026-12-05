@@ -63,6 +63,56 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-pro
+  update_version: 25.001.20458
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-error-when-opening-pdf-documents-1302172
+  reason: version_named_but_fixed_in_target
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20458
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-unable-to-activate-1301815
+  reason: missing_exact_patch_version_match
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20458
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-activation-nouvelle-version-impossible-1301897
+  reason: missing_exact_patch_version_match
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20458
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/distiller-error-after-1302340
+  reason: not_a_real_issue_report
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20458
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/latest-adobe-acrobat-update-updates-not-in-scup-catalog-1302070
+  reason: not_a_real_issue_report
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-pro
   update_version: 25.001.20521
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -2433,6 +2483,86 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/latest-version-of-adobe-reader-not-availabl-to-download-1505796
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/the-fill-and-sign-tool-is-crashing-adobe-acrobat-reader-1505794
+  reason: missing_exact_patch_version_match
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/windows-fehler-in-anwendung-1505839
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-latest-32-bit-and-64-bit-versions-freezing-w11-pc-1296966
+  reason: version_named_but_rollback_target
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/aktivierung-von-acrobat-pro-unter-windows-11-nicht-moeglich-1297996
+  reason: wrong_product
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-s-fonts-are-getting-very-messed-up-as-of-the-latest-update-1295508
+  reason: missing_product_attribution
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/script-error-when-signing-into-new-installation-of-acrobat-1297946
+  reason: wrong_product
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/windows-application-error-referenced-memory-could-not-be-written-1294954
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
   update_version: 25.001.20841
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -3062,6 +3192,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/scroll-bar-on-the-right-side-of-screen-for-scrolling-the-document-has-disappeared-1659209
+  reason: missing_product_attribution
+  run_id: 47494276413-1
+  first_seen: '2026-12-05'
+  last_seen: '2026-12-05'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''

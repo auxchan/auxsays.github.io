@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-04T18:31:15Z",
+    "at": "2026-12-05T09:01:39Z",
     "outcome": "ok",
-    "requests": 12
+    "requests": 13
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,6 +117,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
+      "deferred": {
+        "first_deferred_at": "2026-12-05T09:01:39Z",
+        "queued_at": "2026-12-05T09:01:39Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -138,11 +144,35 @@
         ]
       ]
     },
+    "588913": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1785317555,
+      "deferred": {
+        "first_deferred_at": "2026-12-05T09:01:39Z",
+        "queued_at": "2026-12-05T09:01:39Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
+      "title_versions": [
+        "610.62"
+      ],
+      "window": []
+    },
     "590188": {
       "community_id": 39,
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-05T09:01:39Z",
+        "queued_at": "2026-12-05T09:01:39Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -169,12 +199,6 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1788259998,
-      "deferred": {
-        "first_deferred_at": "2026-12-03T20:55:21Z",
-        "queued_at": "2026-12-03T20:55:21Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-02T16:30:36Z",
       "gap_reasons": [],
       "last_activity": 1796081547,
@@ -236,12 +260,6 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
-      "deferred": {
-        "first_deferred_at": "2026-12-03T20:55:21Z",
-        "queued_at": "2026-12-03T20:55:21Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -364,7 +382,7 @@
         "first_deferred_at": "2026-12-04T18:31:15Z",
         "queued_at": "2026-12-04T18:31:15Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -391,41 +409,126 @@
         ]
       ]
     },
-    "590759": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1789403037,
-      "deferred": {
-        "first_deferred_at": "2026-12-03T20:55:21Z",
-        "queued_at": "2026-12-03T20:55:21Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
-      "title_versions": [
-        "616.92"
-      ],
-      "window": []
-    },
     "591391": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
+      "coverage": [
+        "older_comments_outside_window",
+        "replies_not_embedded"
+      ],
       "created": 1791291602,
-      "deferred": {
-        "first_deferred_at": "2026-12-03T20:55:21Z",
-        "queued_at": "2026-12-03T20:55:21Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-05T09:02:07Z",
+      "gap_reasons": [],
+      "last_activity": 1796327820,
+      "last_read_at": "2026-12-05T09:02:07Z",
       "staff": true,
       "title": "GeForce GRD 617.42 Feedback Thread (Released 10/6/26)",
       "title_versions": [
         "617.42"
       ],
-      "window": []
+      "total_rows": 149,
+      "window": [
+        [
+          3630821,
+          1792687189
+        ],
+        [
+          3630564,
+          1792587931
+        ],
+        [
+          3630549,
+          1792576093
+        ],
+        [
+          3630526,
+          1792558599
+        ],
+        [
+          3630514,
+          1792546211
+        ],
+        [
+          3630479,
+          1792530086
+        ],
+        [
+          3630465,
+          1792521409
+        ],
+        [
+          3630444,
+          1792512140
+        ],
+        [
+          3630438,
+          1792507340
+        ],
+        [
+          3630421,
+          1792494358
+        ],
+        [
+          3630404,
+          1792481385
+        ],
+        [
+          3630391,
+          1792476170
+        ],
+        [
+          3630371,
+          1792450655
+        ],
+        [
+          3630311,
+          1792403905
+        ],
+        [
+          3630300,
+          1792394039
+        ],
+        [
+          3630291,
+          1792377939
+        ],
+        [
+          3630266,
+          1792366089
+        ],
+        [
+          3630254,
+          1792359354
+        ],
+        [
+          3630251,
+          1792357446
+        ],
+        [
+          3630236,
+          1792349099
+        ],
+        [
+          3630226,
+          1792344153
+        ],
+        [
+          3630224,
+          1792343100
+        ],
+        [
+          3630204,
+          1792323359
+        ],
+        [
+          3630171,
+          1792286195
+        ],
+        [
+          3630167,
+          1792283138
+        ]
+      ]
     },
     "591981": {
       "community_id": 13,
@@ -434,6 +537,12 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-05T09:01:39Z",
+        "queued_at": "2026-12-05T09:01:39Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1796315132,
@@ -559,7 +668,7 @@
         "first_deferred_at": "2026-12-04T18:31:15Z",
         "queued_at": "2026-12-04T18:31:15Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
@@ -739,7 +848,7 @@
         "first_deferred_at": "2026-12-04T18:31:15Z",
         "queued_at": "2026-12-04T18:31:15Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
@@ -1021,6 +1130,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-05T09:01:39Z",
+        "queued_at": "2026-12-05T09:01:39Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1170,7 +1285,7 @@
         "first_deferred_at": "2026-12-04T18:31:15Z",
         "queued_at": "2026-12-04T18:31:15Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1197,124 +1312,138 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
-      "deferred": {
-        "first_deferred_at": "2026-12-04T18:31:15Z",
-        "queued_at": "2026-12-04T18:31:15Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-12-03T20:55:49Z",
-      "gap_reasons": [],
-      "last_activity": 1796329614,
-      "last_read_at": "2026-12-03T20:55:49Z",
+      "gap_reasons": [
+        "no_overlap_and_previous_newest_gone"
+      ],
+      "last_activity": 1796451247,
+      "last_read_at": "2026-12-05T09:02:27Z",
       "staff": true,
       "title": "GeForce GRD 621.47 Feedback Thread (Released 12/1/26)",
       "title_versions": [
         "621.47"
       ],
-      "total_rows": 53,
+      "total_rows": 63,
       "window": [
         [
-          3636370,
-          1796193644
+          3636781,
+          1796451247
         ],
         [
-          3636359,
-          1796184359
+          3636718,
+          1796410100
         ],
         [
-          3636351,
-          1796169288
+          3636714,
+          1796409301
         ],
         [
-          3636343,
-          1796165252
+          3636697,
+          1796396384
         ],
         [
-          3636338,
-          1796163537
+          3636677,
+          1796386371
         ],
         [
-          3636331,
-          1796162725
+          3636674,
+          1796384262
         ],
         [
-          3636323,
-          1796160707
+          3636639,
+          1796361905
         ],
         [
-          3636318,
-          1796159330
+          3636629,
+          1796346715
         ],
         [
-          3636315,
-          1796158929
+          3636627,
+          1796346271
         ],
         [
-          3636296,
-          1796151761
+          3636620,
+          1796337867
         ],
         [
-          3636289,
-          1796147378
+          3636619,
+          1796337686
         ],
         [
-          3636288,
-          1796147202
+          3636596,
+          1796322277
         ],
         [
-          3636287,
-          1796146654
+          3636587,
+          1796319675
         ],
         [
-          3636286,
-          1796145981
+          3636581,
+          1796316972
         ],
         [
-          3636282,
-          1796145540
+          3636571,
+          1796311141
         ],
         [
-          3636281,
-          1796145476
+          3636566,
+          1796307943
         ],
         [
-          3636280,
-          1796145274
+          3636559,
+          1796303242
         ],
         [
-          3636277,
-          1796143834
+          3636540,
+          1796293316
         ],
         [
-          3636274,
-          1796142439
+          3636521,
+          1796277706
         ],
         [
-          3636271,
-          1796141979
+          3636512,
+          1796274790
         ],
         [
-          3636269,
-          1796141109
+          3636507,
+          1796271660
         ],
         [
-          3636267,
-          1796140290
+          3636505,
+          1796269568
         ],
         [
-          3636263,
-          1796137513
+          3636492,
+          1796258369
         ],
         [
-          3636256,
-          1796135394
+          3636485,
+          1796253777
         ],
         [
-          3636138,
-          1796058797
+          3636481,
+          1796250285
         ]
       ]
+    },
+    "593661": {
+      "community_id": 13,
+      "community_slug": "game-ready-drivers",
+      "created": 1796419961,
+      "deferred": {
+        "first_deferred_at": "2026-12-05T09:01:39Z",
+        "queued_at": "2026-12-05T09:01:39Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required",
+      "title_versions": [
+        "621.24"
+      ],
+      "window": []
     }
   }
 }
