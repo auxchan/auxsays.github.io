@@ -133278,3 +133278,960 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-25-001-20428-adobe-community-bug-report-https-community-adobe-com-questions-9-latest-adobe-acrobat-quit-unexpectedly-on-macos-sequoia-13
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20428
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/latest-adobe-acrobat-quit-unexpectedly-on-macos-sequoia-1300876
+  parent_title: Latest Adobe Acrobat quit unexpectedly on MacOS Sequoia
+  report_title: Latest Adobe Acrobat quit unexpectedly on MacOS Sequoia
+  report_text_excerpt: 'Latest Adobe Acrobat quit unexpectedly on MacOS Sequoia Adobe Acrobat is completely unusable on MacOS Sequoia. Upon opening a PDF with input fields / forms, it crashes after a few seconds Adobe Acrobat version Architecture: arm64 Processor: Apple M1 Build: 25.1.20428.0 AGM:...'
+  captured_at: '2026-12-05T20:26:25Z'
+  source_date: '2025-03-10'
+  target_release_date: '2025-03-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20428
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f4b8399b7f9d3b362279f325613554af5be263ba295bc6a478e26b2de7ba8d24
+  title_dedup_sha256: a7c04b6f43a2da7cbafcf39f642a27288a580a42bbd7212d25ba95cfcde58729
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20428-adobe-community-bug-report-https-community-adobe-com-questions-624-unable-to-update-acrobat-dc-by-acrobatdcupd2500120428-dm
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20428
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/unable-to-update-acrobat-dc-by-acrobatdcupd2500120428-dmg-682584
+  parent_title: Unable to update Acrobat DC by AcrobatDCUpd2500120428.dmg
+  report_title: Unable to update Acrobat DC by AcrobatDCUpd2500120428.dmg
+  report_text_excerpt: Unable to update Acrobat DC by AcrobatDCUpd2500120428.dmg Hi there, I'd like to update Acrobat DC to the version 25.001.20428 by https://ardownload2.adobe.com/pub/adobe/acrobat/mac/AcrobatDC/2500120428/AcrobatDCUpd2500120428.dmg . However the AcrobatDCUpd2500120428.pkg cannot...
+  captured_at: '2026-12-05T20:26:25Z'
+  source_date: '2025-03-05'
+  target_release_date: '2025-03-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20428
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 04e824447d3140b09bd5d0cf7a5e040dcc7f2f2a920572a48e68bb5e4bbd12ff
+  title_dedup_sha256: 95f8a9498a3b53694fbd431c258ec5d336d9966c619d03b49dc96aabd2937f73
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-009-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-update-failed-for-acrobat-dc-windows-10-1249398
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/update-failed-for-acrobat-dc-windows-10-1249398
+  parent_title: Update failed for Acrobat DC, Windows 10
+  report_title: Update failed for Acrobat DC, Windows 10
+  report_text_excerpt: Update failed for Acrobat DC, Windows 10 Hello, I am running Windows 10, Acrobat Reader DC version 2020.009.20074. Update falied error 140300 continues to pop up whenever I check for updates. Tried uninstalling and reinsalling, also, the repair option in Control Panel, no...
+  captured_at: '2026-12-05T20:48:57Z'
+  source_date: '2020-07-14'
+  target_release_date: '2020-07-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 338bafd8933dc2c4da9f02d7360cb5d5b5462300f8d1e0c48783a312d44197a5
+  title_dedup_sha256: 2bf3e3f4cdd2e3fc5bd8af0b1b5100b899859157834ef7270dfe0b1f494b8e8a
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-reader-dc-2000920074-crashing-1249930
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-dc-2000920074-crashing-1249930
+  parent_title: Acrobat Reader DC 2000920074 Crashing
+  report_title: Acrobat Reader DC 2000920074 Crashing
+  report_text_excerpt: Acrobat Reader DC 2000920074 Crashing Reader DC 2000920074 is crashing when enabling all features. Protected View is enforced via GPO that I do not control so I can't test with it turned off . Antivirus (McAfee ENS) is also enforced and can't be disabled. Event viewer...
+  captured_at: '2026-12-05T20:48:57Z'
+  source_date: '2020-07-31'
+  target_release_date: '2020-07-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '2000920074'
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 38d59bc4e21cbf477a58c9d81157db864b62bba9e5f4c4ab26ec82c6d91628ca
+  title_dedup_sha256: 9741cd7b1077bdddf5004ed9694ae86a27019c9067290951a556dbc18fdaf6c1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18235
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18235
+  parent_title: '[ROCm gfx1201] MiniMax H3 video: NaN audio latents, then illegal memory access / amdgpu page faults on repeated runs (0.47.0)'
+  report_title: '[ROCm gfx1201] MiniMax H3 video: NaN audio latents, then illegal memory access / amdgpu page faults on repeated runs (0.47.0)'
+  report_text_excerpt: '[ROCm gfx1201] MiniMax H3 video: NaN audio latents, then illegal memory access / amdgpu page faults on repeated runs (0.47.0) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists Not fully: the **diffusion model is loaded with the native...'
+  captured_at: '2026-12-05T21:22:29Z'
+  source_date: '2026-12-05'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: false
+  exclusion_reason: custom_node_in_failure_path
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: linux
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...udio latents, then illegal memory access / amdgpu page faults on repeated runs (0.47.0) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the iss...'
+  excerpt_norm_sha256: fb99556a527070a911ef85de1b9e5e7ba8b7c946897c2282c7f99e8a13d00313
+  title_dedup_sha256: b1ae789295b118eab9fae0c6d9c9f2971ce172a8ee5e43eee5e99d14a54d31b4
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: comfyui-0-44-0-github-issue-18234
+  product_id: comfyui
+  update_version: 0.44.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18234
+  parent_title: 'comfy-aimdo hostbuf_grow: requested N bytes beyond reserved host buffer floods the console in model merge workflows'
+  report_title: 'comfy-aimdo hostbuf_grow: requested N bytes beyond reserved host buffer floods the console in model merge workflows'
+  report_text_excerpt: 'comfy-aimdo hostbuf_grow: requested N bytes beyond reserved host buffer floods the console in model merge workflows ### Custom Node Testing **TL;DR:** `pinned_hostbuf_size()` reserves exactly 2x model size for the patch buffers, but a merge chain plus a LoRA needs about 2.07x....'
+  captured_at: '2026-12-05T21:22:29Z'
+  source_date: '2026-12-05'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.44.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.44.0
+  matched_field: report_text
+  matched_context: '...gged at ERROR level by the C library. ### Steps to Reproduce 1. Start ComfyUI 0.44.0 (Windows portable, comfy-aimdo 0.6.2) with Dynamic VRAM enabled (default). 2. B...'
+  excerpt_norm_sha256: d70a14fefa036cea4cd4542e8a80d8365461dca42ae9e1198e0e5815a7e64782
+  title_dedup_sha256: 39b82c3443e7c98ddf1f4f6f227bfd61e98c6b3f5306013cd6764983b2a77c2e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091055-issue-with-recordings-and-transcriptio
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091055/issue-with-recordings-and-transcriptions-in-teams
+  parent_title: Issue With Recordings And Transcriptions In Teams - Microsoft Q&A
+  report_title: Issue With Recordings And Transcriptions In Teams - Microsoft Q&A
+  report_text_excerpt: Issue With Recordings And Transcriptions In Teams I am experiencing an odd issue with recordings and transcriptions in Teams. If I make a PSTN call or schedule a meeting, the recording and transcription options are in the menu. If I initiate an ad hoc Teams audio or video...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ec1bc32155b1aac271ec3cd38060ce9d4bfcef4878db329ad19bac2ff93dcb3c
+  title_dedup_sha256: d4a3c9287e29b3978226795ef9a56646f679bbaf48bea46336512cf8004101c3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088699-microsoft-teams-are-all-participants-m
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088699/microsoft-teams-are-all-participants-members
+  parent_title: 'Microsoft TEAMS: Are all participants members? - Microsoft Q&A'
+  report_title: 'Microsoft TEAMS: Are all participants members? - Microsoft Q&A'
+  report_text_excerpt: 'Microsoft TEAMS: Are all participants members? For a Microsoft TEAMS online meeting: must all invited participants have a Microsoft TEAMS account to participate?'
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aedaed8cd1c9bf6cfe8e791e030ad24128cea3b7d279173fbd8f8d391a9e76c9
+  title_dedup_sha256: b1abe6455044c1427da232d91860c3d353db6f4aba831451cd2e7da76abb28f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6037373-after-joing-team-meeting-can-not-scree
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6037373/after-joing-team-meeting-can-not-screen-sharing
+  parent_title: after joing team meeting can not screen sharing - Microsoft Q&A
+  report_title: after joing team meeting can not screen sharing - Microsoft Q&A
+  report_text_excerpt: after joing team meeting can not screen sharing Hi, When join team meeting, I can not share screen sharing to another people, how to check whether I can have permission or not? Thanks.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-10-14'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: screen sharing failure
+  workflow_area: screen sharing
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1f2c524d876747620f191d6c792d6353aa22767ca3d486a6f9d92ff388b4e5e3
+  title_dedup_sha256: 8468bf0dbb2ad8594f469eaa545e5785f6e671130b536216455fd4846e3e62f0
+  issue_bucket: screen sharing failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6061244-toggling-between-2-screens-in-ms-teams
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6061244/toggling-between-2-screens-in-ms-teams
+  parent_title: Toggling between 2 screens in MS Teams - Microsoft Q&A
+  report_title: Toggling between 2 screens in MS Teams - Microsoft Q&A
+  report_text_excerpt: Toggling between 2 screens in MS Teams With the amount of online meetings being held, is MS going to release an update for Teams to be able to toggle between 2 screens when sharing screens?
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-11-04'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 088ff4fb5ca1fb5147bbbdcda1ae3165e0e468d4407e6ab2ae60d3e53116bcdd
+  title_dedup_sha256: 9af6d2044d8289a8021b2efa9940f80fef4e46c96e6dd20e5ae1d4323d64d9e5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6027725-microsoft-teams-repeatedly-asks-you-to
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6027725/microsoft-teams-repeatedly-asks-you-to-sign-in
+  parent_title: Microsoft Teams repeatedly asks you to sign in. - Microsoft Q&A
+  report_title: Microsoft Teams repeatedly asks you to sign in. - Microsoft Q&A
+  report_text_excerpt: Microsoft Teams repeatedly asks you to sign in. Dear All, The following is happening to us; After I successfully authenticate on Teams, it asks me to log in again. Everything works correctly for a few moments and then it asks me to log in again. Is there anything I can check...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-10-06'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 60079df251771443fa26055c2ef40f674da09f484a32ccd5d9d21ffa992ed8df
+  title_dedup_sha256: 81d33f88a92e270ccb9bdecd06625bb6fdcf2ddab4d648cabb4d06543351c50d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091055-issue-with-recordings-and-transcriptio
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091055/issue-with-recordings-and-transcriptions-in-teams
+  parent_title: Issue With Recordings And Transcriptions In Teams - Microsoft Q&A
+  report_title: Issue With Recordings And Transcriptions In Teams - Microsoft Q&A
+  report_text_excerpt: Issue With Recordings And Transcriptions In Teams I am experiencing an odd issue with recordings and transcriptions in Teams. If I make a PSTN call or schedule a meeting, the recording and transcription options are in the menu. If I initiate an ad hoc Teams audio or video...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ec1bc32155b1aac271ec3cd38060ce9d4bfcef4878db329ad19bac2ff93dcb3c
+  title_dedup_sha256: d4a3c9287e29b3978226795ef9a56646f679bbaf48bea46336512cf8004101c3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-05T21:26:23Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6091375-question-6091375
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091375/event-2042-config-read-failed-config-18-access-is
+  parent_title: 'Event 2042 "Config Read Failed, Config: 18, Access is denied" twice on every boot since build 26100.9974 (KB5132061) - Microsoft Q&A'
+  report_title: 'Event 2042 "Config Read Failed, Config: 18, Access is denied" twice on every boot since build 26100.9974 (KB5132061) - Microsoft Q&A'
+  report_text_excerpt: 'Event 2042 "Config Read Failed, Config: 18, Access is denied" twice on every boot since build 26100.9974 (KB5132061) - Microsoft Q&A What I see: Event Viewer > System, source Microsoft-Windows-Windows Firewall With Advanced Security, ID 2042, "Config Read Failed Config: 18...'
+  captured_at: '2026-12-05T21:39:58Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5132061
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5132061
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2ea7e5eceb1804806d8e5d783063d1521ca6c9c8eb2293453a42c7ad6582bf85
+  title_dedup_sha256: cf592a4a35d0168d5c1b0cc0e9d11db64b82f5ce329a7c2f1d60a79170dac0bb
+  issue_bucket: update/install failure
+  facts_rule_version: v1

@@ -384,6 +384,26 @@ reports:
   window_start: '2025-10-17'
   window_version: 25.001.20813
 - attribution_state: not_established
+  captured_at: '2026-12-05T20:26:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
+  report_date: '2025-05-08'
+  report_excerpt: Adobe 2020 not responding after trying to merge files I am having trouble combining
+    files in Acrobat. When attempting to combine files, Acrobat freezes up and says not responding. I
+    have tried the steps found when using a google search such as checking for updates and...
+  report_id: adobe-acrobat-pro:b70e36e681dc1d91
+  report_title: Adobe 2020 not responding after trying to merge files
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-2020-not-responding-after-trying-to-merge-files-1302262
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20458
+  window_end: '2025-06-02'
+  window_start: '2025-04-15'
+  window_version: 25.001.20458
+- attribution_state: not_established
   captured_at: '2026-12-05T07:29:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
