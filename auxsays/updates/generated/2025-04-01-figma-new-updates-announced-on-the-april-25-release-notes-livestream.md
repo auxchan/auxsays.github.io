@@ -17,8 +17,8 @@ update_version: New updates announced on the April '25 Release Notes livestream
 update_logo_text: FIG
 update_published_at: '2025-04-01T00:00:00.000Z'
 update_last_checked: '2026-08-16T19:57:16Z'
-source_last_checked: '2026-10-21T07:26:24Z'
-official_body_last_checked: '2026-10-21T07:26:24Z'
+source_last_checked: '2026-12-05T00:18:18Z'
+official_body_last_checked: '2026-12-05T00:18:18Z'
 record_last_updated: '2026-08-16T19:57:16Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -80,6 +80,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-21T07:26:24Z'
+  url: https://www.figma.com/release-notes/?title=april-1-livestream
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-05T00:18:18Z'
   url: https://www.figma.com/release-notes/?title=april-1-livestream
   status: captured-from-rss-feed
   body_captured: true
