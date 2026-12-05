@@ -7,7 +7,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 1120,
+      "duration_ms": 1008,
       "extraction_mismatch": false,
       "fetched": 200,
       "product_id": "figma",
@@ -22,16 +22,6 @@
           "action": "freshness-updated",
           "path": "auxsays/updates/generated/2026-12-03-figma-design-with-your-team-live-on-the-figma-canvas-inside-chatgpt.md",
           "record_id": "rss:figma:e8fff44f-42ce-46c2-8818-77cf82c5f138"
-        },
-        {
-          "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2025-03-28-figma-shimmer-effect-shows-ai-generated-prototype-connections-when-using-add-interactions.md",
-          "record_id": "rss:figma:1f17cc33-9061-4b0f-931e-e31797c2c125"
-        },
-        {
-          "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2025-03-25-figma-improvements-to-file-browser.md",
-          "record_id": "rss:figma:503d79c7-e748-4953-89f0-bd9a054267f0"
         }
       ],
       "scan_limit": 200,
@@ -819,9 +809,17 @@
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "rss:figma:dc12b0f3-e36c-4985-af25-b00b6dc3d3c4"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "rss:figma:1f17cc33-9061-4b0f-931e-e31797c2c125"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "rss:figma:503d79c7-e748-4953-89f0-bd9a054267f0"
         }
       ],
-      "skipped_existing": 196,
+      "skipped_existing": 198,
       "status": "success",
       "upstream_candidates": 0,
       "version_landings": [],
@@ -833,7 +831,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 717,
+      "duration_ms": 926,
       "extraction_mismatch": false,
       "fetched": 1,
       "primary_source_error": "HTTP 403 while fetching official Adobe source \u2014 <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;helpx&#46;adobe&#46;com&#47;premiere&#47;desktop&#47;whats&#45;new&#47;release&#45;notes&#46;html\" on this server.<",
@@ -860,7 +858,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 158,
+      "duration_ms": 401,
       "extraction_mismatch": false,
       "fetched": 122,
       "product_id": "blackmagic-davinci",
@@ -1372,7 +1370,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 685,
+      "duration_ms": 840,
       "extraction_mismatch": false,
       "fetched": 13,
       "product_id": "obs-studio",
@@ -1448,7 +1446,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 287,
+      "duration_ms": 4759,
       "extraction_mismatch": false,
       "fetched": 12,
       "product_id": "nvidia-geforce-game-ready",
@@ -1520,7 +1518,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 295,
+      "duration_ms": 4194,
       "extraction_mismatch": false,
       "fetched": 12,
       "product_id": "nvidia-studio-driver",
@@ -1592,7 +1590,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 1457,
+      "duration_ms": 742,
       "extraction_mismatch": false,
       "fetched": 30,
       "product_id": "comfyui",
@@ -1733,10 +1731,10 @@
     {
       "adapter": "rss_feed",
       "candidate_count": 10,
-      "created": 2,
+      "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 30223,
+      "duration_ms": 211,
       "extraction_mismatch": false,
       "fetched": 10,
       "product_id": "github",
@@ -1755,6 +1753,14 @@
       ],
       "scan_limit": 200,
       "skipped": [
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "rss:github:https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "rss:github:https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases"
+        },
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "rss:github:https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview"
@@ -1780,14 +1786,11 @@
           "record_id": "rss:github:https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview"
         }
       ],
-      "skipped_existing": 6,
+      "skipped_existing": 8,
       "status": "success",
       "upstream_candidates": 0,
       "version_landings": [],
-      "written": [
-        "auxsays/updates/generated/2026-12-04-github-copilot-copilot-usage-metrics-api-adds-user-pull-request-activity.md",
-        "auxsays/updates/generated/2026-12-04-github-copilot-github-copilot-in-vs-code-november-2026-releases.md"
-      ]
+      "written": []
     },
     {
       "adapter": "html_changelog",
@@ -1795,7 +1798,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 1043,
+      "duration_ms": 1671,
       "extraction_mismatch": false,
       "fetched": 9,
       "product_id": "netlify",
@@ -1854,15 +1857,15 @@
       "candidate_count": 200,
       "created": 0,
       "deferred": [
-        "adobe:adobe-acrobat-reader:continuous:21.005.20060:752149a995dbd977",
-        "adobe:adobe-acrobat-reader:continuous:21.005.20058:e380633000039d1c",
         "adobe:adobe-acrobat-reader:continuous:21.005.20054:0f8d91772b7a31f4",
         "adobe:adobe-acrobat-reader:continuous:21.005.20048:9320900ebf808fd2",
         "adobe:adobe-acrobat-reader:continuous:21.001.20155:c9a992c09d293d77",
-        "adobe:adobe-acrobat-reader:continuous:20.013.20074:e30d84b7779366f3"
+        "adobe:adobe-acrobat-reader:continuous:20.013.20074:e30d84b7779366f3",
+        "adobe:adobe-acrobat-reader:continuous:20.009.20074:89e8dbd5799d5bda",
+        "adobe:adobe-acrobat-reader:continuous:20.009.20067:0b7d508f939b8ad6"
       ],
       "deferred_count": 6,
-      "duration_ms": 422,
+      "duration_ms": 297,
       "extraction_mismatch": false,
       "fetched": 200,
       "listing_refusals": [
@@ -1897,7 +1900,7 @@
         {
           "detail": "24.005.20xxx Optional update, Jan 30, 2025",
           "newer_than_produced": false,
-          "reason": "placeholder_build_detail_not_fetched",
+          "reason": "placeholder_build_unresolved",
           "record_id": "adobe:adobe-acrobat-reader:continuous:24.005.20xxx",
           "release_date": "2025-01-30"
         },
@@ -2009,13 +2012,13 @@
         },
         {
           "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2024-05-05-adobe-acrobat-reader-24-002-20736.md",
-          "record_id": "adobe:adobe-acrobat-reader:continuous:24.002.20736:776d74fc62b9db56"
+          "path": "auxsays/updates/generated/2021-07-28-adobe-acrobat-reader-21-005-20060.md",
+          "record_id": "adobe:adobe-acrobat-reader:continuous:21.005.20060:752149a995dbd977"
         },
         {
           "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2023-07-11-adobe-acrobat-reader-23-003-20244.md",
-          "record_id": "adobe:adobe-acrobat-reader:continuous:23.003.20244:ff9994e9055d51ac"
+          "path": "auxsays/updates/generated/2021-07-13-adobe-acrobat-reader-21-005-20058.md",
+          "record_id": "adobe:adobe-acrobat-reader:continuous:21.005.20058:e380633000039d1c"
         }
       ],
       "scan_limit": 200,
@@ -2286,6 +2289,10 @@
         },
         {
           "reason": "state-seen-outside-refresh-window",
+          "record_id": "adobe:adobe-acrobat-reader:continuous:24.002.20736:776d74fc62b9db56"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
           "record_id": "adobe:adobe-acrobat-reader:continuous:24.002.20687:3a374b228e67c11f"
         },
         {
@@ -2335,6 +2342,10 @@
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "adobe:adobe-acrobat-reader:continuous:23.003.20269:b230c85a63a9702e"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "adobe:adobe-acrobat-reader:continuous:23.003.20244:ff9994e9055d51ac"
         },
         {
           "reason": "state-seen-outside-refresh-window",
@@ -2455,14 +2466,6 @@
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "adobe:adobe-acrobat-reader:continuous:20.012.20041:0357bae0ed4b5847"
-        },
-        {
-          "reason": "state-seen-outside-refresh-window",
-          "record_id": "adobe:adobe-acrobat-reader:continuous:20.009.20074:89e8dbd5799d5bda"
-        },
-        {
-          "reason": "state-seen-outside-refresh-window",
-          "record_id": "adobe:adobe-acrobat-reader:continuous:20.009.20067:0b7d508f939b8ad6"
         },
         {
           "reason": "state-seen-outside-refresh-window",
@@ -2792,15 +2795,15 @@
       "candidate_count": 200,
       "created": 0,
       "deferred": [
-        "adobe:adobe-acrobat-pro:continuous:21.005.20060:d27dc4e0794dd228",
-        "adobe:adobe-acrobat-pro:continuous:21.005.20058:869dc198bc9eebe0",
         "adobe:adobe-acrobat-pro:continuous:21.005.20054:32225494f7e35cd6",
         "adobe:adobe-acrobat-pro:continuous:21.005.20048:3addb0272b48e881",
         "adobe:adobe-acrobat-pro:continuous:21.001.20155:e2109d35a04e0274",
-        "adobe:adobe-acrobat-pro:continuous:20.013.20074:6f33cc66e50563d6"
+        "adobe:adobe-acrobat-pro:continuous:20.013.20074:6f33cc66e50563d6",
+        "adobe:adobe-acrobat-pro:continuous:20.009.20074:f7e3ce165729f28f",
+        "adobe:adobe-acrobat-pro:continuous:20.009.20067:677ef6bfebb67c60"
       ],
       "deferred_count": 6,
-      "duration_ms": 98,
+      "duration_ms": 68,
       "extraction_mismatch": false,
       "fetched": 200,
       "listing_refusals": [
@@ -2835,7 +2838,7 @@
         {
           "detail": "24.005.20xxx Optional update, Jan 30, 2025",
           "newer_than_produced": false,
-          "reason": "placeholder_build_detail_not_fetched",
+          "reason": "placeholder_build_unresolved",
           "record_id": "adobe:adobe-acrobat-pro:continuous:24.005.20xxx",
           "release_date": "2025-01-30"
         },
@@ -2947,13 +2950,13 @@
         },
         {
           "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2024-05-05-adobe-acrobat-pro-24-002-20736.md",
-          "record_id": "adobe:adobe-acrobat-pro:continuous:24.002.20736:7167e9f685cac3ee"
+          "path": "auxsays/updates/generated/2021-07-28-adobe-acrobat-pro-21-005-20060.md",
+          "record_id": "adobe:adobe-acrobat-pro:continuous:21.005.20060:d27dc4e0794dd228"
         },
         {
           "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2023-07-11-adobe-acrobat-pro-23-003-20244.md",
-          "record_id": "adobe:adobe-acrobat-pro:continuous:23.003.20244:bcf03e13b40373f0"
+          "path": "auxsays/updates/generated/2021-07-13-adobe-acrobat-pro-21-005-20058.md",
+          "record_id": "adobe:adobe-acrobat-pro:continuous:21.005.20058:869dc198bc9eebe0"
         }
       ],
       "scan_limit": 200,
@@ -3224,6 +3227,10 @@
         },
         {
           "reason": "state-seen-outside-refresh-window",
+          "record_id": "adobe:adobe-acrobat-pro:continuous:24.002.20736:7167e9f685cac3ee"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
           "record_id": "adobe:adobe-acrobat-pro:continuous:24.002.20687:99e3dbe96a551880"
         },
         {
@@ -3273,6 +3280,10 @@
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "adobe:adobe-acrobat-pro:continuous:23.003.20269:3e68ac81426cd3da"
+        },
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "adobe:adobe-acrobat-pro:continuous:23.003.20244:bcf03e13b40373f0"
         },
         {
           "reason": "state-seen-outside-refresh-window",
@@ -3393,14 +3404,6 @@
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "adobe:adobe-acrobat-pro:continuous:20.012.20041:44f769b8aa806fec"
-        },
-        {
-          "reason": "state-seen-outside-refresh-window",
-          "record_id": "adobe:adobe-acrobat-pro:continuous:20.009.20074:f7e3ce165729f28f"
-        },
-        {
-          "reason": "state-seen-outside-refresh-window",
-          "record_id": "adobe:adobe-acrobat-pro:continuous:20.009.20067:677ef6bfebb67c60"
         },
         {
           "reason": "state-seen-outside-refresh-window",
@@ -3731,7 +3734,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 2694,
+      "duration_ms": 1909,
       "extraction_mismatch": false,
       "fetched": 105,
       "listing_refusals": [
@@ -4333,10 +4336,10 @@
     {
       "adapter": "microsoft_office_updates",
       "candidate_count": 8,
-      "created": 1,
+      "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 42169,
+      "duration_ms": 9447,
       "extraction_mismatch": false,
       "fetched": 8,
       "product_id": "microsoft-teams",
@@ -4344,17 +4347,21 @@
       "refreshed": [
         {
           "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2026-11-05-microsoft-teams-26288-2004-5269-3420.md",
-          "record_id": "microsoft:microsoft-teams:26288.2004.5269.3420:0387e4b6473cfc8c"
+          "path": "auxsays/updates/generated/2026-12-04-microsoft-teams-26304-1215-5447-8183.md",
+          "record_id": "microsoft:microsoft-teams:26304.1215.5447.8183:9923852e39cde57c"
         },
         {
           "action": "freshness-updated",
-          "path": "auxsays/updates/generated/2026-10-22-microsoft-teams-26276-513-5241-9675.md",
-          "record_id": "microsoft:microsoft-teams:26276.513.5241.9675:f5e08ffbcfc2edd3"
+          "path": "auxsays/updates/generated/2026-11-05-microsoft-teams-26288-2004-5269-3420.md",
+          "record_id": "microsoft:microsoft-teams:26288.2004.5269.3420:0387e4b6473cfc8c"
         }
       ],
       "scan_limit": 200,
       "skipped": [
+        {
+          "reason": "state-seen-outside-refresh-window",
+          "record_id": "microsoft:microsoft-teams:26276.513.5241.9675:f5e08ffbcfc2edd3"
+        },
         {
           "reason": "state-seen-outside-refresh-window",
           "record_id": "microsoft:microsoft-teams:26260.1717.5229.7049:8ceedde589c1ef2f"
@@ -4376,13 +4383,11 @@
           "record_id": "microsoft:microsoft-teams:26198.304.4946.9672:738c1264b9d553ad"
         }
       ],
-      "skipped_existing": 5,
+      "skipped_existing": 6,
       "status": "success",
       "upstream_candidates": 0,
       "version_landings": [],
-      "written": [
-        "auxsays/updates/generated/2026-12-04-microsoft-teams-26304-1215-5447-8183.md"
-      ]
+      "written": []
     },
     {
       "adapter": "microsoft_office_updates",
@@ -4390,7 +4395,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 170,
+      "duration_ms": 180,
       "extraction_mismatch": false,
       "fetched": 20,
       "product_id": "microsoft-powerpoint",
@@ -4494,7 +4499,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 14480,
+      "duration_ms": 9496,
       "extraction_mismatch": false,
       "fetched": 1,
       "product_id": "microsoft-365-apps",
@@ -4520,7 +4525,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 506,
+      "duration_ms": 923,
       "extraction_mismatch": false,
       "fetched": 52,
       "product_id": "elgato-stream-deck",
@@ -4752,7 +4757,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 417,
+      "duration_ms": 383,
       "extraction_mismatch": false,
       "fetched": 41,
       "product_id": "elgato-wave-link",
@@ -4940,7 +4945,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 460,
+      "duration_ms": 470,
       "extraction_mismatch": false,
       "fetched": 26,
       "product_id": "elgato-camera-hub",
@@ -5068,7 +5073,7 @@
       "created": 0,
       "deferred": [],
       "deferred_count": 0,
-      "duration_ms": 313,
+      "duration_ms": 367,
       "extraction_mismatch": false,
       "fetched": 20,
       "product_id": "elgato-4k-capture-utility",
@@ -5167,12 +5172,12 @@
       "written": []
     }
   ],
-  "last_run_finished_at": "2026-12-05T04:28:57Z",
+  "last_run_finished_at": "2026-12-05T11:07:38Z",
   "last_run_health": "degraded",
   "last_run_source_health": [
     {
       "adapter": "rss_feed",
-      "checked_at": "2026-12-05T04:27:19Z",
+      "checked_at": "2026-12-05T11:06:59Z",
       "company_id": "figma",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5181,8 +5186,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:19Z",
-      "last_success_at": "2026-12-05T04:27:19Z",
+      "last_extraction_at": "2026-12-05T11:06:59Z",
+      "last_success_at": "2026-12-05T11:06:59Z",
       "product_id": "figma",
       "records_fetched": 200,
       "records_written": 0,
@@ -5193,7 +5198,7 @@
     },
     {
       "adapter": "adobe_release_notes",
-      "checked_at": "2026-12-05T04:27:20Z",
+      "checked_at": "2026-12-05T11:07:00Z",
       "company_id": "adobe",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5202,8 +5207,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "The primary official source failed on this check (blocked). Only the fallback source answered, so this check does not show whether newer releases exist.",
-      "last_extraction_at": "2026-12-05T04:27:20Z",
-      "last_success_at": "2026-12-05T04:27:20Z",
+      "last_extraction_at": "2026-12-05T11:07:00Z",
+      "last_success_at": "2026-12-05T11:07:00Z",
       "primary_source_error": "HTTP 403 while fetching official Adobe source \u2014 <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;helpx&#46;adobe&#46;com&#47;premiere&#47;desktop&#47;whats&#45;new&#47;release&#45;notes&#46;html\" on this server.<",
       "product_id": "adobe-premiere-pro",
       "records_fetched": 1,
@@ -5215,7 +5220,7 @@
     },
     {
       "adapter": "blackmagic_support_downloads",
-      "checked_at": "2026-12-05T04:27:21Z",
+      "checked_at": "2026-12-05T11:07:01Z",
       "company_id": "blackmagic-design",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5224,8 +5229,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:21Z",
-      "last_success_at": "2026-12-05T04:27:21Z",
+      "last_extraction_at": "2026-12-05T11:07:01Z",
+      "last_success_at": "2026-12-05T11:07:01Z",
       "product_id": "blackmagic-davinci",
       "records_fetched": 122,
       "records_written": 0,
@@ -5236,7 +5241,7 @@
     },
     {
       "adapter": "github_releases",
-      "checked_at": "2026-12-05T04:27:21Z",
+      "checked_at": "2026-12-05T11:07:02Z",
       "company_id": "obs-project",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5245,8 +5250,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:21Z",
-      "last_success_at": "2026-12-05T04:27:21Z",
+      "last_extraction_at": "2026-12-05T11:07:02Z",
+      "last_success_at": "2026-12-05T11:07:02Z",
       "product_id": "obs-studio",
       "records_fetched": 13,
       "records_written": 0,
@@ -5257,7 +5262,7 @@
     },
     {
       "adapter": "nvidia_driver_lookup",
-      "checked_at": "2026-12-05T04:27:22Z",
+      "checked_at": "2026-12-05T11:07:03Z",
       "company_id": "nvidia",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5266,8 +5271,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:22Z",
-      "last_success_at": "2026-12-05T04:27:22Z",
+      "last_extraction_at": "2026-12-05T11:07:03Z",
+      "last_success_at": "2026-12-05T11:07:03Z",
       "product_id": "nvidia-geforce-game-ready",
       "records_fetched": 12,
       "records_written": 0,
@@ -5278,7 +5283,7 @@
     },
     {
       "adapter": "nvidia_driver_lookup",
-      "checked_at": "2026-12-05T04:27:22Z",
+      "checked_at": "2026-12-05T11:07:07Z",
       "company_id": "nvidia",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5287,8 +5292,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:22Z",
-      "last_success_at": "2026-12-05T04:27:22Z",
+      "last_extraction_at": "2026-12-05T11:07:07Z",
+      "last_success_at": "2026-12-05T11:07:07Z",
       "product_id": "nvidia-studio-driver",
       "records_fetched": 12,
       "records_written": 0,
@@ -5299,7 +5304,7 @@
     },
     {
       "adapter": "github_releases",
-      "checked_at": "2026-12-05T04:27:22Z",
+      "checked_at": "2026-12-05T11:07:11Z",
       "company_id": "comfyui",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5308,8 +5313,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:22Z",
-      "last_success_at": "2026-12-05T04:27:22Z",
+      "last_extraction_at": "2026-12-05T11:07:11Z",
+      "last_success_at": "2026-12-05T11:07:11Z",
       "product_id": "comfyui",
       "records_fetched": 30,
       "records_written": 0,
@@ -5320,7 +5325,7 @@
     },
     {
       "adapter": "rss_feed",
-      "checked_at": "2026-12-05T04:27:24Z",
+      "checked_at": "2026-12-05T11:07:12Z",
       "company_id": "github",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5329,11 +5334,11 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:24Z",
-      "last_success_at": "2026-12-05T04:27:24Z",
+      "last_extraction_at": "2026-12-05T11:07:12Z",
+      "last_success_at": "2026-12-05T11:07:12Z",
       "product_id": "github",
       "records_fetched": 10,
-      "records_written": 2,
+      "records_written": 0,
       "source_id": "github",
       "source_type": "rss",
       "status": "healthy",
@@ -5341,7 +5346,7 @@
     },
     {
       "adapter": "html_changelog",
-      "checked_at": "2026-12-05T04:27:54Z",
+      "checked_at": "2026-12-05T11:07:12Z",
       "company_id": "netlify",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5350,8 +5355,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:54Z",
-      "last_success_at": "2026-12-05T04:27:54Z",
+      "last_extraction_at": "2026-12-05T11:07:12Z",
+      "last_success_at": "2026-12-05T11:07:12Z",
       "product_id": "netlify",
       "records_fetched": 9,
       "records_written": 0,
@@ -5362,7 +5367,7 @@
     },
     {
       "adapter": "adobe_acrobat",
-      "checked_at": "2026-12-05T04:27:55Z",
+      "checked_at": "2026-12-05T11:07:14Z",
       "company_id": "adobe",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5371,8 +5376,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded. 18 older release(s) listed by the official source produced no record: the build could not be established. They are refused and listed, not dropped; the newest listed release was produced.",
-      "last_extraction_at": "2026-12-05T04:27:55Z",
-      "last_success_at": "2026-12-05T04:27:55Z",
+      "last_extraction_at": "2026-12-05T11:07:14Z",
+      "last_success_at": "2026-12-05T11:07:14Z",
       "listing_refused": [
         {
           "detail": "25.001.20xx Planned update, Sept 03, 2025",
@@ -5405,7 +5410,7 @@
         {
           "detail": "24.005.20xxx Optional update, Jan 30, 2025",
           "newer_than_produced": false,
-          "reason": "placeholder_build_detail_not_fetched",
+          "reason": "placeholder_build_unresolved",
           "record_id": "adobe:adobe-acrobat-reader:continuous:24.005.20xxx",
           "release_date": "2025-01-30"
         }
@@ -5422,7 +5427,7 @@
     },
     {
       "adapter": "adobe_acrobat",
-      "checked_at": "2026-12-05T04:27:55Z",
+      "checked_at": "2026-12-05T11:07:14Z",
       "company_id": "adobe",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5431,8 +5436,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded. 18 older release(s) listed by the official source produced no record: the build could not be established. They are refused and listed, not dropped; the newest listed release was produced.",
-      "last_extraction_at": "2026-12-05T04:27:55Z",
-      "last_success_at": "2026-12-05T04:27:55Z",
+      "last_extraction_at": "2026-12-05T11:07:14Z",
+      "last_success_at": "2026-12-05T11:07:14Z",
       "listing_refused": [
         {
           "detail": "25.001.20xx Planned update, Sept 03, 2025",
@@ -5465,7 +5470,7 @@
         {
           "detail": "24.005.20xxx Optional update, Jan 30, 2025",
           "newer_than_produced": false,
-          "reason": "placeholder_build_detail_not_fetched",
+          "reason": "placeholder_build_unresolved",
           "record_id": "adobe:adobe-acrobat-pro:continuous:24.005.20xxx",
           "release_date": "2025-01-30"
         }
@@ -5482,7 +5487,7 @@
     },
     {
       "adapter": "microsoft_release_health",
-      "checked_at": "2026-12-05T04:27:56Z",
+      "checked_at": "2026-12-05T11:07:14Z",
       "company_id": "microsoft",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5491,8 +5496,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded. 13 older release(s) listed by the official source produced no record: the build could not be established. They are refused and listed, not dropped; the newest listed release was produced.",
-      "last_extraction_at": "2026-12-05T04:27:56Z",
-      "last_success_at": "2026-12-05T04:27:56Z",
+      "last_extraction_at": "2026-12-05T11:07:14Z",
+      "last_success_at": "2026-12-05T11:07:14Z",
       "listing_refused": [
         {
           "detail": "servicing option ''",
@@ -5541,7 +5546,7 @@
     },
     {
       "adapter": "microsoft_office_updates",
-      "checked_at": "2026-12-05T04:27:58Z",
+      "checked_at": "2026-12-05T11:07:16Z",
       "company_id": "microsoft",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5550,11 +5555,11 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:27:58Z",
-      "last_success_at": "2026-12-05T04:27:58Z",
+      "last_extraction_at": "2026-12-05T11:07:16Z",
+      "last_success_at": "2026-12-05T11:07:16Z",
       "product_id": "microsoft-teams",
       "records_fetched": 8,
-      "records_written": 1,
+      "records_written": 0,
       "source_id": "microsoft-teams",
       "source_type": "html_release_notes",
       "status": "healthy",
@@ -5562,7 +5567,7 @@
     },
     {
       "adapter": "microsoft_office_updates",
-      "checked_at": "2026-12-05T04:28:40Z",
+      "checked_at": "2026-12-05T11:07:26Z",
       "company_id": "microsoft",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5571,8 +5576,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:28:40Z",
-      "last_success_at": "2026-12-05T04:28:40Z",
+      "last_extraction_at": "2026-12-05T11:07:26Z",
+      "last_success_at": "2026-12-05T11:07:26Z",
       "product_id": "microsoft-powerpoint",
       "records_fetched": 20,
       "records_written": 0,
@@ -5583,7 +5588,7 @@
     },
     {
       "adapter": "microsoft_office_updates",
-      "checked_at": "2026-12-05T04:28:41Z",
+      "checked_at": "2026-12-05T11:07:26Z",
       "company_id": "microsoft",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5592,8 +5597,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:28:41Z",
-      "last_success_at": "2026-12-05T04:28:41Z",
+      "last_extraction_at": "2026-12-05T11:07:26Z",
+      "last_success_at": "2026-12-05T11:07:26Z",
       "product_id": "microsoft-365-apps",
       "records_fetched": 1,
       "records_written": 0,
@@ -5604,7 +5609,7 @@
     },
     {
       "adapter": "zendesk_help_center",
-      "checked_at": "2026-12-05T04:28:55Z",
+      "checked_at": "2026-12-05T11:07:36Z",
       "company_id": "elgato",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5613,8 +5618,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:28:55Z",
-      "last_success_at": "2026-12-05T04:28:55Z",
+      "last_extraction_at": "2026-12-05T11:07:36Z",
+      "last_success_at": "2026-12-05T11:07:36Z",
       "product_id": "elgato-stream-deck",
       "records_fetched": 52,
       "records_written": 0,
@@ -5625,7 +5630,7 @@
     },
     {
       "adapter": "zendesk_help_center",
-      "checked_at": "2026-12-05T04:28:56Z",
+      "checked_at": "2026-12-05T11:07:36Z",
       "company_id": "elgato",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5634,8 +5639,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:28:56Z",
-      "last_success_at": "2026-12-05T04:28:56Z",
+      "last_extraction_at": "2026-12-05T11:07:36Z",
+      "last_success_at": "2026-12-05T11:07:36Z",
       "product_id": "elgato-wave-link",
       "records_fetched": 41,
       "records_written": 0,
@@ -5646,7 +5651,7 @@
     },
     {
       "adapter": "zendesk_help_center",
-      "checked_at": "2026-12-05T04:28:56Z",
+      "checked_at": "2026-12-05T11:07:37Z",
       "company_id": "elgato",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5655,8 +5660,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:28:56Z",
-      "last_success_at": "2026-12-05T04:28:56Z",
+      "last_extraction_at": "2026-12-05T11:07:37Z",
+      "last_success_at": "2026-12-05T11:07:37Z",
       "product_id": "elgato-camera-hub",
       "records_fetched": 26,
       "records_written": 0,
@@ -5667,7 +5672,7 @@
     },
     {
       "adapter": "zendesk_help_center",
-      "checked_at": "2026-12-05T04:28:56Z",
+      "checked_at": "2026-12-05T11:07:37Z",
       "company_id": "elgato",
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
@@ -5676,8 +5681,8 @@
       "error_type": "",
       "extraction_mismatch": false,
       "health_note": "Fetch succeeded.",
-      "last_extraction_at": "2026-12-05T04:28:56Z",
-      "last_success_at": "2026-12-05T04:28:56Z",
+      "last_extraction_at": "2026-12-05T11:07:37Z",
+      "last_success_at": "2026-12-05T11:07:37Z",
       "product_id": "elgato-4k-capture-utility",
       "records_fetched": 20,
       "records_written": 0,
@@ -5687,25 +5692,25 @@
       "upstream_candidates": 0
     }
   ],
-  "last_run_started_at": "2026-12-05T04:27:19Z",
+  "last_run_started_at": "2026-12-05T11:06:59Z",
   "sources": {
     "adobe-acrobat-pro": {
       "consecutive_empty_extractions": 0,
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "adobe_acrobat",
-      "last_checked_at": "2026-12-05T04:27:55Z",
+      "last_checked_at": "2026-12-05T11:07:14Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:55Z",
+      "last_extraction_at": "2026-12-05T11:07:14Z",
       "last_extraction_records": 200,
       "last_health_note": "Fetch succeeded. 18 older release(s) listed by the official source produced no record: the build could not be established. They are refused and listed, not dropped; the newest listed release was produced.",
       "last_records_fetched": 200,
       "last_records_skipped": 190,
       "last_records_written": 4,
-      "last_run_duration_ms": 98,
-      "last_success_at": "2026-12-05T04:27:55Z",
+      "last_run_duration_ms": 68,
+      "last_success_at": "2026-12-05T11:07:14Z",
       "last_upstream_candidates": 215,
       "listing_refused": [
         {
@@ -5739,14 +5744,14 @@
         {
           "detail": "24.005.20xxx Optional update, Jan 30, 2025",
           "newer_than_produced": false,
-          "reason": "placeholder_build_detail_not_fetched",
+          "reason": "placeholder_build_unresolved",
           "record_id": "adobe:adobe-acrobat-pro:continuous:24.005.20xxx",
           "release_date": "2025-01-30"
         }
       ],
       "listing_refused_count": 18,
       "previous_consecutive_failures": 0,
-      "primary_last_success_at": "2026-12-05T04:27:55Z",
+      "primary_last_success_at": "2026-12-05T11:07:14Z",
       "primary_source_error": "",
       "primary_source_error_type": "",
       "scan": {
@@ -5756,6 +5761,12 @@
             "read_at": "2026-12-05T00:19:10Z",
             "reason": "placeholder_build_unresolved",
             "token": "25.001.2047x"
+          },
+          "https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/continuous/dccontinuousjan2025qfe.html": {
+            "builds": [],
+            "read_at": "2026-12-05T11:07:14Z",
+            "reason": "placeholder_build_unresolved",
+            "token": "24.005.20xxx"
           },
           "https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/continuous/dccontinuousjan2026qfe2.html": {
             "builds": [
@@ -5820,6 +5831,8 @@
         }
       },
       "seen": [
+        "adobe:adobe-acrobat-pro:continuous:21.005.20058:869dc198bc9eebe0",
+        "adobe:adobe-acrobat-pro:continuous:21.005.20060:d27dc4e0794dd228",
         "adobe:adobe-acrobat-pro:continuous:23.003.20244:bcf03e13b40373f0",
         "adobe:adobe-acrobat-pro:continuous:24.002.20736:7167e9f685cac3ee",
         "adobe:adobe-acrobat-pro:continuous:24.002.20759:a7cf94aa55e04fa6",
@@ -6017,9 +6030,7 @@
         "adobe:adobe-acrobat-pro:continuous:20.006.20034:448b4a10fa4c32f5",
         "adobe:adobe-acrobat-pro:continuous:20.006.20042:00db8373876a287e",
         "adobe:adobe-acrobat-pro:continuous:20.009.20063:8755f6cce5d61287",
-        "adobe:adobe-acrobat-pro:continuous:20.009.20065:788bb102f369d87e",
-        "adobe:adobe-acrobat-pro:continuous:20.009.20067:677ef6bfebb67c60",
-        "adobe:adobe-acrobat-pro:continuous:20.009.20074:f7e3ce165729f28f"
+        "adobe:adobe-acrobat-pro:continuous:20.009.20065:788bb102f369d87e"
       ],
       "status": "healthy"
     },
@@ -6028,18 +6039,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "adobe_acrobat",
-      "last_checked_at": "2026-12-05T04:27:55Z",
+      "last_checked_at": "2026-12-05T11:07:14Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:55Z",
+      "last_extraction_at": "2026-12-05T11:07:14Z",
       "last_extraction_records": 200,
       "last_health_note": "Fetch succeeded. 18 older release(s) listed by the official source produced no record: the build could not be established. They are refused and listed, not dropped; the newest listed release was produced.",
       "last_records_fetched": 200,
       "last_records_skipped": 190,
       "last_records_written": 4,
-      "last_run_duration_ms": 422,
-      "last_success_at": "2026-12-05T04:27:55Z",
+      "last_run_duration_ms": 297,
+      "last_success_at": "2026-12-05T11:07:14Z",
       "last_upstream_candidates": 215,
       "listing_refused": [
         {
@@ -6073,14 +6084,14 @@
         {
           "detail": "24.005.20xxx Optional update, Jan 30, 2025",
           "newer_than_produced": false,
-          "reason": "placeholder_build_detail_not_fetched",
+          "reason": "placeholder_build_unresolved",
           "record_id": "adobe:adobe-acrobat-reader:continuous:24.005.20xxx",
           "release_date": "2025-01-30"
         }
       ],
       "listing_refused_count": 18,
       "previous_consecutive_failures": 0,
-      "primary_last_success_at": "2026-12-05T04:27:55Z",
+      "primary_last_success_at": "2026-12-05T11:07:14Z",
       "primary_source_error": "",
       "primary_source_error_type": "",
       "scan": {
@@ -6090,6 +6101,12 @@
             "read_at": "2026-12-05T00:19:09Z",
             "reason": "placeholder_build_unresolved",
             "token": "25.001.2047x"
+          },
+          "https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/continuous/dccontinuousjan2025qfe.html": {
+            "builds": [],
+            "read_at": "2026-12-05T11:07:14Z",
+            "reason": "placeholder_build_unresolved",
+            "token": "24.005.20xxx"
           },
           "https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/continuous/dccontinuousjan2026qfe2.html": {
             "builds": [
@@ -6154,6 +6171,8 @@
         }
       },
       "seen": [
+        "adobe:adobe-acrobat-reader:continuous:21.005.20058:e380633000039d1c",
+        "adobe:adobe-acrobat-reader:continuous:21.005.20060:752149a995dbd977",
         "adobe:adobe-acrobat-reader:continuous:23.003.20244:ff9994e9055d51ac",
         "adobe:adobe-acrobat-reader:continuous:24.002.20736:776d74fc62b9db56",
         "adobe:adobe-acrobat-reader:continuous:24.002.20759:8f1ae756976c788e",
@@ -6351,9 +6370,7 @@
         "adobe:adobe-acrobat-reader:continuous:20.006.20034:211bedff007b8772",
         "adobe:adobe-acrobat-reader:continuous:20.006.20042:9cdcde34ac8c5dd3",
         "adobe:adobe-acrobat-reader:continuous:20.009.20063:40bee0b4f684ec83",
-        "adobe:adobe-acrobat-reader:continuous:20.009.20065:6e8f788ff3f7cf00",
-        "adobe:adobe-acrobat-reader:continuous:20.009.20067:0b7d508f939b8ad6",
-        "adobe:adobe-acrobat-reader:continuous:20.009.20074:89e8dbd5799d5bda"
+        "adobe:adobe-acrobat-reader:continuous:20.009.20065:6e8f788ff3f7cf00"
       ],
       "status": "healthy"
     },
@@ -6422,18 +6439,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "adobe_release_notes",
-      "last_checked_at": "2026-12-05T04:27:20Z",
+      "last_checked_at": "2026-12-05T11:07:00Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:20Z",
+      "last_extraction_at": "2026-12-05T11:07:00Z",
       "last_extraction_records": 1,
       "last_health_note": "The primary official source failed on this check (blocked). Only the fallback source answered, so this check does not show whether newer releases exist.",
       "last_records_fetched": 1,
       "last_records_skipped": 0,
       "last_records_written": 1,
-      "last_run_duration_ms": 717,
-      "last_success_at": "2026-12-05T04:27:20Z",
+      "last_run_duration_ms": 926,
+      "last_success_at": "2026-12-05T11:07:00Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "primary_last_success_at": "",
@@ -6450,18 +6467,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "blackmagic_support_downloads",
-      "last_checked_at": "2026-12-05T04:27:21Z",
+      "last_checked_at": "2026-12-05T11:07:01Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:21Z",
+      "last_extraction_at": "2026-12-05T11:07:01Z",
       "last_extraction_records": 122,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 122,
       "last_records_skipped": 120,
       "last_records_written": 2,
-      "last_run_duration_ms": 158,
-      "last_success_at": "2026-12-05T04:27:21Z",
+      "last_run_duration_ms": 401,
+      "last_success_at": "2026-12-05T11:07:01Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -6596,18 +6613,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "github_releases",
-      "last_checked_at": "2026-12-05T04:27:22Z",
+      "last_checked_at": "2026-12-05T11:07:11Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:22Z",
+      "last_extraction_at": "2026-12-05T11:07:11Z",
       "last_extraction_records": 30,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 30,
       "last_records_skipped": 28,
       "last_records_written": 2,
-      "last_run_duration_ms": 1457,
-      "last_success_at": "2026-12-05T04:27:22Z",
+      "last_run_duration_ms": 742,
+      "last_success_at": "2026-12-05T11:07:11Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -6670,18 +6687,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "zendesk_help_center",
-      "last_checked_at": "2026-12-05T04:28:56Z",
+      "last_checked_at": "2026-12-05T11:07:37Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:28:56Z",
+      "last_extraction_at": "2026-12-05T11:07:37Z",
       "last_extraction_records": 20,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 20,
       "last_records_skipped": 18,
       "last_records_written": 2,
-      "last_run_duration_ms": 313,
-      "last_success_at": "2026-12-05T04:28:56Z",
+      "last_run_duration_ms": 367,
+      "last_success_at": "2026-12-05T11:07:37Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "scan": {
@@ -6725,18 +6742,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "zendesk_help_center",
-      "last_checked_at": "2026-12-05T04:28:56Z",
+      "last_checked_at": "2026-12-05T11:07:37Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:28:56Z",
+      "last_extraction_at": "2026-12-05T11:07:37Z",
       "last_extraction_records": 26,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 26,
       "last_records_skipped": 24,
       "last_records_written": 2,
-      "last_run_duration_ms": 460,
-      "last_success_at": "2026-12-05T04:28:56Z",
+      "last_run_duration_ms": 470,
+      "last_success_at": "2026-12-05T11:07:37Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "scan": {
@@ -6802,18 +6819,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "zendesk_help_center",
-      "last_checked_at": "2026-12-05T04:28:55Z",
+      "last_checked_at": "2026-12-05T11:07:36Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:28:55Z",
+      "last_extraction_at": "2026-12-05T11:07:36Z",
       "last_extraction_records": 52,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 52,
       "last_records_skipped": 50,
       "last_records_written": 2,
-      "last_run_duration_ms": 506,
-      "last_success_at": "2026-12-05T04:28:55Z",
+      "last_run_duration_ms": 923,
+      "last_success_at": "2026-12-05T11:07:36Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "scan": {
@@ -6906,18 +6923,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "zendesk_help_center",
-      "last_checked_at": "2026-12-05T04:28:56Z",
+      "last_checked_at": "2026-12-05T11:07:36Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:28:56Z",
+      "last_extraction_at": "2026-12-05T11:07:36Z",
       "last_extraction_records": 41,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 41,
       "last_records_skipped": 39,
       "last_records_written": 2,
-      "last_run_duration_ms": 417,
-      "last_success_at": "2026-12-05T04:28:56Z",
+      "last_run_duration_ms": 383,
+      "last_success_at": "2026-12-05T11:07:36Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "scan": {
@@ -6983,18 +7000,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "rss_feed",
-      "last_checked_at": "2026-12-05T04:27:19Z",
+      "last_checked_at": "2026-12-05T11:06:59Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:19Z",
+      "last_extraction_at": "2026-12-05T11:06:59Z",
       "last_extraction_records": 200,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 200,
-      "last_records_skipped": 196,
-      "last_records_written": 4,
-      "last_run_duration_ms": 1120,
-      "last_success_at": "2026-12-05T04:27:19Z",
+      "last_records_skipped": 198,
+      "last_records_written": 2,
+      "last_run_duration_ms": 1008,
+      "last_success_at": "2026-12-05T11:06:59Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -7206,18 +7223,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "rss_feed",
-      "last_checked_at": "2026-12-05T04:27:24Z",
+      "last_checked_at": "2026-12-05T11:07:12Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:24Z",
+      "last_extraction_at": "2026-12-05T11:07:12Z",
       "last_extraction_records": 10,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 10,
-      "last_records_skipped": 6,
-      "last_records_written": 4,
-      "last_run_duration_ms": 30223,
-      "last_success_at": "2026-12-05T04:27:24Z",
+      "last_records_skipped": 8,
+      "last_records_written": 2,
+      "last_run_duration_ms": 211,
+      "last_success_at": "2026-12-05T11:07:12Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -7429,18 +7446,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "microsoft_office_updates",
-      "last_checked_at": "2026-12-05T04:28:41Z",
+      "last_checked_at": "2026-12-05T11:07:26Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:28:41Z",
+      "last_extraction_at": "2026-12-05T11:07:26Z",
       "last_extraction_records": 1,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 1,
       "last_records_skipped": 0,
       "last_records_written": 1,
-      "last_run_duration_ms": 14480,
-      "last_success_at": "2026-12-05T04:28:41Z",
+      "last_run_duration_ms": 9496,
+      "last_success_at": "2026-12-05T11:07:26Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -7475,18 +7492,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "microsoft_office_updates",
-      "last_checked_at": "2026-12-05T04:28:40Z",
+      "last_checked_at": "2026-12-05T11:07:26Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:28:40Z",
+      "last_extraction_at": "2026-12-05T11:07:26Z",
       "last_extraction_records": 20,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 20,
       "last_records_skipped": 18,
       "last_records_written": 2,
-      "last_run_duration_ms": 170,
-      "last_success_at": "2026-12-05T04:28:40Z",
+      "last_run_duration_ms": 180,
+      "last_success_at": "2026-12-05T11:07:26Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -7537,18 +7554,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "microsoft_office_updates",
-      "last_checked_at": "2026-12-05T04:27:58Z",
+      "last_checked_at": "2026-12-05T11:07:16Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:58Z",
+      "last_extraction_at": "2026-12-05T11:07:16Z",
       "last_extraction_records": 8,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 8,
-      "last_records_skipped": 5,
-      "last_records_written": 3,
-      "last_run_duration_ms": 42169,
-      "last_success_at": "2026-12-05T04:27:58Z",
+      "last_records_skipped": 6,
+      "last_records_written": 2,
+      "last_run_duration_ms": 9447,
+      "last_success_at": "2026-12-05T11:07:16Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -7570,18 +7587,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "microsoft_release_health",
-      "last_checked_at": "2026-12-05T04:27:56Z",
+      "last_checked_at": "2026-12-05T11:07:14Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:56Z",
+      "last_extraction_at": "2026-12-05T11:07:14Z",
       "last_extraction_records": 105,
       "last_health_note": "Fetch succeeded. 13 older release(s) listed by the official source produced no record: the build could not be established. They are refused and listed, not dropped; the newest listed release was produced.",
       "last_records_fetched": 105,
       "last_records_skipped": 35,
       "last_records_written": 70,
-      "last_run_duration_ms": 2694,
-      "last_success_at": "2026-12-05T04:27:56Z",
+      "last_run_duration_ms": 1909,
+      "last_success_at": "2026-12-05T11:07:14Z",
       "last_upstream_candidates": 0,
       "listing_refused": [
         {
@@ -7736,18 +7753,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "html_changelog",
-      "last_checked_at": "2026-12-05T04:27:54Z",
+      "last_checked_at": "2026-12-05T11:07:12Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:54Z",
+      "last_extraction_at": "2026-12-05T11:07:12Z",
       "last_extraction_records": 9,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 9,
       "last_records_skipped": 7,
       "last_records_written": 2,
-      "last_run_duration_ms": 1043,
-      "last_success_at": "2026-12-05T04:27:54Z",
+      "last_run_duration_ms": 1671,
+      "last_success_at": "2026-12-05T11:07:12Z",
       "last_upstream_candidates": 9,
       "previous_consecutive_failures": 0,
       "seen": [
@@ -7771,18 +7788,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "nvidia_driver_lookup",
-      "last_checked_at": "2026-12-05T04:27:22Z",
+      "last_checked_at": "2026-12-05T11:07:03Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:22Z",
+      "last_extraction_at": "2026-12-05T11:07:03Z",
       "last_extraction_records": 12,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 12,
       "last_records_skipped": 10,
       "last_records_written": 2,
-      "last_run_duration_ms": 287,
-      "last_success_at": "2026-12-05T04:27:22Z",
+      "last_run_duration_ms": 4759,
+      "last_success_at": "2026-12-05T11:07:03Z",
       "last_upstream_candidates": 12,
       "previous_consecutive_failures": 0,
       "provenance": {
@@ -7831,18 +7848,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "nvidia_driver_lookup",
-      "last_checked_at": "2026-12-05T04:27:22Z",
+      "last_checked_at": "2026-12-05T11:07:07Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:22Z",
+      "last_extraction_at": "2026-12-05T11:07:07Z",
       "last_extraction_records": 12,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 12,
       "last_records_skipped": 10,
       "last_records_written": 2,
-      "last_run_duration_ms": 295,
-      "last_success_at": "2026-12-05T04:27:22Z",
+      "last_run_duration_ms": 4194,
+      "last_success_at": "2026-12-05T11:07:07Z",
       "last_upstream_candidates": 12,
       "previous_consecutive_failures": 0,
       "provenance": {
@@ -7891,18 +7908,18 @@
       "consecutive_failures": 0,
       "extraction_mismatch": false,
       "last_adapter": "github_releases",
-      "last_checked_at": "2026-12-05T04:27:21Z",
+      "last_checked_at": "2026-12-05T11:07:02Z",
       "last_error": "",
       "last_error_at": "",
       "last_error_type": "",
-      "last_extraction_at": "2026-12-05T04:27:21Z",
+      "last_extraction_at": "2026-12-05T11:07:02Z",
       "last_extraction_records": 13,
       "last_health_note": "Fetch succeeded.",
       "last_records_fetched": 13,
       "last_records_skipped": 11,
       "last_records_written": 2,
-      "last_run_duration_ms": 685,
-      "last_success_at": "2026-12-05T04:27:21Z",
+      "last_run_duration_ms": 840,
+      "last_success_at": "2026-12-05T11:07:02Z",
       "last_upstream_candidates": 0,
       "previous_consecutive_failures": 0,
       "seen": [
