@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-06T03:25:02Z'
+  captured_at: '2026-12-06T13:50:32Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -443,6 +443,46 @@ reports:
   window_end: '2025-02-18'
   window_start: '2024-12-10'
   window_version: 24.005.20320
+- attribution_state: not_established
+  captured_at: '2026-12-06T13:50:32Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.004.20243|24.004.20243
+  report_date: '2024-11-06'
+  report_excerpt: Acrobat Reader/Acrobat Pro unable to install premium features I have recently been unable
+    to access my Adobe Acrobat Pro software on Windows 11. Following some suggestions online I installed
+    an older version of Adobe Acrobat, but now I am unable to install the premium features...
+  report_id: adobe-acrobat-pro:ed49a5c0312e4b31
+  report_title: Acrobat Reader/Acrobat Pro unable to install premium features
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-acrobat-pro-unable-to-install-premium-features-1506191
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.004.20243
+  window_end: '2024-11-14'
+  window_start: '2024-11-06'
+  window_version: 24.004.20243
+- attribution_state: not_established
+  captured_at: '2026-12-06T13:50:32Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.005.30730|20.005.30730
+  report_date: '2024-10-29'
+  report_excerpt: 'Acrobat 2020: Activation error (Script error) Hi there, I get an error when trying
+    to activate Acrobat 2020. The browser opens and I can log in, it tells me everything is done, but
+    after closing the window, the activation dialog is still there and it starts again from the...'
+  report_id: adobe-acrobat-pro:8c8b70e2c1df7931
+  report_title: 'Acrobat 2020: Activation error (Script error)'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2020-activation-error-script-error-1297951
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.005.30730
+  window_end: '2024-11-06'
+  window_start: '2024-10-08'
+  window_version: 20.005.30730
 - attribution_state: not_established
   captured_at: '2026-10-28T12:49:03Z'
   classification: recent_report
@@ -1241,7 +1281,7 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
-  captured_at: '2026-12-06T03:48:05Z'
+  captured_at: '2026-12-06T14:14:31Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1320,7 +1360,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-06T03:48:05Z'
+  captured_at: '2026-12-06T14:14:31Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2161,6 +2201,46 @@ reports:
   window_end: '2019-02-21'
   window_start: '2019-02-12'
   window_version: 19.010.20091
+- attribution_state: not_established
+  captured_at: '2026-12-06T14:14:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20069|19.010.20069
+  report_date: '2019-01-30'
+  report_excerpt: Help! Acrobat Reader DC has completely stopped working I'm running Windows 7 64 bit,
+    and Acrobat Reader DC recently stopped working completely. If I try opening PDF documents or if I
+    try running the program, I momentarily get a rotating busy indicator, which seems to suggest...
+  report_id: adobe-acrobat-reader:d312347e98e131d6
+  report_title: Help! Acrobat Reader DC has completely stopped working
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/help-acrobat-reader-dc-has-completely-stopped-working-1516731
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20069
+  window_end: '2019-02-12'
+  window_start: '2019-01-03'
+  window_version: 19.010.20069
+- attribution_state: not_established
+  captured_at: '2026-12-06T14:14:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20069|19.010.20069
+  report_date: '2019-01-04'
+  report_excerpt: Trouble launching Adobe Acrobat Reader DC I have a PC running Windows 10 which has Adobe
+    Acrobat Reader DC (latest ver) installed on it. Suddenly, the program won't launch, either by opening
+    a PDF file or by trying to start the program directly. No error message or other...
+  report_id: adobe-acrobat-reader:97560f44179d8f80
+  report_title: Trouble launching Adobe Acrobat Reader DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/trouble-launching-adobe-acrobat-reader-dc-1516541
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20069
+  window_end: '2019-02-12'
+  window_start: '2019-01-03'
+  window_version: 19.010.20069
 - attribution_state: not_established
   captured_at: '2026-09-09T04:36:20Z'
   classification: recent_report

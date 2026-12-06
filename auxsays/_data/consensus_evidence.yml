@@ -135524,3 +135524,477 @@ evidence:
   title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-crashing-when-using-redacting-tool-1298383
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashing-when-using-redacting-tool-1298383
+  parent_title: Adobe Acrobat crashing when using redacting tool
+  report_title: Adobe Acrobat crashing when using redacting tool
+  report_text_excerpt: '...also have a Windows remote server environment and the same issue occurs there. Version: 24.003.20180 <?xml version="1.0"?> <!DOCTYPE AdobeCrashReport SYSTEM "AdobeCrashReporter.dtd"> <crashreport serviceVersion="16.1.0.202403280551_9c717c1"...'
+  captured_at: '2026-12-06T13:50:32Z'
+  source_date: '2024-11-14'
+  target_release_date: '2024-10-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.003.20180
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8f2ad4efc2d4aa64a180887c43dcc77cbac90b1cb7896c644f933c781e945cca
+  title_dedup_sha256: c3b46bbc9f725d01ff45f018fcd5418f833d4c1d7b1abf21755b1ade462d238e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-upon-start-up-on-mac-1299185
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-upon-start-up-on-mac-1299185
+  parent_title: Acrobat crashes upon start up on Mac
+  report_title: Acrobat crashes upon start up on Mac
+  report_text_excerpt: '...Acrobat.app/Contents/MacOS/AdobeAcrobat Identifier: com.adobe.Acrobat.Pro Version: 24.003.20180 (24.003.20180) Code Type: X86-64 (Native) Parent Process: launchd [1] User ID: 501 Date/Time: 2024-12-23 15:44:51.2286 -0600 OS Version: macOS 12.5.1 (21G83) Report...'
+  captured_at: '2026-12-06T13:50:32Z'
+  source_date: '2024-12-23'
+  target_release_date: '2024-10-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.003.20180
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0801a26aff91702644641fa3db9159e5f29c346407e7ec37d7b2a2d9feba52de
+  title_dedup_sha256: 21b3075ca95b6a89f0193a8d987a8334fc7c9d98a2def80ef16a75b342ec8247
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-pro-keeps-crashing-when-opening-some-pdfs-1297503
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-pro-keeps-crashing-when-opening-some-pdfs-1297503
+  parent_title: Adobe Pro keeps crashing when opening some PDFs
+  report_title: Adobe Pro keeps crashing when opening some PDFs
+  report_text_excerpt: '...to open it from there and still nothing. Additional information. PC: Windows 10 Pro 22H2 Adobe Verison: Adobe Acrobat(54-bit) 24.003.20180 PDF File Sizes: 177KB Empoyees where Adobe isnt having the issue. PC: Windows 10 Pro 22h2 Adobe Version: Adobe Acrobat 24.0.03.20.112 I...'
+  captured_at: '2026-12-06T13:50:32Z'
+  source_date: '2024-10-10'
+  target_release_date: '2024-10-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.003.20180
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 11601066d7e3e7992035bbc9578f3f2c31a91c92cbbef25497e429b4a9f7d7d4
+  title_dedup_sha256: 386e7b23d65a9ef0d5c29fea3cae906b5be82bef95e652d385ed78eee86e961f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-24-003-20180-win11-freezing-problems-1297592
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-24-003-20180-win11-freezing-problems-1297592
+  parent_title: Adobe Acrobat 24.003.20180 WIN11 - freezing problems
+  report_title: Adobe Acrobat 24.003.20180 WIN11 - freezing problems
+  report_text_excerpt: Adobe Acrobat 24.003.20180 WIN11 - freezing problems Hi, as mentioned in Adobe Pro keeps crashing when opening some PDFs - Adobe Community - 14909692 I have the same issues here. Opening PDF files directly from Outlook, saving them on local SSD or network shares causing the...
+  captured_at: '2026-12-06T13:50:32Z'
+  source_date: '2024-10-15'
+  target_release_date: '2024-10-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.003.20180
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a2d2b3be17af4e5a308a95b674649ef8e828c37b7701bae1f916b014f1c551e5
+  title_dedup_sha256: bcc4deda49329d5c0d45bdf16127d86eb71802ca4b111016c5816eb19bc511db
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20069-adobe-community-bug-report-https-community-adobe-com-questions-12-corrupt-text-when-part-of-a-document-is-copied-latex-1516
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/corrupt-text-when-part-of-a-document-is-copied-latex-1516914
+  parent_title: Corrupt text when part of a document is copied - LaTeX
+  report_title: Corrupt text when part of a document is copied - LaTeX
+  report_text_excerpt: '...to solve the problem? Technical Information Acrobat Reader Continuous Release | Version 2019.010.20069 Version File Version: 19.010.20069.49826 AGM Version: 4.030.00083 CoolType Version: 5.014.00037 Version Core: 19.2560 Version JP2K: 1.002.00002.42216 OS Microsoft...'
+  captured_at: '2026-12-06T14:14:31Z'
+  source_date: '2019-01-27'
+  target_release_date: '2019-01-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20069
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d949ac885a9a71393dcad48ca1de907c961dc35ba8e5230f0c704fb071d52b6f
+  title_dedup_sha256: a10165a4c5c5e20f3672b5d32fff0ee4deb50259934df63ddabe04700883466c
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-19-010-20069-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-version-19-010-20069-crashes-after-second
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-version-19-010-20069-crashes-after-seconds-opening-a-file-1234627
+  parent_title: Adobe Acrobat DC version 19.010.20069 crashes after seconds opening a file
+  report_title: Adobe Acrobat DC version 19.010.20069 crashes after seconds opening a file
+  report_text_excerpt: Adobe Acrobat DC version 19.010.20069 crashes after seconds opening a file Since updating to this latest version of Adobe Acrobat DC, I consistently experience the program crashing. I am running Windows 10. Any help with fixes with this issue are greatly appreciated.
+  captured_at: '2026-12-06T14:14:31Z'
+  source_date: '2019-01-29'
+  target_release_date: '2019-01-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.010.20069
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2a4db53db7d67f42d920f2c51f03989ecf9490022b782878385c1215ce9fce98
+  title_dedup_sha256: e99e592720af2183c02088a371d81f9a9dbe19a040fefc36f07e50050018df36
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6092520-question-6092520
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6092520/headphones-wont-work-on-26h2-with-kb5132061-instal
+  parent_title: Headphones won't work on 26H2 with KB5132061 installed - Microsoft Q&A
+  report_title: Headphones won't work on 26H2 with KB5132061 installed - Microsoft Q&A
+  report_text_excerpt: Headphones won't work on 26H2 with KB5132061 installed - Microsoft Q&A Windows automatically updated for me today, and now my earbuds won't work. The speakers do, but not the headphone side, and I wasted two hours trying to troubleshoot it. From roughly least to most...
+  captured_at: '2026-12-06T15:02:43Z'
+  source_date: '2026-12-05'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5132061
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5132061
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 020b2d6363ef9202262e820ba2865549461b2f28fd2818d84ffec7b9805ce5ed
+  title_dedup_sha256: abc58c442ce7db6646d688594171ea7af433d8336714327d493d9cf90e6f98bc
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6092528-question-6092528
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6092528/persistent-critical-process-died-crashes-since-nov
+  parent_title: Persistent CRITICAL_PROCESS_DIED Crashes Since November Windows Update – Windows 11 Pro 26H2 Build 26300.9974 - Microsoft Q&A
+  report_title: Persistent CRITICAL_PROCESS_DIED Crashes Since November Windows Update – Windows 11 Pro 26H2 Build 26300.9974 - Microsoft Q&A
+  report_text_excerpt: Persistent CRITICAL_PROCESS_DIED Crashes Since November Windows Update – Windows 11 Pro 26H2 Build 26300.9974 - Microsoft Q&A I have been dealing with an ongoing CRITICAL_PROCESS_DIED issue that started after a Windows update in early November. The problem has continued...
+  captured_at: '2026-12-06T15:02:43Z'
+  source_date: '2026-12-05'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: BSOD / stop error
+  workflow_area: system stability
+  platform: windows
+  severity: critical
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: eabfabe59116e29be3ac52d3e151f383986f2ce295a1a3512f2cfce7a8ed5b5e
+  title_dedup_sha256: 740cd1901245e0566a639191fb382384ae1a046928ce6ce51b6880b47a2ceab3
+  issue_bucket: bsod / stop error
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6092569-question-6092569
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6092569/windows-update-shows-error-encountered-and-apps-fi
+  parent_title: Windows Update shows "Error encountered" and apps/files are not downloading on Windows 11 - Microsoft Q&A
+  report_title: Windows Update shows "Error encountered" and apps/files are not downloading on Windows 11 - Microsoft Q&A
+  report_text_excerpt: 'Windows Update shows "Error encountered" and apps/files are not downloading on Windows 11 - Microsoft Q&A Hi, After installing the November 21 updates ( and ) on my Windows 11 laptop, I started having download problems across my PC: Windows Update shows "Error encountered —...'
+  captured_at: '2026-12-06T15:02:43Z'
+  source_date: '2026-12-05'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f8f0d07dd7cef0bb3af7a17a7409e166bebc6c7f4229c897091d7f4472d4e90b
+  title_dedup_sha256: 5aece37de4dfea2c0598b9692b1a44f9fd2222e6c9afdcb4bd4169fe87cb8bf3
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3636740
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593661/rtx-5090-62124-world-of-warcraft-retail-dx12-gpu-hang-gpu-lost-reboot-required/?comment=3636740
+  parent_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_text_excerpt: 'Update: I was actually already on 621.47 (latest) when the most recent hang happened (Dec 4, 4:07 PM), so this still reproduces on 621.47. Range seen so far: 596.36 through 621.47.'
+  captured_at: '2026-12-06T15:27:03Z'
+  source_date: '2026-12-04T21:36:16Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Update: I was actually already on 621.47 (latest) when the most recent hang happened (Dec 4, 4:07 PM), so this still rep...'
+  excerpt_norm_sha256: c50cb0d6d7ac09f0fe9f41bc39c8c4e4426115cd784a4e4ba112e9b9b47235ba
+  title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3636738
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593661/rtx-5090-62124-world-of-warcraft-retail-dx12-gpu-hang-gpu-lost-reboot-required/?comment=3636738
+  parent_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_text_excerpt: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required System: RTX 5090 (Gigabyte, VBIOS 98.02.2E.00.C9), driver 621.24, Ryzen 7 9800X3D, Gigabyte X870 AORUS ELITE WIFI7 ICE (BIOS F12), Windows 11 26300.10075. 4K 240 Hz + two 1440p monitors on...'
+  captured_at: '2026-12-06T15:27:03Z'
+  source_date: '2026-12-04T21:32:41Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required System: RT...'
+  excerpt_norm_sha256: aa60a500b11bbc8d6248650927858fa5cd47c627fb3c6fe51ec93ded1b7467b6
+  title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3636740
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593661/rtx-5090-62124-world-of-warcraft-retail-dx12-gpu-hang-gpu-lost-reboot-required/?comment=3636740
+  parent_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_text_excerpt: 'Update: I was actually already on 621.47 (latest) when the most recent hang happened (Dec 4, 4:07 PM), so this still reproduces on 621.47. Range seen so far: 596.36 through 621.47.'
+  captured_at: '2026-12-06T15:28:22Z'
+  source_date: '2026-12-04T21:36:16Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Update: I was actually already on 621.47 (latest) when the most recent hang happened (Dec 4, 4:07 PM), so this still rep...'
+  excerpt_norm_sha256: c50cb0d6d7ac09f0fe9f41bc39c8c4e4426115cd784a4e4ba112e9b9b47235ba
+  title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3636738
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593661/rtx-5090-62124-world-of-warcraft-retail-dx12-gpu-hang-gpu-lost-reboot-required/?comment=3636738
+  parent_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_text_excerpt: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required System: RTX 5090 (Gigabyte, VBIOS 98.02.2E.00.C9), driver 621.24, Ryzen 7 9800X3D, Gigabyte X870 AORUS ELITE WIFI7 ICE (BIOS F12), Windows 11 26300.10075. 4K 240 Hz + two 1440p monitors on...'
+  captured_at: '2026-12-06T15:28:22Z'
+  source_date: '2026-12-04T21:32:41Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required System: RT...'
+  excerpt_norm_sha256: aa60a500b11bbc8d6248650927858fa5cd47c627fb3c6fe51ec93ded1b7467b6
+  title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-596-36-nvidia-forum-comment-3636738
+  product_id: nvidia-studio-driver
+  update_version: '596.36'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593661/rtx-5090-62124-world-of-warcraft-retail-dx12-gpu-hang-gpu-lost-reboot-required/?comment=3636738
+  parent_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_text_excerpt: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required System: RTX 5090 (Gigabyte, VBIOS 98.02.2E.00.C9), driver 621.24, Ryzen 7 9800X3D, Gigabyte X870 AORUS ELITE WIFI7 ICE (BIOS F12), Windows 11 26300.10075. 4K 240 Hz + two 1440p monitors on...'
+  captured_at: '2026-12-06T15:28:22Z'
+  source_date: '2026-12-04T21:32:41Z'
+  target_release_date: '2026-04-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '596.36'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '596.36'
+  matched_field: report_text
+  matched_context: '...fine on the same PC. WoW retail on DX11 is stable. - Seen on every driver from 596.36 through 621.24 - Still hangs with PCIe forced to Gen4 in the BIOS - OCCT VRAM/3...'
+  excerpt_norm_sha256: aa60a500b11bbc8d6248650927858fa5cd47c627fb3c6fe51ec93ded1b7467b6
+  title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-596-36-nvidia-forum-comment-3636740
+  product_id: nvidia-studio-driver
+  update_version: '596.36'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593661/rtx-5090-62124-world-of-warcraft-retail-dx12-gpu-hang-gpu-lost-reboot-required/?comment=3636740
+  parent_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_title: 'RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required'
+  report_text_excerpt: 'Update: I was actually already on 621.47 (latest) when the most recent hang happened (Dec 4, 4:07 PM), so this still reproduces on 621.47. Range seen so far: 596.36 through 621.47.'
+  captured_at: '2026-12-06T15:28:22Z'
+  source_date: '2026-12-04T21:36:16Z'
+  target_release_date: '2026-04-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '596.36'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '596.36'
+  matched_field: report_text
+  matched_context: '...ppened (Dec 4, 4:07 PM), so this still reproduces on 621.47. Range seen so far: 596.36 through 621.47.'
+  excerpt_norm_sha256: c50cb0d6d7ac09f0fe9f41bc39c8c4e4426115cd784a4e4ba112e9b9b47235ba
+  title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
