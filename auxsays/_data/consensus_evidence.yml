@@ -134235,3 +134235,245 @@ evidence:
   title_dedup_sha256: cf592a4a35d0168d5c1b0cc0e9d11db64b82f5ce329a7c2f1d60a79170dac0bb
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-24-005-20421-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-open-pdf-something-went-wrong-a-running-instance
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20421
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-open-pdf-something-went-wrong-a-running-instance-of-acrobat-has-caused-an-error-1300631
+  parent_title: Unable to open PDF. Something went wrong. A running instance of Acrobat has caused an error.
+  report_title: Unable to open PDF. Something went wrong. A running instance of Acrobat has caused an error.
+  report_text_excerpt: 'Unable to open PDF. Something went wrong. A running instance of Acrobat has caused an error. Bug summary : There is an ongoing issue with the most recent update for Acrobat (version 24.005.20421) that may prevent you from opening PDFs after they have been saved to a network...'
+  captured_at: '2026-12-06T03:25:02Z'
+  source_date: '2025-02-27'
+  target_release_date: '2025-02-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.005.20421
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1ba9175b09585df7f21c632cbb6adf481db89dfb0f3b15e71145ede61ce78daf
+  title_dedup_sha256: 1009e74a0ebd527ea9bba3de8129a184786ed5746267e35379cbce82690747d9
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-24-005-20414-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-won-t-open-mac-1300664
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20414
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-won-t-open-mac-1300664
+  parent_title: Acrobat DC won't open Mac
+  report_title: Acrobat DC won't open Mac
+  report_text_excerpt: Acrobat DC won't open Mac Running Sequoia 15.3.1 Acrobat 24.005.20414 Mac Mini M2 Launch Acrobat, immediately closes and get Unexpectedly Quit notice. I uninstalled / reinstalled twice, but it's still not opening. I haven't loaded any new software, no updates or changes. Any...
+  captured_at: '2026-12-06T03:25:02Z'
+  source_date: '2025-02-28'
+  target_release_date: '2025-02-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.005.20414
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 60b164afc9e12248583c1eb451d5a5a4b75234f22e3cc2593819054a9e123d41
+  title_dedup_sha256: ff255154a4a683f82c00e23f8a70d227d452df9656ddf4a142c20287a5c1665a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20470-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crash-randomly-after-update-23-008-20470-1289731
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crash-randomly-after-update-23-008-20470-1289731
+  parent_title: Acrobat crash randomly after update 23.008.20470
+  report_title: Acrobat crash randomly after update 23.008.20470
+  report_text_excerpt: Acrobat crash randomly after update 23.008.20470 After updating to 23.008.20470, Acrobat crashes randomly when I open or right-click to print a PDF, even with the same file. Any ideas?
+  captured_at: '2026-12-06T03:48:05Z'
+  source_date: '2024-01-29'
+  target_release_date: '2024-01-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20470
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e56b163aa937ca61ef5735ffe3954a81613abf6e1e04aa5e1f70fcd29c6c1749
+  title_dedup_sha256: dc7c5f9a7d2161868ee34c32435a24af0c2098cd15782647294620789d97db6b
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20056-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-after-newest-update-19-021-20056-when-addi
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-after-newest-update-19-021-20056-when-adding-more-than-one-pdf-file-to-another-1241871
+  parent_title: Acrobat crashes after newest update (19.021.20056) when adding more than one PDF file to another.
+  report_title: Acrobat crashes after newest update (19.021.20056) when adding more than one PDF file to another.
+  report_text_excerpt: Acrobat crashes after newest update (19.021.20056) when adding more than one PDF file to another. Adobe Acrobat keeps crashing generally every other time I attempt to insert a file, and I wonder if it's Adobe or a Windows update that's causing the problem. I can't find any...
+  captured_at: '2026-12-06T03:48:05Z'
+  source_date: '2019-11-22'
+  target_release_date: '2019-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20056
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7c87822c4917b70ef8ae7c3b83a25cc80cdc57fcf84e34f40a872ac2867f336e
+  title_dedup_sha256: a17ffb0889029e54c8fe4b3ed72584288d4a0db3a27b9c081fe855e37e0ab5f2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20056-adobe-community-bug-report-https-community-adobe-com-questions-9-windows-explorer-crash-at-open-one-certain-active-form-fil
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/windows-explorer-crash-at-open-one-certain-active-form-file-1241925
+  parent_title: Windows explorer crash at open one certain active form file
+  report_title: Windows explorer crash at open one certain active form file
+  report_text_excerpt: Windows explorer crash at open one certain active form file I have newest Windows 10 version 1909 18363.476 an newest Acrobat reader DC 19.021.20056. Booth polish language. I can't open one active form pdf file that I need. When I even try to see properties in Windows...
+  captured_at: '2026-12-06T03:48:05Z'
+  source_date: '2019-11-25'
+  target_release_date: '2019-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.021.20056
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 03b29c2c82079a78d99b54c4bc963d43d16a212ac2fb0d285c02837b4796c1f9
+  title_dedup_sha256: 79489ecec518503708fe3cc61fec5e778e7f40f797ed694d2ea39317583186b3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18242
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18242
+  parent_title: VideoFrameSample (uniform / random) ignores the trim window, crop and rotation of the input video
+  report_title: VideoFrameSample (uniform / random) ignores the trim window, crop and rotation of the input video
+  report_text_excerpt: 'VideoFrameSample (uniform / random) ignores the trim window, crop and rotation of the input video ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-06T04:22:39Z'
+  source_date: '2026-12-05'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...: 3.13.15 (main, Sep 29 2026, 15:01:28) [Clang 22.1.3 ] [INFO] ComfyUI version: 0.47.0 [INFO] comfy-aimdo version: 0.6.0 [INFO] comfy-kitchen version: 0.2.42 [INFO] c...'
+  excerpt_norm_sha256: feb1cc855a581c280d3e4e1d00f84535626cdd66295dfc1c74c687c370af6978
+  title_dedup_sha256: 970d2d530bb628fcc97fc50906af8a3171d111ce1f13b0d4129a393220f20ae7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6078937-unable-to-hear-voice-from-speaker-for
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6078937/unable-to-hear-voice-from-speaker-for-teams-meetin
+  parent_title: unable to hear voice from speaker for teams meeting - Microsoft Q&A
+  report_title: unable to hear voice from speaker for teams meeting - Microsoft Q&A
+  report_text_excerpt: unable to hear voice from speaker for teams meeting I have connected my Bluetooth speaker but still im unable to hear sound during teams call otherwise for different apps it work perfectly fine
+  captured_at: '2026-12-06T04:25:42Z'
+  source_date: '2026-11-22'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c1ed8be9bcf3fe4b1600d682540bb21cc689a2a47ceaff36ddbfc4241381dec0
+  title_dedup_sha256: 149d3bf8ec2f3666fb492cd7ccbed3e7253e36526ef7b9fbf81b6b0886e7b48c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14301
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14301
+  parent_title: 'Linux: Hang-up upon closing if an alsa-input is "busy"'
+  report_title: 'Linux: Hang-up upon closing if an alsa-input is "busy"'
+  report_text_excerpt: 'fo Other ### Other OS CachyOS ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/PwnPe8a9jc2gdYbp ### OBS Studio Crash Log URL _No response_ ### Expected Behavior OBS Studio should close when an Audio Capture Devi'
+  captured_at: '2026-12-06T05:05:29Z'
+  source_date: '2026-12-05'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 94a27bdaf6dfaf9408e13cc02b1fc9d8296efcc9c18965b8c85d4977b8870773
+  title_dedup_sha256: e104be07d8a879d6a09330c2c2f97785d952b53a0f3df3f0000aa08891c0086c
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
