@@ -424,6 +424,26 @@ reports:
   window_start: '2025-04-15'
   window_version: 25.001.20458
 - attribution_state: not_established
+  captured_at: '2026-12-06T07:27:37Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.005.20320|24.005.20320
+  report_date: '2025-02-09'
+  report_excerpt: acrobat pro crashing within ~5 seconsds of opening a downloaded document with other
+    pdf, i have no problems. now, here's what's baffling me, on win 10 version 22H2 (build 19045.5440)
+    1. i've restarted my computer (several times today after trying the various "fixes") 2. i was...
+  report_id: adobe-acrobat-pro:e0baa7c05af683f0
+  report_title: acrobat pro crashing within ~5 seconsds of opening a downloaded document
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-crashing-within-5-seconsds-of-opening-a-downloaded-document-1300155
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.005.20320
+  window_end: '2025-02-18'
+  window_start: '2024-12-10'
+  window_version: 24.005.20320
+- attribution_state: not_established
   captured_at: '2026-10-28T12:49:03Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -2101,6 +2121,46 @@ reports:
   window_end: '2019-12-19'
   window_start: '2019-12-10'
   window_version: 19.021.20058
+- attribution_state: not_established
+  captured_at: '2026-12-06T07:50:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20100|19.010.20100
+  report_date: '2019-05-01'
+  report_excerpt: Adobe Reader DC Freezes / Slow Hello, We are experiencing slow/freezes Adobe Reader
+    DC performances with several customers. All the deployments are on Remote Desktop Servers. The complaints
+    are that Adobe Reader freezes when scrolling through the document. It looks like all...
+  report_id: adobe-acrobat-reader:800f93f12f45ddd6
+  report_title: Adobe Reader DC Freezes / Slow
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-freezes-slow-1517358
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20100
+  window_end: '2019-05-14'
+  window_start: '2019-04-16'
+  window_version: 19.010.20100
+- attribution_state: not_established
+  captured_at: '2026-12-06T07:50:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20091|19.010.20091
+  report_date: '2019-02-12'
+  report_excerpt: Adobe Acrobat Reader DC - Letters on top of each other Hi am having trouble opening
+    any pdf document in my Adobe Acrobat reader. Whenever I open a file the letters seem to be on top
+    of each other. Making little heaps of letters randomly spaced out on the screen. Please see...
+  report_id: adobe-acrobat-reader:a657b701bc0bd75e
+  report_title: Adobe Acrobat Reader DC - Letters on top of each other
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-letters-on-top-of-each-other-1516938
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20091
+  window_end: '2019-02-21'
+  window_start: '2019-02-12'
+  window_version: 19.010.20091
 - attribution_state: not_established
   captured_at: '2026-09-09T04:36:20Z'
   classification: recent_report

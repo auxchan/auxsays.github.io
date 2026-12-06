@@ -134477,3 +134477,1050 @@ evidence:
   title_dedup_sha256: e104be07d8a879d6a09330c2c2f97785d952b53a0f3df3f0000aa08891c0086c
   issue_bucket: crash or stability problems
   facts_rule_version: v1
+- id: acrobat-24-005-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-save-to-this-filename-on-dfs-share-1299891
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cannot-save-to-this-filename-on-dfs-share-1299891
+  parent_title: '"Cannot save to this filename" on DFS share'
+  report_title: '"Cannot save to this filename" on DFS share'
+  report_text_excerpt: '"Cannot save to this filename" on DFS share We started seeing this Save error on 12/30/24 with no change on our end other than keeping Adobe Acrobat Pro and Reader up to date with current version (2024.005.20320 64-bit). Our network share is DFS but testing done on non-DFS...'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2025-01-28'
+  target_release_date: '2024-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20320
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 74d550cf38627fe410119966584c687cf42055f7332bb3d0b84d6202c85bc533
+  title_dedup_sha256: 14b5bf5c67ebffa424160b7968eb32b4de06a877fe63782b078111769e06fbdb
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-24-005-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-64-bit-24-005-20320-windows-11-stucks-on-closing-1
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-64-bit-24-005-20320-windows-11-stucks-on-closing-1299318
+  parent_title: Acrobat 64 bit 24.005.20320 (Windows 11) stucks on closing
+  report_title: Acrobat 64 bit 24.005.20320 (Windows 11) stucks on closing
+  report_text_excerpt: Acrobat 64 bit 24.005.20320 (Windows 11) stucks on closing Has anyone encountered this behavior on Acrobat 64 bit 24.005.20320 on Windows 11? The window of closing a file with saving changes loses resources, after which Acrobat hangs completely, and the only thing left is to...
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2025-01-03'
+  target_release_date: '2024-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.005.20320
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 95bf475078226ff22da0a1748036a170a8e39cda00659d60192732beba914479
+  title_dedup_sha256: bc465ea03be4a54ae14964fc8e985038194843e52c28f9a36a99ce83960a9718
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-005-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-version-2024-005-20320-installed-on-mac
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-version-2024-005-20320-installed-on-mac-os-sequoia-15-1-1-1299243
+  parent_title: Adobe Acrobat Pro Version 2024.005.20320 installed on Mac OS Sequoia 15.1.1
+  report_title: Adobe Acrobat Pro Version 2024.005.20320 installed on Mac OS Sequoia 15.1.1
+  report_text_excerpt: Adobe Acrobat Pro Version 2024.005.20320 installed on Mac OS Sequoia 15.1.1 I have the above version of Acrobat instlled on my Mac with OS Sequoia 15.1.1 It will not print any PDF that it opens. I get a message I can print the pdf if I open it in Word. I have printed from...
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2024-12-29'
+  target_release_date: '2024-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20320
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 300aa046c58836114c0a234cc9a46627457da2dbb47b4f56f8c7e9ac45d14a67
+  title_dedup_sha256: 86e358623e0f563814a6b26f451a82698ab4d9b2b468cfe42b7cb184f4895eeb
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-24-005-20307-adobe-community-bug-report-https-community-adobe-com-questions-9-opening-a-file-in-acrobat-64-bit-24-005-20307-on-windows-1
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20307
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/opening-a-file-in-acrobat-64-bit-24-005-20307-on-windows-10-1298857
+  parent_title: opening a file in Acrobat (64-bit) (24.005.20307) on Windows 10
+  report_title: opening a file in Acrobat (64-bit) (24.005.20307) on Windows 10
+  report_text_excerpt: opening a file in Acrobat (64-bit) (24.005.20307) on Windows 10 Is anyone having an issue when opening a second file in Adobe Acrobat? Starting last week when I click on a PDF file it opens fine in Acrobat. However when I try to open another file it will not open right away. I...
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2024-12-09'
+  target_release_date: '2024-12-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.005.20307
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d4e2d4e1bf8a24a716f411404548f6837e56dbd3e2bc41e6aa36dd3d1d16c1e5
+  title_dedup_sha256: 708e144a9b9e1c22f1463a16b63f4f284deb8acf74c71f4a5a59ac9285a95782
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-macos-while-installing-25-001-2047
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-update-fails-on-macos-while-installing-25-001-2047x-optional-update-apr-28-2025-1302625
+  parent_title: Acrobat Update Fails on macOS While Installing 25.001.2047x Optional Update – Apr 28, 2025
+  report_title: Acrobat Update Fails on macOS While Installing 25.001.2047x Optional Update – Apr 28, 2025
+  report_text_excerpt: '...cover all possible base versions): Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320 We primarily used the Terminal for the installation. On machines where the update failed, we also attempted installation...'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2025-05-29'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.004.20272
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ab0ae402f3757cbe504a0eca8311a6353113842e6b9d6312d4c626897797faa5
+  title_dedup_sha256: 1a38fb5700a5321aa1d3708739146f16464b2a8b59f483ec1bae4e5122006fb0
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-mac-while-installing-25-001-2047x
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-update-fails-on-mac-while-installing-25-001-2047x-optional-update-1302866
+  parent_title: Acrobat Update Fails on mac While Installing 25.001.2047x Optional Update
+  report_title: Acrobat Update Fails on mac While Installing 25.001.2047x Optional Update
+  report_text_excerpt: '...this may not cover all possible base versions) Successful Updates (Sample): 25.001.20438 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320 We primarily used the Terminal for the installation. On machines where the update failed, we also attempted installation...'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2025-06-10'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.004.20272
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0cb871381ea6a0614f668e1bf3a62bd9663152f3f205f5e28f3808b68dea431b
+  title_dedup_sha256: 2000e8c7b927784ae8ae606e38e28fabf3aa57c42e86d391a68d8e40b9252792
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-now-crashes-when-emojis-are-used-in-the-destinatio
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-now-crashes-when-emojis-are-used-in-the-destination-folders-name-structure-1298570
+  parent_title: Acrobat now crashes when Emojis are used in the destination folders name structure.
+  report_title: Acrobat now crashes when Emojis are used in the destination folders name structure.
+  report_text_excerpt: '...Acrobat.app/Contents/MacOS/AdobeAcrobat Identifier: com.adobe.Acrobat.Pro Version: 24.004.20272 (24.004.20272) Code Type: ARM-64 (Native) Parent Process: Exited process [46008] User ID: 501 Date/Time: 2024-11-23 22:08:22.0412 +0000 OS Version: macOS 15.1.1 (24B91)...'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2024-11-23'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.004.20272
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4f145c62ba78b57bf65609e2b761a388bdb3594d4e135b191d8989c4eefc7ed0
+  title_dedup_sha256: 9c4c0baa7d77593a20fd63d96414cc36e0a2f46a0eddfe52618f3a8cb48a9ece
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-while-trying-to-open-an-invoice-in-pdf-129
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-while-trying-to-open-an-invoice-in-pdf-1298693
+  parent_title: Acrobat crashes while trying to open an invoice in PDF
+  report_title: Acrobat crashes while trying to open an invoice in PDF
+  report_text_excerpt: '...Acrobat.app/Contents/MacOS/AdobeAcrobat Identifier: com.adobe.Acrobat.Pro Version: 24.004.20272 (24.004.20272) Code Type: X86-64 (Native) Parent Process: Exited process [7726] User ID: 501 Date/Time: 2024-11-29 20:37:23.4093 +0100 OS Version: macOS 15.1 (24B83)...'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2024-11-29'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.004.20272
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 256fb955d91b61b3b276b40383159fdaf70c907a2184574b45427c89ec23d54f
+  title_dedup_sha256: 04bddeec85f25f0806b8c2935708b2665ed76c3b49df8f9b76a80768cf81035a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-crashing-when-separating-pdf-tabs-1298869
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/crashing-when-separating-pdf-tabs-1298869
+  parent_title: Crashing when separating PDF tabs.
+  report_title: Crashing when separating PDF tabs.
+  report_text_excerpt: 'Crashing when separating PDF tabs. When trying to open 2 PDFs, and allowing them to be tabulated, dragging one tab off the main window, it crashes and gives the error in the event log: Faulting application name: Acrobat.exe, version: 24.4.20272.0, time stamp: 0x67350c07...'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2024-12-09'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.4.20272.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2aff181f1680e714ed61026044522d79fd240bfc6d59556a49a6a1c847f54930
+  title_dedup_sha256: 5d0eaf6142deb0bb9ea154fc323445cc2cb5a596502d030b6e05c76ab0b5dc6f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-crash-and-freezes-1298875
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-crash-and-freezes-1298875
+  parent_title: Adobe Acrobat Pro Crash and freezes
+  report_title: Adobe Acrobat Pro Crash and freezes
+  report_text_excerpt: '...Switching back to the old user interface fixes the problem so I use that as a workaround, but I do like some of the new features in the new interface so would like to keep working with it if there is a fix. Anyone knows? I am in Adobe Acrobat PRO 64-bit version 24.004.20272'
+  captured_at: '2026-12-06T07:27:37Z'
+  source_date: '2024-12-10'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.004.20272
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 571ac0d25900d626fd1d684df6d17d626146a202b83a22e28768f4e03b83088d
+  title_dedup_sha256: 47e31eb7f1c4e3364e81675805dd382649099c60afc0bbc69b8dc419085dc390
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20036-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-error-installation-error-1239619
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-error-installation-error-1239619
+  parent_title: Acrobat DC Error installation Error
+  report_title: Acrobat DC Error installation Error
+  report_text_excerpt: '...----------- Payload: Adobe Acrobat DC 19.12.20036.0 Acrobat DC/Acrobat DC Installer.pkg_19.012.20036 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer Acrobat DC/Acrobat DC Installer.pkg failed with exit...'
+  captured_at: '2026-12-06T07:50:44Z'
+  source_date: '2019-09-18'
+  target_release_date: '2019-08-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.012.20036
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6f82b257b619cfaeb2d5a348f804adf1a1dd0d934e3b13f9959c8a1221b7af5a
+  title_dedup_sha256: a386c72673482a6b555316a29d030622c5994470bbc2de57086349e21038202b
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20091-adobe-community-bug-report-https-community-adobe-com-questions-9-re-adobe-acrobat-dc-doesn-t-open-with-mojave-10-14-3-12356
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/re-adobe-acrobat-dc-doesn-t-open-with-mojave-10-14-3-1235654
+  parent_title: 'Re: Adobe Acrobat DC doesn''t open with Mojave 10.14.3'
+  report_title: 'Re: Adobe Acrobat DC doesn''t open with Mojave 10.14.3'
+  report_text_excerpt: 'Re: Adobe Acrobat DC doesn''t open with Mojave 10.14.3 same issue - any updates on this? Tried uninstall/reinstall, deleting preferences, the works. This is a brand new, clean Mac. Mojave 10.14.3 and Acrobat DC 19.010.20091 As soon I click to open Acrobat, instant freeze and...'
+  captured_at: '2026-12-06T07:50:44Z'
+  source_date: '2019-03-05'
+  target_release_date: '2019-02-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.010.20091
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ba3ead73d6c1d862baded5ff4c634dae7c6abb157f0382c4a0cc0e883ce3dfaa
+  title_dedup_sha256: 4251f1358375c65f1b491f6f060100abb48ffe4f9392f29bc9e7122c7e109ee9
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20091-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-has-stopped-working-1517069
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-has-stopped-working-1517069
+  parent_title: adobe acrobat reader dc has stopped working
+  report_title: adobe acrobat reader dc has stopped working
+  report_text_excerpt: 'adobe acrobat reader dc has stopped working the adobe reader can''t review the PDF document file on website after update the new versions(19.010.20091) and l ower versions of the software has not the problem, could you please fix this bug? PS, Internet Explorer versions:'
+  captured_at: '2026-12-06T07:50:44Z'
+  source_date: '2019-02-19'
+  target_release_date: '2019-02-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.010.20091
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 34f187b384c8e59cab3672479582aad3c5764d5cff63f3e40cfd31bca0a04242
+  title_dedup_sha256: 78c9b5f7026c52b89ec9fd0084b0f3948f5f0e5bebd7361a58301c7d73ef1df7
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091283-microsoft-teams-and-microsoft-365
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091283/microsoft-teams-and-microsoft-365
+  parent_title: Microsoft Teams and Microsoft 365 - Microsoft Q&A
+  report_title: Microsoft Teams and Microsoft 365 - Microsoft Q&A
+  report_text_excerpt: Microsoft Teams and Microsoft 365 Hello, We currently have separate accounts for Microsoft Teams and Microsoft 365 and are paying for both individually. Could you please clarify if Microsoft Teams is included as part of our Microsoft 365 subscription? Additionally, if we were...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5b20c915cbb201d75f9d5ca5bc45dd1268c8ac7b756b0466721b70c1175511ba
+  title_dedup_sha256: 52ee295cc35d6aef67ca4020b47f64032b8d3022a6e6ea7c0ae047a7d647c76c
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091283-microsoft-teams-and-microsoft-365-answ
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091283/microsoft-teams-and-microsoft-365#answer-13076866
+  parent_title: Microsoft Teams and Microsoft 365 - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: I contacted Microsoft 365. The Agent confirmed that we only have 1 active subscription which is Microsoft 365 apps for business and informed that there is no separate subscription for microsoft teams.
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2026-12-03T20:57:18.5533333+00:00'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a43c7dc45619dfc4694b93b114acbeeed74482f168b3adcb442acc6e096287a
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6052192-microphone-and-speaker-not-working-on
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6052192/microphone-and-speaker-not-working-on-teams
+  parent_title: Microphone and speaker not working on Teams - Microsoft Q&A
+  report_title: Microphone and speaker not working on Teams - Microsoft Q&A
+  report_text_excerpt: Microphone and speaker not working on Teams My microphone and speaker are not working on test in Teams. They work fine for everything else, but when I run the test on teams, I don't hear anything. My camera is working.
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2026-10-27'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f7e7044b868ae3a930281d8d4a016d886ac19ac2555cb49ee196670ad3d21bc1
+  title_dedup_sha256: b226f568c81c885d2cd7d3cef1a0df841899b4546a1f34e088c4e9699c206059
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-06T08:17:22Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
