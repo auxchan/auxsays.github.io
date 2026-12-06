@@ -2342,6 +2342,26 @@ reports:
   window_start: '2018-02-23'
   window_version: 18.011.20038
 - attribution_state: not_established
+  captured_at: '2026-12-06T20:49:46Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.009.20050|18.009.20050
+  report_date: '2017-12-02'
+  report_excerpt: adobe reader print problem recently reader formats some documents as 8.5x 14 sheets
+    and cannot find way to change. this is new in last few weeks. Documents formally foramted and printed
+    as 8.5x11 now changed ot 8.5x14. And suggestions
+  report_id: adobe-acrobat-reader:d38000f3aefa3aeb
+  report_title: adobe reader print problem
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-reader-print-problem-1312611
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.009.20050
+  window_end: '2018-02-23'
+  window_start: '2017-11-29'
+  window_version: 18.009.20050
+- attribution_state: not_established
   captured_at: '2026-09-09T04:36:20Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -2361,6 +2381,26 @@ reports:
   window_end: '2017-11-14'
   window_start: '2017-08-29'
   window_version: 17.012.20098
+- attribution_state: not_established
+  captured_at: '2026-12-06T20:49:46Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|17.009.20058|17.009.20058
+  report_date: '2017-07-23'
+  report_excerpt: Can't open adobe acrobat reader DC Seems like I tried many things (including uninstalling
+    and re-installing) but something doesn't seem right.... When I double click on the adobe icon, nothing
+    happens, Looking in the process explorer, I can see 2 AcroRd32.exe process but can't...
+  report_id: adobe-acrobat-reader:88024be5d85e1d7c
+  report_title: Can't open adobe acrobat reader DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/can-t-open-adobe-acrobat-reader-dc-1510640
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.009.20058
+  window_end: '2017-08-08'
+  window_start: '2017-07-12'
+  window_version: 17.009.20058
 - attribution_state: not_established
   captured_at: '2026-09-09T02:25:01Z'
   classification: recent_report

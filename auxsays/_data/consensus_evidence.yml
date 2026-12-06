@@ -135998,3 +135998,247 @@ evidence:
   title_dedup_sha256: 056e80c6ea6c2e16ed8c5b0a27ea42a946f9a36ac7440a457050177d4f95d008
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-25-001-21151-adobe-community-bug-report-https-community-adobe-com-questions-9-some-pdf-attachments-on-outlook-not-opening-on-acrobat-154
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.21151
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/some-pdf-attachments-on-outlook-not-opening-on-acrobat-1548968
+  parent_title: Some PDF attachments on Outlook not opening on Acrobat
+  report_title: Some PDF attachments on Outlook not opening on Acrobat
+  report_text_excerpt: '...issue with the current version of Adobe Acrobat. The version is Adobe Acrobat (64-bit) (25.001.21151). It is installed on Windows 11 23H2. Some are not affected by this. We have already tried changing settings on Acrobat (such as Security, protected view etc). Settings...'
+  captured_at: '2026-12-06T20:27:37Z'
+  source_date: '2026-02-06'
+  target_release_date: '2026-02-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.21151
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1a898f4d0ac0585c6197a62d10c0e427d307a0a70893fb576df602b2941b03e9
+  title_dedup_sha256: ec817abcd85a4e81f0871e24c5ad1187432db346d55a9387f9d23a18a54f4401
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-install-of-acrobat-dc-from-cc-menu-fails-1309404
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/install-of-acrobat-dc-from-cc-menu-fails-1309404
+  parent_title: install of Acrobat DC from CC menu fails
+  report_title: install of Acrobat DC from CC menu fails
+  report_text_excerpt: '...s) ----------- Payload: Adobe Acrobat DC 17.9.20058.0 Acrobat DC/Acrobat DC Installer.pkg_17.009.20058 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer...'
+  captured_at: '2026-12-06T20:49:46Z'
+  source_date: '2017-08-17'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.009.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9436b234b7508dd8c3100e3a3e8a15994a2274cdd00c03f5866cda7c3d71f4e1
+  title_dedup_sha256: 33dae6a215c6cb0380b192f70d29bf185ddd72fde2b8c40eaa9c4fbd747ed3d1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-anyone-knows-how-to-fix-acrobat-cc-install-1310836
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/anyone-knows-how-to-fix-acrobat-cc-install-1310836
+  parent_title: Anyone knows how to fix Acrobat CC install?
+  report_title: Anyone knows how to fix Acrobat CC install?
+  report_text_excerpt: '...s) ----------- Payload: Adobe Acrobat DC 17.9.20058.0 Acrobat DC/Acrobat DC Installer.pkg_17.009.20058 ----------- ERROR: DW006: Apple Package failed to install successfully. ERROR: DW003: Third party payload installer...'
+  captured_at: '2026-12-06T20:49:46Z'
+  source_date: '2017-09-05'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.009.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9436b234b7508dd8c3100e3a3e8a15994a2274cdd00c03f5866cda7c3d71f4e1
+  title_dedup_sha256: ff609e85149fd676b4515dc4887433c7912f5d3d8fc31964b8a6f3295fc1e3cb
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-12-32bit-mapibroker-has-stopped-responding-1510832
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/32bit-mapibroker-has-stopped-responding-1510832
+  parent_title: 32bit MAPIbroker has stopped responding
+  report_title: 32bit MAPIbroker has stopped responding
+  report_text_excerpt: '32bit MAPIbroker has stopped responding Hello, I''m seeing a few users here have this issue. We are running the latest versions of Adobe and Office, I have checked for updates on both. Office 2016 H&B: 1706 8229.2103 Adobe Reader: 17.9.20058 Steps to Reproduce: 1) Launch both...'
+  captured_at: '2026-12-06T20:49:46Z'
+  source_date: '2017-07-20'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.9.20058
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 04391119140fa22f4fa2ad1fe32fdf2ead44a45fefdf30afaf4f4bcd71ca7b05
+  title_dedup_sha256: 8ff514bdb31700f418a1f2ff881cbbab7fede71b1db2cb5b35da4044708770d9
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-12-printer-options-box-adobe-reader-dc-1510926
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/printer-options-box-adobe-reader-dc-1510926
+  parent_title: Printer Options Box Adobe Reader DC
+  report_title: Printer Options Box Adobe Reader DC
+  report_text_excerpt: Printer Options Box Adobe Reader DC Hello. New here right now lol. I just started using Adobe Acrobat Reader DC more in the last 6 months downloading User Guides for products and programs etc. I have Version 17.009.20058 Windows 10 Anniversary 1607 latest version Desktop....
+  captured_at: '2026-12-06T20:49:46Z'
+  source_date: '2017-07-12'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.009.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b77935bba3f09d2cd11a5899a5cf7a4d89627fe300b8652328bebf1f76dbc179
+  title_dedup_sha256: d6a6593e5e10334bc86191dfdf82df30297e8d011895c22b4d07361417daf16b
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-crashes-on-macos-10-12-1308755
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-on-macos-10-12-1308755
+  parent_title: Adobe Acrobat DC crashes on MacOs 10.12
+  report_title: Adobe Acrobat DC crashes on MacOs 10.12
+  report_text_excerpt: Adobe Acrobat DC crashes on MacOs 10.12 Version 17.009.20058 with MacOs 10.12.06 After reboot, désinstallation, ré-installation re-reboot, Acrobat still starts and then crashes. The rainbow wheel rotates endlessly... any ideas ? Thanks !
+  captured_at: '2026-12-06T20:49:46Z'
+  source_date: '2017-08-20'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.009.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f5e45d334085b2d24e0f1c06424cc78034c6f4888e2605dcf1856c7bb9a03c61
+  title_dedup_sha256: 4587d7c00989c1ab610f651ee0aa5ba780473e5013d6689a31327fdafd2ff46f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-installazione-certificato-firma-digitale-business-key-info
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/installazione-certificato-firma-digitale-business-key-infocamere-su-acrobat-1308243
+  parent_title: installazione certificato firma digitale business key infocamere su Acrobat
+  report_title: installazione certificato firma digitale business key infocamere su Acrobat
+  report_text_excerpt: '...you are using? Silvia Antonini: adobe acrobat reader Silvia Antonini: versione 17.009.20058 Ravi Kumar: I''m sorry unfortunately we don''t have support for this product on Chat or on Call, we have support for this application only on forums. Silvia Antonini: I sent...'
+  captured_at: '2026-12-06T20:49:46Z'
+  source_date: '2017-08-01'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.009.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7466f9eece94106728dcd1b0e4f12941888e18f048b56e797b98c2b0397258d9
+  title_dedup_sha256: e5568851eabd396f6fa66907dc95dc96aab738da944371af55bfed9b297e86ad
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14303
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14303
+  parent_title: 'macOS: OBS hangs for good when an RTMP output is stopped or destroyed during a reconnect attempt (pthread_join of a connect thread that detaches itself)'
+  report_title: 'macOS: OBS hangs for good when an RTMP output is stopped or destroyed during a reconnect attempt (pthread_join of a connect thread that detaches itself)'
+  report_text_excerpt: 'ther ### OBS Studio Version (Other) 33.0.0 (both hangs). The code involved is the same in 33.0.3 and on master as of 2026-12-06. ### OBS Studio Log URL Not uploaded: the two hangs are in logs that each run for days or weeks. The lines that matter are quoted below, and I can uploa'
+  captured_at: '2026-12-06T22:14:44Z'
+  source_date: '2026-12-06'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 4a07adc43602d393aa34c8e16d36f52f6e0ed2e7f5b300320f72d2dbf8ed0152
+  title_dedup_sha256: 6e840ca87a2d377aac04f2bcf8b9ead8ccc6833d380e19a6baeccc0f013c15bc
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
