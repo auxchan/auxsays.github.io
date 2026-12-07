@@ -136242,3 +136242,1146 @@ evidence:
   title_dedup_sha256: 6e840ca87a2d377aac04f2bcf8b9ead8ccc6833d380e19a6baeccc0f013c15bc
   issue_bucket: crash or stability problems
   facts_rule_version: v1
+- id: acrobat-25-001-20844-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-x64-crashing-1305673
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20844
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-x64-crashing-1305673
+  parent_title: Adobe Acrobat Pro (x64) Crashing
+  report_title: Adobe Acrobat Pro (x64) Crashing
+  report_text_excerpt: '...Pro (x64) keeps crashing when I attempt to either open a .PDF file or try to open the app directly. I''ve already uninstalled, ran the cleaner, rebooted, and reinstalled the latest version from Adobe website. The issue still persists. App version: 25.001.20844 Platform:...'
+  captured_at: '2026-12-07T03:44:46Z'
+  source_date: '2025-11-13'
+  target_release_date: '2025-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20844
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f51e92fe31b3f856be7e4b4ef8dbb8e5ff4d2025874849787d441980b989bc25
+  title_dedup_sha256: 2eb4fbe9fa4a0df29a07aeeb600c370342cfb34620d1af0c6b7d4a28e2819ab2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20063-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-has-begun-to-crash-all-the-time-1232718
+  product_id: adobe-acrobat-pro
+  update_version: 18.011.20063
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-has-begun-to-crash-all-the-time-1232718
+  parent_title: Acrobat Pro DC has begun to crash all the time
+  report_title: Acrobat Pro DC has begun to crash all the time
+  report_text_excerpt: '...Pro DC quit unexpectedly. Click reopen to open the application again. This report will be sent to Apple automatically." Everything was working fine yesterday. I''m running Mac OS 10.11.6 and cannot upgrade my OS due to the age of my machine. Acrobat version is 18.011.20063...'
+  captured_at: '2026-12-07T03:44:46Z'
+  source_date: '2018-11-15'
+  target_release_date: '2018-09-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 18.011.20063
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 17ca1028c447321ddea7ca27b4f93323005c39b795a2681587978ce5ecd05a21
+  title_dedup_sha256: 9b4a027ba5b4ec113d65e6e815b8c6dbaf05da194020a4a3c2829550627cd3e1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-010-20060-adobe-community-bug-report-https-community-adobe-com-questions-617-updating-acrobat-to-current-fails-465694
+  product_id: adobe-acrobat-reader
+  update_version: 15.010.20060
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-617/updating-acrobat-to-current-fails-465694
+  parent_title: Updating Acrobat to current fails
+  report_title: Updating Acrobat to current fails
+  report_text_excerpt: '...Env: XPC_FLAGS=0x0 Apr 15 08:37:19 sql-01 Installer[75497]: Adobe Acrobat DC (15.010.20060) Installation Log Apr 15 08:37:19 sql-01 Installer[75497]: Opened from: /Volumes/AcrobatDCUpd1501020060/AcrobatDCUpd1501020060.pkg Apr 15 08:37:19 sql-01 Installer[75497]:...'
+  captured_at: '2026-12-07T04:10:03Z'
+  source_date: '2016-04-15'
+  target_release_date: '2016-03-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.010.20060
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 44b0d87473f7fef2d1e653bd4ede9cdc62bfff8ad650d90c50bc02746b136a8d
+  title_dedup_sha256: f1e84b492b6e5a3ec4df36b99e707245279568be0ba936553f49dfdd70c93ba8
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-010-20059-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-crashes-windows-word-2016-on-windows-10-599277
+  product_id: adobe-acrobat-reader
+  update_version: 15.010.20059
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/acrobat-crashes-windows-word-2016-on-windows-10-599277
+  parent_title: Acrobat crashes Windows Word 2016 on Windows 10
+  report_title: Acrobat crashes Windows Word 2016 on Windows 10
+  report_text_excerpt: '...and offers to uninstall the Acrobat plugin. It also does the same thing when I try to create a PDF by right clicking and using the convert to PDF on the contest menu. Windows 10 version 1511, OS Build 10586.104 Distiller API 15.10.0056.167 Acrobat Version 15.010.20059'
+  captured_at: '2026-12-07T04:10:03Z'
+  source_date: '2016-02-26'
+  target_release_date: '2016-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.010.20059
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 331bccb3a4c38db381ed83e563391e80cdef3f7937baa09bc44a8ab0aa73c3f4
+  title_dedup_sha256: 030cdfe954b89042be320573f03b456c2fb0c1e1099c7b1bf0b63ed7d8978f5c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637095
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637095
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Follow-up on #7055959: Studio Display XDR still cannot select 5K at 120 Hz on 621.47 on my Lenovo 83DE (RTX 4090 Laptop GPU, Windows 11 build 26300). On 621.47, 5120 × 2880 topped out at 60 Hz, while 3840 × 2160 at 120 Hz was available. Rolling back to 617.71 on the same setup...'
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-12-06T20:14:38Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Follow-up on #7055959: Studio Display XDR still cannot select 5K at 120 Hz on 621.47 on my Lenovo 83DE (RTX 4090 Laptop GPU, Windows 11 build 26300). On 621.47, 512...'
+  excerpt_norm_sha256: 1252f17da8b0ea5618cbd330df272d0f96531b35496b533b632fdc56b48bdf1f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637094
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637094
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[Driver Regression][621.47] Main DisplayPort monitor briefly goes black when DRM video playback starts/stops (Apple Music, Firefox) - fine on 617.42 GPU: Gigabyte GeForce RTX 5070 Ti WINDFORCE OC V2 16G (GV-N507TWF3OCV2-16GD), VBIOS 98.03.58.40.A8 CPU: AMD Ryzen 7 5700X...'
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-12-06T20:09:33Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[Driver Regression][621.47] Main DisplayPort monitor briefly goes black when DRM video playback starts/sto...'
+  excerpt_norm_sha256: 93c7b7d50a113afecdfc2377b7d9924ba104a127b35c535b95e9e6d598ff964b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3636975
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636975
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Recurring LiveKernelEvent 193 (0x80E) on RTX 5070 System specifications: - GPU: MSI RTX 5070 Gaming Trio OC - CPU: Intel Core i9-9900K - Motherboard: MSI MEG Z390 ACE - OS: Windows 11 Pro, build 26300.2.0.0.256.48 - NVIDIA driver: 621.47 - Two monitors with identical display...'
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-12-05T22:27:23Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...SI MEG Z390 ACE - OS: Windows 11 Pro, build 26300.2.0.0.256.48 - NVIDIA driver: 621.47 - Two monitors with identical display settings - G-SYNC disabled Issue descrip...'
+  excerpt_norm_sha256: 60d20e4c81c15a03bc9ec391ac327f4e8659d8fcffd6a71494a265bd49317b87
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3636860
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636860
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: What is the current status of the shader compiling issue affecting various Unreal Engine 5 games since the GeForce 621 driver branch? We are now on version 621.47 and still nothing has changed. Several Unreal Engine 5 games—in my case, Hellblade 2, Silent Hill f, and The...
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-12-05T17:49:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...nreal Engine 5 games since the GeForce 621 driver branch? We are now on version 621.47 and still nothing has changed. Several Unreal Engine 5 games—in my case, Hellbl...'
+  excerpt_norm_sha256: 5a3ef0c90e67226a4cdeef62ea52ab5c2c76db0ba90243df5fa0141a495c1efa
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637094
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637094
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[Driver Regression][621.47] Main DisplayPort monitor briefly goes black when DRM video playback starts/stops (Apple Music, Firefox) - fine on 617.42 GPU: Gigabyte GeForce RTX 5070 Ti WINDFORCE OC V2 16G (GV-N507TWF3OCV2-16GD), VBIOS 98.03.58.40.A8 CPU: AMD Ryzen 7 5700X...'
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-12-06T20:09:33Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...oes black when DRM video playback starts/stops (Apple Music, Firefox) - fine on 617.42 GPU: Gigabyte GeForce RTX 5070 Ti WINDFORCE OC V2 16G (GV-N507TWF3OCV2-16GD), V...'
+  excerpt_norm_sha256: 93c7b7d50a113afecdfc2377b7d9924ba104a127b35c535b95e9e6d598ff964b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3636860
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636860
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: What is the current status of the shader compiling issue affecting various Unreal Engine 5 games since the GeForce 621 driver branch? We are now on version 621.47 and still nothing has changed. Several Unreal Engine 5 games—in my case, Hellblade 2, Silent Hill f, and The...
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-12-05T17:49:49Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...y 2—do not work with a 621 driver. However, if I roll back to a 617 driver like 617.42, the games work again and are able to load and compile shaders normally. And pl...'
+  excerpt_norm_sha256: 5a3ef0c90e67226a4cdeef62ea52ab5c2c76db0ba90243df5fa0141a495c1efa
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-64-nvidia-forum-comment-3623803
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.64'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623803
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: I just installed 616.64, the flickers are a little less frequent but still noticeable and it's driving me crazy. And this suggestion for "Operating System Issues - To work around, open the NVIDIA Control Panel -> Change Resolution page, select "Use NVIDIA color settings," then...
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-04T12:41:41Z'
+  target_release_date: '2026-09-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.64'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.64'
+  matched_field: report_text
+  matched_context: I just installed 616.64, the flickers are a little less frequent but still noticeable and it's driving...
+  excerpt_norm_sha256: 8f0aae88d263e508788509fd640d05c04c7b0ff31325ad2e5bc52b660062f80e
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-64-nvidia-forum-comment-3623783
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.64'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623783
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: 616.64 update still didn't fixed the flickering! rolling back to 610.88!
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-04T11:47:21Z'
+  target_release_date: '2026-09-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.64'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.64'
+  matched_field: report_text
+  matched_context: 616.64 update still didn't fixed the flickering! rolling back to 610.88!
+  excerpt_norm_sha256: ed1d2857a9ddec5509916bf91ee8a4872990204a865f4b8c1073a8934b2ba7a9
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3623320
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623320
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: After updating to GeForce Game Ready Driver 616.56, I experienced screen flickering. Changing the Output color depth to 10 bpc in NVIDIA Control Panel fixed the issue for me.
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-02T04:31:48Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: After updating to GeForce Game Ready Driver 616.56, I experienced screen flickering. Changing the Output color depth to 10 bpc in...
+  excerpt_norm_sha256: da38b4eaca2b70905fc190f56f6c248b27eaf56920fc45e4432b1779cff2521f
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3622094
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3622094
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Screen flickering with 616.56 Since updating to driver 616.56, my screen has started flickering, especially in Chromium-based applications like Google Chrome and Microsoft Edge, I've also experienced this issue on the desktop. Reverting to driver 610.88 resolves the problem....
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-08-27T00:34:05Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: Screen flickering with 616.56 Since updating to driver 616.56, my screen has started flickering, especially i...
+  excerpt_norm_sha256: b8f7bbc41beb73db30bf6ddebc29d327e5e9a6b6bb7a4847fa1cbfe42ec05ee1
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3623933
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623933
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: same on a rxt 3060 with 616.56, beautiful flickers, loving it
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-04T22:06:18Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: same on a rxt 3060 with 616.56, beautiful flickers, loving it
+  excerpt_norm_sha256: 5c9980361e843ae404f8d129f43878c6544bbe4960663ee4c3f608882b3657df
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3623535
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623535
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Hi, I have an RTX 5070 Ti and I’m using driver version 616.56. I’ve noticed some occasional small flickering, especially when using Chrome. Sometimes the taskbar icons change color and become darker or more orange for a moment. The weird thing is that as soon as I move my...
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-03T08:47:57Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: Hi, I have an RTX 5070 Ti and I’m using driver version 616.56. I’ve noticed some occasional small flickering, especially when using Chrome. S...
+  excerpt_norm_sha256: d4ebe75a61e615cd17580d4b4433a9f71c02952fe2f2a4db3c7db4b37626832a
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3622094
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3622094
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Screen flickering with 616.56 Since updating to driver 616.56, my screen has started flickering, especially in Chromium-based applications like Google Chrome and Microsoft Edge, I've also experienced this issue on the desktop. Reverting to driver 610.88 resolves the problem....
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-08-27T00:34:05Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...soft Edge, I''ve also experienced this issue on the desktop. Reverting to driver 610.88 resolves the problem. There are numerous reports of this exact same issue on Re...'
+  excerpt_norm_sha256: b8f7bbc41beb73db30bf6ddebc29d327e5e9a6b6bb7a4847fa1cbfe42ec05ee1
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3623783
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623783
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: 616.64 update still didn't fixed the flickering! rolling back to 610.88!
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-04T11:47:21Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: 616.64 update still didn't fixed the flickering! rolling back to 610.88!
+  excerpt_norm_sha256: ed1d2857a9ddec5509916bf91ee8a4872990204a865f4b8c1073a8934b2ba7a9
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3623852
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623852
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Yes i reverted back to 610.88 which is working fine. Going to skip the latest updates until they fix the issue
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-04T15:25:04Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: Yes i reverted back to 610.88 which is working fine. Going to skip the latest updates until they fix the issu...
+  excerpt_norm_sha256: 639f9a84ab7c97a14c1a5995cbb2097d25203d589d49233af00a013e26ae51f8
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3623469
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623469
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: same issue here on a RTX 4060 laptop - switched back to the previous driver 610.88 fixed it for me!
+  captured_at: '2026-12-07T05:20:10Z'
+  source_date: '2026-09-02T20:09:59Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: same issue here on a RTX 4060 laptop - switched back to the previous driver 610.88 fixed it for me!
+  excerpt_norm_sha256: b4296be9c158f65e3afa76085f38485e755d63c5c0f4a4b8c2275d98fccfb9c7
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637095
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637095
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Follow-up on #7055959: Studio Display XDR still cannot select 5K at 120 Hz on 621.47 on my Lenovo 83DE (RTX 4090 Laptop GPU, Windows 11 build 26300). On 621.47, 5120 × 2880 topped out at 60 Hz, while 3840 × 2160 at 120 Hz was available. Rolling back to 617.71 on the same setup...'
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-12-06T20:14:38Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Follow-up on #7055959: Studio Display XDR still cannot select 5K at 120 Hz on 621.47 on my Lenovo 83DE (RTX 4090 Laptop GPU, Windows 11 build 26300). On 621.47, 512...'
+  excerpt_norm_sha256: 1252f17da8b0ea5618cbd330df272d0f96531b35496b533b632fdc56b48bdf1f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637094
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637094
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[Driver Regression][621.47] Main DisplayPort monitor briefly goes black when DRM video playback starts/stops (Apple Music, Firefox) - fine on 617.42 GPU: Gigabyte GeForce RTX 5070 Ti WINDFORCE OC V2 16G (GV-N507TWF3OCV2-16GD), VBIOS 98.03.58.40.A8 CPU: AMD Ryzen 7 5700X...'
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-12-06T20:09:33Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[Driver Regression][621.47] Main DisplayPort monitor briefly goes black when DRM video playback starts/sto...'
+  excerpt_norm_sha256: 93c7b7d50a113afecdfc2377b7d9924ba104a127b35c535b95e9e6d598ff964b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3636975
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636975
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Recurring LiveKernelEvent 193 (0x80E) on RTX 5070 System specifications: - GPU: MSI RTX 5070 Gaming Trio OC - CPU: Intel Core i9-9900K - Motherboard: MSI MEG Z390 ACE - OS: Windows 11 Pro, build 26300.2.0.0.256.48 - NVIDIA driver: 621.47 - Two monitors with identical display...'
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-12-05T22:27:23Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...SI MEG Z390 ACE - OS: Windows 11 Pro, build 26300.2.0.0.256.48 - NVIDIA driver: 621.47 - Two monitors with identical display settings - G-SYNC disabled Issue descrip...'
+  excerpt_norm_sha256: 60d20e4c81c15a03bc9ec391ac327f4e8659d8fcffd6a71494a265bd49317b87
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3636860
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636860
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: What is the current status of the shader compiling issue affecting various Unreal Engine 5 games since the GeForce 621 driver branch? We are now on version 621.47 and still nothing has changed. Several Unreal Engine 5 games—in my case, Hellblade 2, Silent Hill f, and The...
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-12-05T17:49:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...nreal Engine 5 games since the GeForce 621 driver branch? We are now on version 621.47 and still nothing has changed. Several Unreal Engine 5 games—in my case, Hellbl...'
+  excerpt_norm_sha256: 5a3ef0c90e67226a4cdeef62ea52ab5c2c76db0ba90243df5fa0141a495c1efa
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637094
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637094
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[Driver Regression][621.47] Main DisplayPort monitor briefly goes black when DRM video playback starts/stops (Apple Music, Firefox) - fine on 617.42 GPU: Gigabyte GeForce RTX 5070 Ti WINDFORCE OC V2 16G (GV-N507TWF3OCV2-16GD), VBIOS 98.03.58.40.A8 CPU: AMD Ryzen 7 5700X...'
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-12-06T20:09:33Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...oes black when DRM video playback starts/stops (Apple Music, Firefox) - fine on 617.42 GPU: Gigabyte GeForce RTX 5070 Ti WINDFORCE OC V2 16G (GV-N507TWF3OCV2-16GD), V...'
+  excerpt_norm_sha256: 93c7b7d50a113afecdfc2377b7d9924ba104a127b35c535b95e9e6d598ff964b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3636860
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3636860
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: What is the current status of the shader compiling issue affecting various Unreal Engine 5 games since the GeForce 621 driver branch? We are now on version 621.47 and still nothing has changed. Several Unreal Engine 5 games—in my case, Hellblade 2, Silent Hill f, and The...
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-12-05T17:49:49Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...y 2—do not work with a 621 driver. However, if I roll back to a 617 driver like 617.42, the games work again and are able to load and compile shaders normally. And pl...'
+  excerpt_norm_sha256: 5a3ef0c90e67226a4cdeef62ea52ab5c2c76db0ba90243df5fa0141a495c1efa
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3622094
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3622094
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Screen flickering with 616.56 Since updating to driver 616.56, my screen has started flickering, especially in Chromium-based applications like Google Chrome and Microsoft Edge, I've also experienced this issue on the desktop. Reverting to driver 610.88 resolves the problem....
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-08-27T00:34:05Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: Screen flickering with 616.56 Since updating to driver 616.56, my screen has started flickering, especially i...
+  excerpt_norm_sha256: b8f7bbc41beb73db30bf6ddebc29d327e5e9a6b6bb7a4847fa1cbfe42ec05ee1
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3623933
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623933
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: same on a rxt 3060 with 616.56, beautiful flickers, loving it
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-09-04T22:06:18Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: same on a rxt 3060 with 616.56, beautiful flickers, loving it
+  excerpt_norm_sha256: 5c9980361e843ae404f8d129f43878c6544bbe4960663ee4c3f608882b3657df
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3623535
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623535
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Hi, I have an RTX 5070 Ti and I’m using driver version 616.56. I’ve noticed some occasional small flickering, especially when using Chrome. Sometimes the taskbar icons change color and become darker or more orange for a moment. The weird thing is that as soon as I move my...
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-09-03T08:47:57Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: Hi, I have an RTX 5070 Ti and I’m using driver version 616.56. I’ve noticed some occasional small flickering, especially when using Chrome. S...
+  excerpt_norm_sha256: d4ebe75a61e615cd17580d4b4433a9f71c02952fe2f2a4db3c7db4b37626832a
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3623320
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623320
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: After updating to GeForce Game Ready Driver 616.56, I experienced screen flickering. Changing the Output color depth to 10 bpc in NVIDIA Control Panel fixed the issue for me.
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-09-02T04:31:48Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: After updating to GeForce Game Ready Driver 616.56, I experienced screen flickering. Changing the Output color depth to 10 bpc in...
+  excerpt_norm_sha256: da38b4eaca2b70905fc190f56f6c248b27eaf56920fc45e4432b1779cff2521f
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3622094
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3622094
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Screen flickering with 616.56 Since updating to driver 616.56, my screen has started flickering, especially in Chromium-based applications like Google Chrome and Microsoft Edge, I've also experienced this issue on the desktop. Reverting to driver 610.88 resolves the problem....
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-08-27T00:34:05Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...soft Edge, I''ve also experienced this issue on the desktop. Reverting to driver 610.88 resolves the problem. There are numerous reports of this exact same issue on Re...'
+  excerpt_norm_sha256: b8f7bbc41beb73db30bf6ddebc29d327e5e9a6b6bb7a4847fa1cbfe42ec05ee1
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3623783
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623783
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: 616.64 update still didn't fixed the flickering! rolling back to 610.88!
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-09-04T11:47:21Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: 616.64 update still didn't fixed the flickering! rolling back to 610.88!
+  excerpt_norm_sha256: ed1d2857a9ddec5509916bf91ee8a4872990204a865f4b8c1073a8934b2ba7a9
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3623852
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623852
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: Yes i reverted back to 610.88 which is working fine. Going to skip the latest updates until they fix the issue
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-09-04T15:25:04Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: Yes i reverted back to 610.88 which is working fine. Going to skip the latest updates until they fix the issu...
+  excerpt_norm_sha256: 639f9a84ab7c97a14c1a5995cbb2097d25203d589d49233af00a013e26ae51f8
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3623469
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/589999/screen-flickering-with-61656/?comment=3623469
+  parent_title: Screen flickering with 616.56
+  report_title: Screen flickering with 616.56
+  report_text_excerpt: same issue here on a RTX 4060 laptop - switched back to the previous driver 610.88 fixed it for me!
+  captured_at: '2026-12-07T05:22:12Z'
+  source_date: '2026-09-02T20:09:59Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: same issue here on a RTX 4060 laptop - switched back to the previous driver 610.88 fixed it for me!
+  excerpt_norm_sha256: b4296be9c158f65e3afa76085f38485e755d63c5c0f4a4b8c2275d98fccfb9c7
+  title_dedup_sha256: 944eb9e96ff8ad746cb899ebba312e9f8cb4d63b9ce76fc6e1e8bdebfb8fe601
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: obs-studio-33-0-1-github-issue-14305
+  product_id: obs-studio
+  update_version: 33.0.1
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14305
+  parent_title: VLC Plugin freezing randomlly with hls segmenter
+  report_title: VLC Plugin freezing randomlly with hls segmenter
+  report_text_excerpt: '### Operating System Info Windows 11 ### Other OS _No response_ ### OBS Studio Version 33.0.1 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL https://obsproject.com/logs/wOutzmOrAFSzc6VO ### OBS Studio Crash Log URL _No response_ ### Expected Behavior VLC s'
+  captured_at: '2026-12-07T05:33:05Z'
+  source_date: '2026-12-07'
+  patch_version_matched: true
+  matched_version: 33.0.1
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 091027f757c39a7994f98535e990cd362ae5925ed2416e993b42fefa081cf7e2
+  title_dedup_sha256: 916366696272b534cf46e4c08f34dbe12b43eb6bd6bd68400feac1b5e17b3892
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
+- id: obs-studio-33-0-0-github-issue-14304
+  product_id: obs-studio
+  update_version: 33.0.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14304
+  parent_title: 'macOS: OBS freezes when an RTMP output is stopped or torn down during a reconnect attempt'
+  report_title: 'macOS: OBS freezes when an RTMP output is stopped or torn down during a reconnect attempt'
+  report_text_excerpt: '26 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.0 ### OBS Studio Log URL https://obsproject.com/logs/uy3KBefBRWmcKdcx ### OBS Studio Crash Log URL _No response_ ### Expected Behavior After Twitch rejects the reconnects OBS either res'
+  captured_at: '2026-12-07T05:42:46Z'
+  source_date: '2026-12-06'
+  patch_version_matched: true
+  matched_version: 33.0.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 82428d1c7427265b2ca1ad65589bb1490e478eca5a00942964e33a78d3330c8c
+  title_dedup_sha256: e0b2f16d5db9c9d7ca513a2aac16f9b95b95bf22eb943bfb2a2f212241ee8780
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
+- id: obs-studio-33-0-0-github-issue-14303
+  product_id: obs-studio
+  update_version: 33.0.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14303
+  parent_title: 'macOS: OBS hangs for good when an RTMP output is stopped or destroyed during a reconnect attempt (pthread_join of a connect thread that detaches itself)'
+  report_title: 'macOS: OBS hangs for good when an RTMP output is stopped or destroyed during a reconnect attempt (pthread_join of a connect thread that detaches itself)'
+  report_text_excerpt: '26 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.0 (both hangs). The code involved is the same in 33.0.3 and on master as of 2026-12-06. ### OBS Studio Log URL Not uploaded: the two hangs are in logs that each run for days or weeks. T'
+  captured_at: '2026-12-07T05:42:46Z'
+  source_date: '2026-12-06'
+  patch_version_matched: true
+  matched_version: 33.0.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 9065ce73c773f8f5cf143b26211ff926c5badffd3ad84bd4ce26333ec21cc2a3
+  title_dedup_sha256: 6e840ca87a2d377aac04f2bcf8b9ead8ccc6833d380e19a6baeccc0f013c15bc
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1

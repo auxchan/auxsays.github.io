@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-06T15:26:27Z",
+    "at": "2026-12-07T05:19:22Z",
     "outcome": "ok",
-    "requests": 10
+    "requests": 13
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,6 +117,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T05:19:22Z",
+        "queued_at": "2026-12-07T05:19:22Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -138,29 +144,155 @@
         ]
       ]
     },
+    "588913": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1785317555,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T05:19:22Z",
+        "queued_at": "2026-12-07T05:19:22Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
+      "title_versions": [
+        "610.62"
+      ],
+      "window": []
+    },
     "589999": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
+      "coverage": [
+        "older_comments_outside_window"
+      ],
       "created": 1787790845,
-      "deferred": {
-        "first_deferred_at": "2026-12-05T22:03:35Z",
-        "queued_at": "2026-12-05T22:03:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-07T05:20:02Z",
+      "gap_reasons": [],
+      "last_activity": 1796487592,
+      "last_read_at": "2026-12-07T05:20:02Z",
       "staff": false,
       "title": "Screen flickering with 616.56",
       "title_versions": [
         "616.56"
       ],
-      "window": []
+      "total_rows": 154,
+      "window": [
+        [
+          3636845,
+          1796487592
+        ],
+        [
+          3625884,
+          1789763967
+        ],
+        [
+          3625171,
+          1789303063
+        ],
+        [
+          3624088,
+          1788616747
+        ],
+        [
+          3623933,
+          1788559578
+        ],
+        [
+          3623892,
+          1788543668
+        ],
+        [
+          3623827,
+          1788530447
+        ],
+        [
+          3623803,
+          1788525701
+        ],
+        [
+          3623783,
+          1788522441
+        ],
+        [
+          3623770,
+          1788518623
+        ],
+        [
+          3623758,
+          1788514394
+        ],
+        [
+          3623551,
+          1788437386
+        ],
+        [
+          3623538,
+          1788426034
+        ],
+        [
+          3623535,
+          1788425277
+        ],
+        [
+          3623488,
+          1788398278
+        ],
+        [
+          3623482,
+          1788392479
+        ],
+        [
+          3623469,
+          1788379799
+        ],
+        [
+          3623466,
+          1788378673
+        ],
+        [
+          3623455,
+          1788376064
+        ],
+        [
+          3623401,
+          1788355836
+        ],
+        [
+          3623344,
+          1788331559
+        ],
+        [
+          3623339,
+          1788329266
+        ],
+        [
+          3623320,
+          1788323508
+        ],
+        [
+          3623314,
+          1788316894
+        ],
+        [
+          3623306,
+          1788312980
+        ]
+      ]
     },
     "590188": {
       "community_id": 39,
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T05:19:22Z",
+        "queued_at": "2026-12-07T05:19:22Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -248,12 +380,6 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
-      "deferred": {
-        "first_deferred_at": "2026-12-05T22:03:35Z",
-        "queued_at": "2026-12-05T22:03:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -376,7 +502,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -403,24 +529,6 @@
         ]
       ]
     },
-    "590759": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1789403037,
-      "deferred": {
-        "first_deferred_at": "2026-12-05T22:03:35Z",
-        "queued_at": "2026-12-05T22:03:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
-      "title_versions": [
-        "616.92"
-      ],
-      "window": []
-    },
     "591391": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -429,12 +537,6 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
-      "deferred": {
-        "first_deferred_at": "2026-12-05T22:03:35Z",
-        "queued_at": "2026-12-05T22:03:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1796327820,
@@ -555,6 +657,12 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T05:19:22Z",
+        "queued_at": "2026-12-07T05:19:22Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1796315132,
@@ -680,7 +788,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
@@ -860,7 +968,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
@@ -1146,7 +1254,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
@@ -1297,7 +1405,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1324,25 +1432,45 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
-      "deferred": {
-        "first_deferred_at": "2026-12-05T22:03:35Z",
-        "queued_at": "2026-12-05T22:03:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-03T20:55:49Z",
-      "gap_reasons": [
-        "no_overlap_and_previous_newest_gone"
-      ],
-      "last_activity": 1796451247,
-      "last_read_at": "2026-12-05T09:02:27Z",
+      "gap_reasons": [],
+      "last_activity": 1796607109,
+      "last_read_at": "2026-12-07T05:19:50Z",
       "staff": true,
       "title": "GeForce GRD 621.47 Feedback Thread (Released 12/1/26)",
       "title_versions": [
         "621.47"
       ],
-      "total_rows": 63,
+      "total_rows": 69,
       "window": [
+        [
+          3637095,
+          1796588078
+        ],
+        [
+          3637094,
+          1796587773
+        ],
+        [
+          3637032,
+          1796552039
+        ],
+        [
+          3636996,
+          1796525008
+        ],
+        [
+          3636975,
+          1796509643
+        ],
+        [
+          3636863,
+          1796493718
+        ],
+        [
+          3636860,
+          1796492989
+        ],
         [
           3636781,
           1796451247
@@ -1366,10 +1494,6 @@
         [
           3636674,
           1796384262
-        ],
-        [
-          3636639,
-          1796361905
         ],
         [
           3636629,
@@ -1418,30 +1542,6 @@
         [
           3636521,
           1796277706
-        ],
-        [
-          3636512,
-          1796274790
-        ],
-        [
-          3636507,
-          1796271660
-        ],
-        [
-          3636505,
-          1796269568
-        ],
-        [
-          3636492,
-          1796258369
-        ],
-        [
-          3636485,
-          1796253777
-        ],
-        [
-          3636481,
-          1796250285
         ]
       ]
     },
@@ -1450,6 +1550,12 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1796419961,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T05:19:22Z",
+        "queued_at": "2026-12-07T05:19:22Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-06T15:26:55Z",
       "gap_reasons": [],
       "last_activity": 1796420176,
@@ -1475,7 +1581,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
