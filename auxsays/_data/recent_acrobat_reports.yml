@@ -1142,6 +1142,26 @@ reports:
   window_start: '2018-10-02'
   window_version: 19.008.20071
 - attribution_state: not_established
+  captured_at: '2026-12-07T08:01:28Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|18.011.20058|18.011.20058
+  report_date: '2018-08-22'
+  report_excerpt: 'Adobe Acrobat DC crashes (almost) always after 2 files are opened. Hallo, ich habe
+    dieses Problem bisher so noch nirgends gefunden... vielleicht kann man mir hier weiterhelfen. Das
+    Problem tritt bei allen Versionen des neuesten Adobe Acrobat DC auf: Wenn ich 2 PDF Dateien...'
+  report_id: adobe-acrobat-pro:814bec2b3b2bab53
+  report_title: Adobe Acrobat DC crashes (almost) always after 2 files are opened.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-almost-always-after-2-files-are-opened-1229575
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20058
+  window_end: '2018-09-19'
+  window_start: '2018-08-14'
+  window_version: 18.011.20058
+- attribution_state: not_established
   captured_at: '2026-09-08T22:33:25Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -1640,6 +1660,46 @@ reports:
   window_end: '2025-11-20'
   window_start: '2025-11-13'
   window_version: 25.001.20918
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:24:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20643|25.001.20643
+  report_date: '2025-08-26'
+  report_excerpt: Distiller crashes when using watched folders I use watched folders to create PDFs from
+    .ps files, everything worked fine until last week, but this week Distiller crashes immediately. I
+    haven't changed any of the system settings, .joboptions preset settings, I haven't updated...
+  report_id: adobe-acrobat-reader:85ac94f07e17e53c
+  report_title: Distiller crashes when using watched folders
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/distiller-crashes-when-using-watched-folders-1304160
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20643
+  window_end: '2025-09-09'
+  window_start: '2025-08-25'
+  window_version: 25.001.20643
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:24:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20643|25.001.20643
+  report_date: '2025-08-26'
+  report_excerpt: Adobe Acrobat suddenly crashing I opened up a PDF this morning to organize some pages
+    and the AI pop-up windows started to come up, and the file crashed and closed. I have tried 10 different
+    PDFs, and the program crashes as soon as I start scrolling through the file. Any ideas...
+  report_id: adobe-acrobat-reader:646b85acf5b8f772
+  report_title: Adobe Acrobat suddenly crashing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-suddenly-crashing-1304170
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20643
+  window_end: '2025-09-09'
+  window_start: '2025-08-25'
+  window_version: 25.001.20643
 - attribution_state: not_established
   captured_at: '2026-11-27T08:45:06Z'
   classification: recent_report
@@ -2541,3 +2601,23 @@ reports:
   window_end: '2016-05-19'
   window_start: '2016-05-10'
   window_version: 15.016.20039
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:24:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.009.20079|15.009.20079
+  report_date: '2015-12-15'
+  report_excerpt: RdrCEF high cpu usage Good Morning. First of all, sorry for my low level of English.
+    A few days ago I installed Adobe Reader DC on all servers in my farm Citrix XenDesktop 7.6. Everything
+    started well but now I have problems with high CPU usage. I have seen that for each user...
+  report_id: adobe-acrobat-reader:d1694c9a515315ce
+  report_title: RdrCEF high cpu usage
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/rdrcef-high-cpu-usage-1507155
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.009.20079
+  window_end: '2016-01-12'
+  window_start: '2015-11-25'
+  window_version: 15.009.20079

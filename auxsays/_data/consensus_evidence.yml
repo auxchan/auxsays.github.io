@@ -137385,3 +137385,93 @@ evidence:
   title_dedup_sha256: 6e840ca87a2d377aac04f2bcf8b9ead8ccc6833d380e19a6baeccc0f013c15bc
   issue_bucket: crash or stability problems
   facts_rule_version: v1
+- id: acrobat-18-011-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-hangs-when-opening-files-on-corporate-net
+  product_id: adobe-acrobat-pro
+  update_version: 18.011.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-hangs-when-opening-files-on-corporate-network-but-not-at-home-1230859
+  parent_title: Adobe Acrobat DC hangs when opening files on corporate network but not at home
+  report_title: Adobe Acrobat DC hangs when opening files on corporate network but not at home
+  report_text_excerpt: Adobe Acrobat DC hangs when opening files on corporate network but not at home I have one MacBook Pro 13" with Touch Bar and I use Adobe Acrobat DC 18.011.20058. 1. I open Acrobat 2. I open a file, for example the latest, ot I make a new file 3. Beach ball comes up and Acrobat...
+  captured_at: '2026-12-07T08:01:28Z'
+  source_date: '2018-09-02'
+  target_release_date: '2018-08-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 18.011.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 45d3e5428dfc24a3784368a7e0c508ad9774dbf9f309d95551350880f891a140
+  title_dedup_sha256: 6add74d8bf25dfb99f9038101ac095eae609d31f7df9fdc2c65763335fde9859
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-18-011-20058-frequent-crashing-and-frequent-hid
+  product_id: adobe-acrobat-pro
+  update_version: 18.011.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-18-011-20058-frequent-crashing-and-frequent-hidden-dialog-requiring-me-to-kill-process-1230423
+  parent_title: Acrobat DC 18.011.20058 -- Frequent crashing, and frequent hidden dialog requiring me to kill process
+  report_title: Acrobat DC 18.011.20058 -- Frequent crashing, and frequent hidden dialog requiring me to kill process
+  report_text_excerpt: Acrobat DC 18.011.20058 -- Frequent crashing, and frequent hidden dialog requiring me to kill process Starting in the past few weeks, I've been having a lot of trouble with Acrobat Pro DC (18.011.20058). Specifically... - While marking up a pdf with comments, when I have two...
+  captured_at: '2026-12-07T08:01:28Z'
+  source_date: '2018-08-31'
+  target_release_date: '2018-08-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 18.011.20058
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 45a3fbae0c424e78f7728a709c2cae350d45d08b6a80afa6572e146701b371af
+  title_dedup_sha256: 54fe86fbe4419ed3352b99dc98b58486e84a25af23093e54371a47ee75296c2b
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6047593-not-able-to-create-teams-profiles
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6047593/not-able-to-create-teams-profiles
+  parent_title: not able to create teams profiles - Microsoft Q&A
+  report_title: not able to create teams profiles - Microsoft Q&A
+  report_text_excerpt: not able to create teams profiles I wanted to create a new account on my personal PC, as a login is required for the Teams app. I either misunderstood the "prove you're not a robot" verification (the "press and hold" step), or it didn't work correctly on my PC
+  captured_at: '2026-12-07T09:03:13Z'
+  source_date: '2026-10-23'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d6523f6336b0aa2e5da7112b9ec416bac4c20bacd4148890621d662fdef05a8e
+  title_dedup_sha256: a069666ac3c84c859e72becda66dd334124db05b8e69bc4dcbedd83af44afcfa
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
