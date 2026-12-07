@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-07T05:19:22Z",
+    "at": "2026-12-07T17:37:32Z",
     "outcome": "ok",
-    "requests": 13
+    "requests": 11
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -121,7 +121,7 @@
         "first_deferred_at": "2026-12-07T05:19:22Z",
         "queued_at": "2026-12-07T05:19:22Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
@@ -152,7 +152,7 @@
         "first_deferred_at": "2026-12-07T05:19:22Z",
         "queued_at": "2026-12-07T05:19:22Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -169,6 +169,12 @@
         "older_comments_outside_window"
       ],
       "created": 1787790845,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T17:37:32Z",
+        "queued_at": "2026-12-07T17:37:32Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-07T05:20:02Z",
       "gap_reasons": [],
       "last_activity": 1796487592,
@@ -291,7 +297,7 @@
         "first_deferred_at": "2026-12-07T05:19:22Z",
         "queued_at": "2026-12-07T05:19:22Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
@@ -380,6 +386,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T17:37:32Z",
+        "queued_at": "2026-12-07T17:37:32Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -502,7 +514,7 @@
         "first_deferred_at": "2026-12-06T15:26:27Z",
         "queued_at": "2026-12-06T15:26:27Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -529,6 +541,24 @@
         ]
       ]
     },
+    "590759": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1789403037,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T17:37:32Z",
+        "queued_at": "2026-12-07T17:37:32Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
+      "title_versions": [
+        "616.92"
+      ],
+      "window": []
+    },
     "591391": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -537,6 +567,12 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T17:37:32Z",
+        "queued_at": "2026-12-07T17:37:32Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1796327820,
@@ -661,7 +697,7 @@
         "first_deferred_at": "2026-12-07T05:19:22Z",
         "queued_at": "2026-12-07T05:19:22Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
@@ -784,12 +820,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-12-06T15:26:27Z",
-        "queued_at": "2026-12-06T15:26:27Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -964,12 +994,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-06T15:26:27Z",
-        "queued_at": "2026-12-06T15:26:27Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -1250,12 +1274,6 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-06T15:26:27Z",
-        "queued_at": "2026-12-06T15:26:27Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1401,12 +1419,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
-      "deferred": {
-        "first_deferred_at": "2026-12-06T15:26:27Z",
-        "queued_at": "2026-12-06T15:26:27Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1432,6 +1444,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-07T17:37:32Z",
+        "queued_at": "2026-12-07T17:37:32Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1796607109,
@@ -1554,7 +1572,7 @@
         "first_deferred_at": "2026-12-07T05:19:22Z",
         "queued_at": "2026-12-07T05:19:22Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-06T15:26:55Z",
       "gap_reasons": [],
@@ -1576,19 +1594,18 @@
     "593723": {
       "community_id": 39,
       "community_slug": "studio-drivers",
+      "coverage": [],
       "created": 1796523560,
-      "deferred": {
-        "first_deferred_at": "2026-12-06T15:26:27Z",
-        "queued_at": "2026-12-06T15:26:27Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-07T17:38:12Z",
+      "gap_reasons": [],
+      "last_activity": 1796523560,
+      "last_read_at": "2026-12-07T17:38:12Z",
       "staff": false,
       "title": "621.47 regression: DP2.1 MST hub (Club3D CSV-7330 / Realtek RTL2148) limited to HBR3-class modes, 4K",
       "title_versions": [
         "621.47"
       ],
+      "total_rows": 0,
       "window": []
     }
   }

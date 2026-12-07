@@ -5263,6 +5263,126 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
+  update_version: 25.001.20918
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-1506982
+  reason: missing_exact_patch_version_match
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20918
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/re-trying-to-combine-pdf-files-results-in-password-protected-message-1506992
+  reason: missing_product_attribution
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20918
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
+  reason: missing_exact_patch_version_match
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-vorschau-blockiert-datei-verschieben-bei-ueber-rdp-oder-citrix-gemappten-laufwerken-1623710
+  reason: missing_exact_patch_version_match
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-25-1-20982-0-crash-1623724
+  reason: missing_exact_patch_version_match
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/rouvrir-le-fichier-pdf-de-la-derniere-session-1623722
+  reason: missing_product_attribution
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-on-launch-macos-ventura-m3-pro-1620513
+  reason: wrong_product
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-new-version-export-docx-file-with-incorrect-format-1620542
+  reason: wrong_product
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bad-file-handler-when-trying-to-save-pdfs-1620653
+  reason: not_a_real_issue_report
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cant-completely-close-adobe-from-taskbar-1620491
+  reason: missing_product_attribution
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/proceso-adobecollabsync-exe-1621019
+  reason: missing_product_attribution
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/request-e-signtures-not-showing-since-recent-update-1620493
+  reason: wrong_product
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
   update_version: 25.001.20982
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -5792,6 +5912,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22182
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-after-opening-1659460
+  reason: wrong_product
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -28102,6 +28232,16 @@ rejections:
   run_id: 47284853051-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
+- product_id: obs-studio
+  update_version: 33.0.1
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14307
+  reason: generic_or_no_concrete_issue
+  run_id: 47860719228-1
+  first_seen: '2026-12-07'
+  last_seen: '2026-12-07'
 - product_id: obs-studio
   update_version: 33.0.2
   target_build: ''
