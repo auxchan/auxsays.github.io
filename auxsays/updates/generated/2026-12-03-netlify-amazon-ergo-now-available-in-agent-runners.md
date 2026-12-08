@@ -17,9 +17,9 @@ update_version: Amazon Ergo now available in Agent Runners
 update_logo_text: NET
 update_published_at: '2026-12-03T00:00:00Z'
 update_last_checked: '2026-12-03T22:45:50Z'
-source_last_checked: '2026-12-08T05:19:56Z'
-official_body_last_checked: '2026-12-08T05:19:56Z'
-record_last_updated: '2026-12-03T22:45:50Z'
+source_last_checked: '2026-12-08T20:25:40Z'
+official_body_last_checked: '2026-12-08T20:25:40Z'
+record_last_updated: '2026-12-08T20:25:40Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-07T00:15:03Z'
-  url: https://www.netlify.com/changelog/2026-12-03-amazon-ergo-agent-runners/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-07T07:18:34Z'
   url: https://www.netlify.com/changelog/2026-12-03-amazon-ergo-agent-runners/
   status: captured-from-official-html
@@ -96,13 +91,19 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-08T20:25:40Z'
+  url: https://www.netlify.com/changelog/2026-12-03-amazon-ergo-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 3, 2026 Amazon Ergo now available in Agent Runners agent runners\
   \ Amazon’s Ergo model is now available in Netlify Agent Runners through OpenCode. Ergo is an open-weight reasoning model\
   \ built for enterprise agents and software development, with a 1M-token context window and support for tool calling, making\
   \ it a good fit for multi-step coding tasks across larger codebases.\n\n\n Choose OpenCode as your agent and select Amazon\
   \ Ergo from the model picker to try it today. Learn more in docs .\n\n\n Previous: December 1, 2026 Visually edit previews\
-  \ in the Netlify dashboard Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\
-  \n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ in the Netlify dashboard Next: December 8, 2026 Netlify Server: announcing GA date and pricing Changelog\n\n Every Netlify\
+  \ release, in your inbox One short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the\
+  \ changelog via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
