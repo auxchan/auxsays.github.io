@@ -16,7 +16,8 @@ Doctrine (fail-closed, deterministic, no AI/manual dependency):
   announcement/release-note. Every gate failure records a precise `exclusion_reason`.
 - Edition attribution never guesses: bare "Acrobat"/"Adobe Acrobat"/"PDF app"/bare "Reader"
   fail closed; the opposite edition is `wrong_product`; only an explicit both-editions report
-  counts for both (with explicit `applicability`).
+  counts for both (with explicit `applicability`). A post whose text names no Acrobat product at
+  all is read by the forum category Adobe Community files it under (acrobat_category_attribution).
 - Official ingestion / release notes are NEVER counted as community evidence.
 """
 from __future__ import annotations
@@ -506,6 +507,47 @@ def acrobat_edition_attribution(text: str, product_id: str) -> tuple[bool, str, 
     return False, "", "", "missing_product_attribution"
 
 
+# FORUM CATEGORY. Adobe Community files every question under a product category, and the getTopics
+# record states it (`category.title`). People asking in the Acrobat Reader forum rarely write
+# "Acrobat Reader" in the post itself -- they write "PDF files open as blank pages since 15.023.20070"
+# -- so the text-only rule above refused them as `missing_product_attribution` even when they named
+# this exact build. The category is where the author filed the post: a platform fact, read, not
+# guessed from wording. Only the two categories that ARE the tracked product count; everything else
+# (Acrobat SDK, Acrobat Sign, Acrobat Reader Mobile, Enterprise & Teams, other apps) stays refused.
+#   "Acrobat"        -> the product with no edition: treated exactly like a bare "Acrobat" mention,
+#                       so the shared-DC-build rule and its Standard veto below decide, unchanged.
+#   "Acrobat Reader" -> Reader. On the Pro path it is the other edition (`wrong_product`).
+ACROBAT_FORUM_CATEGORY_EDITIONS: dict[str, str] = {
+    "acrobat": "",
+    "acrobat reader": READER_ID,
+}
+# An edition word the edition rules above did not resolve ("Adobe Pro", "this version of reader",
+# "Standard 2020"). The category is only consulted when the text names NO product; a text that names
+# an edition in words those rules do not recognise is not silent about it, and the category must not
+# overrule it. Fail closed: any such word keeps the refusal.
+_EDITION_WORD_RE = re.compile(r"\b(?:pro|standard|reader)\b", re.I)
+
+
+def acrobat_category_attribution(category: Any, text: str, product_id: str) -> tuple[str, str | None]:
+    """Edition from the post's forum category, for a report whose TEXT names no Acrobat product.
+
+    Returns ``(kind, reason)``: ``("edition", None)`` when the category is this edition,
+    ``("generic", "generic_acrobat_without_edition")`` for the Acrobat forum (the caller's
+    shared-build rule then decides), or ``("", reason)`` -- a refusal: ``wrong_product`` for the
+    other edition, ``missing_product_attribution`` for any other or missing category, or a text that
+    names an edition in words the edition rules do not recognise.
+    """
+    key = " ".join(str(category or "").lower().split())
+    if key not in ACROBAT_FORUM_CATEGORY_EDITIONS or _EDITION_WORD_RE.search(text or ""):
+        return "", "missing_product_attribution"
+    edition = ACROBAT_FORUM_CATEGORY_EDITIONS[key]
+    if not edition:
+        return "generic", "generic_acrobat_without_edition"
+    if edition == product_id:
+        return "edition", None
+    return "", "wrong_product"
+
+
 def acrobat_strong_issue_match(text: str) -> bool:
     lowered = (text or "").lower()
     if not ACROBAT_STRONG_ISSUE_RE.search(lowered) and not any(
@@ -812,10 +854,38 @@ def adobe_community_search_candidates(
 def _algolia_search_queries(edition: dict[str, Any], version: str) -> list[str]:
     """Exact-version, product-constrained Algolia queries (quoted so the token is matched as
     a phrase). No site: operator is needed -- the anonymous searchToken already scopes the
-    index to the Adobe community forums."""
-    queries = [f'"{version}" "{product}"' for product in edition["query_products"]]
-    queries.append(f'"{version}"')
+    index to the Adobe community forums.
+
+    Three queries, the same number as before, so Adobe requests per record do not change:
+      1. the build + this edition's name          ("26.003.22110" "Acrobat Pro")
+      2. the build alone                          ("26.003.22110")
+      3. the build as Acrobat's Help > About box prints it ("2026.003.22110")
+    The third used to be a second product phrase ("Adobe Acrobat Pro"), which only ever matches
+    a subset of query 1. People paste the about-box string, and the acceptance matcher already
+    accepts it as this build (acrobat_version_aliases), but the search was never asked for it:
+    for 26.003.22110 the about-box query returned 61 posts and its first eight shared none with
+    the canonical query's first eight.
+    """
+    queries = [f'"{version}" "{edition["query_products"][0]}"', f'"{version}"']
+    help_about = acrobat_version_aliases(version)[:1]  # "20YY.mmm.ttttt"; () for a non-DC version
+    queries.extend(f'"{alias}"' for alias in help_about)
     return queries[:MAX_ALGOLIA_QUERIES]
+
+
+def _opening_post_matched(hit: dict[str, Any]) -> bool:
+    """True when Algolia says the query matched this hit's TITLE or OPENING POST.
+
+    A hit whose only match is in a reply (`reply`, `answer`) or in the category name cannot name
+    the build where acceptance reads it -- the opening post -- so it is ranked after the ones that
+    can. Read from the response's own `_highlightResult`; a hit without one is treated as not
+    known to match, which only moves it later in the queue, never out of it.
+    """
+    highlight = hit.get("_highlightResult")
+    if not isinstance(highlight, dict):
+        return False
+    return any(isinstance(highlight.get(field), dict)
+               and highlight[field].get("matchLevel") not in (None, "", "none")
+               for field in ("title", "first_post"))
 
 
 def _algolia_credentials(errors: list[dict[str, Any]]) -> dict[str, str] | None:
@@ -903,6 +973,11 @@ def _topic_to_candidate(topic: dict[str, Any]) -> dict[str, Any] | None:
         # reports without inferring it from wording.
         "author_rank": str((first_post.get("author") or {}).get("rank", {}).get("name") or "")
         if isinstance(first_post.get("author"), dict) else "",
+        # The product category the post is filed under ("Acrobat", "Acrobat Reader"), as the
+        # platform states it. Consulted only when the text names no Acrobat product at all; see
+        # acrobat_category_attribution.
+        "source_category": str(topic["category"].get("title") or "").strip()
+        if isinstance(topic.get("category"), dict) else "",
         # `report_text` is the opening post alone, so a new row's excerpt may be centred on the
         # version it names (AUX-109). The retired /t5 thread path reads whole pages and never sets it.
         FIRST_POST_ONLY: True,
@@ -929,7 +1004,13 @@ def adobe_community_algolia_search_candidates(
         return []
     # Authoritative lower bound = the record's official release date (never the global cutoff).
     release_lower_bound = date_part(record.update_published_at)
-    topic_ids: list[int] = []
+    # The per-record topic budget (one getTopics request, MAX_TOPICS_PER_RECORD ids) goes first to
+    # hits whose title or opening post matched, in query order, and only then to hits that matched
+    # in a reply. Measured on the rejection ledger, 131 of 150 `missing_exact_patch_version_match`
+    # refusals were posts that never name the build in the opening post; first come, first served,
+    # they took slots from posts that do. No hit is dropped for this -- it only waits its turn.
+    opening: list[int] = []
+    other: list[int] = []
     seen_ids: set[int] = set()
     for query in _algolia_search_queries(edition, record.update_version):
         for hit in _algolia_search(creds, query, errors):
@@ -937,10 +1018,8 @@ def adobe_community_algolia_search_candidates(
             tid = int(raw_id) if isinstance(raw_id, int) or (isinstance(raw_id, str) and raw_id.isdigit()) else None
             if tid is not None and tid not in seen_ids:
                 seen_ids.add(tid)
-                topic_ids.append(tid)
-        if len(topic_ids) >= MAX_TOPICS_PER_RECORD:
-            break
-    topic_ids = topic_ids[:MAX_TOPICS_PER_RECORD]
+                (opening if _opening_post_matched(hit) else other).append(tid)
+    topic_ids = (opening + other)[:MAX_TOPICS_PER_RECORD]
     if not topic_ids:
         return []
     candidates: list[dict[str, Any]] = []
@@ -1019,6 +1098,16 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     matched, matched_version, basis = exact_version_match(
         report_text, record.update_version, aliases=acrobat_version_aliases(record.update_version))
     attributed, alias, applicability, edition_reason = acrobat_edition_attribution(report_text, product_id)
+    # The text names no Acrobat product at all: the forum the author filed the post in may (see
+    # acrobat_category_attribution). Every later gate -- exact build, build role, multiple builds,
+    # URL, date, vendor, concrete issue -- applies unchanged.
+    from_category = False
+    if not attributed and edition_reason == "missing_product_attribution":
+        kind, edition_reason = acrobat_category_attribution(
+            candidate.get("source_category"), report_text, product_id)
+        from_category = bool(kind)
+        if kind == "edition":
+            attributed, alias, applicability = True, "acrobat reader (forum category)", product_id
     # SHARED BUILD. Adobe ships ONE DC build to Reader and to Pro, and every Acrobat record states
     # so itself in a structured `applicability` field derived from the release note -- not guessed
     # here. Users write what Adobe's own UI and forum call the product: bare "Acrobat", or
@@ -1037,7 +1126,8 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
         if _STANDARD_PRODUCT_RE.search(report_text):
             edition_reason = "acrobat_standard_edition_not_tracked"
         elif product_id in shared:
-            attributed, alias = True, "acrobat (shared DC build)"
+            attributed = True
+            alias = "acrobat forum category (shared DC build)" if from_category else "acrobat (shared DC build)"
             applicability = ",".join(shared)
             edition_reason, edition_basis = None, "shared_build_generic_acrobat"
     # Pass the reporter's OWN title, not a guess at the first line: the title is the one-line

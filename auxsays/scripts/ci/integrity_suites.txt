@@ -1120,6 +1120,16 @@ auxsays/scripts/tests/test_acrobat_health_truth.py = 45
 # reference. Old code: exit 1 (no role module). One mutant per guarantee, 60 killed.
 auxsays/scripts/tests/test_acrobat_build_roles.py = 91
 
+# --- Acrobat discovery yield: reports that name the exact build, same request count ---------
+# The search never asked for the build as Acrobat's Help > About box prints it ("2026.003.22110"),
+# although acceptance accepted that spelling; it now replaces a subset query, still 3 searches + 1 token
+# + 1 getTopics a record. The 20-topic budget goes first to hits whose title or opening post matched,
+# then to reply-only hits (ranked, never dropped). A post whose text names no Acrobat product is read
+# by its forum category ("Acrobat Reader" = Reader; "Acrobat" = no edition, the shared-build rule
+# decides); any edition word in the text keeps the refusal, every later gate applies, and Levels 2/3
+# do not inherit the category. Offline replay on 5 recent builds x 2 editions: accepted 13 -> 23.
+auxsays/scripts/tests/test_acrobat_discovery_yield.py = 39
+
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
 # "diagnostic" names the domain, not a weaker guarantee.
