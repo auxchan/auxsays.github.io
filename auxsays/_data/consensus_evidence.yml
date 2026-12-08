@@ -138056,3 +138056,269 @@ evidence:
   title_dedup_sha256: f42a9705591eacd845bb457f1918c2d791ff66b95f70c680951d78b92ae0cd8e
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-bug-reports-864-intermittent-unable-to-save-error-when-applying-standa
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/bug-reports-864/intermittent-unable-to-save-error-when-applying-standard-business-stamps-to-pdf-documents-1659547
+  parent_title: Intermittent "Unable to Save" error when applying standard Business Stamps to PDF documents
+  report_title: Intermittent "Unable to Save" error when applying standard Business Stamps to PDF documents
+  report_text_excerpt: Intermittent "Unable to Save" error when applying standard Business Stamps to PDF documents Adobe Acrobat (64-bit), version 26.003.22110, intermittently fails to save PDF documents after applying a standard built-in Business stamp, such as "Approved". The stamp can be applied...
+  captured_at: '2026-12-08T01:51:40Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22110
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 951f5be25d966f5d69d5e7cd85dcd3159c0f812733f4d0304a9219a3a542ec2f
+  title_dedup_sha256: 522da64d0c5764a472e942504318234daf892976a322f6c03ec98bf0b1c9cebf
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-18-009-20050-adobe-community-bug-report-https-community-adobe-com-questions-9-action-wizard-fails-to-convert-multiple-pdf-to-docx-131373
+  product_id: adobe-acrobat-pro
+  update_version: 18.009.20050
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/action-wizard-fails-to-convert-multiple-pdf-to-docx-1313739
+  parent_title: Action Wizard fails to convert multiple pdf to docx
+  report_title: Action Wizard fails to convert multiple pdf to docx
+  report_text_excerpt: Action Wizard fails to convert multiple pdf to docx Hello, I am using the trial version of Adobe Acrobat Pro DC (version 18.009.20050). I want to convert a few hundreds of pdfs to Word documents (docx). Although this works fine on a single pdf document (using the PDF export...
+  captured_at: '2026-12-08T01:51:40Z'
+  source_date: '2018-01-15'
+  target_release_date: '2017-11-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 18.009.20050
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5c76f9d8ff91e9a4aafa0b7f21801ac70ad339b261a2869abbac4f3130ceb2a9
+  title_dedup_sha256: 8838f4ce5abb121c37d85405cb851c71d5ea9e3232959c3959658c2ed2243594
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-15-023-20070-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-dc-crashes-while-scanning-1292967
+  product_id: adobe-acrobat-pro
+  update_version: 15.023.20070
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-dc-crashes-while-scanning-1292967
+  parent_title: Adobe DC Crashes while Scanning
+  report_title: Adobe DC Crashes while Scanning
+  report_text_excerpt: 'Adobe DC Crashes while Scanning I have Adobe Acrobat Pro DC Version 2015.023.20070 and while scanning a document the application crashes. I''ve done a repair installation which hasn''t helped. The error in the even log is: Faulting application name: Acrobat.exe, version:...'
+  captured_at: '2026-12-08T01:51:40Z'
+  source_date: '2017-03-10'
+  target_release_date: '2017-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.023.20070
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 50afa73459d07afcfa4cb8cf1b3293b82b1ea5575f06974b3552ceb310b65478
+  title_dedup_sha256: 65f3440a5c6e96501b3c0a5f527d5149322036c035810eef534553e3f09e82f1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-023-20070-adobe-community-bug-report-https-community-adobe-com-questions-9-new-install-saddled-me-with-older-version-that-won-t-updat
+  product_id: adobe-acrobat-pro
+  update_version: 15.023.20070
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/new-install-saddled-me-with-older-version-that-won-t-update-1286351
+  parent_title: New install saddled me with older version that won't update???
+  report_title: New install saddled me with older version that won't update???
+  report_text_excerpt: '...such a pain to have everything in a separate instance, tabs are so much better. I compared the version numbers, and the OLD one was 15.023.20070, and the NEW one is 15.006.30280. WHAT? An older version? How can that be? I tried checking for updates and it tells me there are...'
+  captured_at: '2026-12-08T01:51:40Z'
+  source_date: '2017-02-27'
+  target_release_date: '2017-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.023.20070
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5a92fc6d4acfcd0a815af9be3b3cae8c88e77ffbf42e65c5b591db05d07fb8d0
+  title_dedup_sha256: c6854aa406d5975499a3ea420d2d1c106bc5fc5ee579c31b37a298b16541fc1e
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-bug-reports-864-intermittent-unable-to-save-error-when-applying-standa
+  product_id: adobe-acrobat-reader
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/bug-reports-864/intermittent-unable-to-save-error-when-applying-standard-business-stamps-to-pdf-documents-1659547
+  parent_title: Intermittent "Unable to Save" error when applying standard Business Stamps to PDF documents
+  report_title: Intermittent "Unable to Save" error when applying standard Business Stamps to PDF documents
+  report_text_excerpt: Intermittent "Unable to Save" error when applying standard Business Stamps to PDF documents Adobe Acrobat (64-bit), version 26.003.22110, intermittently fails to save PDF documents after applying a standard built-in Business stamp, such as "Approved". The stamp can be applied...
+  captured_at: '2026-12-08T02:17:20Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22110
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 951f5be25d966f5d69d5e7cd85dcd3159c0f812733f4d0304a9219a3a542ec2f
+  title_dedup_sha256: 522da64d0c5764a472e942504318234daf892976a322f6c03ec98bf0b1c9cebf
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6053992-screen-sharing-ms-teams-need-a-url-tha
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6053992/screen-sharing-ms-teams-need-a-url-that-works
+  parent_title: Screen sharing. MS Teams.  Need a URL that works. - Microsoft Q&A
+  report_title: Screen sharing. MS Teams.  Need a URL that works. - Microsoft Q&A
+  report_text_excerpt: 'Screen sharing. MS Teams. Need a URL that works. I want a url (that works) so I can log into and get screen sharing through microsoft teams. This is what I get now: {"error":"API_DEPRECATED","message":"This API endpoint has been deprecated and is no longer available."}'
+  captured_at: '2026-12-08T02:51:48Z'
+  source_date: '2026-10-28'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 6e74a5f1ceba2bc168dbb0b4df031aea3c1a464e9a5e8c0b0656391115493b6e
+  title_dedup_sha256: 503eaf05088e16668cfcdd3eb30c105c7e03f252bf730f8b5017b656ae48054d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6053992-screen-sharing-ms-teams-need-a-url-tha
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6053992/screen-sharing-ms-teams-need-a-url-that-works
+  parent_title: Screen sharing. MS Teams.  Need a URL that works. - Microsoft Q&A
+  report_title: Screen sharing. MS Teams.  Need a URL that works. - Microsoft Q&A
+  report_text_excerpt: 'Screen sharing. MS Teams. Need a URL that works. I want a url (that works) so I can log into and get screen sharing through microsoft teams. This is what I get now: {"error":"API_DEPRECATED","message":"This API endpoint has been deprecated and is no longer available."}'
+  captured_at: '2026-12-08T02:51:48Z'
+  source_date: '2026-10-28'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 6e74a5f1ceba2bc168dbb0b4df031aea3c1a464e9a5e8c0b0656391115493b6e
+  title_dedup_sha256: 503eaf05088e16668cfcdd3eb30c105c7e03f252bf730f8b5017b656ae48054d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197086
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/obs-crashing-with-ptzoptics-camera-using-ndi.197086/
+  parent_title: OBS crashing with PTZOptics Camera using NDI
+  report_title: OBS crashing with PTZOptics Camera using NDI
+  report_text_excerpt: '6.11.1 (runtime), 6.11.1 (compiled) 17:46:38.173: Portable mode: false 17:46:38.210: OBS 33.0.3 (64-bit, windows) 17:46:38.210: --------------------------------- 17:46:38.290: --------------------------------- 17:46:38.290: audio settings reset: 17:46:38.290: samples per sec: 48'
+  captured_at: '2026-12-08T03:30:01Z'
+  source_date: '2026-12-07'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: f76f1905fb998c22a5c26528ffbf033bf531b6d0f366cb7c6929b86e5f5b9036
+  title_dedup_sha256: b4678257ee89ac9d83cf841bdb707358ad4702c9796a90c92b3762890b0f65c6
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197085
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/obs-recording-fails-with-operation-timed-out-when-onedrive-synchronization-is-active-on-macos.197085/
+  parent_title: OBS recording fails with "Operation timed out" when OneDrive synchronization is active on macOS
+  report_title: OBS recording fails with "Operation timed out" when OneDrive synchronization is active on macOS
+  report_text_excerpt: 'ously worked without issues. Environment: MacBook Air M4 macOS 27.2.1 (26B131) OBS Studio 33.0.3 OneDrive 26.213.1101.0009 (26N) Native Sync Engine enabled Apple H.264 hardware encoder 190 GB available disk space Errors: Hybrid MP4: Operation timed out. MKV: av_interleaved_write_'
+  captured_at: '2026-12-08T03:30:01Z'
+  source_date: '2026-12-07'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 7c7223931d2873d681d4d22054be59f2f27e8ac4b839e07c39cba165c32ad723
+  title_dedup_sha256: 9e2f50206ba23d9d5fdfe06ee790cc4c60e3c7d16dbbfa36d99729fdc411e6eb
+  issue_bucket: output or recording regressions
+  facts_rule_version: v1

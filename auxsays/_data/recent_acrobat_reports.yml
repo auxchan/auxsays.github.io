@@ -1281,7 +1281,7 @@ reports:
   window_start: '2017-04-11'
   window_version: 17.009.20044
 - attribution_state: not_established
-  captured_at: '2026-09-09T01:17:22Z'
+  captured_at: '2026-12-08T01:51:40Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
