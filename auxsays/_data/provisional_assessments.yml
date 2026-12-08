@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: provisional-assessment-7
 fingerprint_rule: assessment-inputs-2
-generated_at: '2026-12-07T14:20:53Z'
-source_commit: b6d7b28c5977a8bfb49c9c14f1b10e48c9ffa51a
+generated_at: '2026-12-08T02:20:45Z'
+source_commit: 2bedcc879e4cb4f2c2147a0b830105ef990f7e40
 pages:
 - page: blackmagic-davinci|20.3.2|
   fingerprint: sha256:5c0b421e735f21805c05732e8fbe54297b3db790dd9c8b8dff18d3e1c7f77b28
@@ -48,7 +48,7 @@ pages:
   retained: Collection for this product has added no accepted report since 2026-11-05, while the evidence store was collected up to 2026-12-07, so newer reports may be missing; AUXSAYS keeps its temporary volume-based precaution rather than relax on old evidence.
   other_setups: ''
 - page: microsoft-windows-11|25H2|26200.7462
-  fingerprint: sha256:acb96eede01abe2c0a508bde741a1880910bc815e15b15e0a70ba600f0c3afff
+  fingerprint: sha256:d9c2ff0210c296592f1bfa622cf9ed99c37fa0bc8a43e92a37b29f4f54cb0125
   reports: 48
   verdict: ''
   scope: ''
@@ -63,13 +63,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 27; not named: 21. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-06; the evidence store's newest 2026-12-07. The failure is established for 0 of 48 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-07; the evidence store's newest 2026-12-07. The failure is established for 0 of 48 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 48 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: microsoft-windows-11|25H2|26200.7623
-  fingerprint: sha256:90c08b7e6e9781e48ba5233b7977f000585f7341f7a2d1e22baffafa949add77
+  fingerprint: sha256:0cf5c8a299602f5a66d28249249e8d878ac32d0cca846374e3dd03826b529aeb
   reports: 40
   verdict: ''
   scope: ''
@@ -84,13 +84,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 20; not named: 20. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-06; the evidence store's newest 2026-12-07. The failure is established for 0 of 40 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-07; the evidence store's newest 2026-12-07. The failure is established for 0 of 40 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 40 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: microsoft-windows-11|25H2|26200.7840
-  fingerprint: sha256:605a9c084787dbe598afbf443e853c9b41c739c86328733b4b9c920448669acb
+  fingerprint: sha256:7258ccc1919d2f31c4f8df1c304839299145251f493082e6dd371d90e07feb62
   reports: 33
   verdict: ''
   scope: ''
@@ -105,13 +105,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 16; not named: 17. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-06; the evidence store's newest 2026-12-07. The failure is established for 0 of 33 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-07; the evidence store's newest 2026-12-07. The failure is established for 0 of 33 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 33 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: microsoft-windows-11|26H2|26300.9974
-  fingerprint: sha256:859062572ed9f4055f306cf1b8c3a32db1b273881f7c4c6ec9322be6b23f5850
+  fingerprint: sha256:43dd88706d1359361d8be768520da56e9ab1fd942017ae886cbf2430a383a7d3
   reports: 40
   verdict: ''
   scope: ''
@@ -126,13 +126,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 27; not named: 13. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-06; the evidence store's newest 2026-12-07. The failure is established for 0 of 40 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-07; the evidence store's newest 2026-12-07. The failure is established for 0 of 40 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 40 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.1|
-  fingerprint: sha256:5372e579fceacaf280fb16c5a0a95e365df9ce0a299101cafc34a34af2914544
+  fingerprint: sha256:95b635ed736c7470cdf051a185fcdae448c796747c9c15009916cf00e8e44ae9
   reports: 43
   verdict: ''
   scope: ''
