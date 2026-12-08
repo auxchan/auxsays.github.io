@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-07T17:37:32Z",
+    "at": "2026-12-08T18:33:04Z",
     "outcome": "ok",
-    "requests": 11
+    "requests": 7
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,12 +117,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
-      "deferred": {
-        "first_deferred_at": "2026-12-07T05:19:22Z",
-        "queued_at": "2026-12-07T05:19:22Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -152,7 +146,7 @@
         "first_deferred_at": "2026-12-07T05:19:22Z",
         "queued_at": "2026-12-07T05:19:22Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "last_activity": null,
       "staff": false,
@@ -173,7 +167,7 @@
         "first_deferred_at": "2026-12-07T17:37:32Z",
         "queued_at": "2026-12-07T17:37:32Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T05:20:02Z",
       "gap_reasons": [],
@@ -293,12 +287,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
-      "deferred": {
-        "first_deferred_at": "2026-12-07T05:19:22Z",
-        "queued_at": "2026-12-07T05:19:22Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -390,7 +378,7 @@
         "first_deferred_at": "2026-12-07T17:37:32Z",
         "queued_at": "2026-12-07T17:37:32Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -510,12 +498,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
-      "deferred": {
-        "first_deferred_at": "2026-12-06T15:26:27Z",
-        "queued_at": "2026-12-06T15:26:27Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -549,7 +531,7 @@
         "first_deferred_at": "2026-12-07T17:37:32Z",
         "queued_at": "2026-12-07T17:37:32Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -571,7 +553,7 @@
         "first_deferred_at": "2026-12-07T17:37:32Z",
         "queued_at": "2026-12-07T17:37:32Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
@@ -693,12 +675,6 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-07T05:19:22Z",
-        "queued_at": "2026-12-07T05:19:22Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1796315132,
@@ -820,6 +796,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-08T18:33:04Z",
+        "queued_at": "2026-12-08T18:33:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -994,6 +976,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-08T18:33:04Z",
+        "queued_at": "2026-12-08T18:33:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1795596236,
@@ -1274,6 +1262,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-08T18:33:04Z",
+        "queued_at": "2026-12-08T18:33:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1419,6 +1413,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
+      "deferred": {
+        "first_deferred_at": "2026-12-08T18:33:04Z",
+        "queued_at": "2026-12-08T18:33:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1448,7 +1448,7 @@
         "first_deferred_at": "2026-12-07T17:37:32Z",
         "queued_at": "2026-12-07T17:37:32Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
@@ -1568,12 +1568,6 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1796419961,
-      "deferred": {
-        "first_deferred_at": "2026-12-07T05:19:22Z",
-        "queued_at": "2026-12-07T05:19:22Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-06T15:26:55Z",
       "gap_reasons": [],
       "last_activity": 1796420176,
@@ -1596,6 +1590,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796523560,
+      "deferred": {
+        "first_deferred_at": "2026-12-08T18:33:04Z",
+        "queued_at": "2026-12-08T18:33:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
       "last_activity": 1796523560,

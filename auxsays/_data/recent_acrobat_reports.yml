@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-07T15:59:43Z'
+  captured_at: '2026-12-08T17:12:26Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1301,7 +1301,47 @@ reports:
   window_start: '2017-02-21'
   window_version: 15.023.20070
 - attribution_state: not_established
-  captured_at: '2026-12-07T16:22:44Z'
+  captured_at: '2026-12-08T17:12:26Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.023.20056|15.023.20056
+  report_date: '2017-02-17'
+  report_excerpt: 'Cannot print Comments in place - KB Article does not work This Adobe KB article does
+    not work for me: https://helpx.adobe.com/acrobat/kb/print-comments-acrobat-reader.html#main_Print_pop_up_comments_in_place
+    Print comments | Adobe Acrobat, Reader This KB is tagged for Acrobat...'
+  report_id: adobe-acrobat-pro:97f0bc8886ddfe1b
+  report_title: Cannot print Comments in place - KB Article does not work
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-print-comments-in-place-kb-article-does-not-work-1283712
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.023.20056
+  window_end: '2017-02-21'
+  window_start: '2017-01-19'
+  window_version: 15.023.20056
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:12:26Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.020.20042|15.020.20042
+  report_date: '2016-12-21'
+  report_excerpt: Adobe Acrobat Pro DC crashes when running OCR on pages with tables Hi all, Very annoying
+    error that has hit us recently. Bit of background - I work for a printing company that carries out
+    a lot of scanning for a large utilities company on a regular basis. The scanning is...
+  report_id: adobe-acrobat-pro:6f8d441071456d8e
+  report_title: Adobe Acrobat Pro DC crashes when running OCR on pages with tables
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-when-running-ocr-on-pages-with-tables-1254125
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.020.20042
+  window_end: '2017-01-10'
+  window_start: '2016-11-03'
+  window_version: 15.020.20042
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -1380,7 +1420,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-07T16:22:44Z'
+  captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2342,7 +2382,7 @@ reports:
   window_start: '2018-10-08'
   window_version: 19.008.20074
 - attribution_state: not_established
-  captured_at: '2026-09-08T22:54:00Z'
+  captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

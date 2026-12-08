@@ -138322,3 +138322,2454 @@ evidence:
   title_dedup_sha256: 9e2f50206ba23d9d5fdfe06ee790cc4c60e3c7d16dbbfa36d99729fdc411e6eb
   issue_bucket: output or recording regressions
   facts_rule_version: v1
+- id: acrobat-15-017-20050-adobe-community-bug-report-https-community-adobe-com-questions-18-internal-error-occurred-while-processing-xmp-metadata-598
+  product_id: adobe-acrobat-pro
+  update_version: 15.017.20050
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/internal-error-occurred-while-processing-xmp-metadata-598228
+  parent_title: Internal error occurred while processing XMP metadata
+  report_title: Internal error occurred while processing XMP metadata
+  report_text_excerpt: '...2013). Mac OS X El Capitan (10.11.15), Acrobat Pro DC 2015 Release (Continuous) | Version 2015.017.20050 The issue. File > Properties dialog box opening fails on most documents . E.g. no way to access for adding Document Description, Set Open Options, Set Reading language...'
+  captured_at: '2026-12-08T17:12:26Z'
+  source_date: '2016-08-30'
+  target_release_date: '2016-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.017.20050
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9c0ce9937b8da7fca6ac40905fd198161c2ac9f68ffaf5fe4529790ad1d04145
+  title_dedup_sha256: 63fde212c6d6e8cd6a00b758ceee6b53ee49a8e5c83a1ce47056415f6c4cdf09
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-15-017-20050-adobe-community-bug-report-https-community-adobe-com-questions-18-problems-closing-acrobat-dc-599186
+  product_id: adobe-acrobat-pro
+  update_version: 15.017.20050
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/problems-closing-acrobat-dc-599186
+  parent_title: Problems closing Acrobat DC
+  report_title: Problems closing Acrobat DC
+  report_text_excerpt: Problems closing Acrobat DC Anyone else having issues when trying to close a document in Acrobat DC (15.017.20050) while running Windows 7? Trying to close a document - or quitting the program with an open document seems to make it lose it's mind. Acrobat DC is not responding...
+  captured_at: '2026-12-08T17:12:26Z'
+  source_date: '2016-07-28'
+  target_release_date: '2016-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.017.20050
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c30c3e4a2fd643c45cac228f9a150fd82f4e3747202ca408f835644bbcdaaf1b
+  title_dedup_sha256: f2ee02e67d1892fe9586b97807f543af8d4f8b4f7f893260e1048605302f9a8c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 286.1K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5d25cf0c495f132a6ae5ef994c89819dfa6a18a54822ddb426a3b679ae2a9e62
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-08T18:03:33Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6093945-question-6093945
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6093945/2026-11-esiversion-p-ivitys-kb5132057-26300-10075
+  parent_title: 2026-11 Esiversion päivitys (KB5132057) (26300.10075) is not updating - Microsoft Q&A
+  report_title: 2026-11 Esiversion päivitys (KB5132057) (26300.10075) is not updating - Microsoft Q&A
+  report_text_excerpt: 2026-11 Esiversion päivitys (KB5132057) (26300.10075) is not updating - Microsoft Q&A Hi, 2026-11 update KB5132057) (26300.10075) is not working. It is loading and thereafter it suddenly cannot install and asks start over again. Br Ari
+  captured_at: '2026-12-08T18:14:15Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 7aa8dc8a051992ea9862b504cd50862913634ee883d5107e464f0869c57cf0dc
+  title_dedup_sha256: 6aa5a9b28e7619696a7031b0802adfc72925e5d8d470dc6ae924eaeb02e47359
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6093857-question-6093857
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6093857/windows-11-microsoft-account-login-fails-your-devi
+  parent_title: Windows 11 Microsoft Account Login Fails – “Your Device Is Offline” and Windows Hello PIN Setup Failure (0x80860006, 0xC000023C) - Microsoft Q&A
+  report_title: Windows 11 Microsoft Account Login Fails – “Your Device Is Offline” and Windows Hello PIN Setup Failure (0x80860006, 0xC000023C) - Microsoft Q&A
+  report_text_excerpt: Windows 11 Microsoft Account Login Fails – “Your Device Is Offline” and Windows Hello PIN Setup Failure (0x80860006, 0xC000023C) - Microsoft Q&A Since approximately 13 November 2026, I have been unable to sign into my original Microsoft-linked administrator account on my Acer...
+  captured_at: '2026-12-08T18:14:15Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f822aaee951172ffb1b8b6afc93c459a53160bd990b2d1610c78637521a8163a
+  title_dedup_sha256: 5189048427da19cd9c15c70551f5e48cd3f0682a961fb45bf810b2e1271453ae
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6093684-question-6093684
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6093684/windows-11-enterprise-digital-license-linked-to-mi
+  parent_title: Windows 11 Enterprise Digital License Linked to Microsoft Account – How to Reactivate After a Clean Installation? - Microsoft Q&A
+  report_title: Windows 11 Enterprise Digital License Linked to Microsoft Account – How to Reactivate After a Clean Installation? - Microsoft Q&A
+  report_text_excerpt: Windows 11 Enterprise Digital License Linked to Microsoft Account – How to Reactivate After a Clean Installation? - Microsoft Q&A Hello everyone, I need some guidance regarding my Windows licensing situation before performing a clean installation of Windows. Original Windows...
+  captured_at: '2026-12-08T18:14:40Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: fa7f5adf373a6eb540ee8bed2610fb3d86454f2e4ca37ac8db2923d87cd2aa76
+  title_dedup_sha256: cfc74ad3c70cfbf798681f38147f6cbf124a367af771318ae12c15480d5b9f40
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6093790-question-6093790
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6093790/install-error-windows-26h2-build-26200-9974
+  parent_title: Install error Windows 26H2 build 26200.9974 - Microsoft Q&A
+  report_title: Install error Windows 26H2 build 26200.9974 - Microsoft Q&A
+  report_text_excerpt: Install error Windows 26H2 build 26200.9974 - Microsoft Q&A Unable to install windows update anymore. It always gives error.
+  captured_at: '2026-12-08T18:14:58Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26200.9974'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 959c6fc943c0eb0fe66f35adaabe7d60fa99553390980c57e58d603bc8b1781d
+  title_dedup_sha256: e9e004187ea2a47072abaafb5fafb0fae0d4cd11cb22b40a8b821fc7b0e0d6c4
+  issue_bucket: update/install failure
+  facts_rule_version: v1
