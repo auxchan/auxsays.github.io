@@ -140773,3 +140773,65 @@ evidence:
   title_dedup_sha256: e9e004187ea2a47072abaafb5fafb0fae0d4cd11cb22b40a8b821fc7b0e0d6c4
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-15-010-20059-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-crashes-windows-word-2016-on-windows-10-599277
+  product_id: adobe-acrobat-pro
+  update_version: 15.010.20059
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/acrobat-crashes-windows-word-2016-on-windows-10-599277
+  parent_title: Acrobat crashes Windows Word 2016 on Windows 10
+  report_title: Acrobat crashes Windows Word 2016 on Windows 10
+  report_text_excerpt: '...and offers to uninstall the Acrobat plugin. It also does the same thing when I try to create a PDF by right clicking and using the convert to PDF on the contest menu. Windows 10 version 1511, OS Build 10586.104 Distiller API 15.10.0056.167 Acrobat Version 15.010.20059'
+  captured_at: '2026-12-08T23:46:01Z'
+  source_date: '2016-02-26'
+  target_release_date: '2016-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.010.20059
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 331bccb3a4c38db381ed83e563391e80cdef3f7937baa09bc44a8ab0aa73c3f4
+  title_dedup_sha256: 030cdfe954b89042be320573f03b456c2fb0c1e1099c7b1bf0b63ed7d8978f5c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-009-20071-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-pro-will-not-update-beyond-15-9-20069-15942-131
+  product_id: adobe-acrobat-pro
+  update_version: 15.009.20071
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-will-not-update-beyond-15-9-20069-15942-1314912
+  parent_title: Acrobat DC Pro will not update beyond 15.9.20069.15942
+  report_title: Acrobat DC Pro will not update beyond 15.9.20069.15942
+  report_text_excerpt: 'Acrobat DC Pro will not update beyond 15.9.20069.15942 Acrobat DC Pro says it updates to but it doesn''t. Always stays at 15.009.20071. I try to update manually and it states: The upgrade patch cannot be installed by the windows installer service because the program to be...'
+  captured_at: '2026-12-08T23:46:01Z'
+  source_date: '2018-03-02'
+  target_release_date: '2015-10-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.009.20071
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 70cce85c899cab724517749692479bb15a650529d23c6961372a6938de44cf6d
+  title_dedup_sha256: 9099e42c39e8092cc101e64f318e41231716fae25c3d93d5cb50b5d028b286da
+  issue_bucket: install/update failure
+  facts_rule_version: v1
