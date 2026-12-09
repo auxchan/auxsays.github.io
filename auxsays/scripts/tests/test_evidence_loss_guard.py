@@ -51,6 +51,7 @@ import yaml  # noqa: E402
 import check_evidence_loss as cli  # noqa: E402
 from lib import automation_writeback as aw  # noqa: E402
 from lib import evidence_loss as el  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 
 NEWLINE = chr(10)
 _PASS = 0
@@ -427,11 +428,10 @@ def section_writeback() -> None:
     # keyword across the collectors (write_evidence(evidence_path=...)), and a comment or string
     # naming it must not satisfy or trip this either.
     offenders, sites = [], 0
-    for py in sorted((_REPO / "auxsays" / "scripts").rglob("*.py")):
-        if "tests" in py.parts:
-            continue
+    for src in iter_production_sources("**/*.py", expect=("lib/automation_writeback.py",
+                                                         "orchestrate_evidence_run.py")):
         try:
-            tree = ast.parse(py.read_text(encoding="utf-8"))
+            tree = ast.parse(src.text)
         except SyntaxError:
             continue
         for node in ast.walk(tree):
@@ -443,7 +443,7 @@ def section_writeback() -> None:
                 continue
             sites += 1
             if any(k.arg == "evidence_path" or k.arg is None for k in node.keywords):
-                offenders.append(f"{py.relative_to(_REPO).as_posix()}:{node.lineno}")
+                offenders.append(f"{src.rel}:{node.lineno}")
     # sites >= 1 keeps this from passing vacuously if the constructor were ever renamed; it does not
     # pin how many call sites there are.
     check("W no production WritebackConfig(...) overrides evidence_path (or splats **kwargs)",

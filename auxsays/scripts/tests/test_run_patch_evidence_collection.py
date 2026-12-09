@@ -102,7 +102,7 @@ def run() -> int:
     # --- when registered, it is exactly the intended collector class --------
     enabled_registry = runner.build_collectors({FLAG: "true"})
     check("registered-by-flag collector class is WindowsLearnQnaCollector",
-          enabled_registry.get(WIN_ID) is win.WindowsLearnQnaCollector, str(enabled_registry.get(WIN_ID)))
+          runner.collector_class(enabled_registry.get(WIN_ID)) is win.WindowsLearnQnaCollector, str(enabled_registry.get(WIN_ID)))
 
     # --- the direct gate predicate matches the registry behavior ------------
     check("gate predicate True only for canonical true",
@@ -255,7 +255,7 @@ def run() -> int:
     for label, env in pp_on.items():
         reg = runner.build_collectors(env)
         check(f"ON: powerpoint flag={label!r} -> registered as PowerPointLearnQnaCollector",
-              reg.get(PP_ID) is ppmod.PowerPointLearnQnaCollector, f"registry={sorted(reg)}")
+              runner.collector_class(reg.get(PP_ID)) is ppmod.PowerPointLearnQnaCollector, f"registry={sorted(reg)}")
 
     check("powerpoint gate predicate True only for canonical true",
           runner.powerpoint_consensus_enabled({PP_FLAG: "true"}) is True

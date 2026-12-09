@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from lib import tier2_evidence as t2  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib.update_linkage import classify_update_linkage  # noqa: E402
 
 PASS = FAIL = 0
@@ -223,12 +224,10 @@ def run() -> int:
     # is that no CONSUMER of consensus evidence reads the update-linked file, so a Tier-2 row can
     # never be picked up by anything that counts, scores, reconciles or renders a verdict.
     writer = "orchestrate_evidence_run.py"
-    consumers = [p for p in (ROOT / "scripts").rglob("*.py")
-                 if "consensus_evidence.yml" in p.read_text(encoding="utf-8", errors="replace")
-                 and "/tests/" not in p.as_posix() and "\\tests\\" not in str(p)
-                 and p.name != writer]
-    leaking = [p.name for p in consumers
-               if "update_linked_evidence" in p.read_text(encoding="utf-8", errors="replace")]
+    consumers = [src for src in iter_production_sources(
+                     "**/*.py", expect=("orchestrate_evidence_run.py", "lib/report_counts.py"))
+                 if "consensus_evidence.yml" in src.text and src.name != writer]
+    leaking = [src.name for src in consumers if "update_linked_evidence" in src.text]
     check("D.5 no consensus CONSUMER reads the update-linked file",
           not leaking, f"leaking: {leaking}")
     check("D.5b and there are real consumers, so the check is not vacuous",
@@ -695,12 +694,10 @@ def run() -> int:
     check("P.4 nor any consensus-bearing field",
           all(not ({"sentiment", "severity", "source_weight", "patch_version_matched"} & set(row))
               for row in hundred))
-    l3_consumers = [p for p in (ROOT / "scripts").rglob("*.py")
-                    if "consensus_evidence.yml" in p.read_text(encoding="utf-8", errors="replace")
-                    and "/tests/" not in p.as_posix() and "\\tests\\" not in str(p)
-                    and p.name != "orchestrate_evidence_run.py"]
-    leaking3 = [p.name for p in l3_consumers
-                if "recent_powerpoint_reports" in p.read_text(encoding="utf-8", errors="replace")]
+    l3_consumers = [src for src in iter_production_sources(
+                        "**/*.py", expect=("orchestrate_evidence_run.py", "lib/report_counts.py"))
+                    if "consensus_evidence.yml" in src.text and src.name != "orchestrate_evidence_run.py"]
+    leaking3 = [src.name for src in l3_consumers if "recent_powerpoint_reports" in src.text]
     check("P.5 no consensus consumer reads the Level-3 file", not leaking3, str(leaking3))
 
     print()

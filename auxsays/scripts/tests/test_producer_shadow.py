@@ -35,6 +35,7 @@ sys.path.insert(0, str(_AUX / "scripts"))
 import yaml  # noqa: E402
 
 from lib import producer_shadow as ps  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import verdict_reason_producer as vrp  # noqa: E402
 from lib import verdict_reasons as vr  # noqa: E402
 
@@ -309,10 +310,10 @@ def check_never_public() -> None:
         if re.search(r"verdict_reason_candidates|producer_shadow|producer-shadow", text):
             hits.append(str(path.relative_to(_AUX)))
     readers = []
-    for path in sorted((_AUX / "scripts" / "lib").glob("*.py")):
+    for path in iter_production_sources("lib/*.py", expect=("lib/patch_decision.py", "lib/producer_shadow.py")):
         if path.name in ("verdict_reason_producer.py", "producer_shadow.py", "verdict_projection.py"):
             continue
-        tree = ast.parse(path.read_text(encoding="utf-8"))
+        tree = ast.parse(path.text)
         for node in ast.walk(tree):
             names = ([a.name for a in node.names] if isinstance(node, (ast.Import, ast.ImportFrom)) else [])
             mod = node.module if isinstance(node, ast.ImportFrom) and node.module else ""

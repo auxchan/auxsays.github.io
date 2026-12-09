@@ -30,6 +30,7 @@ sys.path.insert(0, str(_AUX / "scripts"))
 import yaml  # noqa: E402
 
 from lib import acrobat_tiering as at  # noqa: E402
+from lib.production_sources import iter_production_sources, source_of  # noqa: E402
 from lib.recent_reports import load_recent, merge_recent_reports  # noqa: E402
 from patch_collectors import adobe_acrobat_community as ac  # noqa: E402
 from patch_collectors.base import PatchRecord, counted_rows  # noqa: E402
@@ -196,10 +197,8 @@ def run() -> int:  # noqa: PLR0915
     check("C.7 a how-to is refused even when it mentions an update",
           l3("How do I update Acrobat to the latest version?") is None)
     check("C.8 the safety rules come from the COLLECTOR, not a copy in lib/",
-          "_STANDARD_PRODUCT_RE" in (_AUX / "scripts" / "patch_collectors"
-                                     / "adobe_acrobat_community.py").read_text(encoding="utf-8")
-          and "_STANDARD_PRODUCT_RE" not in (_AUX / "scripts" / "lib" / "acrobat_tiering.py"
-                                             ).read_text(encoding="utf-8").split("safety._")[0])
+          "_STANDARD_PRODUCT_RE" in source_of("patch_collectors/adobe_acrobat_community.py")
+          and "_STANDARD_PRODUCT_RE" not in source_of("lib/acrobat_tiering.py").split("safety._")[0])
 
     print()
     print("=" * 98)
@@ -335,12 +334,12 @@ def run() -> int:  # noqa: PLR0915
               all(not ({"sentiment", "severity", "source_weight", "patch_version_matched"}
                        & set(r)) for r in rows))
     tier_files = {"acrobat_update_linked_evidence", "recent_acrobat_reports"}
-    consumers = [p for p in (_AUX / "scripts").rglob("*.py")
-                 if "consensus_evidence.yml" in p.read_text(encoding="utf-8", errors="replace")
-                 and "/tests/" not in p.as_posix() and "\\tests\\" not in str(p)]
-    leaking = [p.name for p in consumers
-               if any(t in p.read_text(encoding="utf-8", errors="replace") for t in tier_files)
-               and p.name != "adobe_acrobat_community.py"]
+    consumers = [src for src in iter_production_sources(
+                     "**/*.py", expect=("patch_collectors/adobe_acrobat_community.py", "lib/report_counts.py"))
+                 if "consensus_evidence.yml" in src.text]
+    leaking = [src.name for src in consumers
+               if any(t in src.text for t in tier_files)
+               and src.name != "adobe_acrobat_community.py"]
     check("F.5 no consensus consumer reads either Acrobat tier file", not leaking, str(leaking))
     check("F.6 the tier files are separate from PowerPoint's, so isolation is structural",
           ac.TIER2_PATH.name == "acrobat_update_linked_evidence.yml"

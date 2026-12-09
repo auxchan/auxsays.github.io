@@ -34,6 +34,7 @@ if str(SCRIPTS) not in sys.path:
 
 import yaml                                                      # noqa: E402
 from lib import reddit_access_policy as pol                      # noqa: E402
+from lib.production_sources import source_of  # noqa: E402
 from lib import monitoring_health as mh                          # noqa: E402
 import patch_collectors.reddit_source as rs                      # noqa: E402
 import patch_collectors.davinci as dv                            # noqa: E402
@@ -459,7 +460,7 @@ def run_suite() -> int:
     check("H.3 no workflow sets a Reddit bearer token / client secret",
           "REDDIT_BEARER_TOKEN" not in wf_text and "REDDIT_CLIENT" not in wf_text)
     for name, mod in (("davinci", dv), ("reddit_source", rs)):
-        src = Path(mod.__file__).read_text(encoding="utf-8")
+        src = source_of(f"patch_collectors/{mod.__name__.rsplit('.', 1)[-1]}.py")
         for fn in ("request_json", "request_reddit_feed"):
             start = src.index(f"def {fn}(")
             check(f"H.4 {name}.{fn} opens with the access guard", "require_reddit_access()" in src[start:start + 400])

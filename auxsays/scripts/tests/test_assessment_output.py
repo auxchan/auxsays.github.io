@@ -46,6 +46,7 @@ import qa_patch_records as qa  # noqa: E402
 from ci import verify_published_payload as vpp  # noqa: E402
 from lib import assessment_facts as af  # noqa: E402
 from lib import assessment_output as ao  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import evidence_facts as ef  # noqa: E402
 from lib import patch_decision as pd  # noqa: E402
 
@@ -637,13 +638,13 @@ def check_publish_gate(tmp: Path) -> None:
 def check_one_call() -> None:
     section("[C] one call")
     code = re.sub(r"#[^\n]*", "", (SCRIPTS / "lib" / "patch_decision.py").read_text(encoding="utf-8"))
-    production = [p for p in SCRIPTS.rglob("*.py") if "tests" not in p.relative_to(SCRIPTS).parts]
+    production = iter_production_sources("**/*.py", expect=("lib/patch_decision.py", "lib/assessment_output.py"))
     readers = sorted(p.name for p in production
-                     if p.name != "assessment_output.py" and "weighing_for(" in p.read_text(encoding="utf-8"))
+                     if p.name != "assessment_output.py" and "weighing_for(" in p.text)
     check("C1 the decision authority calls the reader once, from `assess`, and nothing else calls it",
           code.count("assessment_output.weighing_for(") == 1 and readers == ["patch_decision.py"], str(readers))
     installers = sorted(p.name for p in production
-                        if p.name != "assessment_output.py" and "install_weigher(" in p.read_text(encoding="utf-8"))
+                        if p.name != "assessment_output.py" and "install_weigher(" in p.text)
     check("C2 no production file of this repository installs a live weigher (only the private step does)",
           installers == [],
           str(installers))

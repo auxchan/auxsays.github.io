@@ -37,6 +37,7 @@ sys.path.insert(0, str(_REPO / "auxsays" / "scripts"))
 import yaml  # noqa: E402
 from adapters import microsoft_office_updates as office  # noqa: E402
 from lib import patch_identity as pi  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import version_landing as vl  # noqa: E402
 from lib import write_update_record as wur  # noqa: E402
 from patch_collectors import microsoft_powerpoint as ppt  # noqa: E402
@@ -487,10 +488,12 @@ def run() -> int:  # noqa: PLR0915
           ing.index("if not write:") < ing.index("write_record(args.output"))
     # There is no deletion path under updates/ at all: nothing in the ingest lane removes,
     # renames or archives a generated record, so no automated sequence can strand a landing.
-    scripts = _REPO / "auxsays" / "scripts"
-    removers = [f"{f.relative_to(_REPO)}:{n}"
-                for f in scripts.rglob("*.py") if "tests" not in f.parts
-                for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1)
+    # Every production module, or the scan refuses to run: a module missing from the checkout
+    # would otherwise drop out silently and this "nothing deletes" check would pass on less.
+    removers = [f"{src.rel}:{n}"
+                for src in iter_production_sources(
+                    "**/*.py", expect=("patch_ingest.py", "patch_collectors/comfyui.py"))
+                for n, line in enumerate(src.text.splitlines(), 1)
                 if re.search(r"(unlink|rmtree|os\.remove|shutil\.move)", line)
                 and "updates/" in line]
     check("P8 no script deletes or moves anything under updates/", not removers, str(removers))

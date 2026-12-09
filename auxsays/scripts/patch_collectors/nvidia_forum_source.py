@@ -69,6 +69,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from lib.collector_write_surface import NVIDIA_FORUM_STATE_PATH
 from lib.http import RedirectRefused, fetch_text
 from patch_collectors import base
 
@@ -120,7 +121,7 @@ ACCESS_REFUSAL_CLEARED_AT = ""
 # later quarantine of the same thread has another `at`, so one entry releases one quarantine, once.
 QUARANTINE_RELEASES: tuple[tuple[int, str, str], ...] = ()
 
-STATE_PATH = base.ROOT / "_data" / "nvidia_forum_state.json"
+STATE_PATH = NVIDIA_FORUM_STATE_PATH  # defined in lib.collector_write_surface (the runner declares it)
 STATE_SCHEMA_VERSION = 1
 
 # Carried in the state file for audit; never rendered on a page.

@@ -1181,6 +1181,25 @@ auxsays/scripts/tests/test_acrobat_discovery_yield.py = 56
 # --- Acrobat: audited withdrawal of one stored paid-Acrobat row on Reader (pinned forum manifest) ---
 auxsays/scripts/tests/test_acrobat_forum_category_withdrawal.py = 28
 
+# --- one broken collector costs only its own product its cycle ---------------------------
+# Every collector registry entry is lazy: importing the runner, building the registry and declaring
+# each product's write surface import no collector module. Importing, building and declaring the
+# surface of a collector all happen inside that product's own isolation, after its transaction
+# begins, so a missing module, a syntax error, an import-time exception, a missing class or a
+# raising constructor fails that product alone (rolled back in write mode) and every other product
+# still completes; only a run where every product fails exits non-zero. Old code: one bad import
+# stopped the whole run before any product collected.
+auxsays/scripts/tests/test_collector_failure_isolation.py = 35
+
+# --- source-scanning tests cannot pass on a missing module ----------------------------------
+# Tests that scan production source read it through one shared reader that refuses (no Results
+# line, non-zero exit) when a tracked module its patterns cover is absent or an expected module
+# was never seen. Driven proof: each migrated suite is run with one scanned module simulated
+# absent and must refuse rather than report; a planted forbidden line must still fail its scan.
+# Meta-checks: no test walks for .py files (glob, os.walk, listdir, scandir or iterdir), and the
+# set of tests reading a .py file directly is an exact inventory that can only shrink.
+auxsays/scripts/tests/test_production_source_scans.py = 65
+
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
 # "diagnostic" names the domain, not a weaker guarantee.

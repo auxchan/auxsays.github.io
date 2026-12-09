@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import importlib
 import json
 import os
 import sys
@@ -22,19 +23,58 @@ from patch_collectors.base import (  # noqa: E402
     EVIDENCE_PATH,
     GENERATED_DIR,
 )
+from lib.collector_write_surface import (  # noqa: E402
+    ACROBAT_TIER2_PATH,
+    ACROBAT_TIER3_PATH,
+    NVIDIA_FORUM_STATE_PATH,
+)
 from lib.collector_txn import CollectorTransaction, UnexpectedMutation, GitUnavailable  # noqa: E402
 from lib import rejection_ledger  # noqa: E402
 from lib import collector_ownership as ownership  # noqa: E402
 from lib.log_redaction import log_safe  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
-from patch_collectors.adobe_premiere import AdobePremiereCollector  # noqa: E402
-from patch_collectors.davinci import DavinciCollector  # noqa: E402
-from patch_collectors.obs import ObsCollector  # noqa: E402
+
+
+class LazyCollector:
+    """A registry entry that imports its collector module only when the runner calls it.
+
+    The runner calls ``collectors[product_id]()`` zero-arg, inside that product's own isolation
+    boundary. Importing a collector module therefore happens there too: a module that cannot be
+    imported (a syntax error, a missing dependency, anything its import raises) fails ONE product,
+    exactly like a collector that raises mid-collection, and every other product still runs. With
+    module-level imports the same fault killed the runner before any product started.
+
+    ``load()`` returns the collector class itself, for code that needs the class rather than an
+    instance. ``args`` are passed to the class on each call (a shared collector bound per product).
+    """
+
+    __slots__ = ("module", "attr", "args")
+
+    def __init__(self, module: str, attr: str, *args: Any) -> None:
+        self.module = module
+        self.attr = attr
+        self.args = args
+
+    def load(self) -> Any:
+        return getattr(importlib.import_module(f"patch_collectors.{self.module}"), self.attr)
+
+    def __call__(self) -> Any:
+        return self.load()(*self.args)
+
+    def __repr__(self) -> str:
+        bound = f", {', '.join(repr(a) for a in self.args)}" if self.args else ""
+        return f"LazyCollector({self.module!r}, {self.attr!r}{bound})"
+
+
+def collector_class(entry: Any) -> Any:
+    """The collector class behind a registry entry (a LazyCollector, or a class placed directly)."""
+    return entry.load() if isinstance(entry, LazyCollector) else entry
+
 
 COLLECTORS = {
-    "adobe-premiere-pro": AdobePremiereCollector,
-    "obs-studio": ObsCollector,
-    "blackmagic-davinci": DavinciCollector,
+    "adobe-premiere-pro": LazyCollector("adobe_premiere", "AdobePremiereCollector"),
+    "obs-studio": LazyCollector("obs", "ObsCollector"),
+    "blackmagic-davinci": LazyCollector("davinci", "DavinciCollector"),
 }
 
 # --- Windows Learn Q&A: default-off activation gate --------------------------
@@ -172,8 +212,9 @@ def build_collectors(env: dict[str, str] | None = None) -> dict[str, Any]:
     """Return the runtime collector registry: the always-on base plus each default-off
     collector IFF its activation flag is explicitly enabled. This is the single place that
     decides registration, so no scheduled ``--write`` run can reach a gated collector while
-    its flag is off. Gated collector classes are imported lazily so they are only pulled in
-    when actually enabled.
+    its flag is off. No collector module is imported here: every entry is a LazyCollector that
+    imports its module only when the runner calls it, inside that product's isolation boundary, so
+    a collector that cannot be imported costs only its own product the cycle.
 
     All three flags below are SET to "true" in production, in the env of the scheduled ``--write``
     step of obs-evidence-collection.yml. "Default off" describes the default, not the deployment.
@@ -190,28 +231,22 @@ def build_collectors(env: dict[str, str] | None = None) -> dict[str, Any]:
       keeps it out."""
     collectors: dict[str, Any] = dict(COLLECTORS)
     if windows_learn_qna_writeback_enabled(env):
-        from patch_collectors.microsoft_windows import WindowsLearnQnaCollector
-        collectors[WINDOWS_LEARN_QNA_PRODUCT_ID] = WindowsLearnQnaCollector
+        collectors[WINDOWS_LEARN_QNA_PRODUCT_ID] = LazyCollector("microsoft_windows", "WindowsLearnQnaCollector")
     if acrobat_consensus_enabled(env):
         # Shared collector, registered once per edition. The runner calls
-        # collectors[product_id]() zero-arg, so a factory binds each product_id; writeback
+        # collectors[product_id]() zero-arg, so each entry binds its product_id; writeback
         # is keyed by (product_id, update_version), so Reader/Pro never cross-contaminate.
-        from patch_collectors.adobe_acrobat_community import AdobeAcrobatCollector
         for pid in ACROBAT_CONSENSUS_PRODUCT_IDS:
-            collectors[pid] = lambda p=pid: AdobeAcrobatCollector(p)
+            collectors[pid] = LazyCollector("adobe_acrobat_community", "AdobeAcrobatCollector", pid)
     if powerpoint_consensus_enabled(env):
-        from patch_collectors.microsoft_powerpoint import PowerPointLearnQnaCollector
-        collectors[POWERPOINT_CONSENSUS_PRODUCT_ID] = PowerPointLearnQnaCollector
+        collectors[POWERPOINT_CONSENSUS_PRODUCT_ID] = LazyCollector("microsoft_powerpoint", "PowerPointLearnQnaCollector")
     if teams_consensus_enabled(env):
-        from patch_collectors.microsoft_teams import TeamsCommunityCollector
-        collectors[TEAMS_CONSENSUS_PRODUCT_ID] = TeamsCommunityCollector
+        collectors[TEAMS_CONSENSUS_PRODUCT_ID] = LazyCollector("microsoft_teams", "TeamsCommunityCollector")
     if comfyui_consensus_enabled(env):
-        from patch_collectors.comfyui import ComfyUICollector
-        collectors[COMFYUI_CONSENSUS_PRODUCT_ID] = ComfyUICollector
+        collectors[COMFYUI_CONSENSUS_PRODUCT_ID] = LazyCollector("comfyui", "ComfyUICollector")
     if nvidia_forum_enabled(env):
-        from patch_collectors.nvidia_forum import NvidiaForumCollector
         for pid in NVIDIA_FORUM_PRODUCT_IDS:
-            collectors[pid] = lambda p=pid: NvidiaForumCollector(p)
+            collectors[pid] = LazyCollector("nvidia_forum", "NvidiaForumCollector", pid)
     # NO DOUBLE COLLECTION. A product driven by the orchestration graph is REMOVED from this
     # registry, so the legacy path cannot also collect it in the same run. Enforcing it here rather
     # than by workflow discipline means there is exactly one authoritative execution path per
@@ -351,16 +386,15 @@ def _extra_write_surface(product_id: str) -> list[Path]:
 
     Kept here beside the transaction rather than inside the collector: the surface is what
     the RUNNER promises to snapshot and restore, so it has to be declared where the
-    transaction is built.
+    transaction is built. The paths come from lib.collector_write_surface, never from the collector:
+    declaring a product's surface must not import the product's collector.
     """
     if product_id in ("adobe-acrobat-reader", "adobe-acrobat-pro"):
-        from patch_collectors.adobe_acrobat_community import TIER2_PATH, TIER3_PATH
-        return [TIER2_PATH, TIER3_PATH]
+        return [ACROBAT_TIER2_PATH, ACROBAT_TIER3_PATH]
     if product_id in NVIDIA_FORUM_PRODUCT_IDS:
         # The forum cycle's own state (last windows, refusal, cadence). Whichever family runs first
         # in a run writes it; both declare it so either may.
-        from patch_collectors.nvidia_forum_source import STATE_PATH
-        return [STATE_PATH]
+        return [NVIDIA_FORUM_STATE_PATH]
     return []
 
 
@@ -430,7 +464,6 @@ def main(argv: list[str] | None = None) -> int:
             break
         budget.start_collector(product_id)
         rb.emit("collector_start", product_id=product_id, remaining_run_s=round(budget.remaining_run(), 1))
-        collector = collectors[product_id]()
         ok = True
         failure_reason: str | None = None
         collector_started = time.monotonic()
@@ -446,12 +479,17 @@ def main(argv: list[str] | None = None) -> int:
         # undeclared mutation and rolls the whole collector back, which is exactly what the
         # first production run did. Declared per product, not globally: no other collector may
         # touch them, and rollback still has to restore them byte-for-byte.
-        surface = [EVIDENCE_PATH, GENERATED_DIR]
-        surface.extend(_extra_write_surface(product_id))
-        txn = CollectorTransaction(REPO_ROOT, surface, require_git=True) if context.write else None
+        # Everything product-specific happens INSIDE this product's try: declaring its surface,
+        # building its transaction, and importing and constructing its collector (registry entries
+        # import their module only when called). A fault in any of them fails this product alone.
+        txn = None
         try:
+            surface = [EVIDENCE_PATH, GENERATED_DIR]
+            surface.extend(_extra_write_surface(product_id))
+            txn = CollectorTransaction(REPO_ROOT, surface, require_git=True) if context.write else None
             if txn is not None:
                 txn.begin()  # raises GitUnavailable (fail closed) if git is missing / not a work tree
+            collector = collectors[product_id]()
             results = collector.collect(context)
             if txn is not None:
                 undeclared = txn.undeclared_mutations()
