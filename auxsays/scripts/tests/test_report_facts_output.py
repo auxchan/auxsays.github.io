@@ -208,7 +208,7 @@ def check_schema() -> None:
           rfo.all_errors(dup) == ["an observation listed twice"] and key(PAGE) not in idx["pages"], rfo.all_errors(dup))
     shown = {"label  one": True, "test-first": True, "test/first": True, "at-least once": True,
              "two-or-more": True, "insufficient-data": True, "label for-users": True, "waiting": True,
-             "avoided x": True, "unsafe crash": True, "label one-two": False, "label (two) / three": False}
+             "avoided x": True, "unsafe zqword": True, "label one-two": False, "label (two) / three": False}
     got = {p: bool(rfo.phrase_problems(p)) for p in shown}
     check("S9 a phrase is read as the words the page shows: a doubled space is refused, punctuation, hyphens or "
           "spaces between words hide no verdict, threshold or forbidden word, and an inflected verdict word is one "
@@ -223,19 +223,19 @@ def check_schema() -> None:
           rfo.all_errors(cased) == ["an observation listed twice"]
           and [(e["kind"], e["label"]) for e in idx["pages"][key(PAGE)]] == [("symptom", "label_one")],
           str((rfo.all_errors(cased), idx["pages"])))
-    golden = {k: "zq " + k for k in rfo.FP_FIELDS}
-    golden["target_build"] = None
-    golden_text = dict(golden, report_text_excerpt="zq café “zq”", counted=True)
+    vector = {k: "zq " + k for k in rfo.FP_FIELDS}
+    vector["target_build"] = None
+    vector_text = dict(vector, report_text_excerpt="zq café “zq”", counted=True)
     check("S11 the fingerprint formula is pinned by literal vectors (computed by the producer outside this "
           "repository from the same rows): fields, None as empty, separators, non-ASCII text and the rule name",
-          rfo.row_fingerprint(golden)
+          rfo.row_fingerprint(vector)
           == "sha256:330c3d04ae936e37e0272f5f26592fbb4a25a25232b32dae011070cff59e5e9e"
-          and rfo.row_fingerprint(golden_text)
+          and rfo.row_fingerprint(vector_text)
           == "sha256:237b2e790529c59b5a5e769540723904e937cbc3fe4c5a59247bdc9bd6d86a55"
           and rfo.FP_FIELDS == ("product_id", "update_version", "target_build", "id", "source_url", "source_type",
                                 "report_title", "parent_title", "report_text_excerpt")
           and rfo.FINGERPRINT_RULE == "report-row-inputs-1",
-          str((rfo.row_fingerprint(golden), rfo.row_fingerprint(golden_text))))
+          str((rfo.row_fingerprint(vector), rfo.row_fingerprint(vector_text))))
 
 
 # --------------------------------------------------------------------------- [B]
