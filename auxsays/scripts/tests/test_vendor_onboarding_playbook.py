@@ -36,6 +36,7 @@ import onboard_vendor as ov  # noqa: E402
 import qa_patch_records as qa  # noqa: E402
 import run_patch_evidence_collection as runner  # noqa: E402
 from lib import collector_ownership as co  # noqa: E402
+from lib.production_sources import source_of  # noqa: E402
 from lib import method_routing as mr  # noqa: E402
 from patch_collectors import base  # noqa: E402
 from patch_collectors import elgato_stream_deck as esd  # noqa: E402
@@ -292,7 +293,7 @@ def staging_checks() -> None:
                           for p in sorted((_REPO / ".github" / "workflows").glob("*.yml")))
     check("N3 no workflow names the collector or allow-lists its records",
           "elgato_stream_deck" not in workflows and "*stream-deck*" not in workflows)
-    source = (_REPO / "auxsays/scripts/patch_collectors/elgato_stream_deck.py").read_text(encoding="utf-8")
+    source = source_of("patch_collectors/elgato_stream_deck.py")
     check("N4 the collector has ONE transport call site, the shared GitHub client, and no write path",
           source.count("github_api.get_json(") == 1 and "urlopen" not in source and "fetch_text" not in source
           and "append_evidence_rows" not in source and "_index_generated_records" not in source)

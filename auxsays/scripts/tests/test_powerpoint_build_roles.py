@@ -28,6 +28,7 @@ _REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(_REPO / "auxsays" / "scripts"))
 
 from lib import build_claims as bc  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import context_resolution as cr  # noqa: E402
 from lib import source_segments as ss  # noqa: E402
 from patch_collectors import microsoft_powerpoint as ppt  # noqa: E402
@@ -320,13 +321,14 @@ def run() -> int:  # noqa: PLR0915
     # a comment explaining why a module deliberately does NOT duplicate the build regex -- which is
     # the opposite of the violation this guards against. Parsed, so only a real import counts.
     import ast as _ast
-    other_src = (_REPO / "auxsays" / "scripts" / "patch_collectors").glob("*.py")
+    other_src = iter_production_sources("patch_collectors/*.py",
+                                        expect=("patch_collectors/microsoft_powerpoint.py",))
     users = []
     for _p in other_src:
         if _p.name == "__init__.py":
             continue
         try:
-            _tree = _ast.parse(_p.read_text(encoding="utf-8"))
+            _tree = _ast.parse(_p.text)
         except SyntaxError:
             continue
         for _node in _ast.walk(_tree):

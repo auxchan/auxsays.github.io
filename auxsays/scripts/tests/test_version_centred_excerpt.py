@@ -52,6 +52,7 @@ from patch_collectors import base                                    # noqa: E40
 from patch_collectors import adobe_acrobat_community as ac           # noqa: E402
 from patch_collectors import adobe_premiere as pr                    # noqa: E402
 from patch_collectors.base import PatchRecord                        # noqa: E402
+from lib.production_sources import ProductionSourceError, iter_production_sources  # noqa: E402
 
 PASS = FAIL = 0
 FAILURES: list[str] = []
@@ -373,8 +374,10 @@ def part_d() -> None:
     print("=" * 92)
     holders: dict[str, list[str]] = {}
     markers: dict[str, int] = {}
-    for path in sorted((SCRIPTS / "patch_collectors").glob("*.py")):
-        tree = ast.parse(path.read_text(encoding="utf-8"))
+    for path in iter_production_sources("patch_collectors/*.py",
+                                        expect=("patch_collectors/adobe_acrobat_community.py",
+                                                "patch_collectors/adobe_premiere.py")):
+        tree = ast.parse(path.text)
         owners = _calls_with_span(tree)
         if owners:
             holders[path.name] = owners
@@ -664,11 +667,15 @@ def run_suite() -> int:
     for part in (part_a, part_b, part_c, part_d, part_f, part_h, part_i):
         try:
             part()
+        except ProductionSourceError:
+            raise  # a missing scanned module is a refusal, never a counted result
         except Exception:                                             # noqa: BLE001
             check(f"{part.__name__} ran without an exception", False, traceback.format_exc(limit=3))
     for part in (part_e, part_g):
         try:
             part(store_rows)
+        except ProductionSourceError:
+            raise
         except Exception:                                             # noqa: BLE001
             check(f"{part.__name__} ran without an exception", False, traceback.format_exc(limit=3))
     print()

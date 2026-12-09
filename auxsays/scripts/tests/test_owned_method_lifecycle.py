@@ -97,6 +97,7 @@ import collect_obs_reports as legacy_obs                                 # noqa:
 import orchestrate_evidence_run as orch                                  # noqa: E402
 import run_patch_evidence_collection as runner                           # noqa: E402
 from lib import collector_ownership as co                                # noqa: E402
+from lib.production_sources import ProductionSourceError, iter_production_sources  # noqa: E402
 from lib import method_routing as mr                                     # noqa: E402
 from lib import monitoring_health as mh                                  # noqa: E402
 from lib import report_counts                                            # noqa: E402
@@ -247,11 +248,13 @@ def workflow_assignments(docs: dict[str, dict]) -> set[str]:
 
 def module_names() -> dict[str, list[str]]:
     """Every AUXSAYS_* string constant in the modules a collection run imports (AST, not grep)."""
-    files = sorted(list((SCRIPTS / "patch_collectors").glob("*.py")) + list((SCRIPTS / "lib").glob("*.py"))
-                   + [SCRIPTS / "run_patch_evidence_collection.py", SCRIPTS / "orchestrate_evidence_run.py"])
+    files = iter_production_sources("patch_collectors/*.py", "lib/*.py", "run_patch_evidence_collection.py",
+                                    "orchestrate_evidence_run.py",
+                                    expect=("run_patch_evidence_collection.py", "orchestrate_evidence_run.py",
+                                            "patch_collectors/base.py"))
     found: dict[str, list[str]] = {}
     for path in files:
-        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+        for node in ast.walk(ast.parse(path.text)):
             if isinstance(node, ast.Constant) and isinstance(node.value, str) \
                     and re.fullmatch(r"AUXSAYS_[A-Z0-9_]+", node.value):
                 found.setdefault(node.value, []).append(f"{path.name}:{node.lineno}")
@@ -928,6 +931,8 @@ def run_suite() -> None:
 def main() -> int:
     try:
         run_suite()
+    except ProductionSourceError:
+        raise  # a missing scanned module is a refusal, never a counted result
     except Exception:  # noqa: BLE001 - a crash is a failure with its traceback, never a pass
         traceback.print_exc()
         check("suite completed without an exception", False)

@@ -52,6 +52,7 @@ import yaml  # noqa: E402
 
 import backfill_report_source_facts as tool  # noqa: E402
 from lib import assessment_facts as af  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import evidence_facts as ef  # noqa: E402
 from lib import evidence_overview as eo  # noqa: E402
 from lib import patch_decision as pd  # noqa: E402
@@ -656,8 +657,9 @@ def check_one_call() -> None:
     section("[M] one module, one call")
     authority = (SCRIPTS / "lib" / "patch_decision.py").read_text(encoding="utf-8")
     code = re.sub(r"#[^\n]*", "", authority)
-    callers = [p.name for p in list(SCRIPTS.glob("*.py")) + list((SCRIPTS / "lib").glob("*.py"))
-               if p.name != "assessment_facts.py" and "assessment_facts.weigh(" in p.read_text(encoding="utf-8")]
+    callers = [p.name for p in iter_production_sources(
+                   "*.py", "lib/*.py", expect=("lib/assessment_output.py", "lib/assessment_facts.py"))
+               if p.name != "assessment_facts.py" and "assessment_facts.weigh(" in p.text]
     check("M1 (AUX-137) the counting is called from one place, the reader of the stored provisional assessment, and "
           "the decision authority calls that reader once",
           code.count("assessment_output.weighing_for(") == 1 and "assessment_facts.weigh(" not in code

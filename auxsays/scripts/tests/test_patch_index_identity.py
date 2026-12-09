@@ -38,6 +38,7 @@ _SCRIPTS = _REPO / "auxsays" / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
 from lib.patch_identity import is_build_aware, patch_key  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 
 PPT = "microsoft-powerpoint"
 B110, B124, B158, B190 = "20228.20110", "20228.20124", "20228.20158", "20228.20190"
@@ -476,10 +477,9 @@ def run() -> int:
     # ---------- no rebuilt partial keys remain ----------
     print("\n[doctrine] no exact-patch lookup rebuilds a partial key")
     offenders = []
-    for path in sorted(_SCRIPTS.rglob("*.py")):
-        if "tests" in path.parts:
-            continue
-        text = path.read_text(encoding="utf-8")
+    for src in iter_production_sources("**/*.py", expect=("patch_collectors/adobe_acrobat_community.py",
+                                                         "collect_obs_reports.py")):
+        text = src.text
         # Catch BOTH shapes: an inline tuple subscript, and a tuple bound to a local on one line
         # and used to subscript on another (what adobe_acrobat_community and collect_obs_reports
         # actually had). Any subscript of the index by anything other than a patch_key/key_from
@@ -499,7 +499,7 @@ def run() -> int:
             canonical = (re.match(r"(patch_key|key_from)\s*\(", expr)
                          or expr in canonical_locals)
             if expr.startswith("(") or not canonical:
-                offenders.append(f"{path.relative_to(_REPO)}:{n}: {line.strip()[:80]}")
+                offenders.append(f"{src.rel}:{n}: {line.strip()[:80]}")
     check("doctrine: nothing subscripts the record index with a rebuilt tuple",
           not offenders, str(offenders))
 
@@ -507,10 +507,10 @@ def run() -> int:
     # more, so letting run_dry_run build its own would be a pure cleanup with no behaviour change,
     # and a count assertion would block it. What matters is that nobody re-derives a key -- checked
     # above -- so assert only that the ones which do obtain it are the writeback modules.
-    idx_users = {path.name for path in sorted(_SCRIPTS.rglob("*.py"))
-                 if "tests" not in path.parts
-                 and "_index_generated_records" in path.read_text(encoding="utf-8")
-                 and path.name != "apply_consensus_to_records.py"}
+    idx_users = {src.name for src in iter_production_sources(
+                     "**/*.py", expect=("patch_collectors/adobe_acrobat_community.py", "collect_obs_reports.py"))
+                 if "_index_generated_records" in src.text
+                 and src.name != "apply_consensus_to_records.py"}
     check("doctrine: only the collector writebacks obtain the record index",
           idx_users <= {"adobe_premiere.py", "davinci.py", "microsoft_windows.py",
                         "adobe_acrobat_community.py", "collect_obs_reports.py",
@@ -527,8 +527,8 @@ def run() -> int:
           "records_index: dict[tuple[str, str], " not in acr_src)
     # (this test file names the symbol in prose, so scan production code only)
     check("doctrine: the dead 2-tuple record-key factory is gone",
-          not any("canonical_to_record_key" in p.read_text(encoding="utf-8")
-                  for p in _SCRIPTS.rglob("*.py") if "tests" not in p.parts))
+          not any("canonical_to_record_key" in src.text
+                  for src in iter_production_sources("**/*.py", expect=("apply_consensus_to_records.py",))))
 
     # ---------- F1: context resolution is per patch target ----------
     # BEHAVIOURAL, not source-pinned: drive the real resolve_context over two patch targets whose

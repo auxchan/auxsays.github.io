@@ -49,6 +49,7 @@ from lib.acrobat_build_roles import (
     normalize_builds as _normalize_builds,
 )
 from lib.target_outcome import AFFECTED as OUTCOME_AFFECTED
+from lib.collector_write_surface import ACROBAT_TIER2_PATH, ACROBAT_TIER3_PATH
 
 # Active RuntimeBudget for the collector currently running (set by AdobeAcrobatCollector.collect). Safe as
 # a module global because collectors run strictly serially (no concurrent repository writes / requests).
@@ -223,8 +224,9 @@ ACROBAT_PRODUCT_IDS = (READER_ID, PRO_ID)
 # The two published tier files. Per-product, deliberately: cross-product isolation would
 # otherwise rest on a Liquid `where` filter, and that filter has already failed silently once
 # via Float coercion of a numeric-looking key.
-TIER2_PATH = ROOT / "_data" / "acrobat_update_linked_evidence.yml"
-TIER3_PATH = ROOT / "_data" / "recent_acrobat_reports.yml"
+# (Defined in lib.collector_write_surface, so the runner can declare them without importing this module.)
+TIER2_PATH = ACROBAT_TIER2_PATH
+TIER3_PATH = ACROBAT_TIER3_PATH
 
 ADOBE_COMMUNITY_SOURCE_TYPE = "adobe_community_bug_report"
 REDDIT_SOURCE_TYPE = "reddit_community_report"

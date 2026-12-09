@@ -62,6 +62,7 @@ import yaml  # noqa: E402
 from lib import evidence_facts as ef  # noqa: E402
 from lib import evidence_overview as eo  # noqa: E402
 from lib import patch_decision as pd  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import verdict_projection as vp  # noqa: E402
 from lib import verdict_reasons as vr  # noqa: E402
 
@@ -464,12 +465,14 @@ def fact_files(lifecycle_text: str, reasons: list | None = None) -> tuple[list, 
 
 def check_wording() -> None:
     pause = []
-    for path in [*(_AUX / "scripts").glob("*.py"), *(_AUX / "scripts" / "lib").glob("*.py"),
-                 *(_AUX / "_includes").glob("*.html"), *(_AUX / "_layouts").glob("*.html")]:
-        text = path.read_text(encoding="utf-8")
+    sources = [(src.name, src.text) for src in iter_production_sources(
+        "*.py", "lib/*.py", expect=("lib/patch_decision.py", "lib/verdict_reasons.py"))]
+    sources += [(path.name, path.read_text(encoding="utf-8"))
+                for path in [*(_AUX / "_includes").glob("*.html"), *(_AUX / "_layouts").glob("*.html")]]
+    for path_name, text in sources:
         for m in re.finditer(r"[^\n]*(?:Pause updates|pause Windows Update|disable Windows Update)[^\n]*", text, re.I):
             if not m.group(0).lstrip().startswith("#") and "no advice" not in m.group(0).lower():
-                pause.append(f"{path.name}: {m.group(0).strip()[:80]}")
+                pause.append(f"{path_name}: {m.group(0).strip()[:80]}")
     check("G3-W1 no writer, include or layout advises pausing or disabling Windows Update", not pause, str(pause[:3]))
     causal = re.compile(r"\b(introduced|caused by|regression)\b", re.I)
     bodies = [pd.public_body(decide(r), r, n) for r in (record(), win_record(), record(product_id="x"))

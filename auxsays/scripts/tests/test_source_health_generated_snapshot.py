@@ -42,6 +42,8 @@ _SCRIPTS = _AUX / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
+from lib.production_sources import ProductionSourceError  # noqa: E402
+
 REL = "auxsays/_data/source_health.yml"
 WORKFLOWS = _REPO / ".github" / "workflows"
 CLEANUP_LANES = ["davinci-updates.yml", "obs-evidence-collection.yml",
@@ -112,13 +114,14 @@ def section_b() -> None:
     check("B2 no site-root page reads it", not rp, ",".join(rp))
 
     readers = []
-    for f in list(_SCRIPTS.rglob("*.py")):
-        if f.name == "source_health_snapshot.py" or "tests" in f.parts:
+    from lib.production_sources import iter_production_sources  # noqa: PLC0415
+    for f in iter_production_sources("**/*.py", expect=("source_health_snapshot.py",)):
+        if f.name == "source_health_snapshot.py":
             continue
-        txt = f.read_text(encoding="utf-8", errors="replace")
+        txt = f.text
         # a READ of the file, as opposed to prose mentioning it
         if re.search(r"""["']source_health\.yml["']""", txt):
-            readers.append(str(f.relative_to(_REPO)))
+            readers.append(f.rel)
     check("B3 no non-test Python module opens source_health.yml (only the generator writes it)",
           not readers, ",".join(readers))
 
@@ -284,6 +287,8 @@ def main() -> int:
     for fn in (section_a, section_b, section_c, section_d, section_e):
         try:
             fn()
+        except ProductionSourceError:
+            raise  # a missing scanned module is a refusal, never a counted result
         except Exception:
             traceback.print_exc()
             check(f"{fn.__name__} crashed", False)

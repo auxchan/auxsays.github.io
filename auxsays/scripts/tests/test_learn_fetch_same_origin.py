@@ -89,6 +89,7 @@ CHILD_FENCE = ("import socket, sys\n"
 
 import orchestrate_evidence_run as orch  # noqa: E402
 from lib import context_resolution as cr  # noqa: E402
+from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import learn_fetch_policy as lfp  # noqa: E402
 from lib import patch_identity as pi  # noqa: E402
 from patch_collectors import base  # noqa: E402
@@ -1129,12 +1130,11 @@ def section_structure() -> None:
     unused = sum(1 for n in ast.walk(ow) if isinstance(n, ast.Name) and n.id == "_fetch"
                  and isinstance(n.ctx, ast.Load))
     elsewhere = []
-    for path in sorted(_SCRIPTS.rglob("*.py")):
-        if "tests" in path.relative_to(_SCRIPTS).parts:
-            continue
-        for n in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+    for src in iter_production_sources("**/*.py", expect=("patch_collectors/open_web_source.py",
+                                                         "lib/learn_fetch_policy.py")):
+        for n in ast.walk(ast.parse(src.text)):
             if isinstance(n, ast.Attribute) and n.attr == "_fetch" and "open_web" in _dotted(n.value):
-                elsewhere.append(str(path.relative_to(_SCRIPTS)))
+                elsewhere.append(src.script_rel)
     check("A5 open-web's Learn search goes through the protected feed fetcher, and its generic "
           "default-urlopen _fetch has no caller anywhere in production",
           search is not None and _calls(search, "learn_qna._fetch_feed_text") == 1

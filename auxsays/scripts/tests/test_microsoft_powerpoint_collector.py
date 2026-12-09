@@ -427,7 +427,7 @@ def run() -> int:
     check("activation flag name is AUXSAYS_ENABLE_POWERPOINT_CONSENSUS", FLAG == "AUXSAYS_ENABLE_POWERPOINT_CONSENSUS", FLAG)
     check("static COLLECTORS base never contains PowerPoint", "microsoft-powerpoint" not in runner.COLLECTORS, str(sorted(runner.COLLECTORS)))
     check("default runtime registry has NO PowerPoint (no scheduled writeback)", "microsoft-powerpoint" not in runner.build_collectors({}), str(sorted(runner.build_collectors({}))))
-    check("flag=true registers PowerPointLearnQnaCollector", runner.build_collectors({FLAG: "true"}).get("microsoft-powerpoint") is pp.PowerPointLearnQnaCollector)
+    check("flag=true registers PowerPointLearnQnaCollector", runner.collector_class(runner.build_collectors({FLAG: "true"}).get("microsoft-powerpoint")) is pp.PowerPointLearnQnaCollector)
     check("gate predicate True only for canonical true",
           runner.powerpoint_consensus_enabled({FLAG: "true"}) is True
           and runner.powerpoint_consensus_enabled({FLAG: "TRUE"}) is True
