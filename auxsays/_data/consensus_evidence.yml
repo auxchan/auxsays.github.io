@@ -140835,3 +140835,1081 @@ evidence:
   title_dedup_sha256: 9099e42c39e8092cc101e64f318e41231716fae25c3d93d5cb50b5d028b286da
   issue_bucket: install/update failure
   facts_rule_version: v1
+- id: acrobat-15-009-20069-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-issues-1231412
+  product_id: adobe-acrobat-pro
+  update_version: 15.009.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-issues-1231412
+  parent_title: Acrobat issues
+  report_title: Acrobat issues
+  report_text_excerpt: Acrobat issues Good afternoon, Recently we have had issues with Adobe DC version 15.009.20069 and Adobe X Pro 10.1.16 being installed on the same computer, when trying to open hyperlinks embedded in an excel document or off the Web we get the following errors document does not...
+  captured_at: '2026-12-09T07:25:12Z'
+  source_date: '2018-09-24'
+  target_release_date: '2015-10-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.009.20069
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f7d5321c9580359d9715b9c9ea750f0ce66db339d1e64b8d1354e239bf2139df
+  title_dedup_sha256: 02a9aa9b42be3bdb6ab3fc4d26986e54246017078d21553a309b250c46c43d77
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-009-20069-adobe-community-bug-report-https-community-adobe-com-questions-9-cant-install-acrobat-dc-in-cc-again-1243509
+  product_id: adobe-acrobat-pro
+  update_version: 15.009.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cant-install-acrobat-dc-in-cc-again-1243509
+  parent_title: Cant Install Acrobat DC in CC... again
+  report_title: Cant Install Acrobat DC in CC... again
+  report_text_excerpt: '...s), 2 error(s) ----------- Payload: Adobe Acrobat DC 15.9.20069.0 Adobe Acrobat\Setup.exe_15.009.20069 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603 For you support guys, u know what this is, no...'
+  captured_at: '2026-12-09T07:25:12Z'
+  source_date: '2015-12-14'
+  target_release_date: '2015-10-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.009.20069
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 888d9aca6b0d7a14a91b22364c52971fe4943575d7a7b205e37bd2fca50723a3
+  title_dedup_sha256: 0a2651eb5c74581c827f14f2a519ac1f506392598efeaced60d24fcfb10e4d7f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-009-20069-adobe-community-bug-report-https-community-adobe-com-questions-624-acrobat-dc-fails-to-install-as-part-of-cc-design-tools-2
+  product_id: adobe-acrobat-pro
+  update_version: 15.009.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/acrobat-dc-fails-to-install-as-part-of-cc-design-tools-2015-silent-install-673667
+  parent_title: Acrobat DC fails to install as part of CC Design Tools 2015 silent install
+  report_title: Acrobat DC fails to install as part of CC Design Tools 2015 silent install
+  report_text_excerpt: 'Acrobat DC fails to install as part of CC Design Tools 2015 silent install Hello, On some machines the Acrobat DC doesn''t install. Is there anyway to enable logging for the msi? The log Adobe Acrobat DC 15.009.20069 10-05-2016 Shows it begins, then never finishes.: 10/05/16...'
+  captured_at: '2026-12-09T07:25:12Z'
+  source_date: '2016-10-14'
+  target_release_date: '2015-10-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.009.20069
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 585ee7581a02f6103e958ee4d41e63304990281c9a3a350b11ec2607f1f79ab1
+  title_dedup_sha256: 4aceb2081f902816b4e7a89ee33068ccf47e2ef5c020644bf506102ad267bed4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-009-20069-adobe-community-bug-report-https-community-adobe-com-questions-617-i-can-t-install-the-program-acrobat-dc-in-creative-cloud
+  product_id: adobe-acrobat-pro
+  update_version: 15.009.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-617/i-can-t-install-the-program-acrobat-dc-in-creative-cloud-on-win10-ne-mogu-ustanovit-programmu-acrobat-dc-v-creative-cloud-na-win10-472925
+  parent_title: I can't install the program Acrobat DC in Creative Cloud on Win10/ Не могу установить программу Acrobat DC в Creative Cloud на Win10
+  report_title: I can't install the program Acrobat DC in Creative Cloud on Win10/ Не могу установить программу Acrobat DC в Creative Cloud на Win10
+  report_text_excerpt: '...- 0 fatal error(s), 2 error(s) ----------- Payload: Adobe Acrobat DC 15.9.20069.0 Adobe Acrobat\Setup.exe_15.009.20069 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603...'
+  captured_at: '2026-12-09T07:25:12Z'
+  source_date: '2015-12-29'
+  target_release_date: '2015-10-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.009.20069
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8aa4148bf9d27534482671d8224130a87673d33efd5eaca7e11380276533a72e
+  title_dedup_sha256: d14a3b86a6dc4155c9d7ad899117638bcd9bb01dd161670e311bdf4c4070688e
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-020-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-update-version-2015-020-20039-1248996
+  product_id: adobe-acrobat-reader
+  update_version: 15.020.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cannot-update-version-2015-020-20039-1248996
+  parent_title: cannot update version 2015.020.20039
+  report_title: cannot update version 2015.020.20039
+  report_text_excerpt: cannot update version 2015.020.20039 the window to update Adobe Reader does not open
+  captured_at: '2026-12-09T07:49:00Z'
+  source_date: '2016-11-07'
+  target_release_date: '2016-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.020.20039
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b0ac801c921120b02bbaf4f09ab926d35ef34f02fd010b8eae2556149781bade
+  title_dedup_sha256: 94dbfe56eaaaf2eac8d12a9e8ac2d9fedb6e8a32c5248e8173d05d9dfe88bc80
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637461
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637461
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p 300 Hz DSC monitor (dual monitor) System - GPU: RTX 4070 SUPER - CPU / Board: Ryzen 5 7600 / MSI PRO B650M-B (BIOS 7E28vAI2) - OS: Windows 11 Pro, build 26300 - Driver: 621.40, now 621.47 -...'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T20:16:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p 300 Hz D...'
+  excerpt_norm_sha256: 3408afc1241ae32a1fa6ad68bab664c72bd34b736527839629e2a139b3f85117
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637500
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637500
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Hello, I'm experiencing significant issues with the latest Nvidia driver for the 4060 series. As an Oculus Quest user, I've encountered a problem where the Oculus software repeatedly advises me to revert to an older graphics card driver when attempting to locate my headset....
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-09T05:52:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...iver when attempting to locate my headset. I''m currently running Driver Version 621.47, which appears to be completely incompatible. I''ve tried rolling back the drive...'
+  excerpt_norm_sha256: 541ae0fb900fa2ad28cc056bf73156df2bf185e954b65361d973664e1f0bc2b9
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637354
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637354
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'System Specs: OS: Windows 11 (Build 26300) CPU: Intel Core Ultra 7 270K Plus Motherboard: ASUS ROG STRIX Z890-E GAMING WIFI (BIOS 3305) GPU: MSI NVIDIA GeForce RTX 5090 (PCI\VEN_10DE&DEV_2B85&SUBSYS_53011462&REV_A1) NVIDIA Driver: 621.47 (32.0.16.2147, dated 2026-11-28) /...'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T06:57:55Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...GeForce RTX 5090 (PCI\VEN_10DE&DEV_2B85&SUBSYS_53011462&REV_A1) NVIDIA Driver: 621.47 (32.0.16.2147, dated 2026-11-28) / VBIOS 98.02.2e.40.a0 Power Settings: S3 Slee...'
+  excerpt_norm_sha256: 7a7e5aec6efcfad82e1e98c50d88b6bb51caf40699bac83573d14e77a8d5d054
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637259
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637259
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Hi, I''m experiencing a black screen issue when waking from sleep with version 621.47. Win + Ctrl + Shift + B fixes the issue, but it''s really inconvenient. GPU: RTX 5090 windows 11 CPU : 9800x3D'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-07T20:51:58Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Hi, I''m experiencing a black screen issue when waking from sleep with version 621.47. Win + Ctrl + Shift + B fixes the issue, but it''s really inconvenient. GPU: RT...'
+  excerpt_norm_sha256: 6b749a714a240ef7711b23762a57465445520c2354a3d38064b78f4e41bf8f32
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637360
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637360
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Yes, of course we're comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I'm currently back on 616.92. I'll update around CES if something interesting comes out.
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T07:32:06Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: Yes, of course we're comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I'm currently back on 616.92. I'l...
+  excerpt_norm_sha256: db2169284931ddd22585a7d9f85c5f686cf3abad59b4ab13d935188bfab62ef1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3637461
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637461
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p 300 Hz DSC monitor (dual monitor) System - GPU: RTX 4070 SUPER - CPU / Board: Ryzen 5 7600 / MSI PRO B650M-B (BIOS 7E28vAI2) - OS: Windows 11 Pro, build 26300 - Driver: 621.40, now 621.47 -...'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T20:16:41Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p...'
+  excerpt_norm_sha256: 3408afc1241ae32a1fa6ad68bab664c72bd34b736527839629e2a139b3f85117
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3637440
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637440
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '### [RTX 5070] Persistent BSOD VIDEO_TDR_FAILURE (0x116) – nvlddmkm.sys – Issue Persists Across Driver Versions Hello NVIDIA Driver Team and Community, I would like to report a persistent NVIDIA GPU driver-related stability issue that has caused repeated Blue Screen of Death...'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T18:33:31Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...vlddmkm.sys - Bug Check Parameter 3 (Arg3): 0xC000009A - NVIDIA Driver Version: 621.40 - Driver File Version: 32.0.16.2140 - Driver Timestamp: November 21, 2026 **Pr...'
+  excerpt_norm_sha256: be2b8fa7391d002738abd1b8e488f6d26585b9c24ca5de56abb4876941b6629a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3637416
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637416
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Problem Report: NvOSC crashes on TpReleasePool() Support Ticket Ref: #261208-000182 Component: NvOSC.exe Driver version GE Force Ready NOW 621.40 Driver package: nvmdi.inf_amd64_c2fb3de5b6db4d58 Timestamp: 21-Nov-2026 01:09:01 GPU RTX 4090 (24GB) OS: Windows 11 26H2 Insider...'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T15:38:41Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...et Ref: #261208-000182 Component: NvOSC.exe Driver version GE Force Ready NOW 621.40 Driver package: nvmdi.inf_amd64_c2fb3de5b6db4d58 Timestamp: 21-Nov-2026 01:09...'
+  excerpt_norm_sha256: 5d7e06ac5a4b1a2f6d067edc12e7b5be340bbb1c3e609b083299c8d0912b19eb
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3637206
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637206
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: After installing this driver, my desktop started flashing on and off, and a horizontal bar about 3 inches tall and across the whole screen was appearing during the flashing. I used DDU and reinstalled it, but the same issue. I then tried downgrading to the previous 621.40, but...
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-07T16:29:57Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...nd reinstalled it, but the same issue. I then tried downgrading to the previous 621.40, but it also has the same issue. I resolved by using DDU and downgrading to 617...'
+  excerpt_norm_sha256: bb5924f261f5f8f153ff12d85344f0b22335d0673b242e380c6ed95e15e426a5
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3637270
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637270
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Same problem here, and this has been true since 621.01. GPU: 5090 (FE) OS: Windows 11 CPU: Ryzen 7945HX3D Monitor: LG Ultrawide over DisplayPort (1.4). This happens maybe 10% of the time I come back to my desk and wake my monitor from sleep.'
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-07T21:40:47Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: 'Same problem here, and this has been true since 621.01. GPU: 5090 (FE) OS: Windows 11 CPU: Ryzen 7945HX3D Monitor: LG Ultrawide over...'
+  excerpt_norm_sha256: 59e94143a62fbb3fad559a26446d4dfc1f32a0dedd0fc200c256f987ac8e12c3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637383
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637383
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: black screen and fans ramping up, switching pc off like a previous driver while using you tube, twitch etc, 617.42 saves the day again (5080fe)
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T11:39:58Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...g up, switching pc off like a previous driver while using you tube, twitch etc, 617.42 saves the day again (5080fe)'
+  excerpt_norm_sha256: f9c4d2fa070b73444ab3ce0cd083dd087d56681451454bc0a3c78833ce6e8887
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637374
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637374
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: A lot of the games I've been playing lately run much better on 617.42 then the 621.xx drivers. In a few games like Oblivion Remastered, running the game with framegen C, 6x, DLSS M performance, the Gpu usage is in the high 90's on 617.42 but all the drivers after that the gpu...
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T09:35:17Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: A lot of the games I've been playing lately run much better on 617.42 then the 621.xx drivers. In a few games like Oblivion Remastered, running the...
+  excerpt_norm_sha256: 9ceae7f2a7a45d9574c331b781f05afc16b5c0fff0def7c11147b7a22b5b87b3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637206
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637206
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: After installing this driver, my desktop started flashing on and off, and a horizontal bar about 3 inches tall and across the whole screen was appearing during the flashing. I used DDU and reinstalled it, but the same issue. I then tried downgrading to the previous 621.40, but...
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-07T16:29:57Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '....40, but it also has the same issue. I resolved by using DDU and downgrading to 617.42 which is what I had before. GPU: 4080 SUPER - Gigabyte WINDFORCE CPU: i9-1490...'
+  excerpt_norm_sha256: bb5924f261f5f8f153ff12d85344f0b22335d0673b242e380c6ed95e15e426a5
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3637360
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637360
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Yes, of course we're comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I'm currently back on 616.92. I'll update around CES if something interesting comes out.
+  captured_at: '2026-12-09T09:08:02Z'
+  source_date: '2026-12-08T07:32:06Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '..., of course we''re comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I''m currently back on 616.92. I''ll update around...'
+  excerpt_norm_sha256: db2169284931ddd22585a7d9f85c5f686cf3abad59b4ab13d935188bfab62ef1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637500
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637500
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Hello, I'm experiencing significant issues with the latest Nvidia driver for the 4060 series. As an Oculus Quest user, I've encountered a problem where the Oculus software repeatedly advises me to revert to an older graphics card driver when attempting to locate my headset....
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-09T05:52:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...iver when attempting to locate my headset. I''m currently running Driver Version 621.47, which appears to be completely incompatible. I''ve tried rolling back the drive...'
+  excerpt_norm_sha256: 541ae0fb900fa2ad28cc056bf73156df2bf185e954b65361d973664e1f0bc2b9
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637461
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637461
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p 300 Hz DSC monitor (dual monitor) System - GPU: RTX 4070 SUPER - CPU / Board: Ryzen 5 7600 / MSI PRO B650M-B (BIOS 7E28vAI2) - OS: Windows 11 Pro, build 26300 - Driver: 621.40, now 621.47 -...'
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T20:16:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p 300 Hz D...'
+  excerpt_norm_sha256: 3408afc1241ae32a1fa6ad68bab664c72bd34b736527839629e2a139b3f85117
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637354
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637354
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'System Specs: OS: Windows 11 (Build 26300) CPU: Intel Core Ultra 7 270K Plus Motherboard: ASUS ROG STRIX Z890-E GAMING WIFI (BIOS 3305) GPU: MSI NVIDIA GeForce RTX 5090 (PCI\VEN_10DE&DEV_2B85&SUBSYS_53011462&REV_A1) NVIDIA Driver: 621.47 (32.0.16.2147, dated 2026-11-28) /...'
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T06:57:55Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...GeForce RTX 5090 (PCI\VEN_10DE&DEV_2B85&SUBSYS_53011462&REV_A1) NVIDIA Driver: 621.47 (32.0.16.2147, dated 2026-11-28) / VBIOS 98.02.2e.40.a0 Power Settings: S3 Slee...'
+  excerpt_norm_sha256: 7a7e5aec6efcfad82e1e98c50d88b6bb51caf40699bac83573d14e77a8d5d054
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637259
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637259
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Hi, I''m experiencing a black screen issue when waking from sleep with version 621.47. Win + Ctrl + Shift + B fixes the issue, but it''s really inconvenient. GPU: RTX 5090 windows 11 CPU : 9800x3D'
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-07T20:51:58Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Hi, I''m experiencing a black screen issue when waking from sleep with version 621.47. Win + Ctrl + Shift + B fixes the issue, but it''s really inconvenient. GPU: RT...'
+  excerpt_norm_sha256: 6b749a714a240ef7711b23762a57465445520c2354a3d38064b78f4e41bf8f32
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637360
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637360
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Yes, of course we're comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I'm currently back on 616.92. I'll update around CES if something interesting comes out.
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T07:32:06Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: Yes, of course we're comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I'm currently back on 616.92. I'l...
+  excerpt_norm_sha256: db2169284931ddd22585a7d9f85c5f686cf3abad59b4ab13d935188bfab62ef1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3637461
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637461
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p 300 Hz DSC monitor (dual monitor) System - GPU: RTX 4070 SUPER - CPU / Board: Ryzen 5 7600 / MSI PRO B650M-B (BIOS 7E28vAI2) - OS: Windows 11 Pro, build 26300 - Driver: 621.40, now 621.47 -...'
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T20:16:41Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '[621.40 / 621.47] Black screens, G-Sync flicker and partial-screen artifacts on a 1440p...'
+  excerpt_norm_sha256: 3408afc1241ae32a1fa6ad68bab664c72bd34b736527839629e2a139b3f85117
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3637440
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637440
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '### [RTX 5070] Persistent BSOD VIDEO_TDR_FAILURE (0x116) – nvlddmkm.sys – Issue Persists Across Driver Versions Hello NVIDIA Driver Team and Community, I would like to report a persistent NVIDIA GPU driver-related stability issue that has caused repeated Blue Screen of Death...'
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T18:33:31Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...vlddmkm.sys - Bug Check Parameter 3 (Arg3): 0xC000009A - NVIDIA Driver Version: 621.40 - Driver File Version: 32.0.16.2140 - Driver Timestamp: November 21, 2026 **Pr...'
+  excerpt_norm_sha256: be2b8fa7391d002738abd1b8e488f6d26585b9c24ca5de56abb4876941b6629a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3637416
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637416
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Problem Report: NvOSC crashes on TpReleasePool() Support Ticket Ref: #261208-000182 Component: NvOSC.exe Driver version GE Force Ready NOW 621.40 Driver package: nvmdi.inf_amd64_c2fb3de5b6db4d58 Timestamp: 21-Nov-2026 01:09:01 GPU RTX 4090 (24GB) OS: Windows 11 26H2 Insider...'
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T15:38:41Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...et Ref: #261208-000182 Component: NvOSC.exe Driver version GE Force Ready NOW 621.40 Driver package: nvmdi.inf_amd64_c2fb3de5b6db4d58 Timestamp: 21-Nov-2026 01:09...'
+  excerpt_norm_sha256: 5d7e06ac5a4b1a2f6d067edc12e7b5be340bbb1c3e609b083299c8d0912b19eb
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3637206
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637206
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: After installing this driver, my desktop started flashing on and off, and a horizontal bar about 3 inches tall and across the whole screen was appearing during the flashing. I used DDU and reinstalled it, but the same issue. I then tried downgrading to the previous 621.40, but...
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-07T16:29:57Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...nd reinstalled it, but the same issue. I then tried downgrading to the previous 621.40, but it also has the same issue. I resolved by using DDU and downgrading to 617...'
+  excerpt_norm_sha256: bb5924f261f5f8f153ff12d85344f0b22335d0673b242e380c6ed95e15e426a5
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637383
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637383
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: black screen and fans ramping up, switching pc off like a previous driver while using you tube, twitch etc, 617.42 saves the day again (5080fe)
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T11:39:58Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...g up, switching pc off like a previous driver while using you tube, twitch etc, 617.42 saves the day again (5080fe)'
+  excerpt_norm_sha256: f9c4d2fa070b73444ab3ce0cd083dd087d56681451454bc0a3c78833ce6e8887
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637374
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637374
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: A lot of the games I've been playing lately run much better on 617.42 then the 621.xx drivers. In a few games like Oblivion Remastered, running the game with framegen C, 6x, DLSS M performance, the Gpu usage is in the high 90's on 617.42 but all the drivers after that the gpu...
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T09:35:17Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: A lot of the games I've been playing lately run much better on 617.42 then the 621.xx drivers. In a few games like Oblivion Remastered, running the...
+  excerpt_norm_sha256: 9ceae7f2a7a45d9574c331b781f05afc16b5c0fff0def7c11147b7a22b5b87b3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637206
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637206
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: After installing this driver, my desktop started flashing on and off, and a horizontal bar about 3 inches tall and across the whole screen was appearing during the flashing. I used DDU and reinstalled it, but the same issue. I then tried downgrading to the previous 621.40, but...
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-07T16:29:57Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '....40, but it also has the same issue. I resolved by using DDU and downgrading to 617.42 which is what I had before. GPU: 4080 SUPER - Gigabyte WINDFORCE CPU: i9-1490...'
+  excerpt_norm_sha256: bb5924f261f5f8f153ff12d85344f0b22335d0673b242e380c6ed95e15e426a5
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3637360
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637360
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Yes, of course we're comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I'm currently back on 616.92. I'll update around CES if something interesting comes out.
+  captured_at: '2026-12-09T09:10:40Z'
+  source_date: '2026-12-08T07:32:06Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '..., of course we''re comparing the latest driver from this thread, 621.47, against 616.92 or 616.46, which I was using. I''m currently back on 616.92. I''ll update around...'
+  excerpt_norm_sha256: db2169284931ddd22585a7d9f85c5f686cf3abad59b4ab13d935188bfab62ef1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14316
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14316
+  parent_title: OBS crashes when a CoreAudio device reports zero channels
+  report_title: OBS crashes when a CoreAudio device reports zero channels
+  report_text_excerpt: '27 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/Kg1hASOirxcKzdVi ### OBS Studio Crash Log URL https://obsproject.com/logs/crashes/aDSB5u1z5jlOC6qc ### Expected Behavior OBS should'
+  captured_at: '2026-12-09T09:16:16Z'
+  source_date: '2026-12-09'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: caabeb7eccb0531f0904e9655a41b4c471474eadd2be79da740f791c23bae0d6
+  title_dedup_sha256: bd89464fd3d2b0da9385e790237e43921a397ed0f6821a3d53a2e75eabbf351c
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14315
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14315
+  parent_title: 'macOS: crash in copy_audio_data on quit when main window is hidden (started minimized to tray) — closeWindow() never runs'
+  report_title: 'macOS: crash in copy_audio_data on quit when main window is hidden (started minimized to tray) — closeWindow() never runs'
+  report_text_excerpt: 'macOS 27 ### Other OS macOS 27.2.1 (26B131), Apple Silicon (arm64) ### OBS Studio Version 33.0.3 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL Can provide on request (relevant excerpts inline below). ### OBS Studio Crash Log URL Can provide on request (macOS'
+  captured_at: '2026-12-09T09:16:16Z'
+  source_date: '2026-12-09'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 31c6b9ed360b3bc40fa8a3ce0ecf575bd4733f25baa04a8fd66ca994289d8141
+  title_dedup_sha256: f1f652dbc574efaa865521d9be063b96f632198537ef1c3e650f2591f4817bb8
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-32-1-2-obs-forum-thread-195811
+  product_id: obs-studio
+  update_version: 32.1.2
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/need-help-recovering-an-irreplaceable-mkv-recording-m1-mac-intel-obs-recording-stuck-on-stopping-recording.195811/
+  parent_title: Need help recovering an irreplaceable MKV recording (M1 Mac, Intel OBS, recording stuck on "Stopping Recording")
+  report_title: Need help recovering an irreplaceable MKV recording (M1 Mac, Intel OBS, recording stuck on "Stopping Recording")
+  report_text_excerpt: 'g that cannot be recreated. System MacBook Pro 13-inch (M1, 2020) macOS 26.5.2 OBS Studio 32.1.2 (Intel version, running under Rosetta) Recording format: MKV Video encoder: x264 Audio encoder: FFmpeg AAC Rate Control: CBR Bitrate: 6000 Kbps Output Resolution: 1644×1028 60 FPS Wha'
+  captured_at: '2026-12-09T09:27:51Z'
+  source_date: '2026-07-15'
+  patch_version_matched: true
+  matched_version: 32.1.2
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: a8cddacd7cc018e68bb882a3d71e6897cfed99315df7f2522b71ea47a7e2075c
+  title_dedup_sha256: 5977eb1ab6d4dd5a189a041bf3ff5bb81d7d76593c7ede6c7facbc71d5b13995
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
