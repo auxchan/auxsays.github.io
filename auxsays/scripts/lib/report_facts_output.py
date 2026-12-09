@@ -69,6 +69,11 @@ LABEL_RE = re.compile(r"^[a-z][a-z0-9 ,'()/.-]{2,59}$", re.ASCII)
 TOKEN_RE = re.compile(r"^[A-Za-z0-9_.:-]{2,40}$", re.ASCII)
 LABEL_ID_RE = re.compile(r"^[a-z][a-z0-9_]{1,39}$", re.ASCII)
 VERDICT_WORDS_RE = re.compile(r"\b(?:safe|wait|avoid|test first|insufficient data|security update)\b", re.I)
+# A vocabulary phrase is held to the verdict words AND their inflected forms (unsafe, safely, waiting, avoided,
+# tested first, ...); an identifier (an error name the reports show) only to the words themselves.
+VERDICT_STEMS_RE = re.compile(r"\b(?:\w*safe\w*|wait\w*|avoid\w*|test\w* first|insufficient\w* data|"
+                              r"security updat\w*)\b", re.I)
+_PHRASE_SPLIT_RE = re.compile(r"[^a-z0-9]+")
 _FP_RE = re.compile(r"^sha256:[0-9a-f]{64}$", re.ASCII)
 _RULE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]{0,79}$", re.ASCII)
 _STAMP_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$", re.ASCII)
@@ -100,13 +105,18 @@ def phrase_problems(phrase: Any) -> list[str]:
     """Why a vocabulary phrase may not be printed inside the fixed template ([] when it may)."""
     if not isinstance(phrase, str) or not LABEL_RE.match(phrase):
         return ["a phrase outside the allowed form"]
+    if "  " in phrase:
+        return ["a phrase outside the allowed form"]
+    # Every word check also reads the phrase with each run of punctuation, hyphens or spaces as one space, so
+    # 'test-first' or 'at  least' is read as the words it shows on the page.
+    norm = " ".join(_PHRASE_SPLIT_RE.split(phrase.lower())).strip()
     problems = []
-    if patch_decision.EXPLAIN_FORBIDDEN_RE.search(phrase):
+    if any(patch_decision.EXPLAIN_FORBIDDEN_RE.search(p) for p in (phrase, norm)):
         problems.append("a phrase with a word the explanation may not use")
-    if VERDICT_WORDS_RE.search(phrase):
+    if any(VERDICT_STEMS_RE.search(p) for p in (phrase, norm)):
         problems.append("a phrase with a verdict word")
     from . import evidence_overview  # noqa: PLC0415 - it imports this module
-    if any(word in phrase for word in evidence_overview.FORBIDDEN_WORDING):
+    if any(word in p for p in (phrase, norm) for word in evidence_overview.FORBIDDEN_WORDING):
         problems.append("a phrase the evidence overview may not print")
     return problems
 
@@ -200,7 +210,15 @@ def file_errors(doc: Any) -> list[str]:
 
 
 def observation_key(entry: Mapping[str, Any]) -> tuple[str, str, str]:
+    """The canonical sort key (render): page, kind and label as written."""
     return str(entry.get("page")), str(entry.get("kind")), str(entry.get("label"))
+
+
+def observation_identity(entry: Mapping[str, Any]) -> tuple[str, str, str]:
+    """Which observation an entry is, for 'listed twice': an identifier's label in any case is the same identifier
+    (token_present ignores case), so it is compared lowered."""
+    page, kind, label = observation_key(entry)
+    return page, kind, (label.lower() if kind == "identifier" else label)
 
 
 def all_errors(doc: Any) -> list[str]:
@@ -214,7 +232,7 @@ def all_errors(doc: Any) -> list[str]:
         problems = entry_errors(entry, doc["vocabulary"])
         if problems:
             return [f"an observation fails its checks: {problems[0]}"]
-        key = observation_key(entry)
+        key = observation_identity(entry)
         if key in seen:
             return ["an observation listed twice"]
         seen.add(key)
@@ -234,7 +252,7 @@ def index(doc: Any) -> dict[str, Any] | None:
     bad: dict[str, list[str]] = {}
     for entry in doc["observations"]:
         problems = entry_errors(entry, vocabulary)
-        key = observation_key(entry) if isinstance(entry, Mapping) else ("", "", "")
+        key = observation_identity(entry) if isinstance(entry, Mapping) else ("", "", "")
         if not problems and key in seen:
             problems = ["an observation listed twice"]
         seen[key] = seen.get(key, 0) + 1
@@ -243,7 +261,7 @@ def index(doc: Any) -> dict[str, Any] | None:
             continue
         pages.setdefault(entry["page"], []).append(dict(entry))
     for page, entries in pages.items():
-        pages[page] = [e for e in entries if seen[observation_key(e)] == 1]
+        pages[page] = [e for e in entries if seen[observation_identity(e)] == 1]
     return {"vocabulary": vocabulary, "pages": {p: e for p, e in pages.items() if e}, "bad": bad,
             "rule_version": str(doc["rule_version"])}
 
@@ -276,8 +294,11 @@ def installed(aux_root: Path | str | None = None) -> dict[str, Any] | None:
 
 
 def token_present(row: Mapping[str, Any], token: str) -> bool:
-    """Whether `token` appears verbatim, ignoring case, as a whole token in the row's stored title or excerpt."""
-    pattern = re.compile(r"(?<![A-Za-z0-9_])" + re.escape(token) + r"(?![A-Za-z0-9_])", re.I)
+    """Whether `token` appears verbatim, ignoring case, as a whole token in the row's stored title or excerpt. A
+    token may hold '.', ':' and '-' (TOKEN_RE), so those join a token when a token character sits beyond them: a
+    fragment of '26100.4061' or 'ZQ-0001' is not a whole token, while a sentence-final period still ends one."""
+    pattern = re.compile(r"(?<![A-Za-z0-9_])(?<![A-Za-z0-9_][.:-])" + re.escape(token)
+                         + r"(?![A-Za-z0-9_])(?![.:-][A-Za-z0-9_])", re.I)
     return any(pattern.search(str(row.get(f) or "")) for f in TOKEN_FIELDS)
 
 

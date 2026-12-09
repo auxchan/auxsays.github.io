@@ -2165,8 +2165,8 @@ def _install_tokens(code_lines: list[dict[str, Any]]) -> set[str]:
 
 def observation_lines(observations: Any, code_lines: list[dict[str, Any]], n: int) -> list[dict[str, Any]]:
     """The page's report-observation lines, in the reader's order (lib/report_facts_output.observations_for): an
-    identifier an install-code line already states is left out (stated once), then at most
-    EXPLAIN_MAX_OBSERVATIONS lines. Links are the cited rows' own report links."""
+    identifier an install-code line or an earlier line already states, in any case, is left out (stated once),
+    then at most EXPLAIN_MAX_OBSERVATIONS lines. Links are the cited rows' own report links."""
     stated = _install_tokens(code_lines)
     lines = []
     for obs in observations or ():
@@ -2181,6 +2181,8 @@ def observation_lines(observations: Any, code_lines: list[dict[str, Any]], n: in
         lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REPORT_OBSERVATION, observation_text(kind, len(rows), n, phrase),
                            links=[{"url": _text(r.get("source_url")), "text": str(i + 1)} for i, r in enumerate(rows)],
                            cites=cites))
+        if kind == "identifier":
+            stated.add(label.lower())  # stated once: a case variant later in the list is the same identifier
         if len(lines) == EXPLAIN_MAX_OBSERVATIONS:
             break
     return lines
@@ -2482,10 +2484,13 @@ def explanation_problems(expl: Any, counted_rows: Any = (), vocabulary: Mapping[
                 and isinstance(line.get("cites"), Mapping):
             stated |= {_text(inner.get("code")).lower() for inner in line["cites"].get("nested") or []
                        if isinstance(inner, Mapping)}
-    observed = [(_text((line.get("cites") or {}).get("kind")), _text((line.get("cites") or {}).get("label")))
-                for slot in slots if isinstance(slot, Mapping) for line in slot.get("lines") or []
-                if isinstance(line, Mapping) and _text(line.get("basis")) == BASIS_REPORT_OBSERVATION
-                and isinstance(line.get("cites"), Mapping)]
+    # An identifier in any case is the same identifier: two case variants are one observation stated twice.
+    observed = [(kind, label.lower() if kind == "identifier" else label)
+                for kind, label in ((_text(line["cites"].get("kind")), _text(line["cites"].get("label")))
+                                    for slot in slots if isinstance(slot, Mapping) for line in slot.get("lines") or []
+                                    if isinstance(line, Mapping)
+                                    and _text(line.get("basis")) == BASIS_REPORT_OBSERVATION
+                                    and isinstance(line.get("cites"), Mapping))]
     if len(observed) > EXPLAIN_MAX_OBSERVATIONS:
         problems.append(f"What breaks: {len(observed)} report-observation lines, more than "
                         f"{EXPLAIN_MAX_OBSERVATIONS}")

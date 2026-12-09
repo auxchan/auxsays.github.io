@@ -6,7 +6,7 @@ Every fixture is synthetic and opaque: rows carry made-up words ("zqab...") and 
 
   [S] schema: exact key sets, the closed set of kinds, bounded phrases and identifiers (no forbidden or verdict word,
       nothing the overview may not print), 2..MAX_ROWS rows per group keyed by the (product, version, id) triple, a
-      per-row fingerprint, no group twice.
+      per-row fingerprint pinned by literal vectors, no group twice (an identifier in any case is one identifier).
   [B] canonical bytes: render is order-independent and the import refuses anything that is not its own render.
   [U] the one reader, row by row: counted on THIS page now, by its triple; fingerprint equal to the row as stored now
       (an edit to a cited row's text drops that row only); an identifier verbatim in the row's stored title or
@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import copy
 import inspect
+import re
 import subprocess
 import sys
 import tempfile
@@ -205,6 +206,36 @@ def check_schema() -> None:
     idx = rfo.index(dup)
     check("S8 a group listed twice refuses the file at import and is used for no page by the reader",
           rfo.all_errors(dup) == ["an observation listed twice"] and key(PAGE) not in idx["pages"], rfo.all_errors(dup))
+    shown = {"label  one": True, "test-first": True, "test/first": True, "at-least once": True,
+             "two-or-more": True, "insufficient-data": True, "label for-users": True, "waiting": True,
+             "avoided x": True, "unsafe crash": True, "label one-two": False, "label (two) / three": False}
+    got = {p: bool(rfo.phrase_problems(p)) for p in shown}
+    check("S9 a phrase is read as the words the page shows: a doubled space is refused, punctuation, hyphens or "
+          "spaces between words hide no verdict, threshold or forbidden word, and an inflected verdict word is one "
+          "(an identifier is held to the verdict words themselves)",
+          got == shown and rfo.token_problems("WAIT_TIMEOUT") == [] and rfo.token_problems("WAIT") != [], got)
+    variants = [row(i, token=TOKEN) for i in (1, 2, 3)]
+    cased = doc([obs(PAGE, "identifier", TOKEN, variants), obs(PAGE, "identifier", TOKEN.lower(), variants),
+                 obs(PAGE, "identifier", TOKEN.title(), variants), obs(PAGE, "symptom", "label_one", ROWS[:2])])
+    idx = rfo.index(cased)
+    check("S10 an identifier in another letter case is the same identifier: the file is refused as listing it twice, "
+          "and the reader uses none of the case variants (the rest of the page stays usable)",
+          rfo.all_errors(cased) == ["an observation listed twice"]
+          and [(e["kind"], e["label"]) for e in idx["pages"][key(PAGE)]] == [("symptom", "label_one")],
+          str((rfo.all_errors(cased), idx["pages"])))
+    golden = {k: "zq " + k for k in rfo.FP_FIELDS}
+    golden["target_build"] = None
+    golden_text = dict(golden, report_text_excerpt="zq café “zq”", counted=True)
+    check("S11 the fingerprint formula is pinned by literal vectors (computed by the producer outside this "
+          "repository from the same rows): fields, None as empty, separators, non-ASCII text and the rule name",
+          rfo.row_fingerprint(golden)
+          == "sha256:330c3d04ae936e37e0272f5f26592fbb4a25a25232b32dae011070cff59e5e9e"
+          and rfo.row_fingerprint(golden_text)
+          == "sha256:237b2e790529c59b5a5e769540723904e937cbc3fe4c5a59247bdc9bd6d86a55"
+          and rfo.FP_FIELDS == ("product_id", "update_version", "target_build", "id", "source_url", "source_type",
+                                "report_title", "parent_title", "report_text_excerpt")
+          and rfo.FINGERPRINT_RULE == "report-row-inputs-1",
+          str((rfo.row_fingerprint(golden), rfo.row_fingerprint(golden_text))))
 
 
 # --------------------------------------------------------------------------- [B]
@@ -268,6 +299,19 @@ def check_canonical(tmp: Path) -> None:
           and runs[0].stdout.strip() == "OBSERVATIONS_IMPORT_STATUS: valid"
           and runs[1].stdout.strip() == "OBSERVATIONS_IMPORT_STATUS: refused reasons=not_canonical",
           str([(r.returncode, r.stdout, r.stderr[-300:]) for r in runs]))
+    # The lane passes no --target: with --observations the default must be the observations file, never the
+    # assessments file beside it.
+    obs_default, ao_default = tmp / "default_obs" / rfo.OUTPUT_NAME, tmp / "default_ao" / "assessments.yml"
+    saved = (rfo.OUTPUT_PATH, ao.OUTPUT_PATH)
+    try:
+        rfo.OUTPUT_PATH, ao.OUTPUT_PATH = obs_default, ao_default
+        rc = imp.main(["--observations", "--candidate", str(newer)])
+    finally:
+        rfo.OUTPUT_PATH, ao.OUTPUT_PATH = saved
+    check("B5 with --observations and no --target the import installs the observations file and leaves the "
+          "assessments file alone (the lane relies on this default)",
+          rc == 0 and obs_default.is_file() and obs_default.read_bytes() == newer.read_bytes()
+          and not ao_default.exists(), str((rc, obs_default.exists(), ao_default.exists())))
 
 
 # --------------------------------------------------------------------------- [U]
@@ -312,6 +356,14 @@ def check_reader() -> None:
           "or to a field outside the fingerprint changes nothing",
           res[0] == [("symptom", "label_one", [ROWS[0]["id"], ROWS[2]["id"]])] and res[1] == labels_of(full)
           and res[2] == labels_of(full), res)
+    per_field = {}
+    for field in rfo.FP_FIELDS:
+        changed = [dict(r) for r in ROWS]
+        changed[1] = ef.with_facts(dict(changed[1], **{field: f"zqchanged {field}"}))
+        per_field[field] = labels_of(rfo.observations_for(PAGE, changed, base))
+    check("U4b every fingerprinted field counts: a change to any one of them in a cited row drops that row only",
+          all(v == [("symptom", "label_one", [ROWS[0]["id"], ROWS[2]["id"]])] for v in per_field.values()),
+          per_field)
     same_text = [row(1), row(2, excerpt=ROWS[0]["report_text_excerpt"], title=ROWS[0]["report_title"])]
     same_url = [row(1), row(2, url=ROWS[0]["source_url"])]
     dd = [rfo.observations_for(PAGE, rs, found([obs(PAGE, "symptom", "label_one", rs)])) for rs in (same_text, same_url)]
@@ -336,6 +388,26 @@ def check_reader() -> None:
     check("U7 an identifier is kept only in rows whose stored title or excerpt shows it verbatim as a whole token "
           "(any case): absent, part of a longer token, or only in another field, the row is dropped",
           labels_of(got) == [("identifier", TOKEN, [tok_rows[0]["id"], tok_rows[1]["id"]])], labels_of(got))
+    id_rows = [row(1, token=TOKEN), row(2, token=TOKEN), row(3, token=TOKEN)]
+    id_idx = found([obs(PAGE, "identifier", TOKEN, id_rows)])
+    id_edit = [dict(r) for r in id_rows]
+    id_edit[1] = ef.with_facts(dict(id_edit[1], report_text_excerpt=id_edit[1]["report_text_excerpt"] + " zqedit"))
+    stale_id = labels_of(rfo.observations_for(PAGE, id_edit, id_idx))
+    check("U7b per-row staleness holds for identifiers too: an edit to a cited row's stored text that keeps the "
+          "identifier still drops that row",
+          rfo.token_present(id_edit[1], TOKEN)
+          and stale_id == [("identifier", TOKEN, [id_rows[0]["id"], id_rows[2]["id"]])], stale_id)
+    build = [row(i, title=f"zqbuild {word(i, 0)} 26100.4061 and 15.010.20056") for i in (1, 2, 3)]
+    ends = [row(i, title=f"{word(i, 0)} fails with ZQ01.", excerpt=f"{word(i, 1)} (ZQ02), {word(i, 2)} zq")
+            for i in (4, 5)]
+    frag = {t: rfo.observations_for(PAGE, build, found([obs(PAGE, "identifier", t, build)]))
+            for t in ("4061", "26100", "010", "20056")}
+    whole = [labels_of(rfo.observations_for(PAGE, rs, found([obs(PAGE, "identifier", t, rs)])))
+             for t, rs in (("26100.4061", build), ("ZQ01", ends), ("ZQ02", ends))]
+    check("U9 a fragment of a dotted, colon or hyphen token is not a whole token (a part of a build or version "
+          "string names no error), while the whole token and one before a sentence-final period or a bracket match",
+          all(v == [] for v in frag.values()) and all(len(w) == 1 and len(w[0][2]) in (2, 3) for w in whole),
+          str((frag, whole)))
     rows8 = [row(1, token=TOKEN), row(2, token=TOKEN)] + [row(i) for i in range(3, 9)]
     idx = found([obs(PAGE, "symptom", "label_one", rows8[:2]), obs(PAGE, "symptom", "label_two", rows8[:5]),
                  obs(PAGE, "symptom", "label_three", rows8[:3]), obs(PAGE, "symptom", "label_four", rows8[:4]),
@@ -369,6 +441,11 @@ def check_explanation() -> None:
     kept = [ln["cites"]["label"] for ln in pd.observation_lines(tok_obs, code_lines, 5)]
     check("E3 an identifier an install-code line already states (its own code or a nested one, any case) is stated "
           "once, by that line", kept == ["ZQ03"], kept)
+    cased = [{"kind": "identifier", "label": label, "phrase": label, "rows": rs}
+             for label, rs in (("ZQ04", ROWS[:3]), ("zq04", ROWS[3:5]), ("Zq04", ROWS[:2]))]
+    once = [ln["cites"]["label"] for ln in pd.observation_lines(cased, [], 5)]
+    check("E3b an identifier is stated once among the observation lines too: a case variant after it is left out",
+          once == ["ZQ04"], once)
     many = [{"kind": "symptom", "label": f"label_{n}", "phrase": f"label {n}", "rows": ROWS[:2]}
             for n in ("one", "two", "three", "four")]
     capped = pd.observation_lines(many, [], 5)
@@ -388,6 +465,20 @@ def check_explanation() -> None:
           "problem, on every page with such a line (and the plain sentence without one)",
           pages[key(PAGE)]["limitation"] == eo.LIMITATION_CODES and eo.NOT_ONE_PROBLEM in eo.LIMITATION_CODES
           and without["limitation"] == eo.LIMITATION, str((pages[key(PAGE)]["limitation"], without["limitation"])))
+    three = ROWS[:3]
+    verdicts = {key(PAGE): {"verdict": "TEST FIRST", "scope": "zq scope", "body": "zq body", "reasons": ["zq-r"]}}
+    limits = {}
+    for n_cited in (3, 2):
+        why = [{"id": "zq-r", "reason": "zq reviewed text", "evidence": [{"id": r["id"]} for r in three[:n_cited]]}]
+        page = eo.project([PAGE], {vr.record_identity(PAGE): three}, verdicts, why,
+                          {"schema_version": 1, "label_withheld_products": [], "assessments": []}, (),
+                          observations=found([obs(PAGE, "symptom", "label_one", three)]))["pages"][key(PAGE)]
+        limits[n_cited] = (page["limitation"], len(obs_lines(page["explanation"])))
+    check("E6b the sentence is there also when a printed reviewed reason cites every counted report (and when it "
+          "cites some of them)",
+          all(lim.endswith(eo.NOT_ONE_PROBLEM) and n_lines == 1 for lim, n_lines in limits.values())
+          and limits[3][0].startswith("The reason above cites every one of them.")
+          and eo.limitation_sentence(3, 3, True) == "The reason above cites every one of them.", limits)
     who = [ln.get("basis") for s in expl["slots"][1:] for ln in s["lines"]]
     check("E7 the observations fill 'What breaks' only", pd.BASIS_REPORT_OBSERVATION not in who, who)
     leak_vocab = dict(VOCAB, label_one=" ".join(ROWS[0]["report_text_excerpt"].split()[:6]))
@@ -463,6 +554,15 @@ def check_guard() -> None:
     check("G5 an identifier an install-code line states is refused when an observation repeats it",
           any("repeating an install-code" in p for p in pd.explanation_problems(e3, rows, VOCAB)),
           pd.explanation_problems(e3, rows, VOCAB))
+    e4 = copy.deepcopy(expl)
+    variant = copy.deepcopy(obs_lines(e4)[1])
+    variant["cites"]["label"] = variant["cites"]["phrase"] = TOKEN.lower()
+    variant["text"] = pd.observation_text("identifier", variant["cites"]["count"], variant["cites"]["of"],
+                                          TOKEN.lower())
+    e4["slots"][0]["lines"].append(variant)
+    check("G6 the same identifier in another letter case is refused as a report observation stated twice",
+          "What breaks: a report observation stated twice" in pd.explanation_problems(e4, rows, VOCAB),
+          pd.explanation_problems(e4, rows, VOCAB))
 
 
 # --------------------------------------------------------------------------- [F]
@@ -555,6 +655,11 @@ def check_lane(tmp: Path) -> None:
     check("I3 the lane reads the second file in the same anonymous fetch, checks it in its own step, commits it with "
           "the same single-path writeback, and a refusal fails the run only after the assessments are committed",
           all(res.values()), res)
+    recovery = re.findall(r"--recovery-site-path\s+'?([^\s'\\]+)", wb[0]["run"]) if len(wb) == 1 else []
+    check("I6 the no-change deploy recovery covers a commit that changes only the observations file (every path the "
+          "writeback may commit is a recovery path)",
+          sorted(recovery) == sorted(["auxsays/_data/provisional_assessments.yml", rfo.OUTPUT_RELPATH])
+          and "--deploy-recovery" in wb[0]["run"], recovery)
     import qa_patch_records as qa  # noqa: PLC0415
     broken = tmp / "installed_broken.yml"
     broken.write_text("schema_version: 1\nobservations: [\n", encoding="utf-8")

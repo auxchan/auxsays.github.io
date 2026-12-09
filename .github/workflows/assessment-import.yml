@@ -110,6 +110,7 @@ jobs:
             --pages-confirm-build --pages-confirm-attempts 40 --pages-confirm-interval 30 \
             --deploy-recovery \
             --recovery-site-path auxsays/_data/provisional_assessments.yml \
+            --recovery-site-path auxsays/_data/report_observations_output.yml \
             --recovery-commit-grep 'Update the stored provisional assessments' \
             --json-out "$RUNNER_TEMP/writeback.json"
 

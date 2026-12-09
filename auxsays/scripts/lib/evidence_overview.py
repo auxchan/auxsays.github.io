@@ -434,7 +434,10 @@ def limitation_sentence(n: int, cited: int, reasoned: bool, reasons: int = 1, co
         return LIMITATION_CODES if codes else LIMITATION
     subject = "The reasons above cite" if reasons > 1 else "The reason above cites"
     if cited >= n:
-        return f"{subject} this report." if n == 1 else f"{subject} every one of them."
+        if n == 1:
+            return f"{subject} this report."
+        # Beside grouped lines the reader is still told that the grouping is not one established problem.
+        return f"{subject} every one of them. {NOT_ONE_PROBLEM}" if codes else f"{subject} every one of them."
     if codes:
         return f"{subject} {cited} of them; the others are listed separately below. {NOT_ONE_PROBLEM}"
     return (f"{subject} {cited} of them; the others are listed separately below, and AUXSAYS has not grouped "
