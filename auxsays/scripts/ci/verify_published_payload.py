@@ -96,6 +96,7 @@ PERMITTED_NOTICE_BASENAMES: frozenset[str] = frozenset({
 PRIVATE_COMPONENT_DIRS: tuple[str, ...] = ("private_assessment", "provisional_history")
 PRIVATE_COMPONENT_STEMS: tuple[str, ...] = (
     "provisional_assessment", "test_provisional_assessment", "run_provisional_assessment",
+    "report_observations", "test_report_observations",
 )
 
 

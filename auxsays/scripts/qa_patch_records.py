@@ -14,6 +14,7 @@ import yaml
 
 from lib import assessment_facts, assessment_output, evidence_facts, maturity, patch_decision, verdict_projection, verdict_reasons
 from lib import evidence_overview  # G82-A (AUX-123)
+from lib import report_facts_output
 from lib.patch_identity import patch_display_label, patch_key
 # The dedup identity the append path itself applies (base.evidence_key uses it), imported rather
 # than re-derived. A hand-rolled canonicaliser was measured against the corpus first and was WRONG:
@@ -388,6 +389,12 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
       * assessment_output_missing -- a page at the trigger with no stored entry (or no file);
       * assessment_output_stale -- a page whose stored entry was computed from inputs that have changed since.
 
+    WARNINGS of the stored report observations (lib/report_facts_output), never publication-blocking: a broken
+    file, or a broken observation in it, is used for no page, which then prints exactly what it printed without it:
+      * report_observations_invalid -- the file does not parse or fails its header checks, or one observation does;
+      * reviewed_reason_observation_differs -- a printed reviewed reason names identifiers and the page's report
+        observations name another; both stay printed (two findings are two lines).
+
     WARNINGS, never writer-blocking and never promoted for publication:
       * verdict_reason_unsupported -- an entry whose cited rows no longer all count on its page (an
         audited withdrawal, a re-attribution), that lost its second reporter, or whose official
@@ -457,6 +464,16 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
     for bad_key, bad_problems in sorted(output["bad"].items()):
         add(warnings, assessment_output.OUTPUT_PATH, "assessment_output_invalid",
             f"the entry for {bad_key or '(no page key)'} is not used: {'; '.join(bad_problems[:2])}.")
+    # The stored report observations (lib/report_facts_output). A broken file is used for no page, so every page
+    # prints exactly what it printed without one: a warning, never a blocked deploy. Absent is the normal state.
+    observed = report_facts_output.load(report_facts_output.OUTPUT_PATH)
+    if observed["status"] == "invalid":
+        add(warnings, report_facts_output.OUTPUT_PATH, "report_observations_invalid",
+            f"{observed['problem']}. No page prints a report observation until the scheduled step rewrites the file.")
+    for bad_key, bad_problems in sorted(((observed["index"] or {}).get("bad") or {}).items()):
+        add(warnings, report_facts_output.OUTPUT_PATH, "report_observations_invalid",
+            f"the observation {bad_key or '(no key)'} is not used: {'; '.join(bad_problems[:2])}.")
+    observations = observed["index"]
     records = [(path, front_matter(path)) for path in files]
     entries = [(path, data) for path, data in records if data.get("update_entry") is True]
     fronts = [data for _path, data in entries]
@@ -621,6 +638,14 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
                                                                     groups.get(ident, [])):
                 add(warnings, path, "reviewed_reason_reader_disagrees",
                     f"{problem}. The verdict still prints; re-read the entry against its cited reports.")
+            # The identifiers the page's report observations name, beside the ones the reviewed reason names: both
+            # stay printed, and a difference asks a person to re-read the entry.
+            tokens = [o["label"] for o in report_facts_output.observations_for(data, groups.get(ident, []),
+                                                                               observations)
+                      if o["kind"] == "identifier"]
+            for problem in patch_decision.reviewed_observation_warnings(by_id.get(str(reason_id)), tokens):
+                add(warnings, path, "reviewed_reason_observation_differs",
+                    f"{problem}. Both are printed; re-read the entry against its cited reports.")
     for path, data in entries:
         if int(data.get("update_report_count") or 0) <= 0:
             continue
@@ -1159,9 +1184,12 @@ def scan_evidence_overview(files: list[Path], publish_strict: bool = False
     groups = counted_evidence_rows(load_evidence_rows(), windows_targets=windows_targets_from_front_matter(fronts))
     verdict, _unsupported = verdict_projection.project(fronts, groups, reasons, lifecycle,
                                                        evidence_overview.split_products_from(ROOT))
+    observations = report_facts_output.installed(ROOT)
     expected = evidence_overview.project(fronts, groups, verdict["pages"], reasons, reviewed if not problems else {},
-                                         evidence_overview.split_products_from(ROOT), lifecycle=lifecycle)
+                                         evidence_overview.split_products_from(ROOT), lifecycle=lifecycle,
+                                         observations=observations)
     want = expected["pages"]
+    vocabulary = (observations or {}).get("vocabulary")
 
     try:
         disk = evidence_overview.load(EVIDENCE_OVERVIEW_PATH)
@@ -1238,7 +1266,7 @@ def scan_evidence_overview(files: list[Path], publish_strict: bool = False
         rows = groups.get(verdict_reasons.record_identity(data), [])
         row = want.get(key)
         if row:
-            for problem in evidence_overview.public_text_problems(row, rows):
+            for problem in evidence_overview.public_text_problems(row, rows, vocabulary):
                 add(guard_bucket, key, "evidence_overview_public_text",
                     f"{problem}; the page must not print it.")
         unlabelled = evidence_overview.unlabelled_source_types(rows)

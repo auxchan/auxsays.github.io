@@ -22,8 +22,16 @@ normally caught before the file ever reaches the public output repository.
 A fingerprint that does not match the current tree is NOT a refusal: the reader already treats such an entry as
 stale and the page shows the count-based result, exactly as with no file.
 
-Prints fixed status lines only (`IMPORT_STATUS: ...`), never the file's content. Exit 0 when the candidate is
-installed or already identical, 1 when it is refused, 2 on a usage error. No network.
+THE SECOND FILE (`--observations`): `_data/report_observations_output.yml`, the stored report observations
+(lib/report_facts_output), published by the same step in the same output repository. The same checks with that
+module's contract: size, UTF-8, safe loader, `report_facts_output.all_errors` (header, vocabulary, every
+observation, none listed twice), at most MAX_OBSERVATIONS, byte-canonical against `report_facts_output.render`, no
+future stamp, no private names, never older than the installed file. Whether a cited row is still counted on its
+page, and unchanged, is NOT checked here: the reader drops such a row on its own (a stale row is never a refusal).
+
+Prints fixed status lines only (`IMPORT_STATUS: ...`, `OBSERVATIONS_IMPORT_STATUS: ...`), never the file's
+content. Exit 0 when the candidate is installed or already identical, 1 when it is refused, 2 on a usage error. No
+network.
 """
 from __future__ import annotations
 
@@ -38,9 +46,11 @@ import yaml
 
 from ci import verify_published_payload as vpp
 from lib import assessment_output as ao
+from lib import report_facts_output as rfo
 
 MAX_BYTES = 1024 * 1024
 MAX_PAGES = 1000
+MAX_OBSERVATIONS = rfo.MAX_OBSERVATIONS
 CLOCK_SKEW = timedelta(minutes=15)
 
 # Whole names only, so the public output's own name (`provisional_assessments`) is not a private stem.
@@ -100,6 +110,49 @@ def candidate_errors(raw: bytes, *, now: datetime | None = None) -> list[str]:
     return errors
 
 
+def observation_candidate_errors(raw: bytes, *, now: datetime | None = None) -> list[str]:
+    """Why a report-observations candidate may not be installed ([] when it may). Reason codes only, never file
+    content. The same checks as candidate_errors, under lib/report_facts_output's contract."""
+    if len(raw) > MAX_BYTES:
+        return ["too_large"]
+    if not raw:
+        return ["empty"]
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return ["not_utf8"]
+    try:
+        doc: Any = yaml.load(text, Loader=yaml.SafeLoader)
+    except Exception:  # noqa: BLE001 - ANY parser failure (libyaml or pure) is a refusal, never a crash
+        return ["does_not_parse"]
+    try:
+        if rfo.file_errors(doc):
+            return ["header_invalid"]
+        if len(doc["observations"]) > MAX_OBSERVATIONS:
+            return ["too_many_observations"]
+        problems = rfo.all_errors(doc)
+    except Exception:  # noqa: BLE001 - a shape the contract did not foresee is a refusal, never a crash
+        return ["entry_invalid"]
+    if problems:
+        return ["observation_listed_twice" if problems == ["an observation listed twice"] else "entry_invalid"]
+    stamp = generated_at(doc)
+    if stamp is None:
+        return ["header_invalid"]
+    errors = []
+    try:
+        canonical = rfo.render(doc["observations"], vocabulary=doc["vocabulary"], rule_version=doc["rule_version"],
+                               generated_at=doc["generated_at"], source_commit=doc["source_commit"])
+    except Exception:  # noqa: BLE001
+        return ["not_renderable"]
+    if canonical != text:
+        errors.append("not_canonical")
+    if stamp > (now or datetime.now(timezone.utc)) + CLOCK_SKEW:
+        errors.append("generated_in_future")
+    if _PRIVATE_NAME_RE.search(text):
+        errors.append("names_private_component")
+    return errors
+
+
 def generated_at(doc: Any) -> datetime | None:
     """The document's `generated_at` as an aware UTC time, or None when it is missing or not a real time."""
     try:
@@ -116,8 +169,10 @@ def _installed_stamp(current: bytes) -> datetime | None:
         return None
 
 
-def install(candidate: Path, target: Path, *, now: datetime | None = None) -> tuple[str, list[str]]:
-    """(status, reasons). Writes `target` only when the candidate passes and differs from it.
+def install(candidate: Path, target: Path, *, now: datetime | None = None,
+            checker: Any = None) -> tuple[str, list[str]]:
+    """(status, reasons). Writes `target` only when the candidate passes `checker` (default candidate_errors; the
+    report observations: observation_candidate_errors) and differs from it.
 
     A valid candidate generated EARLIER than the installed file is refused (`older_than_installed`): an accidental
     revert of the output repository, or a replay of an old file, never silently moves the site backwards. A newer
@@ -128,7 +183,7 @@ def install(candidate: Path, target: Path, *, now: datetime | None = None) -> tu
         return REFUSED, ["candidate_unreadable"]
     if len(raw) > MAX_BYTES:  # checked before anything else reads it
         return REFUSED, ["too_large"]
-    errors = candidate_errors(raw, now=now)
+    errors = (checker or candidate_errors)(raw, now=now)
     if errors:
         return REFUSED, errors
     try:
@@ -150,20 +205,25 @@ def install(candidate: Path, target: Path, *, now: datetime | None = None) -> tu
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     parser.add_argument("--candidate", required=True, help="the file read from the output repository")
-    parser.add_argument("--target", default=str(ao.OUTPUT_PATH), help="where it is installed (default: the tracked file)")
+    parser.add_argument("--target", default=None, help="where it is installed (default: the tracked file)")
     parser.add_argument("--check-only", action="store_true", help="validate, never write")
+    parser.add_argument("--observations", action="store_true",
+                        help="the candidate is the stored report observations (lib/report_facts_output)")
     args = parser.parse_args(argv)
+    checker = observation_candidate_errors if args.observations else candidate_errors
+    label = "OBSERVATIONS_IMPORT_STATUS" if args.observations else "IMPORT_STATUS"
+    target = args.target or str(rfo.OUTPUT_PATH if args.observations else ao.OUTPUT_PATH)
     if args.check_only:
         try:
             raw = Path(args.candidate).read_bytes()
         except OSError:
-            print("IMPORT_STATUS: refused reasons=candidate_unreadable")
+            print(f"{label}: refused reasons=candidate_unreadable")
             return 1
-        errors = candidate_errors(raw)
-        print(f"IMPORT_STATUS: {'refused reasons=' + ','.join(errors) if errors else 'valid'}")
+        errors = checker(raw)
+        print(f"{label}: {'refused reasons=' + ','.join(errors) if errors else 'valid'}")
         return 1 if errors else 0
-    status, reasons = install(Path(args.candidate), Path(args.target))
-    print(f"IMPORT_STATUS: {status}" + (f" reasons={','.join(reasons)}" if reasons else ""))
+    status, reasons = install(Path(args.candidate), Path(target), checker=checker)
+    print(f"{label}: {status}" + (f" reasons={','.join(reasons)}" if reasons else ""))
     return 1 if status == REFUSED else 0
 
 

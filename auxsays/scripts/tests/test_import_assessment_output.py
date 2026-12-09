@@ -186,17 +186,19 @@ def check_workflow() -> None:
     runs = _runs(doc)
     shell = "\n".join(runs)
     fetch = [r for r in runs if "fetch" in r and "OUTPUT_REPO" in r]
-    check("F5 the output file is read anonymously over HTTPS from the output repository, one blob, no checkout",
+    check("F5 the output file is read anonymously over HTTPS from the output repository, one fetch, no checkout",
           len(fetch) == 1 and 'https://github.com/${OUTPUT_REPO}.git' in fetch[0]
           and "git -C \"$RUNNER_TEMP/output\" show \"FETCH_HEAD:${OUTPUT_FILE}\"" in fetch[0]
           and "TOKEN" not in fetch[0] and "clone" not in fetch[0], fetch[0][-300:] if fetch else "no fetch step")
     allows = re.findall(r"--allow\s+(\S+)", shell)
-    check("F6 the writeback's ONLY path is the output file, named exactly",
-          allows == [ao.OUTPUT_RELPATH] and shell.count("automation_writeback.py") == 1, str(allows))
+    check("F6 the writeback's ONLY paths are the output file and the report observations file, named exactly",
+          allows == [ao.OUTPUT_RELPATH, "auxsays/_data/report_observations_output.yml"]
+          and shell.count("automation_writeback.py") == 1, str(allows))
     order = [i for i, r in enumerate(runs) if "import_assessment_output.py" in r] + \
             [i for i, r in enumerate(runs) if "automation_writeback.py" in r]
-    check("F7 the independent check runs before, and in a separate step from, the writeback",
-          len(order) == 2 and order[0] < order[1], str(order))
+    check("F7 the independent checks (the assessments, then the report observations) run before, and in separate "
+          "steps from, the writeback",
+          len(order) == 3 and order[0] < order[1] < order[2], str(order))
     check("F8 every multi-command step that pipes sets pipefail",
           all("set -euo pipefail" in r for r in runs if "|" in r.replace("||", "") and "\n" in r.strip()))
     steps = [st for job in doc["jobs"].values() for st in job.get("steps", [])]

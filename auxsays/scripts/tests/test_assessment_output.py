@@ -567,8 +567,10 @@ def git(repo: Path, *args: str) -> subprocess.CompletedProcess:
 def check_single_writer(tmp: Path) -> None:
     section("[W] one writer")
     path = ao.OUTPUT_RELPATH
-    check("W1 the shared writeback names the output file as single-writer, and it is the reader's own path",
-          wb.SINGLE_WRITER_PATHS == (path,) and str(ao.OUTPUT_PATH).replace("\\", "/").endswith(path))
+    check("W1 the shared writeback names the output file as single-writer (beside the report observations file the "
+          "same import lane writes, and nothing else), and it is the reader's own path",
+          wb.SINGLE_WRITER_PATHS == (path, "auxsays/_data/report_observations_output.yml")
+          and str(ao.OUTPUT_PATH).replace("\\", "/").endswith(path))
     origin = tmp / "origin.git"
     subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(origin)], check=True)
     seed = tmp / "seed"
