@@ -154,13 +154,19 @@ jobs:
       # Help Center API the Elgato official lane uses. One listing a day at most (the script skips a
       # check that succeeded less than 20 hours ago); a fetch failure or an empty listing is written to
       # the file's health block, never read as "no issues". Context only: a signal is never a counted
-      # report and never moves a verdict. continue-on-error so a crash here cannot discard this run's
-      # records (the writeback needs success()); the last step turns a failure into a red run.
+      # report and never moves a verdict. Fail-soft inside the step (this job uses no continue-on-error)
+      # so a crash here cannot discard this run's records (the writeback needs success()); the step
+      # records status=failed and the last step turns that into a red run.
       - name: Check vendor issue notices (product-level signals)
         id: product_signals
         if: ${{ github.event.inputs.dry_run != 'true' }}
-        continue-on-error: true
-        run: python auxsays/scripts/collect_product_signals.py --write
+        run: |
+          if python auxsays/scripts/collect_product_signals.py --write; then
+            echo "status=ok" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::The product-signal check failed; the records writeback goes ahead and the run will be marked failed."
+            echo "status=failed" >> "$GITHUB_OUTPUT"
+          fi
 
 
       # THE LANE THAT ADVANCES A PATCH IDENTITY MUST REPAIR THE DRIFT IT CREATES.
@@ -268,6 +274,21 @@ jobs:
               || steps.ingest_selected.outputs.access_refusal_recorded == 'true') }}
         run: python auxsays/scripts/qa_patch_records.py
 
+      # The writeback re-validates the signals file only after a rebase, so a file that fails its check
+      # would otherwise ship on a normal run. Check it here; on failure put back the committed version
+      # (the records still ship) and let the last step turn the run red. Exits 0 unless the restore fails.
+      - name: Check the product-signals file before commit
+        id: product_signals_check
+        if: ${{ github.event.inputs.dry_run != 'true' && !cancelled() }}
+        run: |
+          f=auxsays/_data/product_signals.yml
+          if python auxsays/scripts/collect_product_signals.py --check; then
+            echo "status=ok" >> "$GITHUB_OUTPUT"
+          else
+            git checkout HEAD -- "$f" 2>/dev/null || rm -f "$f"
+            echo "::error::The product-signals file failed its check and was restored to the committed version; the records writeback goes ahead and the run will be marked failed."
+            echo "status=failed" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Commit generated patch records (conflict-safe writeback)
         id: commit
@@ -330,7 +351,9 @@ jobs:
           exit 1
 
       - name: Fail the run when the product-signal step failed
-        if: ${{ always() && steps.product_signals.outcome == 'failure' }}
+        if: ${{ always() && (steps.product_signals.outcome == 'failure'
+          || steps.product_signals.outputs.status == 'failed'
+          || steps.product_signals_check.outputs.status == 'failed') }}
         run: |
-          echo "::error::The product-signal step failed; the signals file was left as it was and the records writeback was not held back. See that step's log."
+          echo "::error::The product-signal step or its pre-commit check failed; the signals file was left as committed and the records writeback was not held back. See those steps' logs."
           exit 1

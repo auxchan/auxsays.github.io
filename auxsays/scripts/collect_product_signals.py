@@ -19,7 +19,9 @@ method-health vocabulary:
            needs, or a page could not be parsed;
   blocked  the first page could not be fetched (refusal, challenge, timeout): signals stay as they were.
 A failed or empty check never reads as "no issues". The command exits 0 so the workflow still commits
-the recorded failure; it prints a workflow warning instead.
+the recorded failure; it prints a workflow warning instead. A repeat of the same result is not rewritten
+until the stored check time is older than STALE_AFTER_HOURS (a repeated success: MIN_INTERVAL_HOURS)
+(needs_write), so a source that keeps failing does not commit and deploy the site on every cycle.
 """
 from __future__ import annotations
 
@@ -177,6 +179,42 @@ def recently_checked(previous_doc: dict, now: datetime, hours: float) -> bool:
             and now - checked < timedelta(hours=hours))
 
 
+def _without_check_times(doc: dict) -> dict:
+    """The document minus the stamps every run moves: health.checked_at, health.last_success_at (moves on
+    every success) and each signal's last_seen_at."""
+    doc = yaml.safe_load(dump_document(doc)) if isinstance(doc, dict) else {}
+    for source in (doc or {}).get("sources") or []:
+        if isinstance(source, dict) and isinstance(source.get("health"), dict):
+            source["health"].pop("checked_at", None)
+            source["health"].pop("last_success_at", None)
+    for row in (doc or {}).get("signals") or []:
+        if isinstance(row, dict):
+            row.pop("last_seen_at", None)
+    return doc or {}
+
+
+def needs_write(previous_doc: dict | None, doc: dict, now: datetime) -> tuple[bool, str]:
+    """Write only a real change, or a check time that has grown older than the display's staleness bound.
+
+    The file is a site path: every write is a commit and a Pages deploy. A source that refuses every
+    run would otherwise rewrite checked_at, and deploy the site, on every ingest cycle.
+    """
+    if previous_doc is None:
+        return True, "no previous file"
+    if _without_check_times(previous_doc) != _without_check_times(doc):
+        return True, "content changed"
+    source = next((s for s in previous_doc.get("sources") or [] if isinstance(s, dict)
+                   and s.get("source_id") == ps.SOURCE_ID), {})
+    health = source.get("health") or {}
+    stored = ps._parse_ts(health.get("checked_at"))
+    # A stored success time is what spaces full listings a day apart (recently_checked), so a repeated
+    # success refreshes it after that interval; otherwise the listing would be fetched every cycle.
+    bound = ps.MIN_INTERVAL_HOURS if health.get("status") == "success" else ps.STALE_AFTER_HOURS
+    if stored is None or now - stored >= timedelta(hours=bound):
+        return True, f"stored check time {bound}h old or more"
+    return False, "unchanged apart from the check time"
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--write", action="store_true", help="write the signals file")
@@ -224,8 +262,12 @@ def main(argv: list[str] | None = None) -> int:
         print(f"::warning::product signals: the Elgato issue-notice check was {summary['status']}: "
               f"{summary['error']}")
     if args.write:
+        write, reason = needs_write(previous if output.exists() else None, doc, now)
+        if not write:
+            print(f"product signals: {reason}; {output} not rewritten.")
+            return 0
         output.write_text(dump_document(doc), encoding="utf-8", newline="\n")
-        print(f"wrote {output}")
+        print(f"wrote {output} ({reason})")
     return 0
 
 

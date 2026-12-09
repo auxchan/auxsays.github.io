@@ -15,8 +15,9 @@ What is pinned:
   * honest health: blocked / broken / partial are never success, and keep what they cannot see; a
     listing whose rows lost the fields a notice needs is broken and closes nothing; an old success is
     not current;
-  * the wiring: the workflow step is fail-soft and committed by the writeback, the registry entry, the
-    coverage assessment, and the product-page include.
+  * the wiring: the workflow step is fail-soft and committed by the writeback, a file failing its check
+    is restored before the writeback (records still ship, the run turns red), a repeated result is not
+    rewritten until it grows stale, the registry entry, the coverage assessment, the product-page include.
 """
 from __future__ import annotations
 
@@ -24,6 +25,7 @@ import copy
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -360,19 +362,126 @@ def run() -> int:
     names = [s.get("name") for s in steps]
     commit = next((s for s in steps if s.get("id") == "commit"), {})
     commit_run = " ".join(run_lines(commit))
-    check("P34 one workflow step runs the collector, fail-soft, outside dry runs, before the writeback",
-          len(sig) == 1 and sig[0].get("continue-on-error") is True and sig[0].get("id") == "product_signals"
+    # Fail-soft INSIDE the step, executed as written: this job carries no continue-on-error (the NVIDIA
+    # suite pins that), so a crashing collector must still leave the step green with status=failed.
+    sig_rc, sig_out = None, ""
+    if len(sig) == 1 and shutil.which("bash"):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "auxsays" / "scripts").mkdir(parents=True)
+            (Path(tmp) / "auxsays" / "scripts" / "collect_product_signals.py").write_text(
+                "raise SystemExit(3)\n", encoding="utf-8")
+            (Path(tmp) / "step.sh").write_text(str(sig[0].get("run")), encoding="utf-8", newline="\n")
+            out = Path(tmp) / "out"
+            out.write_text("", encoding="utf-8")
+            genv = dict(env, PATH=str(Path(sys.executable).parent) + os.pathsep + env.get("PATH", ""),
+                        GITHUB_OUTPUT=str(out))
+            res = subprocess.run([shutil.which("bash"), "--noprofile", "--norc", "-e", str(Path(tmp) / "step.sh")],
+                                 cwd=tmp, capture_output=True, text=True, env=genv, timeout=60)
+            sig_rc, sig_out = res.returncode, out.read_text(encoding="utf-8").strip()
+    check("P34 one workflow step runs the collector, fail-soft (a crash, executed: step exits 0 with "
+          "status=failed), outside dry runs, before the writeback",
+          len(sig) == 1 and sig[0].get("continue-on-error") is None and sig[0].get("id") == "product_signals"
+          and sig_rc == 0 and sig_out == "status=failed"
           and "dry_run != 'true'" in str(sig[0].get("if")) and names.index(sig[0]["name"]) < names.index(commit.get("name")),
-          [s.get("name") for s in sig])
+          ([s.get("name") for s in sig], sig_rc, sig_out))
     check("P35 the writeback commits the file, deploys on it and re-validates it with --check",
           "--allow auxsays/_data/product_signals.yml" in commit_run
           and "--site-path auxsays/_data/product_signals.yml" in commit_run
           and "collect_product_signals.py --check" in commit_run, commit_run[:200])
-    fail_step = [s for s in steps if "steps.product_signals.outcome == 'failure'" in str(s.get("if"))]
+    fail_step = [s for s in steps if "steps.product_signals.outputs.status == 'failed'" in str(s.get("if"))]
     check("P36 a failed signal step turns the run red AFTER the writeback (it never discards the records)",
           len(fail_step) == 1 and "always()" in str(fail_step[0].get("if"))
           and names.index(fail_step[0]["name"]) > names.index(commit.get("name"))
           and any(ln == "exit 1" for ln in run_lines(fail_step[0])))
+
+    # The pre-commit check step, EXECUTED as written (bash -e, like the runner) in a scratch git repo
+    # holding the real collector: a file that fails --check is restored to HEAD and the step says so.
+    check_step = next((s for s in steps if s.get("id") == "product_signals_check"), {})
+    bash = shutil.which("bash")
+    outcomes = {}
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp) / "repo"
+        (repo / "auxsays" / "scripts" / "lib").mkdir(parents=True)
+        (repo / "auxsays" / "_data").mkdir(parents=True)
+        for rel in ("collect_product_signals.py", "lib/__init__.py", "lib/product_signals.py"):
+            shutil.copyfile(SCRIPTS / rel, repo / "auxsays" / "scripts" / rel)
+        target = repo / ps.SIGNALS_PATH
+        target.write_text(cps.dump_document(doc), encoding="utf-8", newline="\n")
+        genv = dict(env, PATH=str(Path(sys.executable).parent) + os.pathsep + env.get("PATH", ""))
+
+        def git(*args):
+            return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", *args],
+                                  cwd=repo, capture_output=True, text=True, env=genv, timeout=60)
+        git("init", "-q")
+        git("add", "-A")
+        git("commit", "-q", "-m", "base")
+        committed_text = target.read_text(encoding="utf-8")
+        script = Path(tmp) / "step.sh"
+        script.write_text(str(check_step.get("run") or "exit 99"), encoding="utf-8", newline="\n")
+        for label, content in (("bad", yaml.safe_dump(dict(doc, signals=[dict(doc["signals"][0], counted=True)]))),
+                               ("good", cps.dump_document(blocked))):
+            target.write_text(content, encoding="utf-8", newline="\n")
+            gh_out = Path(tmp) / f"{label}.out"
+            gh_out.write_text("", encoding="utf-8")
+            res = subprocess.run([bash or "bash", "--noprofile", "--norc", "-e", str(script)], cwd=repo,
+                                 capture_output=True, text=True, env=dict(genv, GITHUB_OUTPUT=str(gh_out)),
+                                 timeout=120) if bash else None
+            outcomes[label] = (res.returncode if res else None, gh_out.read_text(encoding="utf-8").strip(),
+                               target.read_text(encoding="utf-8") if target.exists() else None)
+    bad_rc, bad_out, bad_text = outcomes.get("bad", (None, "", None))
+    good_rc, good_out, good_text = outcomes.get("good", (None, "", None))
+    fail_if = str(fail_step[0].get("if")) if fail_step else ""
+    check("P47 the pre-commit check step, executed: a file failing --check is restored to HEAD (records still "
+          "ship), the step exits 0 with status=failed and the last step turns that red; a sound file is kept",
+          bash is not None and bad_rc == 0 and bad_out == "status=failed" and bad_text == committed_text
+          and good_rc == 0 and good_out == "status=ok" and good_text == cps.dump_document(blocked)
+          and "steps.product_signals_check.outputs.status == 'failed'" in fail_if
+          and names.index(sig[0]["name"]) < names.index(check_step.get("name"))
+          < names.index(commit.get("name")) and check_step.get("continue-on-error") is None,
+          (bash, outcomes.get("bad", ())[:2], outcomes.get("good", ())[:2], fail_if))
+
+    # A repeat of the same result is not rewritten (the file is a site path: each write commits and
+    # deploys) until the stored check time is older than the display's staleness bound.
+    later = NOW + timedelta(hours=6)
+    rep, _ = run_collect(["HTTPError: 403 Forbidden"], previous=blocked, now=later)
+    part1, _ = run_collect(partial_pages, previous=doc, now=NOW + timedelta(days=1))
+    part2, _ = run_collect(partial_pages, previous=part1, now=NOW + timedelta(days=1, hours=6))
+    stale_now = NOW + timedelta(hours=ps.STALE_AFTER_HOURS + 1)
+    stale, _ = run_collect(["HTTPError: 403 Forbidden"], previous=blocked, now=stale_now)
+    # A repeated success must still refresh its stored time after MIN_INTERVAL_HOURS: that time is what
+    # spaces full listings a day apart, so leaving it would re-fetch the whole listing every cycle.
+    day_now = NOW + timedelta(hours=ps.MIN_INTERVAL_HOURS)
+    ok_day, _ = run_collect(fixture_payloads(), previous=doc, now=day_now)
+    ok_soon, _ = run_collect(fixture_payloads(), previous=doc, now=later)
+    decisions = {
+        "blocked_repeat": cps.needs_write(blocked, rep, later)[0],
+        "partial_repeat": cps.needs_write(part1, part2, NOW + timedelta(days=1, hours=6))[0],
+        "stale_repeat": cps.needs_write(blocked, stale, stale_now)[0],
+        "changed": cps.needs_write(doc, blocked, NOW)[0],
+        "no_file": cps.needs_write(None, blocked, NOW)[0],
+        "success_repeat_soon": cps.needs_write(doc, ok_soon, later)[0],
+        "success_repeat_daily": cps.needs_write(doc, ok_day, day_now)[0],
+    }
+    check("P48 a repeated blocked or partial result is not rewritten; a change, a missing file, or a stored "
+          "check time older than STALE_AFTER_HOURS is; a repeated success is refreshed once a day",
+          decisions == {"blocked_repeat": False, "partial_repeat": False, "stale_repeat": True,
+                        "changed": True, "no_file": True, "success_repeat_soon": False,
+                        "success_repeat_daily": True}, decisions)
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / "product_signals.yml"
+        none_dir = Path(tmp) / "no_pages"
+        none_dir.mkdir()
+        texts = []
+        for when in (NOW, NOW + timedelta(hours=6), NOW + timedelta(hours=ps.STALE_AFTER_HOURS + 1)):
+            r = subprocess.run([sys.executable, str(SCRIPTS / "collect_product_signals.py"), "--write",
+                                "--fixture-dir", str(none_dir), "--now", ps.iso(when), "--output", str(out)],
+                               capture_output=True, text=True, env=env, timeout=120)
+            texts.append((r.returncode, out.read_text(encoding="utf-8") if out.exists() else ""))
+    stamps = [(yaml.safe_load(t) or {}).get("sources", [{}])[0].get("health", {}).get("checked_at") for _, t in texts]
+    check("P49 the bare-script command, run three times on a failing source: written, then left byte-identical "
+          "6 hours later, then rewritten once the stored check is older than the bound",
+          all(rc == 0 for rc, _ in texts) and texts[0][1] and texts[1][1] == texts[0][1]
+          and stamps[2] == ps.iso(NOW + timedelta(hours=ps.STALE_AFTER_HOURS + 1)), stamps)
 
     # ---- registry, coverage assessment, page ---------------------------------------------------
     entry = am.by_id(ps.METHOD_ID) or {}
