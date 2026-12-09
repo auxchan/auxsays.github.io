@@ -433,7 +433,7 @@ def check_scattered_favourable_health() -> None:
     check("H1 collection health, the clock, sentiment, maturity and the stored count are not inputs: the authority "
           "accepts none of them, and a record that stores a blocked collector decides exactly as a healthy one",
           params == {"record", "valid_reasons", "lifecycle", "counted_rows", "reviewed_reasons", "withdrawn",
-                     "security", "source_facts"}
+                     "security", "source_facts", "line_status"}
           and (decide(stale, population).verdict, decide(stale, population).assessment.basis)
           == (decide(record, population).verdict, decide(record, population).assessment.basis)
           and lines_of(one(stale, population)).get("Collection health") == pd.ASSESS_COLLECTION

@@ -6,8 +6,10 @@ line's newest record, while the explanation block (K7) prints the line's CURRENT
 carried on the evidence overview row as `vendor_card`, and only when the block printed that very roll-up.
 
 WHAT IS PINNED:
-  [U] lib/evidence_overview.vendor_card: the roll-up's counts only when the block printed exactly that roll-up (same
-      record, same header); None otherwise, so the card keeps the record's counters (fails closed).
+  [U] lib/evidence_overview.vendor_card: only when the block printed exactly that roll-up (same record, same header),
+      the counts of the roll-up's issues that APPLY TO THIS BUILD (patch_decision.known_issue_applicability: an issue
+      of a later build, another build line or one resolved by this build is never counted); None otherwise, so the
+      card keeps the record's counters (fails closed).
   [R] the shipped layout's card call, rendered with the liquid gem: every page of this tree that would contradict
       itself (below) prints the line's active count; with no projection, no row, no vendor_card or a partial one,
       the card renders byte-identical to the card call without the override. One in-suite mutant (the override
@@ -105,10 +107,14 @@ def own_active(rec) -> int:
         return 0
 
 
-def summary_for(active: int, safeguard: int) -> str:
-    """The card summary the shipped include prints for these counts (a page with Release Health data)."""
+NO_ACTIVE_BUILD = "No active vendor-known issue applies to this build in the official source."
+
+
+def summary_for(active: int, safeguard: int, build: bool = False) -> str:
+    """The card summary the shipped include prints for these counts (a page with Release Health data); `build` when
+    the counts are the build-scoped vendor_card's."""
     if active <= 0 and safeguard <= 0:
-        return f"Vendor Known Issues — {NO_ACTIVE} from the official source."
+        return f"Vendor Known Issues — {NO_ACTIVE_BUILD}" if build else             f"Vendor Known Issues — {NO_ACTIVE} from the official source."
     parts = []
     if active > 0:
         parts.append(f"{active} active vendor-known issue{'' if active == 1 else 's'}")
@@ -119,10 +125,23 @@ def summary_for(active: int, safeguard: int) -> str:
 
 def run() -> int:
     section("[U] vendor_card reads the roll-up only when the block printed it")
-    st = status()
-    got = eo.vendor_card(expl_with(st), st)
-    check("U1 the block printed this roll-up -> the card carries its active, resolved and safeguard counts and date",
-          got == {"active": 2, "resolved": 3, "safeguard": 0, "checked": "2026-12-02"}, got)
+    def issue(state, build, kb, resolved_by="", resolved_build="", safeguard=False):
+        return {"state": state, "build": build, "kb": kb, "resolved_by": resolved_by,
+                "resolved_build": resolved_build, "safeguard": safeguard, "statement": "x"}
+    st = status(active=3, resolved=3, safeguard=1, issues=[
+        issue("active", "26200.100", "KB5000100", safeguard=True),     # began before this build: applies
+        issue("active", "26200.900", "KB5000900"),                     # began AFTER this build: never counted
+        issue("active", "26100.400", "KB5000400"),                     # another build line: never counted
+        issue("resolved", "26200.200", "KB5000200", "KB5000600", "26200.600"),  # spans this build: resolved, counted
+        issue("resolved", "26200.150", "KB5000150", "KB5000300", "26200.300"),  # resolved before this build
+        issue("resolved", "26200.120", "KB5000120")])                  # resolving build unknown: undetermined
+    page = {"product_id": WIN, "update_version": "25H2", "target_build": "26200.500"}
+    got = eo.vendor_card(expl_with(st), st, page)
+    check("U1 the block printed this roll-up -> the card carries the counts of the issues that apply to THIS build "
+          "(an issue that began later, on another build line, or was resolved before it is never counted; one whose "
+          "resolving build is unknown is 'undetermined', never active) and the date",
+          got == {"active": 1, "resolved": 1, "safeguard": 1, "undetermined": 1, "checked": "2026-12-02",
+                  "scope": "build"}, got)
     check("U2 FAIL CLOSED: no roll-up for the line -> None (the card keeps the record's counters)",
           eo.vendor_card(expl_with(st), None) is None)
     no_line = expl_with(st)
@@ -223,7 +242,8 @@ def run() -> int:
     # Each page's card must state the active count its block printed (the synthetic page's line says two), with
     # the safeguard count of the same roll-up.
     counts = [block[k] if k in block else 2 for k in page_keys]
-    want = [summary_for(n, int(((rows.get(k) or {}).get("vendor_card") or {}).get("safeguard", 0)))
+    want = [summary_for(n, int(((rows.get(k) or {}).get("vendor_card") or {}).get("safeguard", 0)),
+                        ((rows.get(k) or {}).get("vendor_card") or {}).get("scope") == "build")
             for k, n in zip(page_keys, counts)]
     check("R1 the card of every page that would contradict itself states the block's active count, and never 'No "
           "active vendor-known issues' beside a block that names active issues",

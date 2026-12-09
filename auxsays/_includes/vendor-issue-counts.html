@@ -1,0 +1,19 @@
+{%- comment -%}
+Sets vic_active and vic_safeguard: the official vendor known issues (active) and safeguard holds a feed or home item
+states for ITSELF. Param: item (an update record).
+A Windows 11 record's own official_* counters describe the whole version on the day the record was its servicing
+line's newest, not this build, so they are never read for it: its counts are the evidence overview's vendor_card
+(lib/patch_decision.known_issue_applicability: issues that apply to this build), and 0 when there is none (fails
+closed). Every other product keeps its record counters.
+{%- endcomment -%}
+{%- assign vic_item = include.item -%}
+{%- assign vic_active = vic_item.official_active_issue_count | default: 0 | plus: 0 -%}
+{%- assign vic_safeguard = vic_item.official_safeguard_hold_count | default: 0 | plus: 0 -%}
+{%- if vic_item.product_id == 'microsoft-windows-11' -%}
+  {%- assign vic_active = 0 -%}{%- assign vic_safeguard = 0 -%}
+  {%- assign vic_key = vic_item.product_id | append: '|' -%}{%- assign vic_part = vic_item.update_version | append: '' | strip -%}{%- assign vic_key = vic_key | append: vic_part | append: '|' -%}{%- assign vic_part = vic_item.target_build | append: '' | strip -%}{%- assign vic_key = vic_key | append: vic_part -%}
+  {%- assign vic_card = site.data.evidence_overview_projection.pages[vic_key].vendor_card -%}
+  {%- if vic_card.scope == 'build' and vic_card.active != nil and vic_card.safeguard != nil -%}
+    {%- assign vic_active = vic_card.active | plus: 0 -%}{%- assign vic_safeguard = vic_card.safeguard | plus: 0 -%}
+  {%- endif -%}
+{%- endif -%}

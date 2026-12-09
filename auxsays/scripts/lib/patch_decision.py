@@ -453,14 +453,19 @@ def facts_withheld_volume(decision: "Decision | None") -> int:
     return int(number) if code == "report_facts_unavailable" and number.isdigit() else 0
 
 
-def vendor_known_issue(record: dict[str, Any] | None) -> bool:
+def vendor_known_issue(record: dict[str, Any] | None, line_status: Mapping[str, Any] | None = None) -> bool:
     """Whether the record's vendor has documented a known issue for THIS exact release, read exactly as the
     writers store it (G85 consumer contract, AUX-125): `official_notes_known_issue: declared` (official release
     notes) or `official_known_issues_present: true` (Windows Release Health). An absent field never means "no
     known issue"; it only means none is declared. The one copy: lib.evidence_overview delegates here."""
     rec = record or {}
-    return (_text(rec.get("official_notes_known_issue")) == "declared"
-            or rec.get("official_known_issues_present") is True)
+    if _text(rec.get("official_notes_known_issue")) == "declared":
+        return True
+    if _text(rec.get("product_id")) == WINDOWS:
+        # Windows Release Health is published per VERSION: only the applicability authority says whether an active
+        # issue applies to this build (release_health_issue_applies); the frozen per-record flag is never read.
+        return release_health_issue_applies(rec, line_status)
+    return rec.get("official_known_issues_present") is True
 
 # ASCII ONLY (PR-A2 review, LOW-2, probe P3). Without re.ASCII, `\d` matches any Unicode digit and
 # int() reads it, so a preview page whose release type was rewritten with full-width or Arabic-Indic
@@ -761,7 +766,8 @@ def stored_takes_page(weighing: Any, reviewed_verdict: str, reviewed_scope: str)
 
 
 def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_rows: Any = (), *,
-           withdrawn: bool = False, security: bool = False, source_facts: Any = None) -> Assessment | None:
+           withdrawn: bool = False, security: bool = False, source_facts: Any = None,
+           line_status: Mapping[str, Any] | None = None) -> Assessment | None:
     """The provisional contextual risk assessment for one page, or None below the trigger.
 
     `reviewed_reasons` are the page's SUPPORTED reason entries, most cautionary first (as `decide` orders
@@ -775,7 +781,7 @@ def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_ro
     limits = tuple(volume_problems(rec, rows))
     confirmed = sum(1 for e in reasons if _text(e.get("verdict")) == WAIT)
     corroborated = sum(1 for e in reasons if _text(e.get("verdict")) == TEST_FIRST)
-    known_issue = vendor_known_issue(rec)
+    known_issue = vendor_known_issue(rec, line_status)
     reviewed_verdict = _text(reasons[0].get("verdict")) if reasons else INSUFFICIENT_DATA
     # THE ONE CALL for the stored provisional assessment (AUX-137): the page's weighing when a CURRENT one is
     # stored for exactly these inputs, else None. `source_facts` None means the tracked facts file. No clock.
@@ -1120,7 +1126,8 @@ class Decision:
 
 
 def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle: Any = (),
-           counted_rows: Any = (), source_facts: Any = None) -> Decision:
+           counted_rows: Any = (), source_facts: Any = None,
+           line_status: Mapping[str, Any] | None = None) -> Decision:
     """THE decision for one patch. `valid_reasons` must already be the entries SUPPORTED by the
     page's counted rows (lib.verdict_reasons.valid_reasons_by_identity); `lifecycle` the validated
     lifecycle entries; `counted_rows` the page's canonical counted population
@@ -1141,7 +1148,8 @@ def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle:
     # and the verdict below is the one it reached, with its basis and its limiting evidence; below the trigger
     # it is None and nothing here reads the count. With no limit its result is still the volume WAIT, on the
     # count alone (see WHAT THIS IS NOT above).
-    assessment = assess(rec, ordered, rows, withdrawn=bool(life), security=security, source_facts=source_facts)
+    assessment = assess(rec, ordered, rows, withdrawn=bool(life), security=security, source_facts=source_facts,
+                        line_status=line_status)
     if life:
         # Scoped like every non-default verdict: the withdrawal applies to INSTALLING the update,
         # not to a device that already has it (owner decision 2).
@@ -1421,6 +1429,14 @@ EXPLAIN_WITHDRAWAL_DO = "{vendor} names {replacement} as its replacement."
 EXPLAIN_LINE_STATUS = ("{vendor}'s release-health status for {product} {line} lists {issues} for that version as a "
                        "whole, checked {date}.")
 EXPLAIN_LINE_ORIGINS = "By {vendor}'s account, {pronoun} began in {builds}."
+# The page's own build only (known_issue_applicability): the active issues that began at or before this build on its
+# build line, each placed by build and KB. An issue that began later, on another build line, or was resolved by this
+# build is never stated as this build's; one whose applicability cannot be decided is stated only as such.
+EXPLAIN_LINE_APPLIES = ("{vendor}'s release-health status for {product} {line}, checked {date}, lists {issues} that "
+                        "began at or before this build.")
+EXPLAIN_LINE_SAFEGUARD = "{k} of them {verb} {holds}."
+EXPLAIN_LINE_UNDETERMINED = ("{vendor} also lists {issues} for {product} {line} whose applicability to this build is "
+                             "not established.")
 # A RESOLVED issue that spans this build: it began in this build, or earlier on this build line and is marked
 # resolved by a KB whose build on this line is later than this build. Stated under "What breaks" (the active-issue
 # line alone would read as "everything Microsoft lists began after my build"), and its resolving KB under "What you
@@ -1442,6 +1458,7 @@ _RH_COUNTS_RE = re.compile(r"^Microsoft Release Health status \(official\) for W
                            r"(?P<active>\d+) active known issue\(s\), (?P<resolved>\d+) resolved, "
                            r"(?P<safeguard>\d+) safeguard hold\(s\)\.", re.M | re.ASCII)
 _RH_MORE_RE = re.compile(r"^- …and \d+ more known issue", re.M)
+_RH_SAFEGUARD_RE = re.compile(r"; safeguard ID [0-9]+\.$", re.ASCII)
 _BUILD_RE = re.compile(r"^(\d+)\.(\d+)$", re.ASCII)
 _MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 
@@ -1493,6 +1510,7 @@ def release_health_line_status(record: dict[str, Any] | None,
     issues = [{"state": m.group("state").lower(), "build": m.group("build") or "", "kb": m.group("kb") or "",
                "resolved_by": m.group("resolved") or "",
                "resolved_build": resolved_build(m.group("resolved")) if m.group("resolved") else "",
+               "safeguard": bool(_RH_SAFEGUARD_RE.search(m.group(0))),
                "statement": re.sub(r"\s+", " ", m.group(0)).strip()}
               for m in rows]
     active = int(counts.group("active"))
@@ -1551,21 +1569,120 @@ def resolved_spans(status: Mapping[str, Any] | None, page_build: str) -> list[di
     for issue in (status or {}).get("issues") or []:
         if issue.get("state") != "resolved" or not issue.get("build"):
             continue
-        began = _build_relation(issue["build"], page_build)
-        if began in ("after this build", "another build line"):
-            continue
-        fixed = _build_relation(issue.get("resolved_build") or "", page_build) if issue.get("resolved_by") else ""
+        applies = issue_applicability(issue, page_build)
+        if applies == KI_UNDETERMINED:
+            return None
+        if applies == KI_HISTORICAL:
+            out.append(_span(issue, page_build))
+    return out
+
+
+# ---------------------------------------------------------------- known-issue applicability (THE one authority)
+# Whether one vendor known issue applies to one build. Windows Release Health is published per VERSION (25H2), so a
+# version's roll-up lists issues that began in builds before, at or after any given page's build, and issues already
+# resolved. Every surface that states a Release Health issue for a page -- "What breaks", the Vendor Known Issues card,
+# the assessment's vendor line and its WAIT basis, the newer-release note's flag -- reads this classification and
+# nothing else, so no surface can call an issue active on a build it does not apply to.
+#   active               Microsoft lists it active and it began at or before this build, on this build line.
+#   historical           it applied to this build (began at or before it on this line) and Microsoft marks it resolved
+#                        by a later build on this line (or it began in this build): shown only labelled resolved.
+#   introduced_later     it began in a later build on this line: never this build's.
+#   other_line           it began on another build line (24H2 26100 vs 25H2 26200 vs 26H2 26300): never this build's.
+#   resolved_at_or_before it began earlier and is resolved by this build or an earlier one: never this build's.
+#   undetermined         the introducing build is unknown, the resolving build is unknown for an issue that began
+#                        earlier, or the stated builds contradict each other: never active, never historical; stated
+#                        only as reported for the version with its applicability to this build not established.
+# Affected configuration: the roll-up's structured fields carry none (Microsoft's text is not publishable on record),
+# so no line names one and none claims an issue applies to every device on a build.
+KI_ACTIVE = "active"
+KI_HISTORICAL = "historical"
+KI_INTRODUCED_LATER = "introduced_later"
+KI_OTHER_LINE = "other_line"
+KI_RESOLVED_BEFORE = "resolved_at_or_before"
+KI_UNDETERMINED = "undetermined"
+KI_CLASSES = (KI_ACTIVE, KI_HISTORICAL, KI_INTRODUCED_LATER, KI_OTHER_LINE, KI_RESOLVED_BEFORE, KI_UNDETERMINED)
+
+
+def issue_applicability(issue: Mapping[str, Any] | None, page_build: str) -> str:
+    """One of KI_CLASSES for one roll-up row (release_health_line_status's structured fields) against `page_build`."""
+    row = issue or {}
+    state = _text(row.get("state")).lower()
+    if not _BUILD_RE.match(_text(page_build)) or not _BUILD_RE.match(_text(row.get("build"))) \
+            or state not in ("active", "resolved"):
+        return KI_UNDETERMINED
+    began = _build_relation(_text(row.get("build")), _text(page_build))
+    if began == "another build line":
+        return KI_OTHER_LINE
+    if began == "after this build":
+        return KI_INTRODUCED_LATER
+    if state == "active":
+        return KI_ACTIVE
+    fixed = ""
+    if _text(row.get("resolved_by")) and _BUILD_RE.match(_text(row.get("resolved_build"))):
+        fixed = _build_relation(_text(row.get("resolved_build")), _text(page_build))
         if fixed == "another build line":
             fixed = ""
-        if began == "before this build":
-            if not fixed:
-                return None
-            if fixed != "after this build":
-                continue
-        elif fixed and fixed != "after this build":
-            return None
-        out.append({"issue": issue, "began": began, "fixed": fixed})
-    return out
+    if fixed == "after this build":
+        return KI_HISTORICAL
+    if fixed:  # resolved at or before this build
+        return KI_UNDETERMINED if began == "this build" else KI_RESOLVED_BEFORE
+    return KI_HISTORICAL if began == "this build" else KI_UNDETERMINED
+
+
+def _span(issue: Mapping[str, Any], page_build: str) -> dict[str, Any]:
+    fixed = ""
+    if issue.get("resolved_by") and _BUILD_RE.match(_text(issue.get("resolved_build"))):
+        fixed = _build_relation(_text(issue.get("resolved_build")), page_build)
+        fixed = "" if fixed == "another build line" else fixed
+    return {"issue": issue, "began": _build_relation(_text(issue.get("build")), page_build), "fixed": fixed}
+
+
+def known_issue_applicability(status: Mapping[str, Any] | None,
+                              record: Mapping[str, Any] | None) -> dict[str, Any] | None:
+    """The roll-up `status` (release_health_line_status) classified against `record`'s build, or None when the
+    roll-up is not the record's own servicing line's (status_on_line; the caller's keying is not trusted). Keys:
+    `active` and `historical` (the rows that apply, in roll-up order), `undetermined` (rows plus `unlisted`, the
+    issues a cut-short roll-up counted but did not list), `not_applicable` (introduced later, other line, resolved
+    at or before), `safeguard` (applicable active rows carrying a safeguard ID), `on_line_active` (every active row,
+    the remedy guard's citation)."""
+    if not status_on_line(status, record):
+        return None
+    st = status or {}
+    page_build = _text((record or {}).get("target_build"))
+    rows = [dict(i) for i in st.get("issues") or [] if isinstance(i, Mapping)]
+    by_class: dict[str, list[dict[str, Any]]] = {c: [] for c in KI_CLASSES}
+    for row in rows:
+        by_class[issue_applicability(row, page_build)].append(row)
+    unlisted = max(0, int(st.get("active") or 0) + int(st.get("resolved") or 0) - len(rows))
+    return {
+        "line": _text(st.get("line")), "checked": _text(st.get("checked")), "url": _text(st.get("url")),
+        "record": _text(st.get("record")), "header": _text(st.get("header")), "build": page_build,
+        "active": by_class[KI_ACTIVE],
+        "historical": [_span(i, page_build) for i in by_class[KI_HISTORICAL]],
+        "undetermined": by_class[KI_UNDETERMINED], "unlisted": unlisted,
+        "not_applicable": by_class[KI_INTRODUCED_LATER] + by_class[KI_OTHER_LINE] + by_class[KI_RESOLVED_BEFORE],
+        "safeguard": sum(1 for i in by_class[KI_ACTIVE] if i.get("safeguard")),
+        "on_line_active": [i for i in rows if i.get("state") == "active"],
+    }
+
+
+def own_line_status(record: Mapping[str, Any] | None) -> dict[str, Any] | None:
+    """The Release Health roll-up `record` itself carries, when it carries one for its own line (only the line's
+    newest record does: the adapter attaches the roll-up there and nowhere else), else None."""
+    status = release_health_line_status(dict(record or {}))
+    return status if status_on_line(status, record) else None
+
+
+def release_health_issue_applies(record: Mapping[str, Any] | None,
+                                 status: Mapping[str, Any] | None = None) -> bool:
+    """Whether Windows Release Health lists an ACTIVE known issue (or safeguard hold) that applies to `record`'s build:
+    read from `status` (the line's roll-up) when given, else from the roll-up the record itself carries. A record's
+    own frozen counters (official_known_issues_present, official_active_issue_count) are never read: they describe
+    the whole version on the day the record was the line's newest, not this build (fails closed)."""
+    found = known_issue_applicability(status, record) if status else None
+    if found is None:
+        found = known_issue_applicability(own_line_status(record), record)
+    return bool(found and found["active"])
 
 
 # A "What you can do" line that points to an update (a KB or a build) never sends a reader into a still-ACTIVE
@@ -1752,10 +1869,9 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
     # The roll-up the remedy lines are checked against: this page's own line's, read even when a span is undecidable
     # (the active issues do not depend on it). None on a Windows page = no remedy line that names an update.
     own_status = line_status if status_on_line(line_status, rec) else None
-    spans = resolved_spans(line_status, page_build) if own_status else None
-    if spans is None:
-        line_status = None
-    status_link = [{"url": line_status["url"], "text": f"{vendor} release-health status"}] if line_status else []
+    # THE applicability authority: which of the line's issues apply to THIS build (known_issue_applicability).
+    applies = known_issue_applicability(own_status, rec) if own_status else None
+    status_link = [{"url": applies["url"], "text": f"{vendor} release-health status"}] if applies else []
 
     # What breaks
     template = EXPLAIN_CODE[WINDOWS] if pid == WINDOWS else EXPLAIN_CODE["acrobat"]
@@ -1772,20 +1888,24 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
         lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REVIEWED_FINDING,
                            EXPLAIN_REVIEWED_WHAT if len(reasons) == 1 else EXPLAIN_REVIEWED_WHAT_MANY,
                            cites={"reasons": ids}))
-    if line_status:
-        text = EXPLAIN_LINE_STATUS.format(vendor=vendor, product=product, line=line_status["line"],
-                                          issues=_issues_phrase(line_status["active"]), date=line_status["checked"])
-        if line_status["safeguard"]:
-            text = text[:-1] + f", and {_issues_phrase(line_status['safeguard'], 'safeguard hold')}."
-        builds = line_origins(line_status, page_build)
-        if builds:
-            text += " " + EXPLAIN_LINE_ORIGINS.format(vendor=vendor, builds=builds,
-                                                      pronoun="it" if line_status["active"] == 1 else "they")
+    if applies:
+        active = applies["active"]
+        text = EXPLAIN_LINE_APPLIES.format(vendor=vendor, product=product, line=applies["line"],
+                                           date=applies["checked"], issues=_issues_phrase(len(active)))
+        if active:
+            parts = [f"Build {i['build']} ({i['kb']}, {_build_relation(i['build'], page_build)})" for i in active]
+            text = text[:-1] + ": " + (parts[0] if len(parts) == 1
+                                       else ", ".join(parts[:-1]) + " and " + parts[-1]) + "."
+        if applies["safeguard"]:
+            text += " " + EXPLAIN_LINE_SAFEGUARD.format(
+                k=applies["safeguard"], verb="carries" if applies["safeguard"] == 1 else "carry",
+                holds="a safeguard hold" if applies["safeguard"] == 1 else "safeguard holds")
+        base = {"record": applies["record"], "field": "official_patch_notes_body", "checked": applies["checked"]}
         lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS, text, links=status_link,
-                           cites={"record": line_status["record"], "field": "official_patch_notes_body",
-                                  "checked": line_status["checked"], "header": line_status["header"],
-                                  "issues": [_issue_fields(i) for i in line_status["issues"] if i["state"] == "active"]}))
-        for span in spans or []:
+                           cites=dict(base, header=applies["header"],
+                                      issues=[_issue_fields(i) for i in applies["on_line_active"]],
+                                      applicable=[_issue_fields(i) for i in active])))
+        for span in applies["historical"]:
             issue = span["issue"]
             by = ""
             if issue["resolved_by"]:
@@ -1794,9 +1914,16 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
             lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS,
                                EXPLAIN_LINE_SPAN.format(vendor=vendor, build=issue["build"], kb=issue["kb"],
                                                         relation=span["began"], by=by),
+                               links=status_link, cites=dict(base, issues=[_issue_fields(issue)])))
+        unknown = len(applies["undetermined"]) + applies["unlisted"]
+        if unknown:
+            lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS,
+                               EXPLAIN_LINE_UNDETERMINED.format(
+                                   vendor=vendor, product=product, line=applies["line"],
+                                   issues="a known issue" if unknown == 1 else f"{unknown} known issues"),
                                links=status_link,
-                               cites={"record": line_status["record"], "field": "official_patch_notes_body",
-                                      "checked": line_status["checked"], "issues": [_issue_fields(issue)]}))
+                               cites=dict(base, undetermined=[_issue_fields(i) for i in applies["undetermined"]],
+                                          unlisted=applies["unlisted"])))
     if _text(rec.get("official_notes_known_issue")) == "declared":
         url = _text(rec.get("official_patch_notes_source_url")) or _text(rec.get("update_source_url"))
         lines.append(_line(EXPLAIN_SLOTS[0], BASIS_NOTES_DECLARED, EXPLAIN_NOTES_DECLARED.format(vendor=vendor),
@@ -1862,7 +1989,7 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
             cites.update(_remedy_cites(own_status, target, _text(life.get("replacement_kb")), vendor))
         if caution is not None:
             lines.append(_line(EXPLAIN_SLOTS[2], BASIS_WITHDRAWAL, text + caution, links=link, cites=cites))
-    for span in (spans or []) if line_status else []:
+    for span in (applies or {}).get("historical") or []:
         issue = span["issue"]
         if issue["resolved_by"]:
             target = issue["resolved_build"] if span["fixed"] else ""
@@ -1874,8 +2001,8 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
                                EXPLAIN_LINE_RESOLVED_DO.format(vendor=vendor, build=issue["build"],
                                                                relation=span["began"], kb=kb) + caution,
                                links=status_link,
-                               cites=dict({"record": line_status["record"], "field": "official_patch_notes_body",
-                                           "checked": line_status["checked"], "issues": [_issue_fields(issue)]},
+                               cites=dict({"record": applies["record"], "field": "official_patch_notes_body",
+                                           "checked": applies["checked"], "issues": [_issue_fields(issue)]},
                                           **_remedy_cites(own_status, target, issue["resolved_by"], vendor))))
 
     slots = []
