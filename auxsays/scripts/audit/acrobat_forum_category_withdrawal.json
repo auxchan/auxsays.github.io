@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "purpose": "Audited withdrawal of a stored Acrobat Reader row that the shared-build rule placed on Reader although the report is a paid-Acrobat report. Read by withdraw_acrobat_wrong_edition_rows.py, which re-decides every entry on every run.",
+  "reason": "wrong_product",
+  "rule": "patch_collectors.adobe_acrobat_community.acrobat_forum_rules_out, applied to a stored row whose alias is the shared-build fallback's and whose stored text names no edition",
+  "forum_category_source": "Adobe Community topic record (getTopics), field category.title and category.url. Platform metadata, not post text. Read on 2026-12-08 inside the bounded measurement allowance of the forum-category change, through the endpoint the collector already uses. No new request was made for this withdrawal.",
+  "corroboration_rule": "The forum alone does not establish a withdrawal. Each entry quotes a phrase that must appear verbatim in the row's STORED excerpt and that names the paid product.",
+  "entries": [
+    {
+      "product_id": "adobe-acrobat-reader",
+      "update_version": "26.002.21931",
+      "id": "acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-26-002-21931-64-bit-creates-10-000-user-objects-12",
+      "source_url": "https://community.adobe.com/questions-9/acrobat-26-002-21931-64-bit-creates-10-000-user-objects-12-000-windows-exhausts-the-windows-desktop-heap-and-freezes-the-whole-pc-1643484",
+      "forum_category": "Acrobat",
+      "forum_category_url": "https://community.adobe.com/acrobat-7",
+      "corroboration": "Creative Cloud subscription",
+      "corroboration_note": "The stored excerpt states the product as Adobe Acrobat (64-bit) on a Creative Cloud subscription: the paid product, not the free Reader. The same report stays counted on Acrobat Pro 26.002.21931.",
+      "block_sha256_before": "b23bfe265ff0c5875033cce5721b3d2bca43c94f6061eab823234743cd7d2fe7"
+    }
+  ],
+  "held": [
+    {
+      "product_id": "adobe-acrobat-reader",
+      "update_version": "26.002.22031",
+      "id": "acrobat-26-002-22031-adobe-community-bug-report-https-community-adobe-com-questions-9-acrocef-exe-constantly-crashing-while-acrobat-is-open-on-s",
+      "source_url": "https://community.adobe.com/questions-9/acrocef-exe-constantly-crashing-while-acrobat-is-open-on-server-2025-1653071",
+      "forum_category": "Acrobat",
+      "why_held": "Not established. The stored excerpt names only Acrobat on Remote Desktop servers and no paid feature or licence. The author's own post says the servers have full Acrobat installed but most users run it as Reader without a licence, so a Reader-page attribution is not shown to be wrong. The forum alone is not enough. The row stays counted on Reader and on Pro."
+    }
+  ]
+}

@@ -22,7 +22,9 @@ WHAT IS PINNED, and the guarantee each section protects:
       link, a forbidden word (users, people, independently, confirmed, incidents, safe, caused ...).
   [T] the shipped include and layout, rendered with the liquid gem: the block prints the three slots with their
       links, nothing at all without a row, and sits right after the community evidence card.
-  [K] this tree, one check per property (evidence growth cannot change the count).
+  [K] this tree, one check per property (evidence growth cannot change the count). A property that needs data the
+      vendor may withdraw (K5: a newer release that declares a known issue) is also checked on this tree's own records
+      with that data supplied, so it never passes vacuously and never fails because the vendor resolved an issue.
 
 Needs ruby + the liquid gem (CI has both); without them the template checks FAIL rather than skip.
 
@@ -663,11 +665,33 @@ def run() -> int:
           "Windows 11 pages carry one", not off and all(k.startswith(WIN + "|") for k, row in proj.items()
                                                         if any(ln.get("basis") == pd.BASIS_LINE_STATUS
                                                                for ln in all_lines(row))), off[:5])
-    cautions = [row["newer"] for row in proj.values() if isinstance(row.get("newer"), dict)
-                and row["newer"].get("known_issue") is True]
+    # Whether any newer release declares a known issue TODAY is vendor data (Microsoft resolving the last active issue
+    # on every line leaves none), so the property is checked on three populations that never depend on it: every note
+    # on this tree against its own target record; the notes that declare one today; and this tree's own records with
+    # every note's target made to declare one (Release Health on Windows, release notes elsewhere), re-projected.
+    def renamed(n):
+        return not (pd.caution_shape_ok(n.get("caution")) and "affecting this version" not in n["caution"])
+
+    by_link = {str(r.get("permalink")): r for r in records if r.get("permalink")}
+    notes = {k: row["newer"] for k, row in proj.items() if isinstance(row.get("newer"), dict)}
+    flag_off = [k for k, n in notes.items() if n.get("url") not in by_link
+                or n.get("known_issue") is not eo.vendor_known_issue(by_link[n["url"]])]
+    old_today = [k for k, n in notes.items() if n.get("known_issue") is True and renamed(n)]
+    targets = {n.get("url") for n in notes.values()} & set(by_link)
+    declaring = [dict(r, **({"official_known_issues_present": True} if r.get("product_id") == WIN
+                            else {"official_notes_known_issue": "declared"}))
+                 if str(r.get("permalink")) in targets else r for r in records]
+    dproj = eo.project(declaring, groups, verdict["pages"], reasons,
+                       eo.load_reviewed(_AUX / "_data" / eo.REVIEWED_NAME), eo.split_products_from(_AUX),
+                       lifecycle=lifecycle)["pages"]
+    dnotes = {k: row["newer"] for k, row in dproj.items() if isinstance(row.get("newer"), dict)}
+    old_declared = [k for k, n in dnotes.items() if n.get("known_issue") is not True or renamed(n)]
     check("K5 every newer-release note whose release declares a known issue names whose release it is (no note keeps "
-          "the old wording)", cautions and all(pd.caution_shape_ok(n["caution"]) and "affecting this version"
-                                               not in n["caution"] for n in cautions), len(cautions))
+          "the old wording): each note's known-issue flag is its own target record's, the notes that declare one on "
+          "this tree are renamed, and with every target made to declare one, every note is renamed",
+          notes and dnotes.keys() == notes.keys() and not flag_off and not old_today and not old_declared,
+          {"notes": len(notes), "declaring_today": sum(n.get("known_issue") is True for n in notes.values()),
+           "flag_off": flag_off[:3], "old_today": old_today[:3], "old_declared": old_declared[:3]})
     labels = {k: {str(r.get(f) or "").strip().lower() for r in rows_of[k] for f in ("issue_bucket", "issue_theme",
                                                                                     "severity")} - {""}
               for k in proj}

@@ -193,8 +193,9 @@ def run() -> int:
     # === Algolia search-index discovery method (Part F) =====================
     # Query construction: exact-version + product-constrained, quoted phrases.
     rq = ac._algolia_search_queries(ac.EDITION_CONFIG[P], VER)
-    check("algolia queries are exact-version + product constrained (quoted)",
-          f'"{VER}" "Acrobat Pro"' in rq and f'"{VER}" "Adobe Acrobat Pro"' in rq and f'"{VER}"' in rq, str(rq))
+    major, mid, tail = VER.split(".")
+    check("algolia queries are exact-version (quoted): product-constrained, bare, and the Help > About form",
+          rq == [f'"{VER}" "Acrobat Pro"', f'"{VER}"', f'"20{major}.{mid}.{tail}"'], str(rq))
     check("algolia query count is capped", len(rq) <= ac.MAX_ALGOLIA_QUERIES)
 
     # New inSided /questions-{board}/{slug}-{id} thread URLs are accepted as specific.
