@@ -150,7 +150,7 @@
   category_key: workplace-critical
   source_url: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
   source_label: Acrobat Enterprise release notes
-  documented_update_count: 206
+  documented_update_count: 207
   coverage_state: documented
   backfill_status: queued
   backfill_executor: official_ingest_lane
@@ -163,7 +163,7 @@
   category_key: workplace-critical
   source_url: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
   source_label: Acrobat Enterprise release notes
-  documented_update_count: 206
+  documented_update_count: 207
   coverage_state: documented
   backfill_status: queued
   backfill_executor: official_ingest_lane
@@ -389,11 +389,9 @@
   category_key: dev-web
   source_url: https://github.blog/changelog/
   source_label: GitHub changelog
-  documented_update_count: 502
+  documented_update_count: 504
   coverage_state: documented
-  backfill_status: queued
-  backfill_executor: official_ingest_lane
-  backfill_blocker: records_deferred
+  backfill_status: complete
 - product_id: cloudflare
   company_id: cloudflare
   product_name: Cloudflare
