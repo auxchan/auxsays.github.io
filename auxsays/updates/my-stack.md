@@ -103,8 +103,8 @@ permalink: /updates/my-stack/
       ,"checked": {{ chosen.evidence_last_checked | default: '' | date: "%b %d, %Y" | jsonify }}
       ,"mon": {{ mon_status | default: '' | jsonify }}
       {%- include vendor-issue-counts.html item=chosen -%}
-      ,"oa": {{ vic_active }}
-      ,"os": {{ vic_safeguard }}
+      ,"oa": {{ vic_active | default: 0 }}
+      ,"os": {{ vic_safeguard | default: 0 }}
     {%- endif -%}
     {%- comment -%}
       The version picker offers records AUXSAYS already tracks, newest first, so what a reader
@@ -231,7 +231,7 @@ permalink: /updates/my-stack/
               are serviced side by side, the update comparison names a newer release only on the
               reader's own track (G93). {%- endcomment -%}
             {%- include vendor-issue-counts.html item=rec -%}
-            [{{ rec.update_version | default: '' | jsonify }},{{ rec.target_build | default: '' | jsonify }},{{ rec.update_published_at | date: "%Y-%m-%d" | jsonify }},{{ rec.url | jsonify }},{{ rec_is_beta }},{{ rec_verdict | jsonify }},{{ rec_rank }},{{ rec_n }},{{ rec_ev | jsonify }},{{ vic_active }},{{ rec_notes }},{{ rec.official_notes_platform | default: '' | jsonify }},{{ rec_scope | jsonify }},{{ rec.target_track | default: '' | jsonify }}]
+            [{{ rec.update_version | default: '' | jsonify }},{{ rec.target_build | default: '' | jsonify }},{{ rec.update_published_at | date: "%Y-%m-%d" | jsonify }},{{ rec.url | jsonify }},{{ rec_is_beta }},{{ rec_verdict | jsonify }},{{ rec_rank }},{{ rec_n }},{{ rec_ev | jsonify }},{{ vic_active | default: 0 }},{{ rec_notes }},{{ rec.official_notes_platform | default: '' | jsonify }},{{ rec_scope | jsonify }},{{ rec.target_track | default: '' | jsonify }}]
           {%- endif -%}
         {%- endif -%}
       {%- endfor -%}

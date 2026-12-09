@@ -472,8 +472,8 @@ def run() -> int:
           "vic_safeguard, and none of these templates reads a frozen official_*_count",
           all(r["calls"] == r["want"] and r["frozen"] == 0 and not r["bad"] for r in report.values())
           and sum(len(r["assigns"]) for r in report.values()) == 8
-          and '"oa": {{ vic_active }}' in oa and '"os": {{ vic_safeguard }}' in oa
-          and "{{ rec_ev | jsonify }},{{ vic_active }}," in oa, report)
+          and '"oa": {{ vic_active | default: 0 }}' in oa and '"os": {{ vic_safeguard | default: 0 }}' in oa
+          and "{{ rec_ev | jsonify }},{{ vic_active | default: 0 }}," in oa, report)
 
     section("[L] this tree")
     records, groups = vp.load_inputs(_AUX)
