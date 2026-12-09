@@ -87,7 +87,7 @@ in the playbook and reach the production maps only through a reviewed activation
 
 ## The families
 
-21 families, 66 concrete implementations. Counts are generated from the registry.
+21 families, 67 concrete implementations. Counts are generated from the registry.
 
 | family | methods | purposes | transports |
 |---|---|---|---|
@@ -97,7 +97,7 @@ in the playbook and reach the production maps only through a reviewed activation
 | `forum_tab_enumeration` | 1 | candidate_discovery, fallback | html |
 | `html_link_enumeration` | 5 | archive, candidate_discovery, capability_probe, community_discovery, fallback, official_ingestion, recheck | html |
 | `html_release_history` | 6 | official_ingestion | html, rest_json, rss_xml, subprocess_curl |
-| `html_search_result_scrape` | 2 | candidate_discovery, context_resolution | html |
+| `html_search_result_scrape` | 3 | candidate_discovery, context_resolution | html |
 | `html_table_enumeration` | 4 | community_discovery, fallback, official_ingestion | html |
 | `in_page_harvest` | 1 | candidate_discovery, context_resolution, recheck | html |
 | `issue_tracker_search_api` | 3 | candidate_discovery, community_discovery | github_api, html, rest_json |

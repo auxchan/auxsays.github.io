@@ -7,7 +7,9 @@ authority to both:
     search by the *exact current patch identity* already captured on the generated record
     (target_kb / target_os_build);
   * Microsoft Tech Community (techcommunity.microsoft.com) by walking the Windows discussion
-    sitemaps and hydrating threads whose URL already carries a KB or OS build.
+    sitemaps and hydrating threads whose URL already carries a KB or OS build, then asking the
+    site's own search for each recent record's exact KB and OS build, which reaches threads that
+    name their patch only in the post body.
 
 It then applies deterministic acceptance gates so a report counts ONLY when it names the
 record's current KB or OS build. It reuses the fail-closed Windows identity gate added
@@ -132,6 +134,29 @@ TECHCOMMUNITY_MAX_HYDRATIONS = 400
 
 # The window used when the caller supplied none. Matches the workflow's routine `--since-days 45`.
 TECHCOMMUNITY_DEFAULT_WINDOW_DAYS = 45
+
+# The second stage: the site's own search, asked for ONE exact identity at a time.
+#
+# WHY. The slug gate above is the whole of the sitemap method's recall, and it is small. Measured
+# 2026-12-08 over the 45-day window: 1,109 Windows discussions were listed and 28 (2.5%) carried a
+# KB or build in the slug. Hydrating the other 1,081 is not the answer either: a sample of 45 of
+# them, all created in one week of a release, named a KB or build in 2 bodies and yielded 0
+# accepted reports. Searching instead for the KB and build of each recent record returned, from 13
+# searches, 11 accepted (record, thread) pairs, 8 of them not already stored and 7 of those 8
+# invisible to the slug gate because the patch is named only in the body.
+#
+# WHAT IT IS NOT. Page 1 only (about 9 results), never a walk through result pages; search is
+# fuzzy and returns near-miss KBs, so a hit is only a CANDIDATE and the unchanged authority decides
+# what it is evidence for. Terms are exact identities only (KB, OS build), the same rule as
+# `search_query_terms`; never a feature train or a symptom word.
+TECHCOMMUNITY_MAX_SEARCHES = 40
+
+# Search hits are admitted only from the spaces the sitemap stage already enumerates. Search ranges
+# over the whole site, and a Windows Server or Autopatch board shares KB numbers and builds with
+# Windows 11 client patches without being a Windows 11 user report (measured: the one search hit
+# from outside these spaces was a hotpatch thread about a different KB).
+TECHCOMMUNITY_SEARCH_BOARDS = frozenset(
+    space[len("sitemap_"):-len(".xml.gz")] for space in TECHCOMMUNITY_SPACES)
 
 
 # --- third discovery method: Windows 11 Forum (SHIPPED DISABLED) -------------
@@ -887,6 +912,78 @@ def techcommunity_slug(url: str) -> str:
     return urllib.parse.unquote(parts[-2]).lower()
 
 
+def techcommunity_board(url: str) -> str:
+    """`/discussions/<board>/<slug>/<id>` -> `<board>`; empty for any other shape."""
+    parts = [part for part in urllib.parse.urlsplit(str(url or "")).path.split("/") if part]
+    return parts[1].lower() if len(parts) >= 4 and parts[0] == "discussions" else ""
+
+
+def techcommunity_search_terms(records: list[PatchRecord], since: str) -> list[str]:
+    """The exact KB and OS build of every record released inside the window, newest first.
+
+    Only records released on or after `since`: the window is what bounds the stage, exactly as it
+    bounds the sitemap walk, and a record released before it has had its discussion already.
+    Newest first so a ceiling cuts the oldest records, never the patch a reader is deciding about.
+    Deduplicated case-insensitively: two editions of one cumulative update share a KB.
+    """
+    terms: list[str] = []
+    seen: set[str] = set()
+    for record in _newest_first(records):
+        released = str(getattr(record, "update_published_at", "") or "")[:10]
+        if not released or released < since:
+            continue
+        try:
+            target = record_target(record)
+        except Exception:  # noqa: BLE001 - an unreadable record contributes no term
+            continue
+        for term in search_query_terms(target):
+            key = term.strip().lower()
+            if key and key not in seen:
+                seen.add(key)
+                terms.append(term.strip())
+    return terms[:TECHCOMMUNITY_MAX_SEARCHES]
+
+
+def techcommunity_search_rows(terms: list[str], known_slugs: set[str],
+                              errors: list[dict[str, Any]]) -> tuple[list[dict[str, str]], dict[str, int]]:
+    """Ask the site search for each term; return the NEW threads it found, plus counters.
+
+    A refusal (HTTP 403 / 429 / 503) stops the stage: the next term would be refused for the same
+    reason, and asking again is not polite. It is counted, so the method reports it.
+    """
+    rows: list[dict[str, str]] = []
+    counters = {"searched": 0, "search_errors": 0, "search_hits": 0, "search_new": 0,
+                "search_off_board": 0}
+    for term in terms:
+        budget = rb.get_run_budget()
+        if budget is not None and budget.collector_finalize_expired():
+            break
+        counters["searched"] += 1
+        try:
+            urls = techcommunity.search_threads(term)
+        except Exception as exc:  # noqa: BLE001 - recorded for method health
+            counters["search_errors"] += 1
+            reason = techcommunity.error_reason(exc)
+            errors.append({"source_url": techcommunity.search_url(term), "reason": reason})
+            if reason in ("rate_limited", "http_403_error"):
+                break
+            continue
+        counters["search_hits"] += len(urls)
+        for url in urls:
+            if techcommunity_board(url) not in TECHCOMMUNITY_SEARCH_BOARDS:
+                counters["search_off_board"] += 1
+                continue
+            key = techcommunity_slug(url)
+            if not key or key in known_slugs:
+                continue
+            known_slugs.add(key)
+            counters["search_new"] += 1
+            # No date: a search result carries none. The thread page supplies the opening post's
+            # date at hydration, and a search-found thread without one is refused there.
+            rows.append({"source_url": url, "date": "", "found_by": "site_search"})
+    return rows, counters
+
+
 def collect_techcommunity_candidates(context: CollectorContext,
                                      errors: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Enumerate, dedupe and hydrate Windows threads. Returns (candidates, discovery telemetry).
@@ -912,12 +1009,24 @@ def collect_techcommunity_candidates(context: CollectorContext,
         key = techcommunity_slug(row.get("source_url", ""))
         if key and key not in by_slug:
             by_slug[key] = row
+    # Stage two: site search for the exact identity of each record released in the window. Its
+    # threads go AFTER the sitemap's, so the shared hydration ceiling cuts search results first,
+    # and a thread both stages found is hydrated once, as a sitemap row.
+    search_errors: list[dict[str, Any]] = []
+    search_terms = techcommunity_search_terms(
+        generated_records(PRODUCT_ID, getattr(context, "target_versions", None)), since)
+    search_rows, search_counters = techcommunity_search_rows(search_terms, set(by_slug), search_errors)
+    errors.extend(search_errors)
+    for row in search_rows:
+        by_slug[techcommunity_slug(row["source_url"])] = row
     unique = list(by_slug.values())
     truncated = len(unique) > TECHCOMMUNITY_MAX_HYDRATIONS
     hydrate = unique[:TECHCOMMUNITY_MAX_HYDRATIONS]
     candidates: list[dict[str, Any]] = []
     attempted = 0
     hydration_errors = 0
+    search_undated = 0
+    search_hydrated = 0
     for row in hydrate:
         budget = rb.get_run_budget()
         if budget is not None and budget.collector_finalize_expired():
@@ -936,6 +1045,16 @@ def collect_techcommunity_candidates(context: CollectorContext,
             source_type=TECHCOMMUNITY_SOURCE_TYPE, source_name=TECHCOMMUNITY_SOURCE_NAME)
         if not candidate:
             continue
+        # A SEARCH-FOUND THREAD MUST CARRY ITS OWN DATE. A sitemap row brings a <lastmod> to fall
+        # back on; a search result brings nothing. The release-date gate (`base.source_date_passes`)
+        # already refuses an empty date for any record that has a release date, so this changes no
+        # verdict -- it refuses the thread once, here, and counts it, instead of leaving 71 identical
+        # per-record refusals as the only trace of a page that stopped carrying its post date.
+        if row.get("found_by") == "site_search" and not candidate.get("original_post_date"):
+            search_undated += 1
+            continue
+        if row.get("found_by") == "site_search":
+            search_hydrated += 1
         # The date gate is `source_date >= target_release_date`, so it must run on the day the
         # report was WRITTEN. A sitemap <lastmod> moves with the newest reply, which would let a
         # thread written before the patch shipped pass as evidence about it. See lib/post_dates.
@@ -950,6 +1069,10 @@ def collect_techcommunity_candidates(context: CollectorContext,
         "sitemap_errors": len(sitemap_errors),
         "hydration_errors": hydration_errors,
         "truncated": truncated,
+        "search_terms": len(search_terms),
+        **search_counters,
+        "search_hydrated": search_hydrated,
+        "search_undated": search_undated,
     }
     return candidates, telemetry
 
@@ -987,7 +1110,13 @@ def techcommunity_method_status(pool: TechCommunityPool, accepted: list[dict[str
     # thread. A whole SPACE that would not enumerate is real degradation, and so is a walk that
     # ran out of budget or hit the hydration ceiling.
     thin = attempted > 0 and hydration_errors * 5 >= attempted
-    degraded = bool(telemetry.get("sitemap_errors")) or bool(telemetry.get("truncated")) or thin
+    # The search stage under the same rule. One refused search among forty is noise; a search
+    # refused outright (the stage stops at the first 403) is a stage that did not run, so the
+    # method only did half its job and must not read `success`.
+    searched = int(telemetry.get("searched") or 0)
+    search_thin = searched > 0 and int(telemetry.get("search_errors") or 0) * 5 >= searched
+    degraded = (bool(telemetry.get("sitemap_errors")) or bool(telemetry.get("truncated")) or thin
+                or search_thin)
     # EVERY hydration refused is a blocked source, not a degraded one. Measured in production run
     # 33995052762: the sitemaps returned 200 and listed 141 threads, and all 133 thread pages
     # returned HTTP 403 from the GitHub runner. `partial` would describe that as "some results",
@@ -1015,10 +1144,17 @@ def techcommunity_health(record: PatchRecord, captured_at: str, pool: TechCommun
         f"{telemetry.get('hydrated', 0)}. "
         f"For this record: accepted {len(accepted)}, rejected {len(rejected)}. "
         "The pool is enumerated once per run and offered to every record; the unchanged Windows "
-        "authority decides which patch each thread belongs to. Discovery admits only threads whose "
-        "URL slug already carries a KB or OS build, so a thread naming its patch only in the body "
-        "is out of reach of this method."
+        "authority decides which patch each thread belongs to. The sitemap stage admits only "
+        "threads whose URL slug already carries a KB or OS build; the site-search stage asks "
+        "for the exact KB and OS build of each record released in the window (page 1 only, "
+        "same spaces only), which reaches threads that name their patch only in the body: "
+        f"{telemetry.get('searched', 0)} of {telemetry.get('search_terms', 0)} searches run, "
+        f"{telemetry.get('search_hits', 0)} hits, {telemetry.get('search_new', 0)} threads the "
+        f"sitemap stage had not listed, {telemetry.get('search_undated', 0)} refused for carrying "
+        "no post date."
     )
+    if telemetry.get("search_errors"):
+        notes += f" Searches refused: {telemetry.get('search_errors')}."
     if telemetry.get("truncated"):
         notes += f" Hydration truncated at {TECHCOMMUNITY_MAX_HYDRATIONS} or by the run budget."
     if pool.errors:

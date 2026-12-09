@@ -493,6 +493,7 @@ def run() -> int:  # noqa: PLR0915
         "urlopen": urllib.request.urlopen,
         "learn": mw.learn_qna.collect_learn_qna_candidates,
         "enum": mw.techcommunity.enumerate_sitemaps,
+        "search": mw.techcommunity.search_threads,
         "pool": mw.build_elevenforum_pool,
         "now": mw.utc_now,
     }
@@ -511,6 +512,7 @@ def run() -> int:  # noqa: PLR0915
         urllib.request.urlopen = no_network
         mw.learn_qna.collect_learn_qna_candidates = lambda **kw: []
         mw.techcommunity.enumerate_sitemaps = lambda *a, **k: []
+        mw.techcommunity.search_threads = lambda *a, **k: []
         mw.utc_now = lambda: CAPTURED
         mw.build_elevenforum_pool = stub_pool
         ctx = CollectorContext(write=False, since="2026-10-01", max_pages=1, target_versions={"26H2"})
@@ -526,6 +528,7 @@ def run() -> int:  # noqa: PLR0915
         urllib.request.urlopen = real["urlopen"]
         mw.learn_qna.collect_learn_qna_candidates = real["learn"]
         mw.techcommunity.enumerate_sitemaps = real["enum"]
+        mw.techcommunity.search_threads = real["search"]
         mw.build_elevenforum_pool = real["pool"]
         mw.utc_now = real["now"]
         if saved_env is None:

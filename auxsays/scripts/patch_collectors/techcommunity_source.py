@@ -18,6 +18,9 @@ Two further corrections to that audit, both measured:
 ENUMERATION IS BY SITEMAP, AND ONLY BY SITEMAP. Board pagination silently lies: ?page=2 returns the
 same thread ids as ?page=1, and the on-site search returns the same ids for pages 1-3. Every
 sitemap URL carries a <lastmod>, so the corpus is date-enumerable -- which is the one thing needed.
+The search is still useful for something else: asking for ONE exact KB or build reads post bodies,
+which the sitemap cannot. Windows uses page 1 of it for that (`search_threads` below); it is never
+used to page through a board.
 
 DISCUSSIONS ONLY. `/blog/` paths are Microsoft writing about its own product; official announcements
 are not user consensus and are excluded here at discovery rather than argued about later.
@@ -30,6 +33,7 @@ import re
 from lib.post_dates import original_post_date_from_html
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections.abc import Iterable
 from typing import Any
@@ -195,6 +199,43 @@ def enumerate_boards(*, since: str, errors: list[dict[str, Any]]) -> list[dict[s
     """Every recent PowerPoint discussion across the measured boards, de-duplicated by URL."""
     return enumerate_sitemaps([basename for basename, _yield in POWERPOINT_BOARDS],
                               since=since, url_pattern=POWERPOINT_URL_RE, errors=errors)
+
+
+# --- on-site search by exact identity (Windows) ---------------------------------------------------
+#
+# WHAT THE SEARCH IS FOR. The sitemap walk can only choose threads by their URL, and a URL is the
+# title. Most people do not put the KB in the title: measured on 2026-12-08, 28 of 1,109 Windows
+# discussions active in a 45-day window had a KB or build in the slug, and 7 of the 8 new reports the
+# search found named their update only in the opening post. The site's own search reads the post body.
+#
+# WHAT IT IS NOT. Page 1 only: the site returns the same ids for later pages (see the module docstring),
+# and about nine results per query. The search is approximate: a query for one KB also returns threads
+# about a neighbouring KB number. Both are fine for DISCOVERY because nothing found here is evidence:
+# each hit is hydrated, its opening post is read, and the unchanged acceptance authority decides. A reply
+# anchor on the result page is reduced to its thread, so a reply's text never becomes a candidate.
+# `/search` is not disallowed by robots.txt (2026-12-08). The RSS path IS disallowed and is not used.
+_SEARCH_HIT_RE = re.compile(
+    r'href="(?P<path>/discussions/[A-Za-z0-9_-]+/[^"/?#\s]+/\d+)(?:/replies/\d+)?/?"')
+
+
+def search_url(term: str) -> str:
+    return f"{BASE}/search?q={urllib.parse.quote(str(term or '').strip())}"
+
+
+def search_result_threads(page_html: str) -> list[str]:
+    """Distinct discussion THREAD urls on one search result page, in page order. Blog posts, category
+    pages and anything that is not /discussions/<board>/<slug>/<id> are not threads and are ignored."""
+    urls: list[str] = []
+    for match in _SEARCH_HIT_RE.finditer(page_html or ""):
+        url = f"{BASE}{match.group('path')}"
+        if url not in urls:
+            urls.append(url)
+    return urls
+
+
+def search_threads(term: str) -> list[str]:
+    """One search request for one exact identity term (a KB or an OS build)."""
+    return search_result_threads(fetch(search_url(term)))
 
 
 def thread_candidate(url: str, *, date: str, page_html: str, source_type: str,
