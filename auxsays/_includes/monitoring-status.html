@@ -173,6 +173,14 @@
   {%- assign mon_has_method_rows = false -%}
   {%- for m in mon_rows -%}{%- assign m_ver2 = m.update_version | append: '' -%}{%- assign m_build2 = m.target_build | default: '' | append: '' -%}{%- if m_ver2 == mon_ver and m_build2 == mon_build -%}{%- assign mon_has_method_rows = true -%}{%- endif -%}{%- endfor -%}
   {%- if mon_has_method_rows -%}
+  {%- comment -%}
+    SWITCHED-OFF METHODS ARE ONE STATEMENT. A disabled row is not a check: printing one
+    "Method disabled ... last checked <date>" line per row repeated the same fact once per route
+    (three times for one community on a Premiere patch page) and dated a check that never ran.
+    Disabled rows are collected here, each public family once, and stated in one line after the
+    rows that did run. The family names come from the same fail-closed mapping as the other rows.
+  {%- endcomment -%}
+  {%- assign mon_off_families = '' -%}
   <ul class="update-monitoring-methods">
   {%- for m in mon_rows -%}
   {%- assign m_ver2 = m.update_version | append: '' -%}
@@ -227,9 +235,17 @@
     {%- elsif m_mid contains 'obs_forum' -%}{%- assign m_family = 'OBS Project forum' -%}
     {%- elsif m_mid contains 'vendor_forum' -%}{%- assign m_family = 'Vendor community forum' -%}
     {%- endif -%}
+  {%- if m_status2 == 'disabled' -%}
+  {%- assign m_family_key = '|' | append: m_family | append: '|' -%}
+  {%- unless mon_off_families contains m_family_key -%}{%- assign mon_off_families = mon_off_families | append: m_family_key -%}{%- endunless -%}
+  {%- else -%}
   <li class="update-monitoring-method update-monitoring-method--{{ m_status2 | replace: '_', '-' }}"><span class="update-monitoring-method__id">{{ m_family | escape }}</span> <span class="update-monitoring-method__state">{{ m_expl }}</span>{% if m_checked != '' %} <span class="update-monitoring-method__checked">last checked {{ m_checked }}</span>{% endif %}</li>
   {%- endif -%}
+  {%- endif -%}
   {%- endfor -%}
+  {%- if mon_off_families != '' -%}
+  {%- assign mon_off_list = mon_off_families | remove_first: '|' | split: '||' -%}  <li class="update-monitoring-method update-monitoring-method--disabled"><span class="update-monitoring-method__id">Switched off</span> <span class="update-monitoring-method__state">Not checked by AUXSAYS: {% for f in mon_off_list %}{% assign f_clean = f | remove: '|' %}{{ f_clean | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></li>
+  {%- endif -%}
   </ul>
   {%- endif -%}
   {%- endif -%}

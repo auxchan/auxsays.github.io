@@ -19,7 +19,9 @@ Behavior: open by default only when active>0 or safeguard>0, or when the release
 issue; collapsed otherwise. Truthful copy — never implies the vendor has no issues, never uses "yet",
 never counted as community reports. A release-notes notice is a NOTICE, not an issue count: it prints
 no number. Release Health data always takes precedence, so a Release Health record renders exactly as
-before; a record with neither keeps the "has not captured official issue data" wording.
+before; a record with neither keeps the "has not captured official issue data" wording. At PRODUCT scope that
+wording names what the card covers (update-level known-issue lists), so it cannot contradict a product-level
+notice card below it.
 {%- endcomment -%}
 {%- assign vki_active = include.active | default: 0 | plus: 0 -%}
 {%- assign vki_resolved = include.resolved | default: 0 | plus: 0 -%}
@@ -34,7 +36,7 @@ before; a record with neither keeps the "has not captured official issue data" w
 {%- assign vki_notes = false -%}
 {%- if vki_active == 0 and vki_safeguard == 0 and vki_has_data == false and include.notes_notice == 'declared' -%}{%- assign vki_notes = true -%}{%- endif -%}
 <details class="panel update-info-card update-vendor-issues aux-collapsible-card"{% if vki_active > 0 or vki_safeguard > 0 or vki_notes %} open{% endif %} aria-label="Vendor known issues (official vendor context, not community reports)">
-  <summary>Vendor Known Issues — {% if vki_active > 0 or vki_safeguard > 0 %}{% if vki_active > 0 %}{{ vki_active }} active vendor-known issue{% unless vki_active == 1 %}s{% endunless %}{% endif %}{% if vki_active > 0 and vki_safeguard > 0 %}, {% endif %}{% if vki_safeguard > 0 %}{{ vki_safeguard }} safeguard hold{% unless vki_safeguard == 1 %}s{% endunless %}{% endif %}{{ vki_where }}{% elsif vki_has_data and vki_build and vki_undetermined > 0 %}No active vendor-known issue is established for {{ vki_this }}; {{ vki_undetermined }} listed for {% if vki_where != '' %}these versions{% else %}this version{% endif %} with applicability not established.{% elsif vki_has_data and vki_build %}No active vendor-known issue applies to {{ vki_this }} in the official source.{% elsif vki_has_data %}No active vendor-known issues captured from the official source.{% elsif vki_notes %}Vendor warning identified.{% else %}No vendor-known issue data captured for this {{ vki_scope }}.{% endif %}</summary>
+  <summary>Vendor Known Issues — {% if vki_active > 0 or vki_safeguard > 0 %}{% if vki_active > 0 %}{{ vki_active }} active vendor-known issue{% unless vki_active == 1 %}s{% endunless %}{% endif %}{% if vki_active > 0 and vki_safeguard > 0 %}, {% endif %}{% if vki_safeguard > 0 %}{{ vki_safeguard }} safeguard hold{% unless vki_safeguard == 1 %}s{% endunless %}{% endif %}{{ vki_where }}{% elsif vki_has_data and vki_build and vki_undetermined > 0 %}No active vendor-known issue is established for {{ vki_this }}; {{ vki_undetermined }} listed for {% if vki_where != '' %}these versions{% else %}this version{% endif %} with applicability not established.{% elsif vki_has_data and vki_build %}No active vendor-known issue applies to {{ vki_this }} in the official source.{% elsif vki_has_data %}No active vendor-known issues captured from the official source.{% elsif vki_notes %}Vendor warning identified.{% elsif vki_scope == 'product' %}No vendor known-issues list captured for this product's tracked updates.{% else %}No vendor-known issue data captured for this {{ vki_scope }}.{% endif %}</summary>
   <div class="update-vendor-issues-body">
     {% if vki_active > 0 or vki_safeguard > 0 %}
     <p class="update-vendor-issues-counts">
@@ -50,6 +52,8 @@ before; a record with neither keeps the "has not captured official issue data" w
     <p>{% if vki_resolved > 0 %}{{ vki_resolved }} resolved vendor-known issue{% unless vki_resolved == 1 %}s{% endunless %} captured. {% endif %}No active vendor-known issues captured from the official source. <strong>Not counted as community reports.</strong>{% if vki_source %} <a href="{{ vki_source }}">Official source ↗</a>{% endif %}</p>
     {% elsif vki_notes %}
     <p>The official release notes for this version identify a known issue. Review the details before installing. <strong>Not counted as community reports.</strong>{% if vki_source %} <a href="{{ vki_source }}">Official release notes ↗</a>{% endif %} <a href="#official-patch-notes">Official Patch Notes on this page</a></p>
+    {% elsif vki_scope == 'product' %}
+    <p>AUXSAYS has not captured an official known-issues list for this product's tracked updates. This card covers update-level known-issue lists only; it does not indicate the vendor has no issues. <strong>Not counted as community reports.</strong></p>
     {% else %}
     <p>AUXSAYS has not captured official issue data for this {{ vki_scope }}. This does not indicate the vendor has no issues. <strong>Not counted as community reports.</strong></p>
     {% endif %}

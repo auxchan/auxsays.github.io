@@ -338,7 +338,17 @@ def run() -> int:
         recent = Path(tmp) / "recent.yml"
         recent.write_text(yaml.safe_dump(fresh), encoding="utf-8")
         before = recent.read_text(encoding="utf-8")
-        skip = subprocess.run([sys.executable, str(script), "--write", "--output", str(recent)],
+        # Run in a scratch tree whose acquisition-holds switch lifts this method's hold: the skip rule
+        # is what is under test here, and a held method stops before it (test_acquisition_holds.py).
+        unheld = Path(tmp) / "unheld"
+        shutil.copytree(SCRIPTS / "lib", unheld / "auxsays" / "scripts" / "lib",
+                        ignore=shutil.ignore_patterns("__pycache__"))
+        shutil.copyfile(script, unheld / "auxsays" / "scripts" / script.name)
+        (unheld / "auxsays" / "_data").mkdir()
+        (unheld / "auxsays" / "_data" / "acquisition_holds.yml").write_text(
+            yaml.safe_dump({"holds": {ps.METHOD_ID: {"held": False}}}), encoding="utf-8")
+        skip = subprocess.run([sys.executable, str(unheld / "auxsays" / "scripts" / script.name), "--write",
+                               "--output", str(recent)],
                               capture_output=True, text=True, env=env, timeout=120)
         check("P32 a complete check under 20 hours old is not repeated (no request, file untouched)",
               skip.returncode == 0 and "skipped" in skip.stdout and recent.read_text(encoding="utf-8") == before,
@@ -403,7 +413,8 @@ def run() -> int:
         repo = Path(tmp) / "repo"
         (repo / "auxsays" / "scripts" / "lib").mkdir(parents=True)
         (repo / "auxsays" / "_data").mkdir(parents=True)
-        for rel in ("collect_product_signals.py", "lib/__init__.py", "lib/product_signals.py"):
+        for rel in ("collect_product_signals.py", "lib/__init__.py", "lib/acquisition_holds.py",
+                    "lib/product_signals.py"):
             shutil.copyfile(SCRIPTS / rel, repo / "auxsays" / "scripts" / rel)
         target = repo / ps.SIGNALS_PATH
         target.write_text(cps.dump_document(doc), encoding="utf-8", newline="\n")

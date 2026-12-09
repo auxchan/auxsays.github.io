@@ -7,11 +7,26 @@ Renders nothing for a product no signal source covers. For a covered product it 
 notices, says plainly that they are vendor context and not counted reports, and says when the last
 check failed, was incomplete or is older than 72 hours (STALE_AFTER_HOURS) instead of reading as
 "no issues". Compared against '' and never blank, which is inert in this Liquid.
+HELD (_data/acquisition_holds.yml, keyed by the source's health.method_id): the card lists NO notice,
+whatever the signals file holds, and says plainly that monitoring is paused pending permission. A hold
+entry counts as held unless its `held` is literally false; a source whose method has no hold entry
+renders as before.
 {%- endcomment -%}
 {%- assign psi_pid = include.product_id | default: '' -%}
 {%- assign psi_source = false -%}
 {%- for psi_s in site.data.product_signals.sources -%}{%- if psi_s.products contains psi_pid -%}{%- assign psi_source = psi_s -%}{%- endif -%}{%- endfor -%}
 {%- if psi_source and psi_pid != '' -%}
+{%- assign psi_hold = false -%}
+{%- assign psi_mid = psi_source.health.method_id | default: '' -%}
+{%- if psi_mid != '' -%}{%- assign psi_hold_entry = site.data.acquisition_holds.holds[psi_mid] -%}{%- if psi_hold_entry and psi_hold_entry.held != false -%}{%- assign psi_hold = psi_hold_entry -%}{%- endif -%}{%- endif -%}
+{%- if psi_hold -%}
+<details class="panel update-info-card update-vendor-issues update-product-signals aux-collapsible-card" aria-label="Vendor issue notices (monitoring paused)">
+  <summary>Vendor Issue Notices — {{ psi_source.vendor }} notice monitoring paused</summary>
+  <div class="update-vendor-issues-body">
+    <p>{{ psi_hold.public_status | default: 'Notice monitoring is paused pending permission.' }} AUXSAYS is not currently checking {{ psi_source.vendor }}'s issue notices for this app, and notices captured before the pause are not shown. This does not mean the app has no problems. <strong>Not counted as community reports.</strong></p>
+  </div>
+</details>
+{%- else -%}
 {%- assign psi_active = site.data.product_signals.signals | where: "product_id", psi_pid | where: "state", "active" -%}
 {%- assign psi_status = psi_source.health.status | default: 'never_run' -%}
 {%- assign psi_checked = psi_source.health.checked_at | default: '' -%}
@@ -40,4 +55,5 @@ check failed, was incomplete or is older than 72 hours (STALE_AFTER_HOURS) inste
     {% endunless %}
   </div>
 </details>
+{%- endif -%}
 {%- endif -%}

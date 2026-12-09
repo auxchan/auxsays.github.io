@@ -39,6 +39,7 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
+from lib import acquisition_holds  # noqa: E402
 from lib import product_signals as ps  # noqa: E402
 
 ROOT = SCRIPTS.parents[1]
@@ -239,6 +240,17 @@ def main(argv: list[str] | None = None) -> int:
     if now is None:
         parser.error(f"--now is not a timestamp: {args.now!r}")
     output = Path(args.output)
+    if not args.fixture_dir:
+        # THE HOLD (_data/acquisition_holds.yml). Checked before anything else on the live path, so a held
+        # method makes no request on any route that runs this script: the routine cycle, a manual or
+        # recovery dispatch, a local run. Nothing is written either: the committed file stays as it is
+        # and the site reads the hold, not this file, to say monitoring is paused. Exit 0 so the run
+        # still ships its records and stays green.
+        hold = acquisition_holds.hold_for(ps.METHOD_ID)
+        if hold:
+            print(f"product signals: {ps.METHOD_ID} is on hold ({hold['reason']}); nothing fetched, "
+                  f"{output} left unchanged.")
+            return 0
     previous = load_document(output)
     if not args.fixture_dir and recently_checked(previous, now, args.min_interval_hours):
         print(f"product signals: a complete check succeeded within {args.min_interval_hours:g}h; skipped.")
