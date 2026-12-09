@@ -760,6 +760,14 @@ auxsays/scripts/tests/test_explanation_k7.py = 49
 # record's counters otherwise (fails closed); the five pages that said "No active" beside active issues; the shipped
 # card call rendered, with an in-suite mutant (override removed). Needs ruby + liquid.
 auxsays/scripts/tests/test_vendor_card_line_status.py = 12
+# A vendor known issue is stated for a build only when it applies to that build: one classification (introduced
+# later, other build line, resolved at or before, undetermined, historical, active) read by "What breaks", the card,
+# the assessment's vendor line, the newer-release flag and the feed/home badges; fixtures, rendered includes with
+# in-suite template mutants, and two live-tree checks that assert how much they covered. Needs ruby + liquid.
+auxsays/scripts/tests/test_known_issue_applicability.py = 30
+# The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
+# status authority (never "checked" for a refused source); in-suite mutants. Needs ruby + liquid.
+auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9
 
 # Premiere discovery ROUTING, and the health semantics that keep it honest. The nine-method flat
 # loop cost 546.8s over 219 HTTP requests for two records; wayback alone was 408.5s and reddit

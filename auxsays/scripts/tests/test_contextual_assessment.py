@@ -158,6 +158,8 @@ def all_strings() -> list[str]:
     """Every sentence the assessment can publish, as the module holds it."""
     out = [pd.ASSESS_MATURITY, pd.ASSESS_EXCLUSIVE_ALL, pd.ASSESS_EXCLUSIVE_SOME, pd.ASSESS_REVIEWED_TAIL,
            *pd.ASSESS_REVIEWED_LEVEL.values(), pd.ASSESS_FINDING_PREFIX, pd.ASSESS_UNCONFIRMED, pd.ASSESS_VENDOR_DECLARED, pd.ASSESS_VENDOR_NONE,
+           pd.ASSESS_VENDOR_BUILD, pd.ASSESS_VENDOR_BUILD_RESOLVED, pd.ASSESS_VENDOR_BUILD_UNDETERMINED,
+           pd.ASSESS_VENDOR_BUILD_UNREAD,
            pd.ASSESS_SEVERITY, pd.ASSESS_SETUPS_REVIEWED, pd.ASSESS_SETUPS, pd.ASSESS_POSITIVE, pd.ASSESS_RELEASED,
            pd.ASSESS_COLLECTION, pd.ASSESS_PROVISIONAL]
     return out + list(pd.ASSESS_RECOMMENDATION.values()) + list(pd.ASSESS_LIMIT.values()) + list(pd.ASSESS_RELEASE.values())
@@ -433,7 +435,7 @@ def check_scattered_favourable_health() -> None:
     check("H1 collection health, the clock, sentiment, maturity and the stored count are not inputs: the authority "
           "accepts none of them, and a record that stores a blocked collector decides exactly as a healthy one",
           params == {"record", "valid_reasons", "lifecycle", "counted_rows", "reviewed_reasons", "withdrawn",
-                     "security", "source_facts"}
+                     "security", "source_facts", "line_status"}
           and (decide(stale, population).verdict, decide(stale, population).assessment.basis)
           == (decide(record, population).verdict, decide(record, population).assessment.basis)
           and lines_of(one(stale, population)).get("Collection health") == pd.ASSESS_COLLECTION

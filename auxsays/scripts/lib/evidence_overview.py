@@ -633,19 +633,19 @@ def fix_lines(body: str, limit: int = MAX_FIX_LINES) -> list[str]:
     return out
 
 
-def vendor_known_issue(record: Mapping[str, Any]) -> bool:
+def vendor_known_issue(record: Mapping[str, Any], line_status: Mapping[str, Any] | None = None) -> bool:
     """Whether the record's vendor has documented a known issue for it, read exactly as the writers store it
     (G85 consumer contract, AUX-125): `official_notes_known_issue: declared` (official release notes) or
     `official_known_issues_present: true` (Windows Release Health). An absent field never means "no known
     issue"; it only means none is declared, and the note then says newer is not necessarily safer."""
-    return patch_decision.vendor_known_issue(dict(record))
+    return patch_decision.vendor_known_issue(dict(record), line_status)
 
 
 def caution_line(target: Mapping[str, Any], reader_build: str = "",
                  line_status: Mapping[str, Any] | None = None, reader_version: str = "") -> str:
     """The newer-release note's caution: the vendor's known-issue caution naming whose release it is
     (patch_decision.known_issue_caution) when the newer record declares one, else NEWER_NOT_SAFER."""
-    if vendor_known_issue(target):
+    if vendor_known_issue(target, line_status):
         return patch_decision.known_issue_caution(dict(target), reader_build,
                                                   dict(line_status) if line_status else None, reader_version)
     return NEWER_NOT_SAFER
@@ -669,7 +669,7 @@ def newer_row(record: Mapping[str, Any], target: Mapping[str, Any], verdict_rows
         "url": _text(target.get("permalink") or target.get("url")),
         "published_at": _text(target.get("update_published_at")),
         "notes_url": url,
-        "known_issue": vendor_known_issue(target),
+        "known_issue": vendor_known_issue(target, line_status),
         "caution": caution_line(target, _build(record), line_status, _ver(record).strip()),
         "verdict_line": verdict_line,
         "match_note": NOT_MATCHED if reports_here > 0 else "",
@@ -900,7 +900,8 @@ def next_action_problems(nxt: Mapping[str, Any]) -> list[str]:
 
 def risk_assessment(record: Mapping[str, Any], rows: list[Mapping[str, Any]], supported: Iterable[Mapping[str, Any]],
                     lifecycle: Iterable[Mapping[str, Any]], exclusive: int | None,
-                    finding: Mapping[str, Any] | None, kind: str, newer: Any) -> dict[str, Any]:
+                    finding: Mapping[str, Any] | None, kind: str, newer: Any,
+                    line_status: Mapping[str, Any] | None = None) -> dict[str, Any]:
     """The page's provisional contextual risk assessment, as the page prints it: `lib.patch_decision.decide`
     run on the SAME inputs the verdict projection gave it (the page's supported reasons, the lifecycle
     entries, its counted rows), so `result` and `qualifier` are the verdict the gate prints, and the lines are
@@ -909,7 +910,7 @@ def risk_assessment(record: Mapping[str, Any], rows: list[Mapping[str, Any]], su
     measure), a reviewed finding still valid for exactly this population, and where the release stands among
     its product's releases (`release_kind`). It decides nothing and words nothing."""
     decision = patch_decision.decide(dict(record), valid_reasons=list(supported or ()), lifecycle=lifecycle,
-                                     counted_rows=[dict(r) for r in rows])
+                                     counted_rows=[dict(r) for r in rows], line_status=line_status)
     found = decision.assessment
     if found is None:  # unreachable at the trigger; never a row without lines
         return {}
@@ -1051,11 +1052,16 @@ def page_explanation(record: Mapping[str, Any], rows: list[Mapping[str, Any]], p
                                       line_status=dict(line_status) if line_status else None)
 
 
-def vendor_card(expl: Mapping[str, Any] | None, status: Mapping[str, Any] | None) -> dict[str, Any] | None:
+def vendor_card(expl: Mapping[str, Any] | None, status: Mapping[str, Any] | None,
+                record: Mapping[str, Any] | None = None) -> dict[str, Any] | None:
     """The Vendor Known Issues card's counts on a page whose explanation block prints its servicing line's Release
-    Health roll-up: that SAME roll-up's counts, so the card beside the block never states another number (a
-    superseded record's own counters froze when it stopped being the line's newest). None -- the card keeps the
-    record's own counters and wording -- unless the block printed exactly this roll-up (same record, same header)."""
+    Health roll-up: the issues of that SAME roll-up that apply to THIS build (patch_decision.known_issue_applicability):
+    `active` (active, began at or before this build), `resolved` (applied to this build, since resolved), `safeguard`
+    and `undetermined` (applicability not established), so the card beside the block never states another number
+    and never counts an issue of a later build, another build line, or one resolved by this build. A superseded
+    record's own counters froze when it stopped being the line's newest and are never read here. None -- the card
+    keeps the record's own counters and wording -- unless the block printed exactly this roll-up (same record, same
+    header)."""
     if not isinstance(expl, Mapping) or not status:
         return None
     printed = any(isinstance(line, Mapping) and line.get("basis") == patch_decision.BASIS_LINE_STATUS
@@ -1063,10 +1069,17 @@ def vendor_card(expl: Mapping[str, Any] | None, status: Mapping[str, Any] | None
                   and (line.get("cites") or {}).get("header") == status.get("header")
                   for slot in expl.get("slots") or [] if isinstance(slot, Mapping)
                   for line in slot.get("lines") or [])
-    if not printed:
+    applies = patch_decision.known_issue_applicability(status, record) if printed else None
+    if not applies:
         return None
-    return {"active": int(status["active"]), "resolved": int(status["resolved"]),
-            "safeguard": int(status["safeguard"]), "checked": _text(status.get("checked"))}
+    return {"active": len(applies["active"]), "resolved": len(applies["historical"]),
+            "safeguard": int(applies["safeguard"]),
+            "undetermined": len(applies["undetermined"]) + int(applies["unlisted"]),
+            "checked": _text(status.get("checked")), "scope": "build",
+            # The page IS the record that carries its line's roll-up (the line's newest tracked build): the one page
+            # per line the product page's card reads, so one issue is never summed once per tracked build.
+            "line_newest": bool(_text(status.get("record")))
+            and _text(status.get("record")) == _text((record or {}).get("permalink") or (record or {}).get("url"))}
 
 
 def explanation_texts(row: Mapping[str, Any]) -> list[str]:
@@ -1163,12 +1176,12 @@ def project(records: Iterable[Mapping[str, Any]],
             row["risk_assessment"] = risk_assessment(
                 rec, rows, supported.get(ident, []), lifecycle, exclusive.get(ident),
                 valid_assessment(rec, rows, assessments), release_kind(rec, row, payloads.get(pid, [])),
-                row.get("newer"))
+                row.get("newer"), statuses.get(line_key(rec)))
         expl = page_explanation(rec, rows, printed, reasons_by_id, lifecycle, statuses.get(line_key(rec)),
                                 by_identity)
         if n > 0 or patch_decision.explanation_established(expl):
             row["explanation"] = expl
-            card = vendor_card(expl, statuses.get(line_key(rec)))
+            card = vendor_card(expl, statuses.get(line_key(rec)), rec)
             if card:
                 row["vendor_card"] = card
         if len(row) > 1:

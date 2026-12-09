@@ -190,16 +190,23 @@ layout: aux-base
   {% assign prod_resolved = 0 %}
   {% assign prod_safeguard = 0 %}
   {% assign prod_has_data = false %}
+  {%- comment -%} Windows 11: a record's own official_* counters describe the whole version on the day it was its line's
+  newest, not its build, and summing them counted one issue once per tracked build. The card reads each servicing
+  line's NEWEST tracked build's build-scoped counts (vendor-issue-counts.html: the evidence overview's vendor_card,
+  lib/patch_decision.known_issue_applicability), and none when no such card exists (fails closed). {%- endcomment -%}
+  {% assign prod_current = false %}{% assign prod_undetermined = 0 %}{% if page.product_id == 'microsoft-windows-11' %}{% assign prod_current = true %}{% endif %}
   {% for item in product_updates %}
-    {% if item.official_known_issues_present == true or item.official_known_issues_present == false or item.official_active_issue_count or item.official_resolved_issue_count or item.official_safeguard_hold_count %}{% assign prod_has_data = true %}{% endif %}
+    {% if prod_current %}{% include vendor-issue-counts.html item=item %}{% if vic_card and vic_newest %}{% assign prod_has_data = true %}{% assign prod_undetermined = prod_undetermined | plus: vic_undetermined %}{% endif %}{% endif %}
+    {% if prod_current == false %}{% if item.official_known_issues_present == true or item.official_known_issues_present == false or item.official_active_issue_count or item.official_resolved_issue_count or item.official_safeguard_hold_count %}{% assign prod_has_data = true %}{% endif %}{% endif %}
+    {% if prod_current %}{% assign it_active = 0 %}{% assign it_resolved = 0 %}{% assign it_safeguard = 0 %}{% if vic_card and vic_newest %}{% assign it_active = vic_active %}{% assign it_resolved = vic_resolved %}{% assign it_safeguard = vic_safeguard %}{% endif %}{% else %}
     {% assign it_active = item.official_active_issue_count | default: 0 | plus: 0 %}
     {% assign it_resolved = item.official_resolved_issue_count | default: 0 | plus: 0 %}
-    {% assign it_safeguard = item.official_safeguard_hold_count | default: 0 | plus: 0 %}
+    {% assign it_safeguard = item.official_safeguard_hold_count | default: 0 | plus: 0 %}{% endif %}
     {% assign prod_active = prod_active | plus: it_active %}
     {% assign prod_resolved = prod_resolved | plus: it_resolved %}
     {% assign prod_safeguard = prod_safeguard | plus: it_safeguard %}
   {% endfor %}
-  {% include aux-vendor-known-issues.html active=prod_active resolved=prod_resolved safeguard=prod_safeguard has_data=prod_has_data source_url=product.source_url scope='product' %}
+  {% include aux-vendor-known-issues.html active=prod_active resolved=prod_resolved safeguard=prod_safeguard has_data=prod_has_data source_url=product.source_url scope='product' current_builds=prod_current undetermined=prod_undetermined %}
   {% include aux-product-signals.html product_id=page.product_id %}
 
   <details class="panel patch-intel-section update-tracking-rules aux-collapsible-card reveal-up reveal-delay-2">

@@ -903,8 +903,9 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
       {% assign official_safeguard = page.official_safeguard_hold_count | default: 0 | plus: 0 %}
       {% assign vki_has_data = false %}
       {% if page.official_known_issues_present == true or page.official_known_issues_present == false or page.official_active_issue_count or page.official_resolved_issue_count or page.official_safeguard_hold_count %}{% assign vki_has_data = true %}{% endif %}
-      {% assign vki_source = page.update_source_url | default: page.official_patch_notes_source_url | default: page.primary_official_source %}{% assign vki_key = page.product_id | default: '' | strip | append: '|' %}{% assign vki_part = page.update_version | append: '' | strip %}{% assign vki_key = vki_key | append: vki_part | append: '|' %}{% assign vki_part = page.target_build | append: '' | strip %}{% assign vki_key = vki_key | append: vki_part %}{% assign vki_line = site.data.evidence_overview_projection.pages[vki_key].vendor_card %}{% if vki_line.active != nil and vki_line.resolved != nil and vki_line.safeguard != nil %}{% assign official_active = vki_line.active | plus: 0 %}{% assign official_resolved = vki_line.resolved | plus: 0 %}{% assign official_safeguard = vki_line.safeguard | plus: 0 %}{% assign vki_has_data = true %}{% endif %}
-      {% include aux-vendor-known-issues.html active=official_active resolved=official_resolved safeguard=official_safeguard has_data=vki_has_data source_url=vki_source scope='patch' notes_notice=page.official_notes_known_issue %}
+      {% assign vki_source = page.update_source_url | default: page.official_patch_notes_source_url | default: page.primary_official_source %}{% assign vki_key = page.product_id | default: '' | strip | append: '|' %}{% assign vki_part = page.update_version | append: '' | strip %}{% assign vki_key = vki_key | append: vki_part | append: '|' %}{% assign vki_part = page.target_build | append: '' | strip %}{% assign vki_key = vki_key | append: vki_part %}{% assign vki_line = site.data.evidence_overview_projection.pages[vki_key].vendor_card %}{% if vki_line.active != nil and vki_line.resolved != nil and vki_line.safeguard != nil %}{% assign official_active = vki_line.active | plus: 0 %}{% assign official_resolved = vki_line.resolved | plus: 0 %}{% assign official_safeguard = vki_line.safeguard | plus: 0 %}{% assign vki_has_data = true %}{% endif %}{% assign vki_undetermined = 0 %}{% assign vki_build = false %}{% if vki_line.scope == 'build' and vki_line.active != nil and vki_line.resolved != nil and vki_line.safeguard != nil %}{% assign vki_build = true %}{% assign vki_undetermined = vki_line.undetermined | default: 0 | plus: 0 %}{% endif %}
+      {% if page.product_id == 'microsoft-windows-11' %}{% unless vki_line.active != nil and vki_line.resolved != nil and vki_line.safeguard != nil %}{% assign official_active = 0 %}{% assign official_resolved = 0 %}{% assign official_safeguard = 0 %}{% assign vki_has_data = false %}{% endunless %}{% endif %}{%- comment -%} Windows: the record's own counters describe the whole version, not this build; with no evidence-overview card none are stated (fails closed). {%- endcomment -%}
+      {% include aux-vendor-known-issues.html active=official_active resolved=official_resolved safeguard=official_safeguard has_data=vki_has_data source_url=vki_source scope='patch' build_scope=vki_build undetermined=vki_undetermined notes_notice=page.official_notes_known_issue %}
     </div>
   </section>
 
@@ -924,7 +925,18 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
     {% if page.official_notes_platform == 'windows' %}{% assign notes_platform_name = 'Windows' %}{% elsif page.official_notes_platform == 'macos' %}{% assign notes_platform_name = 'macOS' %}{% endif %}
     <details id="official-patch-notes" class="panel update-info-card update-official-details update-order-official-details">
       <summary>Official Patch Notes{% if notes_platform_name != '' %} ({{ notes_platform_name }}){% endif %} — {% if official_body_renderable %}vendor release notes captured from the official source{% else %}not captured{% endif %}</summary>
-      {% if summary_text != '' %}<p>{{ summary_text }}</p>{% endif %}
+      {%- comment -%} The summary is printed only where the notes do not already say it: most records' summary IS the
+      notes' opening with the markdown flattened (notes-flatten.html flattens both sides the same way). Nothing of the
+      summary is shown twice, and nothing in it the notes do not say is hidden:
+        - the notes contain ALL of the summary (or all of it but a trailing "." or ellipsis that marks it cut short):
+          no summary paragraph;
+        - the notes contain all of it but its last sentence: only that last sentence is printed (none when the notes
+          contain that sentence too, cut short or not);
+        - otherwise (a date, a sentence that differs anywhere before the last one) the whole summary is printed.
+      {%- endcomment -%}
+      {% assign summary_print = summary_text %}
+      {% if official_body_renderable and summary_text != '' %}{% include notes-flatten.html text=official_body_clean %}{% assign body_flat = notes_flat %}{% include notes-flatten.html text=summary_text %}{% assign summary_flat = notes_flat %}{% assign summary_cut = summary_flat %}{% assign summary_last_char = summary_flat | slice: -1, 1 %}{% if summary_last_char == '.' or summary_last_char == '…' %}{% assign summary_cut_len = summary_flat.size | minus: 1 %}{% assign summary_cut = summary_flat | slice: 0, summary_cut_len %}{% endif %}{% if summary_flat != '' and body_flat contains summary_flat %}{% assign summary_print = '' %}{% elsif summary_cut != '' and body_flat contains summary_cut %}{% assign summary_print = '' %}{% else %}{% assign summary_sentences = summary_text | split: '. ' %}{% if summary_sentences.size > 1 %}{% assign summary_last = summary_sentences | last %}{% assign summary_core_len = summary_text.size | minus: summary_last.size %}{% assign summary_core = summary_text | slice: 0, summary_core_len %}{% include notes-flatten.html text=summary_core %}{% if notes_flat != '' and body_flat contains notes_flat %}{% assign summary_print = summary_last %}{% include notes-flatten.html text=summary_last %}{% assign summary_last_char = notes_flat | slice: -1, 1 %}{% if summary_last_char == '.' or summary_last_char == '…' %}{% assign summary_cut_len = notes_flat.size | minus: 1 %}{% assign notes_flat = notes_flat | slice: 0, summary_cut_len %}{% endif %}{% if notes_flat != '' and body_flat contains notes_flat %}{% assign summary_print = '' %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}
+      {% if summary_print != '' %}<p>{{ summary_print }}</p>{% endif %}
       {% if notes_platform_name != '' %}<p class="update-official-attribution update-notes-platform"><strong>Platform:</strong> These are {{ page.update_source_name | default: 'the vendor' }}'s {{ notes_platform_name }} release notes for this version. Notes for other platforms, where published, are separate.</p>{% endif %}
       {%- comment -%} What the vendor documented for THIS app on THIS build. A build with no
       app-specific note is still a real shipped build; saying so is not the same as saying the app
@@ -990,7 +1002,16 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         <dl class="update-technical-list">
           {% if pub_at_clean != '' %}<div><dt>Released</dt><dd>{{ page.update_published_at | date: "%b %-d, %Y" }}</dd></div>{% endif %}
           {% if file_size_renderable %}<div><dt>File size</dt><dd>{{ file_size_label }}</dd></div>{% endif %}
-          {% if source_checked_at != '' %}<div><dt>Official source checked</dt><dd>{{ source_checked_label }}</dd></div>{% endif %}
+          {%- comment -%} The official-source line reads the SAME status authority as the product page
+          (site.data.monitoring_state, scripts/build_monitoring_projection.py). "Checked" is printed only when that
+          status is `healthy`; otherwise the date is the last collection attempt and the line names the status,
+          so a refused or stale source never reads as a successful check. No row = unverified (fail closed).
+          {%- endcomment -%}
+          {% assign tech_mon = site.data.monitoring_state | where: "product_id", page.product_id | first %}
+          {% assign tech_mon_state = tech_mon.state | default: "unverified" %}
+          {% assign tech_mon_label = tech_mon.label | default: "Official update monitoring status unknown" %}
+          {% assign tech_mon_success = tech_mon.last_success | default: "" %}
+          {% if source_checked_at != '' and tech_mon_state == 'healthy' %}<div><dt>Official source checked</dt><dd>{{ source_checked_label }}</dd></div>{% elsif source_checked_at != '' %}<div><dt>Official source status</dt><dd>{{ tech_mon_label }} (last collection attempt {{ source_checked_label }}{% if tech_mon_success != '' %}; last successful check {{ tech_mon_success | date: "%b %-d, %Y" }}{% endif %})</dd></div>{% endif %}
           {% if official_body_checked_at != '' %}<div><dt>Official notes checked</dt><dd>{{ official_body_checked_label }}</dd></div>{% endif %}
         </dl>
         {% if checksum_present %}

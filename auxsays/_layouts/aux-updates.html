@@ -320,8 +320,8 @@ layout: aux-base
           </a>
           <span class="patch-status-stack">
             <span class="patch-status patch-status--{{ reaction_class }}">{% include patch-feed-pill.html item=item label=reaction %}</span>
-            {% assign official_active = item.official_active_issue_count | default: 0 | plus: 0 %}
-            {% assign official_safeguard = item.official_safeguard_hold_count | default: 0 | plus: 0 %}
+            {% include vendor-issue-counts.html item=item %}{% assign official_active = vic_active %}
+            {% assign official_safeguard = vic_safeguard %}
             {% if official_active > 0 or official_safeguard > 0 %}
             <span class="patch-status patch-status--moderate patch-status--official-issue" title="Official Microsoft Release Health status — vendor-published, not user reports">⚠ {% if official_active > 0 %}{{ official_active }} active official known issue{% unless official_active == 1 %}s{% endunless %}{% endif %}{% if official_active > 0 and official_safeguard > 0 %} · {% endif %}{% if official_safeguard > 0 %}{{ official_safeguard }} safeguard hold{% unless official_safeguard == 1 %}s{% endunless %}{% endif %}</span>
             {% endif %}
@@ -424,8 +424,8 @@ layout: aux-base
             </a>
             <span class="patch-status-stack">
               <span class="patch-status patch-status--{{ reaction_class }}">{% include patch-feed-pill.html item=item label=reaction %}</span>
-              {% assign official_active = item.official_active_issue_count | default: 0 | plus: 0 %}
-              {% assign official_safeguard = item.official_safeguard_hold_count | default: 0 | plus: 0 %}
+              {% include vendor-issue-counts.html item=item %}{% assign official_active = vic_active %}
+              {% assign official_safeguard = vic_safeguard %}
               {% if official_active > 0 or official_safeguard > 0 %}
               <span class="patch-status patch-status--moderate patch-status--official-issue" title="Official Microsoft Release Health status — vendor-published, not user reports">⚠ {% if official_active > 0 %}{{ official_active }} active official known issue{% unless official_active == 1 %}s{% endunless %}{% endif %}{% if official_active > 0 and official_safeguard > 0 %} · {% endif %}{% if official_safeguard > 0 %}{{ official_safeguard }} safeguard hold{% unless official_safeguard == 1 %}s{% endunless %}{% endif %}</span>
               {% endif %}
