@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Sharded CI must be the serial run, split -- never a smaller one.
 
-ci-integrity.yml runs the governed suites as four parallel shard jobs and accepts the run only through
-one `integrity` job that aggregates their receipts (AUX-070). Splitting one job into five creates new
+ci-integrity.yml runs the governed suites as five parallel shard jobs and accepts the run only through
+one `integrity` job that aggregates their receipts (AUX-070). Splitting one job into six creates new
 ways for a green run to hide something the serial job could not: a suite that lands in no shard, a
 shard whose failure is outvoted, a cancelled job that reads as passing, a receipt from another
 commit. Each is asserted here against the real partitioner, the real runner (in real child
@@ -40,6 +40,10 @@ RUNNER = CI / "run_integrity_tests.py"
 AGGREGATOR = CI / "aggregate_integrity_receipts.py"
 GATE = CI / "guarded_merge.py"
 WORKFLOW = REPO / ".github" / "workflows" / "ci-integrity.yml"
+# The shard count ci-integrity.yml runs. W8 requires the matrix to be exactly 1..this, the W checks
+# derive the --shard argument, artifact names and --shards from that matrix, and P10 requires the
+# shipped hints to balance this many shards.
+WORKFLOW_SHARDS = 5
 
 PASS = FAIL = 0
 FAILURES: list[str] = []
@@ -138,12 +142,13 @@ def section_partition(runner) -> None:
     check("P9 the partition never contains an excluded-category suite",
           not (set(excluded) & {n for x in a for n in x}), str(excluded[:3]))
 
-    loads = [sum(hints.get(n, default_ms) for n in x) for x in a]
+    shipped = runner.partition_suites(population, WORKFLOW_SHARDS, hints, default_ms)
+    loads = [sum(hints.get(n, default_ms) for n in x) for x in shipped]
     heaviest = max(hints.get(n, default_ms) for n in population)
-    check("P10 the shipped hints balance 4 shards within one suite's weight",
+    check(f"P10 the shipped hints balance {WORKFLOW_SHARDS} shards within one suite's weight",
           max(loads) - min(loads) <= heaviest, f"loads(ms)={loads}")
     print(f"        balance: {[round(x / 1000, 1) for x in loads]} s, "
-          f"{[len(x) for x in a]} suites")
+          f"{[len(x) for x in shipped]} suites")
 
     for bad in (0, -1, True, 2.0, "4"):
         try:
@@ -829,7 +834,7 @@ def section_workflow(runner, aggregator, gate) -> None:
     values = matrix.get("shard") or []
     n = len(values)
     check("W8 the matrix is exactly shard: [1..N] -- no include/exclude", set(matrix) == {"shard"}
-          and values == list(range(1, n + 1)) and n == 4, str(matrix))
+          and values == list(range(1, n + 1)) and n == WORKFLOW_SHARDS, str(matrix))
     check("W9 fail-fast is off, so every shard reaches its own verdict",
           strategy.get("fail-fast") is False)
     names = [eval_expr(str(shard.get("name", "")), {"matrix": {"shard": i}}) for i in values]
@@ -958,7 +963,8 @@ def section_workflow(runner, aggregator, gate) -> None:
         return
     with tempfile.TemporaryDirectory() as td:
         tdp = Path(td)
-        rs = ReceiptSet(runner, aggregator)
+        # As many receipts as the workflow's matrix has shards: the step under test passes --shards n.
+        rs = ReceiptSet(runner, aggregator, shards=n)
         for r in rs.receipts.values():
             r["commit"] = head
             r["run_id"] = "99"

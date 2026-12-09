@@ -63,7 +63,7 @@ auxsays/scripts/tests/test_deploy_verification_and_lost_race.py = 222
 # per event, and pins no count of the live store.
 auxsays/scripts/tests/test_evidence_loss_guard.py = 80
 auxsays/scripts/tests/test_ci_integrity_runner.py = 39
-# CI runs these suites as four parallel shards plus one `integrity` aggregate (AUX-070). Splitting a
+# CI runs these suites as five parallel shards plus one `integrity` aggregate (AUX-070). Splitting a
 # job creates ways for green to hide something the serial job could not: a suite in no shard, a
 # failed or cancelled shard outvoted by clean receipts, a receipt from another commit. This suite
 # drives the real partitioner, runner (child processes over a scratch repo), aggregator and

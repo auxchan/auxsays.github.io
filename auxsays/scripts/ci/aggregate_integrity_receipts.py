@@ -20,7 +20,7 @@ valid receipt per shard, no reason recorded), so a check that is accidentally sk
 produce an acceptance on its own.
 
 Usage (the workflow passes all of these):
-    python auxsays/scripts/ci/aggregate_integrity_receipts.py --receipts DIR --shards 4 \\
+    python auxsays/scripts/ci/aggregate_integrity_receipts.py --receipts DIR --shards 5 \\
         --needs-result success [--expected-commit SHA] [--run-id ID]
 
 DIR holds one sub-directory per artifact, `integrity-receipt-shard-<I>-of-<N>/receipt.json`, which
