@@ -37,7 +37,8 @@ enforces this: a family containing a vendor token fails.
 anything. Several methods are `candidate_discovery` only: they hand candidates to the *same*
 acceptance authority every other method uses. Discovery diversity is not acceptance divergence —
 widening how we look never widens what counts. The validator refuses any entry that claims both
-`candidate_discovery` and `official_ingestion`.
+`candidate_discovery` and `official_ingestion`. A `product_signal` method produces product-level context
+under `docs/PRODUCT_LEVEL_SIGNALS_CONTRACT.md`: never a counted report and never a verdict input.
 
 ---
 
@@ -87,7 +88,7 @@ in the playbook and reach the production maps only through a reviewed activation
 
 ## The families
 
-21 families, 67 concrete implementations. Counts are generated from the registry.
+21 families, 68 concrete implementations. Counts are generated from the registry.
 
 | family | methods | purposes | transports |
 |---|---|---|---|
@@ -101,7 +102,7 @@ in the playbook and reach the production maps only through a reviewed activation
 | `html_table_enumeration` | 4 | community_discovery, fallback, official_ingestion | html |
 | `in_page_harvest` | 1 | candidate_discovery, context_resolution, recheck | html |
 | `issue_tracker_search_api` | 3 | candidate_discovery, community_discovery | github_api, html, rest_json |
-| `json_api_listing` | 6 | candidate_discovery, community_discovery, official_ingestion | github_api, rest_json |
+| `json_api_listing` | 7 | candidate_discovery, community_discovery, official_ingestion, product_signal | github_api, rest_json |
 | `json_api_search` | 5 | candidate_discovery, community_discovery, context_resolution, fallback, recheck | github_api, html, rest_json |
 | `known_url_recheck` | 6 | candidate_discovery, context_resolution, recheck | html, rest_json, rss_xml |
 | `manual_watch` | 1 | candidate_discovery | html |

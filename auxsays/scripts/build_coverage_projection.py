@@ -16,7 +16,7 @@ FOUR CAPABILITIES, NOT ONE LABEL. A product can have any combination of:
   * official release detection  -- `build_monitoring_projection.derive_state`, unchanged and reused;
   * community report discovery   -- derived here from `_data/evidence_method_health.yml`;
   * patch consensus              -- per patch, owned by `lib/maturity.py` and the live projection;
-  * product-level issue signals  -- not built for any product (see
+  * product-level issue signals  -- a pilot for the four Elgato apps only (see
                                     docs/PRODUCT_LEVEL_SIGNALS_CONTRACT.md).
 This file derives the first two per product and ONE plain-language coverage label from them. The
 label describes coverage only. It is never a verdict, an evidence state or a statement about the

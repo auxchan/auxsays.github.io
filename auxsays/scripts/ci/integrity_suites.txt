@@ -1076,6 +1076,13 @@ auxsays/scripts/tests/test_coverage_aware_zero_report.py = 26
 # real Liquid renders of the product, company and latest-signals templates, and the daily assessment's
 # flags, missing-capability reasons, detection latency and no-false-alarm cases.
 auxsays/scripts/tests/test_coverage_governance.py = 101
+# Product-level issue signals, first pilot: Elgato's own Help Center issue notices for its four apps,
+# shown on the product page but never counted and never a verdict input. Pins the classification on 20
+# real articles (other products, standing troubleshooting pages, release notes and app-less titles stay
+# out), the contract fields, the lifecycle (resolved, retitled, withdrawn only on a complete listing,
+# expired, pruned), honest health (blocked/broken/partial keep what they cannot see), the bare-script
+# command and its --check validator, and the workflow, registry, coverage-assessment and page wiring.
+auxsays/scripts/tests/test_product_signals.py = 40
 # K8 + K7 wording: DaVinci said "Community reports monitored" while the method
 # behind 308 of its 318 counted reports was switched off. Pins the `limited` community state (latest-release
 # coverage, source availability; never zero accepted alone), that it never reads as monitored (label,

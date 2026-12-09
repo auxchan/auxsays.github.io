@@ -149,6 +149,19 @@ jobs:
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: python auxsays/scripts/execute_backfill_queue.py --queue auxsays/_data/patch_backfill_queue.yml --write --fail-soft
 
+      # PRODUCT-LEVEL ISSUE SIGNALS (pilot, docs/PRODUCT_LEVEL_SIGNALS_CONTRACT.md): the issue notices
+      # Elgato publishes in its own Help Center about the four Elgato apps, read from the same anonymous
+      # Help Center API the Elgato official lane uses. One listing a day at most (the script skips a
+      # check that succeeded less than 20 hours ago); a fetch failure or an empty listing is written to
+      # the file's health block, never read as "no issues". Context only: a signal is never a counted
+      # report and never moves a verdict. continue-on-error so a crash here cannot discard this run's
+      # records (the writeback needs success()); the last step turns a failure into a red run.
+      - name: Check vendor issue notices (product-level signals)
+        id: product_signals
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        continue-on-error: true
+        run: python auxsays/scripts/collect_product_signals.py --write
+
 
       # THE LANE THAT ADVANCES A PATCH IDENTITY MUST REPAIR THE DRIFT IT CREATES.
       #
@@ -269,21 +282,25 @@ jobs:
             --message "Ingest official patch records" \
             --allow auxsays/_data/patch_ingest_state.json \
             --allow auxsays/_data/patch_backfill_queue.yml \
+            --allow auxsays/_data/product_signals.yml \
             --allow auxsays/updates/generated \
             --allow 'auxsays/updates/microsoft/microsoft-powerpoint/*/index.md' \
             --allow 'auxsays/updates/microsoft/microsoft-windows-11/*/index.md' \
             --site-path auxsays/updates/generated \
+            --site-path auxsays/_data/product_signals.yml \
             --site-path 'auxsays/updates/microsoft/microsoft-powerpoint/*/index.md' \
             --site-path 'auxsays/updates/microsoft/microsoft-windows-11/*/index.md' \
             --validate 'python auxsays/scripts/validate_ingestion_sources.py' \
             --validate 'python auxsays/scripts/validate_logo_assets.py' \
             --validate 'python auxsays/scripts/qa_patch_records.py' \
+            --validate 'python auxsays/scripts/collect_product_signals.py --check' \
             --max-retries 5 \
             --pages-cmd 'gh workflow run pages.yml --ref main' \
             --pages-max-attempts 3 --pages-backoff 5,15 \
             --pages-confirm-build --pages-confirm-attempts 40 --pages-confirm-interval 30 \
             --deploy-recovery \
             --recovery-site-path auxsays/updates/generated \
+            --recovery-site-path auxsays/_data/product_signals.yml \
             --recovery-site-path 'auxsays/updates/microsoft/microsoft-powerpoint/*/index.md' \
             --recovery-site-path 'auxsays/updates/microsoft/microsoft-windows-11/*/index.md' \
             --recovery-commit-grep 'Ingest official patch records'
@@ -310,4 +327,10 @@ jobs:
         if: ${{ always() && steps.backfill_queue.outputs.status == 'failed' }}
         run: |
           echo "::error::The fail-soft backfill queue read-back failed; the queue file was left as it was and the records writeback was not held back. See that step's log."
+          exit 1
+
+      - name: Fail the run when the product-signal step failed
+        if: ${{ always() && steps.product_signals.outcome == 'failure' }}
+        run: |
+          echo "::error::The product-signal step failed; the signals file was left as it was and the records writeback was not held back. See that step's log."
           exit 1
