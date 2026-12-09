@@ -8,12 +8,21 @@ carried on the evidence overview row as `vendor_card`, and only when the block p
 WHAT IS PINNED:
   [U] lib/evidence_overview.vendor_card: the roll-up's counts only when the block printed exactly that roll-up (same
       record, same header); None otherwise, so the card keeps the record's counters (fails closed).
-  [R] the shipped layout's card call, rendered with the liquid gem: a page shaped like the five pages that
-      contradicted themselves prints the line's active count; with no projection, no row, no vendor_card or a
-      partial one, the card renders byte-identical to the card call without the override. One in-suite mutant
-      (the override removed) brings the contradiction back.
+  [R] the shipped layout's card call, rendered with the liquid gem: every page of this tree that would contradict
+      itself (below) prints the line's active count; with no projection, no row, no vendor_card or a partial one,
+      the card renders byte-identical to the card call without the override. One in-suite mutant (the override
+      removed) brings the contradiction back.
   [K] this tree: every page whose block prints a Release Health line carries vendor_card with the block's active
-      count, the five named pages among them; the block's text is not touched by the card (one check per property).
+      count; every page that would contradict itself carries it; the block's text is not touched by the card (one
+      check per property).
+
+A page "would contradict itself" when its block prints its servicing line's Release Health count and its record's
+own (frozen) active counter states another number. The set is read from the tree the suite runs on, never a list of
+page names: when the suite was written it was five pages (23H2 22631.7654, 24H2 26100.9725, 25H2 26200.9818, 26H1
+28000.3365, 26H2 26300.9818), and on 2026-12-08 Microsoft marked the 23H2 issue resolved by a KB with no 23H2 build
+on record yet, so 22631.7654 rightly stopped printing a Release Health line (the span is undecidable: fail closed)
+and stopped being one of them. The render checks always add one page of the original shape built here, so they
+never pass on an empty set whatever the tree holds.
 
 Needs ruby + the liquid gem (CI has both); without them the template checks FAIL rather than skip.
 
@@ -40,8 +49,6 @@ from lib import verdict_reasons as vr  # noqa: E402
 from test_official_notes_known_issue import CARD_CALL, SITE, render_many  # noqa: E402
 
 WIN = pd.WINDOWS
-# The five pages whose card said "No active vendor-known issues captured" beside a block naming active issues.
-CONTRADICTION_PAGES = ("23H2|22631.7654", "24H2|26100.9725", "25H2|26200.9818", "26H1|28000.3365", "26H2|26300.9818")
 OVERRIDE_RE = re.compile(r"\{% if vki_line\.active != nil.*?\{% endif %\}", re.S)
 NO_ACTIVE = "No active vendor-known issues captured"
 
@@ -90,6 +97,26 @@ def card(html: str) -> str:
     return m.group(1).strip() if m else ""
 
 
+def own_active(rec) -> int:
+    """The record's own active counter, as the card reads it without the override (absent or unreadable -> 0)."""
+    try:
+        return int(rec.get("official_active_issue_count") or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
+def summary_for(active: int, safeguard: int) -> str:
+    """The card summary the shipped include prints for these counts (a page with Release Health data)."""
+    if active <= 0 and safeguard <= 0:
+        return f"Vendor Known Issues — {NO_ACTIVE} from the official source."
+    parts = []
+    if active > 0:
+        parts.append(f"{active} active vendor-known issue{'' if active == 1 else 's'}")
+    if safeguard > 0:
+        parts.append(f"{safeguard} safeguard hold{'' if safeguard == 1 else 's'}")
+    return "Vendor Known Issues — " + ", ".join(parts)
+
+
 def run() -> int:
     section("[U] vendor_card reads the roll-up only when the block printed it")
     st = status()
@@ -125,10 +152,15 @@ def run() -> int:
     stray = [k for k, row in proj.items() if "vendor_card" in row and k not in block]
     check("K1 every page whose block prints a Release Health line carries vendor_card with the block's active count, "
           "and no other page carries one", block and not off and not stray, (len(block), off[:5], stray[:5]))
-    keys = [f"{WIN}|{p}" for p in CONTRADICTION_PAGES]
-    check("K2 the five pages that contradicted themselves carry vendor_card with the block's active count",
-          all(k in block and proj[k].get("vendor_card", {}).get("active") == block[k] for k in keys),
-          [(k, block.get(k), proj.get(k, {}).get("vendor_card")) for k in keys])
+    # The pages that would contradict themselves: the block prints the line's count, the record's own counter
+    # states another one. Read from this tree (see the module docstring), never named.
+    keys = sorted(k for k in block if k in by_key and own_active(by_key[k]) != block[k])
+    print(f"        (pages on this tree that would contradict themselves: {len(keys)})")
+    check("K2 every page that would contradict itself (the block's count differs from its record's own counter) "
+          "carries vendor_card with the block's active count",
+          all(proj[k].get("vendor_card", {}).get("active") == block[k] for k in keys),
+          [(k, block.get(k), own_active(by_key[k]), proj.get(k, {}).get("vendor_card")) for k in keys
+           if proj[k].get("vendor_card", {}).get("active") != block[k]][:5])
     regress = {k: (r.get("explanation"), r.get("vendor_card")) for k, r in proj.items() if "vendor_card" in r}
     bare = [k for k, (ex, vc) in regress.items()
             if eo.vendor_card(ex, {**vc, "record": "", "header": ""}) is not None]
@@ -141,6 +173,11 @@ def run() -> int:
           and CARD_CALL.find("{% if vki_line.active") > CARD_CALL.find("assign vki_has_data = false")
           and CARD_CALL.find("{% if vki_line.active") < CARD_CALL.find("{% include aux-vendor-known-issues.html"))
     plain_call = OVERRIDE_RE.sub("", CARD_CALL)
+    fixture = {"product_id": WIN, "update_version": "25H2", "target_build": "26200.9818",
+               "official_known_issues_present": True, "official_active_issue_count": 0,
+               "official_resolved_issue_count": 4, "official_safeguard_hold_count": 0,
+               "update_source_url": "https://example.test/release-health"}
+    fk = key_of(fixture)
     pages = []
     for k in keys:
         rec = by_key.get(k) or {}
@@ -148,13 +185,18 @@ def run() -> int:
                                               "official_known_issues_present", "official_active_issue_count",
                                               "official_resolved_issue_count", "official_safeguard_hold_count",
                                               "update_source_url", "official_source_type")})
+    rows = {k: proj[k] for k in keys if k in proj}
+    page_keys = list(keys)
+    # Always one page of the original shape too (its record has Release Health data and says no active issue, its
+    # line's roll-up says two; a build no real record has), so R1 and R2 never pass on an empty set and the exact
+    # 'No active vendor-known issues captured' contradiction is pinned whatever this tree holds.
+    synth = dict(fixture, target_build="26200.1")
+    pages.append(synth)
+    page_keys.append(key_of(synth))
+    rows[key_of(synth)] = {"url": "/x/", "vendor_card": {"active": 2, "resolved": 3, "safeguard": 0,
+                                                         "checked": "2026-12-02"}}
     site = copy.deepcopy(SITE)
-    site["data"]["evidence_overview_projection"] = {"pages": {k: proj[k] for k in keys if k in proj}}
-    fixture = {"product_id": WIN, "update_version": "25H2", "target_build": "26200.9818",
-               "official_known_issues_present": True, "official_active_issue_count": 0,
-               "official_resolved_issue_count": 4, "official_safeguard_hold_count": 0,
-               "update_source_url": "https://example.test/release-health"}
-    fk = key_of(fixture)
+    site["data"]["evidence_overview_projection"] = {"pages": rows}
     sites = {
         "row": {**SITE, "data": {**SITE["data"], "evidence_overview_projection": {"pages": {fk: {
             "url": "/x/", "vendor_card": {"active": 2, "resolved": 3, "safeguard": 1, "checked": "2026-12-02"}}}}}},
@@ -178,13 +220,29 @@ def run() -> int:
     real, mutant = out[:n], out[n:2 * n]
     fx = dict(zip(names, out[2 * n:2 * n + len(names)]))
     plain = out[-1]
-    want = [f"Vendor Known Issues — {block.get(k)} active vendor-known issue{'s' if block.get(k) != 1 else ''}"
-            for k in keys]
-    check("R1 the five pages' card states the block's active count and never 'No active vendor-known issues'",
-          all(card(h) == w and NO_ACTIVE not in h for h, w in zip(real, want)), [card(h) for h in real])
-    check("R2 MUTANT (the override removed from the card call): the same five pages say 'No active vendor-known "
-          "issues captured' -- the contradiction this suite exists to stop",
-          all(NO_ACTIVE in h for h in mutant), [card(h) for h in mutant])
+    # Each page's card must state the active count its block printed (the synthetic page's line says two), with
+    # the safeguard count of the same roll-up.
+    counts = [block[k] if k in block else 2 for k in page_keys]
+    want = [summary_for(n, int(((rows.get(k) or {}).get("vendor_card") or {}).get("safeguard", 0)))
+            for k, n in zip(page_keys, counts)]
+    check("R1 the card of every page that would contradict itself states the block's active count, and never 'No "
+          "active vendor-known issues' beside a block that names active issues",
+          bool(real) and all(card(h) == w and not (n > 0 and NO_ACTIVE in h)
+                             for h, w, n in zip(real, want, counts)),
+          [(k, card(h), w) for k, h, w in zip(page_keys, real, want) if card(h) != w][:5])
+    # Without the override each card falls back to its record's own counter, which by construction differs; where
+    # that counter is zero and the block names active issues, the card states no active issue beside them ('No
+    # active vendor-known issues captured', or 'No vendor-known issue data' on a record older than the roll-up).
+    silent = [own_active(p) == 0 and n > 0 for p, n in zip(pages, counts)]
+    names_count = re.compile(r"\d+ active vendor-known issue")
+    check("R2 MUTANT (the override removed from the card call): every one of those pages states another count than "
+          "the block, and those whose record says none state no active issue beside a block that names some -- "
+          "the contradiction this suite exists to stop",
+          bool(mutant) and all(card(h) != w and (not s or not names_count.search(card(h)))
+                               for h, w, s in zip(mutant, want, silent))
+          and any(NO_ACTIVE in card(h) for h, s in zip(mutant, silent) if s),
+          [(k, card(h), w) for k, h, w, s in zip(page_keys, mutant, want, silent)
+           if card(h) == w or (s and names_count.search(card(h)))][:5])
     check("R3 a vendor_card row replaces all three counts (active, resolved, safeguard) and opens the card",
           "2 active vendor-known issues, 1 safeguard hold" in card(fx["row"]) and "3 resolved" in fx["row"]
           and " open " in fx["row"].split(">", 1)[0] + " ", card(fx["row"]))

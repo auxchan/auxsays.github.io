@@ -685,8 +685,18 @@ def run() -> int:
             remedies += 1
             st = statuses.get(eo.line_key(by_key[k]))
             build = (ln.get("cites") or {}).get("remedy", {}).get("build", "")
-            if st is None or not re.fullmatch(r"\d+\.\d+", build or ""):
-                unwarned.append((k, "no roll-up or no build", ln["text"][:60]))
+            if st is None:
+                unwarned.append((k, "no roll-up", ln["text"][:60]))
+                continue
+            # A line whose roll-up lists no active issue at all has nothing to name, whatever the update's build
+            # (pd.remedy_caution: "" before it reads the build); it must carry no caution. Any active issue on the
+            # line and the update's build on this line must be known, or the line must not exist.
+            if st["active"] == 0 and not [i for i in st["issues"] if i["state"] == "active"]:
+                if "Caution:" in ln["text"]:
+                    unwarned.append((k, "caution with no active issue", ln["text"][-120:]))
+                continue
+            if not re.fullmatch(r"\d+\.\d+", build or ""):
+                unwarned.append((k, "no build", ln["text"][:60]))
                 continue
             due = [i for i in st["issues"] if i["state"] == "active"
                    and i["build"].split(".")[0] == build.split(".")[0]
