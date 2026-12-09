@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import yaml  # noqa: E402
 
+from lib.production_sources import source_of  # noqa: E402
 from patch_collectors import adobe_acrobat_community as ac  # noqa: E402
 from patch_collectors.base import PatchRecord  # noqa: E402
 
@@ -274,9 +275,9 @@ def run() -> int:
     check("A9.4 shared matcher carries no Acrobat vendor logic",
           "acrobat_vendor_authority" not in base_src)
     for other in ("davinci.py", "adobe_premiere.py", "microsoft_powerpoint.py"):
-        pth = ROOT / "scripts" / "patch_collectors" / other
-        if pth.exists():
-            check(f"A9.5 {other} unaffected", "acrobat_vendor_authority" not in pth.read_text(encoding="utf-8"))
+        # source_of refuses when the module is absent, so a missing collector cannot skip this check.
+        check(f"A9.5 {other} unaffected",
+              "acrobat_vendor_authority" not in source_of(f"patch_collectors/{other}"))
 
     print()
     print("=" * 96)

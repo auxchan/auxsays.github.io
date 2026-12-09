@@ -1196,9 +1196,9 @@ auxsays/scripts/tests/test_collector_failure_isolation.py = 35
 # line, non-zero exit) when a tracked module its patterns cover is absent or an expected module
 # was never seen. Driven proof: each migrated suite is run with one scanned module simulated
 # absent and must refuse rather than report; a planted forbidden line must still fail its scan.
-# Meta-checks: no test walks for *.py with a raw glob, and the set of tests reading a named .py
-# file directly is an exact inventory that can only shrink.
-auxsays/scripts/tests/test_production_source_scans.py = 60
+# Meta-checks: no test walks for .py files (glob, os.walk, listdir, scandir or iterdir), and the
+# set of tests reading a .py file directly is an exact inventory that can only shrink.
+auxsays/scripts/tests/test_production_source_scans.py = 65
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

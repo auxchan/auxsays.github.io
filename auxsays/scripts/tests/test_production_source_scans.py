@@ -13,14 +13,18 @@ Guarantees under test:
       is not scanned, when it cannot list the tracked modules, or when it is given no anchor; an
       absent module outside its patterns does not affect it; git location variables cannot point it
       at another repository;
-  [V] the migrated suites: each uses the shared reader with named anchors and no raw walk, and,
-      driven with one scanned module absent, stops WITHOUT a Results line (it cannot pass and cannot
-      be counted); the original planted-line reproduction still fails the deletion check, and the
-      same suite refuses when that module is absent;
-  [G] no test under auxsays/scripts/tests walks for *.py with a raw glob, and the tests that read a
-      .py file directly are exactly the ones inventoried below. A new direct reader is refused here:
-      read production source through lib.production_sources.source_of instead. Removing a direct
-      read means shrinking the inventory in the same change.
+  [V] the migrated suites: their scans use the shared reader with named anchors; no try around a
+      reader call, or around any caller of one in the same file, swallows the refusal; driven with
+      one scanned module absent, a suite stops WITHOUT a Results line (it cannot pass and cannot be
+      counted); the original planted-line reproduction still fails the deletion check, and the same
+      suite refuses when that module is absent;
+  [G] no test under auxsays/scripts/tests walks for .py files (a .py glob, directly or through a
+      pattern variable; or a wildcard glob, os.walk, listdir, scandir or iterdir with a .py
+      filter), a glob whose pattern cannot be resolved appears only where listed, and the tests
+      that read a .py file directly (including through a loop, comprehension or parameter) are
+      exactly the ones inventoried below. A new direct reader is refused here: read production
+      source through lib.production_sources.source_of instead. Removing a direct read means
+      shrinking the inventory in the same change.
 
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_production_source_scans.py
 """
@@ -248,27 +252,82 @@ def _anchored(call: ast.Call) -> bool:
                     for e in kw.value.elts))
 
 
-def _swallowing_try(tree: ast.AST, call: ast.Call) -> bool:
-    """True if the call sits in the body of a try (in the same function) whose handler would catch
-    the refusal and carry on: bare, Exception, BaseException, RuntimeError or the refusal itself."""
-    catching = {"Exception", "BaseException", "RuntimeError", "ProductionSourceError"}
-    for fn in ast.walk(tree):
-        if not isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef, ast.Module)):
-            continue
-        for node in ast.walk(fn):
-            if not isinstance(node, ast.Try):
-                continue
-            if not any(call is c for stmt in node.body for c in ast.walk(stmt)):
-                continue
-            for h in node.handlers:
-                names = ([h.type] if not isinstance(h.type, ast.Tuple) else list(h.type.elts)) if h.type else [None]
-                for t in names:
-                    tname = None if t is None else (t.id if isinstance(t, ast.Name) else getattr(t, "attr", ""))
-                    if tname is None or tname in catching:
-                        reraises = any(isinstance(s, ast.Raise) and s.exc is None for s in h.body)
-                        if not reraises:
-                            return True
+_CATCHES_REFUSAL = {None, "Exception", "BaseException", "RuntimeError", "ProductionSourceError"}
+
+
+def _handler_types(h: ast.ExceptHandler) -> list:
+    if h.type is None:
+        return [None]
+    elts = h.type.elts if isinstance(h.type, ast.Tuple) else [h.type]
+    return [e.id if isinstance(e, ast.Name) else getattr(e, "attr", "") for e in elts]
+
+
+def _swallows(node: ast.Try) -> bool:
+    """Would this try catch the refusal and carry on? Handlers are tried in order: the first that
+    catches it (bare, Exception, BaseException, RuntimeError or the refusal itself) decides, and it
+    lets the refusal end the run only by raising (so `except ProductionSourceError: raise` ahead of
+    a catch-all is fine)."""
+    for h in node.handlers:
+        if any(t in _CATCHES_REFUSAL for t in _handler_types(h)):
+            return not any(isinstance(stmt, ast.Raise) for stmt in h.body)
     return False
+
+
+def _reaching_functions(tree: ast.AST) -> set[str]:
+    """Functions of this file that read production source, directly or through another function of
+    the file (called, or passed by name, e.g. a list of check functions). Module-level names only:
+    `subprocess.run` is not this file's `run`."""
+    funcs = [f for f in ast.walk(tree) if isinstance(f, (ast.FunctionDef, ast.AsyncFunctionDef))]
+    reach = {f.name for f in funcs if _reader_calls(f)}
+    while True:
+        more = {f.name for f in funcs if f.name not in reach and any(
+            isinstance(n, ast.Name) and n.id in reach for n in ast.walk(f))}
+        if not more:
+            return reach
+        reach |= more
+
+
+def swallowing_tries(text: str) -> list[int]:
+    """Lines of the trys that would swallow a refusal: around a reader call, or around a call into
+    (or a reference to) a function of the same file that reaches one, however many callers up."""
+    tree = ast.parse(text)
+    reach = _reaching_functions(tree)
+    out: set[int] = set()
+    for scope in ast.walk(tree):
+        if not isinstance(scope, (ast.Module, ast.FunctionDef, ast.AsyncFunctionDef)):
+            continue
+        # Local names that hold such a function, e.g. `for fn in (check_a, check_b): fn()`.
+        names = set(reach)
+        for n in ast.walk(scope):
+            if isinstance(n, (ast.For, ast.AsyncFor, ast.comprehension, ast.Assign)):
+                value = n.iter if not isinstance(n, ast.Assign) else n.value
+                targets = [n.target] if not isinstance(n, ast.Assign) else n.targets
+                if any(isinstance(x, ast.Name) and x.id in reach for x in ast.walk(value)):
+                    for t in targets:
+                        names |= {x.id for x in ast.walk(t) if isinstance(x, ast.Name)}
+        for node in ast.walk(scope):
+            if not isinstance(node, ast.Try) or not _swallows(node):
+                continue
+            body = [n for stmt in node.body for n in ast.walk(stmt)]
+            if _reader_calls(ast.Module(body=node.body, type_ignores=[])) or any(
+                    isinstance(n, ast.Name) and n.id in names for n in body):
+                out.add(node.lineno)
+    return sorted(out)
+
+
+_PROBE_CALLER_CATCH_ALL = (
+    "from lib.production_sources import source_of\n"
+    "def scan():\n"
+    "    return source_of('lib/http.py')\n"
+    "def section():\n"
+    "    return scan()\n"
+    "def run():\n"
+    "    for fn in (section,):\n"
+    "        try:\n"
+    "            fn()\n"
+    "        except Exception:\n"
+    "            pass\n"
+)
 
 
 def check_migrated_suites() -> None:
@@ -276,16 +335,22 @@ def check_migrated_suites() -> None:
     for name, hidden in MIGRATED.items():
         tree = ast.parse(ps.source_of(f"tests/{name}"))
         calls = _reader_calls(tree)
-        check(f"V1 {name}: reads production source only through the shared reader, every scan anchored",
+        check(f"V1 {name}: its scans go through the shared reader, every reader call anchored",
               bool(calls) and all(_anchored(c) for c in calls), f"{len(calls)} reader calls")
-        check(f"V2 {name}: no reader call sits inside a try that would swallow the refusal",
-              not any(_swallowing_try(tree, c) for c in calls))
+        swallowing = swallowing_tries(ps.source_of(f"tests/{name}"))
+        check(f"V2 {name}: no try around a reader call, or around any caller of one, would swallow the refusal",
+              not swallowing, f"try at lines {swallowing}")
+    reraised = _PROBE_CALLER_CATCH_ALL.replace(
+        "        except Exception:", "        except ProductionSourceError:\n            raise\n        except Exception:")
+    check("V5 the swallow check sees a catch-all two callers up, and accepts it behind a re-raise of the refusal",
+          swallowing_tries(_PROBE_CALLER_CATCH_ALL) == [8] and swallowing_tries(reraised) == [],
+          f"{swallowing_tries(_PROBE_CALLER_CATCH_ALL)} {swallowing_tries(reraised)}")
 
     jobs = [(n, {MIGRATED[n]: None}) for n in DRIVEN]
     comfy = ps.source_of("patch_collectors/comfyui.py")
     p8 = "test_powerpoint_multibuild_ingestion.py"
     jobs.append((p8, {"patch_collectors/comfyui.py": comfy + '\n_PLANTED = "os.remove(updates/x)"\n'}))
-    with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 2)) as pool:
+    with ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 2)) as pool:
         runs = list(pool.map(lambda j: _drive(*j), jobs))
     for (name, simulated), res in zip(jobs[:-1], runs[:-1]):
         check(f"V3 {name} with {next(iter(simulated))} absent: refuses, exits non-zero, prints NO Results line",
@@ -301,48 +366,248 @@ def check_migrated_suites() -> None:
 # ------------------------------------------------------------------------------------------ [G]
 READ_ATTRS = {"read_text", "read_bytes", "open"}
 GLOB_ATTRS = {"glob", "rglob", "iglob"}
+LISTING_ATTRS = {"iterdir", "listdir", "scandir"}  # and os.walk (not ast.walk)
 SOURCE_FNS = {"getsource", "getsourcelines", "getsourcefile"}
+MODULE_FILE_ATTRS = {"__file__", "origin"}  # a module's file, or an import spec's origin
+SUFFIX_TEST_FNS = {"endswith", "fnmatch", "fnmatchcase", "match", "filter"}
+
+# Globs whose pattern the detector cannot resolve (no literal: a function parameter), by (test file,
+# enclosing function), with how many each has. The detector cannot tell what they select, so each
+# one is read and listed here on purpose; the list is exact, like the direct-reader inventory below.
+UNRESOLVED_GLOBS = {
+    # this suite's own population comparison: a raw walk on purpose, against which the shared
+    # reader is checked (H1, H2, H12)
+    ("test_production_source_scans.py", "_raw_walk"): 1,
+}
+
+
+def _bound_names(target: ast.AST) -> set[str]:
+    if isinstance(target, ast.Name):
+        return {target.id}
+    if isinstance(target, ast.Starred):
+        return _bound_names(target.value)
+    if isinstance(target, (ast.Tuple, ast.List)):
+        out: set[str] = set()
+        for e in target.elts:
+            out |= _bound_names(e)
+        return out
+    return set()
+
+
+def _str_constants(node: ast.AST):
+    return (n.value for n in ast.walk(node) if isinstance(n, ast.Constant) and isinstance(n.value, str))
+
+
+# Calls through which a path keeps naming the same file(s): constructors, joins and containers.
+_PATH_PRESERVING = {"Path", "PurePath", "PosixPath", "WindowsPath", "str", "fspath", "join", "joinpath",
+                    "resolve", "absolute", "abspath", "realpath", "normpath", "with_name", "with_suffix",
+                    "relative_to", "sorted", "list", "tuple", "set", "frozenset", "enumerate", "zip",
+                    "reversed", "iter", "chain", "items", "values", "keys"}
 
 
 def _py_marked(node: ast.AST, py_names: set[str]) -> bool:
-    for n in ast.walk(node):
-        if isinstance(n, ast.Constant) and isinstance(n.value, str) and n.value.endswith(".py"):
+    """Does this expression name a .py file (or a collection of them): a `.py` literal, a module's
+    `__file__` or an import spec's `origin`, a name bound to one, or a path built from one? The
+    directory of a file (`.parent`, `.parents[n]`, `dirname`) is not a .py file, and neither is the
+    result of any other call: the .py-ness flows only through paths, joins and containers."""
+    if isinstance(node, ast.Constant):
+        return isinstance(node.value, str) and node.value.endswith(".py")
+    if isinstance(node, ast.Name):
+        return node.id in py_names
+    if isinstance(node, ast.Attribute):
+        if node.attr in MODULE_FILE_ATTRS:
             return True
-        if isinstance(n, ast.Attribute) and n.attr == "__file__":
-            return True
-        if isinstance(n, ast.Name) and n.id in py_names:
-            return True
+        return node.attr not in ("parent", "parents") and _py_marked(node.value, py_names)
+    if isinstance(node, ast.Subscript):
+        return _py_marked(node.value, py_names)
+    if isinstance(node, ast.BinOp):
+        return _py_marked(node.left, py_names) or _py_marked(node.right, py_names)
+    if isinstance(node, ast.JoinedStr):
+        return any(_py_marked(v, py_names) for v in node.values)
+    if isinstance(node, ast.FormattedValue):
+        return _py_marked(node.value, py_names)
+    if isinstance(node, (ast.Tuple, ast.List, ast.Set)):
+        return any(_py_marked(e, py_names) for e in node.elts)
+    if isinstance(node, ast.Dict):
+        return any(_py_marked(e, py_names) for e in (*node.keys, *node.values) if e is not None)
+    if isinstance(node, (ast.Starred, ast.NamedExpr)):
+        return _py_marked(node.value, py_names)
+    if isinstance(node, ast.IfExp):
+        return _py_marked(node.body, py_names) or _py_marked(node.orelse, py_names)
+    if isinstance(node, ast.BoolOp):
+        return any(_py_marked(v, py_names) for v in node.values)
+    if isinstance(node, (ast.ListComp, ast.SetComp, ast.GeneratorExp)):
+        return _py_marked(node.elt, py_names)
+    if isinstance(node, ast.Call):
+        f = node.func
+        name = f.attr if isinstance(f, ast.Attribute) else f.id if isinstance(f, ast.Name) else ""
+        if any(isinstance(a, ast.Attribute) and a.attr in MODULE_FILE_ATTRS for a in node.args):
+            return True  # e.g. an aliased Path(module.__file__)
+        if name not in _PATH_PRESERVING:
+            return False
+        return (any(_py_marked(a, py_names) for a in node.args)
+                or (isinstance(f, ast.Attribute) and _py_marked(f.value, py_names)))
     return False
 
 
-def raw_source_access(text: str) -> tuple[list[int], list[int]]:
-    """(lines of raw *.py globs, lines of direct .py reads) in one test file. A direct read is a
-    read_text/read_bytes/open whose path mentions a `.py` name, a module's `__file__`, or a name
-    bound to one; or an inspect source call."""
-    tree = ast.parse(text)
-    py_names: set[str] = set()
-    for _ in range(3):
-        for n in ast.walk(tree):
-            if isinstance(n, (ast.Assign, ast.AnnAssign)) and n.value is not None:
+def _scope_nodes(root: ast.AST):
+    """The nodes of one scope: root's subtree without the bodies of the functions defined in it."""
+    stack = list(ast.iter_child_nodes(root))
+    while stack:
+        n = stack.pop()
+        yield n
+        if not isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            stack.extend(ast.iter_child_nodes(n))
+
+
+def _bindings(scopes: tuple[ast.AST, ...], params: frozenset = frozenset()) -> tuple[set[str], set[str], set[str]]:
+    """Names bound, to a fixed point, to (a .py path, a .py glob pattern, any string literal) in the
+    given scopes (the module and the functions enclosing a call). A name is bound by an assignment or
+    walrus, or as the target (tuple targets included) of a for loop or a comprehension over such a
+    value; ``params`` are parameters some caller in the file passes a .py path. Binding is per
+    scope, so a loop variable in one function does not mark a same-named variable in another."""
+    py_names: set[str] = set(params)
+    pattern_names: set[str] = set()
+    literal_names: set[str] = set()
+    nodes = [n for scope in scopes for n in _scope_nodes(scope)]
+    while True:
+        before = (len(py_names), len(pattern_names), len(literal_names))
+        for n in nodes:
+            if isinstance(n, (ast.Assign, ast.AnnAssign, ast.NamedExpr)) and n.value is not None:
                 targets = n.targets if isinstance(n, ast.Assign) else [n.target]
-                if _py_marked(n.value, py_names):
-                    py_names |= {t.id for t in targets if isinstance(t, ast.Name)}
-    globs, reads = [], []
-    for n in ast.walk(tree):
-        if not isinstance(n, ast.Call):
-            continue
+                names: set[str] = set()
+                for t in targets:
+                    names |= _bound_names(t)
+                value = n.value
+            elif isinstance(n, (ast.For, ast.AsyncFor, ast.comprehension)):
+                names, value = _bound_names(n.target), n.iter
+            else:
+                continue
+            if _py_marked(value, py_names):
+                py_names |= names
+            if _py_pattern(value, pattern_names):
+                pattern_names |= names
+            if any(True for _ in _str_constants(value)) or any(
+                    isinstance(x, ast.Name) and x.id in literal_names for x in ast.walk(value)):
+                literal_names |= names
+        if (len(py_names), len(pattern_names), len(literal_names)) == before:
+            return py_names, pattern_names, literal_names
+
+
+def _py_pattern(node: ast.AST, pattern_names: set[str]) -> bool:
+    """A glob pattern that selects .py files: a literal ending in .py, or a name bound to one."""
+    return any(v.endswith(".py") for v in _str_constants(node)) or any(
+        isinstance(n, ast.Name) and n.id in pattern_names for n in ast.walk(node))
+
+
+def _wildcard_pattern(node: ast.AST) -> bool:
+    """A pattern whose last path part is only stars ("*", "**", "**/*"): it selects every file."""
+    return any(v and set(v.replace("\\", "/").rsplit("/", 1)[-1]) == {"*"} for v in _str_constants(node))
+
+
+def _py_suffix_test(scope: ast.AST) -> bool:
+    """Does this scope pick out .py files by name: `.suffix == ".py"`, `.endswith(".py")`, fnmatch?"""
+    for n in ast.walk(scope):
+        if isinstance(n, ast.Compare):
+            if any(v == ".py" for side in (n.left, *n.comparators) for v in _str_constants(side)):
+                return True
+        elif isinstance(n, ast.Call):
+            f = n.func
+            name = f.attr if isinstance(f, ast.Attribute) else f.id if isinstance(f, ast.Name) else ""
+            if name in SUFFIX_TEST_FNS and any(v.endswith(".py") for a in n.args for v in _str_constants(a)):
+                return True
+    return False
+
+
+def _calls_in_scope(tree: ast.AST) -> list[tuple[ast.Call, ast.AST, str, tuple[ast.AST, ...]]]:
+    """Every call with its scope (the enclosing function, or at module level its top-level
+    statement), the enclosing function's name, and the chain of scopes it sees (module first)."""
+    out: list[tuple[ast.Call, ast.AST, str, tuple[ast.AST, ...]]] = []
+
+    def visit(node: ast.AST, scope, fname: str, chain: tuple[ast.AST, ...]) -> None:
+        for child in ast.iter_child_nodes(node):
+            if isinstance(child, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                visit(child, child, child.name, chain + (child,))
+                continue
+            here = child if scope is None else scope
+            if isinstance(child, ast.Call):
+                out.append((child, here, fname, chain))
+            visit(child, here, fname, chain)
+
+    visit(tree, None, "<module>", (tree,))
+    return out
+
+
+def raw_source_access(text: str) -> tuple[list[int], list[int], list[tuple[str, int]]]:
+    """(lines of raw .py walks, lines of direct .py reads, (function, line) of globs whose pattern
+    cannot be resolved) in one test file.
+
+    A raw .py walk is a glob/rglob/iglob whose pattern is (or names) a `.py` pattern; or a wildcard
+    glob, os.walk, listdir, scandir or iterdir in a scope that picks out `.py` names. A direct read
+    is a read_text/read_bytes/open of a .py path (see _py_marked): a `.py` name, a module's
+    `__file__`, an import spec's origin, or a name bound to one by assignment, loop, comprehension
+    or a parameter some call passes one; or an inspect source call."""
+    tree = ast.parse(text)
+    calls = _calls_in_scope(tree)
+    functions: dict[str, list] = {}
+    for fn in ast.walk(tree):
+        if isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            functions.setdefault(fn.name, []).append(fn)
+    # A parameter is a .py path when some call in the file passes one in that position (or by name).
+    marked: dict[int, set[str]] = {}
+
+    def bindings_for(chain):
+        params = frozenset(p for c in chain for p in marked.get(id(c), ()))
+        return _bindings(chain, params)
+
+    for _ in range(4):
+        before = sum(len(v) for v in marked.values())
+        cache: dict[tuple[int, ...], tuple] = {}
+        for n, _scope, _fname, chain in calls:
+            if not (isinstance(n.func, ast.Name) and n.func.id in functions):
+                continue
+            key = tuple(id(c) for c in chain)
+            if key not in cache:
+                cache[key] = bindings_for(chain)
+            caller_py = cache[key][0]
+            for fn in functions[n.func.id]:
+                params = [a.arg for a in (*fn.args.posonlyargs, *fn.args.args)]
+                for i, arg in enumerate(n.args):
+                    if i < len(params) and _py_marked(arg, caller_py):
+                        marked.setdefault(id(fn), set()).add(params[i])
+                for kw in n.keywords:
+                    if kw.arg and _py_marked(kw.value, caller_py):
+                        marked.setdefault(id(fn), set()).add(kw.arg)
+        if sum(len(v) for v in marked.values()) == before:
+            break
+    bound: dict[tuple[int, ...], tuple[set[str], set[str], set[str]]] = {}
+    globs, reads, unresolved = [], [], []
+    for n, scope, fname, chain in calls:
+        key = tuple(id(c) for c in chain)
+        if key not in bound:
+            bound[key] = bindings_for(chain)
+        py_names, pattern_names, literal_names = bound[key]
         f = n.func
         attr = f.attr if isinstance(f, ast.Attribute) else f.id if isinstance(f, ast.Name) else ""
-        if attr in GLOB_ATTRS and any(isinstance(c, ast.Constant) and isinstance(c.value, str)
-                                      and c.value.endswith(".py") for a in n.args for c in ast.walk(a)):
-            globs.append(n.lineno)
+        if attr in GLOB_ATTRS:
+            if any(_py_pattern(a, pattern_names) for a in n.args):
+                globs.append(n.lineno)
+            elif any(_wildcard_pattern(a) for a in n.args) and _py_suffix_test(scope):
+                globs.append(n.lineno)
+            elif n.args and not any(any(True for _ in _str_constants(a)) or any(
+                    isinstance(x, ast.Name) and x.id in literal_names for x in ast.walk(a)) for a in n.args):
+                unresolved.append((fname, n.lineno))
+        elif (attr in LISTING_ATTRS or (attr == "walk" and isinstance(f, ast.Attribute)
+                                        and isinstance(f.value, ast.Name) and f.value.id == "os")):
+            if _py_suffix_test(scope):
+                globs.append(n.lineno)
         elif attr in READ_ATTRS and isinstance(f, ast.Attribute) and _py_marked(f.value, py_names):
             reads.append(n.lineno)
         elif attr == "open" and isinstance(f, ast.Name) and n.args and _py_marked(n.args[0], py_names):
             reads.append(n.lineno)
         elif attr in SOURCE_FNS:
             reads.append(n.lineno)
-    return globs, reads
+    return sorted(globs), sorted(reads), sorted(unresolved)
 
 
 # Tests that read a .py file directly today, and how many such reads each has. A named direct read
@@ -357,17 +622,20 @@ DIRECT_READERS = {
     "test_assessment_facts.py": 3,
     "test_assessment_output.py": 2,
     "test_automation_writeback.py": 1,
+    "test_collector_ownership.py": 1,
+    "test_collector_traversal_order.py": 2,
+    "test_collector_txn_nested_root.py": 1,
     "test_collector_write_authority.py": 6,
+    "test_community_coverage_honesty.py": 2,
     "test_consensus_live_gate.py": 2,
     "test_contextual_assessment.py": 1,
-    "test_davinci_archive_check.py": 8,
     "test_davinci_archive_policy.py": 2,
     "test_davinci_bare_version_identity.py": 1,
     "test_davinci_gpu_plugin_bucket.py": 1,
     "test_davinci_refused_methods_disabled.py": 2,
     "test_elevenforum_adapter.py": 2,
     "test_elgato_help_center_adapter.py": 1,
-    "test_evidence_classification.py": 1,
+    "test_evidence_classification.py": 2,
     "test_evidence_overview.py": 1,
     "test_frontmatter_roundtrip.py": 4,
     "test_github_api_transport.py": 5,
@@ -376,12 +644,14 @@ DIRECT_READERS = {
     "test_http_challenge_detection.py": 3,
     "test_http_credential_scope.py": 4,
     "test_ingestion_run_health.py": 1,
-    "test_learn_fetch_same_origin.py": 2,
-    "test_method_health_append_delta.py": 2,
+    "test_learn_fetch_same_origin.py": 4,
+    "test_method_health_append_delta.py": 3,
     "test_method_reprobe.py": 3,
+    "test_monitoring_health.py": 1,
     "test_obs_source_date_producer.py": 1,
+    "test_official_notes_known_issue.py": 1,
     "test_orchestration_production_adoption.py": 1,
-    "test_orchestration_r1.py": 1,
+    "test_orchestration_r1.py": 2,
     "test_patch_index_identity.py": 1,
     "test_powerpoint_budget_telemetry.py": 1,
     "test_powerpoint_build_roles.py": 1,
@@ -396,14 +666,15 @@ DIRECT_READERS = {
     "test_reason_validation_contract.py": 1,
     "test_recompute_evidence_classification.py": 1,
     "test_recompute_teams_classification.py": 1,
+    "test_rejection_ledger.py": 1,
     "test_report_facts_output.py": 3,
     "test_source_health_generated_snapshot.py": 1,
     "test_structured_evidence_facts.py": 3,
-    "test_teams_classification.py": 2,
+    "test_teams_classification.py": 3,
     "test_truthful_presentation.py": 1,
     "test_update_linked_tier2.py": 7,
     "test_vendor_onboarding_playbook.py": 1,
-    "test_verdict_reason_producer.py": 5,
+    "test_verdict_reason_producer.py": 2,
     "test_version_centred_excerpt.py": 1,
     "test_version_outcome_attribution.py": 3,
     "test_volume_precaution_g87.py": 2,
@@ -415,21 +686,76 @@ DIRECT_READERS = {
 }
 
 
+def _marked_lines(probe: str, tag: str) -> list[int]:
+    return [i for i, ln in enumerate(probe.splitlines(), 1) if ln.rstrip().endswith(f"# {tag}")]
+
+
+# Detector probes: each line that must be seen ends with "# W" (a raw .py walk), "# R" (a direct .py
+# read) or "# U" (a glob whose pattern cannot be resolved).
+_PROBE_BOUND_READS = (
+    "import importlib.util\n"
+    "from pathlib import Path\n"
+    "S = Path('s')\n"
+    "for n in ('a.py', 'b.py'):\n"
+    "    t = (S / n).read_text()  # R\n"
+    "u = [p.read_text() for p in [S / 'lib' / 'd.py']]  # R\n"
+    "for i, (m, f) in enumerate([('x.py', 'f')]):\n"
+    "    open(S / m)  # R\n"
+    "o = importlib.util.find_spec('lib.http').origin\n"
+    "v = Path(o).read_text()  # R\n"
+    "def body(path):\n"
+    "    return path.read_text()  # R\n"
+    "body(S / 'e.py')\n"
+)
+_PROBE_WALKS = (
+    "import os\n"
+    "from pathlib import Path\n"
+    "PAT = '*.py'\n"
+    "a = list(Path('s').rglob(PAT))  # W\n"
+    "b = [p for p in Path('s').rglob('*') if p.suffix == '.py']  # W\n"
+    "for r, d, fs in os.walk('s'):  # W\n"
+    "    c = [f for f in fs if f.endswith('.py')]\n"
+    "e = [p for p in Path('s').iterdir() if p.name.endswith('.py')]  # W\n"
+    "g = [x for x in os.listdir('s') if x.endswith('.py')]  # W\n"
+    "h = [x.path for x in os.scandir('s') if x.name.endswith('.py')]  # W\n"
+    "def k(pattern):\n"
+    "    return list(Path('s').glob(pattern))  # U\n"
+)
+_PROBE_CLEAN = (
+    "import ast\n"
+    "from pathlib import Path\n"
+    "ROOT = Path(__file__).resolve().parents[2]\n"
+    "a = [p for p in Path('s').rglob('*') if p.suffix == '.json']\n"
+    "b = list(Path('s').glob('*.md'))\n"
+    "c = list(ast.walk(ast.parse('x')))\n"
+    "d = (ROOT / 'x.json').read_text()\n"
+    "def f():\n"
+    "    for path in ('a.py',):\n"
+    "        pass\n"
+    "def g(path):\n"
+    "    return path.read_text()\n"
+    "g(ROOT / 'y.yml')\n"
+)
+
+
 def check_no_raw_access() -> None:
-    section("[G] no raw *.py walk in any test; direct .py readers are exactly the inventory")
+    section("[G] no raw .py walk in any test; direct .py readers are exactly the inventory")
     tests = ps.iter_production_sources("tests/**/*.py", include_tests=True,
                                        expect=("tests/test_production_source_scans.py",
                                                "tests/test_powerpoint_multibuild_ingestion.py"))
-    globs, reads = {}, {}
+    globs, reads, unresolved = {}, {}, {}
     for src in tests:
-        g, r = raw_source_access(src.text)
+        g, r, u = raw_source_access(src.text)
         rel = src.script_rel[len("tests/"):]
         if g:
             globs[rel] = g
         if r:
             reads[rel] = len(r)
+        for fname, _line in u:
+            unresolved[(rel, fname)] = unresolved.get((rel, fname), 0) + 1
     check("G1 the test tree is scanned (non-vacuous)", len(tests) >= 200, str(len(tests)))
-    check("G2 no test walks auxsays/scripts (or anywhere) for *.py with a raw glob", not globs, str(globs))
+    check("G2 no test walks for .py files with a raw glob, os.walk, listdir, scandir or iterdir",
+          not globs, str(globs))
     new = {k: v for k, v in reads.items() if v > DIRECT_READERS.get(k, 0)}
     check("G3 no new direct .py reader: read production source through production_sources.source_of",
           not new, str(new))
@@ -437,9 +763,24 @@ def check_no_raw_access() -> None:
     check("G4 the inventory is exact: a removed direct read is removed from it in the same change",
           not gone, str(gone))
     probe = 'from pathlib import Path\nX = Path("a") / "m.py"\nY = X.read_text()\nfor p in Path("s").rglob("*.py"):\n    pass\n'
-    g, r = raw_source_access(probe)
+    g, r, _u = raw_source_access(probe)
     check("G5 the detector itself sees a raw walk and a direct read (it is not blind)", g == [4] and r == [3],
           f"{g} {r}")
+    check("G6 a glob whose pattern cannot be resolved appears only where listed, exactly as listed",
+          unresolved == UNRESOLVED_GLOBS, str(unresolved))
+    g, r, u = raw_source_access(_PROBE_BOUND_READS)
+    check("G7 the detector sees reads of a path bound by a loop, a comprehension, a tuple target, an "
+          "import spec's origin or a parameter a caller passes a .py path",
+          r == _marked_lines(_PROBE_BOUND_READS, "R") and not g and not u, f"{g} {r} {u}")
+    g, r, u = raw_source_access(_PROBE_WALKS)
+    check("G8 the detector sees a .py walk through a pattern variable, a wildcard glob, os.walk, listdir, "
+          "scandir or iterdir with a .py filter, and a glob with an unresolvable pattern",
+          g == _marked_lines(_PROBE_WALKS, "W") and [ln for _f, ln in u] == _marked_lines(_PROBE_WALKS, "U")
+          and not r, f"{g} {r} {u}")
+    g, r, u = raw_source_access(_PROBE_CLEAN)
+    check("G9 and it stays quiet on walks without a .py filter, non-.py globs, ast.walk, a directory taken "
+          "from __file__, and a same-named variable in another function",
+          (g, r, u) == ([], [], []), f"{g} {r} {u}")
 
 
 def run() -> int:

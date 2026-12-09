@@ -116,6 +116,7 @@ class _BadInit:
 _FAKE_MODULES = {
     "patch_collectors._iso_ok_a": ("ok", "aaa-product"),
     "patch_collectors._iso_ok_z": ("ok", "zzz-product"),
+    "patch_collectors._iso_ok_surface": ("ok", "mmm-surface"),
     "patch_collectors._iso_syntax": ("raise", SyntaxError("invalid syntax (private.py, line 3)")),
     "patch_collectors._iso_runtime": ("raise", RuntimeError("import-time failure with private detail")),
 }
@@ -295,7 +296,7 @@ def check_one_product_fails() -> None:
               and "private" not in out and "/home/runner" not in out,
               str(by.get("mmm-broken", {}).get("failure_reason")))
 
-    rc, payload, out = _run(dict(HEALTHY, **{"mmm-surface": LC("_iso_ok_a", "Collector")}), ["--dry-run"],
+    rc, payload, out = _run(dict(HEALTHY, **{"mmm-surface": LC("_iso_ok_surface", "Collector")}), ["--dry-run"],
                             surface_fault="mmm-surface")
     by = _by_product(payload)
     check("B4 a write surface that cannot be declared fails only that product",
@@ -303,8 +304,9 @@ def check_one_product_fails() -> None:
           and by.get("aaa-product", {}).get("ok") is True and by.get("zzz-product", {}).get("ok") is True
           and by.get("mmm-surface", {}).get("failure_reason") == "collector_error:OSError"
           and "private" not in out, f"rc={rc} {payload.get('failed_collectors')}")
-    check("B5 and that product's collector was never imported", "import:_iso_ok_a" in EVENTS
-          and EVENTS.count("import:_iso_ok_a") == 1, str(EVENTS))
+    check("B5 and that product's collector was never imported (nor constructed)",
+          "import:_iso_ok_a" in EVENTS and "import:_iso_ok_surface" not in EVENTS
+          and "construct:mmm-surface" not in EVENTS, str(EVENTS))
 
     rc, payload, _out = _run({"a-broken": LC("_iso_syntax", "C"), "b-broken": LC("_iso_no_such_module_anywhere", "C")},
                              ["--dry-run"])
@@ -332,7 +334,7 @@ def check_write_mode_rollback() -> None:
     check("W4 each product's transaction begins BEFORE its collector module is imported",
           order == ["begin", "import:_iso_ok_a", "begin", "import:_iso_runtime", "begin", "import:_iso_ok_z"],
           str(order))
-    rc, payload, _out = _run(dict(HEALTHY, **{"mmm-surface": LC("_iso_ok_a", "Collector")}), ["--write"],
+    rc, payload, _out = _run(dict(HEALTHY, **{"mmm-surface": LC("_iso_ok_surface", "Collector")}), ["--write"],
                              surface_fault="mmm-surface")
     states = [t.state for t in _FakeTxn.instances]
     check("W5 a product whose surface cannot be declared gets no transaction at all; the others commit",

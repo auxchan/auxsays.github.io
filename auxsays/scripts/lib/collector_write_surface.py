@@ -6,7 +6,10 @@ they live here rather than in the collectors so the runner can declare a product
 importing that product's collector: a collector that cannot be imported must cost only its own
 product the cycle.
 
-The collectors import their paths from here, so there is one definition of each.
+The collectors import their paths from here, so there is one definition of each. The runner copies
+these values into its own names when it is imported, so a test that wants to redirect a product's
+declared surface must patch the runner's names; patching a collector module's attribute (or this
+module's) after that import does not change what the runner snapshots.
 """
 from __future__ import annotations
 

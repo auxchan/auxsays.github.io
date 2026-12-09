@@ -158,7 +158,7 @@
     "auxsays/scripts/tests/test_producer_shadow.py": 1.2,
     "auxsays/scripts/tests/test_product_page_layout.py": 0.0,
     "auxsays/scripts/tests/test_product_signals.py": 0.8,
-    "auxsays/scripts/tests/test_production_source_scans.py": 12.0,
+    "auxsays/scripts/tests/test_production_source_scans.py": 15.0,
     "auxsays/scripts/tests/test_promote_local_playwright_captures.py": 0.3,
     "auxsays/scripts/tests/test_public_evidence_projection.py": 6.9,
     "auxsays/scripts/tests/test_public_issue_bucket.py": 30.6,
