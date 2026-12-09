@@ -113,8 +113,8 @@ in the playbook and reach the production maps only through a reviewed activation
 | `sitemap_walk` | 2 | candidate_discovery, recheck | html, rss_xml |
 | `transport_failover` | 2 | candidate_discovery, official_ingestion | subprocess_curl |
 
-**23** methods carry `official_ingestion`; **40** do community or candidate discovery; **24** are not
-running today — 16 blocked, 4 disabled, 3 staged, 1 historical — and all of them are kept.
+**23** methods carry `official_ingestion`; **44** do community or candidate discovery; **28** are not
+running today — 17 blocked, 6 disabled, 4 staged, 1 historical — and all of them are kept.
 
 **Reachable is not complete, and neither is permitted.** A method's `status` says whether its source
 answers. It says nothing about whether the method finds every release, and nothing about the right to

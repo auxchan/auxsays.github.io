@@ -233,9 +233,29 @@ def search_result_threads(page_html: str) -> list[str]:
     return urls
 
 
+# PARSE HEALTH. A 200 that yields no thread link is either a genuinely empty result or a page this
+# parser cannot read (a bot challenge, a template change). Without telling them apart, a broken parser
+# reads as "nothing found" for ever. Measured on 12 real result pages (2026-12-08): every page with
+# results states its count ("12 Results") just before the first link, and every empty one says "No
+# results found". So no links plus a stated positive count, or no links and no empty-result notice,
+# is a page we did not understand, and it is raised as one.
+_SEARCH_COUNT_RE = re.compile(r"\b([1-9]\d*)\s+Results?\b")
+_SEARCH_EMPTY_RE = re.compile(r"no\s+results\s+found", re.I)
+UNPARSEABLE_SEARCH_PAGE = "unparseable_search_page"
+
+
+def search_page_threads(page_html: str) -> list[str]:
+    """The thread urls on one search page; raises when the page is not a result page we can read."""
+    urls = search_result_threads(page_html)
+    if not urls and (_SEARCH_COUNT_RE.search(page_html or "")
+                     or not _SEARCH_EMPTY_RE.search(page_html or "")):
+        raise TechCommunityError(UNPARSEABLE_SEARCH_PAGE)
+    return urls
+
+
 def search_threads(term: str) -> list[str]:
     """One search request for one exact identity term (a KB or an OS build)."""
-    return search_result_threads(fetch(search_url(term)))
+    return search_page_threads(fetch(search_url(term)))
 
 
 def thread_candidate(url: str, *, date: str, page_html: str, source_type: str,

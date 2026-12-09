@@ -15,8 +15,13 @@ only, and feeds what it finds into the SAME hydration and the SAME authority.
                                listed twice; a refusal stops the stage
     D  the whole pool          one search per term, one hydration per thread, a search-found thread
                                with no post date is refused, a dated one dates from its opening post
-    E  method health           a refused search stage is `partial`; one isolated refusal is not
-    F  registration            a sub-step of the sitemap method, in the search-scrape family
+    E  method health           a refused search stage is `partial`; one isolated refusal is not; a
+                               search failure never sets `blocked_reason` and never makes `blocked`
+    F  registration            a STAGED sub-step of the sitemap method, rights recorded unresolved
+    G  search-hit role rules   a body-only identity that is the fix, not installed, paired with
+                               another build or KB, or under a title about another update, is
+                               refused -- for a search hit only; the same text from the sitemap counts
+    H  the switch              off by default: no search, no record read, the pre-stage health note
 
 Offline and deterministic: every network entry point is replaced, and urllib's own urlopen is a
 tripwire that fails the suite if anything reaches it.
@@ -25,6 +30,7 @@ Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_windows_techcom
 """
 from __future__ import annotations
 
+import os
 import sys
 import tempfile
 import traceback
@@ -114,6 +120,159 @@ class Refused(Exception):
     pass
 
 
+# ---- G: the search-hit role rules ------------------------------------------------------------------
+#
+# Each fixture is written for this suite, in the SHAPE of a measured thread or a probe; none is
+# copied from a real thread. Every one is evaluated twice: as a sitemap row (no tag) it must COUNT,
+# which proves the refusal comes from the search-hit rule and not from the rest of the authority, and
+# as a search hit it must be refused with the named reason.
+ROLE_CASES = [
+    # (label, title, body, record key, expected search-hit reason or None)
+    ("G1 thread 4577767 shape: a KB match beside the build the author says they run (another build, same train)",
+     "Reset this PC fails with error 0x80246007",
+     "Since the last update Reset this PC fails with error 0x80246007. I am on Windows 11 26H2 "
+     "(Build 26300.9974 / KB5132057).",
+     "new", "search_hit_states_other_identity"),
+    ("G2 thread 4577767 shape, the other record: a build match paired in its clause with another KB",
+     "Reset this PC fails with error 0x80246007",
+     "Since the last update Reset this PC fails with error 0x80246007. I am on Windows 11 26H2 "
+     "(Build 26300.9974 / KB5132057).",
+     "prior", "search_hit_states_other_identity"),
+    ("G3 the record's KB named as what FIXED a problem on another update",
+     "Printer stopped printing",
+     "My printer stopped printing after KB5132061 on Windows 11 26H2. Installing the preview "
+     "KB5132057 fixed the printer problem.",
+     "new", "search_hit_identity_named_as_fix"),
+    ("G4 a hoped-for fix: the record's KB as the remedy the author is waiting for",
+     "File Explorer crashes",
+     "File Explorer crashes since KB5132061 on Windows 11 26H2. I hope KB5132057 will fix it.",
+     "new", "search_hit_identity_named_as_fix"),
+    ("G5 the author says the record's update is not installed",
+     "Printer stopped working",
+     "My printer stopped printing after the November update on Windows 11 26H2. I haven&apos;t "
+     "installed KB5132057 yet.",
+     "new", "search_hit_identity_not_installed"),
+    ("G6 thread 4554065 shape: counted by an installed-list KB while the title blames two other KBs",
+     "File History stopped logging after KB5101111 / KB5102222",
+     "Since the recent updates File History does not update its last backup time. System: Windows 11 "
+     "26H2 (Build 26300.10075). Recent updates installed: KB5132057, KB5101111, KB5102222.",
+     "new", "search_hit_title_names_other_update"),
+]
+KEEP_CASES = [
+    ("G7 a clean body-only report keeps counting (thread 4576079 shape)",
+     "Task Manager shows the wrong CPU frequency",
+     "Task Manager no longer shows the right CPU frequency. I only noticed this since the preview "
+     "update KB5132057. I am running Windows 11 26H2 (26300.10075).",
+     "new"),
+    ("G8 an administrator's report about machines they manage keeps counting (thread 4561075 shape)",
+     "Desktop settings reset on our laptops",
+     "Since the update our company laptops lose their desktop background at every restart. The affected "
+     "PCs have build 26300.10075 installed.",
+     "new"),
+    ("G9 a colleague's PC keeps counting: a machine in the author's own environment, "
+     "not relayed speech",
+     "Crash after the update",
+     "My colleague's PC crashes after KB5132057 on 26H2 build 26300.10075, mine is fine.",
+     "new"),
+    ("G10 an install failure stated in the first person is not 'not installed'",
+     "Update keeps failing",
+     "I haven't installed KB5132057 successfully on Windows 11 26H2, it fails to install with 0x800f0922.",
+     "new"),
+    ("G11 the record's own build paired with its own KB is not 'another identity'",
+     "Start menu blank",
+     "After updating to Build 26300.10075 (KB5132057) the Start menu opens empty on Windows 11 26H2.",
+     "new"),
+    ("G12 remedy words about the record's own update, with no other update named, keep counting",
+     "Games stutter after the update",
+     "Since KB5132057 on Windows 11 26H2 my games stutter, and reinstalling KB5132057 did not fix "
+     "anything.",
+     "new"),
+]
+
+
+def _role_rules() -> None:
+    print("\n[G] search-hit role rules: refused as a search hit, counted as a sitemap row")
+    with tempfile.TemporaryDirectory() as tmp:
+        d = Path(tmp)
+        records = {
+            "new": write_record(d, "n", version="26H2", kb="KB5132057", build="26300.10075",
+                                released="2026-11-11"),
+            "prior": write_record(d, "p", version="26H2", kb="KB5132061", build="26300.9974",
+                                  released="2026-11-10"),
+        }
+
+        def decide(title: str, body: str, key: str, tagged: bool, n: int) -> tuple[bool, str]:
+            candidate = {"source_url": f"{BASE}/discussions/windows11/case-{n}/{4590000 + n}",
+                         "report_title": title, "report_text": body, "source_date": "2026-11-29",
+                         "source_type": mw.TECHCOMMUNITY_SOURCE_TYPE,
+                         "source_name": mw.TECHCOMMUNITY_SOURCE_NAME}
+            if tagged:
+                candidate["found_by"] = mw.SEARCH_FOUND
+            record = records[key]
+            accepted, rejected = mw.evaluate_candidates(
+                record, mw.record_target(record), [candidate], "2026-12-08T00:00:00Z", {})
+            row = (accepted or rejected)[0]
+            return bool(row["counted"]), str(row.get("exclusion_reason") or "")
+
+        n = 0
+        for label, title, body, key, reason in ROLE_CASES:
+            n += 1
+            as_sitemap = decide(title, body, key, False, n)
+            as_search = decide(title, body, key, True, n)
+            check(label, as_sitemap == (True, "") and as_search == (False, reason),
+                  f"sitemap={as_sitemap} search={as_search}")
+        for label, title, body, key in KEEP_CASES:
+            n += 1
+            as_search = decide(title, body, key, True, n)
+            check(label, as_search == (True, ""), f"search={as_search}")
+
+
+# ---- H: the switch -----------------------------------------------------------------------------------
+
+def _switch() -> None:
+    print("\n[H] the stage is switched off unless the flag is exactly 'true'")
+    env = mw.TECHCOMMUNITY_SEARCH_ENABLE_ENV
+    check("H1 only the exact string 'true' turns it on",
+          mw.techcommunity_search_enabled({env: " TRUE "})
+          and not any(mw.techcommunity_search_enabled(v) for v in (
+              {}, {env: ""}, {env: "1"}, {env: "yes"}, {env: "on"}, {env: "false"})))
+    sitemap_url = f"{BASE}/discussions/windows11/kb5132057-taskbar-icons-missing/4579990"
+    searched: list[str] = []
+    record_reads: list[object] = []
+    saved = (tc.enumerate_sitemaps, tc.search_threads, tc.fetch, tc._pace, mw.generated_records)
+    saved_env = os.environ.pop(env, None)
+    try:
+        tc.enumerate_sitemaps = lambda *a, **k: [{"source_url": sitemap_url, "date": "2026-11-20"}]
+        tc.search_threads = lambda term: searched.append(term) or []
+        tc.fetch = lambda url: SITEMAP_THREAD
+        tc._pace = lambda: None
+        mw.generated_records = lambda *a, **k: record_reads.append(a) or []
+        ctx = CollectorContext(write=False, since="2026-10-24", max_pages=1, target_versions={"26H2"})
+        candidates, telemetry = mw.collect_techcommunity_candidates(ctx, [])
+    finally:
+        (tc.enumerate_sitemaps, tc.search_threads, tc.fetch, tc._pace, mw.generated_records) = saved
+        if saved_env is not None:
+            os.environ[env] = saved_env
+    check("H2 off: no search request and no record read for terms",
+          searched == [] and record_reads == [] and telemetry["search_enabled"] is False
+          and telemetry["searched"] == 0, f"{searched} {record_reads} {telemetry}")
+    check("H3 off: the sitemap stage still runs", [c["source_url"] for c in candidates] == [sitemap_url])
+    with tempfile.TemporaryDirectory() as tmp:
+        record = write_record(Path(tmp), "h", version="26H2", kb="KB5132057", build="26300.10075",
+                              released="2026-11-11")
+        pool = mw.TechCommunityPool(candidates=candidates, telemetry=telemetry, errors=[])
+        notes = mw.techcommunity_health(record, "2026-12-08T00:00:00Z", pool, [], [])["notes"]
+    pre_stage = ("The pool is enumerated once per run and offered to every record; the unchanged Windows "
+                 "authority decides which patch each thread belongs to. Discovery admits only threads whose "
+                 "URL slug already carries a KB or OS build, so a thread naming its patch only in the body "
+                 "is out of reach of this method.")
+    check("H4 off: the health note is the one the method wrote before the stage existed",
+          notes.endswith(pre_stage) and "search" not in notes.lower(), notes[-200:])
+    workflows = (_REPO / ".github" / "workflows")
+    flagged = sorted(p.name for p in workflows.glob("*.yml") if env in p.read_text(encoding="utf-8"))
+    check("H5 no workflow sets the flag: turning it on is a reviewed change", flagged == [], str(flagged))
+
+
 def run() -> int:
     calls = {"urlopen": 0}
     real_urlopen = urllib.request.urlopen
@@ -149,6 +308,22 @@ def _run(calls: dict[str, int]) -> int:
     check("A6 the search URL quotes the term and asks the site's own search",
           tc.search_url(" KB5132057 ") == f"{BASE}/search?q=KB5132057"
           and tc.search_url("26300.10075 crash") == f"{BASE}/search?q=26300.10075%20crash")
+    check("A7 a real empty result page reads as no threads",
+          tc.search_page_threads("<div>No results found</div>") == [])
+    for label, page in (("a challenge page (no links, no empty notice)", "<html>Checking your browser</html>"),
+                        # Real result pages carry an empty-result template even when they have
+                        # results (measured on all 12), so the stated count must decide alone.
+                        ("a stated positive count with no parseable link",
+                         "<h2>12 Results</h2><a href='/x'><template>No results found</template>")):
+        try:
+            tc.search_page_threads(page)
+            raised = ""
+        except tc.TechCommunityError as exc:
+            raised = exc.reason
+        check(f"A8 {label} is unparseable_search_page, never 'no results'",
+              raised == tc.UNPARSEABLE_SEARCH_PAGE, raised)
+    check("A9 a page with links is read whatever else it says",
+          len(tc.search_page_threads("<h2>2 Results</h2>" + SEARCH_PAGE)) == 4)
 
     # ---------------- B: term selection ----------------
     print("\n[B] terms are exact identities of records released in the window")
@@ -237,6 +412,39 @@ def _run(calls: dict[str, int]) -> int:
             rows, counters = mw.techcommunity_search_rows(["KB1", "KB2", "KB3"], set(), [])
             check("C8 an isolated network failure does not stop the stage",
                   asked == ["KB1", "KB2", "KB3"] and counters["search_errors"] == 1, f"{asked} {counters}")
+
+            for reason in ("rate_limited", tc.UNPARSEABLE_SEARCH_PAGE):
+                asked.clear()
+
+                def stop(term, reason=reason):
+                    asked.append(term)
+                    raise tc.TechCommunityError(reason, status=429 if reason == "rate_limited" else None)
+                tc.search_threads = stop
+                errors = []
+                rows, counters = mw.techcommunity_search_rows(["KB1", "KB2", "KB3"], set(), errors)
+                check(f"C9 {reason} stops the stage after ONE request",
+                      asked == ["KB1"] and counters["search_errors"] == 1
+                      and errors == [{"source_url": f"{BASE}/search?q=KB1", "reason": reason}],
+                      f"{asked} {counters} {errors}")
+
+            class Budget:
+                def __init__(self, live: int) -> None:
+                    self.live = live
+
+                def collector_finalize_expired(self) -> bool:
+                    self.live -= 1
+                    return self.live < 0
+            asked.clear()
+            tc.search_threads = lambda term: asked.append(term) or []
+            real_budget = mw.rb.get_run_budget
+            budget = Budget(2)
+            mw.rb.get_run_budget = lambda: budget
+            try:
+                rows, counters = mw.techcommunity_search_rows(["KB1", "KB2", "KB3", "KB4"], set(), [])
+            finally:
+                mw.rb.get_run_budget = real_budget
+            check("C10 a run budget that expires mid-stage stops the searches there",
+                  asked == ["KB1", "KB2"] and counters["searched"] == 2, f"{asked} {counters}")
         finally:
             tc.search_threads = real_search
 
@@ -261,15 +469,25 @@ def _run(calls: dict[str, int]) -> int:
             mw.generated_records = lambda pid, tv=None, **kw: record_calls.append(tv) or [new_26h2, older]
             ctx = CollectorContext(write=False, since="2026-10-24", max_pages=1, target_versions={"26H2"})
             errors = []
+            os.environ[mw.TECHCOMMUNITY_SEARCH_ENABLE_ENV] = "true"
             candidates, telemetry = mw.collect_techcommunity_candidates(ctx, errors)
+            first_record_calls, first_fetched = list(record_calls), list(fetched)
+
+            # The same pool with every search refused: the failure stays out of the pool's errors.
+            tc.search_threads = refuse
+            fetched_before = len(fetched)
+            refused_errors: list[dict] = []
+            refused_candidates, refused_telemetry = mw.collect_techcommunity_candidates(ctx, refused_errors)
+            fetched_refused = fetched[fetched_before:]
         finally:
             (tc.enumerate_sitemaps, tc.search_threads, tc.fetch, tc._pace, mw.generated_records) = saved
+            os.environ.pop(mw.TECHCOMMUNITY_SEARCH_ENABLE_ENV, None)
         check("D1 records are read once per pool, with the run's version filter",
-              record_calls == [{"26H2"}], str(record_calls))
+              first_record_calls == [{"26H2"}], str(first_record_calls))
         check("D2 one search per term of the in-window record", searched == ["KB5132057", "26300.10075"],
               str(searched))
         check("D3 every thread is hydrated once, sitemap rows first",
-              fetched == [sitemap_url, explorer, start_url], str(fetched))
+              first_fetched == [sitemap_url, explorer, start_url], str(first_fetched))
         by_url = {c["source_url"]: c for c in candidates}
         check("D4 a search-found thread with no post date is refused",
               start_url not in by_url and telemetry["search_undated"] == 1, f"{list(by_url)} {telemetry}")
@@ -278,7 +496,7 @@ def _run(calls: dict[str, int]) -> int:
         check("D6 a thread both stages found keeps the sitemap row and its own post date",
               by_url.get(sitemap_url, {}).get("source_date") == "2026-11-14", str(by_url.get(sitemap_url)))
         check("D7 telemetry reports the stage",
-              telemetry["search_terms"] == 2 and telemetry["searched"] == 2 and telemetry["search_new"] == 2
+              telemetry["search_enabled"] is True and telemetry["search_terms"] == 2 and telemetry["searched"] == 2 and telemetry["search_new"] == 2
               and telemetry["search_hydrated"] == 1 and telemetry["hydrated"] == 2
               and telemetry["attempted"] == 3 and telemetry["listed"] == 1, str(telemetry))
 
@@ -293,6 +511,26 @@ def _run(calls: dict[str, int]) -> int:
         accepted_old, _ = mw.evaluate_candidates(
             older, mw.record_target(older), [by_url[explorer]], "2026-12-08T00:00:00Z", claims)
         check("D9 and refuses it for a patch it does not name", accepted_old == [])
+        check("D10 a search-found candidate says so; a sitemap one does not",
+              by_url[explorer].get("found_by") == mw.SEARCH_FOUND and "found_by" not in by_url[sitemap_url])
+        check("D11 the stored row carries no trace of the discovery tag",
+              "found_by" not in accepted[0], str(sorted(accepted[0])))
+        check("D12 a refused search stage leaves the pool's errors empty and the sitemap rows intact",
+              refused_errors == [] and fetched_refused == [sitemap_url]
+              and [c["source_url"] for c in refused_candidates] == [sitemap_url]
+              and refused_telemetry["search_errors"] == 1
+              and refused_telemetry["search_refusals"] == "http_403_error",
+              f"{refused_errors} {fetched_refused} {refused_telemetry}")
+        refused_pool = mw.TechCommunityPool(candidates=refused_candidates, telemetry=refused_telemetry,
+                                            errors=refused_errors)
+        sitemap_accepted, sitemap_rejected = mw.evaluate_candidates(
+            new_26h2, mw.record_target(new_26h2), refused_candidates, "2026-12-08T00:00:00Z", {})
+        health = mw.techcommunity_health(new_26h2, "2026-12-08T00:00:00Z", refused_pool,
+                                         sitemap_accepted, sitemap_rejected)
+        check("D13 a refused search never writes a blocked_reason on a record whose sitemap walk worked",
+              health["blocked_reason"] == "" and health["status"] == "partial"
+              and "Searches failed: 1 (http_403_error)" in health["notes"],
+              f"{health['status']} {health['blocked_reason']!r}")
 
     # ---------------- E: method health ----------------
     print("\n[E] method health")
@@ -311,13 +549,21 @@ def _run(calls: dict[str, int]) -> int:
                                                           "searched": 2, "search_errors": 2}, errors=[])
     check("E4 nothing accepted plus a refused search stage is partial, not no_results",
           mw.techcommunity_method_status(pool, [], []) == "partial")
+    every = mw.TechCommunityPool(candidates=[], telemetry={"attempted": 0, "hydration_errors": 0,
+                                                           "searched": 40, "search_errors": 40}, errors=[])
+    check("E5 every search refused, nothing listed: partial, never blocked",
+          mw.techcommunity_method_status(every, [], []) == "partial")
 
     # ---------------- F: registration ----------------
     print("\n[F] registration")
     entry = am.by_id("techcommunity_windows_site_search")
     check("F1 the stage is registered as a search-result scrape for candidate discovery",
           entry is not None and entry["method_family"] == "html_search_result_scrape"
-          and entry["purpose"] == ["candidate_discovery"] and entry["status"] == "active")
+          and entry["purpose"] == ["candidate_discovery"] and entry["status"] == "staged")
+    check("F1b its rights are recorded unresolved, so automation can never re-probe or reopen it",
+          entry is not None and entry.get("rights_status") == "unresolved"
+          and "owner" in str(entry.get("rights_note") or "")
+          and am.reprobe_refusal("techcommunity_windows_site_search") == "rights_status_unresolved")
     check("F2 it reports through the sitemap method, not a row of its own",
           am.TELEMETRY_PARENTS.get("techcommunity_windows_site_search") == "techcommunity_windows_sitemap"
           and "techcommunity_windows_site_search" not in am.HEALTH_REPORTING_METHODS)
@@ -325,6 +571,9 @@ def _run(calls: dict[str, int]) -> int:
           mw.TECHCOMMUNITY_SEARCH_BOARDS == {
               "windows11", "windows10space", "windowsinsiderprogram", "windows-servicing",
               "windowsosplatformdiscussions", "windows-deployment"}, str(sorted(mw.TECHCOMMUNITY_SEARCH_BOARDS)))
+
+    _role_rules()
+    _switch()
 
     check("Z no request reached the network", calls["urlopen"] == 0, str(calls))
 

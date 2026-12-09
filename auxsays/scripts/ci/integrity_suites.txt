@@ -852,10 +852,12 @@ auxsays/scripts/tests/test_target_outcome_residuals.py = 94
 auxsays/scripts/tests/test_windows_count_authority.py = 116
 auxsays/scripts/tests/test_windows_evidence_recovery.py = 92
 auxsays/scripts/tests/test_windows_patch_identity.py = 30
-# Windows Tech Community site search: exact KB/build searches for records in the window, page 1
-# only, the six Windows spaces only, a 403 stops the stage, a search-found thread with no post date
-# is refused, a refused stage is `partial`. Offline; urlopen is a tripwire. 7 mutants, all killed.
-auxsays/scripts/tests/test_windows_techcommunity_search.py = 40
+# Windows Tech Community site search (staged, switched off by default): exact KB/build searches for
+# records in the window, page 1 only, the six Windows spaces only; a 403, rate limit or unreadable
+# page stops the stage; a search failure never sets blocked_reason; a search hit must also pass four
+# role rules (other stated identity, named as the fix, not installed, title about another update).
+# Offline; urlopen is a tripwire. 26 mutants, one fix each, all killed.
+auxsays/scripts/tests/test_windows_techcommunity_search.py = 70
 # AUX-067: a build-only identity whose TITLE is about another KB or build is not a report on the build
 # the author merely quoted. Pins the eight confirmed false acceptances (stored fields as fixtures), the
 # narrow affected-range exception that keeps row 51, the shapes the rule must not touch, and the thread
