@@ -80,10 +80,10 @@ FORBIDDEN_PATH_GLOBS = (
     "*.pyc", "*.tmp", "AGENTS.md", "CLAUDE.md", "**/AGENTS.md", "**/CLAUDE.md",
 )
 # AUX-137: files with exactly ONE writer, which is not a lane of this repository (the scheduled provisional-assessment
-# step; lib/assessment_output). Such a path is staged only by a run that names it EXACTLY in --allow (never through
-# a directory or a glob), and a commit that carries it carries nothing else. So no public lane can write it, and its
-# writer cannot use it to carry any other file.
-SINGLE_WRITER_PATHS = ("auxsays/_data/provisional_assessments.yml",)
+# step; lib/assessment_output, and its report observations, lib/report_facts_output). Such a path is staged only
+# by a run that names it EXACTLY in --allow (never through a directory or a glob), and a commit that carries it
+# carries nothing else. So no public lane can write it, and its writer cannot use it to carry any other file.
+SINGLE_WRITER_PATHS = ("auxsays/_data/provisional_assessments.yml", "auxsays/_data/report_observations_output.yml")
 
 DEFAULT_PAGES_STATUS_CMD = (
     "gh run list --workflow pages.yml --branch main --limit 30 "

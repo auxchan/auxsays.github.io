@@ -14,6 +14,12 @@ name: Import the stored provisional assessments
 # a third entrant would cancel a queued collection run (the writeback itself is safe against concurrent pushes:
 # it rebases and retries). Do not assume a push to the output repository starts anything here: only this
 # schedule (or a dispatch) does.
+#
+# The same output repository may also carry the stored report observations (OBSERVATIONS_FILE): read in the same
+# anonymous fetch, checked by the same script (--observations) and committed by the same writeback, which names
+# that one path exactly too. While the output repository has no such file nothing changes. A refused observations
+# file leaves the installed one in place and never stops the assessments from being committed; the run then fails
+# at its last step, so the refusal is seen.
 
 on:
   schedule:
@@ -38,6 +44,7 @@ jobs:
     env:
       OUTPUT_REPO: auxchan/auxsays-assessment-output
       OUTPUT_FILE: provisional_assessments.yml
+      OBSERVATIONS_FILE: report_observations_output.yml
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
       PYTHONDONTWRITEBYTECODE: "1"
@@ -62,6 +69,9 @@ jobs:
           git -C "$RUNNER_TEMP/output" -c credential.helper= -c http.extraHeader= \
             fetch --quiet --depth 1 --no-tags "https://github.com/${OUTPUT_REPO}.git" main
           git -C "$RUNNER_TEMP/output" show "FETCH_HEAD:${OUTPUT_FILE}" > "$RUNNER_TEMP/candidate.yml"
+          if git -C "$RUNNER_TEMP/output" cat-file -e "FETCH_HEAD:${OBSERVATIONS_FILE}" 2>/dev/null; then
+            git -C "$RUNNER_TEMP/output" show "FETCH_HEAD:${OBSERVATIONS_FILE}" > "$RUNNER_TEMP/observations.yml"
+          fi
           echo "OUTPUT_REPO_COMMIT: $(git -C "$RUNNER_TEMP/output" rev-parse FETCH_HEAD)"
 
       - name: Check and install it (fixed status lines only)
@@ -69,6 +79,18 @@ jobs:
           set -euo pipefail
           python auxsays/scripts/import_assessment_output.py --candidate "$RUNNER_TEMP/candidate.yml" \
             | tee "$RUNNER_TEMP/import.out"
+
+      - name: Check and install the report observations (fixed status lines only)
+        id: observations
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          if [ -f "$RUNNER_TEMP/observations.yml" ]; then
+            python auxsays/scripts/import_assessment_output.py --observations \
+              --candidate "$RUNNER_TEMP/observations.yml" | tee "$RUNNER_TEMP/observations.out"
+          else
+            echo "OBSERVATIONS_IMPORT_STATUS: absent" | tee "$RUNNER_TEMP/observations.out"
+          fi
 
       - name: Commit it (the shared conflict-safe writeback; it stages ONLY this path)
         run: |
@@ -79,6 +101,7 @@ jobs:
             --repo . --branch main --remote origin \
             --message "Update the stored provisional assessments" \
             --allow auxsays/_data/provisional_assessments.yml \
+            --allow auxsays/_data/report_observations_output.yml \
             --validate 'python auxsays/scripts/qa_patch_records.py' \
             --validate-before-commit \
             --max-retries 5 \
@@ -96,6 +119,8 @@ jobs:
           {
             echo "### Import the stored provisional assessments"
             grep -h '^IMPORT_STATUS: ' "$RUNNER_TEMP/import.out" 2>/dev/null || echo "IMPORT_STATUS: not reached"
+            grep -h '^OBSERVATIONS_IMPORT_STATUS: ' "$RUNNER_TEMP/observations.out" 2>/dev/null \
+              || echo "OBSERVATIONS_IMPORT_STATUS: not reached"
             python3 -c 'import json, sys
           try:
               d = json.load(open(sys.argv[1]))
@@ -103,3 +128,9 @@ jobs:
           except Exception:
               print("WRITEBACK: not reached")' "$RUNNER_TEMP/writeback.json"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail the run when the report observations were refused (after the assessments were committed)
+        if: steps.observations.outcome == 'failure'
+        run: |
+          echo "The report observations file was refused; the installed one is unchanged."
+          exit 1

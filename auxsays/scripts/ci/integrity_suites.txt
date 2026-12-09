@@ -722,9 +722,18 @@ auxsays/scripts/tests/test_assessment_output.py = 39
 # The import lane of that file (R3-SEC): installed only when every independent check passes (whole file refused for
 # one bad entry, byte-canonical, no private names, never older than the installed file), a refusal never touches the
 # tracked file, bare-script run with
-# fixed status lines, and the workflow reads it with no credential, names it as its ONLY writeback path, references
-# no secret and stays out of the shared writer queue. Offline.
+# fixed status lines, and the workflow reads it with no credential, names it and the report observations file as its
+# ONLY writeback paths, references no secret and stays out of the shared writer queue. Offline.
 auxsays/scripts/tests/test_import_assessment_output.py = 32
+# The stored report observations (`_data/report_observations_output.yml`, written by the same private scheduled step)
+# and the "What breaks" lines they feed, with SYNTHETIC opaque rows and labels only. Pins the file and group checks;
+# the one reader (counted on this page now by its (product, version, id) triple, a per-row fingerprint, an identifier
+# verbatim in the stored title or excerpt, separate reports only, at least two); the fixed templates, links from the
+# cited rows, an install code stated once, at most three lines after the reviewed pointer and the limitation sentence
+# beside them; every guard refusal; no file, an invalid file and an empty file giving the same projection and nothing
+# on the verdict path reading it; the import (byte-canonical, refusals by reason code, bare-script run), the workflow's
+# second blob, the single-writer and publish-gate wiring and QA's warning. Offline.
+auxsays/scripts/tests/test_report_facts_output.py = 44
 # AUX-132 (G95): where a reviewed problem's "fixed in" line prints and when it credits the vendor. Rendered with the
 # shipped Liquid through the real patch page: once, in the verdict box, DIRECTLY AFTER the clause of the verdict line
 # that states its own finding, the rest of the verdict line continuing beneath it word for word (OBS 32.1.2, and

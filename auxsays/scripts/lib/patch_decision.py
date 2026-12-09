@@ -1471,6 +1471,13 @@ def decision_label(product_id: str, version: str, consensus_label: str = "", cou
 #                         text is not permitted on record (evidence_overview.PUBLICATION_PERMITTED_HOSTS). Never the
 #                         per-record counters: they freeze when a record stops being the newest.
 #   vendor_notes_declared a pointer to the vendor warning the verdict box already prints (G85).
+#   report_observation    "What breaks" only: a group of the page's counted reports that describe the same kind of
+#                         failure or name the same error identifier, read from the stored report observations
+#                         (lib/report_facts_output.observations_for: every cited row counted here now, unchanged
+#                         since the group was computed, an identifier verbatim in its stored text, EXPLAIN_MIN_ROWS
+#                         or more separate reports). Printed in a fixed template with the file's own noun phrase;
+#                         never a cause, never a verdict input. An identifier an install-code line already states
+#                         is not repeated; at most EXPLAIN_MAX_OBSERVATIONS lines.
 EXPLAIN_RULE = "explanation-1"
 EXPLAIN_SLOTS = ("What breaks", "Who is affected", "What you can do")
 EXPLAIN_NOT_ESTABLISHED = "Not established."
@@ -1479,8 +1486,16 @@ BASIS_REVIEWED_FINDING = "reviewed_finding"
 BASIS_WITHDRAWAL = "official_withdrawal"
 BASIS_LINE_STATUS = "vendor_line_status"
 BASIS_NOTES_DECLARED = "vendor_notes_declared"
+BASIS_REPORT_OBSERVATION = "report_observation"
 EXPLAIN_BASES = (BASIS_INSTALL_CODE, BASIS_REVIEWED_FINDING, BASIS_WITHDRAWAL, BASIS_LINE_STATUS,
-                 BASIS_NOTES_DECLARED)
+                 BASIS_NOTES_DECLARED, BASIS_REPORT_OBSERVATION)
+# The two fixed templates of a report observation, by kind (lib/report_facts_output.KINDS). "describe" and "name":
+# what the reports say, never that they share one cause (the page's limitation sentence says so beside them).
+EXPLAIN_OBSERVATION = {
+    "symptom": "{k} of the {n} counted reports describe {label}.",
+    "identifier": "{k} of the {n} counted reports name error {label}.",
+}
+EXPLAIN_MAX_OBSERVATIONS = 3
 EXPLAIN_MIN_ROWS = 2
 EXPLAIN_MAX_CODES = 3
 ACROBAT_PRODUCTS = frozenset({"adobe-acrobat-pro", "adobe-acrobat-reader"})
@@ -2125,6 +2140,63 @@ def reviewed_pointer_text(cites: Mapping[str, Any], code_rows: Mapping[str, set[
     return text
 
 
+def observation_text(kind: str, k: int, n: int, phrase: str) -> str:
+    """One report-observation line: the fixed template of its kind. The one composition, for explanation and its
+    checker."""
+    return EXPLAIN_OBSERVATION[kind].format(k=k, n=n, label=phrase)
+
+
+def _install_tokens(code_lines: list[dict[str, Any]]) -> set[str]:
+    """Every identifier the page's install-code lines state (their own and their nested groups' codes), lowered."""
+    out: set[str] = set()
+    for line in code_lines:
+        out.add(_text(line.get("code")).lower())
+        for inner in line.get("nested") or []:
+            out.add(_text(inner.get("code")).lower())
+    return out
+
+
+def observation_lines(observations: Any, code_lines: list[dict[str, Any]], n: int) -> list[dict[str, Any]]:
+    """The page's report-observation lines, in the reader's order (lib/report_facts_output.observations_for): an
+    identifier an install-code line already states is left out (stated once), then at most
+    EXPLAIN_MAX_OBSERVATIONS lines. Links are the cited rows' own report links."""
+    stated = _install_tokens(code_lines)
+    lines = []
+    for obs in observations or ():
+        if not isinstance(obs, Mapping) or _text(obs.get("kind")) not in EXPLAIN_OBSERVATION:
+            continue
+        kind, label, phrase = _text(obs.get("kind")), _text(obs.get("label")), _text(obs.get("phrase"))
+        rows = [r for r in obs.get("rows") or () if isinstance(r, Mapping)]
+        if not phrase or len(rows) < EXPLAIN_MIN_ROWS or (kind == "identifier" and label.lower() in stated):
+            continue
+        cites = {"kind": kind, "label": label, "phrase": phrase, "rows": [_text(r.get("id")) for r in rows],
+                 "count": len(rows), "of": n}
+        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REPORT_OBSERVATION, observation_text(kind, len(rows), n, phrase),
+                           links=[{"url": _text(r.get("source_url")), "text": str(i + 1)} for i, r in enumerate(rows)],
+                           cites=cites))
+        if len(lines) == EXPLAIN_MAX_OBSERVATIONS:
+            break
+    return lines
+
+
+def reviewed_observation_warnings(reason: Mapping[str, Any] | None, tokens: Any) -> list[str]:
+    """QA WARNINGS, never errors: a printed reviewed reason that names identifiers, on a page whose report
+    observations name an identifier the reason does not. Both stay printed (two findings are kept as two); the
+    warning asks a person to re-read the entry."""
+    if not isinstance(reason, Mapping):
+        return []
+    named = reviewed_identifiers(_text(reason.get("reason")))
+    if not named:
+        return []
+    mine = {t.lower() for t in named}
+    out = []
+    for token in sorted({_text(t) for t in tokens or () if _text(t)}):
+        if token.lower() not in mine:
+            out.append(f"{_text(reason.get('id'))}: names {', '.join(named)}; a report observation on this page "
+                       f"names {token}, which it does not")
+    return out
+
+
 
 def _issue_fields(issue: Mapping[str, Any]) -> dict[str, str]:
     """A roll-up row's structured fields only: never Microsoft's title or description (not publishable)."""
@@ -2138,7 +2210,7 @@ def _line(slot: str, basis: str, text: str, *, links: list[dict[str, str]] | Non
 
 def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None = None, reasons: Any = (),
                 fixed_reason_ids: Any = (), lifecycle_entry: dict[str, Any] | None = None, counted_rows: Any = (),
-                line_status: dict[str, Any] | None = None) -> dict[str, Any]:
+                line_status: dict[str, Any] | None = None, observations: Any = ()) -> dict[str, Any]:
     """THE explanation block for one page: {"rule", "slots": [{"label", "lines": [{text, basis, links, cites}]}]}
     in EXPLAIN_SLOTS order, every slot holding cited lines or exactly one "Not established." line.
 
@@ -2146,7 +2218,8 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
     `reasons` the reviewed entries it names (in its order), `fixed_reason_ids` those whose fixed-in line the verdict
     box prints, `lifecycle_entry` the verified withdrawal behind a printed AVOID, `counted_rows` the canonical counted
     population, `line_status` the servicing line's Release Health roll-up (release_health_line_status of that line's
-    newest record). Decides nothing."""
+    newest record), `observations` the page's admissible report observations (lib/report_facts_output.
+    observations_for; none: no line). Decides nothing."""
     rec = record or {}
     rows = [r for r in (counted_rows or ()) if isinstance(r, dict)]
     n = len(rows)
@@ -2192,6 +2265,8 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
         else:
             lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REVIEWED_FINDING, EXPLAIN_REVIEWED_WHAT_MANY,
                                cites={"reasons": ids}))
+    # After the reviewed pointer, never between it and the code line its "reports above" refers to.
+    lines += observation_lines(observations, code_lines, n)
     if applies:
         active = applies["active"]
         text = EXPLAIN_LINE_APPLIES.format(vendor=vendor, product=product, line=applies["line"],
@@ -2326,11 +2401,52 @@ def explanation_established(expl: Any) -> bool:
         for line in slot.get("lines") or [] if isinstance(line, Mapping))
 
 
-def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
+def observation_problems(line: Mapping[str, Any], rows: Mapping[str, Mapping[str, Any]], stated: set[str],
+                         vocabulary: Mapping[str, Any] | None = None) -> list[str]:
+    """Why one report-observation line may not be printed, recounted from its own citation and the page's counted
+    rows (by id): a kind with no template; fewer than EXPLAIN_MIN_ROWS cited rows, a row cited twice or not counted
+    here; a count, total, text or links that are not its cited rows'; cited rows that are not separate reports; a
+    phrase outside the file's allowed form or (with `vocabulary`) not the one its label id stands for; an identifier
+    absent from a cited row's stored text, or one an install-code line on the page already states."""
+    from . import report_facts_output as rfo  # noqa: PLC0415 - it imports this module
+    text = _text(line.get("text"))
+    cites = line.get("cites") if isinstance(line.get("cites"), Mapping) else {}
+    kind, label, phrase = _text(cites.get("kind")), _text(cites.get("label")), _text(cites.get("phrase"))
+    if kind not in EXPLAIN_OBSERVATION:
+        return [f"a report-observation line of kind {kind!r}, which has no template: {text[:80]!r}"]
+    ids = [_text(i) for i in cites.get("rows") or []]
+    if len(ids) < EXPLAIN_MIN_ROWS or len(set(ids)) != len(ids) or any(i not in rows for i in ids):
+        return [f"a report-observation line cites rows this page does not count: {ids}"]
+    cited = [rows[i] for i in ids]
+    urls = [_text(link.get("url")) for link in line.get("links") or [] if isinstance(link, Mapping)]
+    problems = []
+    if cites.get("count") != len(ids) or cites.get("of") != len(rows) \
+            or text != observation_text(kind, len(ids), len(rows), phrase) \
+            or urls != [_text(r.get("source_url")) for r in cited]:
+        problems.append(f"a report-observation line whose count, total, text or links are not its cited rows': "
+                        f"{text[:80]!r}")
+    if len(rfo.separate_reports(cited, _text(cited[0].get("product_id")))) != len(ids):
+        problems.append(f"a report-observation line whose cited rows are not each a separate report: {text[:80]!r}")
+    if kind == "identifier":
+        if label != phrase or rfo.token_problems(label):
+            problems.append(f"a report-observation line naming an identifier outside the allowed form: {text[:80]!r}")
+        elif not all(rfo.token_present(r, label) for r in cited):
+            problems.append(f"a report-observation line naming an identifier absent from a cited report: {ids}")
+        elif label.lower() in stated:
+            problems.append(f"a report-observation line repeating an install-code line's identifier: {label}")
+    elif not rfo.LABEL_ID_RE.match(label) or rfo.phrase_problems(phrase) \
+            or (vocabulary is not None and _text(vocabulary.get(label)) != phrase):
+        problems.append(f"a report-observation line whose phrase is not its label's: {text[:80]!r}")
+    return problems
+
+
+def explanation_problems(expl: Any, counted_rows: Any = (), vocabulary: Mapping[str, Any] | None = None) -> list[str]:
     """Why an explanation block may not be printed (fail closed): another slot order; an empty slot; a line with no
     basis or one outside EXPLAIN_BASES; a "Not established." line beside a cited one; a line with no citation; an
     install-code line whose rows are not all counted on this page, number fewer than EXPLAIN_MIN_ROWS, or whose
-    count, total, code or links disagree with them; a link that is not https; a forbidden word."""
+    count, total, code or links disagree with them; a report-observation line outside "What breaks", beyond
+    EXPLAIN_MAX_OBSERVATIONS, stated twice, or that observation_problems refuses (`vocabulary`: the installed
+    report observations' wording, when known); a link that is not https; a forbidden word."""
     if not isinstance(expl, Mapping):
         return ["the explanation is not a mapping"]
     problems: list[str] = []
@@ -2352,6 +2468,22 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
         if any(j != i and mine <= theirs for j, (_c, theirs) in enumerate(code_sets)):
             problems.append(f"What breaks: the install-code group {code} is part of another group's reports but is "
                             "printed as a separate line")
+    # Every identifier the install-code lines state (nested groups included): an observation never repeats one.
+    stated = {code.lower() for code, _mine in code_sets}
+    for line in (slots[0].get("lines") or []) if isinstance(slots[0], Mapping) else []:
+        if isinstance(line, Mapping) and _text(line.get("basis")) == BASIS_INSTALL_CODE \
+                and isinstance(line.get("cites"), Mapping):
+            stated |= {_text(inner.get("code")).lower() for inner in line["cites"].get("nested") or []
+                       if isinstance(inner, Mapping)}
+    observed = [(_text((line.get("cites") or {}).get("kind")), _text((line.get("cites") or {}).get("label")))
+                for slot in slots if isinstance(slot, Mapping) for line in slot.get("lines") or []
+                if isinstance(line, Mapping) and _text(line.get("basis")) == BASIS_REPORT_OBSERVATION
+                and isinstance(line.get("cites"), Mapping)]
+    if len(observed) > EXPLAIN_MAX_OBSERVATIONS:
+        problems.append(f"What breaks: {len(observed)} report-observation lines, more than "
+                        f"{EXPLAIN_MAX_OBSERVATIONS}")
+    if len(set(observed)) != len(observed):
+        problems.append("What breaks: a report observation stated twice")
     for slot in slots:
         label = _text(slot.get("label"))
         lines = slot.get("lines")
@@ -2406,6 +2538,11 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
                         or urls != [_text((rows.get(i) or {}).get("source_url")) for i in ids] or not code:
                     problems.append(f"{label}: an install-code line whose count, total, code or links are not its "
                                     f"cited rows': {text[:80]!r}")
+            elif basis == BASIS_REPORT_OBSERVATION:
+                if label != EXPLAIN_SLOTS[0]:
+                    problems.append(f"{label}: a report-observation line outside {EXPLAIN_SLOTS[0]!r}")
+                else:
+                    problems += [f"{label}: {p}" for p in observation_problems(line, rows, stated, vocabulary)]
             elif basis == BASIS_REVIEWED_FINDING and label == EXPLAIN_SLOTS[0] \
                     and len(cites.get("reasons") or []) == 1 and text != EXPLAIN_REVIEWED_WHAT_MANY:
                 want = reviewed_pointer_text(cites, code_rows)
