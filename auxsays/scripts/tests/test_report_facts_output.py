@@ -357,7 +357,9 @@ def check_reader() -> None:
           res[0] == [("symptom", "label_one", [ROWS[0]["id"], ROWS[2]["id"]])] and res[1] == labels_of(full)
           and res[2] == labels_of(full), res)
     per_field = {}
-    for field in rfo.FP_FIELDS:
+    # A literal list, not rfo.FP_FIELDS: a field dropped from the formula must still be tried here.
+    for field in ("product_id", "update_version", "target_build", "id", "source_url", "source_type", "report_title",
+                  "parent_title", "report_text_excerpt"):
         changed = [dict(r) for r in ROWS]
         changed[1] = ef.with_facts(dict(changed[1], **{field: f"zqchanged {field}"}))
         per_field[field] = labels_of(rfo.observations_for(PAGE, changed, base))
