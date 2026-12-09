@@ -17,9 +17,9 @@ update_version: 'Netlify Server: announcing the GA date and pricing'
 update_logo_text: NET
 update_published_at: '2026-12-08T00:00:00Z'
 update_last_checked: '2026-12-09T03:18:04Z'
-source_last_checked: '2026-12-09T11:12:20Z'
-official_body_last_checked: '2026-12-09T11:12:20Z'
-record_last_updated: '2026-12-09T03:18:04Z'
+source_last_checked: '2026-12-09T21:07:07Z'
+official_body_last_checked: '2026-12-09T21:07:07Z'
+record_last_updated: '2026-12-09T21:07:07Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -86,6 +86,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-09T21:07:07Z'
+  url: https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 8, 2026 Netlify Server: announcing the GA date and pricing netlify\
   \ server Netlify Server reaches general availability (GA) on January 7, 2027. From then on, it’s ready for mission-critical\
   \ production apps: it meets Netlify’s standards for production quality and stability, it’s covered by our service-level\
@@ -101,9 +106,10 @@ official_patch_notes_body: "← All changelog entries December 8, 2026 Netlify S
   \ on the Free plan are never charged: when their credits run out, all projects on the team are paused until the next billing\
   \ cycle, or until the team upgrades.\n\n\n Your team’s Server credit usage appears on the Usage & billing page, and each\
   \ server’s page shows how many instances it ran, for how long, and why each one started or stopped. Learn more in the Netlify\
-  \ Server pricing docs .\n\n\n Previous: December 3, 2026 Amazon Ergo now available in Agent Runners Next: December 8, 2026\
-  \ New Enterprise databases start at 1 compute unit to save credits Changelog\n\n Every Netlify release, in your inbox One\
-  \ short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ Server pricing docs .\n\n\n Previous: December 8, 2026 Google Gemini Nano Banana 3 now available in AI Gateway Next: December\
+  \ 8, 2026 New Enterprise databases start at 1 compute unit to save credits Changelog\n\n Every Netlify release, in your\
+  \ inbox One short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS\
+  \ ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---

@@ -18,9 +18,9 @@ update_version: New Enterprise databases start at 1 compute unit to save credits
 update_logo_text: NET
 update_published_at: '2026-12-08T00:00:00Z'
 update_last_checked: '2026-12-09T03:18:04Z'
-source_last_checked: '2026-12-09T11:12:20Z'
-official_body_last_checked: '2026-12-09T11:12:20Z'
-record_last_updated: '2026-12-09T03:18:04Z'
+source_last_checked: '2026-12-09T21:07:07Z'
+official_body_last_checked: '2026-12-09T21:07:07Z'
+record_last_updated: '2026-12-09T21:07:07Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -87,6 +87,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-09T21:07:07Z'
+  url: https://www.netlify.com/changelog/2026-12-08-lower-default-min-compute-netlify-database/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 8, 2026 New Enterprise databases start at 1 compute unit to save\
   \ credits database New databases on Enterprise plans now start with a default minimum of 1 compute unit instead of 4. The\
   \ default maximum stays at 32 compute units.\n\n\n While a database is active, it never scales below its minimum. With the\
@@ -97,8 +102,9 @@ official_patch_notes_body: "← All changelog entries December 8, 2026 New Enter
   \ database, open the database dashboard, find Auto-scale compute , and select Configure .\n\n\n On Pro and Enterprise plans,\
   \ you can set the minimum and maximum anywhere from 1 to 64 compute units, with up to 32 units between them.\n\n\n Learn\
   \ more in our docs on configuring auto-scale and billing and usage .\n\n\n Previous: December 8, 2026 Netlify Server: announcing\
-  \ the GA date and pricing Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\
-  \n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ the GA date and pricing Next: December 9, 2026 Observability in the Netlify MCP Changelog\n\n Every Netlify release, in\
+  \ your inbox One short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog\
+  \ via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
