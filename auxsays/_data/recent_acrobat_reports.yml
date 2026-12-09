@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-01'
   window_version: 26.003.22182
 - attribution_state: not_established
-  captured_at: '2026-11-19T07:19:39Z'
+  captured_at: '2026-12-09T17:52:57Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -41,8 +41,29 @@ reports:
   source_url: https://community.adobe.com/questions-9/i-generate-reviews-through-the-acrobat-review-system-and-i-started-experiencing-an-issue-out-of-the-blue-where-it-is-telling-me-to-save-the-file-to-a-different-location-before-i-can-initiate-the-review-1656814
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 26.003.22110
+  window_end: '2026-12-01'
   window_start: '2026-11-16'
   window_version: 26.003.22110
+- attribution_state: not_established
+  captured_at: '2026-12-09T17:52:57Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22075|26.003.22075
+  report_date: '2026-11-10'
+  report_excerpt: Adobe Acrobat Keeps Crashing Adobe Acrobat will crash when I am working on tagging a
+    pdf, especially when I am working on the accessibility tagging part of the software. It will freeze
+    and I will have to force quit on my mac through the activity monitor and fully reopen the...
+  report_id: adobe-acrobat-pro:5b5589067e004c97
+  report_title: Adobe Acrobat Keeps Crashing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-1655184
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22075
+  window_end: '2026-11-16'
+  window_start: '2026-11-02'
+  window_version: 26.003.22075
 - attribution_state: not_established
   captured_at: '2026-11-18T07:22:36Z'
   classification: recent_report

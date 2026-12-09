@@ -141913,3 +141913,1855 @@ evidence:
   title_dedup_sha256: 5977eb1ab6d4dd5a189a041bf3ff5bb81d7d76593c7ede6c7facbc71d5b13995
   issue_bucket: audio mixer or routing issues
   facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-recent-problem-with-pdf-forms-being-corrupted-1658180
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/recent-problem-with-pdf-forms-being-corrupted-1658180
+  parent_title: Recent problem with PDF forms being corrupted
+  report_title: Recent problem with PDF forms being corrupted
+  report_text_excerpt: Recent problem with PDF forms being corrupted In the past week we’ve been having a lot of problems with digitally signed PDF forms with Adobe Acrobat Pro and Standard, version 2026.003.22110. The person who submits the forms has no issues, but once the document is sent to a...
+  captured_at: '2026-12-09T17:52:57Z'
+  source_date: '2026-11-27'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22110
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3d19ab991e22512fba1f5451aa09477d760f5ab54f888853e42ea720707608f6
+  title_dedup_sha256: 7c582e48bda2c7ddf9980609ca004bbfa9e6adfff81adbb6e40540c96e2b3fbf
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-change-tag-to-artifact-function-is-not-working-165
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-change-tag-to-artifact-function-is-not-working-1658888
+  parent_title: Acrobat "Change Tag to Artifact" function is not working
+  report_title: Acrobat "Change Tag to Artifact" function is not working
+  report_text_excerpt: '...leave it on “Page” and either press enter or select OK….. and nothing happens. The path tag remains. I’ve tried other files too. Is there a setting I may have accidentally changed that would cause this, or is this a known issue? I’m on version 2026.003.22110 on a MacBook.'
+  captured_at: '2026-12-09T17:52:57Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22110
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 41a7a591ea354bdfea905b8b7795e44da8cb4b96e1b0b1adc0f2d0c860fa0c9f
+  title_dedup_sha256: 52dd4d73fec9add1b5524f9e84e90b233ab7bdf0f3b98008042dc6a9d698333a
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-it-was-in-adobe-acrobat-1658561
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/it-was-in-adobe-acrobat-1658561
+  parent_title: It was in Adobe ACrobat
+  report_title: It was in Adobe ACrobat
+  report_text_excerpt: It was in Adobe ACrobat open the Adobe Acrobat (version 2026.003.22110) on MAc book AIR(M2) click create PDF Select “Blank Page” Click Create In the left navigation Bar , click”AI Assistant” then Select “Add initails” ACrobat stops working until “Force Quit”
+  captured_at: '2026-12-09T17:52:57Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22110
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d0b78c62a29aa5fce50da810eb57bc83e169aca50298116f7cb702e95befe24b
+  title_dedup_sha256: fd457a61df82828ae1c99659dda7fcdc08f053669bd336bf46ab0eae50b87a18
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-26-003-22075-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-keeps-crashing-on-macos-27-apple-m4-even
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22075
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-keeps-crashing-on-macos-27-apple-m4-even-after-reinstalling-macos-compare-files-unusable-1656640
+  parent_title: Adobe Acrobat Pro keeps crashing on macOS 27 (Apple M4), even after reinstalling macOS | Compare Files unusable
+  report_title: Adobe Acrobat Pro keeps crashing on macOS 27 (Apple M4), even after reinstalling macOS | Compare Files unusable
+  report_text_excerpt: '...24 GB RAM Operating system: macOS Golden Gate 27.0.1 Adobe Acrobat: Continuous Release 2026.003.22075 Application: Unified App License: Acrobat Studio Troubleshooting already performed: Completely uninstalled Adobe Acrobat. Removed Acrobat-related application files....'
+  captured_at: '2026-12-09T17:52:57Z'
+  source_date: '2026-11-17'
+  target_release_date: '2026-11-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22075
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ea5439ccdb966f24fcfcf4f1a476871bb5334c1833f224e6c2a346dc29451fe1
+  title_dedup_sha256: e9af877541a1135279f3e69cfef2ab355fc1d89874716179f8bc3f5adbb9b160
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20055-adobe-community-bug-report-https-community-adobe-com-questions-9-combine-pdfs-randomly-stops-working-acrobat-pro-dc-1230249
+  product_id: adobe-acrobat-pro
+  update_version: 18.011.20055
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/combine-pdfs-randomly-stops-working-acrobat-pro-dc-1230249
+  parent_title: Combine PDFs randomly stops working Acrobat Pro DC
+  report_title: Combine PDFs randomly stops working Acrobat Pro DC
+  report_text_excerpt: '...I try to combine going through file -> create. Also makes no difference if I try adding files rather than using open ones. Have tried repair installation. On latest version (18.011.20055) Windows machine running Windows 10 Hoping someone can help with this frustrating issue...'
+  captured_at: '2026-12-09T17:52:57Z'
+  source_date: '2018-07-16'
+  target_release_date: '2018-07-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 18.011.20055
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: efe19a9c38ab8596daffd5ab940858de9f55d778f33d05c0860f60683b5c348a
+  title_dedup_sha256: c8d097c8cbf74c93ad38ce54075a42aa2c84e9396f8807848dbb0dc83a4f894a
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-017-20053-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-keeps-crashing-on-windows-10-1507268
+  product_id: adobe-acrobat-reader
+  update_version: 15.017.20053
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-keeps-crashing-on-windows-10-1507268
+  parent_title: Adobe Reader keeps crashing on Windows 10
+  report_title: Adobe Reader keeps crashing on Windows 10
+  report_text_excerpt: '...so. Several of my colleagues have the same problem, making me think this is a common issue with Adobe Reader in general. I''m running the latest build of Windows 10 (Build 14393.222) and Adobe Reader (2015.017.20053). It usually crashes when I switch between windows or...'
+  captured_at: '2026-12-09T18:14:24Z'
+  source_date: '2016-10-04'
+  target_release_date: '2016-08-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.017.20053
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 715ac921d9511b95813a49e0f9158e46673ee3713118d48ed2630a16736b8ef3
+  title_dedup_sha256: 433a5d35bc665ebb96a79adb0c5a2f1fec8ddd3cb1167bfda2edc859fb64eab3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-017-20053-adobe-community-bug-report-https-community-adobe-com-questions-12-fill-and-sign-cannot-save-returns-unknown-error-1507273
+  product_id: adobe-acrobat-reader
+  update_version: 15.017.20053
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/fill-and-sign-cannot-save-returns-unknown-error-1507273
+  parent_title: Fill and Sign - CAnnot Save - Returns Unknown error
+  report_title: Fill and Sign - CAnnot Save - Returns Unknown error
+  report_text_excerpt: Fill and Sign - CAnnot Save - Returns Unknown error Acrobat Reader DC Version 2015.017.20053 Windows 10 Pro 10.0.14393 Build 14393 I see that there are a few issues pertaining to fill and sign, but most indicate not being able to do so at all. My issue is somewhat different in...
+  captured_at: '2026-12-09T18:14:24Z'
+  source_date: '2016-10-06'
+  target_release_date: '2016-08-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.017.20053
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ae2414a458e7e5f2db3efadf6c46b01f3503c8020c274c556dd35b81a96d82a3
+  title_dedup_sha256: 5dd85d325317d5c96ec34f9c8639e6131ca74d2f94a3bcc6a070aadcf0d2280d
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18319
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18319
+  parent_title: Fresh Qwen3.5 prompts trigger unnecessary CPU cache transfers when Dynamic VRAM is disabled
+  report_title: Fresh Qwen3.5 prompts trigger unnecessary CPU cache transfers when Dynamic VRAM is disabled
+  report_text_excerpt: 'Fresh Qwen3.5 prompts trigger unnecessary CPU cache transfers when Dynamic VRAM is disabled ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-09T18:42:35Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...: 3.12.13 (main, Jun 2 2026, 22:27:15) [Clang 22.1.3 ] [INFO] ComfyUI version: 0.47.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.42 [WARNING...'
+  excerpt_norm_sha256: 8bbb614e6b9289d73e79b979137ffc60e1dbd062e0bdf4c2f97964e23d4bddd0
+  title_dedup_sha256: 02e1622622248553d30fcbe0d29a9273609cc7ddc2b7060498a975e7d055110b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18318
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18318
+  parent_title: Qwen3.5 Generate Text copies its cache through CPU on fresh requests with Dynamic VRAM disabled
+  report_title: Qwen3.5 Generate Text copies its cache through CPU on fresh requests with Dynamic VRAM disabled
+  report_text_excerpt: 'Qwen3.5 Generate Text copies its cache through CPU on fresh requests with Dynamic VRAM disabled ### Custom Node Testing - [x] I reproduced this with `--disable-all-custom-nodes`. ### Expected Behavior A fresh Generate Text request with no saved model state connected should...'
+  captured_at: '2026-12-09T18:42:35Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...: 3.12.13 (main, Jun 2 2026, 22:27:15) [Clang 22.1.3 ] [INFO] ComfyUI version: 0.47.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.42 [WARNING...'
+  excerpt_norm_sha256: 484ed5763fca098a47738c90da579324264d77813f1a6ae536b1a434a00ac0b9
+  title_dedup_sha256: 2031db4a02e486d20d9d19362bf4e61f18195e3cffc9913cbef0693ba5beddcc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18314
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18314
+  parent_title: Render Splat renders a blank frame when the nearest splats are off-screen
+  report_title: Render Splat renders a blank frame when the nearest splats are off-screen
+  report_text_excerpt: 'Render Splat renders a blank frame when the nearest splats are off-screen ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-...'
+  captured_at: '2026-12-09T18:42:35Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...an: 1.0 ``` ### Other Root cause - comfy_extras/nodes_gaussian_splat.py:805 (v0.47.0 and master; 883 in 0.44.2): stale = 0 # consecutive fully-occluded slabs...'
+  excerpt_norm_sha256: 9543db698951be72adf63e42b7c1e4019107102da451a2de47cbe77e9e956ac8
+  title_dedup_sha256: ab11f3100416e9453233502d138b10617704f2e7c9bf2b8a683372ebe84e383c
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091283-microsoft-teams-and-microsoft-365
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091283/microsoft-teams-and-microsoft-365
+  parent_title: Microsoft Teams and Microsoft 365 - Microsoft Q&A
+  report_title: Microsoft Teams and Microsoft 365 - Microsoft Q&A
+  report_text_excerpt: Microsoft Teams and Microsoft 365 Hello, We currently have separate accounts for Microsoft Teams and Microsoft 365 and are paying for both individually. Could you please clarify if Microsoft Teams is included as part of our Microsoft 365 subscription? Additionally, if we were...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5b20c915cbb201d75f9d5ca5bc45dd1268c8ac7b756b0466721b70c1175511ba
+  title_dedup_sha256: 52ee295cc35d6aef67ca4020b47f64032b8d3022a6e6ea7c0ae047a7d647c76c
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091283-microsoft-teams-and-microsoft-365-answ
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091283/microsoft-teams-and-microsoft-365#answer-13076866
+  parent_title: Microsoft Teams and Microsoft 365 - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: I contacted Microsoft 365. The Agent confirmed that we only have 1 active subscription which is Microsoft 365 apps for business and informed that there is no separate subscription for microsoft teams.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-03T20:57:18.5533333+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a43c7dc45619dfc4694b93b114acbeeed74482f168b3adcb442acc6e096287a
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-09T18:45:00Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6095887-question-6095887
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095887/windows-11-2026-11-update-errors
+  parent_title: Windows 11 2026-11 Update Errors - Microsoft Q&A
+  report_title: Windows 11 2026-11 Update Errors - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 2026-11 Update Errors - Microsoft Q&A I am getting Windows 11 error messages in system updates #1) 2026-11 security update (KB5132061) (26300.10075) Install error - 0x800f081f #2) 2026-11 Preview Update (KB5132057) (26300.10075) is available. The error message is -...'
+  captured_at: '2026-12-09T18:56:56Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 97b302886420a47a59e0349956d0b53199824c57ea77891be618078516a429d7
+  title_dedup_sha256: 58764ee76a2b5cde561db095b7de22fa604663fbe33ad69e1910f5f99282460a
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6095098-question-6095098
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095098/cant-install-the-latest-windows-update
+  parent_title: Can't install the latest windows update - Microsoft Q&A
+  report_title: Can't install the latest windows update - Microsoft Q&A
+  report_text_excerpt: Can't install the latest windows update - Microsoft Q&A After downloading 2026-11 Preview Update (KB5132057) (26300.10075), this error code '0x800f081f' appears while installing the updates. Please, how do I fix this issue?
+  captured_at: '2026-12-09T18:56:56Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10075'
+  match_basis: exact_os_build
+  matched_kb: KB5132057
+  matched_os_build: '26300.10075'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10075'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 20122b9cfce2ef828823b75c1411a428bf20626261cde91a2e7287a619fac9e8
+  title_dedup_sha256: cfebe8be6556e2b90dc4ba934bed87c7b7a7d0e95aae67e455a4847218542146
+  issue_bucket: update/install failure
+  facts_rule_version: v1
