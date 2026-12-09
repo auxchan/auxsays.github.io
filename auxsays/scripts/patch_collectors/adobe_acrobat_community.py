@@ -16,9 +16,9 @@ Doctrine (fail-closed, deterministic, no AI/manual dependency):
   announcement/release-note. Every gate failure records a precise `exclusion_reason`.
 - Edition attribution never guesses: bare "Acrobat"/"Adobe Acrobat"/"PDF app"/bare "Reader"
   fail closed; the opposite edition is `wrong_product`; only an explicit both-editions report
-  counts for both (with explicit `applicability`). A post whose text names no Acrobat product at
-  all is read by the forum category Adobe Community files it under (acrobat_category_attribution),
-  and the shared-DC-build fallback never places a post on the edition its forum rules out.
+  counts for both (with explicit `applicability`). The forum category Adobe Community files a post
+  under never establishes product or edition: it can only REFUSE, and only in the shared-DC-build
+  fallback, which never places a post on the edition its forum rules out (acrobat_forum_rules_out).
 - Official ingestion / release notes are NEVER counted as community evidence.
 """
 from __future__ import annotations
@@ -508,29 +508,8 @@ def acrobat_edition_attribution(text: str, product_id: str) -> tuple[bool, str, 
     return False, "", "", "missing_product_attribution"
 
 
-# FORUM CATEGORY. Adobe Community files every question under a product category, and the getTopics
-# record states it (`category.title`). People asking in the Acrobat Reader forum rarely write
-# "Acrobat Reader" in the post itself -- they write "PDF files open as blank pages since 15.023.20070"
-# -- so the text-only rule above refused them as `missing_product_attribution` even when they named
-# this exact build. The category is where the author filed the post: a platform fact, read, not
-# guessed from wording. Only the two categories that ARE the tracked product count; everything else
-# (Acrobat SDK, Acrobat Sign, Acrobat Reader Mobile, Enterprise & Teams, other apps) stays refused.
-#   "Acrobat"        -> the paid product with no edition named: treated like a bare "Acrobat" mention,
-#                       so the shared-DC-build rule and its Standard veto decide -- but never on
-#                       Reader (see ACROBAT_FORUM_RULES_OUT).
-#   "Acrobat Reader" -> Reader. On the Pro path it is the other edition (`wrong_product`).
-ACROBAT_FORUM_CATEGORY_EDITIONS: dict[str, str] = {
-    "acrobat": "",
-    "acrobat reader": READER_ID,
-}
-# The forum is an edition statement in BOTH directions. Adobe Community keeps a separate forum for
-# the free Reader; a post filed in the "Acrobat" forum is the author saying "not Reader", and a post
-# filed in the "Acrobat Reader" forum is the author saying "Reader". The shared-DC-build fallback below
-# exists for text that names no edition, so it must not place a post on the edition its own forum
-# rules out: an "Acrobat"-forum post that says only "Adobe Acrobat" and uses Create PDF, Edit PDF or
-# the scanner is a paid-Acrobat report, and counting it on a Reader page is wrong-edition attribution.
-# This applies whether "Acrobat" came from the text or from the category. Text that names the edition
-# explicitly ("Acrobat Reader", "Acrobat Pro") never reaches the fallback and is unaffected.
+# Forum category: an exclusion only. It never supplies product or edition (product identity comes from
+# the text); it only stops the shared-DC-build fallback placing a post on the edition its forum rules out.
 ACROBAT_FORUM_RULES_OUT: dict[str, str] = {
     "acrobat": READER_ID,
     "acrobat reader": PRO_ID,
@@ -548,31 +527,6 @@ def acrobat_forum_rules_out(category: Any, product_id: str) -> bool:
     category rules nothing out, so a candidate without one is decided exactly as before.
     """
     return ACROBAT_FORUM_RULES_OUT.get(_forum_key(category)) == product_id
-# An edition word the edition rules above did not resolve ("Adobe Pro", "this version of reader",
-# "Standard 2020"). The category is only consulted when the text names NO product; a text that names
-# an edition in words those rules do not recognise is not silent about it, and the category must not
-# overrule it. Fail closed: any such word keeps the refusal.
-_EDITION_WORD_RE = re.compile(r"\b(?:pro|standard|reader)\b", re.I)
-
-
-def acrobat_category_attribution(category: Any, text: str, product_id: str) -> tuple[str, str | None]:
-    """Edition from the post's forum category, for a report whose TEXT names no Acrobat product.
-
-    Returns ``(kind, reason)``: ``("edition", None)`` when the category is this edition,
-    ``("generic", "generic_acrobat_without_edition")`` for the Acrobat forum (the caller's
-    shared-build rule then decides), or ``("", reason)`` -- a refusal: ``wrong_product`` for the
-    other edition, ``missing_product_attribution`` for any other or missing category, or a text that
-    names an edition in words the edition rules do not recognise.
-    """
-    key = _forum_key(category)
-    if key not in ACROBAT_FORUM_CATEGORY_EDITIONS or _EDITION_WORD_RE.search(text or ""):
-        return "", "missing_product_attribution"
-    edition = ACROBAT_FORUM_CATEGORY_EDITIONS[key]
-    if not edition:
-        return "generic", "generic_acrobat_without_edition"
-    if edition == product_id:
-        return "edition", None
-    return "", "wrong_product"
 
 
 def acrobat_strong_issue_match(text: str) -> bool:
@@ -1000,9 +954,7 @@ def _topic_to_candidate(topic: dict[str, Any]) -> dict[str, Any] | None:
         # reports without inferring it from wording.
         "author_rank": str((first_post.get("author") or {}).get("rank", {}).get("name") or "")
         if isinstance(first_post.get("author"), dict) else "",
-        # The product category the post is filed under ("Acrobat", "Acrobat Reader"), as the
-        # platform states it. Consulted only when the text names no Acrobat edition: as the
-        # edition (acrobat_category_attribution) or as the edition ruled out (acrobat_forum_rules_out).
+        # The forum category; only ever used to refuse an edition (acrobat_forum_rules_out).
         "source_category": str(topic["category"].get("title") or "").strip()
         if isinstance(topic.get("category"), dict) else "",
         # `report_text` is the opening post alone, so a new row's excerpt may be centred on the
@@ -1127,16 +1079,6 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     matched, matched_version, basis = exact_version_match(
         report_text, record.update_version, aliases=acrobat_version_aliases(record.update_version))
     attributed, alias, applicability, edition_reason = acrobat_edition_attribution(report_text, product_id)
-    # The text names no Acrobat product at all: the forum the author filed the post in may (see
-    # acrobat_category_attribution). Every later gate -- exact build, build role, multiple builds,
-    # URL, date, vendor, concrete issue -- applies unchanged.
-    from_category = False
-    if not attributed and edition_reason == "missing_product_attribution":
-        kind, edition_reason = acrobat_category_attribution(
-            candidate.get("source_category"), report_text, product_id)
-        from_category = bool(kind)
-        if kind == "edition":
-            attributed, alias, applicability = True, "acrobat reader (forum category)", product_id
     # SHARED BUILD. Adobe ships ONE DC build to Reader and to Pro, and every Acrobat record states
     # so itself in a structured `applicability` field derived from the release note -- not guessed
     # here. Users write what Adobe's own UI and forum call the product: bare "Acrobat", or
@@ -1155,12 +1097,11 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
         if _STANDARD_PRODUCT_RE.search(report_text):
             edition_reason = "acrobat_standard_edition_not_tracked"
         elif acrobat_forum_rules_out(candidate.get("source_category"), product_id):
-            # Filed in the other edition's forum (ACROBAT_FORUM_RULES_OUT): the shared build does
-            # not carry it here. The text named no edition, so the forum is the only statement.
+            # Filed in the other edition's forum (ACROBAT_FORUM_RULES_OUT).
             edition_reason = "wrong_product"
         elif product_id in shared:
             attributed = True
-            alias = "acrobat forum category (shared DC build)" if from_category else "acrobat (shared DC build)"
+            alias = "acrobat (shared DC build)"
             applicability = ",".join(shared)
             edition_reason, edition_basis = None, "shared_build_generic_acrobat"
     # Pass the reporter's OWN title, not a guess at the first line: the title is the one-line

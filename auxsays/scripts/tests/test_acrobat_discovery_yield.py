@@ -10,11 +10,14 @@ Q  The search is asked for the build the way Acrobat's Help > About box prints i
 R  The per-record topic budget goes first to hits whose title or opening post matched (Algolia's own
    `_highlightResult`), then to reply-only hits. When opening-post hits alone overflow it, the cut is
    in query order (the later Help > About hits wait for the next run).
-C  A post whose text names no Acrobat product is read by the forum category Adobe Community files it
-   under: "Acrobat Reader" is Reader, "Acrobat" is the paid product with no edition (the shared-build
-   rule decides). Any edition word in the text keeps the refusal; every later gate still applies.
-F  The forum rules out the other edition for the shared-DC-build fallback, whether "Acrobat" came from
-   the text or the category: an "Acrobat"-forum post is never placed on Reader by that fallback, and an
+C  The forum category Adobe Community files a post under is carried on the candidate, but it never
+   establishes product or edition: a post whose text names no Acrobat product stays refused in every
+   forum (a Reader-forum post about Foxit, an Acrobat-forum post about the Edit PDF tool).
+I  Invariance: over a matrix of texts, forums and records, the category can only REFUSE. Every row that
+   counts with its category counts identically (alias, applicability) with the category removed, and no
+   alias ever names the forum. So no counted row depends on the category.
+F  The forum rules out the other edition for the shared-DC-build fallback (text that names the product
+   but no edition): an "Acrobat"-forum post is never placed on Reader by that fallback, and an
    "Acrobat Reader"-forum post is never placed on Pro by it. Text naming the edition is unaffected.
 
 Offline: no network, no repo writes. Fixture sentences are written for this suite.
@@ -132,6 +135,7 @@ def run() -> int:
             _queries(shared_r, shared_p)
             _ranking(shared_p)
             _category(shared_r, shared_p, unshared_p)
+            _invariance(shared_r, shared_p, unshared_p)
             _forum_rules_out(shared_r, shared_p)
     finally:
         ac._tracked_versions = orig_tracked
@@ -200,70 +204,72 @@ def _ranking(rec_p: PatchRecord) -> None:
     check("R8 one topic found by several queries is fetched once", sent == [7], str(sent))
 
 
+MPA = "missing_product_attribution"
+
+
+def _refused(row: dict, reason: str = MPA) -> bool:
+    return row["counted"] is False and row["exclusion_reason"] == reason
+
+
 def _category(rec_r: PatchRecord, rec_p: PatchRecord, unshared_p: PatchRecord) -> None:
-    print("C  forum-category attribution")
+    print("C  the forum category never establishes product or edition")
     body = f"Since updating to {VER} our fillable forms will not save; the save dialog closes and the changes are lost."
     title = "Fillable forms will not save after the update"
+    acro_url = URL.replace("questions-12", "questions-9")
     c_reader = _candidate(title, body, "Acrobat Reader")
     check("C1 getTopics category title is carried on the candidate", c_reader.get("source_category") == "Acrobat Reader")
     check("C2 a topic without a category carries an empty one", _candidate(title, body, None).get("source_category") == "")
     row = _row(rec_r, c_reader)
-    check("C3 Reader-forum post naming no product, exact build, concrete failure: counted on Reader",
-          row["counted"] is True and row.get("matched_product_alias") == "acrobat reader (forum category)"
-          and row.get("applicability") == R, f"{row.get('exclusion_reason')} {row.get('matched_product_alias')}")
+    check("C3 Reader-forum post naming no product (exact build, concrete failure) is NOT counted on Reader",
+          _refused(row), f"{row.get('exclusion_reason')} {row.get('matched_product_alias')}")
     row = _row(rec_p, c_reader)
-    check("C4 the same Reader-forum post is the other edition on Pro (wrong_product)",
-          row["counted"] is False and row["exclusion_reason"] == "wrong_product", str(row["exclusion_reason"]))
-    c_acro = _candidate(title, body, "Acrobat", url=URL.replace("questions-12", "questions-9"))
+    check("C4 the same Reader-forum post is not counted on Pro either", _refused(row), str(row["exclusion_reason"]))
+    c_acro = _candidate(title, body, "Acrobat", url=acro_url)
     row = _row(rec_p, c_acro)
-    check("C5 Acrobat-forum post naming no product, shared build: counts on Pro through the shared-build rule",
-          row["counted"] is True and row.get("matched_product_alias") == "acrobat forum category (shared DC build)",
-          f"{row.get('exclusion_reason')} {row.get('matched_product_alias')}")
+    check("C5 Acrobat-forum post naming no product is NOT counted on Pro: the forum supplies no product",
+          _refused(row), f"{row.get('exclusion_reason')} {row.get('matched_product_alias')}")
     row = _row(rec_r, c_acro)
-    check("C5b the same Acrobat-forum post is NOT placed on Reader by the shared build (wrong_product)",
-          row["counted"] is False and row["exclusion_reason"] == "wrong_product",
+    check("C5b the same Acrobat-forum post is not counted on Reader", _refused(row),
           f"{row.get('exclusion_reason')} {row.get('matched_product_alias')}")
     row = _row(unshared_p, c_acro)
-    check("C6 Acrobat-forum post on a record that declares no shared build is refused (rule unchanged)",
-          row["counted"] is False and row["exclusion_reason"] == "generic_acrobat_without_edition",
-          str(row["exclusion_reason"]))
+    check("C6 the same post on a record that declares no shared build is refused the same way",
+          _refused(row), str(row["exclusion_reason"]))
     for words, cat, label in (
             (f"Adobe Pro {VER} freezes every time I add a text box.", "Acrobat", "Adobe Pro"),
             (f"The reader app crashes on start since {VER}.", "Acrobat", "reader"),
             (f"Standard 2020 build {VER} will not print any page.", "Acrobat", "Standard"),
             (f"After {VER} the PRO tools panel crashes the program.", "Acrobat Reader", "PRO in a Reader forum")):
         row_r, row_p = _row(rec_r, _candidate("Crash", words, cat)), _row(rec_p, _candidate("Crash", words, cat))
-        check(f"C7 an edition word the edition rules do not resolve keeps the refusal ({label})",
-              row_r["counted"] is False and row_p["counted"] is False
-              and row_r["exclusion_reason"] == row_p["exclusion_reason"] == "missing_product_attribution",
+        check(f"C7 an edition word the edition rules do not resolve stays refused in any forum ({label})",
+              _refused(row_r) and _refused(row_p),
               f"{row_r.get('exclusion_reason')} / {row_p.get('exclusion_reason')}")
     for cat in ("Acrobat SDK", "Acrobat Reader Mobile", "Enterprise & Teams", "Adobe Acrobat Sign", "Photoshop", ""):
         row = _row(rec_r, _candidate(title, body, cat))
-        check(f"C8 category {cat or '(none)'!r} attributes nothing",
-              row["counted"] is False and row["exclusion_reason"] == "missing_product_attribution",
-              str(row["exclusion_reason"]))
+        check(f"C8 category {cat or '(none)'!r} attributes nothing", _refused(row), str(row["exclusion_reason"]))
     pro_text = _candidate(title, f"Acrobat Pro {VER} will not save fillable forms; the save fails every time.",
                           "Acrobat Reader")
     check("C9 the category never overrules the text: an explicit Pro report in the Reader forum stays Pro",
           _row(rec_p, pro_text)["counted"] is True and _row(rec_r, pro_text)["exclusion_reason"] == "wrong_product")
-    check("C10 category keys are compared case- and space-insensitively",
-          ac.acrobat_category_attribution("  ACROBAT   reader ", "x", R) == ("edition", None))
-    row = _row(rec_r, _candidate(title, "Since the last update our fillable forms will not save.", "Acrobat Reader"))
-    check("C11 later gates still apply: no exact build -> missing_exact_patch_version_match",
-          row["exclusion_reason"] == "missing_exact_patch_version_match", str(row["exclusion_reason"]))
-    sibling = PatchRecord(R, SIBLING, rec_r.path, "2026-11-02T00:00:00Z", "current", "Adobe Acrobat Reader")
-    row = _row(sibling, _candidate("Rolled back", f"Forms broke on {VER}, so I went back to {SIBLING} and it works fine there.",
-                                   "Acrobat Reader"))
-    check("C12 later gates still apply: the build named as the working one is not counted on it",
-          row["counted"] is False and row["exclusion_reason"] in {
-              "version_named_but_working", "version_named_but_rollback_target",
-              "multiple_builds_named_target_not_blamed"}, str(row["exclusion_reason"]))
-    row = _row(rec_r, _candidate("How do I", f"How do I change the default zoom in {VER}?", "Acrobat Reader"))
-    check("C13 later gates still apply: a how-to question is not a report",
-          row["exclusion_reason"] == "not_a_real_issue_report", str(row["exclusion_reason"]))
-    old = _row(rec_r, _candidate(title, body, "Acrobat Reader", date="2026-11-01"))
-    check("C14 later gates still apply: a post dated before the release is refused",
-          old["counted"] is False, str(old["exclusion_reason"]))
+    foxit = _candidate("Printing broke", f"Foxit PDF Editor {VER} stopped printing; every print job fails.",
+                       "Acrobat Reader")
+    row = _row(rec_r, foxit)
+    check("C10 a post about another PDF app filed in the Reader forum is not counted on Reader",
+          _refused(row), f"{row.get('exclusion_reason')} {row.get('matched_product_alias')}")
+    # The reviewer's real case, as a synthetic sentence: "A-DC" is not a product the text rules know.
+    adc = _candidate("A-DC update issues", f"I just installed {VER}. A-DC now freezes when I try to insert a text box.",
+                     "Acrobat", url=acro_url)
+    check("C11 an Acrobat-forum post whose text names no known product ('A-DC') is counted on neither edition",
+          _refused(_row(rec_p, adc)) and _refused(_row(rec_r, adc)), str(_row(rec_p, adc)["exclusion_reason"]))
+    readerdc = _candidate("Crashes", f"ReaderDC crashes at launch on every PC since the {VER} update.", "Acrobat Reader")
+    check("C12 a Reader-forum post in a spelling the text rules do not know ('ReaderDC') stays refused: "
+          "the forum does not rescue it", _refused(_row(rec_r, readerdc)), str(_row(rec_r, readerdc)["exclusion_reason"]))
+    check("C13 the collector has no positive category path left (no category-to-edition map or attribution)",
+          not hasattr(ac, "acrobat_category_attribution") and not hasattr(ac, "ACROBAT_FORUM_CATEGORY_EDITIONS"))
+    edit = _candidate("Edit tool crashes", f"Since {VER} the Edit PDF tool crashes every time I add a text box.",
+                      "Acrobat", url=acro_url)
+    row = _row(rec_p, edit)
+    check("C14 a paid-feature post with no product word in the Acrobat forum is not counted on Pro",
+          _refused(row), str(row["exclusion_reason"]))
     # Levels 2/3 re-derive the edition from the TEXT. A category-only post that failed the build gate
     # must not reach the published tiers through the category: the tier authority still refuses it.
     refused = _row(rec_r, _candidate(title, "Since the last update our fillable forms will not save.", "Acrobat Reader"))
@@ -271,6 +277,45 @@ def _category(rec_r: PatchRecord, rec_p: PatchRecord, unshared_p: PatchRecord) -
                                         product_id=R, safety=ac)
     check("C15 Levels 2/3 do not inherit the category: the tier authority refuses a text with no product",
           tier_reason == "missing_product_attribution", tier_reason)
+
+
+def _invariance(rec_r: PatchRecord, rec_p: PatchRecord, unshared_p: PatchRecord) -> None:
+    print("I  the category can only refuse: no counted row depends on it")
+    acro_url = URL.replace("questions-12", "questions-9")
+    texts = (
+        f"Since updating to {VER} our fillable forms will not save; the save dialog closes and the changes are lost.",
+        f"Adobe Acrobat {VER}: Create PDF from Scanner hangs and the scanner stays locked until I restart.",
+        f"Acrobat Reader {VER} crashes when I open any fillable form.",
+        f"Acrobat Pro {VER} will not save fillable forms; the save fails every time.",
+        f"Acrobat Reader and Acrobat Pro {VER} both crash when I open any fillable form.",
+        f"Foxit PDF Editor {VER} stopped printing; every print job fails.",
+        f"I just installed {VER}. A-DC now freezes when I try to insert a text box.",
+    )
+    cats = (None, "", "Acrobat", "Acrobat Reader", "acrobat  READER", "Acrobat SDK", "Photoshop")
+    pairs = []
+    for text in texts:
+        for cat in cats:
+            for rec in (rec_r, rec_p, unshared_p):
+                with_cat = _row(rec, _candidate("Report", text, cat, url=acro_url))
+                without = _row(rec, _candidate("Report", text, None, url=acro_url))
+                pairs.append((text, cat, rec.product_id, with_cat, without))
+    gained = [(t[:30], c, p) for t, c, p, w, wo in pairs
+              if w["counted"] and not (wo["counted"] and w.get("matched_product_alias") == wo.get("matched_product_alias")
+                                       and w.get("applicability") == wo.get("applicability"))]
+    check(f"I1 every row that counts with its category counts identically without it ({len(pairs)} cases)",
+          not gained, str(gained[:3]))
+    named = sorted({str(w.get("matched_product_alias")) for _t, _c, _p, w, _wo in pairs
+                    if any(x in str(w.get("matched_product_alias") or "").lower() for x in ("forum", "category"))})
+    check("I2 no row's alias names the forum or the category", not named, str(named))
+    diffs = [(c, p, w["exclusion_reason"], wo.get("matched_product_alias")) for _t, c, p, w, wo in pairs
+             if bool(w["counted"]) != bool(wo["counted"])]
+    check("I3 the only effect of a category is to refuse a shared-build row on the edition its forum rules out",
+          bool(diffs) and all(not_counted_reason == "wrong_product" and alias == "acrobat (shared DC build)"
+                              and ac.acrobat_forum_rules_out(c, p)
+                              for c, p, not_counted_reason, alias in diffs), str(diffs[:3]))
+    check("I4 the matrix is not vacuous: it holds counted rows and forum refusals on both editions",
+          sum(1 for *_x, w, _wo in pairs if w["counted"]) >= 10
+          and {p for _c, p, _r, _a in diffs} == {R, P}, str({p for _c, p, _r, _a in diffs}))
 
 
 def _forum_rules_out(rec_r: PatchRecord, rec_p: PatchRecord) -> None:
@@ -295,8 +340,8 @@ def _forum_rules_out(rec_r: PatchRecord, rec_p: PatchRecord) -> None:
     edit = _candidate("Edit tool crashes", f"Since {VER} the Edit PDF tool crashes every time I add a text box.",
                       "Acrobat", url=acro_url)
     row = _row(rec_r, edit)
-    check("F3 category path: an Acrobat-forum post with no product word is not counted on Reader",
-          row["counted"] is False and row["exclusion_reason"] == "wrong_product", str(row["exclusion_reason"]))
+    check("F3 an Acrobat-forum post with no product word is not counted on Reader (no product in the text)",
+          _refused(row), str(row["exclusion_reason"]))
     for cat in (None, "", "Acrobat SDK", "Adobe Acrobat Sign"):
         cand = _candidate("Scanner hangs", paid, cat, url=acro_url)
         both = [_row(rec, cand) for rec in (rec_r, rec_p)]

@@ -1130,14 +1130,13 @@ auxsays/scripts/tests/test_acrobat_build_roles.py = 91
 # The search never asked for the build as Acrobat's Help > About box prints it ("2026.003.22110"),
 # although acceptance accepted that spelling; it now replaces a subset query, still 3 searches + 1 token
 # + 1 getTopics a record. The 20-topic budget goes first to hits whose title or opening post matched,
-# then to reply-only hits; an all-opening-post overflow is cut in query order. A post whose text names
-# no Acrobat product is read by its forum category ("Acrobat Reader" = Reader; "Acrobat" = paid
-# Acrobat, the shared-build rule decides); any edition word in the text keeps the refusal. The forum
-# also rules out the other edition for the shared-build fallback: an "Acrobat"-forum post is never
-# placed on Reader by it, a Reader-forum post never on Pro. Every later gate applies, and Levels 2/3
-# do not inherit the category. Offline replay on 5 recent builds x 2 editions: accepted 13 -> 18
-# (8 new rows from 8 posts; 0 blind-label rejects among the new acceptances).
-auxsays/scripts/tests/test_acrobat_discovery_yield.py = 52
+# then to reply-only hits; an all-opening-post overflow is cut in query order. The forum category never
+# establishes product or edition; it only stops the shared-build fallback placing a post on the edition
+# its forum rules out (invariance-tested: no counted row depends on it).
+auxsays/scripts/tests/test_acrobat_discovery_yield.py = 56
+
+# --- Acrobat: audited withdrawal of one stored paid-Acrobat row on Reader (pinned forum manifest) ---
+auxsays/scripts/tests/test_acrobat_forum_category_withdrawal.py = 28
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
