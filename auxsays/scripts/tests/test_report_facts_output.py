@@ -7,8 +7,8 @@ Every fixture is synthetic and opaque: rows carry made-up words ("zqab...") and 
   [S] schema: exact key sets, the closed set of kinds, bounded phrases and identifiers (no forbidden or verdict word,
       nothing the overview may not print), 2..MAX_ROWS rows per group keyed by the (product, version, id) triple, a
       per-row fingerprint, no group twice.
-  [C] canonical bytes: render is order-independent and the import refuses anything that is not its own render.
-  [R] the one reader, row by row: counted on THIS page now, by its triple; fingerprint equal to the row as stored now
+  [B] canonical bytes: render is order-independent and the import refuses anything that is not its own render.
+  [U] the one reader, row by row: counted on THIS page now, by its triple; fingerprint equal to the row as stored now
       (an edit to a cited row's text drops that row only); an identifier verbatim in the row's stored title or
       excerpt; separate reports only; at least two of them.
   [E] the explanation lines: the fixed templates, links only from the cited rows, an identifier an install-code line
@@ -207,9 +207,9 @@ def check_schema() -> None:
           rfo.all_errors(dup) == ["an observation listed twice"] and key(PAGE) not in idx["pages"], rfo.all_errors(dup))
 
 
-# --------------------------------------------------------------------------- [C]
+# --------------------------------------------------------------------------- [B]
 def check_canonical(tmp: Path) -> None:
-    section("[C] canonical bytes and the import")
+    section("[B] canonical bytes and the import")
     a = doc([obs(PAGE, "symptom", "label_two", ROWS[:3]), obs(PAGE, "identifier", TOKEN, ROWS[:2]),
              obs(rec(ver="2.0"), "symptom", "label_one", [row(7, ver="2.0"), row(8, ver="2.0")])])
     b = copy.deepcopy(a)
@@ -219,7 +219,7 @@ def check_canonical(tmp: Path) -> None:
     b["vocabulary"] = dict(reversed(list(b["vocabulary"].items())))
     text = render_doc(a)
     again = yaml.load(text, Loader=yaml.SafeLoader)
-    check("C1 render is one layout whatever the input order, and parses back to a valid file that renders the same",
+    check("B1 render is one layout whatever the input order, and parses back to a valid file that renders the same",
           text == render_doc(b) and rfo.all_errors(again) == [] and render_doc(again) == text)
     now = datetime(2026, 12, 2, tzinfo=timezone.utc)
     ok = imp.observation_candidate_errors(text.encode("utf-8"), now=now)
@@ -243,7 +243,7 @@ def check_canonical(tmp: Path) -> None:
            "size": imp.observation_candidate_errors(b"x" * (imp.MAX_BYTES + 1), now=now) == ["too_large"],
            "empty": imp.observation_candidate_errors(b"", now=now) == ["empty"],
            "utf8": imp.observation_candidate_errors(b"\xff\xfe", now=now) == ["not_utf8"]}
-    check("C2 the import accepts exactly its own render and refuses by reason code (comment, future stamp, private "
+    check("B2 the import accepts exactly its own render and refuses by reason code (comment, future stamp, private "
           "name, group twice, bad group, bad header, unparsable, too deep, too large, empty, not UTF-8)",
           all(res.values()), res)
     target = tmp / "installed.yml"
@@ -254,7 +254,7 @@ def check_canonical(tmp: Path) -> None:
     first = imp.install(newer, target, now=now, checker=imp.observation_candidate_errors)
     back = imp.install(older, target, now=now, checker=imp.observation_candidate_errors)
     same = imp.install(newer, target, now=now, checker=imp.observation_candidate_errors)
-    check("C3 install writes a valid newer file, refuses an older one and leaves the installed bytes untouched",
+    check("B3 install writes a valid newer file, refuses an older one and leaves the installed bytes untouched",
           first == (imp.INSTALLED, []) and back == (imp.REFUSED, ["older_than_installed"])
           and same == (imp.UNCHANGED, []) and target.read_bytes() == newer.read_bytes(), str((first, back, same)))
     script = _SCRIPTS / "import_assessment_output.py"
@@ -262,7 +262,7 @@ def check_canonical(tmp: Path) -> None:
     bad.write_text("# x\n" + newer.read_text(encoding="utf-8"), encoding="utf-8")
     runs = [subprocess.run([sys.executable, str(script), "--observations", "--check-only", "--candidate", str(p)],
                            capture_output=True, text=True, cwd=str(_REPO)) for p in (newer, bad)]
-    check("C4 the script itself (run as a bare script) checks an observations file: exit 0 valid, 1 refused, fixed "
+    check("B4 the script itself (run as a bare script) checks an observations file: exit 0 valid, 1 refused, fixed "
           "status lines only",
           [r.returncode for r in runs] == [0, 1]
           and runs[0].stdout.strip() == "OBSERVATIONS_IMPORT_STATUS: valid"
@@ -270,26 +270,26 @@ def check_canonical(tmp: Path) -> None:
           str([(r.returncode, r.stdout, r.stderr[-300:]) for r in runs]))
 
 
-# --------------------------------------------------------------------------- [R]
+# --------------------------------------------------------------------------- [U]
 def labels_of(found_obs: list) -> list:
     return [(o["kind"], o["label"], [r["id"] for r in o["rows"]]) for o in found_obs]
 
 
 def check_reader() -> None:
-    section("[R] the one reader")
+    section("[U] the one reader")
     base = found([obs(PAGE, "symptom", "label_one", ROWS[:3])])
     full = rfo.observations_for(PAGE, ROWS, base)
-    check("R0 a group whose rows are all counted, unchanged and separate is read whole",
+    check("U0 a group whose rows are all counted, unchanged and separate is read whole",
           labels_of(full) == [("symptom", "label_one", [r["id"] for r in ROWS[:3]])], labels_of(full))
     uncounted = rfo.observations_for(PAGE, [ROWS[0], ROWS[1], ROWS[3], ROWS[4]], base)
     gone = rfo.observations_for(PAGE, [ROWS[0], ROWS[3], ROWS[4]], base)
-    check("R1 counted-only: a cited row no longer counted on the page is dropped (3 -> 2), and below two separate "
+    check("U1 counted-only: a cited row no longer counted on the page is dropped (3 -> 2), and below two separate "
           "reports the group is gone",
           labels_of(uncounted) == [("symptom", "label_one", [ROWS[0]["id"], ROWS[1]["id"]])] and gone == [],
           str((labels_of(uncounted), labels_of(gone))))
     other_page = rec(ver="2.0")
     there = rfo.observations_for(other_page, ROWS, base)
-    check("R2 a group belongs to its own page: the same counted rows on another page's key give nothing", there == [])
+    check("U2 a group belongs to its own page: the same counted rows on another page's key give nothing", there == [])
     reader, pro = "zq-reader", "zq-pro"
     reader_rows = [row(i, pid=reader) for i in (1, 2)]
     pro_rows = [dict(r, product_id=pro) for r in reader_rows]  # the same ids under the other product
@@ -297,7 +297,7 @@ def check_reader() -> None:
     on_reader = rfo.observations_for(rec(pid=reader), reader_rows, idx)
     with_pro_rows = rfo.observations_for(rec(pid=reader), pro_rows, idx)
     beside = rfo.observations_for(rec(pid=reader), pro_rows + reader_rows, idx)
-    check("R3 rows are keyed by the (product, version, id) triple: the same ids under another product are not these "
+    check("U3 rows are keyed by the (product, version, id) triple: the same ids under another product are not these "
           "rows, and stored beside them they do not hide them",
           len(on_reader) == 1 and with_pro_rows == [] and labels_of(beside) == labels_of(on_reader),
           str((labels_of(on_reader), labels_of(with_pro_rows), labels_of(beside))))
@@ -308,7 +308,7 @@ def check_reader() -> None:
     outside = [dict(r, severity="high") for r in ROWS]
     res = (labels_of(rfo.observations_for(PAGE, edited, base)),
            labels_of(rfo.observations_for(PAGE, elsewhere, base)), labels_of(rfo.observations_for(PAGE, outside, base)))
-    check("R4 per-row staleness: an edit to a cited row's stored text drops that row only; an edit to an uncited row "
+    check("U4 per-row staleness: an edit to a cited row's stored text drops that row only; an edit to an uncited row "
           "or to a field outside the fingerprint changes nothing",
           res[0] == [("symptom", "label_one", [ROWS[0]["id"], ROWS[2]["id"]])] and res[1] == labels_of(full)
           and res[2] == labels_of(full), res)
@@ -317,7 +317,7 @@ def check_reader() -> None:
     dd = [rfo.observations_for(PAGE, rs, found([obs(PAGE, "symptom", "label_one", rs)])) for rs in (same_text, same_url)]
     three = [row(1), row(2, url=ROWS[0]["source_url"]), row(3)]
     kept = rfo.observations_for(PAGE, three, found([obs(PAGE, "symptom", "label_one", three)]))
-    check("R5 dedup: two rows with the same stored excerpt fact, or the same report link, are one report (k=1): no "
+    check("U5 dedup: two rows with the same stored excerpt fact, or the same report link, are one report (k=1): no "
           "group; beside a third report the copy is dropped and the other two stand",
           dd == [[], []] and labels_of(kept) == [("symptom", "label_one", [three[0]["id"], three[2]["id"]])],
           str(([labels_of(x) for x in dd], labels_of(kept))))
@@ -327,13 +327,13 @@ def check_reader() -> None:
                                              [row(1, ver="3.0"), row(2, ver="3.0")])]))
     stale_pair = [ROWS[0], ef.with_facts(dict(ROWS[1], report_title="zqchanged title"))]
     pair = rfo.observations_for(PAGE, stale_pair, found([obs(PAGE, "symptom", "label_one", ROWS[:2])]))
-    check("R6 the k >= 2 negative control: a page with one counted row, or a pair with one stale row, gains nothing",
+    check("U6 the k >= 2 negative control: a page with one counted row, or a pair with one stale row, gains nothing",
           single == [] and pair == [] and small and rfo.MIN_ROWS == pd.EXPLAIN_MIN_ROWS == 2)
     tok_rows = [row(1, token=TOKEN), row(2, token=TOKEN.lower()), row(3), row(4, token=TOKEN + "X"),
                 row(5, parent=f"zqparent {TOKEN}")]
     idx = found([obs(PAGE, "identifier", TOKEN, tok_rows)])
     got = rfo.observations_for(PAGE, tok_rows, idx)
-    check("R7 an identifier is kept only in rows whose stored title or excerpt shows it verbatim as a whole token "
+    check("U7 an identifier is kept only in rows whose stored title or excerpt shows it verbatim as a whole token "
           "(any case): absent, part of a longer token, or only in another field, the row is dropped",
           labels_of(got) == [("identifier", TOKEN, [tok_rows[0]["id"], tok_rows[1]["id"]])], labels_of(got))
     rows8 = [row(1, token=TOKEN), row(2, token=TOKEN)] + [row(i) for i in range(3, 9)]
@@ -341,7 +341,7 @@ def check_reader() -> None:
                  obs(PAGE, "symptom", "label_three", rows8[:3]), obs(PAGE, "symptom", "label_four", rows8[:4]),
                  obs(PAGE, "identifier", TOKEN, rows8[:2])])
     order = [(o["label"], len(o["rows"])) for o in rfo.observations_for(PAGE, rows8, idx)]
-    check("R8 the reader orders groups by most reports, then kind, then label",
+    check("U8 the reader orders groups by most reports, then kind, then label",
           order == [("label_two", 5), ("label_four", 4), ("label_three", 3), (TOKEN, 2), ("label_one", 2)], order)
 
 
