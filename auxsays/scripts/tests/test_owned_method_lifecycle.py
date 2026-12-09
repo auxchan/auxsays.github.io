@@ -169,6 +169,10 @@ MODE_FLAGS: dict[str, tuple[str, frozenset]] = {
     "AUXSAYS_POWERPOINT_REDDIT_FALLBACK": ("true", frozenset({(PPT, "reddit_search")})),
     "AUXSAYS_ENABLE_WINDOWS_ELEVENFORUM_DISCOVERY": ("true", frozenset(
         {(WINDOWS, "elevenforum_windows_listing")})),
+    # Switches the site-search stage INSIDE the owned sitemap method (a staged sub-step with no row of
+    # its own); it never turns the sitemap method itself on or off. Set by no workflow today.
+    "AUXSAYS_ENABLE_WINDOWS_TECHCOMMUNITY_SEARCH": ("true", frozenset(
+        {(WINDOWS, "techcommunity_windows_sitemap")})),
 }
 TUNING = frozenset({
     # Order only: "0" tries a role's methods in declared order instead of history order. It cannot
