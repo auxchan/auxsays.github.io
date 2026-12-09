@@ -179,8 +179,12 @@
     (three times for one community on a Premiere patch page) and dated a check that never ran.
     Disabled rows are collected here, each public family once, and stated in one line after the
     rows that did run. The family names come from the same fail-closed mapping as the other rows.
+    A family with at least one route that ran is NOT listed as switched off: its own row already
+    states what happened, and naming it again under "not run" told readers the same community both
+    completed and was not run. Only families with no route that ran are listed.
   {%- endcomment -%}
   {%- assign mon_off_families = '' -%}
+  {%- assign mon_on_families = '' -%}
   <ul class="update-monitoring-methods">
   {%- for m in mon_rows -%}
   {%- assign m_ver2 = m.update_version | append: '' -%}
@@ -239,12 +243,17 @@
   {%- assign m_family_key = '|' | append: m_family | append: '|' -%}
   {%- unless mon_off_families contains m_family_key -%}{%- assign mon_off_families = mon_off_families | append: m_family_key -%}{%- endunless -%}
   {%- else -%}
+  {%- assign m_on_key = '|' | append: m_family | append: '|' -%}
+  {%- unless mon_on_families contains m_on_key -%}{%- assign mon_on_families = mon_on_families | append: m_on_key -%}{%- endunless -%}
   <li class="update-monitoring-method update-monitoring-method--{{ m_status2 | replace: '_', '-' }}"><span class="update-monitoring-method__id">{{ m_family | escape }}</span> <span class="update-monitoring-method__state">{{ m_expl }}</span>{% if m_checked != '' %} <span class="update-monitoring-method__checked">last checked {{ m_checked }}</span>{% endif %}</li>
   {%- endif -%}
   {%- endif -%}
   {%- endfor -%}
-  {%- if mon_off_families != '' -%}
-  {%- assign mon_off_list = mon_off_families | remove_first: '|' | split: '||' -%}  <li class="update-monitoring-method update-monitoring-method--disabled"><span class="update-monitoring-method__id">Switched off</span> <span class="update-monitoring-method__state">Methods not run for: {% for f in mon_off_list %}{% assign f_clean = f | remove: '|' %}{{ f_clean | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></li>
+  {%- assign mon_off_only = '' -%}
+  {%- assign mon_off_all = mon_off_families | remove_first: '|' | split: '||' -%}
+  {%- for f in mon_off_all -%}{%- assign f_name = f | remove: '|' -%}{%- assign f_key = '|' | append: f_name | append: '|' -%}{%- unless mon_on_families contains f_key -%}{%- assign mon_off_only = mon_off_only | append: f_key -%}{%- endunless -%}{%- endfor -%}
+  {%- if mon_off_only != '' -%}
+  {%- assign mon_off_list = mon_off_only | remove_first: '|' | split: '||' -%}  <li class="update-monitoring-method update-monitoring-method--disabled"><span class="update-monitoring-method__id">Switched off</span> <span class="update-monitoring-method__state">Methods not run for: {% for f in mon_off_list %}{% assign f_clean = f | remove: '|' %}{{ f_clean | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></li>
   {%- endif -%}
   </ul>
   {%- endif -%}

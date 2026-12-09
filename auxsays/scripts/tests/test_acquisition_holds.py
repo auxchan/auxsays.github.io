@@ -143,6 +143,149 @@ class Tree:
         shutil.rmtree(self.root, ignore_errors=True)
 
 
+AUX = REPO / "auxsays"
+HELD_MID = "elgato_help_center_issue_notice_listing"
+NOTICE_TITLE = "Fixture notice: capture stutters after a driver update"
+NOTICE_URL = "https://help.example.test/fixture-notice-4k"
+SIGNALS_FIXTURE = {
+    "sources": [{"source_id": "elgato-help-center", "vendor": "Elgato", "source_name": "Elgato Help Center",
+                 "kind": "vendor_issue_notice", "products": ["elgato-4k-capture-utility"],
+                 "health": {"method_id": HELD_MID, "status": "success", "checked_at": "2026-12-09T06:00:00Z"}}],
+    "signals": [{"signal_id": "fixture:1", "product_id": "elgato-4k-capture-utility", "state": "active",
+                 "kind": "vendor_issue_notice", "version_scope": "product", "named_version": "",
+                 "title": NOTICE_TITLE, "source_url": NOTICE_URL, "source_published_at": "2025-12-22T21:42:45Z",
+                 "source_edited_at": "2025-12-22T21:42:45Z"}],
+}
+HOLD_STATES = {
+    "held": {"holds": {HELD_MID: {"held": True, "public_status": "Elgato notice monitoring is paused pending permission."}}},
+    "lifted": {"holds": {HELD_MID: {"held": False, "public_status": "Elgato notice monitoring is paused pending permission."}}},
+    # an entry that names the method but has no `held` key at all must still hold
+    "no_held_key": {"holds": {HELD_MID: {"since": "2026-12-09", "reason": "permission_pending"}}},
+}
+
+
+def _text(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+
+
+def _renderer():
+    """The ruby + liquid harness the known-issue suite already uses (CI pins liquid 4.0.4)."""
+    tests_dir = str(SCRIPTS / "tests")
+    if tests_dir not in sys.path:
+        sys.path.insert(0, tests_dir)
+    import test_official_notes_known_issue as harness  # noqa: E402
+    return harness.render_many
+
+
+def _monitoring_row(method_id: str, status: str) -> dict:
+    return {"product_id": "fixture-product", "update_version": "1.0", "target_build": "", "method_id": method_id,
+            "source_type": method_id, "status": status, "last_run": "2026-12-08T00:00:00Z"}
+
+
+def render_public_pages() -> None:
+    """F: RENDER the shipped templates with the liquid gem. A string search of the template source
+    cannot see a deleted assignment or an inverted condition; the rendered page can. No ruby or no
+    liquid is a FAIL, never a skip: these are the only guarantees that the held pages say what they say."""
+    print("F  the public pages while held (rendered with the liquid gem)")
+    includes = str(AUX / "_includes")
+    layout = (AUX / "_layouts" / "aux-patch-product.html").read_text(encoding="utf-8")
+    # the shipped Coverage element itself, rendered whole (other elements also carry the attribute)
+    cov_line = next((ln for ln in layout.splitlines()
+                     if "data-coverage-prose><strong>Coverage:</strong>" in ln), "")
+    sig_call = "{% include aux-product-signals.html product_id=page.product_id %}"
+    mon_call = ("{% include monitoring-status.html mode='full' product_id=page.product_id version=page.version "
+                "target_build=page.target_build published_at=page.published_at report_count=page.report_count %}")
+    mon_page = {"product_id": "fixture-product", "version": "1.0", "target_build": "",
+                "published_at": "2026-12-01T00:00:00Z", "report_count": 0}
+    mon_sets = {
+        # three routes of one switched-off family beside one family that ran
+        "one_family_off": [_monitoring_row("adobe_community_algolia_search", "success"),
+                           _monitoring_row("reddit_search", "disabled"),
+                           _monitoring_row("reddit_listing", "disabled"),
+                           _monitoring_row("reddit_recheck", "disabled")],
+        # a family with a route that ran AND a retired route, beside a wholly switched-off family
+        "ran_and_retired": [_monitoring_row("adobe_community_algolia_search", "success"),
+                            _monitoring_row("adobe_community_search", "disabled"),
+                            _monitoring_row("creativecow_search", "disabled")],
+        # every switched-off route belongs to a family that ran
+        "none_off_only": [_monitoring_row("adobe_community_algolia_search", "success"),
+                          _monitoring_row("adobe_community_search", "disabled")],
+    }
+    order: list[tuple[str, str]] = []
+    cases: list[dict] = []
+    for state, holds in HOLD_STATES.items():
+        site = {"time": "2026-12-09T12:00:00Z", "data": {"product_signals": SIGNALS_FIXTURE, "acquisition_holds": holds}}
+        for kind, template in (("signals", sig_call), ("coverage", cov_line)):
+            order.append((kind, state))
+            cases.append({"template": template, "page": {"product_id": "elgato-4k-capture-utility"},
+                          "site": site, "includes": includes})
+    for name, rows in mon_sets.items():
+        order.append(("monitoring", name))
+        cases.append({"template": mon_call, "page": mon_page, "includes": includes,
+                      "site": {"time": "2026-12-09T12:00:00Z", "data": {"evidence_method_health": {"methods": rows}}}})
+    try:
+        out = _renderer()(cases) if cov_line else None
+    except Exception as exc:  # noqa: BLE001 -- an unusable harness is a failure, reported as one
+        out, err = None, repr(exc)
+    else:
+        err = "ruby/liquid unavailable" if out is None else ""
+    if not cov_line:
+        err = "no data-coverage-prose line in _layouts/aux-patch-product.html"
+    r = dict(zip(order, out or []))
+    bad = [k for k, v in r.items() if v.startswith("RENDER-ERROR")]
+    if out is None or bad:
+        why = err or f"render errors: {[(k, r[k][:200]) for k in bad]}"
+        for n in range(1, 10):
+            check(f"F{n} could not render the public pages: {why}", False,
+                  "install ruby and the liquid gem (CI pins liquid 4.0.4)")
+        return
+
+    def notices_hidden(html: str) -> bool:
+        t = _text(html)
+        return (NOTICE_TITLE not in html and NOTICE_URL not in html and "active notice" not in t
+                and "paused pending permission" in t and "not shown" in t
+                and "This does not mean the app has no problems" in t)
+
+    sig_held, sig_lifted, sig_nokey = (r[("signals", s)] for s in HOLD_STATES)
+    check("F1 a held Elgato page lists no captured notice and says monitoring is paused pending permission",
+          notices_hidden(sig_held), _text(sig_held)[:300])
+    check("F2 control: with the hold lifted the same data lists the notice (the render is not vacuous)",
+          NOTICE_TITLE in sig_lifted and "1 active notice from Elgato" in _text(sig_lifted)
+          and "paused" not in _text(sig_lifted), _text(sig_lifted)[:300])
+    check("F3 a hold entry with no `held` key holds: no notice, paused pending permission",
+          notices_hidden(sig_nokey), _text(sig_nokey)[:300])
+
+    held_says = "Elgato notice monitoring is paused pending permission"
+    unheld_says = "only Elgato's own issue notices are checked"
+    cov_held, cov_lifted, cov_nokey = (_text(r[("coverage", s)]) for s in HOLD_STATES)
+    check("F4 the held coverage line says notice monitoring is paused, never that notices are checked",
+          held_says in cov_held and unheld_says not in cov_held, cov_held[-300:])
+    check("F5 control: with the hold lifted the coverage line says the notices are checked",
+          unheld_says in cov_lifted and "paused" not in cov_lifted, cov_lifted[-300:])
+    check("F6 a hold entry with no `held` key holds on the coverage line too",
+          held_says in cov_nokey and unheld_says not in cov_nokey, cov_nokey[-300:])
+
+    def off_items(html: str) -> list[str]:
+        return [_text(li) for li in re.findall(r"<li class=\"[^\"]*\">.*?</li>", html, flags=re.S)
+                if "Switched off" in _text(li)]
+
+    one = r[("monitoring", "one_family_off")]
+    one_off = off_items(one)
+    check("F7 three switched-off routes of one family are ONE statement naming the family once, undated",
+          len(one_off) == 1 and one_off[0] == "Switched off Methods not run for: Reddit"
+          and _text(one).count("Reddit") == 1 and "Method disabled" not in one
+          and "Adobe Support Community Completed" in _text(one), (one_off, _text(one)[-400:]))
+    both = r[("monitoring", "ran_and_retired")]
+    both_off = off_items(both)
+    check("F8 a family with a route that ran is never also listed as not run; a wholly switched-off family is",
+          len(both_off) == 1 and both_off[0] == "Switched off Methods not run for: Creative COW forum"
+          and _text(both).count("Adobe Support Community") == 1, (both_off, _text(both)[-400:]))
+    none = r[("monitoring", "none_off_only")]
+    check("F9 when every switched-off route's family ran, no 'Switched off' line is printed",
+          off_items(none) == [] and "Switched off" not in none and "Adobe Support Community Completed" in _text(none),
+          _text(none)[-400:])
+
+
 def run() -> int:
     holds_text = ah.HOLDS_PATH.read_text(encoding="utf-8")
     lifted_text = re.sub(r"(?m)^(\s+held:\s*)true\s*$", r"\1false", holds_text)
@@ -260,32 +403,12 @@ def run() -> int:
     finally:
         tree.close()
 
-    print("F  the public pages while held")
-    include = (REPO / "auxsays" / "_includes" / "aux-product-signals.html").read_text(encoding="utf-8")
-    code = re.sub(r"\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}", "", include, flags=re.S)
-    held_branch = code[code.find("{%- if psi_hold -%}"):code.find("{%- else -%}", code.find("{%- if psi_hold -%}"))]
-    check("F1 the notices card reads the hold before it reads any signal",
-          0 <= code.find("site.data.acquisition_holds.holds[psi_mid]") < code.find("site.data.product_signals.signals"))
-    check("F2 the held card lists no notice and says monitoring is paused pending permission",
-          held_branch != "" and "psi_active" not in held_branch and "site.data.product_signals" not in held_branch
-          and "notice monitoring paused" in held_branch and "psi_hold.public_status" in held_branch
-          and "not shown" in held_branch and "This does not mean the app has no problems" in held_branch,
-          held_branch[:300])
-    check("F3 a hold whose `held` is anything but false counts as held in the template",
-          "psi_hold_entry.held != false" in code and "blank" not in code)
-    layout = (REPO / "auxsays" / "_layouts" / "aux-patch-product.html").read_text(encoding="utf-8")
-    check("F4 the coverage sentence says notice monitoring is paused pending permission, not 'not checked yet'",
-          "notice monitoring is paused pending permission" in layout
-          and layout.find("{% if psi_cov_hold %}") < layout.find("they have not been checked yet"))
+    render_public_pages()
     vki = (REPO / "auxsays" / "_includes" / "aux-vendor-known-issues.html").read_text(encoding="utf-8")
-    check("F5 the product-scope Vendor Known Issues card names what it covers (update-level lists), so it "
+    check("F10 the product-scope Vendor Known Issues card names what it covers (update-level lists), so it "
           "cannot contradict a product-level notice card",
           "official known-issues list for this product's tracked updates" in vki
           and "{% elsif vki_scope == 'product' %}No vendor known-issues list captured" in vki)
-    mon = (REPO / "auxsays" / "_includes" / "monitoring-status.html").read_text(encoding="utf-8")
-    check("F6 switched-off methods are one statement, each family once, with no 'last checked' date",
-          "{%- if m_status2 == 'disabled' -%}" in mon and "unless mon_off_families contains m_family_key" in mon
-          and mon.count('<span class="update-monitoring-method__id">Switched off</span>') == 1)
 
     total = RESULTS["pass"] + RESULTS["fail"]
     print("=" * 74)
