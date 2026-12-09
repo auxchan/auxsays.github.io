@@ -48,6 +48,8 @@ WHAT IT CHECKS, on the built site. ERROR blocks the deploy; WARN is printed and 
                    eyebrow, and the row's line is a word-for-word prefix of that page's verdict line.
                    Every row sits in the group of its own verdict, and every finding anchor on the homepage
                    is one this check parsed (markup drift fails closed, never "0 rows checked").
+                   A row tagged "Superseded by X" links a page whose historical line names X, and a page
+                   that prints a historical line has a tagged row (both ways).
   MOJIBAKE  WARN   a title, description, h1 or JSON-LD value carrying the UTF-8-read-as-cp1252
                    pattern ("â€™"). Heuristic, so it never blocks: a source may publish such text.
 
@@ -111,6 +113,10 @@ FINDING_LINE_RE = re.compile(r'<span class="home-finding__line" data-finding-lin
 FINDING_GROUP_RE = re.compile(r'<div class="home-findings-group" data-home-findings-group="([^"]*)">(.*?)</ul>', re.S)
 PAGE_VERDICT_RE = re.compile(r'<span class="update-decision-eyebrow">AUXSAYS verdict</span>\s*<strong>(.*?)</strong>'
                              r'(?:\s*<span class="update-decision-scope">(.*?)</span>)?', re.S)
+# A homepage row's supersession tag, and the patch page's own historical line it must agree with.
+FINDING_SUPERSEDED_RE = re.compile(r'<span class="home-finding__superseded" data-finding-superseded>Superseded by '
+                                   r'(.*?)</span>', re.S)
+PAGE_HISTORY_RE = re.compile(r'<p class="update-decision-history" data-decision-history>(.*?)</p>', re.S)
 PAGE_LINE_RE = re.compile(r'<p class="update-decision-recommendation(?: update-decision-continued)?">(.*?)</p>', re.S)
 RATING_TYPES = {"Review", "Rating", "AggregateRating"}
 LASTMOD_TAG_RE = re.compile(r"<url>\s*<loc>([^<]*)</loc>\s*(?:<lastmod>([^<]*)</lastmod>)?", re.S)
@@ -388,6 +394,16 @@ def finding_problems(home_raw: str, files: dict[str, Path]) -> tuple[list[str], 
         if page_verdict != verdict or page_scope != _text(scope):
             problems.append(f"FINDINGS {href}: the homepage says {verdict!r} {scope!r}, its page says "
                             f"{page_verdict!r} {page_scope!r}")
+        tag_m = FINDING_SUPERSEDED_RE.search(inner)
+        tag = _text(tag_m.group(1)) if tag_m else ""
+        history_m = PAGE_HISTORY_RE.search(raw)
+        history = _text(history_m.group(1)) if history_m else ""
+        if tag and (not history or f", {tag}" not in history):
+            problems.append(f"FINDINGS {href}: the homepage tags it superseded by {tag!r}, but its page's historical "
+                            f"line does not say so ({history[:80]!r})")
+        elif history and not tag:
+            problems.append(f"FINDINGS {href}: its page says it is a superseded release, but its homepage row carries "
+                            "no superseded tag")
         stem = line[:-1] if line.endswith(".") else line
         if not stem or not page_line.startswith(stem):
             problems.append(f"FINDINGS {href}: the homepage line {line[:80]!r} is not how its page's verdict line "

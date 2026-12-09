@@ -273,10 +273,11 @@ def run() -> int:
                                "source_type": "blackmagic_forum", "source_url": f"https://reports.test/d/{i}",
                                "report_title": "21.0.1 fails to install with error 0x800f0983",
                                "report_text_excerpt": f"installer error 0x800f0983 machine {i}"}) for i in (1, 2)]
-    check("E7 Acrobat: the specific installer code (never the generic Exit Code 7) in two install rows gives the "
-          "version-worded line; DaVinci (no install reader) never gets one",
+    check("E7 Acrobat: the specific installer code in two install rows gives the version-worded line, stated under "
+          "the installer's own Exit Code 7 (as the reviewed finding names it); DaVinci (no install reader) never gets one",
           texts(ae, "What breaks") == [
-              "2 of the 2 counted reports say installing this version fails with installer error DW003."]
+              "2 of the 2 counted reports say installing this version fails with installer Exit Code 7, listing "
+              "specific error DW003."]
           and texts(explain(dav, dav_rows)) == [NE, NE, NE], (texts(ae), texts(explain(dav, dav_rows))))
 
     recs = line_records()

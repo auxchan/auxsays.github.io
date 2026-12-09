@@ -45,7 +45,10 @@
                            rests on, as a plain deep link with an AUXSAYS label and the date it was
                            verified (G66); '' for every other verdict. A link only, never its text
   The INSUFFICIENT DATA lines below are lib/patch_decision.public_body's, character for character;
-  test_growth3_verdict_policy renders this file against Python over every page.
+  test_growth3_verdict_policy renders this file against Python over every page. On a page a later release on its
+  own track supersedes (the evidence overview projection's currency.historical, written from
+  lib/evidence_overview.superseded_map) the closing instruction takes its historical form, exactly as
+  public_body words it with superseded set: the verdict and the count are the same either way.
 
   No literal Liquid tag appears in this comment on purpose: a comment block still parses tags.
 {%- endcomment -%}
@@ -82,6 +85,14 @@
     {%- if pvg_row_scope == '' and pvg_row_verdict == 'WAIT' and pvg_row_reason_code == 'high_report_volume' and pvg_row_label == 'Volume-based precaution' -%}{%- assign pvg_printed = true -%}{%- assign pvg_volume = true -%}{%- endif -%}
   {%- endif -%}
 {%- endif -%}
+{%- assign pvg_historical = site.data.evidence_overview_projection.pages[pvg_key].currency.historical | default: false -%}
+{%- if pvg_historical == true -%}
+  {%- assign pvg_tail_one = 'If you still run this version and it matches your setup, test before relying on it.' -%}
+  {%- assign pvg_tail_many = 'If you still run this version and one matches your setup, test before relying on it.' -%}
+{%- else -%}
+  {%- assign pvg_tail_one = 'If it matches your setup, test before relying on this update.' -%}
+  {%- assign pvg_tail_many = 'If one matches your setup, test before relying on this update.' -%}
+{%- endif -%}
 {%- if pvg_printed -%}
   {%- assign gate_label = pvg_row_verdict -%}
   {%- assign gate_scope = pvg_row_scope -%}
@@ -103,8 +114,8 @@
     {%- endif -%}
   {%- endif -%}
 {%- elsif pvg_count == 1 -%}
-  {%- capture gate_body -%}No verdict yet: one user report is matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, and one report does not show a pattern. If it matches your setup, test before relying on this update.{%- endcapture -%}
+  {%- capture gate_body -%}No verdict yet: one user report is matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, and one report does not show a pattern. {{ pvg_tail_one }}{%- endcapture -%}
 {%- elsif pvg_count > 1 -%}
   {%- assign pvg_volume_products = "adobe-acrobat-pro,adobe-acrobat-reader,adobe-premiere-pro,comfyui,microsoft-powerpoint,microsoft-teams,microsoft-windows-11,nvidia-geforce-game-ready,nvidia-studio-driver,obs-studio" | split: "," -%}
-  {%- capture gate_body -%}No verdict yet: {{ pvg_count }} user reports are matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products, at 30 or more separate accepted reports{% unless pvg_volume_products contains pvg_record.product_id %}; this product is not one of them{% endunless %}. If one matches your setup, test before relying on this update.{%- endcapture -%}
+  {%- capture gate_body -%}No verdict yet: {{ pvg_count }} user reports are matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products, at 30 or more separate accepted reports{% unless pvg_volume_products contains pvg_record.product_id %}; this product is not one of them{% endunless %}. {{ pvg_tail_many }}{%- endcapture -%}
 {%- endif -%}

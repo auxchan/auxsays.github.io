@@ -98,7 +98,7 @@ entries:
     verdict: TEST FIRST
     reason_class: corroborated_install_problem
     scope: when installing it
-    reason: Three users independently report that installing this version fails with installer Exit Code 7.
+    reason: Three reports say that installing this version fails with installer Exit Code 7.
     evidence:
       - id: acrobat-15-010-20056-adobe-community-bug-report-https-community-adobe-com-questions-617-cannot-install-adobe-acrobat-dc-for-mac-467906
         source_url: https://community.adobe.com/questions-617/cannot-install-adobe-acrobat-dc-for-mac-467906

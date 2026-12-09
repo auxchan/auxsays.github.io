@@ -768,6 +768,13 @@ auxsays/scripts/tests/test_known_issue_applicability.py = 30
 # The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
 # status authority (never "checked" for a refused source); in-suite mutants. Needs ruby + liquid.
 auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9
+# A release that a later release on its own track supersedes keeps its verdict, scope, rule and counts byte-identical;
+# only its closing instruction takes a historical form (Python and the Liquid gate one sentence), under any build
+# clock. An install-code group that is part of a larger group prints inside it, never as a second problem (the
+# checker refuses the separate line and a wrong parent); the Reader twin is unchanged; a reviewed finding is named
+# only where its own reports support it, an unsupported name is a QA warning (never an error, the verdict still
+# prints); the homepage's superseded tag agrees with the page's historical line both ways.
+auxsays/scripts/tests/test_truthful_presentation.py = 40
 
 # Premiere discovery ROUTING, and the health semantics that keep it honest. The nine-method flat
 # loop cost 546.8s over 219 HTTP requests for two records; wayback alone was 408.5s and reddit
@@ -1271,7 +1278,7 @@ auxsays/scripts/tests/test_product_page_layout.py = 54
 # 73 -> 83 (R3-SEO): [F] "What AUXSAYS found" lists exactly the pages printing an actionable verdict with their own
 # verdict, scope and first sentence (F1-F8), a multi-line reason is cut without glued words (F9), and the deploy
 # check's own FINDING_RE parses every rendered row (F10).
-auxsays/scripts/tests/test_homepage_signals.py = 83
+auxsays/scripts/tests/test_homepage_signals.py = 84
 auxsays/scripts/tests/test_promote_local_playwright_captures.py = 36
 # The public projection of how evidence was gathered. The methodology page rendered the whole
 # method-health store (1,554,238 bytes; reddit_search 1,064 times) and the per-patch card

@@ -465,8 +465,10 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
     # The reasons decide reads -- reviewed entries, plus the reason producer's candidates only while its
     # (temporary, owner-gated) activation switch is on: the same function the projection builder uses.
     valid, unsupported = verdict_projection.supported_reasons(fronts, groups, reasons)
-    expected, _unsupported = verdict_projection.project(fronts, groups, reasons, lifecycle)
+    split = evidence_overview.split_products_from(ROOT)
+    expected, _unsupported = verdict_projection.project(fronts, groups, reasons, lifecycle, split)
     want_rows = expected["pages"]
+    superseded = evidence_overview.superseded_map(fronts, split)
 
     # What the gate will READ. Absent: the deploy builds it from this tree, i.e. the authority's rows.
     try:
@@ -581,7 +583,8 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
         # Raw, not cleaned as the layout cleans it: a stored line is printed only when it already
         # opens with the verdict and ends with the page's line, so either way the card must do both.
         stored = data.get("update_consensus_summary") or data.get("community_summary") or ""
-        line = verdict_projection.feed_line(data, rows, stored)
+        line = verdict_projection.feed_line(data, rows, stored,
+                                            superseded=verdict_projection.page_key(data) in superseded)
         if not line.startswith(f"{lead}: ") or not line.endswith(tail):
             add(warnings, path, "feed_official_verdict_unprinted",
                 f"the page renders {lead!r} from {source}, but its /updates/ feed card would print "
@@ -605,6 +608,19 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
         if not any(patch_decision.lifecycle_for(data, [entry]) for data in fronts):
             add(warnings, LIFECYCLE_PATH, "patch_lifecycle_unmatched",
                 f"{entry.get('id')}: no record carries this KB and build.")
+    # A printed reviewed install finding whose own cited rows the public install reader does not bear out (an
+    # identifier it names that the reader does not find, a cited row the reader refuses, cited rows that share no
+    # specific installer error). A WARNING, never an error and never promoted: refusing the entry would change a
+    # live verdict. It asks a person to re-read the entry.
+    for path, data in entries:
+        row = verdict_projection.printed_row(data, rows)
+        ident = verdict_reasons.record_identity(data)
+        by_id = {str(e.get("id") or ""): e for e in valid.get(ident, [])}
+        for reason_id in (row or {}).get("reasons") or []:
+            for problem in patch_decision.reviewed_reason_warnings(data, by_id.get(str(reason_id)),
+                                                                    groups.get(ident, [])):
+                add(warnings, path, "reviewed_reason_reader_disagrees",
+                    f"{problem}. The verdict still prints; re-read the entry against its cited reports.")
     for path, data in entries:
         if int(data.get("update_report_count") or 0) <= 0:
             continue
@@ -1141,7 +1157,8 @@ def scan_evidence_overview(files: list[Path], publish_strict: bool = False
         lifecycle = []
     fronts = [d for d in (front_matter(path) for path in files) if d.get("update_entry") is True]
     groups = counted_evidence_rows(load_evidence_rows(), windows_targets=windows_targets_from_front_matter(fronts))
-    verdict, _unsupported = verdict_projection.project(fronts, groups, reasons, lifecycle)
+    verdict, _unsupported = verdict_projection.project(fronts, groups, reasons, lifecycle,
+                                                       evidence_overview.split_products_from(ROOT))
     expected = evidence_overview.project(fronts, groups, verdict["pages"], reasons, reviewed if not problems else {},
                                          evidence_overview.split_products_from(ROOT), lifecycle=lifecycle)
     want = expected["pages"]

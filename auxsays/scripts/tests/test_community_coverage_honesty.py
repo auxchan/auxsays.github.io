@@ -323,7 +323,13 @@ def _liquid_line(src: str, *, release_line: bool, in_scope: bool, count: int) ->
         return ""
     flat = scope.sub("this release line" if release_line else "this exact update", liquid)
     flat = unless.sub(lambda u: "" if in_scope else u.group(1), flat)
-    return flat.replace("{{ pvg_count }}", str(count))
+    # The closing instruction: the gate's current-release tail (these pages are not superseded; the historical tail
+    # is pinned by test_truthful_presentation).
+    tail = re.search(r"\{%-? else -%\}\s*\{%-? assign pvg_tail_one = '[^']*' -%\}\s*"
+                     r"\{%-? assign pvg_tail_many = '([^']*)' -%\}", src)
+    if not tail:
+        return ""
+    return flat.replace("{{ pvg_count }}", str(count)).replace("{{ pvg_tail_many }}", tail.group(1))
 
 
 def section_e() -> None:

@@ -1140,8 +1140,20 @@ def findings_jobs() -> tuple[dict, dict]:
             "findings:none": {"template": "{% include home-findings.html pages=site.pages %}",
                               "corpus": "findings:all", "site": {"data": {"patch_verdicts": VERDICTS},
                                                                  "time": FIXED_TIME}}}
+    # Two TEST FIRST pages, the NEWER one superseded (the evidence overview projection's currency block): the current
+    # (older) one must come first in its group, and only the superseded row carries the tag.
+    two = {"verdict": "TEST FIRST", "scope": "when installing it", "body": "It fails to install. Install it first."}
+    sup_site = {"data": {"patch_verdicts": VERDICTS,
+                         "verdict_projection": {"pages": {"v-new|1.0|": two, "v-old|1.0|": two}},
+                         "evidence_overview_projection": {"pages": {"v-new|1.0|": {"currency": {
+                             "historical": True, "superseded_by": "Later 9.9"}}}}},
+                "time": FIXED_TIME}
+    jobs["findings:superseded"] = {"template": "{% include home-findings.html pages=site.pages %}",
+                                   "corpus": "findings:superseded", "site": sup_site}
     return jobs, {"findings:all": recs,
-                  "findings:multi": [rec("v-multi", BASE_T, product_id="v-multi", update_version="1.0")]}
+                  "findings:multi": [rec("v-multi", BASE_T, product_id="v-multi", update_version="1.0")],
+                  "findings:superseded": [rec("v-new", BASE_T + 86400, product_id="v-new", update_version="1.0"),
+                                          rec("v-old", BASE_T, product_id="v-old", update_version="1.0")]}
 
 
 def section_f(out: dict) -> None:
@@ -1228,6 +1240,15 @@ def section_f(out: dict) -> None:
     parsed = gate.FINDING_RE.findall(html)
     check("F10 the deploy check's own FINDING_RE parses every row the shipped include renders (S2: no silent skip)",
           anchors >= 2 and len(parsed) == anchors == len(rows), f"anchors={anchors} parsed={len(parsed)} rows={len(rows)}")
+    sup_html = out.get("findings:superseded", {}).get("html", "")
+    sup_rows = [(h, "data-finding-superseded" in i, _norm(re.sub(r"<[^>]+>", " ", i)))
+                for h, _v, _s, i in FINDING_ROW_RE.findall(sup_html)]
+    check("F11 within a verdict the current release is listed first and the superseded one after it, tagged with "
+          "what supersedes it (the newer release, listed second); the summary says so",
+          [(h, t) for h, t, _x in sup_rows] == [("/updates/t/v-old/", False), ("/updates/t/v-new/", True)]
+          and "Superseded by Later 9.9" in sup_rows[1][2]
+          and "1 of the verdicts are on releases that a later release on their own track supersedes" in _norm(sup_html),
+          str(sup_rows)[:600])
     real = out.get("page:real", {}).get("html", "")
     at = {m: real.find(m) for m in ('class="home-signals-column"', "data-home-findings", "data-home-signal-list")}
     check("F8 on the real homepage the section opens the main column, ahead of the signal list",

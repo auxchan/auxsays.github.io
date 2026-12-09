@@ -1554,7 +1554,7 @@ def _acrobat_other_version(text: str, version: str) -> str:
 
 
 def acrobat_install_row(row: Mapping[str, Any], product_id: str, version: str = "") -> dict[str, Any]:
-    """{ok, why, codes}: whether this counted row reports that THIS Acrobat product (and `version`, the page's)
+    """{ok, why, codes[, exit_code]}: whether this counted row reports that THIS Acrobat product (and `version`, the page's)
     fails to install, and the installer's specific error codes (DW / DF) it shows. Fails closed:
       * installer Exit Code 7 must be shown, and a row shared between Pro and Reader must name this page's
         product (the calibration's P15/P16 refusal);
@@ -1598,7 +1598,9 @@ def acrobat_install_row(row: Mapping[str, Any], product_id: str, version: str = 
     foreign_clauses = {_clause(text, p) for p, f in names if f}
     codes = sorted({m.group(1).upper() for m in _ADOBE_INSTALLER_CODE_RX.finditer(text)
                     if not any(c0 <= m.start() < c1 for c0, c1 in foreign_clauses)})
-    return {"ok": True, "why": "", "codes": codes}
+    # exit_code: the installer summary code this reader gates on, returned so a page can state it beside the specific
+    # codes listed under it. It is never a grouping key (every failure prints it).
+    return {"ok": True, "why": "", "codes": codes, "exit_code": "7"}
 
 
 _NUMBER_WORDS = {2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine"}

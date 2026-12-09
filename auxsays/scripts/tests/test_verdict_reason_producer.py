@@ -58,6 +58,7 @@ sys.path.insert(0, str(_AUX / "scripts"))
 import yaml  # noqa: E402
 
 from lib import evidence_facts  # noqa: E402
+from lib import evidence_overview  # noqa: E402
 from lib import patch_decision as pd  # noqa: E402
 from lib import verdict_projection as vp  # noqa: E402
 from lib import verdict_reason_producer as vrp  # noqa: E402
@@ -1442,13 +1443,15 @@ def reviewed_only_projection(c) -> dict:
     """The projection decide gives with the reviewed entries alone (the producer not consulted at all)."""
     by_ident = {vr.record_identity(r): r for r in c["records"]}
     valid, _u = vr.valid_reasons_by_identity(c["reasons"], c["groups"], by_ident)
+    superseded = evidence_overview.superseded_map(c["records"])
     pages = {}
     for rec in c["records"]:
         # G87: decide reads the page's counted rows (the volume-based precaution), as the projection does.
         d = pd.decide(dict(rec), valid_reasons=valid.get(vr.record_identity(rec), []), lifecycle=c["lifecycle"],
                       counted_rows=c["groups"].get(vr.record_identity(rec), []))
         if d.verdict != pd.INSUFFICIENT_DATA:
-            pages[vp.page_key(rec)] = vp.row_for(d, rec)
+            # The closing instruction is historical where a later release on the page's own track supersedes it.
+            pages[vp.page_key(rec)] = vp.row_for(d, rec, superseded=vp.page_key(rec) in superseded)
     return {"schema_version": vp.SCHEMA_VERSION, "pages": dict(sorted(pages.items()))}
 
 
@@ -1485,7 +1488,8 @@ def check_switch(tmp: Path) -> None:
     by_key = {vp.page_key(r): r for r in c["records"]}
     rows_are_decide = all(on["pages"][k] == vp.row_for(pd.decide(dict(by_key[k]), valid_reasons=valid_on.get(
         vr.record_identity(by_key[k]), []), lifecycle=c["lifecycle"],
-        counted_rows=c["groups"].get(vr.record_identity(by_key[k]), [])), by_key[k])
+        counted_rows=c["groups"].get(vr.record_identity(by_key[k]), [])), by_key[k],
+        superseded=k in evidence_overview.superseded_map(c["records"]))
         for k in changed if k in on["pages"])
     kept_reviewed = all(set(reviewed["pages"][k]["reasons"]) <= set(on["pages"][k]["reasons"])
                         for k in reviewed["pages"] if reviewed["pages"][k]["reasons"])

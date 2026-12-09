@@ -22,6 +22,11 @@
   summary counts are counts of that set by the verdict the gate printed; a page with no verdict is
   counted as "no verdict yet", the words the page's search title uses, never as safe.
 
+  SUPERSEDED RELEASES. A row whose release a later release on its own track supersedes (the evidence overview
+  projection's currency block, the fact the patch page's historical line prints) keeps its place in its group and
+  in every count, carries "Superseded by" and the superseding release, and is listed after the group's current
+  rows, so a verdict about an old release never leads its group as if it were today's. The verdict, scope and
+  line are unchanged; scripts/ci/verify_publication_hygiene.py FINDINGS holds the tag to the page's own line.
   NO VERDICT HISTORY IS CLAIMED. AUXSAYS stores no history of verdict changes (patch-atom-feed.html),
   so nothing here says a verdict changed or is new: rows are ordered by release date and say so.
 
@@ -55,10 +60,20 @@
   {%- endfor -%}
 {%- endcapture -%}
 {%- assign hf_called = hf_avoid.size | plus: hf_wait.size | plus: hf_test.size -%}
+{%- assign hf_superseded = 0 -%}
+{%- capture hf_scan_history -%}
+  {%- assign hf_verdict_pages = hf_avoid | concat: hf_wait | concat: hf_test | concat: hf_security -%}
+  {%- for hf_item in hf_verdict_pages -%}
+    {%- assign hf_v = hf_item.update_version | append: '' | strip -%}
+    {%- assign hf_b = hf_item.target_build | append: '' | strip -%}
+    {%- assign hf_k = hf_item.product_id | default: '' | strip | append: '|' | append: hf_v | append: '|' | append: hf_b -%}
+    {%- if site.data.evidence_overview_projection.pages[hf_k].currency.historical == true -%}{%- assign hf_superseded = hf_superseded | plus: 1 -%}{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
 <section class="panel home-findings" aria-labelledby="home-findings-title" data-home-findings>
   <div class="home-patch-head">
     <h2 class="home-section-label home-section-label--inline" id="home-findings-title"><span>What AUXSAYS found</span></h2>
-    <p class="home-findings-summary" data-home-findings-summary>Of the {{ hf_total }} updates in the Patch Feed, {{ hf_avoid.size }} carry the verdict AVOID, {{ hf_wait.size }} WAIT, {{ hf_test.size }} TEST FIRST and {{ hf_security.size }} SECURITY UPDATE. The other {{ hf_none }} have no verdict yet. Each line below is the first sentence of that update's own verdict; open it for the full reason and the reports behind it.</p>
+    <p class="home-findings-summary" data-home-findings-summary>Of the {{ hf_total }} updates in the Patch Feed, {{ hf_avoid.size }} carry the verdict AVOID, {{ hf_wait.size }} WAIT, {{ hf_test.size }} TEST FIRST and {{ hf_security.size }} SECURITY UPDATE. The other {{ hf_none }} have no verdict yet.{% if hf_superseded > 0 %} {{ hf_superseded }} of the verdicts are on releases that a later release on their own track supersedes; they are tagged and listed after the current ones.{% endif %} Each line below is the first sentence of that update's own verdict; open it for the full reason and the reports behind it.</p>
   </div>
   {%- if hf_called == 0 and hf_security.size == 0 %}
   <p class="home-findings-empty">No update carries a verdict right now.</p>
@@ -70,7 +85,20 @@
     {%- elsif hf_group_name == 'SECURITY UPDATE' -%}{%- assign hf_group = hf_security -%}{%- assign hf_limit = hf_security_limit -%}
     {%- else -%}{%- continue -%}
     {%- endif -%}
-    {%- if hf_group.size == 0 -%}{%- continue -%}{%- endif %}
+    {%- if hf_group.size == 0 -%}{%- continue -%}{%- endif -%}
+    {%- assign hf_current = '' | split: '' -%}
+    {%- assign hf_older = '' | split: '' -%}
+    {%- for hf_item in hf_group -%}
+      {%- assign hf_v = hf_item.update_version | append: '' | strip -%}
+      {%- assign hf_b = hf_item.target_build | append: '' | strip -%}
+      {%- assign hf_k = hf_item.product_id | default: '' | strip | append: '|' | append: hf_v | append: '|' | append: hf_b -%}
+      {%- if site.data.evidence_overview_projection.pages[hf_k].currency.historical == true -%}
+        {%- assign hf_older = hf_older | push: hf_item -%}
+      {%- else -%}
+        {%- assign hf_current = hf_current | push: hf_item -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- assign hf_group = hf_current | concat: hf_older %}
   <div class="home-findings-group" data-home-findings-group="{{ hf_group_name }}">
     <h3 class="home-findings-group__title">{{ hf_group_name }} <span class="home-findings-group__count">{{ hf_group.size }} update{% unless hf_group.size == 1 %}s{% endunless %}{% if hf_group.size > hf_limit %}, newest {{ hf_limit }} shown{% endif %}</span></h3>
     <ul class="home-findings-list">
@@ -85,7 +113,11 @@
         {%- assign hf_title = hf_item.update_feed_title | default: hf_item.update_detail_title | default: hf_item.title -%}
         {%- capture hf_title_render -%}{% include patch-display-title.html title=hf_title product=hf_item.update_product %}{%- endcapture -%}
         {%- assign hf_title = patch_display_title | default: hf_title -%}
-        {%- assign hf_kb = hf_item.target_kb | default: '' | strip %}
+        {%- assign hf_kb = hf_item.target_kb | default: '' | strip -%}
+        {%- assign hf_v = hf_item.update_version | append: '' | strip -%}
+        {%- assign hf_b = hf_item.target_build | append: '' | strip -%}
+        {%- assign hf_k = hf_item.product_id | default: '' | strip | append: '|' | append: hf_v | append: '|' | append: hf_b -%}
+        {%- assign hf_cur = site.data.evidence_overview_projection.pages[hf_k].currency %}
       <li class="home-findings-item">
         <a class="home-finding" href="{{ hf_item.url | relative_url }}" data-home-finding data-finding-verdict="{{ gate_label }}" data-finding-scope="{{ gate_scope | escape }}">
           <strong class="home-finding__title">{{ hf_title }}{% if hf_kb != '' %} <span class="home-finding__kb">{{ hf_kb }}</span>{% endif %}</strong>
@@ -94,13 +126,16 @@
           {%- if hf_item.update_published_at %}
           <time class="home-finding__date" datetime="{{ hf_item.update_published_at | date: '%Y-%m-%d' }}">Released {{ hf_item.update_published_at | date: "%b %-d, %Y" }}</time>
           {%- endif %}
+          {%- if hf_cur.historical == true %}
+          <span class="home-finding__superseded" data-finding-superseded>Superseded by {{ hf_cur.superseded_by }}</span>
+          {%- endif %}
         </a>
       </li>
       {%- endfor %}
     </ul>
   </div>
   {%- endfor %}
-  <p class="home-findings-note">Ordered by release date, newest first. AUXSAYS keeps no history of verdict changes, so this list shows the verdicts as they stand today.</p>
+  <p class="home-findings-note">Within each verdict, current releases come first, then superseded ones, each by release date, newest first. AUXSAYS keeps no history of verdict changes, so this list shows the verdicts as they stand today.</p>
   {%- comment -%} R3-RET: the way back. The feed of every product is found by its front matter, as the head's
     autodiscovery finds it, so a build without one prints no feed link rather than a dead one. {%- endcomment -%}
   {%- assign hf_feed_all = site.pages | where: 'feed_scope', 'all' | first %}
