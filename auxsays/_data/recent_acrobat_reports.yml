@@ -605,6 +605,26 @@ reports:
   window_start: '2023-06-21'
   window_version: 23.003.20215
 - attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20322|22.003.20322
+  report_date: '2023-02-20'
+  report_excerpt: File Will Not Open. Invalid Color Space Error Good Morning, I have been supplied a pdf
+    file by a client for a print job. When I attempt to open the file in Acrobat Pro I get an "Invalid
+    Color Space" error. I can open and view the file in Firefox. I have tried saving the file...
+  report_id: adobe-acrobat-pro:69d6f40d8179cfb3
+  report_title: File Will Not Open. Invalid Color Space Error
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/file-will-not-open-invalid-color-space-error-1279177
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20322
+  window_end: '2023-03-22'
+  window_start: '2023-02-16'
+  window_version: 22.003.20322
+- attribution_state: not_established
   captured_at: '2026-11-30T08:12:16Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -1004,6 +1024,26 @@ reports:
   window_start: '2020-02-11'
   window_version: 20.006.20034
 - attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.006.20034|20.006.20034
+  report_date: '2020-02-18'
+  report_excerpt: Acrobat Pro Dc crashes when zooming on a Mac I have been having difficulty zooming in
+    and out using option+Scroll to zoom in PDFs on my Mac with macOS High Sierra. When this happens, the
+    program will display the pinwheel and freeze until I force quit. I have tried uninstalling...
+  report_id: adobe-acrobat-pro:b1fd2a66a3e48026
+  report_title: Acrobat Pro Dc crashes when zooming on a Mac
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-zooming-on-a-mac-1244103
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.006.20034
+  window_end: '2020-03-17'
+  window_start: '2020-02-11'
+  window_version: 20.006.20034
+- attribution_state: not_established
   captured_at: '2026-12-02T11:01:16Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -1340,6 +1380,46 @@ reports:
   window_end: '2017-01-10'
   window_start: '2016-11-03'
   window_version: 15.020.20042
+- attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.016.20045|15.016.20045
+  report_date: '2016-07-05'
+  report_excerpt: Unable to print PDFs. when i click on the print button, nothing happens. i don't even
+    get to the print set-up box. any ideas? i've run through all the general printing troubleshooting
+    pages. have even uninstalled and reinstalled acrobat.
+  report_id: adobe-acrobat-pro:7d27abe0f6b8d64c
+  report_title: Unable to print PDFs.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-print-pdfs-608216
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20045
+  window_end: '2016-07-12'
+  window_start: '2016-06-02'
+  window_version: 15.016.20045
+- attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.016.20041|15.016.20041
+  report_date: '2016-05-24'
+  report_excerpt: 'app.addToolButton() no longer works in second open document (Acrobat DC 15.01620041)
+    Maybe I am doing something wrong, but here is my code that is put in a document-level JavaScript:
+    function MakeButtons() { app.addToolButton({ cName : "ResetButton", cExec : "ResetAll()",...'
+  report_id: adobe-acrobat-pro:7abbab92884cbd7f
+  report_title: app.addToolButton() no longer works in second open document (Acrobat DC 15.01620041)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/app-addtoolbutton-no-longer-works-in-second-open-document-acrobat-dc-15-01620041-601152
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20041
+  window_end: '2016-06-02'
+  window_start: '2016-05-19'
+  window_version: 15.016.20041
 - attribution_state: not_established
   captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
@@ -2402,7 +2482,7 @@ reports:
   window_start: '2018-07-10'
   window_version: 18.011.20055
 - attribution_state: not_established
-  captured_at: '2026-09-08T22:54:00Z'
+  captured_at: '2026-12-09T00:12:37Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
