@@ -628,8 +628,27 @@ def section_r_render() -> None:
     check("R1 every Release Health card renders byte-identical to the pre-AUX-125 card (with or without the field)",
           all(new == old_ and not new.startswith("RENDER-ERROR") for new, old_ in rh_pairs),
           next((f"{n[:300]!r} != {o[:300]!r}" for n, o in rh_pairs if n != o), ""))
-    check("R2 the product-page card (scope product) renders byte-identical too",
-          all(new == old_ and not new.startswith("RENDER-ERROR") for new, old_ in product_pairs))
+    # The product-scope NO-DATA wording changed on purpose: it now names what the card covers (update-level
+    # known-issue lists), so it cannot contradict a product-level notice card below it. Everything else
+    # about that card, and the whole card with data, is still byte-identical.
+    product_no_data = [
+        ("No vendor-known issue data captured for this product.",
+         "No vendor known-issues list captured for this product's tracked updates."),
+        ("AUXSAYS has not captured official issue data for this product. This does not indicate the vendor "
+         "has no issues.",
+         "AUXSAYS has not captured an official known-issues list for this product's tracked updates. This card "
+         "covers update-level known-issue lists only; it does not indicate the vendor has no issues."),
+    ]
+
+    def _scoped(text: str) -> str:
+        for before, after in product_no_data:
+            text = text.replace(before, after)
+        return text
+    check("R2 the product-page card (scope product) renders byte-identical too, apart from the no-data "
+          "wording that now names what the card covers",
+          all(_scoped(old_) == new and not new.startswith("RENDER-ERROR") for new, old_ in product_pairs)
+          and product_pairs[0][0] == product_pairs[0][1] and product_pairs[1][0] != product_pairs[1][1],
+          [(n[:200], o[:200]) for n, o in product_pairs])
     absent_new, absent_old = absent_pair
     check("R3 a GitHub record WITHOUT the field renders exactly today's card",
           absent_new == absent_old and ABSENT_TEXT in absent_new

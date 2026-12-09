@@ -1094,6 +1094,12 @@ auxsays/scripts/tests/test_coverage_governance.py = 101
 # records still ship, the run turns red), no rewrite of a repeated result until it grows stale, and the
 # workflow, registry, coverage-assessment and page wiring.
 auxsays/scripts/tests/test_product_signals.py = 50
+# Acquisition holds: a held method makes no request on any route. Executes the real patch-ingest step and
+# the bare-script collector under a socket guard (zero connection attempts, file byte-identical, run
+# green), with a lifted-hold control that must reach the guard; fail-closed switch (missing, unreadable,
+# not-literally-false); no workflow can write the switch; held product pages list no notice and say
+# monitoring is paused; switched-off monitoring methods are one statement.
+auxsays/scripts/tests/test_acquisition_holds.py = 38
 # K8 + K7 wording: DaVinci said "Community reports monitored" while the method
 # behind 308 of its 318 counted reports was switched off. Pins the `limited` community state (latest-release
 # coverage, source availability; never zero accepted alone), that it never reads as monitored (label,

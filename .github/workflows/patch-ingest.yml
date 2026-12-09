@@ -157,6 +157,8 @@ jobs:
       # report and never moves a verdict. Fail-soft inside the step (this job uses no continue-on-error)
       # so a crash here cannot discard this run's records (the writeback needs success()); the step
       # records status=failed and the last step turns that into a red run.
+      # ON HOLD while auxsays/_data/acquisition_holds.yml holds the method: the script then fetches
+      # nothing, writes nothing and exits 0, on every route into this step (routine, dispatch, recovery).
       - name: Check vendor issue notices (product-level signals)
         id: product_signals
         if: ${{ github.event.inputs.dry_run != 'true' }}

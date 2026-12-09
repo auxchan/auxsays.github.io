@@ -1,0 +1,16 @@
+# Acquisition holds. EDITED BY HAND, through a reviewed pull request only: no workflow writes this file
+# (it is in no writeback allow-list), so automation can never lift a hold.
+#
+# A held method fetches nothing, on every path that can run it (the routine cycle, a manual dispatch,
+# a recovery re-run, a local run). Its code and its committed data stay in place, and the site says
+# plainly that monitoring is paused instead of showing what was captured before the hold.
+#
+# Lift a hold only by setting `held: false` here once permission from the source is established.
+# A missing or unreadable file holds every method that consults it (lib/acquisition_holds.py).
+holds:
+  elgato_help_center_issue_notice_listing:
+    held: true
+    since: '2026-12-09'
+    reason: permission_pending
+    vendor: Elgato
+    public_status: Elgato notice monitoring is paused pending permission.
