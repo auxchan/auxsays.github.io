@@ -8,7 +8,7 @@ name: CI integrity
 # state, and the runner it invokes fails the build if any test writes a tracked file or one of the
 # gitignored status snapshots.
 #
-# Shape: four `shard` jobs run the governed suites in parallel and each leaves a receipt; one
+# Shape: five `shard` jobs run the governed suites in parallel and each leaves a receipt; one
 # `integrity` job then proves those receipts are the whole governed population exactly once, and
 # runs the downstream gates. The run is green only if that job is. (AUX-070)
 
@@ -60,7 +60,7 @@ defaults:
     shell: bash
 
 jobs:
-  # The governed suites, run as four parallel shards. Each shard is a whole, isolated job -- its own
+  # The governed suites, run as five parallel shards. Each shard is a whole, isolated job -- its own
   # runner, its own checkout -- and runs every per-suite protection of run_integrity_tests.py on its
   # slice: the Results line, the governed check count, the exit status, printed FAIL lines, the
   # 900 s timeout, and the tracked-file and watched-ignored-file mutation guard. The slice comes from
@@ -74,7 +74,7 @@ jobs:
   # aggregator's --shards -- because a matrix cannot read `env`. test_ci_integrity_sharding.py parses
   # all four from this file and requires them to agree.
   shard:
-    name: integrity shard ${{ matrix.shard }} of 4
+    name: integrity shard ${{ matrix.shard }} of 5
     runs-on: ubuntu-latest
     # The "~5.5 min for 66 suites, 20 min is generous" budget this carried stopped being true as
     # the suite count grew to 96. Measured on the ten most recent runs: 10, 13, 13, 14, 16, 17,
@@ -90,15 +90,21 @@ jobs:
     # this budget quietly.
     #
     # By 123 suites the single job took ~34 min of that 45 (run 41932362848: 1,949 s of suite
-    # time), which is why it is now four shards of roughly 490 s each. The ceiling is kept per
-    # shard rather than cut, so sharding cannot introduce a timeout the serial job did not have.
+    # time), which is why it was split into four shards of roughly 490 s each. The ceiling is kept
+    # per shard rather than cut, so sharding cannot introduce a timeout the serial job did not have.
+    #
+    # By 214 suites four shards no longer fit: a complete run carried 110-131 min of suite time,
+    # the same suite ran up to 1.7x slower on one runner than another, and 89 suites had no
+    # duration hint, so two of the last runs had a shard cancelled at 45 min. The hints are now
+    # every suite's slowest observed time, and five shards predict about 29.5 min each on that
+    # worst case (four would predict 36.8).
     timeout-minutes: 45
     strategy:
       # Every shard runs to its own verdict. Failing fast would cancel the others, and a cancelled
       # shard says nothing about how much of the population was actually red.
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5]
 
     steps:
       - name: Check out the pull request
@@ -169,7 +175,7 @@ jobs:
         env:
           SHARD: ${{ matrix.shard }}
         run: |
-          python auxsays/scripts/ci/run_integrity_tests.py --suite all --shard "$SHARD/4" \
+          python auxsays/scripts/ci/run_integrity_tests.py --suite all --shard "$SHARD/5" \
             --receipt "$RUNNER_TEMP/integrity-receipt/receipt.json"
 
       # Belt and braces alongside the runner's own hash check, made about THIS checkout: the
@@ -194,7 +200,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: integrity-receipt-shard-${{ matrix.shard }}-of-4
+          name: integrity-receipt-shard-${{ matrix.shard }}-of-5
           path: ${{ runner.temp }}/integrity-receipt/receipt.json
           if-no-files-found: error
           retention-days: 7
@@ -263,7 +269,7 @@ jobs:
           SHARD_RESULT: ${{ needs.shard.result }}
         run: |
           python auxsays/scripts/ci/aggregate_integrity_receipts.py \
-            --receipts "$RUNNER_TEMP/integrity-receipts" --shards 4 \
+            --receipts "$RUNNER_TEMP/integrity-receipts" --shards 5 \
             --needs-result "$SHARD_RESULT" --expected-commit "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID"
 
       # Read-only data gates, proven not to write: a full-tree hash before/after all three is
