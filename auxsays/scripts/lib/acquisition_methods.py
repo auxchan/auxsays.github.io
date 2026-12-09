@@ -2159,7 +2159,7 @@ METHODS: list[dict[str, Any]] = [
         "Cross-space slug dedupe stops one cross-posted thread becoming several evidence rows",
     ],
         "blind_spots": [
-        "Threads that name their KB only in the body are unreachable by the slug prefilter",
+        "Threads that name their KB only in the body are unreachable by the slug prefilter; the techcommunity_windows_site_search sub-step reaches some of them, for records released inside the window only",
         "Only Windows 11 client spaces are enumerated; adjacent server/deployment boards outside the list are out of scope",
     ],
         "failure_modes": [
@@ -2172,6 +2172,43 @@ METHODS: list[dict[str, Any]] = [
         "evidence_rules": "Discovery only; the unchanged fail-closed Windows identity authority (from PR #14) decides which patch each thread belongs to (microsoft_windows.py:12-18). 'DISCOVERY DIVERSITY IS NOT ACCEPTANCE DIVERGENCE. Both methods feed evaluate_candidates, sharing one claims map, so one report is one row on one patch whichever...",
         "measured_notes": "Five candidate sources were measured end to end before this one was chosen (microsoft_windows.py:76-97): Tech Community CHOSEN — '624 board sitemaps... 132 identity-bearing threads since 2025-12-01, 22 accepted by the UNCHANGED authority across 11 records, zero overlap with Learn Q&A (different domain)'; Super User via the Stack Exchange API — 'reachable, keyless, 300/day quota. 176 questions since 2025-12-01, 16 carrying any KB/build token, ~2 that would survive exact-patch authority... an order of magnitude...",
         "evidence": "auxsays/scripts/patch_collectors/microsoft_windows.py:1-33 (two communities, one authority), :76-131 (five measured candidate sources, spaces, slug prefilter, ceilings, window), :763-860 (slug dedupe, pool build, status), :1075-1087 (one enumeration per run);...",
+    },
+    {
+        "method_id": "techcommunity_windows_site_search",
+        "method_family": "html_search_result_scrape",
+        "implementation": "techcommunity_site_search_exact_kb_and_build_page_one_windows",
+        "source_family": "Microsoft Tech Community (techcommunity.microsoft.com)",
+        "status": "staged",
+        "rights_status": "unresolved",
+        "rights_note": "Unresolved. Tech Community's terms of use have not been assessed, and the standing owner rule is to decide before expanding use of a host whose rights are unresolved. This stage is a new endpoint (/search) and about 30 more requests a run on a host the sitemap method already reads, so it ships switched off (AUXSAYS_ENABLE_WINDOWS_TECHCOMMUNITY_SEARCH unset) and only the owner turns it on. The sitemap walk that already runs is unchanged.",
+        "fallback_relationship": "none",
+        "purpose": ["candidate_discovery"],
+        "discovery_model": ["query_search"],
+        "transport": ["html"],
+        "health_statuses": ["blocked", "no_results", "partial", "success"],
+        "proven_on": ["microsoft-windows-11", "techcommunity.microsoft.com"],
+        "strengths": [
+        "Reads post bodies, which the sitemap slug prefilter cannot: threads that name their patch only in the body become reachable",
+        "Driven by exact identities already on the generated records (KB, OS build), never by symptom words",
+        "Bounded by the record window and TECHCOMMUNITY_MAX_SEARCHES = 40, one page per term",
+    ],
+        "blind_spots": [
+        "Page 1 only (about 9 results): a busy KB can have more threads than one page shows",
+        "The site search is fuzzy and returned nothing for some exact KBs that do have threads",
+        "Records released before the window are never searched",
+    ],
+        "failure_modes": [
+        "Same transport taxonomy as the sitemap walk (rate_limited, http_<code>_error, network_unreachable); a 403 or rate limit stops the stage for the run",
+        "Near-miss hits (a neighbouring KB) are candidates only; the unchanged authority refuses them",
+        "A search-found thread whose page carries no post date is refused before any record sees it",
+        "A 200 page with no thread link that states a positive result count, or carries no empty-result notice, is unparseable_search_page and stops the stage, so a challenge page or template change cannot read as 'no results'",
+        "A body-only identity can be the fix, a not-installed update, an installed-list entry or beside the build the author actually runs; search hits therefore pass four more role rules (microsoft_windows.search_hit_reason) that sitemap rows do not",
+    ],
+        "execution": "STAGED: runs only when AUXSAYS_ENABLE_WINDOWS_TECHCOMMUNITY_SEARCH is exactly 'true' (unset in every workflow). Then it runs inside techcommunity_windows_sitemap, once per run, after the sitemap walk: one search per exact KB or OS build of each record released on or after --since, newest first, capped at 40. New threads join the same hydration queue behind the sitemap's and share its 400 ceiling. Hits are admitted only from the six Windows spaces the sitemap stage enumerates.",
+        "evidence_rules": "Candidate discovery only. Every thread is hydrated through techcommunity_thread_hydration (opening post only) and judged by the unchanged Windows identity authority with the shared claims map, so one report is one row on one patch whichever stage found it. A row the authority would count is then refused when the search-hit role rules apply: the title names another update (S1), a KB-only match beside another stated build of the same train (S2), the identity offered as the fix for a problem placed on another identity (S3), or a first-person statement that the update is not installed (S4). The stage's failures stay out of the pool errors, so they never set blocked_reason and never make the method blocked.",
+        "measured_notes": "2026-12-08, 45-day window: the slug prefilter admitted 28 of 1,109 listed Windows discussions; a 45-thread sample of the rest gave 0 accepted reports. 13 exact searches (12 KBs and 1 build) found 38 threads and, under the unchanged authority, 11 accepted (record, thread) pairs: 3 already stored, 1 from a board outside the six spaces, 7 new. Two blind labelers agreed on all 7: 5 COUNT, 2 UNCLEAR. With the search-hit role rules the 2 UNCLEAR are refused and the 5 COUNT kept (5 of 5). Never run from CI.",
+        "revisit_trigger": "The pool telemetry's search_errors reaching searched (the stage refused from CI), or search_new staying at 0 across a release that the slug stage shows is discussed.",
+        "evidence": "auxsays/scripts/patch_collectors/techcommunity_source.py (search_url, search_result_threads, search_threads); auxsays/scripts/patch_collectors/microsoft_windows.py (TECHCOMMUNITY_MAX_SEARCHES, TECHCOMMUNITY_SEARCH_BOARDS, techcommunity_search_terms, techcommunity_search_rows, collect_techcommunity_candidates, techcommunity_method_status); auxsays/scripts/tests/test_windows_techcommunity_search.py.",
     },
     {
         "method_id": "elevenforum_windows_listing",
@@ -2581,7 +2618,8 @@ def health_join_errors(emitted: set[str] | frozenset[str], *,
         errors.append(f"awaiting a first row but not a declared reporter: {stray}")
     return errors
 
-# Active sub-steps: each runs INSIDE the named method and has no row of its own.
+# Sub-steps: each runs INSIDE the named method and has no row of its own (a staged one only when
+# its switch is on).
 TELEMETRY_PARENTS: dict[str, str] = {
     "learn_qna_question_hydration": "learn_qna_search_rss",
     "learn_qna_thread_reply_harvest": "learn_qna_segment_context",
@@ -2592,6 +2630,7 @@ TELEMETRY_PARENTS: dict[str, str] = {
     "stack_exchange_tag_listing": "stack_exchange_search",
     "techcommunity_known_url_recheck": "tech_community_discussions",
     "techcommunity_thread_hydration": "tech_community_discussions",
+    "techcommunity_windows_site_search": "techcommunity_windows_sitemap",
 }
 
 # Active methods that are neither health reporters, sub-steps nor official ingestion.
