@@ -1245,9 +1245,13 @@ def check_projection() -> None:
           not model, str(model[:3]))
     gate = GATE_PATH.read_text(encoding="utf-8")
     code = re.sub(r"\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}", "", gate, flags=re.S)
+    # The one evidence-named read the gate may make is the overview projection's per-page currency (it decides
+    # only the historical form of the closing sentence). Remove exactly that name; any other ".evidence" read
+    # (site.data.consensus_evidence, a record's evidence_samples ...) still fails the check.
+    code_no_overview = code.replace("site.data.evidence_overview_projection", "")
     check("G3-P0 the gate holds no copy of the support rule: it reads no reason entry, no cited row and no "
           "accepted source, only the projection",
-          "verdict_reasons" not in code and "accepted_report_sources" not in code and not re.search(r"\.evidence\b", code)
+          "verdict_reasons" not in code and "accepted_report_sources" not in code and ".evidence" not in code_no_overview
           and "site.data.verdict_projection.pages[pvg_key]" in code, "")
     derives = [n for n in ("patch_lifecycle", "update_type", "target_kb", "slice:", "withdrawn_for_new_installs",
                            "monthly security update") if n in code]

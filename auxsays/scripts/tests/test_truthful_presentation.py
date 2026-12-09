@@ -21,7 +21,11 @@ WHAT IS PINNED, and the guarantee each section protects:
       Liquid), and the gate switches on the evidence overview projection's currency.historical.
   [E] beside install-code lines the report list says AUXSAYS has not established one underlying problem.
   [R] the shipped layout's historical line, rendered with the liquid gem: what supersedes the page, the finding's
-      report and review dates, no later fix established, not advice to install; nothing on a current page.
+      report and review dates, no later fix established, not advice to install; nothing on a current page. A page
+      with no reports never says "these reports"; a release-line page is never called an exact version, and a member
+      of its own line never supersedes it ([V]).
+  [W] on a superseded page the report wording drops the present tense ("Reports mention", "this page's evidence")
+      and the capture date is followed by the reports' own dates; a current page keeps its wording.
   [H] the homepage hygiene check holds a row's "Superseded by" tag to its page's historical line, both ways.
 
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_truthful_presentation.py
@@ -87,6 +91,14 @@ def acro(version, pid=PRO, date="2026-10-01T00:00:00Z"):
     return {"update_entry": True, "product_id": pid, "update_product": name, "update_version": version,
             "update_published_at": date, "update_status": "current", "update_source_name": "Adobe",
             "target_track": "continuous", "permalink": f"/updates/adobe/{pid}/{version.replace('.', '-')}/"}
+
+
+def dav(version, day, *, whole_line=False):
+    """A DaVinci Resolve page; whole_line=True is a release-line page ("21" covers every 21.x point release)."""
+    return {"update_entry": True, "product_id": "blackmagic-davinci", "update_product": "DaVinci Resolve",
+            "update_version": version, "update_published_at": f"{day}T00:00:00Z", "update_status": "current",
+            "update_source_name": "Blackmagic Design", "update_identity_scope": "release_line" if whole_line else "",
+            "permalink": f"/updates/blackmagic/davinci/{version.replace('.', '-')}/"}
 
 
 CONTEXTS = ("my office desktop rejected it twice after a reboot", "a home laptop stopped half way through",
@@ -174,6 +186,28 @@ def section_v() -> None:
     check("V6 a newer release on ANOTHER track does not supersede (the newer-note rule, not 'any later release')",
           eo.superseded_map(other_track) == {} or vp.page_key(other_track[0]) not in eo.superseded_map(other_track),
           list(eo.superseded_map(other_track)))
+    line = [dav("20", "2025-05-28", whole_line=True), dav("21", "2026-04-14", whole_line=True),
+            dav("21.1", "2026-06-01"), dav("21.2.1", "2026-12-02")]
+    lsup = {k: v.get("update_version") for k, v in eo.superseded_map(line).items()}
+    k20, k21, k211 = (vp.page_key(r) for r in line[:3])
+    check("V9 a release-line page is never superseded by a member of its own line ('21' is not superseded by 21.2.1), "
+          "while an older line and a point release still are", k21 not in lsup and lsup.get(k20) == "21.2.1"
+          and lsup.get(k211) == "21.2.1", lsup)
+    as_point = [line[0], dict(line[1], update_identity_scope=""), line[2], line[3]]
+    check("V10 the release-line rule is what keeps '21' current: the same record without the release-line scope is "
+          "superseded (the check is not vacuous)", vp.page_key(as_point[1]) in eo.superseded_map(as_point),
+          list(eo.superseded_map(as_point)))
+    maint = line + [dav("20.3.3", "2026-05-14")]
+    msup = {k: v.get("update_version") for k, v in eo.superseded_map(maint).items()}
+    check("V11 a maintenance release of an OLDER line published after a release-line page (20.3.3 after '21') does "
+          "not supersede it; only a later line does", k21 not in msup and msup.get(k20) == "21.2.1", msup)
+    pages = eo.project(maint, {}, {}, [], {"schema_version": 1, "label_withheld_products": [], "assessments": []},
+                       ())["pages"]
+    row21 = pages.get(k21) or {}
+    check("V12 the release-line page keeps its newer-release note exactly as before (it names the newest release) and "
+          "gets no historical currency", (row21.get("newer") or {}).get("identity") == "DaVinci Resolve 21.2.1"
+          and "currency" not in row21 and (pages.get(k20) or {}).get("currency", {}).get("historical") is True,
+          {k: (v.get("newer") or {}).get("identity") for k, v in pages.items()})
     reasons = [reason("acrobat:x", "Three reports say that installing this version fails with installer Exit Code 7.",
                       [arow(i, ["DW003"]) for i in (1, 2, 3)])]
     rows3 = [arow(i, ["DW003"]) for i in (1, 2, 3)]
@@ -483,10 +517,13 @@ def _hist_render(cases: dict) -> dict | None:
     src = LAYOUT.read_text(encoding="utf-8")
     start = src.find("{%- assign hist_version")
     end = src.find('<div id="verdict"')
-    if start < 0 or end < start:
-        return {"__error__": "historical block not found"}
+    # the layout's own report_count assignment (made at its top, before the cut), so the render reads the count
+    # exactly as the page does
+    count_assign = re.search(r"\{%-?\s*assign report_count = [^%]*%\}", src)
+    if start < 0 or end < start or not count_assign:
+        return {"__error__": "historical block or report_count assignment not found"}
     template = ("{%- assign decision_body = page.decision_body -%}{%- assign decision_label = page.decision_label -%}"
-                + src[start:end] + "[[{{ hist_line }}]]")
+                + count_assign.group(0) + src[start:end] + "[[{{ hist_line }}]]")
     with tempfile.TemporaryDirectory() as td:
         script, payload, out = Path(td) / "h.rb", Path(td) / "p.json", Path(td) / "o.json"
         script.write_text(_RB, encoding="utf-8")
@@ -509,11 +546,25 @@ def section_r() -> None:
     page = {"product_id": PRO, "update_version": "15.010.20056", "target_build": "",
             "decision_body": "Three reports say ...", "decision_label": "TEST FIRST"}
     nofinding = dict(cur, finding_reported={}, finding_reviewed="", resolution="not_established")
-    cases = {"finding": {"site": {"data": {"evidence_overview_projection": {"pages": {key: {"currency": cur}}}}},
-                         "page": page},
-             "dated": {"site": {"data": {"evidence_overview_projection": {"pages": {key: {"currency": nofinding}}}}},
-                       "page": dict(page, decision_label="INSUFFICIENT DATA")},
-             "current": {"site": {"data": {"evidence_overview_projection": {"pages": {key: {}}}}}, "page": page}}
+    undated = dict(nofinding, reports_dated={})
+    line_key = "blackmagic-davinci|20|"
+    line_page = {"product_id": "blackmagic-davinci", "update_version": "20", "target_build": "",
+                 "update_identity_scope": "release_line", "decision_label": "INSUFFICIENT DATA",
+                 "decision_body": "26 user reports are matched to this release line.", "update_report_count": 26}
+    line_cur = dict(undated, superseded_by="DaVinci Resolve 21.2.1", superseded_at="2026-12-02")
+
+    def site(k, c):
+        return {"data": {"evidence_overview_projection": {"pages": {k: c}}}}
+    cases = {"finding": {"site": site(key, {"currency": cur}), "page": page},
+             "dated": {"site": site(key, {"currency": nofinding}),
+                       "page": dict(page, decision_label="INSUFFICIENT DATA", update_report_count=5)},
+             "zero": {"site": site(key, {"currency": undated}),
+                      "page": dict(page, decision_label="INSUFFICIENT DATA", update_report_count=0,
+                                   decision_body="Too few reports for a verdict yet.")},
+             "line": {"site": site(line_key, {"currency": line_cur}), "page": line_page},
+             "line_verdict": {"site": site(line_key, {"currency": line_cur}),
+                              "page": dict(line_page, decision_label="TEST FIRST", decision_body="Install it first.")},
+             "current": {"site": site(key, {}), "page": page}}
     got = _hist_render(cases)
     if got is None or "__error__" in (got or {}):
         check("R0 the layout's historical block renders (needs ruby + the liquid gem)", False, got)
@@ -531,6 +582,16 @@ def section_r() -> None:
           "March 2018." in (got.get("dated") or "") and "nothing here recommends installing it today"
           in (got.get("dated") or ""), got.get("dated"))
     check("R3 a current page prints no historical line", got.get("current") == "", got.get("current"))
+    zero = got.get("zero") or ""
+    check("R5 a superseded page with no reports never says 'these reports': it says the page describes this exact "
+          "version", zero.startswith("Historical release: ") and "These reports" not in zero
+          and "This page describes this exact version; nothing here recommends installing it today." in zero, zero)
+    line, line_v = got.get("line") or "", got.get("line_verdict") or ""
+    check("R6 a superseded release-line page is never called an exact version: its reports are matched to the release "
+          "line, and a verdict describes installing a release of the line",
+          "These reports are matched to this release line; nothing here recommends installing it today." in line
+          and "This verdict describes installing a release of this line;" in line_v
+          and "exact version" not in line + line_v, (line, line_v))
     acro_rows = [arow(1, ["DW003"], date="2016-03-12"), arow(2, ["DW003"], date="2016-01-20")]
     feed_row = dict(acro_rows[0], source_type="microsoft_learn_qna")
     check("R4 report dates are stated only from a family whose stored date is the report's own posting date, and any "
@@ -541,9 +602,78 @@ def section_r() -> None:
                               "microsoft-windows-11") == {}, eo.report_dates(acro_rows, PRO))
 
 
+# --------------------------------------------------------------------------- [W] present-tense words on the page
+
+_RB_VARS = r"""
+require 'liquid'
+require 'json'
+payload = JSON.parse(File.read(ARGV[0], encoding: 'utf-8'))
+out = {}
+payload['cases'].each do |name, c|
+  out[name] = Liquid::Template.parse(c['template']).render!(c['vars'])
+end
+File.write(ARGV[1], JSON.generate(out))
+"""
+
+
+def _stmt(marker: str) -> str | None:
+    """The one layout line holding `marker` (None unless exactly one line holds it)."""
+    hits = [ln for ln in LAYOUT.read_text(encoding="utf-8").splitlines() if marker in ln]
+    return hits[0] if len(hits) == 1 else None
+
+
+def _render_vars(cases: dict) -> dict | None:
+    import shutil
+    ruby = shutil.which("ruby")
+    if not ruby:
+        return None
+    with tempfile.TemporaryDirectory() as td:
+        script, payload, out = Path(td) / "w.rb", Path(td) / "p.json", Path(td) / "o.json"
+        script.write_text(_RB_VARS, encoding="utf-8")
+        payload.write_text(json.dumps({"cases": cases}), encoding="utf-8")
+        proc = subprocess.run([ruby, str(script), str(payload), str(out)], capture_output=True, text=True,
+                              encoding="utf-8", errors="replace", timeout=300)
+        if proc.returncode != 0 or not out.exists():
+            return {"__error__": (proc.stderr or "")[-400:]}
+        return {k: v.strip() for k, v in json.loads(out.read_text(encoding="utf-8")).items()}
+
+
+def section_w() -> None:
+    section("[W] a superseded page drops the present tense in its report wording and dates its reports")
+    stmts = {"mention": _stmt("{{ issue_cluster_text }}.</p>"),
+             "sources": _stmt("User report sources used for"),
+             "captured": _stmt("Newest accepted report captured: {{ evidence_checked_label }}")}
+    missing = [k for k, v in stmts.items() if v is None]
+    if missing:
+        check("W0 each statement is found exactly once in the layout", False, missing)
+        return
+    hist_cur = {"historical": True, "reports_dated": {"first": "2016-01-20", "last": "2018-03-06"}}
+    base = {"issue_cluster_text": "install failures", "report_bearing_count": 3, "evidence_capture_date_known": True,
+            "evidence_checked_label": "Dec 1, 2026", "hist_cur": hist_cur}
+    cases = {f"{name}_{flag}": {"template": tpl, "vars": dict(base, hist_on=flag == "hist")}
+             for name, tpl in stmts.items() for flag in ("hist", "cur")}
+    got = _render_vars(cases)
+    if got is None or "__error__" in (got or {}):
+        check("W0 the layout statements render (needs ruby + the liquid gem)", False, got)
+        return
+    check("W1 'Reports mention' on a superseded page, 'Current reports mention' on a current page",
+          got["mention_hist"] == "<p>Reports mention install failures.</p>"
+          and got["mention_cur"] == "<p>Current reports mention install failures.</p>",
+          (got["mention_hist"], got["mention_cur"]))
+    check("W2 the report-sources intro says 'this page's evidence' on a superseded page, 'the current read' on a "
+          "current page", "User report sources used for this page's evidence." in got["sources_hist"]
+          and "User report sources used for the current read." in got["sources_cur"]
+          and "current read" not in got["sources_hist"], (got["sources_hist"], got["sources_cur"]))
+    check("W3 the capture date is followed by the reports' own dates on a superseded page, and only there",
+          "Newest accepted report captured: Dec 1, 2026. The reports themselves are dated January 2016 to March "
+          "2018.</p>" in got["captured_hist"]
+          and "Newest accepted report captured: Dec 1, 2026</p>" in got["captured_cur"]
+          and "reports themselves" not in got["captured_cur"], (got["captured_hist"], got["captured_cur"]))
+
+
 def run() -> int:
     for fn in (section_v, section_k, section_n, section_e, section_s, section_p, section_l, section_r,
-               section_h):
+               section_w, section_h):
         try:
             fn()
         except Exception:  # noqa: BLE001 - a crashing section is a failure, never a skip

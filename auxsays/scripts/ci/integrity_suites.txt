@@ -773,8 +773,11 @@ auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9
 # clock. An install-code group that is part of a larger group prints inside it, never as a second problem (the
 # checker refuses the separate line and a wrong parent); the Reader twin is unchanged; a reviewed finding is named
 # only where its own reports support it, an unsupported name is a QA warning (never an error, the verdict still
-# prints); the homepage's superseded tag agrees with the page's historical line both ways.
-auxsays/scripts/tests/test_truthful_presentation.py = 40
+# prints); the homepage's superseded tag agrees with the page's historical line both ways. 40 -> 49: only a later
+# line supersedes a release-line page (never its own member or an older line), which is never called an exact
+# version and keeps its newer-release note; a page with no reports never
+# says "these reports"; the superseded page's report wording (tense, sources intro, report dates) is rendered.
+auxsays/scripts/tests/test_truthful_presentation.py = 49
 
 # Premiere discovery ROUTING, and the health semantics that keep it honest. The nine-method flat
 # loop cost 546.8s over 219 HTTP requests for two records; wayback alone was 408.5s and reddit

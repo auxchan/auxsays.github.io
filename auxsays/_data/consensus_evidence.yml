@@ -12375,7 +12375,7 @@ evidence:
   source_url: https://community.adobe.com/questions-624/acrobat-pro-2017-mac-install-issues-674643
   parent_title: Acrobat Pro 2017 Mac Install Issues
   report_title: Acrobat Pro 2017 Mac Install Issues
-  report_text_excerpt: Acrobat Pro 2017 Mac Install Issues I used Customization Wizard 17.009.20044 to make an installer with my serial number embedded into it, however during testing with JAMF Pro on 10.11 and 10.12 I get the following error in install.log Dec 1 14:46:11 csa-mj-1011x...
+  report_text_excerpt: Acrobat Pro 2017 Mac Install Issues I used Customization Wizard 17.009.20044 to make an installer with my serial number embedded into it, however during testing with JAMF Pro on 10.11 and 10.12 I get the following error in install.log Dec 1 14:46:11 [device identifier removed]...
   captured_at: '2026-08-07T00:14:09Z'
   source_date: '2017-12-01'
   target_release_date: '2017-04-11'
@@ -12393,7 +12393,7 @@ evidence:
   severity: high
   sentiment: negative
   source_weight: 1
-  excerpt_norm_sha256: ca9cf56905e762ffb546d8f538aa1b0b7b53bf2485a8c10ef4dd55ecb13e882c
+  excerpt_norm_sha256: aa37d1bffba22ef354628e36afbf01ccc2c206c7c5695650323cafe9fb32dead
   title_dedup_sha256: 7c88e6006bf88bec025ee2785de82db754b4555b58bbb6b83a99be9a0d8fac14
   issue_bucket: install/update failure
   facts_rule_version: v1

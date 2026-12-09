@@ -702,20 +702,50 @@ def newer_row(record: Mapping[str, Any], target: Mapping[str, Any], verdict_rows
 
 # --------------------------------------------------------------------------------- historical framing
 
-def superseded_target(record: Mapping[str, Any], payloads: Mapping[str, list[Mapping[str, Any]]],
-                      split: Iterable[str]) -> tuple[Mapping[str, Any] | None, int]:
-    """(the release that supersedes `record` on its own track, how many later releases there are), or (None, 0).
-    THE supersession fact: the newer-release note's target, by the same rule (update_available: same train,
-    servicing line and track; a stable, version-shaped release with a page). Read from the tree only, never the
-    clock or collection health."""
+def _later_line(line: str, version: str) -> bool:
+    """Whether `version` belongs to a release line numerically after `line` ("22.0" after "21"; "21.2.1" and
+    "20.3.3" are not). Anything that does not read as numbers is not after it (fails closed: not superseded)."""
+    mine = line.split(".")
+    theirs = version.split(".")[:len(mine)]
+    try:
+        return len(theirs) == len(mine) and tuple(int(x) for x in theirs) > tuple(int(x) for x in mine)
+    except ValueError:
+        return False
+
+
+def newer_target(record: Mapping[str, Any], payloads: Mapping[str, list[Mapping[str, Any]]],
+                 split: Iterable[str]) -> tuple[Mapping[str, Any] | None, int]:
+    """(the newer-release note's target, how many later releases there are), or (None, 0): update_available's rule
+    (same train, servicing line and track; a stable, version-shaped release with a page)."""
     pid = _text(record.get("product_id"))
     if not version_shaped(record) or pid in NEWER_NOTE_EXCLUDED_PRODUCTS:
         return None, 0
-    later = later_releases(record, payloads.get(pid, []), split=pid in set(split or ()))
+    return _first_with_page(later_releases(record, payloads.get(pid, []), split=pid in set(split or ())))
+
+
+def _first_with_page(later: list[Mapping[str, Any]]) -> tuple[Mapping[str, Any] | None, int]:
     target = later[0] if later else None
     if target is None or not version_shaped(target) or not _text(target.get("permalink") or target.get("url")):
         return None, 0
     return target, len(later)
+
+
+def superseded_target(record: Mapping[str, Any], payloads: Mapping[str, list[Mapping[str, Any]]],
+                      split: Iterable[str]) -> tuple[Mapping[str, Any] | None, int]:
+    """(the release that supersedes `record` on its own track, how many later releases there are), or (None, 0).
+    THE supersession fact: the newer-release note's target (newer_target), read from the tree only, never the clock
+    or collection health. One exception: a release-line page (update_identity_scope: release_line, e.g. "21") covers
+    every point release of its line, so only a release of a LATER line supersedes it -- never a member of its own
+    line ("21.2.1") and never a maintenance release of an older line ("20.3.3") published after it. Its newer-release
+    note is unchanged."""
+    pid = _text(record.get("product_id"))
+    if not version_shaped(record) or pid in NEWER_NOTE_EXCLUDED_PRODUCTS:
+        return None, 0
+    later = later_releases(record, payloads.get(pid, []), split=pid in set(split or ()))
+    if _text(record.get("update_identity_scope")) == "release_line":
+        line = _ver(record).strip()
+        later = [r for r in later if _later_line(line, _ver(r).strip())]
+    return _first_with_page(later)
 
 
 def superseded_map(records: Iterable[Mapping[str, Any]], split_products: Iterable[str] = ()) -> dict[str, Any]:
@@ -1256,9 +1286,11 @@ def project(records: Iterable[Mapping[str, Any]],
                 "assessment": _text(assessment.get("id")) if assessment else "",
             })
         pid = _text(rec.get("product_id"))
+        newer, _later = newer_target(rec, payloads, split)
+        if newer is not None:
+            row["newer"] = newer_row(rec, newer, verdict_rows, n, statuses.get(line_key(newer)))
         target, later = superseded_target(rec, payloads, split)
         if target is not None:
-            row["newer"] = newer_row(rec, target, verdict_rows, n, statuses.get(line_key(target)))
             row["currency"] = currency(rec, target, later, rows, printed, reasons_by_id)
         if printed is not None and (_text(printed.get("verdict")) == "WAIT"
                                     or fixed_placements(rec, printed, reasons_by_id, by_identity)):

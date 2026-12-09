@@ -133,7 +133,7 @@ entries:
     verdict: TEST FIRST
     reason_class: corroborated_install_problem
     scope: when installing it
-    reason: Three users independently report that this update fails to install (errors 0x80070032 and 0x800f0845, or a failed update that needed a system restore).
+    reason: Three reports say that this update fails to install (errors 0x80070032 and 0x800f0845, or a failed update that needed a system restore).
     evidence:
       - id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5848282-how-to-fix-error-installing-kb-5086672
         source_url: https://learn.microsoft.com/en-us/answers/questions/5848282/how-to-fix-error-installing-kb-5086672-(windows-11
@@ -152,7 +152,7 @@ entries:
     verdict: TEST FIRST
     reason_class: corroborated_install_problem
     scope: when installing it
-    reason: Three users independently report that this update fails to install (errors 0x800f0991 and 0x80070306, or repeated failed attempts).
+    reason: Three reports say that this update fails to install (errors 0x800f0991 and 0x80070306, or repeated failed attempts).
     evidence:
       - id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5645879-how-to-fix-2025-11-update-error-kb5070
         source_url: https://learn.microsoft.com/en-us/answers/questions/5645879/how-to-fix-2025-11-update-error-(kb5070311)-(26200

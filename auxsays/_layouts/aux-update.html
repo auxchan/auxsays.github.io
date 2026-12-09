@@ -725,6 +725,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         exact version rather than recommending it today. Every fact is the evidence overview projection's currency
         block (lib/evidence_overview.currency), derived from the tree, never from the clock. Collection currency is
         not restated here: the monitoring status on this page stays its one authority, and the line points to it.
+        A page with no reports never says "these reports"; a release-line page is never called an exact version.
         No projection, no row or no currency: nothing changes, byte for byte. Kept free of include tags, so the
         standalone render harnesses that cut at the first include still read it.
       {%- endcomment -%}
@@ -747,7 +748,9 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
             {%- if hist_cur.resolution == 'not_established' %} No later fix for this problem is established.{% endif -%}
           {%- elsif hist_cur.reports_dated.first %} Its reports are dated {{ hist_cur.reports_dated.first | date: "%B %Y" }}{% if hist_cur.reports_dated.last != hist_cur.reports_dated.first %} to {{ hist_cur.reports_dated.last | date: "%B %Y" }}{% endif %}.
           {%- endif %}
-          {%- if decision_label == 'INSUFFICIENT DATA' %} These reports describe this exact version; nothing here recommends installing it today.{% else %} This verdict describes installing this exact version; it is not a recommendation to install it today.{% endif %} Collection status is shown in the monitoring status on this page.
+          {%- assign hist_whole_line = false -%}
+          {%- if page.update_identity_scope == 'release_line' -%}{%- assign hist_whole_line = true -%}{%- endif -%}
+          {%- if decision_label == 'INSUFFICIENT DATA' %} {% if report_count > 0 %}These reports {% if hist_whole_line %}are matched to this release line{% else %}describe this exact version{% endif %}{% else %}This page describes this {% if hist_whole_line %}release line{% else %}exact version{% endif %}{% endif %}; nothing here recommends installing it today.{% else %} This verdict describes installing {% if hist_whole_line %}a release of this line{% else %}this exact version{% endif %}; it is not a recommendation to install it today.{% endif %} Collection status is shown in the monitoring status on this page.
         {%- endcapture -%}
         {%- assign hist_line = hist_line | strip_newlines | split: ' ' | join: ' ' | strip -%}
       {%- endif -%}
