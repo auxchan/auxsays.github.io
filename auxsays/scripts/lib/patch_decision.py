@@ -2140,6 +2140,13 @@ def reviewed_pointer_text(cites: Mapping[str, Any], code_rows: Mapping[str, set[
     return text
 
 
+def same_report_copy(kept: Mapping[str, Any], row: Mapping[str, Any], product_id: str) -> bool:
+    """Whether `row` is a copy of the already kept `kept`, by the install readers' own copy detector (the same one
+    install_code_lines uses), for lib/report_facts_output, which reaches it only through here."""
+    from .verdict_reason_producer import same_reporter  # noqa: PLC0415
+    return bool(same_reporter(kept, row, product_id))
+
+
 def observation_text(kind: str, k: int, n: int, phrase: str) -> str:
     """One report-observation line: the fixed template of its kind. The one composition, for explanation and its
     checker."""

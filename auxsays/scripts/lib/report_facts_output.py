@@ -284,9 +284,8 @@ def token_present(row: Mapping[str, Any], token: str) -> bool:
 def separate_reports(rows: Iterable[Mapping[str, Any]], product_id: str) -> list[dict[str, Any]]:
     """The rows as separate reports, or [] when that cannot be shown (fails closed). In id order, a row is dropped
     beside a kept row with the same report link or the same stored excerpt fact, or that the public copy detector
-    (verdict_reason_producer.same_reporter) finds to be a copy; the kept rows must then each stand as a separate
-    report by patch_decision.independent_reports, with no row whose excerpt fact cannot be read."""
-    from .verdict_reason_producer import same_reporter  # noqa: PLC0415 - the install readers' own copy detector
+    (patch_decision.same_report_copy) finds to be a copy; the kept rows must then each stand as a separate report
+    by patch_decision.independent_reports, with no row whose excerpt fact cannot be read."""
     kept: list[dict[str, Any]] = []
     urls: set[str] = set()
     keys: set[str] = set()
@@ -298,7 +297,7 @@ def separate_reports(rows: Iterable[Mapping[str, Any]], product_id: str) -> list
             return []
         if (url and url in urls) or (key is not None and key in keys):
             continue
-        if any(same_reporter(k, row, product_id) for k in kept):
+        if any(patch_decision.same_report_copy(k, row, product_id) for k in kept):
             continue
         kept.append(row)
         urls.add(url)
