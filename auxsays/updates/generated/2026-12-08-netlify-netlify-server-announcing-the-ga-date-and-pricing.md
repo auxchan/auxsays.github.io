@@ -17,8 +17,8 @@ update_version: 'Netlify Server: announcing the GA date and pricing'
 update_logo_text: NET
 update_published_at: '2026-12-08T00:00:00Z'
 update_last_checked: '2026-12-09T03:18:04Z'
-source_last_checked: '2026-12-09T06:31:36Z'
-official_body_last_checked: '2026-12-09T06:31:36Z'
+source_last_checked: '2026-12-09T11:12:20Z'
+official_body_last_checked: '2026-12-09T11:12:20Z'
 record_last_updated: '2026-12-09T03:18:04Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -77,6 +77,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-09T06:31:36Z'
+  url: https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-09T11:12:20Z'
   url: https://www.netlify.com/changelog/2026-12-08-netlify-server-pricing/
   status: captured-from-official-html
   body_captured: true
