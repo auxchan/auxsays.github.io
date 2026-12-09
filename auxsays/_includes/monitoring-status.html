@@ -244,7 +244,7 @@
   {%- endif -%}
   {%- endfor -%}
   {%- if mon_off_families != '' -%}
-  {%- assign mon_off_list = mon_off_families | remove_first: '|' | split: '||' -%}  <li class="update-monitoring-method update-monitoring-method--disabled"><span class="update-monitoring-method__id">Switched off</span> <span class="update-monitoring-method__state">Not checked by AUXSAYS: {% for f in mon_off_list %}{% assign f_clean = f | remove: '|' %}{{ f_clean | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></li>
+  {%- assign mon_off_list = mon_off_families | remove_first: '|' | split: '||' -%}  <li class="update-monitoring-method update-monitoring-method--disabled"><span class="update-monitoring-method__id">Switched off</span> <span class="update-monitoring-method__state">Methods not run for: {% for f in mon_off_list %}{% assign f_clean = f | remove: '|' %}{{ f_clean | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}</span></li>
   {%- endif -%}
   </ul>
   {%- endif -%}
