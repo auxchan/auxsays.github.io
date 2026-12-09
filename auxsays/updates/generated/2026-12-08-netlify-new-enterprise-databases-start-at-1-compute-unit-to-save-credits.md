@@ -18,8 +18,8 @@ update_version: New Enterprise databases start at 1 compute unit to save credits
 update_logo_text: NET
 update_published_at: '2026-12-08T00:00:00Z'
 update_last_checked: '2026-12-09T03:18:04Z'
-source_last_checked: '2026-12-09T03:18:04Z'
-official_body_last_checked: '2026-12-09T03:18:04Z'
+source_last_checked: '2026-12-09T06:31:36Z'
+official_body_last_checked: '2026-12-09T06:31:36Z'
 record_last_updated: '2026-12-09T03:18:04Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -73,6 +73,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-09T03:18:04Z'
+  url: https://www.netlify.com/changelog/2026-12-08-lower-default-min-compute-netlify-database/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-09T06:31:36Z'
   url: https://www.netlify.com/changelog/2026-12-08-lower-default-min-compute-netlify-database/
   status: captured-from-official-html
   body_captured: true
