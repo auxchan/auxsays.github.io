@@ -81,6 +81,7 @@ PURPOSES = frozenset({
     "enrichment",
     "fallback",
     "official_ingestion",
+    "product_signal",
     "recheck",
 })
 
@@ -2470,6 +2471,34 @@ METHODS: list[dict[str, Any]] = [
         "measured_notes": "123 health rows, all `disabled` with blocked_reason web_search_adapter_disabled_in_phase_a (evidence_method_health.yml at 12d207ba).",
         "evidence": "auxsays/scripts/patch_collectors/davinci.py (web_search_candidates; `if method_id == \"web_search\": status = \"disabled\"`).",
     },
+    {
+        "method_id": "elgato_help_center_issue_notice_listing",
+        "method_family": "json_api_listing",
+        "implementation": "zendesk_help_center_article_listing_issue_notices",
+        "source_family": "vendor Help Center articles JSON API (help.elgato.com/api/v2/help_center/en-us/articles.json)",
+        "status": "active",
+        "fallback_relationship": "none",
+        "purpose": ["product_signal"],
+        "discovery_model": ["api_pagination"],
+        "transport": ["rest_json"],
+        "health_statuses": ["blocked", "broken", "partial", "success"],
+        "proven_on": ["elgato-stream-deck", "elgato-wave-link", "elgato-camera-hub", "elgato-4k-capture-utility"],
+        "strengths": [
+        "the vendor's own issue notices, with source-native created and edited times",
+        "the same host and anonymous API the Elgato official lane already reads",
+    ],
+        "blind_spots": [
+        "attribution is read from the title only",
+        "English help centre only",
+    ],
+        "failure_modes": [
+        "refused first page `blocked`; empty, unparseable or mostly unusable listing `broken`; early stop or page cap `partial`. None reads as \"no issues\"",
+    ],
+        "execution": "No auth, no key. Up to 20 paginated GETs, 1 s apart, at most one complete listing per 20 hours. Run by patch-ingest.yml, fail-soft.",
+        "evidence_rules": "product_signal only: a signal is never a counted report and never a verdict input (counted: false, affects_verdict: false, enforced by lib/product_signals.validate_document). It never attaches itself to a patch record.",
+        "measured_notes": "Offline on the real 2026-12-09 listing (1,324 articles): 2 active signals (4K Capture Utility, Wave Link).",
+        "evidence": "auxsays/scripts/lib/product_signals.py (classify_article, merge_signals, validate_document); auxsays/scripts/collect_product_signals.py (collect, live_pages); auxsays/scripts/tests/test_product_signals.py.",
+    },
 ]
 
 # --- accessors ---------------------------------------------------------------------------------
@@ -2579,7 +2608,7 @@ del _entry, _note
 # an id in the health file that is not in HEALTH_REPORTING_METHODS fails, and so does an id listed
 # here that has no row. An `active` method may never resolve to `none`: something that runs in
 # production and reports nowhere is exactly how DaVinci's only working method went uncatalogued.
-TELEMETRY_STORES = frozenset({"method_health", "ingest_state", "workflow_artifact", "none"})
+TELEMETRY_STORES = frozenset({"method_health", "ingest_state", "workflow_artifact", "product_signals", "none"})
 
 HEALTH_REPORTING_METHODS = frozenset({
     "adobe_community_algolia_search", "adobe_community_bug_tab_index",
@@ -2639,6 +2668,9 @@ TELEMETRY_OVERRIDES: dict[str, str] = {
     "official_source_transport_control_probe": "workflow_artifact",
     # Feed discovery for an official source (Figma); the ingest lane records the source's bucket.
     "rss_feed_html_autodiscovery": "ingest_state",
+    # The product-signal pilot writes its health into its own file's `health` block
+    # (_data/product_signals.yml), beside the signals it governs.
+    "elgato_help_center_issue_notice_listing": "product_signals",
 }
 
 

@@ -61,12 +61,14 @@ import yaml  # noqa: E402
 
 import build_coverage_projection as cov  # noqa: E402
 import build_monitoring_projection as official  # noqa: E402
+from lib import product_signals  # noqa: E402
 
 ROOT = cov.ROOT
 REPO = ROOT.parent
 RECORDS_DIR = ROOT / "updates" / "generated"
 EVIDENCE_PATH = ROOT / "_data" / "consensus_evidence.yml"
 BACKFILL_PATH = ROOT / "_data" / "patch_backfill_queue.yml"
+SIGNALS_PATH = ROOT / "_data" / "product_signals.yml"
 WORKFLOWS_DIR = REPO / ".github" / "workflows"
 SCHEMA = "auxsays-coverage-assessment/1"
 
@@ -101,7 +103,8 @@ REASON_CODES = {
     "methods_not_working": "community discovery methods are active, and none succeeded within the freshness window",
     "method_health_unreadable": "the community method-health telemetry could not be read",
     # product-level issue detection
-    "not_built": f"product-level issue detection is not built for any product ({CONTRACT_DOC})",
+    "not_built": f"product-level issue detection is not built for this product ({CONTRACT_DOC})",
+    "signals_impaired": "a product-level signal source covers this product, and it has no recent successful check",
 }
 CAPABILITIES = ("official_ingestion", "community_discovery", "issue_detection")
 # Why a latency is not measured.
@@ -251,6 +254,18 @@ def backfill_has_executor(workflows_dir: Path = WORKFLOWS_DIR, name: str = BACKF
     return False
 
 
+def issue_reason(product_id: str, signals: Mapping | None, *, now: datetime) -> str | None:
+    """Why product-level issue detection is missing, or None when a signal source covering the
+    product completed a check recently (_data/product_signals.yml). An old success is impaired."""
+    covering = [s for s in (signals or {}).get("sources") or []
+                if isinstance(s, Mapping) and product_id in (s.get("products") or [])]
+    if not covering:
+        return "not_built"
+    if any(product_signals.health_is_current(s.get("health"), now) for s in covering):
+        return None
+    return "signals_impaired"
+
+
 def _flag(code: str, product: str | None, detail: str, **extra: Any) -> dict:
     row = {"code": code, "product_id": product or "", "detail": detail}
     row.update(extra)
@@ -260,7 +275,7 @@ def _flag(code: str, product: str | None, detail: str, **extra: Any) -> dict:
 def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | None = None,
            records: dict[str, list[dict]] | None = None,
            last_accepted: dict[str, datetime] | None = None, backfill: list[dict] | None = None,
-           backfill_executor: bool | None = None) -> dict:
+           backfill_executor: bool | None = None, signals: Mapping | None = None) -> dict:
     """The whole assessment as one JSON-able dict. Every input is injectable for tests."""
     inputs = inputs or cov.load_inputs(now=now)
     if state is None:
@@ -272,6 +287,8 @@ def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | 
     backfill = load_backfill() if backfill is None else backfill
     if backfill_executor is None:
         backfill_executor = backfill_has_executor()
+    if signals is None:
+        signals = cov.load_yaml(SIGNALS_PATH) or {} if SIGNALS_PATH.exists() else {}
 
     product_rows, company_rows = cov.build(inputs, now=now)
     coverage = {r["product_id"]: r for r in product_rows}
@@ -344,7 +361,7 @@ def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | 
                 "official_ingestion": official_reason(row["official"], entry),
                 "community_discovery": community_reason(row["community"], methods.get(pid, []),
                                                         readable=inputs.method_rows is not None),
-                "issue_detection": "not_built",
+                "issue_detection": issue_reason(pid, signals, now=now),
             },
             "detection_latency": {
                 "release_to_discovery": release_to_discovery(newest, latest_unheld),
