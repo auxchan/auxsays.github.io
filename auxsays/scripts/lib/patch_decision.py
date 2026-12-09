@@ -510,6 +510,20 @@ def _release_type_shape(raw: str) -> str:
 OTHER_SETUPS = "Other setups: no problem is independently reported yet; the individual reports are listed below."
 TEST_FIRST_TRY = "Try it on a non-critical machine or a copy of your work first."
 TEST_FIRST_INSTALL = "Install it on one machine first before rolling it out more widely."
+# HISTORICAL WORDING. A release that a later release on its own track has superseded keeps its verdict, its scope
+# and its finding; only the imperative is conditioned on a reader who still deploys or runs that exact version, so the
+# page never tells a reader to act now on a release that is not the current one. Supersession is a fact of the tree
+# (lib/evidence_overview.superseded_map: the same track-aware target as the newer-release note), never the clock and
+# never collection health. decide() reads none of it.
+TEST_FIRST_INSTALL_HISTORICAL = "If you still deploy this exact version, install it on one machine first."
+TEST_BEFORE_RELYING = "test before relying on this update."
+TEST_BEFORE_RELYING_HISTORICAL = "test before relying on it."
+INSUFFICIENT_TAIL_ONE = "If it matches your setup, " + TEST_BEFORE_RELYING
+INSUFFICIENT_TAIL_MANY = "If one matches your setup, " + TEST_BEFORE_RELYING
+INSUFFICIENT_TAIL_ONE_HISTORICAL = "If you still run this version and it matches your setup, " + \
+    TEST_BEFORE_RELYING_HISTORICAL
+INSUFFICIENT_TAIL_MANY_HISTORICAL = "If you still run this version and one matches your setup, " + \
+    TEST_BEFORE_RELYING_HISTORICAL
 SECURITY_LEAD = ("Microsoft classifies this as a monthly security update and recommends keeping "
                  "supported systems updated.")
 SECURITY_PANEL_LEAD = {
@@ -1232,9 +1246,13 @@ def _reports_phrase(count: int) -> str:
     return "one user report is" if count == 1 else f"{count} user reports are"
 
 
-def public_body(decision: Decision, record: dict[str, Any] | None, report_count: int) -> str:
+def public_body(decision: Decision, record: dict[str, Any] | None, report_count: int, *,
+                superseded: bool = False) -> str:
     """The verdict box's recommendation line. "" means: keep the zero-report page's existing line
-    (a non-official page with no reports, which this policy does not reword)."""
+    (a non-official page with no reports, which this policy does not reword). `superseded`: a later release on this
+    release's own track is on record (evidence_overview.superseded_map); it changes only the imperative, into
+    its historical form (TEST_FIRST_INSTALL_HISTORICAL, the INSUFFICIENT_TAIL_*_HISTORICAL tails), never the
+    verdict, its scope or its finding."""
     rec = record or {}
     n = max(int(report_count or 0), 0)
     if decision.volume:
@@ -1278,7 +1296,8 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
         install = _text(head.get("reason_class")) == "corroborated_install_problem"
         parts = [_text(head.get("reason"))]
         if decision.verdict == TEST_FIRST:
-            parts.append(TEST_FIRST_INSTALL if install else TEST_FIRST_TRY)
+            parts.append((TEST_FIRST_INSTALL_HISTORICAL if superseded else TEST_FIRST_INSTALL) if install
+                         else TEST_FIRST_TRY)
         for other in decision.reasons[1:]:
             parts.append(f"Also {_text(other.get('verdict'))} {_text(other.get('scope'))}: "
                          f"{_text(other.get('reason'))}")
@@ -1303,7 +1322,7 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
                   else "this exact update")
     if n == 1:
         return (f"No verdict yet: one user report is matched to {matched_to}, and one report does "
-                "not show a pattern. If it matches your setup, test before relying on this update.")
+                f"not show a pattern. {INSUFFICIENT_TAIL_ONE_HISTORICAL if superseded else INSUFFICIENT_TAIL_ONE}")
     # K7: this line used to say no problem was "confirmed as reported independently by two or more users" --
     # beside some 30 counted reports of the same install failure. That is not the rule. What actually decides
     # is a reviewed, validated reason entry, or (VOLUME_PRODUCTS only) the volume rule; this line states
@@ -1314,8 +1333,8 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
                     else "; this product is not one of them")
     return (f"No verdict yet: {n} user reports are matched to {matched_to}, but no problem in them has been "
             "reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some "
-            f"products, at {VOLUME_MIN_INDEPENDENT} or more separate accepted reports{not_in_scope}. If one "
-            "matches your setup, test before relying on this update.")
+            f"products, at {VOLUME_MIN_INDEPENDENT} or more separate accepted reports{not_in_scope}. "
+            f"{INSUFFICIENT_TAIL_MANY_HISTORICAL if superseded else INSUFFICIENT_TAIL_MANY}")
 
 
 def panel_text(decision: Decision) -> str:
@@ -1380,7 +1399,7 @@ _NO_VERDICT_LEAD = "No verdict yet: "
 
 
 def summary_line(decision: Decision, record: dict[str, Any] | None, report_count: int,
-                 fallback: str = "", identity: str = "") -> str:
+                 fallback: str = "", identity: str = "", *, superseded: bool = False) -> str:
     """The stored `update_consensus_summary`, which the /updates/ feed card prints: the verdict and
     its scope FIRST, then the exact patch it is about, then the page's own recommendation line.
 
@@ -1394,7 +1413,7 @@ def summary_line(decision: Decision, record: dict[str, Any] | None, report_count
     lead equals the page's verdict and scope, and composes the same lead from the gate when it does
     not, so the feed never shows a verdict the page does not. The line is the FEED's form of the
     page's line (`feed_body`): a feed card lists no reports, so it never says they are listed below."""
-    body = feed_body(public_body(decision, record, report_count))
+    body = feed_body(public_body(decision, record, report_count, superseded=superseded))
     if body.startswith(_NO_VERDICT_LEAD):
         body = body[len(_NO_VERDICT_LEAD):]
         body = body[:1].upper() + body[1:]
@@ -1465,11 +1484,34 @@ EXPLAIN_BASES = (BASIS_INSTALL_CODE, BASIS_REVIEWED_FINDING, BASIS_WITHDRAWAL, B
 EXPLAIN_MIN_ROWS = 2
 EXPLAIN_MAX_CODES = 3
 ACROBAT_PRODUCTS = frozenset({"adobe-acrobat-pro", "adobe-acrobat-reader"})
+# The Acrobat installer prints its summary Exit Code 7 for every failure and lists the specific errors under it, so an
+# Acrobat line states both, related (the specific error is listed under the exit code), never as rival answers. The
+# exit code is the value the install reader gates on (acrobat_install_row's exit_code); it is never a grouping key.
 EXPLAIN_CODE = {
     WINDOWS: "{k} of the {n} counted reports say installing this update fails with error {code}.",
-    "acrobat": "{k} of the {n} counted reports say installing this version fails with installer error {code}.",
+    "acrobat": ("{k} of the {n} counted reports say installing this version fails with installer Exit Code {exit}, "
+                "listing specific error {code}."),
+}
+# A code group whose rows are all rows of an earlier group on the page is stated INSIDE that group's line ("2 of those
+# 3 also list DW006"), never as a separate "k of n" line: two separate lines over the same reports read as two
+# problems and as more reports than there are.
+EXPLAIN_CODE_NESTED = {
+    WINDOWS: "{j} of those {k} also name error {code}.",
+    "acrobat": "{j} of those {k} also list {code}.",
 }
 EXPLAIN_REVIEWED_WHAT = "A reviewed finding about this release is stated with the verdict above."
+# The pointer names the identifier the reviewed finding states only where the install reader itself finds that
+# identifier in EXPLAIN_MIN_ROWS or more of the rows the finding cites, and says when the finding cites the same
+# reports as a code line above it (matched by row ids, never by text).
+EXPLAIN_REVIEWED_WHAT_NAMED = "A reviewed finding about this release, naming {ids}, is stated with the verdict above."
+EXPLAIN_REVIEWED_SAME = "it cites the same {k} reports."
+EXPLAIN_REVIEWED_AMONG = "the {k} reports above are among the {m} it cites."
+EXPLAIN_REVIEWED_PART = "it cites {m} of the {k} reports above."
+# "What you can do" under a verdict whose line gives an install precaution: still not established (no remedy is
+# stored), but it says why the slot is empty beside an instruction. Never a basis: it is not counted as established.
+EXPLAIN_PRECAUTION_ONLY = "Not established. The verdict above gives a precaution, not a remedy."
+# Identifiers a reviewed reason can state, in the install readers' own forms.
+REVIEWED_ID_RE = re.compile(r"\bExit Code:?\s*(?P<exit>\d+)\b|\b(?P<dw>D[WF]\d{3})\b|\b(?P<hex>0x[0-9a-fA-F]{8})\b")
 EXPLAIN_REVIEWED_WHAT_MANY = "Reviewed findings about this release are stated with the verdict above."
 EXPLAIN_REVIEWED_WHO = "The reviewed finding stated with the verdict above applies {scope}."
 # A page whose verdict names several reviewed findings: each scope line and each fixed-in line says WHICH finding it
@@ -1918,6 +1960,172 @@ def install_code_groups(record: dict[str, Any] | None, counted_rows: Any = ()) -
     return out[:EXPLAIN_MAX_CODES]
 
 
+def _code_kind(pid: str) -> str:
+    return WINDOWS if pid == WINDOWS else "acrobat"
+
+
+def install_code_text(kind: str, k: int, n: int, code: str, exit_code: str = "",
+                      nested: Any = ()) -> str:
+    """One install-code line: the group's count and code (with the Acrobat installer's exit code), then each group
+    nested inside it ("{j} of those {k} also list {code}"). The one composition, for explanation and its checker."""
+    text = EXPLAIN_CODE[kind].format(k=k, n=n, code=code, exit=exit_code)
+    for inner in nested or ():
+        text = text[:-1] + "; " + EXPLAIN_CODE_NESTED[kind].format(j=inner[0], k=k, code=inner[1])
+    return text
+
+
+def nest_code_groups(groups: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """install_code_groups' groups as printed lines: a group whose rows are all rows of an earlier (larger or equal)
+    top-level group goes inside that group as {code, rows, within}; every other group is its own line. Disjoint or
+    partly overlapping groups stay separate (neither is a part of the other)."""
+    lines: list[dict[str, Any]] = []
+    for group in groups:
+        ids = {_text(r.get("id")) for r in group["rows"]}
+        parent = next((line for line in lines if ids <= {_text(r.get("id")) for r in line["rows"]}), None)
+        if parent is None:
+            lines.append(dict(group, nested=[]))
+        else:
+            parent["nested"].append({"code": group["code"], "rows": group["rows"], "within": parent["code"]})
+    return lines
+
+
+def reviewed_identifiers(text: str) -> list[str]:
+    """The identifiers a reviewed reason states, in the install readers' forms ("Exit Code 7", "DW003",
+    "0x800f0991"), in order, without repeats."""
+    out: list[str] = []
+    for m in REVIEWED_ID_RE.finditer(_text(text)):
+        token = (f"Exit Code {m.group('exit')}" if m.group("exit") else
+                 m.group("dw").upper() if m.group("dw") else m.group("hex").lower())
+        if token not in out:
+            out.append(token)
+    return out
+
+
+def reviewed_reader_support(record: dict[str, Any] | None, reason: Mapping[str, Any] | None,
+                            counted_rows: Any = ()) -> dict[str, Any]:
+    """What the public install reader reads in the rows a reviewed reason cites on this page (Windows 11 and Acrobat
+    only): {"cited": [ids], "refused": [[id, why]], "found": {identifier: [ids]}, "named": [identifiers the reader
+    finds in EXPLAIN_MIN_ROWS or more cited rows], "shared": [specific codes in EXPLAIN_MIN_ROWS or more cited rows]}.
+    Reads; decides nothing."""
+    from .verdict_reason_producer import acrobat_install_row, windows_install_row  # noqa: PLC0415
+    rec = record or {}
+    pid = _text(rec.get("product_id"))
+    out: dict[str, Any] = {"cited": [], "refused": [], "found": {}, "named": [], "shared": []}
+    if (pid != WINDOWS and pid not in ACROBAT_PRODUCTS) or not isinstance(reason, Mapping):
+        return out
+    rows = {_text(r.get("id")): r for r in (counted_rows or ()) if isinstance(r, dict)}
+    wanted = reviewed_identifiers(_text(reason.get("reason")))
+    codes: dict[str, list[str]] = {}
+    for ev in reason.get("evidence") or []:
+        rid = _text(ev.get("id")) if isinstance(ev, Mapping) else ""
+        if rid not in rows or rid in out["cited"]:
+            continue
+        out["cited"].append(rid)
+        if pid == WINDOWS:
+            info = windows_install_row(rows[rid], rec)
+        else:
+            info = acrobat_install_row(rows[rid], pid, _text(rec.get("update_version")))
+        if not info.get("ok"):
+            out["refused"].append([rid, _text(info.get("why"))])
+            continue
+        tokens = {_text(c).lower() if _text(c).lower().startswith("0x") else _text(c).upper()
+                  for c in info.get("codes") or []}
+        for code in tokens:
+            codes.setdefault(code, []).append(rid)
+        if _text(info.get("exit_code")):
+            tokens.add(f"Exit Code {_text(info.get('exit_code'))}")
+        for token in wanted:
+            if token in tokens:
+                out["found"].setdefault(token, []).append(rid)
+    out["named"] = [t for t in wanted if len(out["found"].get(t, [])) >= EXPLAIN_MIN_ROWS]
+    out["shared"] = sorted(c for c, ids in codes.items() if len(ids) >= EXPLAIN_MIN_ROWS)
+    return out
+
+
+def reviewed_reason_warnings(record: dict[str, Any] | None, reason: Mapping[str, Any] | None,
+                             counted_rows: Any = ()) -> list[str]:
+    """QA WARNINGS, never errors, for a printed reviewed install finding whose own rows the public install reader
+    does not bear out: an identifier the reason names that the reader does not find in two or more of its cited
+    rows, a cited row the reader refuses, or (Acrobat) cited rows that share no specific installer error under the
+    generic exit code. A warning, because refusing the reason would change a live verdict: it asks a person to re-read
+    the entry. Only for corroborated_install_problem reasons on Windows 11 and Acrobat pages."""
+    if not isinstance(reason, Mapping) or _text(reason.get("reason_class")) != "corroborated_install_problem":
+        return []
+    rec = record or {}
+    pid = _text(rec.get("product_id"))
+    if pid != WINDOWS and pid not in ACROBAT_PRODUCTS:
+        return []
+    support = reviewed_reader_support(rec, reason, counted_rows)
+    rid = _text(reason.get("id"))
+    out = []
+    for token in reviewed_identifiers(_text(reason.get("reason"))):
+        if token not in support["named"]:
+            out.append(f"{rid}: names {token}, which the install reader finds in "
+                       f"{len(support['found'].get(token, []))} of its {len(support['cited'])} cited rows")
+    if support["refused"]:
+        out.append(f"{rid}: the install reader refuses {len(support['refused'])} of its {len(support['cited'])} cited "
+                   f"rows: " + "; ".join(f"{i} ({why})" for i, why in support["refused"]))
+    if pid in ACROBAT_PRODUCTS and not support["refused"] and not support["shared"] and support["cited"]:
+        out.append(f"{rid}: its cited rows share no specific installer error under the generic exit code")
+    return out
+
+
+def reviewed_pointer(reason: Mapping[str, Any], support: Mapping[str, Any],
+                     code_lines: list[dict[str, Any]]) -> tuple[str, dict[str, Any]]:
+    """The What-breaks pointer for ONE printed reviewed finding: its text and the extra cites it carries (the
+    identifiers the reader confirmed; the relation of its cited rows to the first code line whose rows they equal,
+    contain or are part of)."""
+    named = list(support.get("named") or [])
+    kinds = []
+    for token in named:
+        kinds.append(f"installer {token}" if token.startswith("Exit Code") else f"error {token}")
+    ids = kinds[0] if len(kinds) == 1 else (", ".join(kinds[:-1]) + " and " + kinds[-1] if kinds else "")
+    text = EXPLAIN_REVIEWED_WHAT_NAMED.format(ids=ids) if ids else EXPLAIN_REVIEWED_WHAT
+    cites: dict[str, Any] = {"named": named}
+    mine = set(support.get("cited") or [])
+    for line in code_lines:
+        theirs = {_text(r.get("id")) for r in line["rows"]}
+        if not mine or not theirs:
+            continue
+        if mine == theirs:
+            tail = EXPLAIN_REVIEWED_SAME.format(k=len(theirs))
+            relation = "same"
+        elif theirs < mine:
+            tail = EXPLAIN_REVIEWED_AMONG.format(k=len(theirs), m=len(mine))
+            relation = "among"
+        elif mine < theirs:
+            tail = EXPLAIN_REVIEWED_PART.format(k=len(theirs), m=len(mine))
+            relation = "part"
+        else:
+            continue
+        text = text[:-1] + "; " + tail
+        cites.update({"relation": relation, "code": line["code"], "rows": sorted(mine)})
+        break
+    return text, cites
+
+
+def reviewed_pointer_text(cites: Mapping[str, Any], code_rows: Mapping[str, set[str]]) -> str | None:
+    """The pointer text its cites state, re-derived for the checker; None when the cites are inconsistent with the
+    page's code lines."""
+    named = [_text(t) for t in cites.get("named") or []]
+    if any(not REVIEWED_ID_RE.fullmatch(t) for t in named):
+        return None
+    support = {"named": named, "cited": [_text(i) for i in cites.get("rows") or []]}
+    relation = _text(cites.get("relation"))
+    if relation:
+        rows = code_rows.get(_text(cites.get("code")))
+        if rows is None:
+            return None
+        lines = [{"code": _text(cites.get("code")), "rows": [{"id": i} for i in sorted(rows)]}]
+    else:
+        lines = []
+    text, derived = reviewed_pointer({}, support, lines)
+    if _text(derived.get("relation")) != relation:
+        return None
+    return text
+
+
+
 def _issue_fields(issue: Mapping[str, Any]) -> dict[str, str]:
     """A roll-up row's structured fields only: never Microsoft's title or description (not publishable)."""
     return {k: _text(issue.get(k)) for k in ("state", "build", "kb", "resolved_by")}
@@ -1958,20 +2166,32 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
     status_link = [{"url": applies["url"], "text": f"{vendor} release-health status"}] if applies else []
 
     # What breaks
-    template = EXPLAIN_CODE[WINDOWS] if pid == WINDOWS else EXPLAIN_CODE["acrobat"]
-    for group in install_code_groups(rec, rows):
+    kind = _code_kind(pid)
+    code_lines = nest_code_groups(install_code_groups(rec, rows))
+    for group in code_lines:
         cited = group["rows"]
+        exit_code = "7" if kind == "acrobat" else ""
+        nested = [(len(inner["rows"]), inner["code"]) for inner in group["nested"]]
+        cites: dict[str, Any] = {"rows": [_text(r.get("id")) for r in cited], "count": len(cited), "of": n,
+                                 "code": group["code"]}
+        if exit_code:
+            cites["exit_code"] = exit_code
+        if group["nested"]:
+            cites["nested"] = [{"code": inner["code"], "rows": [_text(r.get("id")) for r in inner["rows"]],
+                                "count": len(inner["rows"]), "within": inner["within"]} for inner in group["nested"]]
         lines.append(_line(EXPLAIN_SLOTS[0], BASIS_INSTALL_CODE,
-                           template.format(k=len(cited), n=n, code=group["code"]),
+                           install_code_text(kind, len(cited), n, group["code"], exit_code, nested),
                            links=[{"url": _text(r.get("source_url")), "text": str(i + 1)} for i, r in enumerate(cited)],
-                           cites={"rows": [_text(r.get("id")) for r in cited], "count": len(cited), "of": n,
-                                  "code": group["code"]}))
+                           cites=cites))
     reasons = [dict(e) for e in reasons or () if isinstance(e, Mapping)]
     if printed is not None and reasons:
         ids = [_text(e.get("id")) for e in reasons]
-        lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REVIEWED_FINDING,
-                           EXPLAIN_REVIEWED_WHAT if len(reasons) == 1 else EXPLAIN_REVIEWED_WHAT_MANY,
-                           cites={"reasons": ids}))
+        if len(reasons) == 1:
+            text, extra = reviewed_pointer(reasons[0], reviewed_reader_support(rec, reasons[0], rows), code_lines)
+            lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REVIEWED_FINDING, text, cites=dict({"reasons": ids}, **extra)))
+        else:
+            lines.append(_line(EXPLAIN_SLOTS[0], BASIS_REVIEWED_FINDING, EXPLAIN_REVIEWED_WHAT_MANY,
+                               cites={"reasons": ids}))
     if applies:
         active = applies["active"]
         text = EXPLAIN_LINE_APPLIES.format(vendor=vendor, product=product, line=applies["line"],
@@ -2089,10 +2309,13 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
                                            "checked": applies["checked"], "issues": [_issue_fields(issue)]},
                                           **_remedy_cites(own_status, target, issue["resolved_by"], vendor))))
 
+    body = _text((printed or {}).get("body"))
+    precaution = printed is not None and (TEST_FIRST_INSTALL in body or TEST_FIRST_INSTALL_HISTORICAL in body)
     slots = []
     for label in EXPLAIN_SLOTS:
         mine = [{k: v for k, v in line.items() if k != "slot"} for line in lines if line["slot"] == label]
-        slots.append({"label": label, "lines": mine or [{"text": EXPLAIN_NOT_ESTABLISHED}]})
+        empty = EXPLAIN_PRECAUTION_ONLY if label == EXPLAIN_SLOTS[2] and precaution else EXPLAIN_NOT_ESTABLISHED
+        slots.append({"label": label, "lines": mine or [{"text": empty}]})
     return {"rule": EXPLAIN_RULE, "slots": slots}
 
 
@@ -2116,6 +2339,19 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
             != list(EXPLAIN_SLOTS):
         return [f"the explanation's slots are not {list(EXPLAIN_SLOTS)} in that order"]
     rows = {_text(r.get("id")): r for r in (counted_rows or ()) if isinstance(r, dict)}
+    # The page's install-code lines by code (with their nested groups), for the subset and pointer checks.
+    code_rows: dict[str, set[str]] = {}
+    code_sets: list[tuple[str, set[str]]] = []
+    for line in (slots[0].get("lines") or []) if isinstance(slots[0], Mapping) else []:
+        if isinstance(line, Mapping) and _text(line.get("basis")) == BASIS_INSTALL_CODE \
+                and isinstance(line.get("cites"), Mapping):
+            mine = {_text(i) for i in line["cites"].get("rows") or []}
+            code_rows[_text(line["cites"].get("code"))] = mine
+            code_sets.append((_text(line["cites"].get("code")), mine))
+    for i, (code, mine) in enumerate(code_sets):
+        if any(j != i and mine <= theirs for j, (_c, theirs) in enumerate(code_sets)):
+            problems.append(f"What breaks: the install-code group {code} is part of another group's reports but is "
+                            "printed as a separate line")
     for slot in slots:
         label = _text(slot.get("label"))
         lines = slot.get("lines")
@@ -2123,7 +2359,9 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
             problems.append(f"{label}: no lines")
             continue
         plain = [x for x in lines if not _text(x.get("basis"))]
-        if plain and (len(lines) != 1 or _text(plain[0].get("text")) != EXPLAIN_NOT_ESTABLISHED or plain[0].get("links")):
+        allowed = {EXPLAIN_NOT_ESTABLISHED, EXPLAIN_PRECAUTION_ONLY} if label == EXPLAIN_SLOTS[2] \
+            else {EXPLAIN_NOT_ESTABLISHED}
+        if plain and (len(lines) != 1 or _text(plain[0].get("text")) not in allowed or plain[0].get("links")):
             problems.append(f"{label}: a line without a cited basis that is not exactly {EXPLAIN_NOT_ESTABLISHED!r}")
         for line in lines:
             text, basis = _text(line.get("text")), _text(line.get("basis"))
@@ -2145,14 +2383,35 @@ def explanation_problems(expl: Any, counted_rows: Any = ()) -> list[str]:
                 ids = [_text(i) for i in cites.get("rows") or []]
                 code = _text(cites.get("code"))
                 urls = [_text(link.get("url")) for link in line.get("links") or [] if isinstance(link, Mapping)]
-                template = EXPLAIN_CODE[WINDOWS] if text.endswith(f"with error {code}.") else EXPLAIN_CODE["acrobat"]
+                exit_code = _text(cites.get("exit_code"))
+                kind = "acrobat" if exit_code else WINDOWS
+                nested_ok = True
+                nested: list[tuple[int, str]] = []
+                for inner in cites.get("nested") or []:
+                    inner_ids = [_text(i) for i in (inner.get("rows") or [])] if isinstance(inner, Mapping) else []
+                    if not inner_ids or len(inner_ids) < EXPLAIN_MIN_ROWS or len(set(inner_ids)) != len(inner_ids) \
+                            or not set(inner_ids) <= set(ids) or inner.get("count") != len(inner_ids) \
+                            or _text(inner.get("within")) != code or not _text(inner.get("code")):
+                        nested_ok = False
+                        break
+                    nested.append((len(inner_ids), _text(inner.get("code"))))
                 if len(ids) < EXPLAIN_MIN_ROWS or len(set(ids)) != len(ids) or any(i not in rows for i in ids):
                     problems.append(f"{label}: an install-code line cites rows this page does not count: {ids}")
+                elif not nested_ok:
+                    problems.append(f"{label}: an install-code line whose nested group is not part of its reports or "
+                                    f"names another group than its own: {text[:80]!r}")
                 elif cites.get("count") != len(ids) or cites.get("of") != len(rows) \
-                        or text != template.format(k=len(ids), n=len(rows), code=code) \
+                        or (exit_code and not exit_code.isdigit()) \
+                        or text != install_code_text(kind, len(ids), len(rows), code, exit_code, nested) \
                         or urls != [_text((rows.get(i) or {}).get("source_url")) for i in ids] or not code:
                     problems.append(f"{label}: an install-code line whose count, total, code or links are not its "
                                     f"cited rows': {text[:80]!r}")
+            elif basis == BASIS_REVIEWED_FINDING and label == EXPLAIN_SLOTS[0] \
+                    and len(cites.get("reasons") or []) == 1 and text != EXPLAIN_REVIEWED_WHAT_MANY:
+                want = reviewed_pointer_text(cites, code_rows)
+                if want is None or text != want:
+                    problems.append(f"{label}: a reviewed-finding pointer that its citation does not state: "
+                                    f"{text[:80]!r}")
             elif basis in (BASIS_LINE_STATUS, BASIS_WITHDRAWAL) and not (line.get("links") and _text(cites.get("checked"))):
                 problems.append(f"{label}: a {basis} line without its official link and checked date")
     problems += _remedy_problems(slots)

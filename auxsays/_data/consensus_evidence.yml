@@ -12375,7 +12375,7 @@ evidence:
   source_url: https://community.adobe.com/questions-624/acrobat-pro-2017-mac-install-issues-674643
   parent_title: Acrobat Pro 2017 Mac Install Issues
   report_title: Acrobat Pro 2017 Mac Install Issues
-  report_text_excerpt: Acrobat Pro 2017 Mac Install Issues I used Customization Wizard 17.009.20044 to make an installer with my serial number embedded into it, however during testing with JAMF Pro on 10.11 and 10.12 I get the following error in install.log Dec 1 14:46:11 csa-mj-1011x...
+  report_text_excerpt: Acrobat Pro 2017 Mac Install Issues I used Customization Wizard 17.009.20044 to make an installer with my serial number embedded into it, however during testing with JAMF Pro on 10.11 and 10.12 I get the following error in install.log Dec 1 14:46:11 [device identifier removed]...
   captured_at: '2026-08-07T00:14:09Z'
   source_date: '2017-12-01'
   target_release_date: '2017-04-11'
@@ -12393,7 +12393,7 @@ evidence:
   severity: high
   sentiment: negative
   source_weight: 1
-  excerpt_norm_sha256: ca9cf56905e762ffb546d8f538aa1b0b7b53bf2485a8c10ef4dd55ecb13e882c
+  excerpt_norm_sha256: aa37d1bffba22ef354628e36afbf01ccc2c206c7c5695650323cafe9fb32dead
   title_dedup_sha256: 7c88e6006bf88bec025ee2785de82db754b4555b58bbb6b83a99be9a0d8fac14
   issue_bucket: install/update failure
   facts_rule_version: v1
@@ -23687,7 +23687,7 @@ evidence:
   source_url: https://learn.microsoft.com/en-us/answers/questions/5863488/2026-04-security-update-(kb5083769)-(26200-8246)-i
   parent_title: 2026-04 Security Update (KB5083769) (26200.8246) - Install error - 0x800736b3 - Microsoft Q&A
   report_title: 2026-04 Security Update (KB5083769) (26200.8246) - Install error - 0x800736b3 - Microsoft Q&A
-  report_text_excerpt: '2026-04 Security Update (KB5083769) (26200.8246) - Install error - 0x800736b3 - Microsoft Q&A The title is clear, the machine is a Surface Pro 9 - 5G with 64 bit ARM:Details from Surface App: Device information: Device name: JIM-SP9 Serial number: 0F011PN223900E Surface model:...'
+  report_text_excerpt: '2026-04 Security Update (KB5083769) (26200.8246) - Install error - 0x800736b3 - Microsoft Q&A The title is clear, the machine is a Surface Pro 9 - 5G with 64 bit ARM:Details from Surface App: Device information: Device name: [device identifier removed] Serial number: [device identifier removed] Surface model:...'
   captured_at: '2026-09-05T22:24:25Z'
   source_date: '2026-05-04'
   target_release_date: '2026-04-14'
@@ -23708,7 +23708,7 @@ evidence:
   sentiment: negative
   source_weight: 1
   target_build: '26200.8246'
-  excerpt_norm_sha256: f0fd432f96fbe3b730b2bf61513887b7e648cfc099b10a82ea62914d6af97bf6
+  excerpt_norm_sha256: 4981b71d11ada2092e64695298a4fce3b59eb7cf1d22e99a7b5acc8ca10d3481
   title_dedup_sha256: 499bf0d6a3bb9a7db223f82e476ef49833b4361e52c6eb16fbe1ed85b4bb4812
   issue_bucket: update/install failure
   facts_rule_version: v1
@@ -67005,7 +67005,7 @@ evidence:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6045866/windows-update-fails-to-install-because-the-update
   parent_title: Windows Update fails to install because the update package is for a different operating system. - Microsoft Q&A
   report_title: Windows Update fails to install because the update package is for a different operating system. - Microsoft Q&A
-  report_text_excerpt: 'Windows Update fails to install because the update package is for a different operating system. - Microsoft Q&A Overview PC Name: r2090549 Departmental server located at TW OS: Windows Server 2022 Deployed: January 2026 Issue Windows Updates cannot be applied because all...'
+  report_text_excerpt: 'Windows Update fails to install because the update package is for a different operating system. - Microsoft Q&A Overview PC Name: [device identifier removed] Departmental server located at TW OS: Windows Server 2022 Deployed: January 2026 Issue Windows Updates cannot be applied because all...'
   captured_at: '2026-10-23T12:48:12Z'
   source_date: '2026-10-22'
   target_release_date: '2026-07-14'
@@ -67026,7 +67026,7 @@ evidence:
   sentiment: negative
   source_weight: 1
   target_build: '22631.7376'
-  excerpt_norm_sha256: 6119129d9d9b2f37fdabd55a952513bb6e146ff3adda785548fbc7255d2410f4
+  excerpt_norm_sha256: 9a30ebd34f4dec591daca6b9e47cbb0e55c1db0a4fa15ae80efc35deac139ca6
   title_dedup_sha256: b7af9c18aeb7b860f87dfbe4b2897c1464971bfcb70da2eaa1273e6045c477e5
   issue_bucket: update/install failure
   facts_rule_version: v1

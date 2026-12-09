@@ -216,7 +216,8 @@ def pre_fix_template() -> str:
         "", text, flags=re.S)
     # the early-evidence line in the verdict box
     text = re.sub(
-        r"\{% if consensus_established == false and evidence_strength == 'Low'(?: and decision_official == false)? %\}"
+        r"\{% if consensus_established == false and evidence_strength == 'Low'(?: and decision_official == false)?"
+        r"(?: and hist_on == false)? %\}"
         r".*?\{% endif %\}",
         "", text, flags=re.S)
     if "consensus-sample-note" in text or EARLY_EVIDENCE in text:
@@ -421,8 +422,10 @@ def run() -> int:
               banned not in LAYOUT, "qa_patch_records forbids this in public patch copy")
     # GROWTH-3 adds one condition: an OFFICIAL verdict (AVOID, SECURITY UPDATE) is a vendor fact,
     # not report evidence, so "treat this as early evidence" would misdescribe it.
-    check("C5.6 the verdict box hedges only at Low strength, and never on an official verdict",
-          "{% if consensus_established == false and evidence_strength == 'Low' and decision_official == false %}" in LAYOUT
+    check("C5.6 the verdict box hedges only at Low strength, and never on an official verdict or a release that a "
+          "later release on its own track supersedes",
+          "{% if consensus_established == false and evidence_strength == 'Low' and decision_official == false "
+          "and hist_on == false %}" in LAYOUT
           and "community consensus is not established for this build" not in LAYOUT)
     check("C5.5 the qualifier is gated on the contract AND on having reports",
           "{% if consensus_established == false and report_count > 0 %}" in LAYOUT)

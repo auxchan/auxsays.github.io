@@ -60,6 +60,7 @@ sys.path.insert(0, str(_AUX / "scripts"))
 import yaml  # noqa: E402
 
 from lib import evidence_facts as ef  # noqa: E402
+from lib import evidence_overview as eo  # noqa: E402
 from lib import patch_decision as pd  # noqa: E402
 from lib import verdict_projection as vp  # noqa: E402
 from lib import verdict_reasons as vr  # noqa: E402
@@ -816,13 +817,14 @@ def parse_probe(text: str) -> tuple | None:
     return tuple(s.strip() for s in m.groups()) if m else None
 
 
-def python_view(rec: dict, reasons: list, life: list, count: int, rows=()) -> tuple:
+def python_view(rec: dict, reasons: list, life: list, count: int, rows=(), superseded: bool = False) -> tuple:
     """What the gate must print for this page: decide over the page's counted rows (G87: the volume-based
     precaution reads them), its qualifier (the scope, or the volume precaution's label: the gate prints that
-    as gate_scope), its line, and its panel."""
+    as gate_scope), its line (its closing instruction historical where a later release on its own track
+    supersedes the page), and its panel."""
     d = pd.decide(rec, valid_reasons=reasons, lifecycle=life, counted_rows=list(rows or ()))
     heading = pd.PANEL_HEADING.get(d.panel_kind, "")
-    return (d.verdict, d.qualifier, pd.public_body(d, rec, count), heading, pd.panel_text(d))
+    return (d.verdict, d.qualifier, pd.public_body(d, rec, count, superseded=superseded), heading, pd.panel_text(d))
 
 
 # The synthetic matrix. Every case is its own page (its own identity), with the rows COUNTED on it,
@@ -1113,7 +1115,10 @@ def corpus() -> dict:
     by_ident = {vr.record_identity(r): r for r in recs}
     valid, unsupported = vr.valid_reasons_by_identity(REASONS["entries"], groups, by_ident)
     projection, _u = vp.project(recs, groups, REASONS["entries"], LIFECYCLE["entries"])
-    _CORPUS.update(recs=recs, groups=groups, valid=valid, unsupported=unsupported, projection=projection)
+    superseded = set(eo.superseded_map(recs))
+    currency = {"pages": {k: {"currency": {"historical": True}} for k in sorted(superseded)}}
+    _CORPUS.update(recs=recs, groups=groups, valid=valid, unsupported=unsupported, projection=projection,
+                   superseded=superseded, currency=currency)
     return _CORPUS
 
 
@@ -1131,9 +1136,11 @@ def check_render_corpus() -> None:
     recs = c["recs"]
     cases = {str(i): {"rec": slim(r), "cnt": int(r.get("update_report_count") or 0)} for i, r in enumerate(recs)}
     want = {str(i): python_view(r, c["valid"].get(vr.record_identity(r), []), LIFECYCLE["entries"],
-                                int(r.get("update_report_count") or 0), c["groups"].get(vr.record_identity(r), []))
+                                int(r.get("update_report_count") or 0), c["groups"].get(vr.record_identity(r), []),
+                                superseded=vp.page_key(r) in c["superseded"])
             for i, r in enumerate(recs)}
-    out = render_gate(cases, {"verdict_projection": c["projection"], "patch_lifecycle": LIFECYCLE})
+    out = render_gate(cases, {"verdict_projection": c["projection"], "patch_lifecycle": LIFECYCLE,
+                              "evidence_overview_projection": c["currency"]})
     if not out or "__error__" in out:
         check("G3-R3 the gate renders the authority's verdict on every corpus record", False, str(out)[:200])
         return
@@ -1223,7 +1230,7 @@ def check_projection() -> None:
         d = pd.decide(r, valid_reasons=mine, lifecycle=LIFECYCLE["entries"],
                       counted_rows=c["groups"].get(vr.record_identity(r), []))
         if d.verdict != "INSUFFICIENT DATA":
-            expect[vp.page_key(r)] = vp.row_for(d, r)
+            expect[vp.page_key(r)] = vp.row_for(d, r, superseded=vp.page_key(r) in c["superseded"])
     check(f"G3-P1 the projection IS the authority: one row per page with a verdict ({len(rows)}: official "
           "ones included), each equal to decide/public_body/panel_text for that page",
           rows == expect and len(rows) >= 1 and all(set(v) == set(vp.ROW_KEYS) for v in rows.values()),
@@ -1238,9 +1245,13 @@ def check_projection() -> None:
           not model, str(model[:3]))
     gate = GATE_PATH.read_text(encoding="utf-8")
     code = re.sub(r"\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}", "", gate, flags=re.S)
+    # The one evidence-named read the gate may make is the overview projection's per-page currency (it decides
+    # only the historical form of the closing sentence). Remove exactly that name; any other ".evidence" read
+    # (site.data.consensus_evidence, a record's evidence_samples ...) still fails the check.
+    code_no_overview = code.replace("site.data.evidence_overview_projection", "")
     check("G3-P0 the gate holds no copy of the support rule: it reads no reason entry, no cited row and no "
           "accepted source, only the projection",
-          "verdict_reasons" not in code and "accepted_report_sources" not in code and ".evidence" not in code
+          "verdict_reasons" not in code and "accepted_report_sources" not in code and ".evidence" not in code_no_overview
           and "site.data.verdict_projection.pages[pvg_key]" in code, "")
     derives = [n for n in ("patch_lifecycle", "update_type", "target_kb", "slice:", "withdrawn_for_new_installs",
                            "monthly security update") if n in code]
@@ -1394,6 +1405,7 @@ def check_surfaces() -> None:
     rows = c["projection"]["pages"]
     scoped = [r for r in c["recs"] if vp.rendered_verdict(r, rows, LIFECYCLE["entries"])[1]]
     site = {"data": {"verdict_projection": c["projection"], "patch_lifecycle": LIFECYCLE,
+                     "evidence_overview_projection": c["currency"],
                      "patch_verdicts": yaml.safe_load((_AUX / "_data" / "patch_verdicts.yml").read_text(encoding="utf-8"))}}
     cases = {}
     for i, r in enumerate(scoped):
@@ -1432,9 +1444,10 @@ def check_surfaces() -> None:
         d = pd.decide(r, valid_reasons=c["valid"].get(vr.record_identity(r), []), lifecycle=LIFECYCLE["entries"],
                       counted_rows=c["groups"].get(vr.record_identity(r), []))
         stored = str(r.get("update_consensus_summary") or "")
-        if int(r.get("update_report_count") or 0) > 0 and \
-                (stored != pd.summary_line(d, r, int(r.get("update_report_count") or 0), identity=identity_of(r))
-                 or (line and line.group(1) != stored)):
+        n_r = int(r.get("update_report_count") or 0)
+        if n_r > 0 and (stored != pd.summary_line(d, r, n_r, identity=identity_of(r))
+                        or (line and line.group(1) != pd.summary_line(
+                            d, r, n_r, identity=identity_of(r), superseded=vp.page_key(r) in c["superseded"]))):
             bad_store.append((r.get("permalink"), stored[:60], line and line.group(1)[:60]))
     check(f"G3-S1 every product/vendor table row prints its verdict WITH its scope ({len(scoped)} scoped pages: "
           "WAIT, TEST FIRST and AVOID)", bool(scoped) and "__error__" not in out and not bad_rows,
@@ -1442,7 +1455,8 @@ def check_surfaces() -> None:
     check("G3-S2 every /updates/ feed card leads with the verdict and its scope, never the bare verdict",
           bool(scoped) and not bad_feed, str(bad_feed[:2]))
     check("G3-S3 each report-bearing scoped page's stored summary leads with the verdict and its scope, and is "
-          "exactly the feed card's line (lib/patch_decision.summary_line)", bool(scoped) and not bad_store,
+          "exactly the feed card's line (lib/patch_decision.summary_line; on a superseded page the card prints the "
+          "same line with its historical closing instruction)", bool(scoped) and not bad_store,
           str(bad_store[:2]))
     lead = [r.get("permalink") for r in c["recs"] if int(r.get("update_report_count") or 0) > 0
             and str(r.get("update_consensus_summary") or "").split(":", 1)[0].strip()
@@ -1462,7 +1476,8 @@ def check_surfaces() -> None:
 def check_feed_wording() -> None:
     """G3-S6/S7 (review 2, LOW-4): the feed card's line over every report-bearing page."""
     c = corpus()
-    site = {"data": {"verdict_projection": c["projection"], "patch_lifecycle": LIFECYCLE}}
+    site = {"data": {"verdict_projection": c["projection"], "patch_lifecycle": LIFECYCLE,
+                     "evidence_overview_projection": c["currency"]}}
     bearing = [r for r in c["recs"] if int(r.get("update_report_count") or 0) > 0]
     cases = {str(i): {"template": FEED_T, "item": dict(r, url=r.get("permalink")),
                       "summary": str(r.get("update_consensus_summary") or "")} for i, r in enumerate(bearing)}
@@ -1481,17 +1496,21 @@ def check_feed_wording() -> None:
         m = re.search(r"@@(.*?)@@", out.get(key, ""), re.S)
         return m.group(1) if m else None
 
-    def expected(r):
+    def expected(r, card=True):
+        """The card's line (historical on a superseded page) or, card=False, the stored form the writer keeps."""
         d = pd.decide(r, valid_reasons=c["valid"].get(vr.record_identity(r), []), lifecycle=LIFECYCLE["entries"],
                       counted_rows=c["groups"].get(vr.record_identity(r), []))
-        return pd.summary_line(d, r, int(r.get("update_report_count") or 0), identity=identity_of(r))
+        return pd.summary_line(d, r, int(r.get("update_report_count") or 0), identity=identity_of(r),
+                               superseded=card and vp.page_key(r) in c["superseded"])
     listed = [(r.get("permalink"), (line(str(i)) or "")[-80:]) for i, r in enumerate(bearing)
               if line(str(i)) is None or "listed below" in line(str(i))]
     unequal = [(r.get("permalink"), (line(str(i)) or "")[:70], expected(r)[:70]) for i, r in enumerate(bearing)
-               if line(str(i)) != expected(r) or str(r.get("update_consensus_summary") or "") != expected(r)]
+               if line(str(i)) != expected(r)
+               or str(r.get("update_consensus_summary") or "") != expected(r, card=False)]
     check(f"G3-S6 no /updates/ feed card says its reports are 'listed below' (nothing is listed under a card): "
           f"over all {len(bearing)} report-bearing pages the card prints the stored line, which is the policy's "
-          "feed line (lib/patch_decision.summary_line)",
+          "feed line (lib/patch_decision.summary_line), with its historical closing instruction on the "
+          f"{sum(vp.page_key(r) in c['superseded'] for r in bearing)} superseded ones",
           "__error__" not in out and len(bearing) > 200 and not listed and not unequal,
           f"{listed[:2]} {unequal[:2]}")
     lag_bad = [(r.get("permalink"), line(f"lag:{i}"), expected(r)[:80]) for i, r in enumerate(kinds.values())
@@ -1648,9 +1667,9 @@ def feed_summary_of(r: dict) -> str:
     return str(r.get("update_consensus_summary") or r.get("community_summary") or "").strip()
 
 
-def pre_aux097_feed_line(record, rows, summary=""):
+def pre_aux097_feed_line(record, rows, summary="", **kw):
     """The feed card's contract before AUX-097 (X47 and G3-Q12's probe only): no stored summary, no line."""
-    return REAL_FEED_LINE(record, rows, summary) if str(summary or "").strip() else ""
+    return REAL_FEED_LINE(record, rows, summary, **kw) if str(summary or "").strip() else ""
 
 
 REAL_FEED_LINE = vp.feed_line
@@ -1725,11 +1744,11 @@ def check_qa_feed(tmp: Path) -> None:
 
     # G3-Q13 (review 1, LOW-3): each half of the contract is checked on its own. A line that keeps the
     # verdict but not the page's line, or the page's line under another verdict, hides the verdict too.
-    def lead_only(record, rows, summary=""):
-        return REAL_FEED_LINE(record, rows, summary).split(": ", 1)[0] + ": Windows 11. An old reason."
+    def lead_only(record, rows, summary="", **kw):
+        return REAL_FEED_LINE(record, rows, summary, **kw).split(": ", 1)[0] + ": Windows 11. An old reason."
 
-    def tail_only(record, rows, summary=""):
-        return "WAIT: " + REAL_FEED_LINE(record, rows, summary).split(": ", 1)[-1]
+    def tail_only(record, rows, summary="", **kw):
+        return "WAIT: " + REAL_FEED_LINE(record, rows, summary, **kw).split(": ", 1)[-1]
     halves = {}
     for name, fake in (("lead only", lead_only), ("tail only", tail_only)):
         mutate, restore = swap(vp, "feed_line", fake)
@@ -2020,8 +2039,8 @@ def check_mutations(tmp: Path) -> None:
          swap(pd, "public_body", lambda d, r, n: real_body(d, r, n) + (
              " Pause updates if this machine is doing production work." if (r or {}).get("product_id") == WIN else ""))),
         ("X17 the gate words the no-verdict line differently from Python", check_render_matrix,
-         tpl("If one matches your setup, test before relying on this update.{%- endcapture -%}",
-             "If one matches your setup, install it anyway.{%- endcapture -%}")),
+         tpl("{%- assign pvg_tail_many = 'If one matches your setup, test before relying on this update.' -%}",
+             "{%- assign pvg_tail_many = 'If one matches your setup, install it anyway.' -%}")),
         # Review 1's two probes, as mutants: each restores one way the render gate failed open.
         ("X18 (probe A1) the gate re-derives support from the cited URLs, round 0's rule, instead of reading "
          "the projection", check_projection_probes, tpl(PROJECTION_READ, URL_RULE_GATE)),

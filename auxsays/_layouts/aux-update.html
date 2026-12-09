@@ -719,6 +719,42 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         it?", so the decision leads and its evidence follows.
       {%- endcomment -%}
       {%- comment -%}
+        HISTORICAL FRAMING. A release that a later release on its own track supersedes keeps its verdict, scope and
+        finding word for word; this line says what kind of statement that is: what superseded it, when its finding
+        was reported and reviewed, whether a later fix is established, and that the verdict describes installing this
+        exact version rather than recommending it today. Every fact is the evidence overview projection's currency
+        block (lib/evidence_overview.currency), derived from the tree, never from the clock. Collection currency is
+        not restated here: the monitoring status on this page stays its one authority, and the line points to it.
+        A page with no reports never says "these reports"; a release-line page is never called an exact version.
+        No projection, no row or no currency: nothing changes, byte for byte. Kept free of include tags, so the
+        standalone render harnesses that cut at the first include still read it.
+      {%- endcomment -%}
+      {%- assign hist_version = page.update_version | append: '' | strip -%}
+      {%- assign hist_build = page.target_build | append: '' | strip -%}
+      {%- assign hist_key = page.product_id | default: '' | strip | append: '|' | append: hist_version | append: '|' | append: hist_build -%}
+      {%- assign hist_cur = site.data.evidence_overview_projection.pages[hist_key].currency -%}
+      {%- assign hist_on = false -%}
+      {%- if hist_cur.historical == true -%}{%- assign hist_on = true -%}{%- endif -%}
+      {%- assign hist_line = '' -%}
+      {%- if hist_on and decision_body != '' -%}
+        {%- assign hist_by = hist_cur.superseded_by | default: '' | strip -%}
+        {%- assign hist_at = hist_cur.superseded_at | default: '' | strip -%}
+        {%- assign hist_rep = hist_cur.finding_reported -%}
+        {%- assign hist_rev = hist_cur.finding_reviewed | default: '' | strip -%}
+        {%- capture hist_line -%}
+          Historical release: a later release on its own track, {{ hist_by }}{% if hist_at != '' %} (released {{ hist_at | date: "%b %-d, %Y" }}){% endif %}, supersedes it.
+          {%- if hist_rev != '' %} The reviewed finding above was
+            {%- if hist_rep.first %} reported {{ hist_rep.first | date: "%B %Y" }}{% if hist_rep.last != hist_rep.first %} to {{ hist_rep.last | date: "%B %Y" }}{% endif %} and{% endif %} reviewed {{ hist_rev | date: "%b %-d, %Y" }}.
+            {%- if hist_cur.resolution == 'not_established' %} No later fix for this problem is established.{% endif -%}
+          {%- elsif hist_cur.reports_dated.first %} Its reports are dated {{ hist_cur.reports_dated.first | date: "%B %Y" }}{% if hist_cur.reports_dated.last != hist_cur.reports_dated.first %} to {{ hist_cur.reports_dated.last | date: "%B %Y" }}{% endif %}.
+          {%- endif %}
+          {%- assign hist_whole_line = false -%}
+          {%- if page.update_identity_scope == 'release_line' -%}{%- assign hist_whole_line = true -%}{%- endif -%}
+          {%- if decision_label == 'INSUFFICIENT DATA' %} {% if report_count > 0 %}These reports {% if hist_whole_line %}are matched to this release line{% else %}describe this exact version{% endif %}{% else %}This page describes this {% if hist_whole_line %}release line{% else %}exact version{% endif %}{% endif %}; nothing here recommends installing it today.{% else %} This verdict describes installing {% if hist_whole_line %}a release of this line{% else %}this exact version{% endif %}; it is not a recommendation to install it today.{% endif %} Collection status is shown in the monitoring status on this page.
+        {%- endcapture -%}
+        {%- assign hist_line = hist_line | strip_newlines | split: ' ' | join: ' ' | strip -%}
+      {%- endif -%}
+      {%- comment -%}
         THE REVIEWED FIX (G95, AUX-132). A reviewed reason that names the version the vendor fixed its
         problem in gets one line, "The reviewed problem that applies (its scope) was fixed in (product)
         (version).", with the vendor's credit only where the reason's official confirmation names that
@@ -773,6 +809,9 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
           <span class="update-decision-eyebrow">AUXSAYS verdict</span>
           <strong>{{ decision_label }}</strong>{% if decision_scope != '' %} <span class="update-decision-scope">{{ decision_scope }}</span>{% endif %}
           <p class="update-decision-recommendation">{{ decision_body }}</p>{{ dfx_tail }}
+          {%- if hist_line != '' %}
+          <p class="update-decision-history" data-decision-history>{{ hist_line }}</p>
+          {%- endif %}
           {%- comment -%}
             PROVENANCE (G66). An AVOID rests on an official statement; the line above restates it in
             AUXSAYS words, and this links the statement itself so a reader can check it: a plain deep
@@ -801,7 +840,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         </div>
         <div class="update-decision-reasoning">
           {% if report_count > 0 and issue_cluster_text != '' and issue_adds_nothing == false and labels_withheld == false %}
-          <p>Current reports mention {{ issue_cluster_text }}.</p>
+          <p>{% if hist_on %}Reports mention{% else %}Current reports mention{% endif %} {{ issue_cluster_text }}.</p>
           {% elsif report_count > 0 %}
           <p>User reports are present; review the source list before updating critical work.</p>
           {%- comment -%}
@@ -816,7 +855,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
             carries honest framing, worded by the canonical strength ladder rather than a hard
             count, so nothing changes discontinuously at exactly n=3.
           {%- endcomment -%}
-          {% if consensus_established == false and evidence_strength == 'Low' and decision_official == false %}<p>Too few reports for a firm verdict yet &mdash; treat this as early evidence.</p>{% endif %}
+          {% if consensus_established == false and evidence_strength == 'Low' and decision_official == false and hist_on == false %}<p>Too few reports for a firm verdict yet &mdash; treat this as early evidence.</p>{% endif %}
           {% if record_note_text != '' %}<p>{{ record_note_text }}</p>{% endif %}
         </div>
       </div>
@@ -892,7 +931,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
           {% if consensus_established and report_count > 0 %}
           <p class="consensus-chart-meta consensus-live-scope-note">Based on {{ report_count }} publicly posted user report{% unless report_count == 1 %}s{% endunless %}. This is not a measure of how many installations are affected.</p>
           {% endif %}
-          {% if report_bearing_count > 0 and evidence_capture_date_known %}<p class="consensus-chart-meta">Newest accepted report captured: {{ evidence_checked_label }}</p>{% endif %}
+          {% if report_bearing_count > 0 and evidence_capture_date_known %}<p class="consensus-chart-meta">Newest accepted report captured: {{ evidence_checked_label }}{% if hist_on and hist_cur.reports_dated.first %}. The reports themselves are dated {{ hist_cur.reports_dated.first | date: "%B %Y" }}{% if hist_cur.reports_dated.last != hist_cur.reports_dated.first %} to {{ hist_cur.reports_dated.last | date: "%B %Y" }}{% endif %}.{% endif %}</p>{% endif %}
         </div>{% include patch-evidence-overview.html part='overview' record=page %}
       </div>{% include patch-evidence-overview.html part='explain' record=page %}{% include patch-evidence-overview.html part='assessment' record=page %}{% include patch-evidence-overview.html part='newer' record=page %}{% include patch-evidence-overview.html part='next' record=page %}
 
@@ -1029,7 +1068,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
       <summary><span>User Reports / Sources</span> <span class="update-sources-count">({{ user_report_source_count }})</span></summary>
       <div class="update-sources-disclosure__body">
       {% if has_user_report_sources %}
-      <p class="update-section-intro">User report sources used for the current read.</p>
+      <p class="update-section-intro">User report sources used for {% if hist_on %}this page's evidence{% else %}the current read{% endif %}.</p>
       {% if has_listing_card_evidence %}
       <p class="update-credibility-note">Some preserved report rows came from listing-card evidence rather than durable direct report URLs. AUXSAYS keeps the count visible but treats revalidation as pending until durable source URLs are available.</p>
       {% endif %}

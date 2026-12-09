@@ -67,7 +67,9 @@ def main(argv: list[str] | None = None) -> int:
     try:
         records, groups = verdict_projection.load_inputs(args.root)
         reasons, lifecycle, problems = verdict_projection.load_fact_files(args.root)
-        projection, unsupported = verdict_projection.project(records, groups, reasons, lifecycle)
+        from lib import evidence_overview  # noqa: PLC0415
+        projection, unsupported = verdict_projection.project(records, groups, reasons, lifecycle,
+                                                             evidence_overview.split_products_from(args.root))
     except Exception as exc:  # noqa: BLE001 - deliberately broad; see FAILURE above
         print(f"::warning::verdict projection is EMPTY, so no page publishes a verdict: "
               f"{type(exc).__name__}: {exc}")

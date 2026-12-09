@@ -95,9 +95,12 @@ def page_key(record: Mapping[str, Any]) -> str:
     return "|".join(verdict_reasons.record_identity(record))
 
 
-def row_for(decision: patch_decision.Decision, record: Mapping[str, Any]) -> dict[str, Any]:
+def row_for(decision: patch_decision.Decision, record: Mapping[str, Any], *,
+            superseded: bool = False) -> dict[str, Any]:
     """One page's row: what the page renders for a reasoned decision, character for character. A
-    volume-based WAIT's line states its own canonical count (Decision.reports), not the stored one."""
+    volume-based WAIT's line states its own canonical count (Decision.reports), not the stored one.
+    `superseded`: a later release on the page's own track is on record; only the line's imperative takes its
+    historical form (patch_decision.public_body), never the verdict, scope, rule or reasons."""
     count = int(record.get("update_report_count") or 0)
     source = patch_decision.official_source(decision)
     return {
@@ -106,7 +109,7 @@ def row_for(decision: patch_decision.Decision, record: Mapping[str, Any]) -> dic
         "scope": decision.scope,
         "rule": decision.rule,
         "reasons": [str(e.get("id") or "") for e in decision.reasons],
-        "body": patch_decision.public_body(decision, dict(record), count),
+        "body": patch_decision.public_body(decision, dict(record), count, superseded=superseded),
         "panel_heading": patch_decision.PANEL_HEADING.get(decision.panel_kind, ""),
         "panel_text": patch_decision.panel_text(decision),
         "recommendations": patch_decision.recommendations(decision),
@@ -222,10 +225,15 @@ def page_supported_reasons(page: Mapping[str, Any], rows: Iterable[Mapping[str, 
 def project(records: Iterable[Mapping[str, Any]],
             counted_by_identity: Mapping[tuple[str, str, str], list[Mapping[str, Any]]],
             reasons: Iterable[Mapping[str, Any]], lifecycle: Iterable[Mapping[str, Any]],
+            split_products: Iterable[str] = (),
             ) -> tuple[dict[str, Any], dict[str, list[str]]]:
     """(projection, unsupported entries and why). `reasons` and `lifecycle` must already have passed
-    their schema checks: a structurally invalid file contributes nothing (fail closed)."""
+    their schema checks: a structurally invalid file contributes nothing (fail closed). `split_products`: the
+    products whose vendor publishes notes per platform (evidence_overview.split_products_from), for the
+    supersession fact that words a superseded page's imperative historically. Decide reads none of it."""
+    from . import evidence_overview  # noqa: PLC0415 - it imports this module; the supersession rule lives there
     records = [r for r in records if isinstance(r, Mapping)]
+    superseded = evidence_overview.superseded_map(records, split_products)
     reasons = list(reasons or ())
     lifecycle = list(lifecycle or ())
     valid, unsupported = supported_reasons(records, counted_by_identity, reasons)
@@ -237,7 +245,7 @@ def project(records: Iterable[Mapping[str, Any]],
                                          counted_rows=counted_by_identity.get(ident, []))
         if decision.verdict == patch_decision.INSUFFICIENT_DATA:
             continue
-        pages[page_key(rec)] = row_for(decision, rec)
+        pages[page_key(rec)] = row_for(decision, rec, superseded=page_key(rec) in superseded)
     return {"schema_version": SCHEMA_VERSION, "pages": dict(sorted(pages.items()))}, unsupported
 
 
@@ -292,9 +300,11 @@ def build_all(aux_root: Path) -> tuple[dict[str, Any], dict[str, list[str]], lis
                                        "verdict_reason_producer.ProducerResult"]:
     """build(), plus the reason producer's run over the same inputs (written at deploy to the
     git-ignored candidates artifact whether or not the switch is on)."""
+    from . import evidence_overview  # noqa: PLC0415
     records, groups = load_inputs(aux_root)
     reasons, lifecycle, problems = load_fact_files(aux_root)
-    projection, unsupported = project(records, groups, reasons, lifecycle)
+    projection, unsupported = project(records, groups, reasons, lifecycle,
+                                      evidence_overview.split_products_from(aux_root))
     return projection, unsupported, problems, verdict_reason_producer.produce(records, groups)
 
 
@@ -390,7 +400,8 @@ def _liquid_default(value: Any, fallback: str) -> str:
     return str(value).strip()
 
 
-def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any = "") -> str:
+def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any = "", *,
+              superseded: bool = False) -> str:
     """The line the /updates/ feed card prints for this record (_includes/patch-feed-summary.html),
     given the projection rows the gate reads and the card's stored summary as the layout passes it
     ('' when the record stores none); "" means the card prints no line.
@@ -409,7 +420,7 @@ def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any =
     if row is None:
         verdict, scope = patch_decision.INSUFFICIENT_DATA, ""
         body = patch_decision.public_body(patch_decision.Decision(patch_decision.INSUFFICIENT_DATA, "R5"),
-                                          dict(record), count)
+                                          dict(record), count, superseded=superseded)
     else:
         # The qualifier, as the gate prints it (gate_scope): the scope, or the volume precaution's label.
         verdict, scope, body = _clean(row.get("verdict")), printed_qualifier(row), _clean(row.get("body"))
