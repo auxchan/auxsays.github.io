@@ -12,7 +12,9 @@ What is pinned:
     only when the title names the app's own version, source-native timestamps, one signal per article;
   * the lifecycle: resolved by title, retitled, withdrawn only on a COMPLETE listing, expired past the
     freshness window, pruned after the retention window;
-  * honest health: blocked / broken / partial are never success, and keep what they cannot see;
+  * honest health: blocked / broken / partial are never success, and keep what they cannot see; a
+    listing whose rows lost the fields a notice needs is broken and closes nothing; an old success is
+    not current;
   * the wiring: the workflow step is fail-soft and committed by the writeback, the registry entry, the
     coverage assessment, and the product-page include.
 """
@@ -83,6 +85,17 @@ def by_title(rows: list[dict], fragment: str) -> dict:
     return next(a for a in rows if fragment in a["title"])
 
 
+def _with_health(doc: dict, **fields) -> dict:
+    out = copy.deepcopy(doc)
+    out["sources"][0]["health"].update(fields)
+    return out
+
+
+def _assess():
+    import assess_coverage  # noqa: PLC0415
+    return assess_coverage
+
+
 def run() -> int:
     print("=" * 74)
     print("Product-level issue signals: Elgato Help Center pilot")
@@ -133,8 +146,8 @@ def run() -> int:
     # ---- a full run over the fixture -----------------------------------------------------------
     doc, summary = run_collect(fixture_payloads())
     check("P12 a complete two-page listing is `success` with 2 requests, 20 articles and 2 active signals",
-          summary == {"status": "success", "requests": 2, "pages": 2, "articles": 20, "complete": True,
-                      "signals": 2, "active": 2, "error": ""}, summary)
+          summary == {"status": "success", "requests": 2, "pages": 2, "articles": 20, "usable": 20,
+                      "complete": True, "signals": 2, "active": 2, "error": ""}, summary)
     check("P13 the run's document satisfies every contract rule", ps.validate_document(doc) == [],
           ps.validate_document(doc))
     again, _ = run_collect(fixture_payloads(), previous=doc, now=NOW + timedelta(days=1))
@@ -217,6 +230,58 @@ def run() -> int:
           csum["status"] == "partial" and not csum["complete"] and csum["pages"] == 1, csum)
     check("P28 the health vocabulary is the canonical method-health vocabulary",
           set(ps.HEALTH_STATES) <= method_routing.HEALTH_STATUSES)
+
+    # A listing whose rows no longer carry the fields a notice needs (format drift) is not a listing of
+    # zero notices: it is `broken`, keeps every signal, and never closes one as retitled.
+    def drifted(mutate, only_id=None):
+        payloads = fixture_payloads()
+        for page in payloads:
+            for a in page["articles"]:
+                if only_id is None or a["id"] == only_id:
+                    mutate(a)
+        return payloads
+
+    def moved_host(a):
+        a["html_url"] = a["html_url"].replace("https://help.elgato.com/", "https://elgato.zendesk.com/")
+
+    def renamed_title(a):
+        a["name"] = a.pop("title")
+
+    for n, (label, mutate) in enumerate((("every link on another host", moved_host),
+                                         ("the title field renamed", renamed_title)), start=40):
+        ddoc, dsum = run_collect(drifted(mutate), previous=doc, now=NOW + timedelta(days=1))
+        dhealth = ddoc["sources"][0]["health"]
+        check(f"P{n} format drift ({label}) is `broken`, keeps both notices active and validates",
+              dsum["status"] == "broken" and dsum["usable"] == 0 and dhealth["articles_usable"] == 0
+              and "format" in dhealth["error"] and ddoc["signals"] == doc["signals"]
+              and sum(r["state"] == "active" for r in ddoc["signals"]) == 2
+              and ps.validate_document(ddoc) == [], (dsum, [(r["state"], r.get("state_reason")) for r in ddoc["signals"]]))
+    one, osum = run_collect(drifted(moved_host, only_id=raw["id"]), previous=doc, now=NOW + timedelta(days=1))
+    row = next(r for r in one["signals"] if r["signal_id"] == FOURK)
+    check("P42 a notice whose article is still listed but unusable stays active (never closed as retitled)",
+          osum["status"] == "success" and osum["usable"] == 19 and row["state"] == "active"
+          and row["state_reason"] == "", (osum, row))
+    check("P43 the validator refuses success with zero usable articles",
+          bool(ps.validate_document(_with_health(doc, articles_usable=0))))
+
+    # The other-product veto: Stream Deck hardware models are vetoed, including "+" with or without a space.
+    veto_cases = {
+        "Stream Deck + Dials Not Working After Updating to 6.8": "",
+        "Stream Deck+ Dials Not Working After Updating to 6.8": "",
+        "Stream Deck XL Not Working After Updating to 6.8": "",
+        "USB Hub for Stream Deck + Not Detected After Updating": "",
+        "Stream Deck 6.8 Crashes After Updating macOS": "elgato-stream-deck",
+    }
+    got = {t: ps.product_for_title(t) for t in veto_cases}
+    check("P44 Stream Deck hardware-model titles (+, XL, ...) are vetoed; an app title is still attributed",
+          got == veto_cases, {t: g for t, g in got.items() if g != veto_cases[t]})
+
+    # Freshness: an old success is not a current check.
+    old = _with_health(doc, checked_at=ps.iso(NOW - timedelta(hours=ps.STALE_AFTER_HOURS + 1)))
+    check("P45 a success older than STALE_AFTER_HOURS is not current: the assessment reports signals_impaired",
+          ps.health_is_current(doc["sources"][0]["health"], NOW)
+          and not ps.health_is_current(old["sources"][0]["health"], NOW)
+          and _assess().issue_reason("elgato-wave-link", old, now=NOW) == "signals_impaired")
 
     # ---- the validator refuses what the contract forbids ---------------------------------------
     def broken_copy(mutate):
@@ -315,14 +380,14 @@ def run() -> int:
           entry.get("purpose") == ["product_signal"] and "product_signal" in am.PURPOSES
           and am.telemetry_store(ps.METHOD_ID) == "product_signals"
           and set(entry.get("health_statuses") or []) == set(ps.HEALTH_STATES), entry.get("purpose"))
-    import assess_coverage as assess  # noqa: PLC0415
+    assess = _assess()
     ok_doc = doc
     bad_doc = blocked
     check("P38 the coverage assessment: covered and checked -> nothing missing; covered but failing -> "
           "signals_impaired; anything else -> not_built",
-          assess.issue_reason("elgato-wave-link", ok_doc) is None
-          and assess.issue_reason("elgato-wave-link", bad_doc) == "signals_impaired"
-          and assess.issue_reason("microsoft-windows-11", ok_doc) == "not_built"
+          assess.issue_reason("elgato-wave-link", ok_doc, now=NOW) is None
+          and assess.issue_reason("elgato-wave-link", bad_doc, now=NOW) == "signals_impaired"
+          and assess.issue_reason("microsoft-windows-11", ok_doc, now=NOW) == "not_built"
           and {"signals_impaired", "not_built"} <= set(assess.REASON_CODES))
     layout = (REPO / "auxsays" / "_layouts" / "aux-patch-product.html").read_text(encoding="utf-8")
     include = (REPO / "auxsays" / "_includes" / "aux-product-signals.html").read_text(encoding="utf-8")
@@ -332,6 +397,12 @@ def run() -> int:
           and "Product-level issue signals are not monitored." in layout
           and "Not counted as community reports" in code and "blank" not in code
           and "may be out of date" in code and "This does not mean the app has no problems" in code)
+    stale_s = str(ps.STALE_AFTER_HOURS * 3600)
+    check("P46 an old success reads as out of date on the card (bound = STALE_AFTER_HOURS), and before the "
+          "first check the coverage sentence says 'not checked yet', not 'not complete'",
+          f"psi_age <= {stale_s}" in code and "is more than three days old" in code
+          and "{% elsif psi_current %}No active issue notices" in code
+          and "{% if psi_cov.health.status == 'never_run' %}, and they have not been checked yet" in layout)
 
     total = RESULTS["pass"] + RESULTS["fail"]
     print("=" * 74)

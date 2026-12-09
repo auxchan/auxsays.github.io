@@ -5,8 +5,8 @@ Params:
   product_id (str) the product page's id
 Renders nothing for a product no signal source covers. For a covered product it lists the ACTIVE
 notices, says plainly that they are vendor context and not counted reports, and says when the last
-check failed or was incomplete instead of reading as "no issues". Compared against '' and never
-blank, which is inert in this Liquid.
+check failed, was incomplete or is older than 72 hours (STALE_AFTER_HOURS) instead of reading as
+"no issues". Compared against '' and never blank, which is inert in this Liquid.
 {%- endcomment -%}
 {%- assign psi_pid = include.product_id | default: '' -%}
 {%- assign psi_source = false -%}
@@ -14,8 +14,16 @@ blank, which is inert in this Liquid.
 {%- if psi_source and psi_pid != '' -%}
 {%- assign psi_active = site.data.product_signals.signals | where: "product_id", psi_pid | where: "state", "active" -%}
 {%- assign psi_status = psi_source.health.status | default: 'never_run' -%}
+{%- assign psi_checked = psi_source.health.checked_at | default: '' -%}
+{%- assign psi_current = false -%}
+{%- if psi_status == 'success' and psi_checked != '' -%}
+{%- assign psi_now_s = 'now' | date: '%s' | plus: 0 -%}
+{%- assign psi_checked_s = psi_checked | date: '%s' | plus: 0 -%}
+{%- assign psi_age = psi_now_s | minus: psi_checked_s -%}
+{%- if psi_age <= 259200 -%}{%- assign psi_current = true -%}{%- endif -%}
+{%- endif -%}
 <details class="panel update-info-card update-vendor-issues update-product-signals aux-collapsible-card"{% if psi_active.size > 0 %} open{% endif %} aria-label="Vendor issue notices (product-level context, not community reports)">
-  <summary>Vendor Issue Notices — {% if psi_active.size > 0 %}{{ psi_active.size }} active notice{% unless psi_active.size == 1 %}s{% endunless %} from {{ psi_source.vendor }}{% elsif psi_status == 'success' %}No active issue notices from {{ psi_source.vendor }}{% else %}Check of {{ psi_source.vendor }}'s notices not complete{% endif %}</summary>
+  <summary>Vendor Issue Notices — {% if psi_active.size > 0 %}{{ psi_active.size }} active notice{% unless psi_active.size == 1 %}s{% endunless %} from {{ psi_source.vendor }}{% elsif psi_current %}No active issue notices from {{ psi_source.vendor }}{% elsif psi_status == 'never_run' %}{{ psi_source.vendor }}'s notices not checked yet{% else %}Check of {{ psi_source.vendor }}'s notices not current{% endif %}</summary>
   <div class="update-vendor-issues-body">
     {% if psi_active.size > 0 %}
     <ul class="update-product-signals-list">
@@ -23,13 +31,13 @@ blank, which is inert in this Liquid.
       <li><a href="{{ psi.source_url }}" rel="noopener">{{ psi.title }} ↗</a> &mdash; published by {{ psi_source.vendor }} on {{ psi.source_published_at | date: "%B %-d, %Y" }}{% if psi.source_edited_at != psi.source_published_at %}, last edited {{ psi.source_edited_at | date: "%B %-d, %Y" }}{% endif %}.{% if psi.version_scope == 'named_version' %} Names version {{ psi.named_version }}.{% else %} Names no {{ psi_source.vendor }} version of this app.{% endif %}</li>
       {% endfor %}
     </ul>
-    <p>{{ psi_source.vendor }} wrote these notices about the app, not about one specific update. <strong>Not counted as community reports, and they do not change any verdict on this site.</strong></p>
-    {% elsif psi_status == 'success' %}
+    <p>{{ psi_source.vendor }} wrote these notices. They are not linked to any update record on this site, and a notice stays listed until {{ psi_source.vendor }} resolves, retitles or removes it, or it goes a year without an edit. <strong>Not counted as community reports, and they do not change any verdict on this site.</strong></p>
+    {% elsif psi_current %}
     <p>The last check of the {{ psi_source.source_name }} found no active issue notice about this app. This does not mean the app has no problems. <strong>Not counted as community reports.</strong></p>
     {% endif %}
-    {% if psi_status != 'success' %}
-    <p>{% if psi_status == 'never_run' %}{{ psi_source.vendor }}'s issue notices have not been checked yet.{% else %}The last check of {{ psi_source.vendor }}'s issue notices{% if psi_source.health.checked_at != '' %} ({{ psi_source.health.checked_at | date: "%B %-d, %Y" }}){% endif %} {% if psi_status == 'partial' %}was incomplete{% else %}failed{% endif %}, so this list may be out of date.{% endif %}</p>
-    {% endif %}
+    {% unless psi_current %}
+    <p>{% if psi_status == 'never_run' %}{{ psi_source.vendor }}'s issue notices have not been checked yet.{% else %}The last check of {{ psi_source.vendor }}'s issue notices{% if psi_checked != '' %} ({{ psi_checked | date: "%B %-d, %Y" }}){% endif %} {% if psi_status == 'success' %}is more than three days old{% elsif psi_status == 'partial' %}was incomplete{% else %}failed{% endif %}, so this list may be out of date.{% endif %}</p>
+    {% endunless %}
   </div>
 </details>
 {%- endif -%}

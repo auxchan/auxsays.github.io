@@ -15,7 +15,8 @@ method-health vocabulary:
   success  every page read, at least one article seen;
   partial  the listing stopped early (a later page failed, or the page cap was reached): signals found
            are kept, nothing is withdrawn on the strength of an incomplete listing;
-  broken   the listing answered but held no articles, or a page could not be parsed;
+  broken   the listing answered but held no articles, most of its articles lack the fields a notice
+           needs, or a page could not be parsed;
   blocked  the first page could not be fetched (refusal, challenge, timeout): signals stay as they were.
 A failed or empty check never reads as "no issues". The command exits 0 so the workflow still commits
 the recorded failure; it prints a workflow warning instead.
@@ -127,6 +128,8 @@ def collect(pages, now: datetime, previous_doc: dict, max_pages: int) -> tuple[d
     capped = fetched >= max_pages and bool(_next_page(last_payload))
     complete = not error and not capped and fetched > 0
 
+    usable = sum(1 for a in articles if ps.article_usable(a))
+
     prev_source = next((s for s in previous_doc.get("sources") or [] if s.get("source_id") == ps.SOURCE_ID), {})
     last_success = str((prev_source.get("health") or {}).get("last_success_at") or "")
     if fetched == 0 and not malformed:
@@ -134,6 +137,12 @@ def collect(pages, now: datetime, previous_doc: dict, max_pages: int) -> tuple[d
     elif malformed or not articles:
         status = "broken"
         error = error or "the listing answered with no articles"
+    elif usable * 2 < len(articles):
+        # Most rows lack a title, id, created time or help-centre link: the listing's format changed.
+        # Reading that as a listing would close every notice as retitled.
+        status = "broken"
+        error = (f"{len(articles) - usable} of {len(articles)} listed articles lack the fields a notice "
+                 f"needs; the listing format may have changed. {error}").strip()
     elif not complete:
         status = "partial"
         error = error or f"page cap {max_pages} reached with more pages listed"
@@ -146,7 +155,7 @@ def collect(pages, now: datetime, previous_doc: dict, max_pages: int) -> tuple[d
     else:
         signals = ps.merge_signals(previous_signals, articles, complete=complete, now=now)
     health = ps.health_block(status=status, checked_at=now, requests=requests, pages=fetched,
-                             articles=len(articles), complete=complete, error=error,
+                             articles=len(articles), usable=usable, complete=complete, error=error,
                              last_success_at=last_success)
     doc = {
         "schema_version": ps.SCHEMA_VERSION,
@@ -156,7 +165,7 @@ def collect(pages, now: datetime, previous_doc: dict, max_pages: int) -> tuple[d
     }
     active = [s for s in signals if s.get("state") == "active"]
     summary = {"status": status, "requests": requests, "pages": fetched, "articles": len(articles),
-               "complete": complete, "signals": len(signals), "active": len(active), "error": error}
+               "usable": usable, "complete": complete, "signals": len(signals), "active": len(active), "error": error}
     return doc, summary
 
 

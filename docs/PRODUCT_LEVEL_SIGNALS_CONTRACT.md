@@ -4,7 +4,9 @@ Status: **pilot built for one source** (AUX-102). The first implementation reads
 publishes in its own Help Center about the four Elgato apps (`scripts/lib/product_signals.py`,
 `scripts/collect_product_signals.py`, run by `patch-ingest.yml`, written to `_data/product_signals.yml`,
 shown on those four product pages). Every other product has no product-level signal source, and the
-coverage assessment says so. This file is the contract every implementation must satisfy. Nothing here
+coverage assessment says so. The pilot does not yet close a signal when a newer release supersedes the
+affected one (item 8): its notices close on a vendor resolution, retitle or withdrawal, or after a year
+without an edit. This file is the contract every implementation must satisfy. Nothing here
 changes how patch evidence, verdicts or consensus work.
 
 ## What a product-level signal is

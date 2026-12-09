@@ -21,6 +21,7 @@ sources:
     requests: 0
     pages_fetched: 0
     articles_seen: 0
+    articles_usable: 0
     listing_complete: false
     error: ''
 signals: []

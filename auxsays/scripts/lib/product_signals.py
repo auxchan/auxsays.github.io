@@ -1,32 +1,7 @@
-"""Product-level issue signals: the first implementation of docs/PRODUCT_LEVEL_SIGNALS_CONTRACT.md.
-
-PILOT SCOPE. One source, one vendor: the issue notices Elgato publishes in its own Help Center about the
-four Elgato apps AUXSAYS tracks (Stream Deck, Wave Link, Camera Hub, 4K Capture Utility). The articles
-come from the documented anonymous Zendesk Help Center API on help.elgato.com, the same API and host the
-operating Elgato official-release lane already reads (adapters/zendesk_help_center.py).
-
-WHAT A SIGNAL IS HERE. An Elgato article is a vendor issue notice only when its TITLE does all of this:
-  * names exactly one tracked Elgato app, and no other Elgato product whose name contains it
-    ("Stream Deck Mobile", "Network Dock for Stream Deck", a Stream Deck plugin);
-  * says something is wrong (issue, problem, not working, crash, freeze, echo, ...);
-  * ties it to a change: a version number, or an update ("after updating", "and newer"). This is what
-    separates a notice about something that went wrong from the help centre's standing troubleshooting
-    pages ("Plugin Not Working", "How to fix ... error"), which describe permanent conditions;
-  * is not release notes, a changelog, a how-to, a setup guide or a specification page.
-The body is never read for identity: a troubleshooting page routinely names every product and system.
-
-WHAT A SIGNAL IS NOT (the contract's rules, each enforced by `validate_document`):
-  * never a counted report (`counted: false`) and never an input to a verdict (`affects_verdict: false`);
-  * vendor-confirmed (Elgato wrote it), but not a confirmed regression: `regression: not_established`;
-  * a version is carried only when the title names it right after the app's name ("Wave Link 3.0").
-    "4K Capture Utility and NVIDIA Drivers Version 591.44" names NVIDIA's version, not the app's, so that
-    signal stays product-scoped. A signal never attaches itself to a patch record.
-
-LIFECYCLE (contract items 7 and 8). One signal per Elgato article id. An active signal is
-  * resolved when Elgato retitles it as resolved or fixed, retitles it so it no longer reads as a notice,
-    or withdraws it (draft, or absent from a COMPLETE listing). An incomplete listing withdraws nothing;
-  * expired when Elgato has not edited it for FRESHNESS_DAYS (quiet past its freshness window).
-Resolved and expired signals stay in the file for RETAIN_CLOSED_DAYS, then drop out.
+"""Product-level issue signals (docs/PRODUCT_LEVEL_SIGNALS_CONTRACT.md), pilot: Elgato Help Center issue
+notices for the four tracked Elgato apps. A signal is never counted and never a verdict input
+(`validate_document` enforces the contract fields). One signal per article id; an incomplete listing, or
+an article the listing returns without the fields a notice needs, never closes anything.
 """
 from __future__ import annotations
 
@@ -58,6 +33,9 @@ MIN_INTERVAL_HOURS = 20
 
 FRESHNESS_DAYS = 365
 RETAIN_CLOSED_DAYS = 180
+# A successful check older than this no longer stands for "checked": the page and the coverage
+# assessment then say the list may be out of date. About three daily checks.
+STALE_AFTER_HOURS = 72
 
 # product_id -> title phrases that name it. Order is irrelevant: exactly one product must match.
 PRODUCT_TERMS: dict[str, tuple[str, ...]] = {
@@ -70,7 +48,8 @@ PRODUCTS = tuple(PRODUCT_TERMS)
 
 # Other Elgato products whose names contain a tracked phrase. A title naming one is about that product.
 PRODUCT_VETO_RE = re.compile(
-    r"\bstream\s+deck\s+mobile\b|\bnetwork\s+dock\b|\bplugin\b|\bstream\s+deck\s+(?:\+|plus|neo|pedal|xl|mini|mk\.?\s?2|studio)\b",
+    r"\bstream\s+deck\s+mobile\b|\bnetwork\s+dock\b|\bplugin\b|"
+    r"\bstream\s*deck\s*(?:\+|(?:plus|neo|pedal|xl|mini|mk\.?\s?2|studio)\b)",
     re.I,
 )
 
@@ -143,16 +122,26 @@ def named_version(title: str, product_id: str) -> str:
     return ""
 
 
+def article_usable(article: Any) -> bool:
+    """True when a listed article carries what a notice needs: a title, a numeric id, a created time and
+    a link on the help centre. An unusable article says nothing about whether it is a notice."""
+    if not isinstance(article, dict):
+        return False
+    title = str(article.get("title") or "").strip()
+    url = str(article.get("html_url") or "").strip()
+    article_id = str(article.get("id") or "").strip()
+    return bool(title and article_id.isdigit() and _parse_ts(article.get("created_at"))
+                and url.startswith(f"https://{HOST}/"))
+
+
 def classify_article(article: dict[str, Any]) -> dict[str, Any] | None:
     """One Help Center article -> the fields of a vendor issue notice, or None when it is not one."""
-    if not isinstance(article, dict) or article.get("draft"):
+    if not article_usable(article) or article.get("draft"):
         return None
     title = re.sub(r"\s+", " ", str(article.get("title") or "")).strip()
     url = str(article.get("html_url") or "").strip()
     article_id = str(article.get("id") or "").strip()
     published = _parse_ts(article.get("created_at"))
-    if not (title and article_id.isdigit() and published and url.startswith(f"https://{HOST}/")):
-        return None
     if NOT_A_NOTICE_RE.search(title) or not ISSUE_CUE_RE.search(title) or not CHANGE_CONTEXT_RE.search(title):
         return None
     product_id = product_for_title(title)
@@ -224,9 +213,13 @@ def merge_signals(previous: Iterable[dict[str, Any]], articles: list[dict[str, A
     for signal_id, row in list(by_id.items()):
         if signal_id in seen_now or row.get("state") != "active":
             continue
-        if signal_id in listed and not listed[signal_id].get("draft"):
+        article = listed.get(signal_id)
+        if article is not None and article.get("draft"):
+            _close(row, "resolved", "withdrawn_by_vendor", row, stamp)
+        elif article is not None and article_usable(article):
+            # Still listed, still readable, no longer a notice: Elgato changed its title.
             _close(row, "resolved", "vendor_retitled", row, stamp)
-        elif complete or (signal_id in listed and listed[signal_id].get("draft")):
+        elif article is None and complete:
             _close(row, "resolved", "withdrawn_by_vendor", row, stamp)
         elif (_parse_ts(row.get("fresh_until")) or now) <= now:
             _close(row, "expired", "quiet_past_freshness_window", row, stamp)
@@ -245,7 +238,7 @@ def _close(row: dict[str, Any], state: str, reason: str, previous: dict[str, Any
 
 
 def health_block(*, status: str, checked_at: datetime, requests: int, pages: int, articles: int,
-                 complete: bool, error: str = "", last_success_at: str = "") -> dict[str, Any]:
+                 usable: int, complete: bool, error: str = "", last_success_at: str = "") -> dict[str, Any]:
     if status not in HEALTH_STATES:
         raise ValueError(f"unknown health status {status!r}")
     return {
@@ -256,9 +249,18 @@ def health_block(*, status: str, checked_at: datetime, requests: int, pages: int
         "requests": requests,
         "pages_fetched": pages,
         "articles_seen": articles,
+        "articles_usable": usable,
         "listing_complete": complete,
         "error": error[:300],
     }
+
+
+def health_is_current(health: Any, now: datetime) -> bool:
+    """A successful check that is less than STALE_AFTER_HOURS old. Anything else may be out of date."""
+    health = health if isinstance(health, dict) else {}
+    checked = _parse_ts(health.get("checked_at"))
+    return (health.get("status") == "success" and checked is not None
+            and now - checked <= timedelta(hours=STALE_AFTER_HOURS))
 
 
 def empty_document() -> dict[str, Any]:
@@ -279,7 +281,8 @@ def source_entry(health: dict[str, Any] | None) -> dict[str, Any]:
         "products": list(PRODUCTS),
         "health": health or {
             "method_id": METHOD_ID, "status": "never_run", "checked_at": "", "last_success_at": "",
-            "requests": 0, "pages_fetched": 0, "articles_seen": 0, "listing_complete": False, "error": "",
+            "requests": 0, "pages_fetched": 0, "articles_seen": 0, "articles_usable": 0,
+            "listing_complete": False, "error": "",
         },
     }
 
@@ -305,6 +308,8 @@ def validate_document(doc: Any) -> list[str]:
             errors.append(f"source {source.get('source_id')!r}: success claimed for an incomplete listing")
         if status == "success" and not health.get("articles_seen"):
             errors.append(f"source {source.get('source_id')!r}: success claimed with zero articles read")
+        if status == "success" and not health.get("articles_usable"):
+            errors.append(f"source {source.get('source_id')!r}: success claimed with zero usable articles")
         covered.update(source.get("products") or [])
     signals = doc.get("signals")
     if not isinstance(signals, list):

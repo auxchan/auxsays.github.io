@@ -61,6 +61,7 @@ import yaml  # noqa: E402
 
 import build_coverage_projection as cov  # noqa: E402
 import build_monitoring_projection as official  # noqa: E402
+from lib import product_signals  # noqa: E402
 
 ROOT = cov.ROOT
 REPO = ROOT.parent
@@ -103,7 +104,7 @@ REASON_CODES = {
     "method_health_unreadable": "the community method-health telemetry could not be read",
     # product-level issue detection
     "not_built": f"product-level issue detection is not built for this product ({CONTRACT_DOC})",
-    "signals_impaired": "a product-level signal source covers this product, and its last check did not succeed",
+    "signals_impaired": "a product-level signal source covers this product, and it has no recent successful check",
 }
 CAPABILITIES = ("official_ingestion", "community_discovery", "issue_detection")
 # Why a latency is not measured.
@@ -253,14 +254,14 @@ def backfill_has_executor(workflows_dir: Path = WORKFLOWS_DIR, name: str = BACKF
     return False
 
 
-def issue_reason(product_id: str, signals: Mapping | None) -> str | None:
+def issue_reason(product_id: str, signals: Mapping | None, *, now: datetime) -> str | None:
     """Why product-level issue detection is missing, or None when a signal source covering the
-    product last completed a check (_data/product_signals.yml, the pilot of the contract)."""
+    product completed a check recently (_data/product_signals.yml). An old success is impaired."""
     covering = [s for s in (signals or {}).get("sources") or []
                 if isinstance(s, Mapping) and product_id in (s.get("products") or [])]
     if not covering:
         return "not_built"
-    if any(((s.get("health") or {}).get("status")) == "success" for s in covering):
+    if any(product_signals.health_is_current(s.get("health"), now) for s in covering):
         return None
     return "signals_impaired"
 
@@ -360,7 +361,7 @@ def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | 
                 "official_ingestion": official_reason(row["official"], entry),
                 "community_discovery": community_reason(row["community"], methods.get(pid, []),
                                                         readable=inputs.method_rows is not None),
-                "issue_detection": issue_reason(pid, signals),
+                "issue_detection": issue_reason(pid, signals, now=now),
             },
             "detection_latency": {
                 "release_to_discovery": release_to_discovery(newest, latest_unheld),

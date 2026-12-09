@@ -2484,22 +2484,19 @@ METHODS: list[dict[str, Any]] = [
         "health_statuses": ["blocked", "broken", "partial", "success"],
         "proven_on": ["elgato-stream-deck", "elgato-wave-link", "elgato-camera-hub", "elgato-4k-capture-utility"],
         "strengths": [
-        "the vendor's own issue notices: vendor-confirmed, with source-native created and edited times",
-        "one documented anonymous JSON listing, the same host and API the Elgato official lane already reads",
-        "a complete listing is what lets a vanished notice be closed as withdrawn; an incomplete one withdraws nothing",
+        "the vendor's own issue notices, with source-native created and edited times",
+        "the same host and anonymous API the Elgato official lane already reads",
     ],
         "blind_spots": [
-        "identity is read from the TITLE only: a notice whose title names no app (\"Camera Stops Working after Updating to macOS 27\") is not attributed to Camera Hub",
+        "attribution is read from the title only",
         "English help centre only",
-        "standing troubleshooting pages are excluded by rule (no version or update in the title), so a long-lived problem Elgato documents that way is not a signal",
     ],
         "failure_modes": [
-        "a refused or challenged first page is `blocked`; an empty or unparseable listing is `broken`; a listing that stops early is `partial`. None reads as \"no issues\"",
-        "the page cap (20) reached with more pages listed is `partial`, never swept past",
+        "refused first page `blocked`; empty, unparseable or mostly unusable listing `broken`; early stop or page cap `partial`. None reads as \"no issues\"",
     ],
-        "execution": "No auth, no key. Up to 20 paginated GETs of 100 articles, 1 s apart, at most one complete listing per 20 hours (14 pages on 2026-12-09). Run by patch-ingest.yml, fail-soft.",
+        "execution": "No auth, no key. Up to 20 paginated GETs, 1 s apart, at most one complete listing per 20 hours. Run by patch-ingest.yml, fail-soft.",
         "evidence_rules": "product_signal only: a signal is never a counted report and never a verdict input (counted: false, affects_verdict: false, enforced by lib/product_signals.validate_document). It never attaches itself to a patch record.",
-        "measured_notes": "Offline on the real 2026-12-09 listing (1,324 articles): 2 active signals (4K Capture Utility recording issue with NVIDIA drivers 591.44 and newer; Wave Link 3.0 Discord screen-share echo). 53 issue-worded titles, 7 tied to a change, 5 of those name no tracked app.",
+        "measured_notes": "Offline on the real 2026-12-09 listing (1,324 articles): 2 active signals (4K Capture Utility, Wave Link).",
         "evidence": "auxsays/scripts/lib/product_signals.py (classify_article, merge_signals, validate_document); auxsays/scripts/collect_product_signals.py (collect, live_pages); auxsays/scripts/tests/test_product_signals.py.",
     },
 ]
