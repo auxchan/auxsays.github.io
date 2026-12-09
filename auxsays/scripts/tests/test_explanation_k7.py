@@ -194,6 +194,39 @@ def all_lines(row):
     return [ln for s in (row.get("explanation") or {}).get("slots") or [] for ln in s["lines"]]
 
 
+_HEADER_RE = re.compile(r"(Microsoft Release Health status \(official\) for Windows 11 [^:\n]+: )(\d+)( active known issue\(s\))")
+
+
+def declare_release_health(records):
+    """`records` with one extra ACTIVE Release Health issue on every Windows servicing line, originating at the line's
+    OLDEST tracked build, written into the roll-up the line's newest record carries (a fresh roll-up where it carries
+    none): every build of every line then has an active issue that applies to it."""
+    out = [dict(r) for r in records]
+    lines: dict = {}
+    for rec in eo.product_payload([r for r in out if r.get("product_id") == WIN]):
+        lines.setdefault(eo.line_key(rec), []).append(rec)
+    for key, recs in lines.items():
+        newest = recs[0]
+        oldest = min(recs, key=lambda r: int(str(r.get("target_build") or "0.0").split(".")[-1] or 0))
+        row = (f"- Active: Injected issue might happen Something happens. — status Confirmed; originating OS Build "
+               f"{oldest.get('target_build')} {oldest.get('target_kb') or 'KB9999999'}; last updated 2026-12-02 19:18 PT.")
+        body = str(newest.get("official_patch_notes_body") or "")
+        m = _HEADER_RE.search(body)
+        if m:
+            body = body[:m.start(2)] + str(int(m.group(2)) + 1) + body[m.end(2):]
+            at = body.find("\n- ", m.start())
+            body = body[:at + 1] + row + "\n" + body[at + 1:] if at >= 0 else body + "\n" + row
+        else:
+            body += (f"\n\nMicrosoft Release Health status (official) for Windows 11 {newest.get('update_version')}: "
+                     "1 active known issue(s), 0 resolved, 0 safeguard hold(s). Source: official Microsoft Windows "
+                     "release-health status page. This is vendor-published operational status, not user reports.\n"
+                     + row)
+        target = next(r for r in out if r is newest or r.get("permalink") == newest.get("permalink"))
+        target["official_patch_notes_body"] = body
+        target.setdefault("official_body_last_checked", "2026-12-03T09:00:11Z")
+    return out
+
+
 def run() -> int:
     page200 = line_records()[1]
     rows200 = [R1, R2, R3_COPY, R4_CRASH, R5_OTHER]
@@ -250,14 +283,18 @@ def run() -> int:
     pages = project_pages(recs, {vr.record_identity(recs[1]): rows200})
     p200 = pages["microsoft-windows-11|25H2|26200.200"]["explanation"]
     p100 = pages["microsoft-windows-11|25H2|26200.100"]["explanation"]
-    status_line = ("Microsoft's release-health status for Windows 11 25H2 lists 2 active known issues for that version "
-                   "as a whole, checked Dec 3, 2026. By Microsoft's account, they began in Build 26200.200 (KB5000200, "
-                   "{a}) and Build 26200.100 (KB5000100, {b}).")
-    check("E8 Release Health: the line's active-issue count for the version as a whole (the roll-up's header, never "
-          "the newest record's own counter), its checked date and the builds Microsoft says the active issues began "
-          "in, each placed relative to THIS page's build; the status link",
-          status_line.format(a="this build", b="before this build") in texts(p200, "What breaks")
-          and status_line.format(a="after this build", b="this build") in texts(p100, "What breaks")
+    status_line = ("Microsoft's release-health status for Windows 11 25H2, checked Dec 3, 2026, lists {n} that began "
+                   "at or before this build: {builds}.")
+    line200 = status_line.format(n="2 active known issues", builds="Build 26200.200 (KB5000200, this build) and Build "
+                                                                   "26200.100 (KB5000100, before this build)")
+    line100 = status_line.format(n="1 active known issue", builds="Build 26200.100 (KB5000100, this build)")
+    check("E8 Release Health: the active issues that apply to THIS page's build (began at or before it on its build "
+          "line), counted from the roll-up's rows (never the newest record's own counter), with the checked date and "
+          "each issue's build placed relative to this build; an issue that began after this build is not on it; the "
+          "status link",
+          line200 in texts(p200, "What breaks") and line100 in texts(p100, "What breaks")
+          and not [t for t in texts(p100, "What breaks") if "26200.200" in t]
+          and not [t for t in texts(p200) + texts(p100) if "5 active" in t]
           and all(ln["links"][0]["url"] == "https://learn.microsoft.com/en-us/windows/release-health/"
                                            "status-windows-11-25h2"
                   for ln in slot_lines(p200, "What breaks") if ln.get("basis") == pd.BASIS_LINE_STATUS),
@@ -287,12 +324,17 @@ def run() -> int:
     unknown = line_records()
     unknown[2]["target_kb"] = "KB5000399"
     up = project_pages(unknown, {})
-    check("E19 FAIL CLOSED: an issue that began earlier on this line, whose resolving KB has no build on this line, "
-          "removes every Release Health line from the page (the active-issue line alone could read as the whole "
-          "story); one that began in this build still says which KB resolves it under 'What breaks', without a "
-          "build, and gets no 'What you can do' line (where that KB stands against the active issues is unknown)",
-          not [t for t in eo.explanation_texts(up.get("microsoft-windows-11|25H2|26200.200") or {}) if "release" in t]
-          and not [t for t in eo.explanation_texts(up.get("microsoft-windows-11|25H2|26200.300") or {}) if "release" in t]
+    undet_one = "Microsoft also lists a known issue for Windows 11 25H2 whose applicability to this build is not established."
+    later = [up["microsoft-windows-11|25H2|26200.200"]["explanation"], up["microsoft-windows-11|25H2|26200.300"]["explanation"]]
+    check("E19 FAIL CLOSED: an issue that began earlier on this line, whose resolving KB has no build on this line, is "
+          "never stated as applying or as resolved on the page: it is stated as applicability not established, after "
+          "the active issues, and no 'What you can do' line names an update; one that began in this build still says "
+          "which KB resolves it under 'What breaks', without a build, and gets no 'What you can do' line (where that "
+          "KB stands against the active issues is unknown)",
+          texts(later[0], "What breaks") == [line200, undet_one]
+          and texts(later[1], "What breaks")[-1] == undet_one
+          and not [t for e in later for t in texts(e) if "resolved" in t]
+          and all(texts(e, "What you can do") == [NE] for e in later)
           and texts(up["microsoft-windows-11|25H2|26200.100"]["explanation"], "What breaks")[-1]
           == span.format(rel="this build", at="")
           and texts(up["microsoft-windows-11|25H2|26200.100"]["explanation"], "What you can do") == [NE],
@@ -323,7 +365,7 @@ def run() -> int:
           st24 is not None and texts(explain(page200, [], line_status=st24)) == [NE, NE, NE]
           and other_branch is not None and texts(explain(page200, [], line_status=other_branch)) == [NE, NE, NE]
           and texts(explain(page200, [], line_status=dict(other_branch, branch="26200")), "What breaks")[0]
-          .startswith("Microsoft's release-health status for Windows 11 25H2 lists 2 active")
+          .startswith("Microsoft's release-health status for Windows 11 25H2, checked Dec 3, 2026, lists 2 active")
           and caution_other_reader == ("Microsoft's release-health status lists known issues for Windows 11 25H2 "
                                        "(Build 26200.300)." + pd.CAUTION_TAIL)
           and caution_foreign_status == pd.CAUTION_LINE_UNREAD.format(vendor="Microsoft", product="Windows 11",
@@ -343,7 +385,7 @@ def run() -> int:
     sp = project_pages(stale, {})["microsoft-windows-11|25H2|26200.100"]["explanation"]
     check("E9 only the line's NEWEST record is read: an older record's own roll-up and its frozen counters "
           "(present: false, 0 active) never reach any page of the line",
-          status_line.format(a="after this build", b="this build") in texts(sp, "What breaks")
+          line100 in texts(sp, "What breaks")
           and not [t for t in texts(sp) if "no active known issue" in t or "Oct 2, 2026" in t], texts(sp))
     tie = line_records()
     tie.append(win("26200.301", "KB5000301", "2026-12-01T00:00:00Z"))
@@ -352,16 +394,22 @@ def run() -> int:
           not [t for row in tp.values() for t in texts(row.get("explanation") or {"slots": []})
                if "release-health" in t], [texts(r["explanation"]) for r in tp.values() if "explanation" in r][:2])
     cut = line_records()
+    # A cut-short roll-up as the adapter writes it: the header counts every issue, the rows stop short of it.
+    cut[2]["official_patch_notes_body"] = cut[2]["official_patch_notes_body"].replace(
+        "2 active known issue(s), 1 resolved", "4 active known issue(s), 1 resolved")
     cut[2]["official_patch_notes_body"] += "\n- …and 2 more known issue(s) on the official status page."
-    cut_line = texts(project_pages(cut, {})["microsoft-windows-11|25H2|26200.200"]["explanation"], "What breaks")
+    cut_expl = project_pages(cut, {})["microsoft-windows-11|25H2|26200.200"]["explanation"]
+    cut_line = texts(cut_expl, "What breaks")
     bad = line_records()
     bad[2]["official_patch_notes_body"] += "\n- Active: something the row grammar cannot read"
     bad_pages = project_pages(bad, {})
-    check("E11 a cut-short roll-up keeps the count but lists no originating builds; a bullet the grammar cannot read "
-          "gives no Release Health line at all",
-          cut_line == ["Microsoft's release-health status for Windows 11 25H2 lists 2 active known issues for that "
-                       "version as a whole, checked Dec 3, 2026.",
-                       span.format(rel="before this build", at=" (Build 26200.300, after this build)")]
+    check("E11 a cut-short roll-up states the issues it lists by build and the issues it cut as applicability not "
+          "established (never dropped, never counted as applying), and no 'What you can do' line names an update; a "
+          "bullet the grammar cannot read gives no Release Health line at all",
+          cut_line == [line200, span.format(rel="before this build", at=" (Build 26200.300, after this build)"),
+                       "Microsoft also lists 2 known issues for Windows 11 25H2 whose applicability to this build is "
+                       "not established."]
+          and texts(cut_expl, "What you can do") == [NE]
           and not [t for row in bad_pages.values() for t in eo.explanation_texts(row) if "release-health" in t],
           (cut_line, list(bad_pages)))
     # The 24H2 release is OLDER than the 25H2 line's newest, so a rule that merged the lines would hand it 25H2's.
@@ -586,10 +634,9 @@ def run() -> int:
     check("T1 the include prints the three labelled slots in order, each line escaped, the install-code line with "
           "its numbered report links and the status line with its link",
           vis == ("What breaks: 2 of the 5 counted reports say installing this update fails with error 0x800f0983. "
-                  "(counted reports: 1, 2) Microsoft&#39;s release-health status for Windows 11 25H2 lists 2 active "
-                  "known issues for that version as a whole, checked Dec 3, 2026. By Microsoft&#39;s account, they "
-                  "began in Build 26200.200 (KB5000200, this build) and Build 26200.100 (KB5000100, before this "
-                  "build). (Microsoft release-health status) Microsoft&#39;s release-health status also lists a resolved "
+                  "(counted reports: 1, 2) Microsoft&#39;s release-health status for Windows 11 25H2, checked Dec 3, "
+                  "2026, lists 2 active known issues that began at or before this build: Build 26200.200 (KB5000200, "
+                  "this build) and Build 26200.100 (KB5000100, before this build). (Microsoft release-health status) Microsoft&#39;s release-health status also lists a resolved "
                   "known issue that began in Build 26200.100 (KB5000100, before this build); Microsoft marks it "
                   "resolved by KB5000300 (Build 26200.300, after this build). (Microsoft release-health status) Who is "
                   "affected: Not established. What you can do: Microsoft marks the known issue that began in Build "
@@ -674,13 +721,17 @@ def run() -> int:
 
     by_link = {str(r.get("permalink")): r for r in records if r.get("permalink")}
     notes = {k: row["newer"] for k, row in proj.items() if isinstance(row.get("newer"), dict)}
+    k5_status = eo.line_statuses({WIN: eo.product_payload([r for r in records if r.get("product_id") == WIN])})
     flag_off = [k for k, n in notes.items() if n.get("url") not in by_link
-                or n.get("known_issue") is not eo.vendor_known_issue(by_link[n["url"]])]
+                or n.get("known_issue") is not eo.vendor_known_issue(
+                    by_link[n["url"]], k5_status.get(eo.line_key(by_link[n["url"]])))]
     old_today = [k for k, n in notes.items() if n.get("known_issue") is True and renamed(n)]
     targets = {n.get("url") for n in notes.values()} & set(by_link)
-    declaring = [dict(r, **({"official_known_issues_present": True} if r.get("product_id") == WIN
-                            else {"official_notes_known_issue": "declared"}))
-                 if str(r.get("permalink")) in targets else r for r in records]
+    # Windows Release Health is read per BUILD from the line's newest roll-up (never a record's frozen flag): a
+    # Windows target "declares" when its line's roll-up lists an active issue that began at or before its build.
+    declaring = declare_release_health([dict(r, official_notes_known_issue="declared")
+                                        if str(r.get("permalink")) in targets and r.get("product_id") != WIN else r
+                                        for r in records])
     dproj = eo.project(declaring, groups, verdict["pages"], reasons,
                        eo.load_reviewed(_AUX / "_data" / eo.REVIEWED_NAME), eo.split_products_from(_AUX),
                        lifecycle=lifecycle)["pages"]

@@ -1,6 +1,8 @@
 {%- comment -%}
 Sets vic_active and vic_safeguard: the official vendor known issues (active) and safeguard holds a feed or home item
-states for ITSELF. Param: item (an update record).
+states for ITSELF. Param: item (an update record). Also sets, for the product page's card: vic_resolved,
+vic_undetermined, vic_card (true when a build-scoped card was read) and vic_newest (true when the item is its servicing
+line's newest tracked build, the record that carries the line's roll-up).
 A Windows 11 record's own official_* counters describe the whole version on the day the record was its servicing
 line's newest, not this build, so they are never read for it: its counts are the evidence overview's vendor_card
 (lib/patch_decision.known_issue_applicability: issues that apply to this build), and 0 when there is none (fails
@@ -9,11 +11,18 @@ closed). Every other product keeps its record counters.
 {%- assign vic_item = include.item -%}
 {%- assign vic_active = vic_item.official_active_issue_count | default: 0 | plus: 0 -%}
 {%- assign vic_safeguard = vic_item.official_safeguard_hold_count | default: 0 | plus: 0 -%}
+{%- assign vic_resolved = vic_item.official_resolved_issue_count | default: 0 | plus: 0 -%}
+{%- assign vic_undetermined = 0 -%}{%- assign vic_card = false -%}{%- assign vic_newest = false -%}
 {%- if vic_item.product_id == 'microsoft-windows-11' -%}
-  {%- assign vic_active = 0 -%}{%- assign vic_safeguard = 0 -%}
+  {%- assign vic_active = 0 -%}{%- assign vic_safeguard = 0 -%}{%- assign vic_resolved = 0 -%}
   {%- assign vic_key = vic_item.product_id | append: '|' -%}{%- assign vic_part = vic_item.update_version | append: '' | strip -%}{%- assign vic_key = vic_key | append: vic_part | append: '|' -%}{%- assign vic_part = vic_item.target_build | append: '' | strip -%}{%- assign vic_key = vic_key | append: vic_part -%}
   {%- assign vic_card = site.data.evidence_overview_projection.pages[vic_key].vendor_card -%}
   {%- if vic_card.scope == 'build' and vic_card.active != nil and vic_card.safeguard != nil -%}
     {%- assign vic_active = vic_card.active | plus: 0 -%}{%- assign vic_safeguard = vic_card.safeguard | plus: 0 -%}
+    {%- assign vic_resolved = vic_card.resolved | default: 0 | plus: 0 -%}{%- assign vic_undetermined = vic_card.undetermined | default: 0 | plus: 0 -%}
+    {%- if vic_card.line_newest == true -%}{%- assign vic_newest = true -%}{%- endif -%}
+    {%- assign vic_card = true -%}
+  {%- else -%}
+    {%- assign vic_card = false -%}
   {%- endif -%}
 {%- endif -%}

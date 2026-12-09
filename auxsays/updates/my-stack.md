@@ -102,8 +102,9 @@ permalink: /updates/my-stack/
       ,"n": {{ report_count_num }}
       ,"checked": {{ chosen.evidence_last_checked | default: '' | date: "%b %d, %Y" | jsonify }}
       ,"mon": {{ mon_status | default: '' | jsonify }}
-      ,"oa": {{ chosen.official_active_issue_count | default: 0 | plus: 0 }}
-      ,"os": {{ chosen.official_safeguard_hold_count | default: 0 | plus: 0 }}
+      {%- include vendor-issue-counts.html item=chosen -%}
+      ,"oa": {{ vic_active }}
+      ,"os": {{ vic_safeguard }}
     {%- endif -%}
     {%- comment -%}
       The version picker offers records AUXSAYS already tracks, newest first, so what a reader
@@ -229,7 +230,8 @@ permalink: /updates/my-stack/
               rec[13]: the record's release track. On Acrobat, whose Continuous and Classic tracks
               are serviced side by side, the update comparison names a newer release only on the
               reader's own track (G93). {%- endcomment -%}
-            [{{ rec.update_version | default: '' | jsonify }},{{ rec.target_build | default: '' | jsonify }},{{ rec.update_published_at | date: "%Y-%m-%d" | jsonify }},{{ rec.url | jsonify }},{{ rec_is_beta }},{{ rec_verdict | jsonify }},{{ rec_rank }},{{ rec_n }},{{ rec_ev | jsonify }},{{ rec.official_active_issue_count | default: 0 | plus: 0 }},{{ rec_notes }},{{ rec.official_notes_platform | default: '' | jsonify }},{{ rec_scope | jsonify }},{{ rec.target_track | default: '' | jsonify }}]
+            {%- include vendor-issue-counts.html item=rec -%}
+            [{{ rec.update_version | default: '' | jsonify }},{{ rec.target_build | default: '' | jsonify }},{{ rec.update_published_at | date: "%Y-%m-%d" | jsonify }},{{ rec.url | jsonify }},{{ rec_is_beta }},{{ rec_verdict | jsonify }},{{ rec_rank }},{{ rec_n }},{{ rec_ev | jsonify }},{{ vic_active }},{{ rec_notes }},{{ rec.official_notes_platform | default: '' | jsonify }},{{ rec_scope | jsonify }},{{ rec.target_track | default: '' | jsonify }}]
           {%- endif -%}
         {%- endif -%}
       {%- endfor -%}

@@ -158,6 +158,8 @@ def all_strings() -> list[str]:
     """Every sentence the assessment can publish, as the module holds it."""
     out = [pd.ASSESS_MATURITY, pd.ASSESS_EXCLUSIVE_ALL, pd.ASSESS_EXCLUSIVE_SOME, pd.ASSESS_REVIEWED_TAIL,
            *pd.ASSESS_REVIEWED_LEVEL.values(), pd.ASSESS_FINDING_PREFIX, pd.ASSESS_UNCONFIRMED, pd.ASSESS_VENDOR_DECLARED, pd.ASSESS_VENDOR_NONE,
+           pd.ASSESS_VENDOR_BUILD, pd.ASSESS_VENDOR_BUILD_RESOLVED, pd.ASSESS_VENDOR_BUILD_UNDETERMINED,
+           pd.ASSESS_VENDOR_BUILD_UNREAD,
            pd.ASSESS_SEVERITY, pd.ASSESS_SETUPS_REVIEWED, pd.ASSESS_SETUPS, pd.ASSESS_POSITIVE, pd.ASSESS_RELEASED,
            pd.ASSESS_COLLECTION, pd.ASSESS_PROVISIONAL]
     return out + list(pd.ASSESS_RECOMMENDATION.values()) + list(pd.ASSESS_LIMIT.values()) + list(pd.ASSESS_RELEASE.values())

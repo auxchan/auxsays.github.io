@@ -1075,7 +1075,11 @@ def vendor_card(expl: Mapping[str, Any] | None, status: Mapping[str, Any] | None
     return {"active": len(applies["active"]), "resolved": len(applies["historical"]),
             "safeguard": int(applies["safeguard"]),
             "undetermined": len(applies["undetermined"]) + int(applies["unlisted"]),
-            "checked": _text(status.get("checked")), "scope": "build"}
+            "checked": _text(status.get("checked")), "scope": "build",
+            # The page IS the record that carries its line's roll-up (the line's newest tracked build): the one page
+            # per line the product page's card reads, so one issue is never summed once per tracked build.
+            "line_newest": bool(_text(status.get("record")))
+            and _text(status.get("record")) == _text((record or {}).get("permalink") or (record or {}).get("url"))}
 
 
 def explanation_texts(row: Mapping[str, Any]) -> list[str]:

@@ -8,12 +8,13 @@ carried on the evidence overview row as `vendor_card`, and only when the block p
 WHAT IS PINNED:
   [U] lib/evidence_overview.vendor_card: only when the block printed exactly that roll-up (same record, same header),
       the counts of the roll-up's issues that APPLY TO THIS BUILD (patch_decision.known_issue_applicability: an issue
-      of a later build, another build line or one resolved by this build is never counted); None otherwise, so the
-      card keeps the record's counters (fails closed).
+      of a later build or one resolved by this build is never counted; one dated by the sibling branch's build is
+      placed by its revision; one that cannot be placed on the line is undetermined); None otherwise.
   [R] the shipped layout's card call, rendered with the liquid gem: every page of this tree that would contradict
       itself (below) prints the line's active count; with no projection, no row, no vendor_card or a partial one,
-      the card renders byte-identical to the card call without the override. One in-suite mutant (the override
-      removed) brings the contradiction back.
+      the card renders byte-identical to the card call without the override, and on a Windows page that states no
+      count from the record's frozen counters (fails closed); another product keeps its record counters. One
+      in-suite mutant (the override removed) brings the contradiction back.
   [K] this tree: every page whose block prints a Release Health line carries vendor_card with the block's active
       count; every page that would contradict itself carries it; the block's text is not touched by the card (one
       check per property).
@@ -108,11 +109,16 @@ def own_active(rec) -> int:
 
 
 NO_ACTIVE_BUILD = "No active vendor-known issue applies to this build in the official source."
+NO_DATA = "No vendor-known issue data captured for this patch."
 
 
-def summary_for(active: int, safeguard: int, build: bool = False) -> str:
+def summary_for(active: int, safeguard: int, build: bool = False, undetermined: int = 0) -> str:
     """The card summary the shipped include prints for these counts (a page with Release Health data); `build` when
-    the counts are the build-scoped vendor_card's."""
+    the counts are the build-scoped vendor_card's. With no active issue and an undetermined one, a build-scoped card
+    says none is ESTABLISHED (never that none applies)."""
+    if active <= 0 and safeguard <= 0 and build and undetermined > 0:
+        return (f"Vendor Known Issues — No active vendor-known issue is established for this build; {undetermined} "
+                "listed for this version with applicability not established.")
     if active <= 0 and safeguard <= 0:
         return f"Vendor Known Issues — {NO_ACTIVE_BUILD}" if build else             f"Vendor Known Issues — {NO_ACTIVE} from the official source."
     parts = []
@@ -128,20 +134,24 @@ def run() -> int:
     def issue(state, build, kb, resolved_by="", resolved_build="", safeguard=False):
         return {"state": state, "build": build, "kb": kb, "resolved_by": resolved_by,
                 "resolved_build": resolved_build, "safeguard": safeguard, "statement": "x"}
-    st = status(active=3, resolved=3, safeguard=1, issues=[
+    st = status(active=4, resolved=3, safeguard=1, issues=[
         issue("active", "26200.100", "KB5000100", safeguard=True),     # began before this build: applies
         issue("active", "26200.900", "KB5000900"),                     # began AFTER this build: never counted
-        issue("active", "26100.400", "KB5000400"),                     # another build line: never counted
+        issue("active", "26100.400", "KB5000400"),                     # sibling branch, began before: applies
+        issue("active", "22631.400", "KB5000401"),                     # cannot be placed on this line: undetermined
         issue("resolved", "26200.200", "KB5000200", "KB5000600", "26200.600"),  # spans this build: resolved, counted
         issue("resolved", "26200.150", "KB5000150", "KB5000300", "26200.300"),  # resolved before this build
         issue("resolved", "26200.120", "KB5000120")])                  # resolving build unknown: undetermined
     page = {"product_id": WIN, "update_version": "25H2", "target_build": "26200.500"}
     got = eo.vendor_card(expl_with(st), st, page)
     check("U1 the block printed this roll-up -> the card carries the counts of the issues that apply to THIS build "
-          "(an issue that began later, on another build line, or was resolved before it is never counted; one whose "
-          "resolving build is unknown is 'undetermined', never active) and the date",
-          got == {"active": 1, "resolved": 1, "safeguard": 1, "undetermined": 1, "checked": "2026-12-02",
-                  "scope": "build"}, got)
+          "(an issue that began later or was resolved before it is never counted; one dated by the sibling branch's "
+          "build is placed by its revision; one on a branch that cannot be placed, or whose resolving build is "
+          "unknown, is 'undetermined', never active and never dropped) and the date; this page is not the record "
+          "that carries the roll-up (line_newest false), the roll-up's own record is",
+          got == {"active": 2, "resolved": 1, "safeguard": 1, "undetermined": 2, "checked": "2026-12-02",
+                  "scope": "build", "line_newest": False}
+          and eo.vendor_card(expl_with(st), st, dict(page, permalink=st["record"]))["line_newest"] is True, got)
     check("U2 FAIL CLOSED: no roll-up for the line -> None (the card keeps the record's counters)",
           eo.vendor_card(expl_with(st), None) is None)
     no_line = expl_with(st)
@@ -231,6 +241,8 @@ def run() -> int:
     cases += [{"template": CARD_CALL, "page": fixture, "site": sites[n], "includes": str(_AUX / "_includes")}
               for n in names]
     cases += [{"template": plain_call, "page": fixture, "site": SITE, "includes": str(_AUX / "_includes")}]
+    other = dict(fixture, product_id="other-product")
+    cases += [{"template": CARD_CALL, "page": other, "site": SITE, "includes": str(_AUX / "_includes")}]
     out = render_many(cases)
     if out is None:
         check("R1 ruby + liquid available to render the shipped card", False, "ruby not found")
@@ -238,12 +250,13 @@ def run() -> int:
     n = len(pages)
     real, mutant = out[:n], out[n:2 * n]
     fx = dict(zip(names, out[2 * n:2 * n + len(names)]))
-    plain = out[-1]
+    plain, other_card = out[-2], out[-1]
     # Each page's card must state the active count its block printed (the synthetic page's line says two), with
     # the safeguard count of the same roll-up.
     counts = [block[k] if k in block else 2 for k in page_keys]
     want = [summary_for(n, int(((rows.get(k) or {}).get("vendor_card") or {}).get("safeguard", 0)),
-                        ((rows.get(k) or {}).get("vendor_card") or {}).get("scope") == "build")
+                        ((rows.get(k) or {}).get("vendor_card") or {}).get("scope") == "build",
+                        int(((rows.get(k) or {}).get("vendor_card") or {}).get("undetermined") or 0))
             for k, n in zip(page_keys, counts)]
     check("R1 the card of every page that would contradict itself states the block's active count, and never 'No "
           "active vendor-known issues' beside a block that names active issues",
@@ -268,8 +281,11 @@ def run() -> int:
           and " open " in fx["row"].split(">", 1)[0] + " ", card(fx["row"]))
     same = {n2: fx[n2] == plain for n2 in ("none", "norow", "nocard", "partial")}
     check("R4 FAIL CLOSED: no projection, no row, no vendor_card or a partial one -> the card renders byte-identical "
-          "to the card call without the override (the record's own counters and wording)",
-          all(same.values()) and NO_ACTIVE in plain, same)
+          "to the card call without the override; on a Windows page that states no count from the record's frozen "
+          "counters (they describe the whole version, not this build), while another product keeps its record's "
+          "own counters and wording",
+          all(same.values()) and NO_DATA in card(plain) and "4 resolved" not in plain
+          and NO_ACTIVE in card(other_card) and "4 resolved" in other_card, (same, card(plain), card(other_card)))
 
     print()
     print("=" * 96)

@@ -1,0 +1,8 @@
+{%- comment -%}
+Sets notes_flat: include.text with its markdown flattened, so a summary and the notes it was cut from compare equal
+whichever one kept the markup. A link's target is dropped ([text](url) -> text), the marks [ ] * # ` _ - + and > are
+removed, and whitespace runs collapse to one space (Liquid split on ' ' splits on any whitespace run).
+{%- endcomment -%}
+{%- assign nf_parts = include.text | default: '' | split: '](' -%}
+{%- capture notes_flat -%}{%- for nf_part in nf_parts -%}{%- if forloop.first -%}{{ nf_part }}{%- else -%}{%- assign nf_rest = nf_part | split: ')' -%}{%- for nf_seg in nf_rest offset: 1 -%}{%- unless forloop.first -%}){%- endunless -%}{{ nf_seg }}{%- endfor -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- assign notes_flat = notes_flat | remove: '[' | remove: ']' | remove: '*' | remove: '#' | remove: '`' | remove: '_' | remove: '-' | remove: '+' | remove: '>' | split: ' ' | join: ' ' -%}

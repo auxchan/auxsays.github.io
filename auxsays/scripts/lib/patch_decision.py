@@ -467,6 +467,17 @@ def vendor_known_issue(record: dict[str, Any] | None, line_status: Mapping[str, 
         return release_health_issue_applies(rec, line_status)
     return rec.get("official_known_issues_present") is True
 
+def vendor_issue_scope(record: dict[str, Any] | None,
+                       line_status: Mapping[str, Any] | None = None) -> dict[str, Any] | None:
+    """What a vendor publishing known issues per VERSION lists for this record's BUILD (Windows Release Health:
+    build_issue_counts, the authority vendor_known_issue reads), or None (other products, or no readable roll-up of
+    the record's own line). The assessment's vendor line states these counts (vendor_issue_line)."""
+    rec = record or {}
+    if _text(rec.get("product_id")) != WINDOWS:
+        return None
+    return build_issue_counts(rec, line_status)
+
+
 # ASCII ONLY (PR-A2 review, LOW-2, probe P3). Without re.ASCII, `\d` matches any Unicode digit and
 # int() reads it, so a preview page whose release type was rewritten with full-width or Arabic-Indic
 # digits and a " B" decided SECURITY UPDATE. Now such a value is not a release type; its shape still
@@ -724,11 +735,13 @@ class Assessment:
     `corroborated` count the supported reviewed WAIT and TEST FIRST entries on the page."""
 
     __slots__ = ("rule", "reports", "unique_urls", "independent", "limits", "result", "scope", "basis",
-                 "confirmed", "corroborated", "vendor_known_issue", "weighing", "corroborated_new", "record_facts")
+                 "confirmed", "corroborated", "vendor_known_issue", "weighing", "corroborated_new", "record_facts",
+                 "vendor_scope")
 
     def __init__(self, *, reports: int, unique_urls: int, independent: int, limits: tuple, result: str,
                  scope: str, basis: str, confirmed: int, corroborated: int, vendor_known_issue: bool,
-                 weighing: Any = None, corroborated_new: int = 0, record_facts: Any = None) -> None:
+                 weighing: Any = None, corroborated_new: int = 0, record_facts: Any = None,
+                 vendor_scope: Any = None) -> None:
         self.rule = ASSESSMENT_RULE_WEIGHED if weighing is not None else ASSESSMENT_RULE
         self.reports = reports
         self.unique_urls = unique_urls
@@ -747,6 +760,9 @@ class Assessment:
         self.record_facts = record_facts
         # Review 2, R2-1: how many supported TEST FIRST entries are stored as new in this version.
         self.corroborated_new = corroborated_new
+        # Windows Release Health: what it lists for THIS build (build_issue_counts), the facts the "Vendor known issues"
+        # line states; None on other products and when no roll-up of the record's own line is readable.
+        self.vendor_scope = vendor_scope
 
     def __repr__(self) -> str:
         return f"Assessment({self.result!r}, {self.basis!r}, limits={self.limits!r})"
@@ -782,6 +798,8 @@ def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_ro
     confirmed = sum(1 for e in reasons if _text(e.get("verdict")) == WAIT)
     corroborated = sum(1 for e in reasons if _text(e.get("verdict")) == TEST_FIRST)
     known_issue = vendor_known_issue(rec, line_status)
+    # The facts the vendor line states, from the same authority as `known_issue` (vendor_issue_scope).
+    vendor_scope = vendor_issue_scope(rec, line_status)
     reviewed_verdict = _text(reasons[0].get("verdict")) if reasons else INSUFFICIENT_DATA
     # THE ONE CALL for the stored provisional assessment (AUX-137): the page's weighing when a CURRENT one is
     # stored for exactly these inputs, else None. `source_facts` None means the tracked facts file. No clock.
@@ -818,7 +836,8 @@ def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_ro
                       corroborated=corroborated, vendor_known_issue=known_issue, weighing=weighing,
                       corroborated_new=sum(1 for e in reasons if _text(e.get("verdict")) == TEST_FIRST
                                            and e.get("new_in_this_version") is True),
-                      record_facts=assessment_output.record_facts(rec, rows, source_facts=source_facts))
+                      record_facts=assessment_output.record_facts(rec, rows, source_facts=source_facts),
+                      vendor_scope=vendor_scope)
 
 
 # The assessment's public wording, ONE copy. lib/evidence_overview carries these lines to the page
@@ -917,6 +936,16 @@ ASSESS_VENDOR_DECLARED = ("{vendor} has documented a known issue affecting this 
                           "notes for this release.")
 ASSESS_VENDOR_NONE = ("AUXSAYS has no record of a vendor-documented known issue for this version. That is not a "
                       "statement that none exists.")
+# Windows Release Health is published per VERSION, and the vendor line states only what applies to THIS build
+# (build_issue_counts, the authority "What breaks" and the Vendor Known Issues card read): never "for this version".
+ASSESS_VENDOR_BUILD = ("{vendor}'s release-health status for {product} {line} lists {issues} that began at or before "
+                       "this build.")
+ASSESS_VENDOR_BUILD_RESOLVED = " It lists {issues} that applied to this build and {verb} since been resolved."
+ASSESS_VENDOR_BUILD_UNDETERMINED = (" It also lists {issues} for {product} {line} whose applicability to this build is "
+                                    "not established.")
+ASSESS_VENDOR_BUILD_UNREAD = ("AUXSAYS has no readable {vendor} release-health status for this build's version, so it "
+                              "states no vendor-documented known issue for this build. That is not a statement that "
+                              "none exists.")
 ASSESS_SEVERITY = ("Not established. AUXSAYS holds no verified severity or data-loss finding for these reports; "
                    "a reviewed finding, where one is shown above, states its own impact.")
 ASSESS_SETUPS_REVIEWED = ("Each reviewed finding stated with the verdict above names the setup it applies to. For "
@@ -996,6 +1025,32 @@ def assessment_limit_lines(assessment: Assessment, record: dict[str, Any] | None
     return lines
 
 
+def vendor_issue_line(assessment: Assessment, record: dict[str, Any] | None) -> str:
+    """The assessment's "Vendor known issues" line. Windows Release Health (no release-notes declaration): what the
+    version's status lists for THIS build (assessment.vendor_scope), the same facts as "What breaks" and the card:
+    active issues that began at or before it, resolved ones that applied to it, and those whose applicability is not
+    established; no readable roll-up -> none stated, never "none exists"."""
+    rec = record or {}
+    vendor = _vendor(rec)
+    if _text(rec.get("product_id")) == WINDOWS and _text(rec.get("official_notes_known_issue")) != "declared":
+        scope = assessment.vendor_scope
+        if not scope:
+            return ASSESS_VENDOR_BUILD_UNREAD.format(vendor=vendor)
+        product = _text(rec.get("update_product")) or _text(rec.get("product_id"))
+        text = ASSESS_VENDOR_BUILD.format(vendor=vendor, product=product, line=scope["line"],
+                                          issues=_issues_phrase(int(scope["active"])))
+        if scope["historical"]:
+            k = int(scope["historical"])
+            text += ASSESS_VENDOR_BUILD_RESOLVED.format(
+                issues="a known issue" if k == 1 else f"{k} known issues", verb="has" if k == 1 else "have")
+        if scope["undetermined"]:
+            k = int(scope["undetermined"])
+            text += ASSESS_VENDOR_BUILD_UNDETERMINED.format(
+                issues="a known issue" if k == 1 else f"{k} known issues", product=product, line=scope["line"])
+        return text
+    return ASSESS_VENDOR_DECLARED.format(vendor=vendor) if assessment.vendor_known_issue else ASSESS_VENDOR_NONE
+
+
 def assessment_lines(assessment: Assessment, record: dict[str, Any] | None, *, finding: str = "",
                      exclusive: int | None = None, release_kind: str = "",
                      newer_identity: str = "") -> list[dict[str, str]]:
@@ -1053,8 +1108,7 @@ def assessment_lines(assessment: Assessment, record: dict[str, Any] | None, *, f
     add("Independent corroboration", facts.get("Independent corroboration", ""))
     add("Maintainer response", facts.get("Maintainer response", ""))
     add("Recurring problems", facts.get("Recurring problems", ""))
-    add("Vendor known issues", ASSESS_VENDOR_DECLARED.format(vendor=_vendor(rec))
-        if assessment.vendor_known_issue else ASSESS_VENDOR_NONE)
+    add("Vendor known issues", vendor_issue_line(assessment, rec))
     add("Severity and data loss", facts.get("Severity and data loss", ASSESS_SEVERITY))
     setups = ASSESS_SETUPS_REVIEWED if reviewed else ASSESS_SETUPS
     if "Affected setups" in facts:
@@ -1529,10 +1583,23 @@ def release_health_line_status(record: dict[str, Any] | None,
     }
 
 
+# Sibling servicing branches: one cumulative update ships to both branches of a pair under ONE KB with the SAME
+# revision (KB5124008 = 26100.9445 = 26200.9445; 22621.x = 22631.x likewise), and Microsoft's status page for one
+# version often names the originating build on the other branch. A build on the sibling branch is therefore the same
+# build event as the page-branch build with the same revision. Any other branch pair is not mappable.
+SIBLING_BRANCHES = (frozenset({"22621", "22631"}), frozenset({"26100", "26200"}))
+
+
+def same_build_line(branch: str, page_branch: str) -> bool:
+    """Whether builds on `branch` sit on `page_branch`'s build line: the same branch, or its sibling branch."""
+    return bool(branch) and (branch == page_branch or frozenset({branch, page_branch}) in SIBLING_BRANCHES)
+
+
 def _build_relation(build: str, page_build: str) -> str:
-    """Where Microsoft's originating build stands relative to this page's build: on the same build line only."""
+    """Where Microsoft's originating build stands relative to this page's build, on this page's build line (its own
+    branch or the sibling branch, by revision); "another build line" when it cannot be placed on it."""
     a, b = _BUILD_RE.match(build or ""), _BUILD_RE.match(page_build or "")
-    if not a or not b or a.group(1) != b.group(1):
+    if not a or not b or not same_build_line(a.group(1), b.group(1)):
         return "another build line"
     x, y = int(a.group(2)), int(b.group(2))
     return "this build" if x == y else "before this build" if x < y else "after this build"
@@ -1587,20 +1654,21 @@ def resolved_spans(status: Mapping[str, Any] | None, page_build: str) -> list[di
 #   historical           it applied to this build (began at or before it on this line) and Microsoft marks it resolved
 #                        by a later build on this line (or it began in this build): shown only labelled resolved.
 #   introduced_later     it began in a later build on this line: never this build's.
-#   other_line           it began on another build line (24H2 26100 vs 25H2 26200 vs 26H2 26300): never this build's.
 #   resolved_at_or_before it began earlier and is resolved by this build or an earlier one: never this build's.
-#   undetermined         the introducing build is unknown, the resolving build is unknown for an issue that began
-#                        earlier, or the stated builds contradict each other: never active, never historical; stated
-#                        only as reported for the version with its applicability to this build not established.
+#   undetermined         the introducing build is unknown or cannot be placed on this build line, the resolving build
+#                        is unknown for an issue that began earlier, or the stated builds contradict each other: never
+#                        active, never historical; stated only as reported for the version with its applicability to
+#                        this build not established. Never dropped.
+# "This build line" is the page's branch or its sibling branch (SIBLING_BRANCHES: same KB, same revision), so an issue
+# the version's status page dates by the sibling branch's build is placed by its revision, never dropped.
 # Affected configuration: the roll-up's structured fields carry none (Microsoft's text is not publishable on record),
 # so no line names one and none claims an issue applies to every device on a build.
 KI_ACTIVE = "active"
 KI_HISTORICAL = "historical"
 KI_INTRODUCED_LATER = "introduced_later"
-KI_OTHER_LINE = "other_line"
 KI_RESOLVED_BEFORE = "resolved_at_or_before"
 KI_UNDETERMINED = "undetermined"
-KI_CLASSES = (KI_ACTIVE, KI_HISTORICAL, KI_INTRODUCED_LATER, KI_OTHER_LINE, KI_RESOLVED_BEFORE, KI_UNDETERMINED)
+KI_CLASSES = (KI_ACTIVE, KI_HISTORICAL, KI_INTRODUCED_LATER, KI_RESOLVED_BEFORE, KI_UNDETERMINED)
 
 
 def issue_applicability(issue: Mapping[str, Any] | None, page_build: str) -> str:
@@ -1612,7 +1680,7 @@ def issue_applicability(issue: Mapping[str, Any] | None, page_build: str) -> str
         return KI_UNDETERMINED
     began = _build_relation(_text(row.get("build")), _text(page_build))
     if began == "another build line":
-        return KI_OTHER_LINE
+        return KI_UNDETERMINED  # not placeable on this build line: applicability not established, never dropped
     if began == "after this build":
         return KI_INTRODUCED_LATER
     if state == "active":
@@ -1642,8 +1710,8 @@ def known_issue_applicability(status: Mapping[str, Any] | None,
     """The roll-up `status` (release_health_line_status) classified against `record`'s build, or None when the
     roll-up is not the record's own servicing line's (status_on_line; the caller's keying is not trusted). Keys:
     `active` and `historical` (the rows that apply, in roll-up order), `undetermined` (rows plus `unlisted`, the
-    issues a cut-short roll-up counted but did not list), `not_applicable` (introduced later, other line, resolved
-    at or before), `safeguard` (applicable active rows carrying a safeguard ID), `on_line_active` (every active row,
+    issues a cut-short roll-up counted but did not list), `not_applicable` (introduced later, resolved at or
+    before), `safeguard` (applicable active rows carrying a safeguard ID), `on_line_active` (every active row,
     the remedy guard's citation)."""
     if not status_on_line(status, record):
         return None
@@ -1660,7 +1728,7 @@ def known_issue_applicability(status: Mapping[str, Any] | None,
         "active": by_class[KI_ACTIVE],
         "historical": [_span(i, page_build) for i in by_class[KI_HISTORICAL]],
         "undetermined": by_class[KI_UNDETERMINED], "unlisted": unlisted,
-        "not_applicable": by_class[KI_INTRODUCED_LATER] + by_class[KI_OTHER_LINE] + by_class[KI_RESOLVED_BEFORE],
+        "not_applicable": by_class[KI_INTRODUCED_LATER] + by_class[KI_RESOLVED_BEFORE],
         "safeguard": sum(1 for i in by_class[KI_ACTIVE] if i.get("safeguard")),
         "on_line_active": [i for i in rows if i.get("state") == "active"],
     }
@@ -1673,16 +1741,30 @@ def own_line_status(record: Mapping[str, Any] | None) -> dict[str, Any] | None:
     return status if status_on_line(status, record) else None
 
 
-def release_health_issue_applies(record: Mapping[str, Any] | None,
-                                 status: Mapping[str, Any] | None = None) -> bool:
-    """Whether Windows Release Health lists an ACTIVE known issue (or safeguard hold) that applies to `record`'s build:
-    read from `status` (the line's roll-up) when given, else from the roll-up the record itself carries. A record's
-    own frozen counters (official_known_issues_present, official_active_issue_count) are never read: they describe
-    the whole version on the day the record was the line's newest, not this build (fails closed)."""
+def build_issue_counts(record: Mapping[str, Any] | None,
+                       status: Mapping[str, Any] | None = None) -> dict[str, Any] | None:
+    """What Windows Release Health lists for `record`'s BUILD (known_issue_applicability), as counts: `active` (active
+    and began at or before this build on its build line), `historical` (applied to this build, since resolved),
+    `undetermined` (applicability to this build not established, cut-short rows included) and `safeguard`, with the
+    version `line`. Read from `status` (the line's roll-up) when given and on the record's own line, else from the
+    roll-up the record itself carries; None when neither is readable. A record's own frozen counters
+    (official_known_issues_present, official_active_issue_count) are never read: they describe the whole version on
+    the day the record was the line's newest, not this build (fails closed)."""
     found = known_issue_applicability(status, record) if status else None
     if found is None:
         found = known_issue_applicability(own_line_status(record), record)
-    return bool(found and found["active"])
+    if not found:
+        return None
+    return {"line": found["line"], "active": len(found["active"]), "historical": len(found["historical"]),
+            "undetermined": len(found["undetermined"]) + int(found["unlisted"]), "safeguard": int(found["safeguard"])}
+
+
+def release_health_issue_applies(record: Mapping[str, Any] | None,
+                                 status: Mapping[str, Any] | None = None) -> bool:
+    """Whether Windows Release Health lists an ACTIVE known issue (or safeguard hold) that applies to `record`'s build
+    (build_issue_counts)."""
+    counts = build_issue_counts(record, status)
+    return bool(counts and counts["active"])
 
 
 # A "What you can do" line that points to an update (a KB or a build) never sends a reader into a still-ACTIVE
@@ -1714,7 +1796,7 @@ def remedy_caution(status: Mapping[str, Any] | None, remedy_build: str, remedy_k
     hits = []
     for issue in active:
         began = _BUILD_RE.match(_text(issue.get("build")))
-        if not began or not _text(issue.get("kb")) or began.group(1) != target.group(1):
+        if not began or not _text(issue.get("kb")) or not same_build_line(began.group(1), target.group(1)):
             return None
         if int(began.group(2)) <= int(target.group(2)):
             hits.append(issue)
@@ -1767,7 +1849,9 @@ def known_issue_caution(target: dict[str, Any] | None, reader_build: str = "",
     wording needs the reader (`reader_version`, `reader_build`) on the target's own servicing line, else only the
     newer release is named; a `line_status` that is not the target's own line's is not read."""
     rec = target or {}
-    if not vendor_known_issue(rec):
+    # The SAME call, with the same roll-up, as the newer-release row's flag (evidence_overview.newer_row): the flag
+    # and its caution can never disagree about whether a known issue applies to the newer build.
+    if not vendor_known_issue(rec, line_status):
         return ""
     vendor = _vendor(rec)
     product = _text(rec.get("update_product")) or _text(rec.get("product_id"))
