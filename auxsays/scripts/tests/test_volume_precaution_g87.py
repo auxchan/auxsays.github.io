@@ -392,7 +392,7 @@ def check_health() -> None:
     names = [w for w in ("monitoring", "method_health", "evidence_state", "maturity", "consensus_live", "now(")
              if w in src.split('"""')[-1]]
     check("H1 decide takes no health, maturity or clock input, and its code and the volume rule's read none",
-          params == {"record", "valid_reasons", "lifecycle", "counted_rows", "source_facts"} and not names, f"{params} {names}")
+          params == {"record", "valid_reasons", "lifecycle", "counted_rows", "source_facts", "line_status"} and not names, f"{params} {names}")
     now = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc)
     th = mh.Thresholds(max_age_days=14, min_healthy_families=2)
     base = {"product_id": OBS, "update_version": "99.0.0", "target_build": ""}

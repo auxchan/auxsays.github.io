@@ -243,7 +243,7 @@ def check_decisions() -> None:
     clocky = re.findall(r"\bdatetime\b|\btime\.\w+|\bnow\(|\btoday\(|\bdate\.today", src)
     # G87: counted_rows is the page's canonical counted population, read only by the volume-based precaution.
     check("G3-D2 no clock: decide takes no time input and reads none, so nothing relaxes with age",
-          params == {"record", "valid_reasons", "lifecycle", "counted_rows", "source_facts"} and not clocky, f"{params} {clocky}")
+          params == {"record", "valid_reasons", "lifecycle", "counted_rows", "source_facts", "line_status"} and not clocky, f"{params} {clocky}")
 
     labels = ["Negative", "Positive", "Moderate", "Mixed", "Insufficient data", "", None]
     for rs in ([], [tf_e], [wait_e]):
