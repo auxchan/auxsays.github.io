@@ -16,7 +16,9 @@ Doctrine (fail-closed, deterministic, no AI/manual dependency):
   announcement/release-note. Every gate failure records a precise `exclusion_reason`.
 - Edition attribution never guesses: bare "Acrobat"/"Adobe Acrobat"/"PDF app"/bare "Reader"
   fail closed; the opposite edition is `wrong_product`; only an explicit both-editions report
-  counts for both (with explicit `applicability`).
+  counts for both (with explicit `applicability`). The forum category Adobe Community files a post
+  under never establishes product or edition: it can only REFUSE, and only in the shared-DC-build
+  fallback, which never places a post on the edition its forum rules out (acrobat_forum_rules_out).
 - Official ingestion / release notes are NEVER counted as community evidence.
 """
 from __future__ import annotations
@@ -506,6 +508,27 @@ def acrobat_edition_attribution(text: str, product_id: str) -> tuple[bool, str, 
     return False, "", "", "missing_product_attribution"
 
 
+# Forum category: an exclusion only. It never supplies product or edition (product identity comes from
+# the text); it only stops the shared-DC-build fallback placing a post on the edition its forum rules out.
+ACROBAT_FORUM_RULES_OUT: dict[str, str] = {
+    "acrobat": READER_ID,
+    "acrobat reader": PRO_ID,
+}
+
+
+def _forum_key(category: Any) -> str:
+    return " ".join(str(category or "").lower().split())
+
+
+def acrobat_forum_rules_out(category: Any, product_id: str) -> bool:
+    """True when the post's forum category names the OTHER tracked edition than ``product_id``.
+
+    Consulted only by the shared-DC-build fallback (text with no edition). A missing or unknown
+    category rules nothing out, so a candidate without one is decided exactly as before.
+    """
+    return ACROBAT_FORUM_RULES_OUT.get(_forum_key(category)) == product_id
+
+
 def acrobat_strong_issue_match(text: str) -> bool:
     lowered = (text or "").lower()
     if not ACROBAT_STRONG_ISSUE_RE.search(lowered) and not any(
@@ -812,10 +835,38 @@ def adobe_community_search_candidates(
 def _algolia_search_queries(edition: dict[str, Any], version: str) -> list[str]:
     """Exact-version, product-constrained Algolia queries (quoted so the token is matched as
     a phrase). No site: operator is needed -- the anonymous searchToken already scopes the
-    index to the Adobe community forums."""
-    queries = [f'"{version}" "{product}"' for product in edition["query_products"]]
-    queries.append(f'"{version}"')
+    index to the Adobe community forums.
+
+    Three queries, the same number as before, so Adobe requests per record do not change:
+      1. the build + this edition's name          ("26.003.22110" "Acrobat Pro")
+      2. the build alone                          ("26.003.22110")
+      3. the build as Acrobat's Help > About box prints it ("2026.003.22110")
+    The third used to be a second product phrase ("Adobe Acrobat Pro"), which only ever matches
+    a subset of query 1. People paste the about-box string, and the acceptance matcher already
+    accepts it as this build (acrobat_version_aliases), but the search was never asked for it:
+    for 26.003.22110 the about-box query returned 61 posts and its first eight shared none with
+    the canonical query's first eight.
+    """
+    queries = [f'"{version}" "{edition["query_products"][0]}"', f'"{version}"']
+    help_about = acrobat_version_aliases(version)[:1]  # "20YY.mmm.ttttt"; () for a non-DC version
+    queries.extend(f'"{alias}"' for alias in help_about)
     return queries[:MAX_ALGOLIA_QUERIES]
+
+
+def _opening_post_matched(hit: dict[str, Any]) -> bool:
+    """True when Algolia says the query matched this hit's TITLE or OPENING POST.
+
+    A hit whose only match is in a reply (`reply`, `answer`) or in the category name cannot name
+    the build where acceptance reads it -- the opening post -- so it is ranked after the ones that
+    can. Read from the response's own `_highlightResult`; a hit without one is treated as not
+    known to match, which only moves it later in the queue, never out of it.
+    """
+    highlight = hit.get("_highlightResult")
+    if not isinstance(highlight, dict):
+        return False
+    return any(isinstance(highlight.get(field), dict)
+               and highlight[field].get("matchLevel") not in (None, "", "none")
+               for field in ("title", "first_post"))
 
 
 def _algolia_credentials(errors: list[dict[str, Any]]) -> dict[str, str] | None:
@@ -903,6 +954,9 @@ def _topic_to_candidate(topic: dict[str, Any]) -> dict[str, Any] | None:
         # reports without inferring it from wording.
         "author_rank": str((first_post.get("author") or {}).get("rank", {}).get("name") or "")
         if isinstance(first_post.get("author"), dict) else "",
+        # The forum category; only ever used to refuse an edition (acrobat_forum_rules_out).
+        "source_category": str(topic["category"].get("title") or "").strip()
+        if isinstance(topic.get("category"), dict) else "",
         # `report_text` is the opening post alone, so a new row's excerpt may be centred on the
         # version it names (AUX-109). The retired /t5 thread path reads whole pages and never sets it.
         FIRST_POST_ONLY: True,
@@ -929,7 +983,15 @@ def adobe_community_algolia_search_candidates(
         return []
     # Authoritative lower bound = the record's official release date (never the global cutoff).
     release_lower_bound = date_part(record.update_published_at)
-    topic_ids: list[int] = []
+    # The per-record topic budget (one getTopics request, MAX_TOPICS_PER_RECORD ids) goes first to
+    # hits whose title or opening post matched, in query order, and only then to hits that matched
+    # in a reply. Three queries of up to 8 hits can return more unique topics than the budget holds
+    # (the Help > About query finds posts the other two do not), and acceptance reads only the
+    # opening post, so a reply-only hit is the one to leave out when something must be. When every
+    # hit is an opening-post match, the overflow is cut in query order: the later Help > About hits
+    # are the ones that wait for the next run.
+    opening: list[int] = []
+    other: list[int] = []
     seen_ids: set[int] = set()
     for query in _algolia_search_queries(edition, record.update_version):
         for hit in _algolia_search(creds, query, errors):
@@ -937,10 +999,8 @@ def adobe_community_algolia_search_candidates(
             tid = int(raw_id) if isinstance(raw_id, int) or (isinstance(raw_id, str) and raw_id.isdigit()) else None
             if tid is not None and tid not in seen_ids:
                 seen_ids.add(tid)
-                topic_ids.append(tid)
-        if len(topic_ids) >= MAX_TOPICS_PER_RECORD:
-            break
-    topic_ids = topic_ids[:MAX_TOPICS_PER_RECORD]
+                (opening if _opening_post_matched(hit) else other).append(tid)
+    topic_ids = (opening + other)[:MAX_TOPICS_PER_RECORD]
     if not topic_ids:
         return []
     candidates: list[dict[str, Any]] = []
@@ -1036,8 +1096,12 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
         # one such report was the entire evidentiary basis of the 26.001.21789 Reader page.
         if _STANDARD_PRODUCT_RE.search(report_text):
             edition_reason = "acrobat_standard_edition_not_tracked"
+        elif acrobat_forum_rules_out(candidate.get("source_category"), product_id):
+            # Filed in the other edition's forum (ACROBAT_FORUM_RULES_OUT).
+            edition_reason = "wrong_product"
         elif product_id in shared:
-            attributed, alias = True, "acrobat (shared DC build)"
+            attributed = True
+            alias = "acrobat (shared DC build)"
             applicability = ",".join(shared)
             edition_reason, edition_basis = None, "shared_build_generic_acrobat"
     # Pass the reporter's OWN title, not a guess at the first line: the title is the one-line
