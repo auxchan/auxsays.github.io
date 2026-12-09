@@ -389,9 +389,11 @@
   category_key: dev-web
   source_url: https://github.blog/changelog/
   source_label: GitHub changelog
-  documented_update_count: 500
+  documented_update_count: 502
   coverage_state: documented
-  backfill_status: complete
+  backfill_status: queued
+  backfill_executor: official_ingest_lane
+  backfill_blocker: records_deferred
 - product_id: cloudflare
   company_id: cloudflare
   product_name: Cloudflare
@@ -412,7 +414,7 @@
   category_key: dev-web
   source_url: https://www.netlify.com/changelog/
   source_label: Netlify changelog
-  documented_update_count: 12
+  documented_update_count: 14
   coverage_state: documented
   backfill_status: complete
 - product_id: notion
