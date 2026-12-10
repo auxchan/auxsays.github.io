@@ -146420,3 +146420,346 @@ evidence:
   title_dedup_sha256: d2ac371caafa6d1fe272448e6df21768ded7a6d71ab2e8fd68fb797dd0b36a35
   issue_bucket: unspecified windows issue
   facts_rule_version: v1
+- id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-12-widows-7-adobe-dc-has-stopped-working-1508052
+  product_id: adobe-acrobat-reader
+  update_version: 15.023.20053
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/widows-7-adobe-dc-has-stopped-working-1508052
+  parent_title: Widows 7 Adobe DC Has stopped working
+  report_title: Widows 7 Adobe DC Has stopped working
+  report_text_excerpt: Widows 7 Adobe DC Has stopped working We are having an issue only on our Windows 7 machines with Adobe DC version 2015.023.20053 When we open a PDF through Internet Explorer (any version) we can see the preview fine but as soon as we hit print the application crashes. We...
+  captured_at: '2026-12-10T19:32:39Z'
+  source_date: '2017-01-13'
+  target_release_date: '2017-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.023.20053
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 301f8abb95b486bfa4c36cdc261fd3ae86e3006330bb4165d1d2cccfd90cdcac
+  title_dedup_sha256: 767e62f625083d129e53ac2f8d8dbc4892e9c25021953847d46cf373e9edf6c4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18365
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18365
+  parent_title: nodes should not write to the input dir
+  report_title: nodes should not write to the input dir
+  report_text_excerpt: 'nodes should not write to the input dir ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-disabled) if you...'
+  captured_at: '2026-12-10T20:08:21Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...: [WARNING] Error while calling comfy_entrypoint in /blablabla/comfyui/builds/v0.48.0/ComfyUI/comfy_extras/nodes_load_3d.py: [Errno 30] Read-only file system: ''/blab...'
+  excerpt_norm_sha256: e5c2cf7f2ccedc987ea02c18e2f154152e7a1b4f6dcb5193bf78b576c8c676b6
+  title_dedup_sha256: 960a5c2c94a5cc87316af997f88f231a90ca302c6acb061e3e537f00b9e58589
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-10T20:09:43Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
