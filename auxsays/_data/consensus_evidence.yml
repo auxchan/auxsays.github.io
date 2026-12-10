@@ -143765,3 +143765,130 @@ evidence:
   title_dedup_sha256: cfebe8be6556e2b90dc4ba934bed87c7b7a7d0e95aae67e455a4847218542146
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-18-011-20040-adobe-community-bug-report-https-community-adobe-com-questions-9-since-06-18-18-i-can-t-open-any-pdf-file-on-my-acrobat-pro
+  product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/since-06-18-18-i-can-t-open-any-pdf-file-on-my-acrobat-pro-dc-version-2018-011-20040-1228671
+  parent_title: Since 06.18.18 I can't open ANY PDF file on my Acrobat Pro DC Version 2018.011.20040...
+  report_title: Since 06.18.18 I can't open ANY PDF file on my Acrobat Pro DC Version 2018.011.20040...
+  report_text_excerpt: Since 06.18.18 I can't open ANY PDF file on my Acrobat Pro DC Version 2018.011.20040... I've also reinstalled it and nothing. I run on updated OS Version 10.13.5. HELP
+  captured_at: '2026-12-09T21:42:08Z'
+  source_date: '2018-06-19'
+  target_release_date: '2018-05-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2018.011.20040
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ae943cad84f1d11c9de07d45a571e14a778ce851a44f2f980e460ecece0c1ff7
+  title_dedup_sha256: 33599e1c532b55e0b6ec4738e38d7f8b547516f1e7fc207d987c179dee55647e
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-15-016-20041-adobe-community-bug-report-https-community-adobe-com-questions-18-reader-dc-ability-to-run-as-administrator-599427
+  product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/reader-dc-ability-to-run-as-administrator-599427
+  parent_title: Reader DC - ability to run as administrator
+  report_title: Reader DC - ability to run as administrator
+  report_text_excerpt: '...all Reader background tasks, then I can open Reader the regular way again. Attempted Fixes: Help - repair installation done, but still have problem. Rebooted and still same problem Windows 8.1 has all the latest windows updates. Reader DC version 2015.016.20041 Suggestions?'
+  captured_at: '2026-12-09T22:07:07Z'
+  source_date: '2016-06-02'
+  target_release_date: '2016-05-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.016.20041
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0feacca3a40b8cf06828ab538d9673d5fe55bd0791bd5dbd58845e0f5b2b7496
+  title_dedup_sha256: dd10922db7168ba8593345c226718f2011efa86fe07765d5c96a6e8a4c371357
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18335
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18335
+  parent_title: '[Regression] MiniMax-H3 locks onto reference image pose/layout and ignores prompt action/scene after commit 7f20a41'
+  report_title: '[Regression] MiniMax-H3 locks onto reference image pose/layout and ignores prompt action/scene after commit 7f20a41'
+  report_text_excerpt: '[Regression] MiniMax-H3 locks onto reference image pose/layout and ignores prompt action/scene after commit 7f20a41 ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-09T22:42:42Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...ain, Jun 5 2025, 12:58:53) [MSC v.1929 64 bit (AMD64)] [INFO] ComfyUI version: 0.47.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.43 [INFO] c...'
+  excerpt_norm_sha256: f6c45c11fa3d37d6fdd4e3c2f6358cc01877f03a2a7836db0048037ba6f81f89
+  title_dedup_sha256: c6e01e57de15275432a581739e131f2476013a07d5e0c3bf9d7040c74b44395c
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-install-error-windows-26h2-build-26200-9
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  parent_title: Install error Windows 26H2 build 26200.9974
+  report_title: Install error Windows 26H2 build 26200.9974
+  report_text_excerpt: Install error Windows 26H2 build 26200.9974 Unable to install windows update anymore. It always gives error.&amp;nbsp;
+  captured_at: '2026-12-09T23:02:50Z'
+  source_date: '2026-12-06'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26200.9974'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9974'
+  discovery_method_id: techcommunity_windows_sitemap
+  excerpt_norm_sha256: 48bebd460d7a745ab9e69cd7e529da7e473a391bb630097408a2454d8754a77d
+  title_dedup_sha256: ed5415d3a752473d881b10ea4f26dddc3e25c9c5b4d6a0ca8079c3b7aa065bb1
+  issue_bucket: update/install failure
+  facts_rule_version: v1

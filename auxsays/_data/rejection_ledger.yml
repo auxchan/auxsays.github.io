@@ -1163,6 +1163,176 @@ rejections:
   first_seen: '2026-12-08'
   last_seen: '2026-12-08'
 - product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-installation-error-a-program-run-as-part-of-the-setup-did-not-finish-as-expected-1514488
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/customize-quick-tools-not-found-1514190
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/flash-content-not-working-reader-2018-011-20040-and-npapi-29-0-0-171-1514052
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/how-to-extract-adobe-acrobat-reader-dc-1801120040-msi-1513739
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/how-to-stop-pdfs-from-opening-when-saved-via-ms-word-excel-1514178
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/ie-plugin-doesn-t-save-file-on-network-path-dc-mui-update-18-011-20040-1514297
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/we-have-sequenced-adobeacrobatreaderdc-18-011-20040-application-on-server-2012-platform-using-thin-app-5-2-3-version-after-installing-the-application-when-we-launch-the-shortcut-we-get-werfault-exe-application-error-1514434
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/adobe-reader-dc-2018-011-20040-won-t-install-via-gpo-to-windows-10-1709-675208
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/error-on-indesign-exported-pdf-document-827615
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2017-crashes-immediately-after-opening-1228617
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-keyboard-shortcuts-not-working-1229327
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-lag-issues-and-freeze-2018-1229166
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/clicking-tags-stopped-selecting-text-and-navigating-to-it-s-location-1229393
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-opening-pdfs-from-outlook-in-rds-2016-environment-1229314
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-disable-or-get-rid-of-the-signature-function-in-adobe-acrobat-dc-18-011-20040-1227751
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/re-format-text-box-acrobat-pro-dc-1229782
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/trouble-saving-a-specific-pdf-1230425
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -3852,6 +4022,46 @@ rejections:
   run_id: 47284853051-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-longer-able-to-save-files-when-adding-or-deleting-pages-from-an-acrobat-file-1659789
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-maker-issue-error-file-could-not-be-opened-1659848
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/prepare-for-accessibility-tool-is-missing-from-all-tools-and-cannot-be-added-accessibility-tools-cannot-be-accessed-1659672
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/word-crashes-when-using-pdfmaker-to-convert-to-pdf-1659842
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: adobe-acrobat-reader
   update_version: 15.009.20077
   target_build: ''
@@ -4172,6 +4382,286 @@ rejections:
   run_id: 47744425702-1
   first_seen: '2026-12-07'
   last_seen: '2026-12-07'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-pro-dc-ver-2015-016-20041-highlight-text-01-double-click-on-a-word-600961
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-pro-dc-ver-2015-016-20041-highlight-text-02-select-words-in-multiple-lines-600960
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/combine-tool-problem-599578
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/convert-to-word-600874
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/error-1109-601353
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/getbyname-random-character-issue-root-204ba79a45804da02860-599855
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/pdfmaker-excel-plug-in-failing-to-load-600917
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/problem-with-action-menu-on-buttons-600977
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/sticky-note-appearing-as-icon-only-text-not-viewable-594004
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-print-pdfs-608216
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/update-15-016-2039-breaks-digital-signing-of-pdf-s-and-hotfix-15-016-20041-doesn-t-fix-it-601328
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-27/adobe-acrobat-2015-016-20041-after-update-toolbutton-text-replace-are-not-visible-616870
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20041
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-dc%e3%82%82%e8%b5%b7%e5%8b%95%e3%81%9b%e3%81%9a%e3%83%95%e3%82%a1%e3%82%a4%e3%83%ab%e3%81%8c%e9%96%8b%e3%81%8b%e3%82%8c%e3%81%aa%e3%81%84-1245668
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-15-016-20045-1512530
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-crashes-when-creating-multi-pdf-s-608223
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-dc-forms-subtraction-600004
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-pro-dc-printing-causes-crashes-and-other-issues-608200
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-pro-dc-won-t-print-a3-at-scale-image-of-page-in-the-print-window-not-showing-what-comes-out-of-the-printer-acrobat-pro-dc-won-t-print-a3-at-scale-image-of-page-in-the-print-window-not-showing-what-comes-out-of-the-printer-acrobat-pro-dc-608185
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/adobe-acrobat-reader-dc-15-016-20045-608418
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/how-do-i-poster-print-on-two-landscape-pages-592881
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/i-am-using-acrobat-reader-version-2015-016-20039-it-has-worked-well-when-printing-received-adobe-acrobat-documents-by-e-mail-as-of-today-it-will-no-longer-allow-me-to-print-these-documents-has-something-changed-that-requires-me-to-do-something-el-600837
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/is-there-a-way-to-remove-the-thin-border-that-acrobat-displays-around-pdfs-594960
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/sohranenie-izmenennogo-pdf-dokumenta-599647
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-start-correctly-592682
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-utilize-shared-review-functions-after-lastest-acrobat-pro-dc-update-600576
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/adobe-sign-system-error-21573
+  reason: missing_exact_patch_version_match
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-dc-issues-loading-big-pdf-files-1229708
+  reason: not_a_real_issue_report
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 15.016.20045
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-update-acrobat-pro-dc-to-latest-version-1251415
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: adobe-acrobat-reader
   update_version: 15.017.20050
   target_build: ''
@@ -8942,6 +9432,46 @@ rejections:
   run_id: 47284853051-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-longer-able-to-save-files-when-adding-or-deleting-pages-from-an-acrobat-file-1659789
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-maker-issue-error-file-could-not-be-opened-1659848
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/prepare-for-accessibility-tool-is-missing-from-all-tools-and-cannot-be-added-accessibility-tools-cannot-be-accessed-1659672
+  reason: missing_product_attribution
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22210
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/word-crashes-when-using-pdfmaker-to-convert-to-pdf-1659842
+  reason: wrong_product
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: blackmagic-davinci
   update_version: '20'
   target_build: ''
@@ -10727,6 +11257,16 @@ rejections:
   target_build: '22631.6936'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6936'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -10937,6 +11477,16 @@ rejections:
   target_build: '22631.7079'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7079'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -11147,6 +11697,16 @@ rejections:
   target_build: '22631.7219'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7219'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -11357,6 +11917,16 @@ rejections:
   target_build: '22631.7376'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -11562,6 +12132,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7517'
@@ -11772,6 +12352,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7582'
@@ -11982,6 +12572,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7584'
@@ -12192,6 +12792,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7652'
@@ -12402,6 +13012,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7654'
@@ -12612,6 +13232,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7711'
@@ -12820,6 +13450,16 @@ rejections:
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
@@ -13030,6 +13670,16 @@ rejections:
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
@@ -13240,6 +13890,16 @@ rejections:
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
@@ -15972,6 +16632,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8246'
@@ -16182,6 +16852,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8328'
@@ -16392,6 +17072,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8457'
@@ -16602,6 +17292,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8524'
@@ -16812,6 +17512,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8655'
@@ -17022,6 +17732,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -17232,6 +17952,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8875'
@@ -17442,6 +18172,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -17657,6 +18397,16 @@ rejections:
   target_build: '26100.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -17867,6 +18617,16 @@ rejections:
   target_build: '26100.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -18072,6 +18832,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9278'
@@ -18287,6 +19057,16 @@ rejections:
   target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -18492,6 +19272,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -18702,6 +19492,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -18912,6 +19712,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9711'
@@ -19122,6 +19932,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -19332,6 +20152,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -19547,6 +20377,16 @@ rejections:
   target_build: '26200.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -19750,6 +20590,16 @@ rejections:
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
@@ -22482,6 +23332,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8246'
@@ -22692,6 +23552,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8328'
@@ -22902,6 +23772,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8457'
@@ -23112,6 +23992,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8524'
@@ -23322,6 +24212,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -23532,6 +24432,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8737'
@@ -23742,6 +24652,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8875'
@@ -23952,6 +24872,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -24167,6 +25097,16 @@ rejections:
   target_build: '26200.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -24377,6 +25317,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -24582,6 +25532,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -24797,6 +25757,16 @@ rejections:
   target_build: '26200.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -25007,6 +25977,16 @@ rejections:
   target_build: '26200.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -25207,6 +26187,16 @@ rejections:
   target_build: '26200.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -25402,6 +26392,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9711'
@@ -25617,6 +26617,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -25822,6 +26832,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -27077,6 +28097,16 @@ rejections:
   target_build: '28000.1836'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1836'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27287,6 +28317,16 @@ rejections:
   target_build: '28000.1896'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1896'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27497,6 +28537,16 @@ rejections:
   target_build: '28000.2113'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2113'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27707,6 +28757,16 @@ rejections:
   target_build: '28000.2179'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2179'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27912,6 +28972,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -28122,6 +29192,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2340'
@@ -28332,6 +29412,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -28542,6 +29632,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2608'
@@ -28752,6 +29852,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2704'
@@ -28962,6 +30072,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2804'
@@ -29172,6 +30292,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2954'
@@ -29382,6 +30512,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2956'
@@ -29592,6 +30732,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3086'
@@ -29802,6 +30952,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3231'
@@ -30012,6 +31172,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3237'
@@ -30222,6 +31392,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3365'
@@ -30432,6 +31612,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3501'
@@ -30642,6 +31832,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -30850,6 +32050,16 @@ rejections:
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
@@ -31062,6 +32272,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -31270,6 +32490,16 @@ rejections:
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
@@ -31482,6 +32712,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -31697,6 +32937,16 @@ rejections:
   target_build: '26300.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -31902,6 +33152,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -32107,6 +33367,16 @@ rejections:
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -32317,6 +33587,16 @@ rejections:
   target_build: '26300.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -32522,6 +33802,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-03'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
