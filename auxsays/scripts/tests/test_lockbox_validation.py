@@ -219,7 +219,8 @@ def run_suite() -> int:
         check(f"V3.2 found: {label}", bool(lv.disclosures(b"line one\n" + s + b"\nline two", forms)), label)
     check("V3.3 nothing is found in clean text", lv.disclosures(b"Results: 9/9 passed, 0 failed\n" * 50, forms) == [])
     summary, receipt = tmp / "summary.md", tmp / "receipt.json"
-    summary.write_bytes(b"## shard\n" + raw.hex().encode() + b"\n")
+    summary.write_bytes(b"## shard\n" + b"\n".join([value.encode(), base64.b64encode(value.encode()),
+                                                    raw.hex().encode(), repr(raw).encode()]) + b"\n")
     receipt.write_text('{"ok": true}')
     out = io.StringIO()
     with contextlib.redirect_stdout(out):
@@ -228,8 +229,8 @@ def run_suite() -> int:
     check("V3.4 a disclosure in the step summary fails the step", rc == 1)
     check("V3.5 and empties the summary before the runner publishes it", summary.read_bytes() == b"")
     check("V3.6 a clean file is left alone", receipt.read_text() == '{"ok": true}')
-    check("V3.7 the output names the file and the form, never the match",
-          "summary.md" in printed and "hex" in printed
+    check("V3.7 the output names the file and each form (raw, base64, hex, repr), never the match",
+          "summary.md" in printed and all(c in printed for c in ("raw", "base64", "hex", "repr"))
           and not any(n.decode(errors="ignore").lower() in printed.lower() for _, n in forms), printed)
     summary.write_bytes(value.encode())
     check("V3.8 the rotation key is looked for too",
