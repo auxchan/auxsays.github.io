@@ -91,6 +91,8 @@
     "auxsays/scripts/tests/test_learn_report_identity.py": 2.1,
     "auxsays/scripts/tests/test_live_promotion.py": 10.2,
     "auxsays/scripts/tests/test_live_render_projection.py": 1.4,
+    "auxsays/scripts/tests/test_lockbox_ci_semantics.py": 10.0,
+    "auxsays/scripts/tests/test_lockbox_loader.py": 5.0,
     "auxsays/scripts/tests/test_log_title_hygiene.py": 0.9,
     "auxsays/scripts/tests/test_matched_span_retention.py": 11.5,
     "auxsays/scripts/tests/test_maturity_authority.py": 46.7,

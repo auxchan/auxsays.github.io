@@ -21,8 +21,12 @@ Patterns and ``expect`` entries are relative to ``auxsays/scripts`` and use glob
 (top level only), ``lib/*.py``, ``**/*.py`` (any depth), or a literal path. Modules under a
 ``tests`` directory are excluded unless ``include_tests=True``.
 
-This is the one place a production-source scan reads files, so a future source of modules that are
-not plain files on disk is added here once, not at every scan.
+This is the one place a production-source scan reads files. A module the lock box serves (named
+locked in lib/lockbox_trust.json, or shadow while AUXSAYS_LOCKBOX_SHADOW_FORCE=1) is read through
+the lock box instead of the disk: it is verified and decrypted in memory, it counts as present, and a
+scan whose patterns cover it sees it. A bundle that cannot be verified or decrypted raises
+LockboxError rather than shrinking the scan. With the shipped empty trust file nothing is served
+and every read is the plain file read it always was.
 """
 from __future__ import annotations
 
@@ -31,6 +35,8 @@ import subprocess
 from fnmatch import fnmatchcase
 from pathlib import Path
 from typing import Iterable, NamedTuple
+
+from lib import lockbox as _lockbox
 
 SCRIPTS_DIR = Path(__file__).resolve().parents[1]
 REPO_ROOT = SCRIPTS_DIR.parents[1]
@@ -116,16 +122,25 @@ def _tracked_modules() -> list[str]:
     return [n[len(SCRIPTS_REL) + 1:] for n in names if n.startswith(SCRIPTS_REL + "/")]
 
 
-def _present(script_rel: str) -> bool:
+def _served() -> set[str]:
+    """Scripts-relative paths the lock box serves now; empty unless something is locked or shadowed."""
+    return set(_lockbox.served_paths(SCRIPTS_DIR))
+
+
+def _present(script_rel: str, served: set[str]) -> bool:
     if script_rel in _SIMULATED:
         return _SIMULATED[script_rel] is not None
-    return (SCRIPTS_DIR / script_rel).is_file()
+    return script_rel in served or (SCRIPTS_DIR / script_rel).is_file()
 
 
-def _read(script_rel: str) -> str:
+def _read(script_rel: str, served: set[str]) -> str:
     simulated = _SIMULATED.get(script_rel)
     if simulated is not None:
         return simulated
+    if script_rel in served:
+        source = _lockbox.served_source(script_rel, SCRIPTS_DIR)
+        if source is not None:
+            return source
     return (SCRIPTS_DIR / script_rel).read_text(encoding="utf-8")
 
 
@@ -137,9 +152,10 @@ def source_of(script_rel: str) -> str:
     rel = _normalise(script_rel)
     if not rel.endswith(".py"):
         raise ValueError(f"source_of takes a .py path relative to {SCRIPTS_REL}: {script_rel!r}")
-    if not _present(rel):
+    served = _served()
+    if not _present(rel, served):
         raise ProductionSourceError(f"{SCRIPTS_REL}/{rel} is absent: the check that reads it cannot run")
-    return _read(rel)
+    return _read(rel, served)
 
 
 def iter_production_sources(*patterns: str, expect: Iterable[str],
@@ -163,13 +179,15 @@ def iter_production_sources(*patterns: str, expect: Iterable[str],
     def covered(rel: str) -> bool:
         return (include_tests or not _in_tests(rel)) and any(_matches(rel, p) for p in pats)
 
+    served = _served()  # once per scan: it reads the trust file
     found: set[str] = set()
     for pattern in pats:
         for path in SCRIPTS_DIR.glob(pattern):
             if path.is_file():
                 rel = path.relative_to(SCRIPTS_DIR).as_posix()
-                if covered(rel) and _present(rel):
+                if covered(rel) and _present(rel, served):
                     found.add(rel)
+    found.update(rel for rel in served if covered(rel) and _present(rel, served))
     missing = sorted(rel for rel in _tracked_modules() if covered(rel) and rel not in found)
     if missing:
         raise ProductionSourceError(
@@ -179,5 +197,5 @@ def iter_production_sources(*patterns: str, expect: Iterable[str],
     if unseen:
         raise ProductionSourceError(
             f"module(s) this scan must see were not scanned: {', '.join(unseen)}")
-    return [ProductionSource(f"{SCRIPTS_REL}/{rel}", _read(rel)) for rel in sorted(found)]
+    return [ProductionSource(f"{SCRIPTS_REL}/{rel}", _read(rel, served)) for rel in sorted(found)]
 

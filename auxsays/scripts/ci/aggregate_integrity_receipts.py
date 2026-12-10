@@ -15,13 +15,20 @@ place those receipts become a verdict, and it trusts none of them about what SHO
   * it is told the shard jobs' own result (`needs.shard.result`) and refuses anything but success,
     so a cancelled or failed job cannot be outvoted by receipts that happen to look clean.
 
+Encrypted modules (see run_integrity_tests.py, ENCRYPTED MODULES): `--lockbox-mode keyless`, the
+default and what pull-request CI runs, accepts a suite whose receipt verdict is
+`lockbox_unavailable` in place of a pass only when that suite is in the locked-suite set this
+script derives from its OWN checkout; the run is then accepted as KEYLESS, with the deferred suites
+and checks named, and only the protected validator can complete it. `--lockbox-mode protected`
+defers nothing. Every receipt must state the same mode it is judged in.
+
 Every refusal has a code in REASONS. The verdict is computed positively (complete coverage, one
 valid receipt per shard, no reason recorded), so a check that is accidentally skipped cannot
 produce an acceptance on its own.
 
 Usage (the workflow passes all of these):
     python auxsays/scripts/ci/aggregate_integrity_receipts.py --receipts DIR --shards 5 \\
-        --needs-result success [--expected-commit SHA] [--run-id ID]
+        --needs-result success [--expected-commit SHA] [--run-id ID] [--lockbox-mode keyless]
 
 DIR holds one sub-directory per artifact, `integrity-receipt-shard-<I>-of-<N>/receipt.json`, which
 is how actions/download-artifact lays out several artifacts.
@@ -77,7 +84,11 @@ REASONS = {
     "SUITE_INCOMPLETE": "a suite timed out or printed no Results line",
     "SUITE_FAILED": "a suite failed checks, exited nonzero or was judged a failure",
     "INCOMPLETE_COVERAGE": "the suites that passed are not the whole governed population",
+    "LOCKBOX_UNAVAILABLE": "a suite was deferred for want of the decryption key where no deferral is "
+                           "allowed, or a receipt states a different lock-box mode",
+    "LOCKBOX_SET_MISMATCH": "a deferred suite is not in the locked-suite set derived from this checkout",
 }
+LOCKBOX_MODES = ("keyless", "protected")
 
 # The receipt schema, closed: a missing key, an extra key or a wrong type is MALFORMED_RECEIPT.
 _STR, _INT, _BOOL, _NONE = (str,), (int,), (bool,), (type(None),)
@@ -87,6 +98,7 @@ TOP_FIELDS = {
     "hints_digest": _STR + _NONE, "population": _INT, "assigned": (list,), "suites": (list,),
     "completion_state": _STR, "mutation_check": _STR, "suites_failed": _INT + _NONE,
     "exit_code": _INT + _NONE, "started_at": _STR, "finished_at": _STR + _NONE,
+    "lockbox_mode": _STR,
 }
 SHARD_FIELDS = {"index": _INT, "total": _INT}
 SUITE_FIELDS = {
@@ -145,13 +157,16 @@ def parse_receipt(raw: bytes, schema_id: str) -> tuple[dict | None, list[str]]:
         problems += _schema_errors(suite, SUITE_FIELDS, f"receipt.suites[{i}]")
     if not all(isinstance(p, str) for p in data["assigned"]):
         problems.append("receipt.assigned holds a non-string")
+    if data["lockbox_mode"] not in LOCKBOX_MODES:
+        problems.append(f"receipt.lockbox_mode is {data['lockbox_mode']!r}")
     if data["schema"] != schema_id:
         problems.append(f"receipt.schema is {data['schema']!r}, expected {schema_id!r}")
     return (None, problems) if problems else (data, [])
 
 
 def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit: str | None,
-              expected_commit: str | None = None, run_id: str | None = None, runner=None) -> dict:
+              expected_commit: str | None = None, run_id: str | None = None, runner=None,
+              lockbox_mode: str = "keyless") -> dict:
     """Pure apart from reading files. Returns the verdict and everything it was decided from."""
     runner = load_runner() if runner is None else runner
     reasons: list[tuple[str, str]] = []
@@ -162,7 +177,10 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
         reasons.append((code, detail))
 
     result = {"accepted": False, "reasons": reasons, "shards": [], "population": 0,
-              "governed_checks": 0, "observed_checks": 0, "executed_once": 0}
+              "governed_checks": 0, "observed_checks": 0, "executed_once": 0,
+              "lockbox_mode": lockbox_mode, "deferred": [], "deferred_checks": 0}
+    if lockbox_mode not in LOCKBOX_MODES:
+        raise ValueError(f"lockbox_mode must be one of {LOCKBOX_MODES}, got {lockbox_mode!r}")
 
     # 1. The authority: this checkout's manifest, never anything a receipt says about it.
     sections, problems = runner.load_manifest()
@@ -183,6 +201,12 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
     result["population"] = len(population)
     result["governed_checks"] = sum(governed.values())
     pop_set = set(population)
+    # Which suites may defer is derived here, from this checkout's trust file and suites, never taken
+    # from a receipt. A malformed trust file lets nothing defer.
+    trust_of, suites_of = getattr(runner, "lockbox_trust", None), getattr(runner, "lockbox_suites", None)
+    trust = trust_of() if trust_of and suites_of else None
+    may_defer = (suites_of(population, frozenset(trust["locked_modules"]))
+                 if trust is not None and lockbox_mode == "keyless" else set())
 
     # 2. The jobs' own verdict. Receipts cannot outvote a failed or cancelled job.
     if needs_result != "success":
@@ -248,6 +272,8 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
     executed_anywhere: Counter = Counter()   # every execution, wherever it happened
     shards_running: Counter = Counter()      # how many receipts ran each suite at all
     succeeded: Counter = Counter()
+    deferred: Counter = Counter()
+    deferred_checks = 0
     observed_checks = 0
     unique_valid = 0
     for name, r in receipts:
@@ -276,6 +302,9 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
                                    f"suites_failed={r['suites_failed']}")
         if r["mutation_check"] != "clean":
             reject("CHECKOUT_MUTATED", f"{tag} mutation_check is {r['mutation_check']!r}")
+        if r["lockbox_mode"] != lockbox_mode:
+            reject("LOCKBOX_UNAVAILABLE", f"{tag} ran in lock-box mode {r['lockbox_mode']!r}, judged "
+                                          f"as {lockbox_mode!r}")
         if r["assigned"] != own_slice:
             reject("MISASSIGNED_SUITE", f"{tag} was assigned {len(r['assigned'])} suite(s) that "
                                         f"are not its slice of {len(own_slice)}")
@@ -298,8 +327,20 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
             if path not in slice_set:
                 reject("MISASSIGNED_SUITE", f"{tag} ran {path}, which belongs to another shard")
                 continue
-            ok = True
             want = governed[path]
+            if s["verdict"] == "lockbox_unavailable":
+                if lockbox_mode != "keyless":
+                    reject("LOCKBOX_UNAVAILABLE", f"{path}: deferred in {lockbox_mode} mode")
+                elif path not in may_defer:
+                    reject("LOCKBOX_SET_MISMATCH", f"{path}: deferred, but it reaches no locked module")
+                elif s["expected_checks"] != want:
+                    reject("COUNT_MISMATCH", f"{path}: receipt expected {s['expected_checks']}, "
+                                             f"manifest governs {want}")
+                else:
+                    deferred[path] += 1
+                    deferred_checks += want
+                continue
+            ok = True
             if s["expected_checks"] != want:
                 reject("COUNT_MISMATCH", f"{path}: receipt expected {s['expected_checks']}, "
                                          f"manifest governs {want}")
@@ -334,7 +375,7 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
     for path, count in sorted(shards_running.items()):
         if count > 1:
             reject("DUPLICATE_SUITE", f"{path} executed in {count} shards")
-    uncovered = sorted(pop_set - set(succeeded))
+    uncovered = sorted(pop_set - set(succeeded) - set(deferred))
     if uncovered:
         shown = ", ".join(uncovered[:8]) + (f" and {len(uncovered) - 8} more" if len(uncovered) > 8
                                             else "")
@@ -343,12 +384,17 @@ def aggregate(receipts_dir: Path, *, shards: int, needs_result: str, own_commit:
     result["observed_checks"] = observed_checks
     result["executed_once"] = sum(1 for p in population if succeeded.get(p) == 1
                                   and executed_anywhere.get(p) == 1)
+    result["deferred"] = sorted(deferred)
+    result["deferred_checks"] = deferred_checks
+    accounted = set(succeeded) | set(deferred)
 
     # 8. The verdict, asserted positively rather than inferred from an empty reason list.
-    complete = (set(succeeded) == pop_set
-                and all(succeeded[p] == 1 and executed_anywhere[p] == 1 for p in population)
+    complete = (accounted == pop_set and not set(succeeded) & set(deferred)
+                and all(succeeded[p] + deferred[p] == 1 and executed_anywhere[p] == 1
+                        for p in population)
                 and sum(executed_anywhere.values()) == len(population)
-                and observed_checks == result["governed_checks"]
+                and observed_checks + deferred_checks == result["governed_checks"]
+                and (lockbox_mode == "keyless" or not deferred)
                 and unique_valid == shards == len(receipts)
                 and needs_result == "success")
     if not complete and not reasons:
@@ -379,7 +425,15 @@ def render(result: dict, shards: int) -> list[str]:
         for code, detail in result["reasons"]:
             lines.append(f"  {code}: {detail}")
     lines.append("")
-    lines.append("AGGREGATE ACCEPTED" if result["accepted"] else "AGGREGATE REJECTED")
+    deferred = result.get("deferred") or []
+    if deferred:
+        lines.append(f"deferred (keyless) : {len(deferred)} suite(s) / {result['deferred_checks']} checks")
+    if result["accepted"] and deferred:
+        lines.append(f"AGGREGATE ACCEPTED (KEYLESS) -- {len(deferred)} suites / "
+                     f"{result['deferred_checks']} checks LOCKBOX_UNAVAILABLE, deferred to "
+                     f"protected validation")
+    else:
+        lines.append("AGGREGATE ACCEPTED" if result["accepted"] else "AGGREGATE REJECTED")
     return lines
 
 
@@ -404,6 +458,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--expected-commit", default=None,
                     help="the commit the event names (GITHUB_SHA); must equal this checkout")
     ap.add_argument("--run-id", default=None, help="this workflow run's id (GITHUB_RUN_ID)")
+    ap.add_argument("--lockbox-mode", choices=LOCKBOX_MODES, default="keyless",
+                    help="keyless accepts deferred locked suites as KEYLESS; protected defers nothing")
     args = ap.parse_args(argv)
     if args.shards < 1:
         print("--shards must be >= 1", file=sys.stderr)
@@ -413,7 +469,7 @@ def main(argv: list[str] | None = None) -> int:
     result = aggregate(args.receipts, shards=args.shards, needs_result=args.needs_result,
                        own_commit=runner.head_commit(),
                        expected_commit=args.expected_commit or None,
-                       run_id=args.run_id or None, runner=runner)
+                       run_id=args.run_id or None, runner=runner, lockbox_mode=args.lockbox_mode)
     lines = render(result, args.shards)
     print("\n".join(lines))
     _write_step_summary(lines)

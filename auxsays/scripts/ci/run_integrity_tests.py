@@ -34,13 +34,34 @@ table is scheduling only: a suite it does not name still runs (at a default weig
 that the manifest lacks is ignored, and it holds no check count. aggregate_integrity_receipts.py is
 what decides whether N receipts together are the whole governed population, exactly once.
 
+ENCRYPTED MODULES. `--lockbox keyless` (the default, what pull-request CI runs) and `--lockbox
+protected` (the protected validator, which holds the decryption key) decide what a lock-box error
+means. Every child suite runs with AUXSAYS_LOCKBOX_CI_SENTINEL=1 and its own sidecar file named in
+AUXSAYS_LOCKBOX_SIDECAR; lib/lockbox.py appends `<code> <module>` there for EVERY LockboxError it
+creates, caught or not. After the suite:
+  * an empty sidecar changes nothing;
+  * keyless, a suite in the locked-suite set (lockbox_suites()) whose sidecar holds only
+    `key_missing` is LOCKBOX_UNAVAILABLE: deferred to protected validation, not a pass and not a
+    failure, whatever its Results line says;
+  * anything else with a non-empty sidecar is a failure: another code, a suite outside the set, or
+    protected mode.
+Keyless refuses to start when a key is in the environment; protected requires one and a loader
+self-check that verifies every served module. In protected mode EVERY failing suite prints only
+the runner's one-line summary and its check ids (a token that is not exactly a check id prints as
+`FAIL #<n>`), never failure detail or output tail. A sidecar the suite deleted is itself a record.
+With an empty trust file the set is empty, no sidecar record is ever written, and nothing above
+changes a verdict.
+
 Exit codes: 0 green and tree unchanged; 1 a suite failed; 2 the working tree was mutated;
 3 the manifest is not a valid closed-world classification (or the duration-hint table is
-malformed); 4 a bad --shard or --receipt argument; 5 the receipt could not be written.
+malformed); 4 a bad --shard or --receipt argument; 5 the receipt could not be written;
+6 the --lockbox mode's precondition failed (a key present in keyless mode, absent or unusable in
+protected mode).
 """
 from __future__ import annotations
 
 import argparse
+import ast
 import datetime
 import hashlib
 import json
@@ -49,6 +70,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -77,6 +99,14 @@ MANIFEST_ERROR = 3
 MUTATION_ERROR = 2
 USAGE_ERROR = 4
 RECEIPT_ERROR = 5
+LOCKBOX_ERROR = 6
+
+SCRIPTS = REPO / "auxsays" / "scripts"
+LOCKBOX_MODES = ("keyless", "protected")
+LOCKBOX_KEY_ENVS = ("AUXSAYS_LOCKBOX_KEY", "AUXSAYS_LOCKBOX_KEY_NEXT")
+LOCKBOX_SENTINEL_ENV = "AUXSAYS_LOCKBOX_CI_SENTINEL"
+LOCKBOX_SIDECAR_ENV = "AUXSAYS_LOCKBOX_SIDECAR"
+LOCKBOX_UNAVAILABLE = "lockbox_unavailable"
 
 # suite path -> governed number of checks it must report, filled in by load_manifest()
 EXPECTED_CHECKS: dict[str, int] = {}
@@ -250,28 +280,244 @@ def diff_snapshots(before: dict[str, str], after: dict[str, str]) -> list[str]:
     return sorted(changed)
 
 
-def _env() -> dict[str, str]:
+def _env(sidecar: str | None = None) -> dict[str, str]:
     env = dict(os.environ)
     env["PYTHONDONTWRITEBYTECODE"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    env[LOCKBOX_SENTINEL_ENV] = "1"
+    if sidecar:
+        env[LOCKBOX_SIDECAR_ENV] = sidecar
+    else:
+        env.pop(LOCKBOX_SIDECAR_ENV, None)
     return env
 
 
-def run_one(name: str, facts: dict | None = None) -> tuple[bool, str, int, int, int, float]:
+# ------------------------------------------------------------------------------------------------
+# Encrypted modules. See ENCRYPTED MODULES in the module docstring.
+# ------------------------------------------------------------------------------------------------
+def lockbox_trust(scripts: Path | None = None) -> dict | None:
+    """The trust file's module lists, or None when it is unreadable or malformed. Absent counts as
+    empty: history before the lock box existed has no trust file."""
+    path = Path(scripts or SCRIPTS) / "lib" / "lockbox_trust.json"
+    try:
+        raw = path.read_bytes()
+    except FileNotFoundError:
+        return {"locked_modules": [], "shadow_modules": []}
+    except OSError:
+        return None
+    try:
+        data = json.loads(raw.decode("utf-8"))
+        lists = {k: data[k] for k in ("locked_modules", "shadow_modules")}
+    except (ValueError, UnicodeDecodeError, KeyError, TypeError):
+        return None
+    if not all(isinstance(v, list) and all(isinstance(x, str) for x in v) for v in lists.values()):
+        return None
+    return lists
+
+
+def _module_files(scripts: Path) -> dict[str, Path]:
+    """Dotted module name -> file, for every production module on disk under ``scripts``."""
+    files: dict[str, Path] = {}
+    for path in scripts.rglob("*.py"):
+        rel = path.relative_to(scripts).with_suffix("").parts
+        if any(p in DISCOVERY_EXCLUDE for p in rel):
+            continue
+        name = ".".join(rel[:-1] if rel[-1] == "__init__" else rel)
+        if name:
+            files[name] = path
+    return files
+
+
+def _references(path: Path, own: str, files: dict[str, Path], by_base: dict[str, list[str]]) -> set[str]:
+    """Every dotted name ``path`` may import (any depth, any scope) and every module whose file name
+    it mentions as a string, e.g. a script it runs as a subprocess. Over-approximates on purpose."""
+    try:
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+    except (OSError, SyntaxError, UnicodeDecodeError, ValueError):
+        return set(files)  # unreadable: assume it reaches everything
+    package = own.rsplit(".", 1)[0] if "." in own else ""
+    refs: set[str] = set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                parts = alias.name.split(".")
+                refs.update(".".join(parts[:i]) for i in range(1, len(parts) + 1))
+        elif isinstance(node, ast.ImportFrom):
+            base = node.module or ""
+            if node.level:
+                anchor = package.split(".") if package else []
+                anchor = anchor[:len(anchor) - (node.level - 1)] if node.level > 1 else anchor
+                base = ".".join([*anchor, base] if base else anchor)
+            if base:
+                parts = base.split(".")
+                refs.update(".".join(parts[:i]) for i in range(1, len(parts) + 1))
+            refs.update(f"{base}.{a.name}" if base else a.name for a in node.names)
+        elif isinstance(node, ast.Constant) and isinstance(node.value, str):
+            text = node.value
+            if text.endswith(".py"):
+                refs.update(by_base.get(text.replace("\\", "/").rsplit("/", 1)[-1], ()))
+            elif "." in text and text in files:
+                refs.add(text)  # importlib.import_module("lib.x") and the like
+    return refs
+
+
+# Production modules that read OTHER production modules' source (the source-scanning tests' reader).
+# A suite that reaches one of these reads every locked module its scan covers, so whenever anything
+# is locked it is a member, whatever its own imports say.
+SOURCE_READERS = frozenset({"lib.production_sources"})
+
+
+def lockbox_suites(names: list[str], targets: set[str] | frozenset[str],
+                   scripts: Path | None = None) -> set[str]:
+    """The suites in ``names`` whose static import closure, or whose own text, reaches a module in
+    ``targets`` (dotted names) or, when ``targets`` is not empty, a source reader (SOURCE_READERS).
+    Empty targets: empty set, without reading anything."""
+    if not targets:
+        return set()
+    targets = frozenset(targets) | SOURCE_READERS
+    scripts = Path(scripts or SCRIPTS)
+    files = _module_files(scripts)
+    by_base: dict[str, list[str]] = {}
+    for mod, p in files.items():
+        by_base.setdefault(p.name, []).append(mod)
+    graph: dict[str, set[str]] = {}
+    reaches: dict[str, bool] = {}
+
+    def edges(mod: str) -> set[str]:
+        if mod not in graph:
+            graph[mod] = _references(files[mod], mod, files, by_base) if mod in files else set()
+        return graph[mod]
+
+    def reached(start: set[str]) -> bool:
+        seen, stack = set(), list(start)
+        while stack:
+            mod = stack.pop()
+            if mod in seen:
+                continue
+            seen.add(mod)
+            if mod in targets:
+                return True
+            if mod in reaches:
+                if reaches[mod]:
+                    return True
+                continue
+            stack.extend(edges(mod))
+        return False
+
+    members = set()
+    for name in names:
+        path = REPO / name
+        own = path.stem
+        text = path.read_text(encoding="utf-8", errors="replace") if path.is_file() else ""
+        mentioned = any(t in text or t.replace(".", "/") + ".py" in text for t in targets)
+        if mentioned or reached(_references(path, own, files, by_base)):
+            members.add(name)
+    return members
+
+
+SIDECAR_REMOVED = "sidecar_removed"
+_RECORD_CODE = re.compile(r"[a-z_]{1,40}")
+_RECORD_MODULE = re.compile(r"[A-Za-z_][A-Za-z0-9_]{0,63}(?:\.[A-Za-z_][A-Za-z0-9_]{0,63}){0,7}|-")
+# What a check id may look like in a protected-mode log: `A1`, `KL10`, `X.1`, `P47b`, `B3.12`. A
+# FAIL line whose next token is anything else is printed as `FAIL #<n>`.
+_CHECK_ID = re.compile(r"[A-Z]{1,3}[0-9]{0,3}(?:\.[0-9]{1,3})?[a-z]?")
+
+
+def read_sidecar(path: str | None) -> list[str]:
+    """``<code> <module>`` lines the loader recorded; [] when there are none. A sidecar the suite
+    deleted reads as one ``sidecar_removed`` record, so removing it cannot erase the others. A line
+    that is not a well-formed record becomes ``? ?``, which never defers."""
+    if not path:
+        return []
+    try:
+        lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:  # deleted, replaced by a directory, unreadable: never "no record"
+        return [f"{SIDECAR_REMOVED} -"]
+    records = []
+    for line in lines:
+        parts = line.split()
+        if not parts:
+            continue
+        ok = (len(parts) == 2 and _RECORD_CODE.fullmatch(parts[0]) is not None
+              and _RECORD_MODULE.fullmatch(parts[1]) is not None)
+        records.append(f"{parts[0]} {parts[1]}" if ok else "? ?")
+    return records
+
+
+def _check_ids(stdout: str) -> list[str]:
+    """For protected-mode log hygiene: one entry per FAIL line, either `FAIL <id>` when the token
+    after FAIL is exactly a check id (_CHECK_ID), or `FAIL #<n>`. Nothing else of the line."""
+    ids = []
+    for line in stdout.splitlines():
+        parts = line.strip().split()
+        if not parts or not parts[0].startswith("FAIL"):
+            continue
+        token = parts[1] if len(parts) > 1 and parts[0] == "FAIL" else ""
+        ids.append(f"FAIL {token}" if _CHECK_ID.fullmatch(token) else f"FAIL #{len(ids) + 1}")
+    return ids
+
+
+def _lockbox_verdict(base: tuple, records: list[str], stdout: str, *, mode: str, member: bool,
+                     facts: dict) -> tuple:
+    """Apply the lock-box rules to a suite's ordinary verdict ``base``."""
+    ok, detail, passed, failed, skipped, elapsed = base
+    if records:
+        codes = sorted({r.split()[0] for r in records})
+        modules = sorted({r.split()[1] for r in records})
+        facts["lockbox_records"] = records
+        if mode == "keyless" and member and codes == ["key_missing"]:
+            facts["deferred"] = True
+            return (False, f"LOCKBOX_UNAVAILABLE {' '.join(modules)} (key_missing; deferred to "
+                           f"protected validation)", passed, failed, skipped, elapsed)
+        why = ("protected mode defers nothing" if mode == "protected" else
+               "outside the locked-suite set" if not member else "a code other than key_missing")
+        ok, detail = False, f"LOCKBOX ERROR ({why}): {', '.join(codes)} in {', '.join(modules)}"
+    if mode == "protected" and not ok:
+        # EVERY suite, member or not: the locked-suite set is a static derivation, and a suite can
+        # reach an encrypted module through a name it builds at run time. The first line is the
+        # runner's own summary (counts, exit status, sanitised codes); everything after it -- FAIL
+        # detail and the output tail -- is the suite's text and may quote decrypted code.
+        head = detail.splitlines()[0] if detail else ""
+        ids = _check_ids(stdout)
+        detail = "\n".join([head] + ["      " + x for x in ids[:12]]
+                           + ([f"      ... and {len(ids) - 12} more"] if len(ids) > 12 else []))
+    return ok, detail, passed, failed, skipped, elapsed
+
+
+def run_one(name: str, facts: dict | None = None, *, lockbox_mode: str = "keyless",
+            lockbox_member: bool = False) -> tuple[bool, str, int, int, int, float]:
     """Run one suite. Returns (ok, detail, checks_passed, checks_failed, checks_skipped, seconds).
 
     `facts`, when given, additionally receives the raw observations a shard receipt records --
-    `exit_status` (None on timeout), `total` (None without a Results line) and `timed_out`. It is
-    an out-parameter so that the verdict below stays exactly the code CI has always run.
+    `exit_status` (None on timeout), `total` (None without a Results line) and `timed_out` -- and
+    `deferred` (True only for LOCKBOX_UNAVAILABLE). It is an out-parameter so that the verdict below
+    stays exactly the code CI has always run; the lock-box rules are applied after it.
     """
     facts = {} if facts is None else facts
-    facts.update(exit_status=None, total=None, timed_out=False)
+    facts.update(exit_status=None, total=None, timed_out=False, deferred=False)
+    fd, sidecar = tempfile.mkstemp(prefix="auxsays-lockbox-", suffix=".sidecar")
+    os.close(fd)
+    stdout = ""
+    try:
+        base = _run_one_plain(name, facts, sidecar)
+        stdout = facts.pop("_stdout", "")
+        records = read_sidecar(sidecar)
+    finally:
+        try:
+            os.unlink(sidecar)
+        except OSError:
+            pass
+    return _lockbox_verdict(base, records, stdout, mode=lockbox_mode, member=lockbox_member,
+                            facts=facts)
+
+
+def _run_one_plain(name: str, facts: dict, sidecar: str) -> tuple[bool, str, int, int, int, float]:
     path = REPO / name
     started = time.monotonic()
     try:
         proc = subprocess.run(
             [sys.executable, str(path)], cwd=REPO, capture_output=True, text=True,
-            encoding="utf-8", errors="replace", timeout=PER_TEST_TIMEOUT, env=_env())
+            encoding="utf-8", errors="replace", timeout=PER_TEST_TIMEOUT, env=_env(sidecar))
     except subprocess.TimeoutExpired:
         facts["timed_out"] = True
         return False, f"TIMEOUT after {PER_TEST_TIMEOUT}s", 0, 0, 0, time.monotonic() - started
@@ -282,6 +528,7 @@ def run_one(name: str, facts: dict | None = None) -> tuple[bool, str, int, int, 
     # real failing summary to stdout and a fabricated passing one to stderr and be recorded PASS.
     # stderr is still kept in `blob` for diagnostics; it just cannot decide the outcome.
     stdout, stderr = proc.stdout or "", proc.stderr or ""
+    facts["_stdout"] = stdout
     blob = f"{stdout}\n{stderr}"
 
     match = None
@@ -455,6 +702,36 @@ def _utc_now() -> str:
     return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def lockbox_precondition(mode: str) -> str:
+    """'' when ``mode`` may run here, otherwise why not. Keyless must hold no key; protected must hold
+    one, and the loader must verify and decrypt every served module (checked in a child process,
+    which prints nothing but codes, so this process's environment keeps the key for the suites)."""
+    present = [k for k in LOCKBOX_KEY_ENVS if os.environ.get(k)]
+    if mode == "keyless":
+        return f"{', '.join(present)} is set; keyless mode runs without a key" if present else ""
+    if "AUXSAYS_LOCKBOX_KEY" not in present:
+        return "AUXSAYS_LOCKBOX_KEY is not set"
+    # The loader is loaded by path, not through `import lib`: the package would install its own
+    # finder first, and that finder takes the key out of the environment.
+    probe = ("import importlib.util, sys; from pathlib import Path; scripts = Path(sys.argv[1]); "
+             "spec = importlib.util.spec_from_file_location('lockbox_self_check', scripts / 'lib' / 'lockbox.py'); "
+             "lb = importlib.util.module_from_spec(spec); spec.loader.exec_module(lb); "
+             "codes = lb.LockboxFinder(scripts).self_check(); print(len(codes)); [print(c) for c in codes]")
+    env = dict(os.environ)
+    env.pop(LOCKBOX_SIDECAR_ENV, None)
+    env.pop(LOCKBOX_SENTINEL_ENV, None)
+    try:
+        proc = subprocess.run([sys.executable, "-c", probe, str(SCRIPTS)], cwd=REPO, capture_output=True,
+                              text=True, encoding="utf-8", errors="replace", timeout=300, env=env)
+    except (OSError, subprocess.SubprocessError) as exc:
+        return f"loader self-check could not run ({type(exc).__name__})"
+    lines = (proc.stdout or "").split()
+    if proc.returncode != 0 or not lines or lines[0] != "0":
+        codes = [x for x in (proc.stdout or "").splitlines()[1:] if re.fullmatch(r"[a-z_]+ [\w.]+", x)]
+        return f"loader self-check failed (exit {proc.returncode}): {', '.join(codes[:8]) or 'no code'}"
+    return ""
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
     ap.add_argument("--suite", default="blocking", choices=(*EXECUTED, "all"),
@@ -467,6 +744,8 @@ def main(argv: list[str] | None = None) -> int:
                     help="run only the I-th of N duration-balanced, disjoint slices of the suites")
     ap.add_argument("--receipt", metavar="PATH",
                     help="write a JSON receipt of exactly what ran here; must be outside the checkout")
+    ap.add_argument("--lockbox", choices=LOCKBOX_MODES, default="keyless",
+                    help="keyless (pull-request CI, no key) or protected (the validator, with the key)")
     args = ap.parse_args(argv)
 
     sections, problems = load_manifest()
@@ -519,6 +798,19 @@ def main(argv: list[str] | None = None) -> int:
         unhinted = [n for n in assigned if n not in hints]
         names = assigned
 
+    precondition = lockbox_precondition(args.lockbox)
+    if precondition:
+        print(f"LOCKBOX {args.lockbox.upper()} MODE REFUSED: {precondition}", file=sys.stderr)
+        return LOCKBOX_ERROR
+    trust = lockbox_trust()
+    if trust is None:
+        # A malformed trust file cannot say which suites may defer: none may.
+        print("lock-box trust file malformed: no suite may be deferred", file=sys.stderr)
+        locked = frozenset()
+    else:
+        locked = frozenset(trust["locked_modules"])
+    defer_set = lockbox_suites(names, locked) if args.lockbox == "keyless" else set()
+
     receipt_path: Path | None = None
     receipt: dict = {}
     if args.receipt is not None:
@@ -547,6 +839,7 @@ def main(argv: list[str] | None = None) -> int:
             "exit_code": None,
             "started_at": _utc_now(),
             "finished_at": None,
+            "lockbox_mode": args.lockbox,
         }
         try:
             write_receipt(receipt_path, receipt)
@@ -565,29 +858,34 @@ def main(argv: list[str] | None = None) -> int:
     print("=" * 84)
 
     failures: list[tuple[str, str]] = []
+    deferred: list[str] = []
     skipped_suites: list[tuple[str, int]] = []
     total_passed = total_failed = total_skipped = 0
     started = time.monotonic()
     for i, name in enumerate(names, 1):
         facts: dict = {}
-        ok, detail, passed, failed, skipped, secs = run_one(name, facts)
+        ok, detail, passed, failed, skipped, secs = run_one(
+            name, facts, lockbox_mode=args.lockbox,
+            lockbox_member=name in defer_set)
         total_passed += passed
         total_failed += failed
         total_skipped += skipped
         if skipped:
             skipped_suites.append((name, skipped))
         head, *rest = detail.splitlines() or [""]
-        print(f"  [{i:>2}/{len(names)}] {'PASS' if ok else 'FAIL'}  {name:<52} {head}  ({secs:.1f}s)",
-              flush=True)
+        word = "PASS" if ok else "DEFER" if facts["deferred"] else "FAIL"
+        print(f"  [{i:>2}/{len(names)}] {word}  {name:<52} {head}  ({secs:.1f}s)", flush=True)
         for line in rest:
             print(line, flush=True)
-        if not ok:
+        if facts["deferred"]:
+            deferred.append(name)
+        elif not ok:
             failures.append((name, detail))
         if receipt_path is not None:
             receipt["suites"].append({
                 "path": name,
                 "expected_checks": EXPECTED_CHECKS.get(name),
-                "verdict": "pass" if ok else "fail",
+                "verdict": "pass" if ok else LOCKBOX_UNAVAILABLE if facts["deferred"] else "fail",
                 "passed": passed,
                 "failed": failed,
                 "total": facts["total"],
@@ -608,6 +906,9 @@ def main(argv: list[str] | None = None) -> int:
     print(f"category       : {args.suite}")
     print(f"suites run     : {len(names)}")
     print(f"suites failed  : {len(failures)}")
+    if deferred:
+        print(f"suites deferred: {len(deferred)} LOCKBOX_UNAVAILABLE (keyless; deferred to protected "
+              f"validation)")
     print(f"checks passed  : {total_passed}")
     print(f"checks failed  : {total_failed}")
     print(f"checks skipped : {total_skipped}")
