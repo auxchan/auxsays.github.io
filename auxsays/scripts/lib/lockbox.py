@@ -26,6 +26,8 @@ nothing else: no key, ciphertext, source or path. Under CI the runner sets
 ``AUXSAYS_LOCKBOX_CI_SENTINEL=1`` and names a per-suite file in ``AUXSAYS_LOCKBOX_SIDECAR``; every
 LockboxError then appends ``<code> <module>`` to that file when it is created, whether or not
 anything catches it, so a suite whose own code swallows the error still cannot pass silently.
+Both are read once, when this module is imported, so a suite that later empties its environment
+does not switch recording off.
 
 With the trust file as shipped (no locked and no shadow modules, no blobs) ``install()`` adds no
 import hook and nothing here changes how any module is found or read.
@@ -61,6 +63,10 @@ SHADOW_FORCE_ENV = "AUXSAYS_LOCKBOX_SHADOW_FORCE"
 SENTINEL_ENV = "AUXSAYS_LOCKBOX_CI_SENTINEL"
 SIDECAR_ENV = "AUXSAYS_LOCKBOX_SIDECAR"
 KEY_ENVS = (KEY_ENV, KEY_ENV_NEXT)
+# The CI record switch is read ONCE, when this module is first imported (lib/__init__ imports it
+# before any suite code that imports lib runs). A suite that later clears, filters or rewrites its
+# environment therefore cannot turn recording off for the rest of its run.
+_CI_SIDECAR = (os.environ.get(SIDECAR_ENV) or None) if os.environ.get(SENTINEL_ENV) == "1" else None
 
 _HEX64 = re.compile(r"[0-9a-f]{64}\Z")
 _HEX40 = re.compile(r"[0-9a-f]{40}\Z")
@@ -90,12 +96,17 @@ class LockboxError(RuntimeError):
 
 
 def _record(code: str, module: str | None) -> None:
-    """Append ``<code> <module>`` to the CI sidecar. Best effort by design, and never raises: the
-    runner creates the file before the suite starts and treats a file that is gone afterwards as a
-    record of its own, so a suite cannot erase what was written here."""
-    if os.environ.get(SENTINEL_ENV) != "1":
-        return
-    target = os.environ.get(SIDECAR_ENV)
+    """Append ``<code> <module>`` to the CI sidecar. Best effort by design, and never raises.
+
+    The runner creates the file before the suite starts, with a first line holding a random nonce,
+    and remembers which file it was. A sidecar that is gone, replaced, truncated or missing that
+    line afterwards reads as a ``sidecar_removed`` record, so deleting or emptying it does not erase
+    what was written here. It is not a boundary against code that reads the file and rewrites it in
+    place: that code runs in this process, and the protected validator is the backstop for it.
+
+    The switch and the file name are the ones captured at import (``_CI_SIDECAR``), not the
+    environment as it is now."""
+    target = _CI_SIDECAR
     if not target:
         return
     try:
@@ -103,6 +114,13 @@ def _record(code: str, module: str | None) -> None:
             fh.write(f"{code} {module or '-'}\n")
     except OSError:
         pass
+
+
+def _ci_switch_env() -> dict:
+    """The CI record switch as captured at import, for a child process. A suite that wiped or rebuilt
+    its environment after the import still hands its children the runner's sidecar, so a child's
+    error is recorded too. Empty outside CI, so a child's environment is then exactly what it was."""
+    return {SENTINEL_ENV: "1", SIDECAR_ENV: _CI_SIDECAR} if _CI_SIDECAR else {}
 
 
 # ------------------------------------------------------------------------------------- primitives
@@ -368,6 +386,7 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
     def child_env(self, base: dict | None = None) -> dict:
         """The one sanctioned way to hand the key to a child process."""
         env = dict(os.environ if base is None else base)
+        env.update(_ci_switch_env())
         env.update(self._key_env)  # each value under the name it arrived in
         return env
 
@@ -521,7 +540,11 @@ def install(scripts_dir: Path = SCRIPTS_DIR) -> LockboxFinder | None:
 
 def child_env(base: dict | None = None) -> dict:
     f = _installed()
-    return f.child_env(base) if f else dict(os.environ if base is None else base)
+    if f:
+        return f.child_env(base)
+    env = dict(os.environ if base is None else base)
+    env.update(_ci_switch_env())
+    return env
 
 
 def served_source(script_rel: str, scripts_dir: Path = SCRIPTS_DIR) -> str | None:

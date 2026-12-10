@@ -122,6 +122,23 @@ def load_runner():
     return mod
 
 
+def point_runner_at(runner, tree: Path):
+    """Judge another checkout with THIS checkout's code: the runner's manifest, hints, suites, trust
+    file and commit are re-pointed at ``tree``; every rule stays the one loaded here. The protected
+    validator runs the verdict this way from main, so a candidate cannot decide its own verdict."""
+    tree = Path(tree).resolve()
+    scripts = tree / "auxsays" / "scripts"
+    if not (scripts / "ci" / "integrity_suites.txt").is_file():
+        raise RuntimeError(f"--candidate-tree {tree} holds no integrity manifest")
+    runner.REPO = tree
+    runner.SCRIPTS = scripts
+    runner.TESTS = scripts / "tests"
+    runner.MANIFEST = scripts / "ci" / "integrity_suites.txt"
+    runner.HINTS = scripts / "ci" / "suite_duration_hints.json"
+    runner.EXPECTED_CHECKS.clear()
+    return runner
+
+
 def _typed(value, kinds: tuple) -> bool:
     # bool is an int subclass: True must never pass for a count or an exit status.
     if isinstance(value, bool) and bool not in kinds:
@@ -143,12 +160,21 @@ def _reject_constant(token: str):
     raise ValueError(f"non-finite number {token} in receipt")
 
 
+# Earlier receipt schemas, each refused by name: a receipt is read only as the schema it states.
+LEGACY_SCHEMAS = {
+    "auxsays-integrity-shard-receipt/1": "it predates the lock-box mode field; re-run the shards",
+}
+
+
 def parse_receipt(raw: bytes, schema_id: str) -> tuple[dict | None, list[str]]:
     """(receipt, problems). Any problem means the receipt is not used at all."""
     try:
         data = json.loads(raw.decode("utf-8"), parse_constant=_reject_constant)
     except (UnicodeDecodeError, ValueError) as exc:
         return None, [f"not valid JSON: {exc}"]
+    stated = data.get("schema") if isinstance(data, dict) else None
+    if stated in LEGACY_SCHEMAS:
+        return None, [f"receipt.schema is {stated!r}, expected {schema_id!r}: {LEGACY_SCHEMAS[stated]}"]
     problems = _schema_errors(data, TOP_FIELDS, "receipt")
     if problems:
         return None, problems
@@ -460,14 +486,19 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--run-id", default=None, help="this workflow run's id (GITHUB_RUN_ID)")
     ap.add_argument("--lockbox-mode", choices=LOCKBOX_MODES, default="keyless",
                     help="keyless accepts deferred locked suites as KEYLESS; protected defers nothing")
+    ap.add_argument("--candidate-tree", type=Path, default=None,
+                    help="judge the receipts against this checkout (its manifest, hints, suites and "
+                         "commit) using the rules of the checkout this script runs from")
     args = ap.parse_args(argv)
     if args.shards < 1:
         print("--shards must be >= 1", file=sys.stderr)
         return ERROR
 
     runner = load_runner()
+    if args.candidate_tree is not None:
+        point_runner_at(runner, args.candidate_tree)
     result = aggregate(args.receipts, shards=args.shards, needs_result=args.needs_result,
-                       own_commit=runner.head_commit(),
+                       own_commit=runner.head_commit(runner.REPO),
                        expected_commit=args.expected_commit or None,
                        run_id=args.run_id or None, runner=runner, lockbox_mode=args.lockbox_mode)
     lines = render(result, args.shards)

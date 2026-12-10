@@ -41,16 +41,19 @@ AUXSAYS_LOCKBOX_SIDECAR; lib/lockbox.py appends `<code> <module>` there for EVER
 creates, caught or not. After the suite:
   * an empty sidecar changes nothing;
   * keyless, a suite in the locked-suite set (lockbox_suites()) whose sidecar holds only
-    `key_missing` is LOCKBOX_UNAVAILABLE: deferred to protected validation, not a pass and not a
-    failure, whatever its Results line says;
+    `key_missing` for locked modules is LOCKBOX_UNAVAILABLE: deferred to protected validation, not
+    a pass and not a failure, whatever its Results line says;
   * anything else with a non-empty sidecar is a failure: another code, a suite outside the set, or
     protected mode.
+A record is accepted only with a code the loader can raise (lib/lockbox.py CODES) and a module
+named in the trust file (or `-`); anything else is `? ?`, a failure that echoes nothing. The runner
+opens each sidecar with a line holding a fresh random nonce and remembers the file's identity: a
+sidecar that is deleted, recreated, truncated or loses that line reads as `sidecar_removed`.
 Keyless refuses to start when a key is in the environment; protected requires one and a loader
 self-check that verifies every served module. In protected mode EVERY failing suite prints only
 the runner's one-line summary and its check ids (a token that is not exactly a check id prints as
-`FAIL #<n>`), never failure detail or output tail. A sidecar the suite deleted is itself a record.
-With an empty trust file the set is empty, no sidecar record is ever written, and nothing above
-changes a verdict.
+`FAIL #<n>`), never failure detail or output tail. With an empty trust file the set is empty, no
+sidecar record is ever written, and nothing above changes a verdict.
 
 Exit codes: 0 green and tree unchanged; 1 a suite failed; 2 the working tree was mutated;
 3 the manifest is not a valid closed-world classification (or the duration-hint table is
@@ -68,6 +71,7 @@ import json
 import math
 import os
 import re
+import secrets
 import subprocess
 import sys
 import tempfile
@@ -79,7 +83,8 @@ TESTS = REPO / "auxsays" / "scripts" / "tests"
 MANIFEST = Path(__file__).resolve().parent / "integrity_suites.txt"
 # Scheduling only -- see SHARDING above. Never consulted for what runs or what counts.
 HINTS = Path(__file__).resolve().parent / "suite_duration_hints.json"
-RECEIPT_SCHEMA = "auxsays-integrity-shard-receipt/1"
+# /2 added `lockbox_mode`. A /1 receipt is refused by the aggregator by name, never read as /2.
+RECEIPT_SCHEMA = "auxsays-integrity-shard-receipt/2"
 
 RESULTS_RE = re.compile(r"^Results:\s*(\d+)\s*/\s*(\d+)\s+passed,\s*(\d+)\s+failed", re.M)
 # A suite may SKIP individual assertions when an optional tool is missing. That is not a failure,
@@ -416,30 +421,84 @@ def lockbox_suites(names: list[str], targets: set[str] | frozenset[str],
 
 
 SIDECAR_REMOVED = "sidecar_removed"
-_RECORD_CODE = re.compile(r"[a-z_]{1,40}")
-_RECORD_MODULE = re.compile(r"[A-Za-z_][A-Za-z0-9_]{0,63}(?:\.[A-Za-z_][A-Za-z0-9_]{0,63}){0,7}|-")
+SIDECAR_HEADER = "#lockbox-sidecar"
 # What a check id may look like in a protected-mode log: `A1`, `KL10`, `X.1`, `P47b`, `B3.12`. A
 # FAIL line whose next token is anything else is printed as `FAIL #<n>`.
 _CHECK_ID = re.compile(r"[A-Z]{1,3}[0-9]{0,3}(?:\.[0-9]{1,3})?[a-z]?")
 
 
-def read_sidecar(path: str | None) -> list[str]:
-    """``<code> <module>`` lines the loader recorded; [] when there are none. A sidecar the suite
-    deleted reads as one ``sidecar_removed`` record, so removing it cannot erase the others. A line
-    that is not a well-formed record becomes ``? ?``, which never defers."""
+def lockbox_codes(scripts: Path | None = None) -> frozenset[str]:
+    """The loader's error codes, read from ``lib/lockbox.py`` without executing it. Empty when the
+    file is absent or its ``CODES`` is not a literal set of strings, so every record then fails."""
+    path = Path(scripts or SCRIPTS) / "lib" / "lockbox.py"
+    try:
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+    except (OSError, SyntaxError, UnicodeDecodeError, ValueError):
+        return frozenset()
+    for node in tree.body:
+        if (isinstance(node, ast.Assign) and len(node.targets) == 1
+                and isinstance(node.targets[0], ast.Name) and node.targets[0].id == "CODES"
+                and isinstance(node.value, ast.Call) and len(node.value.args) == 1):
+            try:
+                codes = ast.literal_eval(node.value.args[0])
+            except (ValueError, SyntaxError):
+                return frozenset()
+            if isinstance(codes, (set, frozenset)) and all(isinstance(c, str) for c in codes):
+                return frozenset(codes)
+    return frozenset()
+
+
+def _file_identity(path: str) -> tuple | None:
+    try:
+        st = os.stat(path)
+    except OSError:
+        return None
+    return (st.st_dev, st.st_ino)
+
+
+def new_sidecar() -> tuple[str, str, tuple | None]:
+    """(path, header line, file identity) of a fresh sidecar whose first line holds a random nonce."""
+    fd, path = tempfile.mkstemp(prefix="auxsays-lockbox-", suffix=".sidecar")
+    header = f"{SIDECAR_HEADER} {secrets.token_hex(16)}"
+    with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(header + "\n")
+    return path, header, _file_identity(path)
+
+
+def read_sidecar(path: str | None, *, header: str | None = None, identity: tuple | None = None,
+                 names: frozenset[str] | set[str] = frozenset(),
+                 codes: frozenset[str] | None = None) -> list[str]:
+    """``<code> <module>`` lines the loader recorded; [] when there are none.
+
+    A sidecar that is gone, is no longer the file the runner created (``identity``), or no longer
+    starts with the runner's nonce line (``header``) reads as one ``sidecar_removed`` record, so
+    deleting, recreating or truncating it cannot erase what was written. Only code that reads the
+    file and rewrites it in place, nonce first, gets past this; the lock-box meta-checks keep the
+    sidecar's name out of every suite but the lock-box suites. A line is a record only when its code
+    is one the loader raises (``codes``, default lockbox_codes()) and its module is ``-`` or one of
+    ``names`` (the trust file's locked and shadow modules); any other line becomes ``? ?``, which
+    never defers and echoes nothing a suite wrote."""
     if not path:
         return []
+    removed = [f"{SIDECAR_REMOVED} -"]
+    if identity is not None and _file_identity(path) != identity:
+        return removed
     try:
         lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
     except OSError:  # deleted, replaced by a directory, unreadable: never "no record"
-        return [f"{SIDECAR_REMOVED} -"]
+        return removed
+    if header is not None:
+        if not lines or lines[0] != header:
+            return removed
+        lines = lines[1:]
+    allowed_codes = (lockbox_codes() if codes is None else frozenset(codes)) | {SIDECAR_REMOVED}
+    allowed_modules = frozenset(names) | {"-"}
     records = []
     for line in lines:
         parts = line.split()
         if not parts:
             continue
-        ok = (len(parts) == 2 and _RECORD_CODE.fullmatch(parts[0]) is not None
-              and _RECORD_MODULE.fullmatch(parts[1]) is not None)
+        ok = len(parts) == 2 and parts[0] in allowed_codes and parts[1] in allowed_modules
         records.append(f"{parts[0]} {parts[1]}" if ok else "? ?")
     return records
 
@@ -458,19 +517,23 @@ def _check_ids(stdout: str) -> list[str]:
 
 
 def _lockbox_verdict(base: tuple, records: list[str], stdout: str, *, mode: str, member: bool,
-                     facts: dict) -> tuple:
-    """Apply the lock-box rules to a suite's ordinary verdict ``base``."""
+                     facts: dict, locked: frozenset[str] | set[str] = frozenset()) -> tuple:
+    """Apply the lock-box rules to a suite's ordinary verdict ``base``. Only ``key_missing`` for
+    modules in ``locked`` can defer; ``-`` or any other module never does."""
     ok, detail, passed, failed, skipped, elapsed = base
     if records:
         codes = sorted({r.split()[0] for r in records})
         modules = sorted({r.split()[1] for r in records})
         facts["lockbox_records"] = records
-        if mode == "keyless" and member and codes == ["key_missing"]:
+        if (mode == "keyless" and member and codes == ["key_missing"]
+                and set(modules) <= set(locked)):
             facts["deferred"] = True
             return (False, f"LOCKBOX_UNAVAILABLE {' '.join(modules)} (key_missing; deferred to "
                            f"protected validation)", passed, failed, skipped, elapsed)
         why = ("protected mode defers nothing" if mode == "protected" else
-               "outside the locked-suite set" if not member else "a code other than key_missing")
+               "outside the locked-suite set" if not member else
+               "a code other than key_missing" if codes != ["key_missing"] else
+               "a module that is not locked")
         ok, detail = False, f"LOCKBOX ERROR ({why}): {', '.join(codes)} in {', '.join(modules)}"
     if mode == "protected" and not ok:
         # EVERY suite, member or not: the locked-suite set is a static derivation, and a suite can
@@ -485,7 +548,8 @@ def _lockbox_verdict(base: tuple, records: list[str], stdout: str, *, mode: str,
 
 
 def run_one(name: str, facts: dict | None = None, *, lockbox_mode: str = "keyless",
-            lockbox_member: bool = False) -> tuple[bool, str, int, int, int, float]:
+            lockbox_member: bool = False, lockbox_locked: frozenset[str] = frozenset(),
+            lockbox_names: frozenset[str] = frozenset()) -> tuple[bool, str, int, int, int, float]:
     """Run one suite. Returns (ok, detail, checks_passed, checks_failed, checks_skipped, seconds).
 
     `facts`, when given, additionally receives the raw observations a shard receipt records --
@@ -495,20 +559,20 @@ def run_one(name: str, facts: dict | None = None, *, lockbox_mode: str = "keyles
     """
     facts = {} if facts is None else facts
     facts.update(exit_status=None, total=None, timed_out=False, deferred=False)
-    fd, sidecar = tempfile.mkstemp(prefix="auxsays-lockbox-", suffix=".sidecar")
-    os.close(fd)
+    sidecar, header, identity = new_sidecar()
     stdout = ""
     try:
         base = _run_one_plain(name, facts, sidecar)
         stdout = facts.pop("_stdout", "")
-        records = read_sidecar(sidecar)
+        records = read_sidecar(sidecar, header=header, identity=identity,
+                               names=frozenset(lockbox_names) | frozenset(lockbox_locked))
     finally:
         try:
             os.unlink(sidecar)
         except OSError:
             pass
     return _lockbox_verdict(base, records, stdout, mode=lockbox_mode, member=lockbox_member,
-                            facts=facts)
+                            facts=facts, locked=lockbox_locked)
 
 
 def _run_one_plain(name: str, facts: dict, sidecar: str) -> tuple[bool, str, int, int, int, float]:
@@ -806,9 +870,10 @@ def main(argv: list[str] | None = None) -> int:
     if trust is None:
         # A malformed trust file cannot say which suites may defer: none may.
         print("lock-box trust file malformed: no suite may be deferred", file=sys.stderr)
-        locked = frozenset()
+        locked = names_served = frozenset()
     else:
         locked = frozenset(trust["locked_modules"])
+        names_served = locked | frozenset(trust["shadow_modules"])
     defer_set = lockbox_suites(names, locked) if args.lockbox == "keyless" else set()
 
     receipt_path: Path | None = None
@@ -866,7 +931,7 @@ def main(argv: list[str] | None = None) -> int:
         facts: dict = {}
         ok, detail, passed, failed, skipped, secs = run_one(
             name, facts, lockbox_mode=args.lockbox,
-            lockbox_member=name in defer_set)
+            lockbox_member=name in defer_set, lockbox_locked=locked, lockbox_names=names_served)
         total_passed += passed
         total_failed += failed
         total_skipped += skipped

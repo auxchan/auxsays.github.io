@@ -303,11 +303,13 @@ def mode_env(mode: str, product_id: str) -> dict[str, str]:
 
 
 def apply_env(env: dict[str, str]) -> None:
+    # The lock-box plumbing (AUXSAYS_LOCKBOX_*) is not a mode: it stays as the CI runner set it, so a
+    # mode switch never turns off the runner's error records for the rest of this suite.
     for key in list(os.environ):
-        if key.startswith(GATE_PREFIXES):
+        if key.startswith(GATE_PREFIXES) and not key.startswith("AUXSAYS_LOCKBOX_"):
             del os.environ[key]
     for key, value in env.items():
-        if key.startswith(GATE_PREFIXES):
+        if key.startswith(GATE_PREFIXES) and not key.startswith("AUXSAYS_LOCKBOX_"):
             os.environ[key] = value
 
 

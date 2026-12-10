@@ -30,15 +30,30 @@ workflow in the repo is green on every commit by virtue of never having run.
 Known residuals are named in AUX-013. The largest: a green run proves the workflow
 file IN THE PULL REQUEST passed, so a pull request that edits ci-integrity.yml
 supplies its own verdict. That is true of PR-triggered CI generally.
+
+ENCRYPTED MODULES. Pull-request CI runs without the decryption key, so once anything is
+locked it cannot prove the locked code works. While the trust file lists a locked or
+shadow module at the live tip of main, at the pull request's base OR at its head, this
+gate also requires a green run of the protected validator (lockbox-validation.yml)
+dispatched by the owner from main for EXACTLY this pull request and head, and refuses
+when the trust file or the bundle on main changed after that run. A change to the
+verify keys or the bundle formats needs --trust-root-change as well, even while nothing is
+locked. Apart from that acknowledgment, with nothing locked anywhere the verdict is the one
+this gate gave before the lock box existed.
+This is a convention the automation keeps, not a server-side gate: `gh pr merge` or a
+direct push still bypasses it.
 """
 from __future__ import annotations
 
 import argparse
+import base64
+import importlib.util
 import json
 import subprocess
 import sys
 import time
 from dataclasses import dataclass, field
+from pathlib import Path
 
 REPO = "auxchan/auxsays.github.io"
 GOVERNED_WORKFLOW_PATH = ".github/workflows/ci-integrity.yml"
@@ -72,6 +87,26 @@ FAILING = frozenset({"failure", "timed_out", "startup_failure", "action_required
 # the absence of red: a skipped or cancelled run proves nothing was verified.
 INCONCLUSIVE = frozenset({"cancelled", "skipped", "neutral", "stale"})
 
+# The protected validator. Its runs are selected by path, event, branch, run title, creation time
+# and the account that triggered them; the run's own head_sha is the main commit it validated against.
+LOCKBOX_WORKFLOW_PATH = ".github/workflows/lockbox-validation.yml"
+LOCKBOX_EVENT = "workflow_dispatch"
+LOCKBOX_BRANCH = "main"
+LOCKBOX_DISPATCHER = "auxchan"
+LOCKBOX_TRUST_PATH = "auxsays/scripts/lib/lockbox_trust.json"
+LOCKBOX_DATA_PATH = "auxsays/scripts/lockbox_data"
+LOCKBOX_LIB = Path(__file__).resolve().parents[1] / "lib" / "lockbox.py"
+LOCKBOX_RUN_PAGES = 10
+
+
+def lockbox_title(number: int, head_sha: str) -> str:
+    """The run title lockbox-validation.yml gives a dispatch for this pull request and head."""
+    return f"lockbox-validation pr-{number} {head_sha}"
+
+
+class NotFound(RuntimeError):
+    """The API answered 404: the thing asked for does not exist at that ref."""
+
 
 @dataclass(frozen=True)
 class Verdict:
@@ -101,11 +136,52 @@ class GhClient:
                               errors="replace",
                               input=json.dumps(body) if body is not None else None)
         if proc.returncode != 0:
-            raise RuntimeError(f"gh api {method} {path} failed: {proc.stderr.strip()[:400]}")
+            # Only a plain "Not Found" means absent. Another 404 (an unresolvable ref says "No
+            # commit found for the ref") is an error, never "nothing locked there".
+            kind = NotFound if "Not Found (HTTP 404)" in (proc.stderr or "") else RuntimeError
+            raise kind(f"gh api {method} {path} failed: {proc.stderr.strip()[:400]}")
         return json.loads(proc.stdout or "{}")
 
     def pull_request(self, number: int) -> dict:
         return self._api(f"pulls/{number}")
+
+    def file_at(self, path: str, ref: str) -> bytes | None:
+        """The file's bytes at ``ref``; None when it does not exist there. Any other answer raises."""
+        try:
+            doc = self._api(f"contents/{path}?ref={ref}")
+        except NotFound:
+            return None
+        if not isinstance(doc, dict) or doc.get("type") != "file" or doc.get("encoding") != "base64":
+            raise RuntimeError(f"{path} at {ref} is not a readable file")
+        return base64.b64decode(doc.get("content") or "")
+
+    def dir_at(self, path: str, ref: str) -> tuple | None:
+        """(name, type, git sha) of every entry of the directory at ``ref``; None when absent."""
+        try:
+            doc = self._api(f"contents/{path}?ref={ref}")
+        except NotFound:
+            return None
+        if not isinstance(doc, list):
+            raise RuntimeError(f"{path} at {ref} is not a directory")
+        return tuple(sorted((str(e.get("name")), str(e.get("type")), str(e.get("sha"))) for e in doc))
+
+    def lockbox_runs(self, created_since: str) -> list[dict]:
+        """Every dispatch run of the validator on main created at or after ``created_since``. A list
+        shorter than the API's total raises: a missing run could be the failing one."""
+        name = LOCKBOX_WORKFLOW_PATH.rsplit("/", 1)[-1]
+        runs: list[dict] = []
+        total = None
+        for page in range(1, LOCKBOX_RUN_PAGES + 1):
+            data = self._api(f"actions/workflows/{name}/runs?event={LOCKBOX_EVENT}&branch={LOCKBOX_BRANCH}"
+                             f"&created=%3E%3D{created_since}&per_page=100&page={page}")
+            batch = list(data.get("workflow_runs") or [])
+            total = data.get("total_count")
+            runs += batch
+            if not isinstance(total, int) or len(runs) >= total or not batch:
+                break
+        if not isinstance(total, int) or total > len(runs):
+            raise RuntimeError(f"validator run list truncated: {len(runs)} of {total} returned")
+        return runs
 
     def workflow_runs(self, head_sha: str) -> list[dict]:
         # Query BY SHA. There is no branch in this request on purpose: a branch
@@ -171,9 +247,148 @@ def governed_runs(runs: list[dict], head_sha: str, number: int | None = None,
     return kept
 
 
+# ------------------------------------------------------------------------------- lock box
+@dataclass(frozen=True)
+class LockboxView:
+    """What the gate read about the lock box for one pull request and head. Built by
+    lockbox_view(); decide() turns it into refusals."""
+    required: bool
+    why: str = ""
+    trust_root_change: bool = False
+    acknowledged: bool = False
+    runs: tuple = ()
+    created_at: str = ""
+    bundle_now: tuple | None = None
+    bundle_at: dict = field(default_factory=dict)
+
+
+NOT_REQUIRED = LockboxView(required=False, why="nothing locked at main, base or head")
+
+
+def _load_lockbox():
+    spec = importlib.util.spec_from_file_location("auxsays_guarded_merge_lockbox", LOCKBOX_LIB)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"cannot load {LOCKBOX_LIB}")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def trust_facts(raw: bytes | None, parse) -> tuple | None:
+    """(locked and shadow names, trust roots) of a trust file's bytes. An absent file is nothing
+    locked with no roots; a malformed one is None, which the caller treats as locked."""
+    if raw is None:
+        return frozenset(), None
+    try:
+        t = parse(raw)
+    except (ValueError, UnicodeDecodeError):
+        return None
+    roots = json.dumps({"verify_keys": t["verify_keys"], "formats": sorted(t["formats"])},
+                       sort_keys=True)
+    return frozenset(t["locked_modules"]) | frozenset(t["shadow_modules"]), roots
+
+
+def lockbox_candidates(runs, number: int | None, head_sha: str, created_at: str) -> list[dict]:
+    """Validator runs that answer for EXACTLY this pull request and head: the validator's path,
+    dispatched on main, under this title, created after the pull request, started AND triggered by
+    the owner. Runs anyone else started or re-ran are ignored entirely: the validator refuses them before any keyed
+    job, so neither their red nor their green says anything about this commit."""
+    title = lockbox_title(number, head_sha) if number is not None else None
+    kept = []
+    for r in runs:
+        if (r.get("path") or "") != LOCKBOX_WORKFLOW_PATH or (r.get("event") or "") != LOCKBOX_EVENT:
+            continue
+        if (r.get("head_branch") or "") != LOCKBOX_BRANCH or title is None:
+            continue
+        if (r.get("display_title") or "") != title:
+            continue
+        if not created_at or not r.get("created_at") or str(r["created_at"]) < created_at:
+            continue
+        if ((r.get("triggering_actor") or {}).get("login") or "") != LOCKBOX_DISPATCHER:
+            continue
+        if ((r.get("actor") or {}).get("login") or "") != LOCKBOX_DISPATCHER:
+            continue
+        kept.append(r)
+    return kept
+
+
+def bundle_fingerprint(client, ref: str) -> tuple:
+    return (client.file_at(LOCKBOX_TRUST_PATH, ref), client.dir_at(LOCKBOX_DATA_PATH, ref))
+
+
+def lockbox_view(client, pr: dict, head_sha: str, number: int, *, acknowledged: bool = False,
+                 parse=None) -> LockboxView:
+    """Read the trust file at the live tip of main, at the base and at the head, and, when anything
+    is locked at any of them, the validator runs and the bundle they validated against."""
+    parse = parse or _load_lockbox().parse_trust
+    refs = {"main": EXPECTED_BASE, "base": ((pr.get("base") or {}).get("sha")) or "", "head": head_sha}
+    facts = {k: (trust_facts(client.file_at(LOCKBOX_TRUST_PATH, ref), parse) if ref else None)
+             for k, ref in refs.items()}
+    locked_at = [k for k, f in facts.items() if f is None or f[0]]
+    if any(f is None for f in facts.values()):
+        roots_change = True
+    else:
+        roots_change = facts["base"][1] != facts["head"][1] and facts["head"][1] != facts["main"][1]
+    if not locked_at:
+        return LockboxView(required=False, why=NOT_REQUIRED.why, trust_root_change=roots_change,
+                           acknowledged=acknowledged)
+    created_at = str(pr.get("created_at") or "")
+    runs = tuple(client.lockbox_runs(created_at)) if created_at else ()
+    now = bundle_fingerprint(client, EXPECTED_BASE)
+    at = {}
+    for r in lockbox_candidates(runs, number, head_sha, created_at):
+        sha = r.get("head_sha") or ""
+        if (r.get("conclusion") or "").lower() == "success" and sha and sha not in at:
+            at[sha] = bundle_fingerprint(client, sha)
+    return LockboxView(required=True, why="locked at " + ", ".join(locked_at),
+                       trust_root_change=roots_change, acknowledged=acknowledged, runs=runs,
+                       created_at=created_at, bundle_now=now, bundle_at=at)
+
+
+def lockbox_refusal(view: LockboxView, number: int | None, head_sha: str) -> tuple[str, str] | None:
+    """(code, detail) when the lock box forbids this merge, else None. Pure."""
+    if view.trust_root_change and not view.acknowledged:
+        return ("lockbox_trust_root_change_unacknowledged",
+                "this change alters the lock-box verify keys or bundle formats; check them, then "
+                "re-run with --trust-root-change")
+    if not view.required:
+        return None
+    mine = lockbox_candidates(view.runs, number, head_sha, view.created_at)
+    conclusions = [(r.get("conclusion") or "").lower() for r in mine]
+    red = sorted({c for c in conclusions if c in FAILING})
+    if red:
+        return ("lockbox_validation_failed", f"a validator run failed for this head: {', '.join(red)}; "
+                "re-run that run once the cause is fixed (a new dispatch does not clear it)")
+    if not mine:
+        return ("lockbox_validation_missing",
+                f"{view.why}: no owner-dispatched {LOCKBOX_WORKFLOW_PATH} run on main is titled "
+                f"'{lockbox_title(number, head_sha) if number is not None else '?'}'")
+    pending = [r for r in mine if (r.get("status") or "").lower() in NON_TERMINAL or not r.get("conclusion")]
+    if pending:
+        return ("lockbox_validation_incomplete",
+                "still deciding: " + ", ".join(f"{r.get('id')}:{r.get('status')}" for r in pending[:4]))
+    unknown = sorted({c for c in conclusions if c != "success" and c not in INCONCLUSIVE})
+    if unknown:
+        return "lockbox_validation_not_success", f"unrecognised conclusion: {', '.join(unknown)}"
+    if "success" not in conclusions:
+        if set(conclusions) == {"cancelled"}:
+            return "lockbox_validation_rerun_needed", "every validator run was cancelled; dispatch it again"
+        return ("lockbox_validation_not_success",
+                f"no successful validator run; conclusions={', '.join(sorted(set(conclusions)))}")
+    fresh = [r for r in mine if (r.get("conclusion") or "").lower() == "success"
+             and r.get("head_sha") and r["head_sha"] in view.bundle_at
+             and view.bundle_at[r["head_sha"]] == view.bundle_now]
+    if not fresh:
+        return ("lockbox_bundle_changed_since_validation",
+                "the trust file or the bundle on main changed after the validator ran; dispatch it again")
+    return None
+
+
 def decide(pr: dict, head_sha: str | None, runs: list[dict], *, number: int | None = None,
-           base: str = EXPECTED_BASE, workflow_path: str = GOVERNED_WORKFLOW_PATH) -> Verdict:
-    """Pure. Every refusal this gate can issue is decided here and nowhere else."""
+           base: str = EXPECTED_BASE, workflow_path: str = GOVERNED_WORKFLOW_PATH,
+           lockbox: LockboxView | None = None) -> Verdict:
+    """Pure. Every refusal this gate can issue is decided here and nowhere else. guarded_merge()
+    always passes the lock-box view it read; None (direct callers only) means not required."""
     if not head_sha:
         return Verdict(False, "no_head_sha", "the pull request head could not be resolved")
 
@@ -230,6 +445,15 @@ def decide(pr: dict, head_sha: str | None, runs: list[dict], *, number: int | No
         return Verdict(False, "run_conclusion_unrecognised",
                        f"unrecognised conclusion: {', '.join(unknown)}", head_sha, tuple(mine))
 
+    if lockbox is not None:
+        refused = lockbox_refusal(lockbox, number, head_sha)
+        if refused:
+            return Verdict(False, refused[0], refused[1], head_sha, tuple(mine))
+        if lockbox.required:
+            return Verdict(True, "required_ci_and_lockbox_success_for_current_head",
+                           f"{len(mine)} governed run(s) green for this commit and a protected "
+                           f"validation of it; mergeable_state={merge_state}", head_sha, tuple(mine))
+
     # mergeable_state is reported, not gated. "behind" means the base moved since CI
     # ran, which in this repo is normal: four workflows push to main all day. See the
     # residual in AUX-013 -- refusing it would mean rebasing before every merge.
@@ -249,14 +473,23 @@ def read_pull_request(client, number: int, *, sleep=time.sleep) -> dict:
     return pr
 
 
+def _view(client, pr: dict, head: str | None, number: int, acknowledged: bool) -> LockboxView:
+    if not head:
+        return LockboxView(required=False, why=NOT_REQUIRED.why, acknowledged=acknowledged)
+    return lockbox_view(client, pr, head, number, acknowledged=acknowledged)
+
+
 def guarded_merge(client, number: int, *, base: str = EXPECTED_BASE,
                   workflow_path: str = GOVERNED_WORKFLOW_PATH,
-                  method: str = MERGE_METHOD, do_merge: bool = False, sleep=time.sleep):
+                  method: str = MERGE_METHOD, do_merge: bool = False, sleep=time.sleep,
+                  trust_root_change: bool = False):
     """Read, gate, re-read everything, then merge under a lease."""
     pr = read_pull_request(client, number, sleep=sleep)
     head = ((pr.get("head") or {}).get("sha")) or None
     runs = client.workflow_runs(head) if head else []
-    verdict = decide(pr, head, runs, number=number, base=base, workflow_path=workflow_path)
+    view = _view(client, pr, head, number, trust_root_change)
+    verdict = decide(pr, head, runs, number=number, base=base, workflow_path=workflow_path,
+                     lockbox=view)
 
     if not verdict.allowed or not do_merge:
         return verdict, None
@@ -272,8 +505,9 @@ def guarded_merge(client, number: int, *, base: str = EXPECTED_BASE,
         return Verdict(False, "head_moved", moved, head, verdict.runs), None
 
     fresh_runs = client.workflow_runs(fresh_head)
+    fresh_view = _view(client, fresh, fresh_head, number, trust_root_change)
     reaffirmed = decide(fresh, fresh_head, fresh_runs, number=number, base=base,
-                        workflow_path=workflow_path)
+                        workflow_path=workflow_path, lockbox=fresh_view)
     if not reaffirmed.allowed:
         return reaffirmed, None
 
@@ -293,6 +527,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("pr", type=int, help="pull request number")
     ap.add_argument("--merge", action="store_true",
                     help="merge if and only if the gate allows it (default: report the verdict)")
+    # An acknowledgment, not an override: it only satisfies the one refusal that asks for it,
+    # and only after the verify keys or formats were checked by hand.
+    ap.add_argument("--trust-root-change", action="store_true",
+                    help="acknowledge that this pull request changes the lock-box verify keys or "
+                         "bundle formats")
     # Nothing else. --workflow, --base and --repo used to live here for convenience
     # and an adversarial review showed they were an override flag: every other
     # workflow in this repo is green on every commit, having never run on it.
@@ -300,7 +539,8 @@ def main(argv: list[str] | None = None) -> int:
 
     client = GhClient(REPO)
     try:
-        verdict, merged = guarded_merge(client, args.pr, do_merge=args.merge)
+        verdict, merged = guarded_merge(client, args.pr, do_merge=args.merge,
+                                        trust_root_change=args.trust_root_change)
     except Exception as exc:  # transport or parse failure is never a pass
         print(f"ERROR  guarded_merge could not reach a verdict: {exc}", file=sys.stderr)
         return ERROR
