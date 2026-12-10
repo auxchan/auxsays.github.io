@@ -303,11 +303,12 @@ def run_suite() -> int:
           and runner.REPO == real.resolve()
           and Path(runner.__file__).resolve() == (SCRIPTS / "ci" / "run_integrity_tests.py").resolve())
     try:
-        agg.point_runner_at(agg.load_runner(), tmp / "nothing")
+        agg.main(["--receipts", str(tmp), "--shards", "1", "--needs-result", "success",
+                  "--candidate-tree", str(tmp / "nothing")])
         raised = False
     except RuntimeError:
         raised = True
-    check("V4.7 a candidate tree with no manifest is refused", raised)
+    check("V4.7 the command line applies --candidate-tree: a tree with no manifest is refused", raised)
     shutil.rmtree(tmp, ignore_errors=True)
 
     print()

@@ -138,7 +138,7 @@ def run_suite() -> int:
     for label, mutate in (
             ("a push trigger", lambda d: d.setdefault("on", {}).update({"push": None})),
             ("a pull_request trigger", lambda d: d.setdefault("on", {}).update({"pull_request": None})),
-            ("a keyed job without the condition", lambda d: d["jobs"]["shard"].pop("if")),
+            ("a keyed job without the condition", lambda d: d["jobs"]["shard"].pop("if", None)),
             ("a keyed job with an always-true condition",
              lambda d: d["jobs"]["log-scan"].update({"if": "always()"})),
             ("a keyed job that does not wait for admit", lambda d: d["jobs"]["shard"].update({"needs": []})),
