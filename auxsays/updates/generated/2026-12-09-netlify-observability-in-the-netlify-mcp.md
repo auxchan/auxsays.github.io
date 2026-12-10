@@ -17,8 +17,8 @@ update_version: Observability in the Netlify MCP
 update_logo_text: NET
 update_published_at: '2026-12-09T00:00:00Z'
 update_last_checked: '2026-12-09T21:07:07Z'
-source_last_checked: '2026-12-10T01:40:11Z'
-official_body_last_checked: '2026-12-10T01:40:11Z'
+source_last_checked: '2026-12-10T10:07:48Z'
+official_body_last_checked: '2026-12-10T10:07:48Z'
 record_last_updated: '2026-12-09T21:07:07Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -77,6 +77,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-10T01:40:11Z'
+  url: https://www.netlify.com/changelog/2026-12-09-observability-in-netlify-mcp/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-10T10:07:48Z'
   url: https://www.netlify.com/changelog/2026-12-09-observability-in-netlify-mcp/
   status: captured-from-official-html
   body_captured: true
