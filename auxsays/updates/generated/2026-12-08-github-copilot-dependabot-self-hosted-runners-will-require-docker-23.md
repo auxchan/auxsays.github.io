@@ -18,8 +18,8 @@ update_version: Dependabot self-hosted runners will require Docker 23+
 update_logo_text: GIT
 update_published_at: '2026-12-08T22:21:55Z'
 update_last_checked: '2026-12-09T03:17:44Z'
-source_last_checked: '2026-12-09T21:06:50Z'
-official_body_last_checked: '2026-12-09T21:06:50Z'
+source_last_checked: '2026-12-10T01:40:02Z'
+official_body_last_checked: '2026-12-10T01:40:02Z'
 record_last_updated: '2026-12-09T03:17:44Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -92,6 +92,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-09T21:06:50Z'
+  url: https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-10T01:40:02Z'
   url: https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/
   status: captured-from-rss-feed
   body_captured: true
