@@ -73,6 +73,7 @@ _HEX40 = re.compile(r"[0-9a-f]{40}\Z")
 _KID = re.compile(r"[0-9a-f]{16}\Z")
 _PATH = re.compile(r"(?:[A-Za-z_][A-Za-z0-9_]*/)*[A-Za-z_][A-Za-z0-9_]*\.py\Z")
 _TRUST_KEYS = {"verify_keys", "release_floor", "formats", "locked_modules", "shadow_modules"}
+_PRODUCT_KEY = "product_modules"  # optional; see parse_trust
 _MANIFEST_KEYS = {"format", "release", "key_id", "sig_key_id", "private_commit", "rollback_of", "modules"}
 _ENTRY_KEYS = {"path", "is_package", "blob", "blob_sha256", "source_digest"}
 
@@ -80,7 +81,7 @@ CODES = frozenset({
     "key_missing", "key_invalid", "key_mismatch", "bad_signature", "unknown_sig_key",
     "manifest_malformed", "format_unsupported", "release_below_floor", "module_set_mismatch",
     "blob_missing", "blob_digest_mismatch", "decrypt_failed", "source_digest_mismatch",
-    "compile_failed", "trust_malformed", "plaintext_mode_refused",
+    "compile_failed", "trust_malformed", "plaintext_mode_refused", "import_failed",
 })
 
 
@@ -92,7 +93,23 @@ class LockboxError(RuntimeError):
             raise ValueError(f"unknown lockbox code {code!r}")
         self.code, self.module = code, module
         super().__init__(f"lockbox:{code}" + (f":{module}" if module else ""))
+        _RAISED.append(code)
         _record(code, module)
+
+
+# The code of every LockboxError this process has raised, in order, caught or not. The collection
+# runner compares it before and after a product runs, so a collector that catches the error itself
+# still fails that product instead of reporting a run its locked code never made.
+_RAISED: list[str] = []
+
+
+def raised_count() -> int:
+    return len(_RAISED)
+
+
+def raised_since(mark: int) -> str | None:
+    """The first code raised after ``len(_RAISED) == mark``, or None."""
+    return _RAISED[mark] if len(_RAISED) > mark else None
 
 
 def _record(code: str, module: str | None) -> None:
@@ -268,9 +285,14 @@ def gate_check(main_trust: dict, candidate_trust: dict, candidate_manifest: dict
 
 # ----------------------------------------------------------------------------------- trust file
 def parse_trust(raw: bytes) -> dict:
-    """The trust file, strictly. Raises ValueError on anything but the exact shape."""
+    """The trust file, strictly. Raises ValueError on anything but the exact shape.
+
+    ``product_modules`` is the one optional key: ``{product id: [module names]}``, the locked or shadow
+    modules each collected product needs. The collection runner loads them before that product
+    fetches anything, so a product whose code cannot be loaded fails before it spends a request. Every
+    name must be locked or shadow. Absent means no product needs one; it is returned as ``{}``."""
     t = json.loads(raw.decode("utf-8"))
-    if not isinstance(t, dict) or set(t) != _TRUST_KEYS:
+    if not isinstance(t, dict) or set(t) - {_PRODUCT_KEY} != _TRUST_KEYS:
         raise ValueError("trust file keys")
     if not isinstance(t["verify_keys"], dict) or not all(
             isinstance(k, str) and _KID.match(k) and isinstance(v, str) for k, v in t["verify_keys"].items()):
@@ -287,6 +309,13 @@ def parse_trust(raw: bytes) -> dict:
             raise ValueError(field)
     if set(t["locked_modules"]) & set(t["shadow_modules"]):
         raise ValueError("a module is both locked and shadow")
+    products = t.setdefault(_PRODUCT_KEY, {})
+    served = set(t["locked_modules"]) | set(t["shadow_modules"])
+    if not isinstance(products, dict) or not all(
+            isinstance(p, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*", p) and isinstance(names, list)
+            and all(isinstance(n, str) and n in served for n in names) and len(set(names)) == len(names)
+            for p, names in products.items()):
+        raise ValueError(_PRODUCT_KEY)
     return t
 
 
@@ -354,7 +383,19 @@ class _Loader(importlib.abc.Loader):
     def exec_module(self, module):
         code, real = self._finder.code_for(self._name)
         module.__file__ = real
-        exec(code, module.__dict__)
+        # A locked module that raises while it runs its own top level fails as `import_failed`, never as
+        # the exception it raised: an ImportError would fall into an `except ImportError` fallback, and
+        # any traceback would name the module's <lockbox:...> frames. A locked import it makes keeps its
+        # own code. Raised outside the except block, so nothing chains to the original.
+        failed = False
+        try:
+            exec(code, module.__dict__)
+        except LockboxError:
+            raise
+        except Exception:  # noqa: BLE001 -- replaced by a sanitised code below
+            failed = True
+        if failed:
+            raise LockboxError("import_failed", self._name)
 
 
 class LockboxFinder(importlib.abc.MetaPathFinder):
@@ -389,6 +430,13 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
         env.update(_ci_switch_env())
         env.update(self._key_env)  # each value under the name it arrived in
         return env
+
+    def product_modules(self, product_id: str) -> list[str]:
+        """The modules ``product_id`` needs, from the trust file. With a malformed trust file the map is
+        unknown, so every name this finder claims (only ever to refuse it) is listed for every product."""
+        if self._trust is None:
+            return sorted(self.locked)
+        return list(self._trust[_PRODUCT_KEY].get(product_id, ()))
 
     def serves(self, fullname: str) -> bool:
         if fullname in self.locked:
@@ -536,6 +584,22 @@ def install(scripts_dir: Path = SCRIPTS_DIR) -> LockboxFinder | None:
     finder = LockboxFinder(scripts_dir)
     sys.meta_path.insert(0, finder)
     return finder
+
+
+def load_product(product_id: str) -> None:
+    """Load every module ``product_id`` needs from the lock box, before its collector runs.
+
+    The collection runner calls this first inside the product's own isolation boundary, so a product
+    whose locked code cannot be loaded (no key, a wrong key, a damaged or outdated bundle, code that
+    fails at import) fails there with a LockboxError, before it makes a single request, and alone. A
+    module already loaded is not loaded again. With nothing locked no finder is installed and this
+    does nothing."""
+    finder = _installed()
+    if finder is None:
+        return
+    for name in finder.product_modules(product_id):
+        if finder.serves(name):
+            importlib.import_module(name)
 
 
 def child_env(base: dict | None = None) -> dict:

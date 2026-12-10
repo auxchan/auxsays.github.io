@@ -285,7 +285,7 @@ def validate(path: Path = DEFAULT_PATH, *, check_registry: bool | None = None) -
             check_registry = Path(path).resolve() == CANONICAL_PATH
         except OSError:
             check_registry = False
-    known_methods = registry.HEALTH_REPORTING_METHODS | MANUAL_HEALTH_WRITERS
+    known_methods = registry.HEALTH_REPORTING_METHODS | MANUAL_HEALTH_WRITERS | registry.RUNNER_HEALTH_METHODS
     active_methods = {m["method_id"] for m in registry.METHODS if m["status"] == "active"}
     warnings: list[str] = []
     errors: list[str] = []

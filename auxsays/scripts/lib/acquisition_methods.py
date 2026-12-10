@@ -2633,12 +2633,21 @@ HEALTH_REPORTING_METHODS = frozenset({
 HEALTH_REPORTERS_AWAITING_FIRST_ROW: frozenset[str] = frozenset()
 
 
+# NOT A SOURCE. The collection runner writes this method id itself, never a collector: one `broken` row
+# per patch of a product whose encrypted code could not be loaded, so the product reads as not collected
+# instead of keeping only its last good rows, which would read as fresh. It finds nothing and is no
+# acquisition method, so it is not in METHODS; the health-file validator accepts it and the join below
+# never expects one. The runner removes the rows once that product's code loads again.
+RUNNER_HEALTH_METHODS = frozenset({"locked_code_load"})
+
+
 def health_join_errors(emitted: set[str] | frozenset[str], *,
                        manual_writers: set[str] | frozenset[str] = frozenset()) -> list[str]:
     """The registry <-> health-file join, both directions, as one function the registry suite and
     an activation rehearsal both call. `emitted` is the set of method ids that have a row."""
     errors: list[str] = []
-    undeclared = sorted(set(emitted) - HEALTH_REPORTING_METHODS - set(manual_writers))
+    undeclared = sorted(set(emitted) - HEALTH_REPORTING_METHODS - set(manual_writers)
+                        - RUNNER_HEALTH_METHODS)
     if undeclared:
         errors.append(f"emitted, undeclared: {undeclared}")
     silent = sorted(HEALTH_REPORTING_METHODS - set(emitted) - HEALTH_REPORTERS_AWAITING_FIRST_ROW)

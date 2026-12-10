@@ -1,0 +1,648 @@
+#!/usr/bin/env python3
+"""A product whose encrypted code cannot be loaded fails alone, before it spends a request.
+
+The real collection runner (run_patch_evidence_collection.main, --write) runs in a scratch git
+repository: a copy of auxsays/scripts, _data and updates with lib/acrobat_tiering.py removed and served
+instead from a bundle sealed with throwaway keys. The trust file and the bundle live OUTSIDE the
+scratch tree, so they are never part of what a run may change. Four products run, in this order: an
+OBS stub, Acrobat Reader and Acrobat Pro (the real collector over a fake transport), and a ComfyUI
+stub. The clock is frozen and the network is refused at the socket.
+
+  S  setup: a warm-up run, committed; then a no-fault control run from that commit. The control
+     proves the checks below are not vacuous: Acrobat makes requests, its surface changes, and the
+     stubs write back.
+  F  each fault (no key, a wrong key, damaged ciphertext, a bad signature, a substituted module, a
+     bundle below the release floor, a signed module that raises while importing): the run exits 0;
+     Reader and Pro fail with `lockbox_unavailable:<code>`; Acrobat makes 0 requests; its evidence,
+     tier files, generated records, ledger rows and method-health rows are byte-identical to before;
+     the stubs write back exactly as in the control; each Acrobat product gets fresh not-collected
+     health rows and nothing else in the health file differs; no `<lockbox:` frame, key or module
+     constant reaches stdout or stderr; the step output names both products.
+  A  when every product is unavailable the run exits 1 and writes nothing.
+  V  the lane's method-health validator accepts a tree that carries not-collected rows.
+  R  recovery: a fault run followed by a no-fault run leaves the tree byte-identical to the control.
+
+Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_lockbox_runner_isolation.py
+"""
+from __future__ import annotations
+
+import ast
+import base64
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import traceback
+from pathlib import Path
+
+import yaml
+
+_REPO = Path(__file__).resolve().parents[3]
+_SCRIPTS = _REPO / "auxsays" / "scripts"
+if str(_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS))
+
+from lib import lockbox as lb  # noqa: E402
+from lib import production_sources as ps  # noqa: E402
+
+_PASS = 0
+_FAIL = 0
+_ERRORS: list[str] = []
+
+READER, PRO = "adobe-acrobat-reader", "adobe-acrobat-pro"
+ACROBAT = (READER, PRO)
+STUBS = ("obs-studio", "comfyui")
+ORDER = ("obs-studio", READER, PRO, "comfyui")
+LOCKED_PATH = "lib/acrobat_tiering.py"
+LOCKED_NAME = "lib.acrobat_tiering"
+MARKER_METHOD = "locked_code_load"
+CANARY = "zq-runner-isolation-canary"
+WARM_CLOCK = "2026-12-01T06:00:00Z"
+RUN_CLOCK = "2026-12-02T06:00:00Z"
+COMMIT = "c" * 40
+DATA_DIRS = ("_data", "updates")
+# Newest records kept per product: Acrobat's rotation visits 10 a run, so 12 makes two runs differ.
+KEEP_RECORDS = {"obs-studio": 2, READER: 12, PRO: 12, "comfyui": 2}
+
+# The child: install the finder for the bundle outside the tree, freeze the clocks, refuse the network
+# at the socket, count every request the Acrobat collector sends through its transport, register the
+# two stubs beside the real Acrobat entries, and run the real main().
+DRIVER = r'''
+import json, os, socket, sys, time
+from datetime import datetime, timezone
+
+scripts, trust_file, data_dir, mode, clock, report = sys.argv[1:7]
+sys.dont_write_bytecode = True
+sys.path.insert(0, scripts)
+CONNECTS = []
+
+
+def _refuse(*args, **kwargs):
+    CONNECTS.append(1)
+    raise OSError("network refused by the test")
+
+
+socket.socket.connect = _refuse
+socket.create_connection = _refuse
+
+from lib import lockbox as lb
+sys.meta_path.insert(0, lb.LockboxFinder(scripts, data_dir=data_dir, trust_file=trust_file))
+
+import run_patch_evidence_collection as R
+from lib import rejection_ledger
+from patch_collectors import adobe_acrobat_community as ac
+from patch_collectors import base
+from patch_collectors import runtime_budget as rb
+
+now = datetime.strptime(clock, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+base.utc_now = lambda: clock
+ac.utc_now = lambda: clock
+ac._now = lambda: now
+rejection_ledger.today_utc = lambda: clock[:10]
+time.monotonic = lambda: 1000.0
+time.sleep = lambda seconds: None
+REQUESTS = []
+
+
+class _Resp:
+    def __init__(self, payload, status=200):
+        self.status, self.headers = status, {"Content-Type": "application/json"}
+        self.body = json.dumps(payload).encode()
+
+
+def _fake_request(url, *, budget, endpoint_family="", headers=None, data=None, method=None, max_bytes=0):
+    REQUESTS.append(url.split("/")[2])
+    if "searchToken" in url:
+        return _Resp({"client_id": "APP", "token": "T", "availableIndexes": ["idx"]})
+    if "algolia.net" in url:
+        return _Resp({"hits": []})
+    if "getTopics" in url:
+        return _Resp([])
+    return _Resp({}, status=404)
+
+
+rb.bounded_request = _fake_request
+
+
+class Stub:
+    def __init__(self, pid, method, source_type):
+        self.pid, self.method, self.source_type = pid, method, source_type
+
+    def collect(self, ctx):
+        if mode == "swallow" and self.pid == "comfyui":
+            try:  # code that needs a locked module it was not mapped to, and hides the failure
+                import lib.acrobat_tiering  # noqa: F401
+            except Exception:
+                pass
+        version = base.newest_first(base.generated_records(self.pid))[0].update_version
+        row = base.method_health_row(
+            product_id=self.pid, update_version=version, method_id=self.method,
+            source_type=self.source_type, status="no_results", candidates_found=0, accepted_reports=0,
+            rejected_reports=0, blocked_reason=None, last_run=base.utc_now(), notes="test stub")
+        return [{"product_id": self.pid, "accepted_count": 0, "rejected_count": 0, "method_health": [row]}]
+
+
+real = R.build_collectors({"AUXSAYS_ENABLE_ACROBAT_CONSENSUS": "true"})
+registry = {"obs-studio": lambda: Stub("obs-studio", "obs_forum", "obs_forum_thread"),
+            "adobe-acrobat-reader": real["adobe-acrobat-reader"],
+            "adobe-acrobat-pro": real["adobe-acrobat-pro"],
+            "comfyui": lambda: Stub("comfyui", "github_issues", "github_issue")}
+order = ["obs-studio", "adobe-acrobat-reader", "adobe-acrobat-pro", "comfyui"]
+if mode == "acrobat_only":
+    order = ["adobe-acrobat-reader", "adobe-acrobat-pro"]
+R.build_collectors = lambda env=None: registry
+argv = ["--write", "--since", "2026-10-01", "--max-pages", "1"]
+for pid in order:
+    argv += ["--product-id", pid]
+rc = 1
+try:
+    rc = R.main(argv)
+finally:
+    with open(report, "w", encoding="utf-8") as handle:
+        json.dump({"requests": len(REQUESTS), "connects": len(CONNECTS)}, handle)
+sys.exit(rc)
+'''
+
+
+def check(label: str, condition: bool, detail: str = "") -> None:
+    global _PASS, _FAIL
+    if condition:
+        _PASS += 1
+        print(f"  PASS  {label}")
+    else:
+        _FAIL += 1
+        _ERRORS.append(label)
+        print(f"  FAIL  {label}" + (f"  [{detail[:600]}]" if detail else ""))
+
+
+def section(title: str) -> None:
+    print("=" * 92)
+    print(title)
+    print("=" * 92)
+
+
+# --------------------------------------------------------------------------- scratch repository
+def _git_env() -> dict:
+    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
+    env["GIT_CONFIG_NOSYSTEM"] = "1"
+    return env
+
+
+def git(root: Path, *args: str) -> str:
+    out = subprocess.run(
+        ["git", "-c", "core.autocrlf=false", "-c", "core.longpaths=true", "-c", "user.name=test",
+         "-c", "user.email=test@example.invalid", "-c", "commit.gpgsign=false",
+         "-c", f"safe.directory={root.as_posix()}", "-C", str(root), *args],
+        capture_output=True, text=True, encoding="utf-8", errors="replace", env=_git_env(), timeout=300)
+    if out.returncode != 0:
+        raise RuntimeError(f"git {args[0]} failed: {out.stderr[-300:]}")
+    return out.stdout
+
+
+def _load_yaml(path: Path):
+    text = path.read_text(encoding="utf-8")
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # flat data files; only read here, once
+    return yaml.load(text, Loader=loader)
+
+
+def build_tree(root: Path) -> Path:
+    """A scratch repository holding the runner's inputs, with the locked module's plaintext removed.
+
+    The real data is cut down to the four products and their newest records (KEEP_RECORDS each), so
+    a run takes seconds rather than the minutes a full corpus parse costs; every row kept is the
+    real row, and every run starts from the same committed copy."""
+    from patch_collectors import base  # noqa: PLC0415 -- its writers give the files their real format
+    from lib import rejection_ledger  # noqa: PLC0415
+
+    aux = root / "auxsays"
+    skip = shutil.ignore_patterns("__pycache__", "tests", "node_modules")
+    shutil.copytree(_SCRIPTS, aux / "scripts", ignore=skip)
+    shutil.copytree(_REPO / "auxsays" / "_data", aux / "_data", ignore=skip)
+    (aux / "scripts" / LOCKED_PATH).unlink()
+    src_records = _REPO / "auxsays" / "updates" / "generated"
+    dst_records = aux / "updates" / "generated"
+    dst_records.mkdir(parents=True)
+    kept: set[tuple[str, str]] = set()
+    for pid in ORDER:
+        names = sorted((n for n in os.listdir(src_records) if f"-{pid}-" in n and n.endswith(".md")),
+                       reverse=True)[:KEEP_RECORDS[pid]]
+        for name in names:
+            shutil.copyfile(src_records / name, dst_records / name)
+            data, _body = base.load_front_matter_and_body(dst_records / name)
+            kept.add((pid, str(data.get("update_version") or "").strip()))
+
+    def keep(row: dict) -> bool:
+        return (str(row.get("product_id") or ""), str(row.get("update_version") or "").strip()) in kept
+
+    data = aux / "_data"
+    evidence = _load_yaml(data / "consensus_evidence.yml")
+    base.write_evidence_file([r for r in evidence["evidence"] if isinstance(r, dict) and keep(r)],
+                             data / "consensus_evidence.yml")
+    health = _load_yaml(data / "evidence_method_health.yml")
+    base.write_method_health_file([r for r in health["methods"] if isinstance(r, dict) and keep(r)],
+                                  data / "evidence_method_health.yml")
+    ledger = data / "rejection_ledger.yml"
+    rows = _load_yaml(ledger)["rejections"]
+    ledger.write_text(rejection_ledger.dump([r for r in rows if isinstance(r, dict) and keep(r)]), encoding="utf-8")
+    git(root, "init", "-q")
+    git(root, "add", "-A")
+    git(root, "commit", "-qm", "base")
+    return aux
+
+
+def reset(root: Path) -> None:
+    git(root, "reset", "-q", "--hard", "HEAD")
+    git(root, "clean", "-fdq")
+
+
+def snapshot(aux: Path) -> dict[str, str]:
+    """sha256 of every file the runner could write (the data and record trees)."""
+    out = {}
+    for name in DATA_DIRS:
+        for dirpath, _dirs, files in os.walk(aux / name):
+            for fn in files:
+                p = Path(dirpath) / fn
+                out[p.relative_to(aux).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return out
+
+
+def _rows(path: Path, key: str) -> list[dict]:
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    rows = data.get(key) if isinstance(data, dict) else data
+    return [r for r in (rows or []) if isinstance(r, dict)]
+
+
+def health_rows(aux: Path) -> list[dict]:
+    return _rows(aux / "_data" / "evidence_method_health.yml", "methods")
+
+
+def _digest(obj) -> str:
+    return hashlib.sha256(json.dumps(obj, sort_keys=True, default=str).encode()).hexdigest()
+
+
+def product_surface(aux: Path, products: tuple[str, ...]) -> str:
+    """One digest over everything a run could write for ``products``: their evidence rows, both
+    Acrobat tier files (when Acrobat is named), their generated records, their rejection-ledger rows,
+    and their method-health rows other than the not-collected rows."""
+    data = aux / "_data"
+    parts: dict = {
+        "evidence": [r for r in _rows(data / "consensus_evidence.yml", "evidence")
+                     if r.get("product_id") in products],
+        "ledger": [r for r in _rows(data / "rejection_ledger.yml", "rejections") if r.get("product_id") in products],
+        "health": [r for r in health_rows(aux)
+                   if r.get("product_id") in products and r.get("method_id") != MARKER_METHOD],
+    }
+    if READER in products:
+        for name in ("acrobat_update_linked_evidence.yml", "recent_acrobat_reports.yml"):
+            p = data / name
+            parts[name] = hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+    records = {}
+    for p in sorted((aux / "updates").rglob("*")):
+        if p.is_file() and any(pid in p.name for pid in products):
+            records[p.relative_to(aux).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+    parts["records"] = records
+    return _digest(parts)
+
+
+# ------------------------------------------------------------------------------------- bundles
+class Keys:
+    def __init__(self) -> None:
+        self.priv, self.pub = lb.keygen_decrypt()
+        self.sign_priv, self.sign_pub = lb.keygen_sign()
+
+    @property
+    def key(self) -> str:
+        return base64.b64encode(self.priv).decode()
+
+
+def write_bundle(out: Path, keys: Keys, source: bytes, *, floor: int = 1) -> tuple[Path, Path]:
+    """A sealed bundle of the locked module and its trust file, both under ``out`` (outside the tree)."""
+    if out.exists():
+        shutil.rmtree(out)
+    data = out / "lockbox_data"
+    lb.build_release({LOCKED_PATH: source}, keys.pub, keys.sign_priv, 1, COMMIT, data)
+    trust = {"verify_keys": {lb.key_id(keys.sign_pub): base64.b64encode(keys.sign_pub).decode()},
+             "release_floor": floor, "formats": [lb.FORMAT_VERSION], "locked_modules": [LOCKED_NAME],
+             "shadow_modules": [], "product_modules": {READER: [LOCKED_NAME], PRO: [LOCKED_NAME]}}
+    trust_file = out / "lockbox_trust.json"
+    trust_file.write_text(json.dumps(trust), encoding="utf-8")
+    return trust_file, data
+
+
+def resign(data: Path, keys: Keys, manifest: dict) -> None:
+    body, sig = lb.sign_manifest(manifest, keys.sign_priv)
+    (data / lb.MANIFEST).write_bytes(body)
+    (data / lb.SIGFILE).write_bytes(sig)
+
+
+# ---------------------------------------------------------------------------------------- a run
+class Run:
+    def __init__(self, rc: int, stdout: str, stderr: str, output: str, summary: str, report: dict) -> None:
+        self.rc, self.stdout, self.stderr, self.output, self.summary = rc, stdout, stderr, output, summary
+        self.report = report
+        start = stdout.find('{\n  "generated_at"')
+        self.payload = json.loads(stdout[start:]) if start >= 0 else {}
+        self.collectors = {c["product_id"]: c for c in self.payload.get("collectors", [])}
+
+    @property
+    def text(self) -> str:
+        return self.stdout + "\n" + self.stderr
+
+
+def run(work: Path, aux: Path, trust_file: Path, data: Path, *, key: str | None, clock: str = RUN_CLOCK,
+        mode: str = "all") -> Run:
+    """One child run of the real runner against the scratch tree."""
+    driver = work / "driver.py"
+    driver.write_text(DRIVER, encoding="utf-8")
+    report, output, summary = work / "report.json", work / "github_output.txt", work / "summary.md"
+    for p in (report, output, summary):
+        if p.exists():
+            p.unlink()
+    env = {k: v for k, v in os.environ.items() if not k.startswith("AUXSAYS_LOCKBOX_")}
+    env.update({"PYTHONDONTWRITEBYTECODE": "1", "PYTHONHASHSEED": "0", "PYTHONIOENCODING": "utf-8",
+                "GITHUB_RUN_ID": "1", "GITHUB_RUN_ATTEMPT": "1", "GITHUB_OUTPUT": str(output),
+                "GITHUB_STEP_SUMMARY": str(summary)})
+    env.pop("AUXSAYS_ORCHESTRATED_PRODUCTS", None)
+    if key is not None:
+        env[lb.KEY_ENV] = key
+    proc = subprocess.run([sys.executable, "-B", str(driver), str(aux / "scripts"), str(trust_file), str(data),
+                           mode, clock, str(report)], capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", env=env, timeout=600, cwd=str(work))
+    rep = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+    out = output.read_text(encoding="utf-8") if output.exists() else ""
+    summ = summary.read_text(encoding="utf-8") if summary.exists() else ""
+    return Run(proc.returncode, proc.stdout, proc.stderr, out, summ, rep)
+
+
+def locked_constants(source: str) -> set[str]:
+    """String constants of 8+ characters in the locked module that no other production module holds,
+    so their appearance in a run's output could only have come from the locked code."""
+    mine = {n.value for n in ast.walk(ast.parse(source))
+            if isinstance(n, ast.Constant) and isinstance(n.value, str) and len(n.value) >= 8}
+    others = [s.text for s in ps.iter_production_sources("**/*.py", expect=["run_patch_evidence_collection.py"])
+              if not s.rel.endswith(LOCKED_PATH)]
+    return {c for c in mine if not any(c in text for text in others)}
+
+
+# ------------------------------------------------------------------------------------ the workflow
+WORKFLOW = _REPO / ".github" / "workflows" / "obs-evidence-collection.yml"
+GATE = "Fail the run when a fail-soft step failed"
+DISPATCH = {"DISPATCH_SINCE": "since", "DISPATCH_PRODUCT_ID": "product_id",
+            "DISPATCH_UPDATE_VERSION": "update_version", "DISPATCH_DRY_RUN": "dry_run"}
+
+
+def bash(script: str, env: dict, cwd: Path) -> subprocess.CompletedProcess:
+    """Run a step script the way the runner does (bash -e), with only ``env`` added."""
+    exe = shutil.which("bash")
+    if exe is None:
+        raise RuntimeError("bash is required to execute the workflow's step scripts")
+    path = cwd / "step.sh"
+    path.write_text(script, encoding="utf-8", newline="\n")
+    return subprocess.run([exe, "-e", path.name], capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", env={**os.environ, **env}, cwd=str(cwd), timeout=120)
+
+
+def args_of(proc: subprocess.CompletedProcess) -> list[str]:
+    """The arguments the step would pass to the runner (printed one per ARG= line in place of it)."""
+    return [ln[4:] for ln in proc.stdout.splitlines() if ln.startswith("ARG=")]
+
+
+def workflow_checks(work: Path) -> None:
+    section("W  the collect job: dispatch inputs as data, and the final gate")
+    wf = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
+    steps = wf["jobs"]["collect"]["steps"]
+    inlined = [s.get("name") for s in steps if "github.event.inputs" in str(s.get("run") or "")]
+    check("W1 no step of the collect job splices a dispatch input into its script", not inlined, str(inlined))
+    collect = next(s for s in steps if s.get("id") == "collect")
+    env = collect.get("env") or {}
+    check("W2 the collect step receives each dispatch input as an environment value",
+          all(str(env.get(k, "")).replace(" ", "") == "${{github.event.inputs.%s}}" % v for k, v in DISPATCH.items()),
+          str({k: env.get(k) for k in DISPATCH}))
+    script = str(collect["run"]).replace('python auxsays/scripts/run_patch_evidence_collection.py "${args[@]}"',
+                                         "printf 'ARG=%s\\n' \"${args[@]}\"")
+    base_env = {k: "" for k in DISPATCH}
+    ok = bash(script, {**base_env, "DISPATCH_PRODUCT_ID": "obs-studio", "DISPATCH_UPDATE_VERSION": "32.0.1, 32.0.2",
+                       "DISPATCH_DRY_RUN": "true", "DISPATCH_SINCE": "2026-11-01"}, work)
+    sched = bash(script, base_env, work)
+    check("W3 executed: dispatch values become exactly the runner's arguments, and a scheduled run (no "
+          "inputs) writes over the 45-day horizon",
+          ok.returncode == 0 and args_of(ok) == [
+              "--since-days", "45", "--max-pages", "5", "--since", "2026-11-01", "--product-id", "obs-studio",
+              "--update-version", "32.0.1", "--update-version", "32.0.2", "--dry-run"]
+          and sched.returncode == 0 and args_of(sched) == [
+              "--since-days", "45", "--max-pages", "5", "--write"],
+          ok.stdout + ok.stderr + "|" + sched.stdout + sched.stderr)
+    planted = work / "planted"
+    hostile = bash(script, {**base_env, "DISPATCH_PRODUCT_ID": "$(touch planted);touch planted`touch planted`"}, work)
+    check("W4 executed: a hostile product id is refused as data and runs nothing",
+          hostile.returncode == 2 and not planted.exists() and "Invalid product_id" in hostile.stdout,
+          f"rc={hostile.returncode} {hostile.stdout[-200:]}")
+    gate = [s for s in steps if s.get("name") == GATE]
+    cond = " ".join(str(gate[0].get("if") or "").split()) if gate else ""
+    genv = (gate[0].get("env") or {}) if gate else {}
+    check("W5 the final gate also fires when the collect step names an unavailable product",
+          len(gate) == 1 and cond.startswith("${{ always() && (")
+          and "|| steps.collect.outputs.lockbox_unavailable != '') }}" in cond
+          and str(genv.get("LOCKED", "")).replace(" ", "") == "${{steps.collect.outputs.lockbox_unavailable}}",
+          cond + str(genv))
+    gscript = str(gate[0]["run"]) if gate else "exit 0"
+    locked = bash(gscript, {"LOCKED": f"{READER},{PRO}", "READER": "ok", "PRO": "ok"}, work)
+    promo = bash(gscript, {"LOCKED": "", "READER": "failed", "PRO": "ok"}, work)
+    errors = [ln for ln in locked.stdout.splitlines() if ln.startswith("::error::")]
+    check("W6 executed: the gate fails the run naming only the product ids, and still fails on a failed "
+          "promotion step",
+          locked.returncode == 1 and len(errors) == 1 and f": {READER},{PRO}." in errors[0]
+          and "promotion" not in locked.stdout
+          and promo.returncode == 1 and "fail-soft step failed" in promo.stdout and "not collected" not in promo.stdout,
+          locked.stdout + "|" + promo.stdout)
+
+
+# ------------------------------------------------------------------------------------- the suite
+def main() -> int:
+    section("Lock box: a product whose encrypted code cannot be loaded fails alone (real runner, --write)")
+    with tempfile.TemporaryDirectory(prefix="auxsays-lockbox-wf-") as wtmp:
+        workflow_checks(Path(wtmp))
+    source = ps.source_of(LOCKED_PATH).encode("utf-8")
+    with tempfile.TemporaryDirectory(prefix="auxsays-lockbox-runner-") as tmp:
+        root = Path(tmp) / "repo"
+        work = Path(tmp) / "work"
+        work.mkdir()
+        aux = build_tree(root)
+        keys = Keys()
+        good_trust, good_data = write_bundle(work / "good", keys, source)
+
+        section("S  setup: warm-up, then a no-fault control")
+        warm = run(work, aux, good_trust, good_data, key=keys.key, clock=WARM_CLOCK)
+        check("P1 the warm-up run exits 0 with all four products collected, Acrobat requests made through "
+              "the fake transport and none reaching a socket",
+              warm.rc == 0 and all(warm.collectors.get(p, {}).get("ok") for p in ORDER)
+              and warm.report.get("requests", 0) > 0 and warm.report.get("connects") == 0,
+              f"rc={warm.rc} {warm.report} {warm.stderr[-400:]}")
+        git(root, "add", "-A")
+        git(root, "commit", "-qm", "warm-up", "--allow-empty")
+        before = snapshot(aux)
+        acrobat_before = product_surface(aux, ACROBAT)
+        stubs_before = product_surface(aux, STUBS)
+        health_before = health_rows(aux)
+
+        control = run(work, aux, good_trust, good_data, key=keys.key)
+        control_tree = snapshot(aux)
+        acrobat_control = product_surface(aux, ACROBAT)
+        stubs_control = product_surface(aux, STUBS)
+        health_control = health_rows(aux)
+        check("P2 the control run exits 0, collects all four, makes Acrobat requests, changes the Acrobat "
+              "and the stub surfaces (so 'unchanged' below is not vacuous), writes no not-collected row and "
+              "sets an empty lockbox_unavailable output",
+              control.rc == 0 and all(control.collectors.get(p, {}).get("ok") for p in ORDER)
+              and control.report.get("requests", 0) > 0 and control.report.get("connects") == 0
+              and acrobat_control != acrobat_before and stubs_control != stubs_before
+              and not any(r.get("method_id") == MARKER_METHOD for r in health_control)
+              and "lockbox_unavailable=\n" in control.output,
+              f"rc={control.rc} {control.report} {control.output!r} {control.stderr[-400:]}")
+        # A constant the healthy control prints is not evidence of a leak; the rest are.
+        constants = {c for c in locked_constants(source.decode("utf-8")) if c not in control.text}
+        check("P3 the locked module's plaintext is absent from the scratch tree, and it holds constants of its "
+              "own a leak would show",
+              not (aux / "scripts" / LOCKED_PATH).exists() and len(constants) >= 5, str(len(constants)))
+        reset(root)
+
+        def expect_health(tree_rows: list[dict], code: str) -> tuple[bool, str]:
+            """Not-collected rows for both Acrobat products, and every other row as it should be."""
+            markers = [r for r in tree_rows if r.get("method_id") == MARKER_METHOD]
+            by_pid = {p: [r for r in markers if r.get("product_id") == p] for p in ACROBAT}
+            fresh = (all(by_pid[p] for p in ACROBAT) and len(markers) == sum(len(v) for v in by_pid.values())
+                     and all(r.get("status") == "broken" and r.get("blocked_reason") == f"lockbox_unavailable:{code}"
+                             and r.get("last_run") == RUN_CLOCK and r.get("candidates_found") == 0
+                             and r.get("accepted_reports") == 0 and "Not collected" in str(r.get("notes"))
+                             for r in markers))
+            rest = [r for r in tree_rows if r.get("method_id") != MARKER_METHOD]
+            want = ([r for r in health_control if r.get("product_id") in STUBS]
+                    + [r for r in health_before if r.get("product_id") not in STUBS])
+            same = _digest(sorted(map(_digest, rest))) == _digest(sorted(map(_digest, want)))
+            return fresh and same, f"markers={len(markers)} fresh={fresh} rest_same={same}"
+
+        def fault_case(label: str, code: str, trust_file: Path, data: Path, key: str | None) -> None:
+            section(f"F  {label}: expect lockbox_unavailable:{code}")
+            r = run(work, aux, trust_file, data, key=key)
+            cs = r.collectors
+            check(f"F {label}: the run exits 0 with a partial outcome",
+                  r.rc == 0 and r.payload.get("outcome") == "partial", f"rc={r.rc} {r.stderr[-400:]}")
+            check(f"F {label}: Reader and Pro fail with lockbox_unavailable:{code}",
+                  all(cs.get(p, {}).get("ok") is False
+                      and cs.get(p, {}).get("failure_reason") == f"lockbox_unavailable:{code}" for p in ACROBAT),
+                  str({p: cs.get(p, {}).get("failure_reason") for p in ACROBAT}))
+            check(f"F {label}: both stubs are collected",
+                  all(cs.get(p, {}).get("ok") is True for p in STUBS), str({p: cs.get(p) for p in STUBS}))
+            check(f"F {label}: Acrobat sends 0 requests and nothing reaches a socket",
+                  r.report.get("requests") == 0 and r.report.get("connects") == 0, str(r.report))
+            check(f"F {label}: the Acrobat surface (evidence, tier files, records, ledger, health) is unchanged",
+                  product_surface(aux, ACROBAT) == acrobat_before)
+            check(f"F {label}: the stubs write back exactly as in the control",
+                  product_surface(aux, STUBS) == stubs_control)
+            ok, detail = expect_health(health_rows(aux), code)
+            check(f"F {label}: each Acrobat product gets fresh not-collected rows; no other health row differs",
+                  ok, detail)
+            leaks = sorted(c for c in constants | {CANARY} if c in r.text)
+            check(f"F {label}: no <lockbox: frame, key or locked-module constant in stdout or stderr",
+                  "<lockbox:" not in r.text and keys.key not in r.text and not leaks, str(leaks[:5]))
+            check(f"F {label}: the step output, the annotations and the summary name both products",
+                  f"lockbox_unavailable={READER},{PRO}\n" in r.output
+                  and all(f"::error title=Product code unavailable (not collected; evidence unchanged)::{p}: "
+                          f"lockbox_unavailable:{code}" in r.stdout for p in ACROBAT)
+                  and f"**{READER}, {PRO}**" in r.summary,
+                  r.output + r.summary[-300:])
+            reset(root)
+
+        fault_case("no key", "key_missing", good_trust, good_data, None)
+        fault_case("a wrong key", "key_mismatch", good_trust, good_data, Keys().key)
+
+        trust_file, data = write_bundle(work / "corrupt", keys, source)
+        manifest = json.loads((data / lb.MANIFEST).read_bytes())
+        entry = manifest["modules"][LOCKED_NAME]
+        blob = bytearray((data / entry["blob"]).read_bytes())
+        blob[-20] ^= 0x01
+        (data / entry["blob"]).write_bytes(bytes(blob))
+        entry["blob_sha256"] = hashlib.sha256(bytes(blob)).hexdigest()
+        resign(data, keys, manifest)
+        fault_case("damaged ciphertext (re-signed, so it reaches decryption)", "decrypt_failed", trust_file, data,
+                   keys.key)
+
+        trust_file, data = write_bundle(work / "badsig", keys, source)
+        body = (data / lb.MANIFEST).read_bytes()
+        (data / lb.MANIFEST).write_bytes(body.replace(b'"release":1', b'"release":2'))
+        fault_case("a bad signature", "bad_signature", trust_file, data, keys.key)
+
+        trust_file, data = write_bundle(work / "swap", keys, source)
+        manifest = json.loads((data / lb.MANIFEST).read_bytes())
+        other, _digest_other = lb.seal(keys.pub, LOCKED_PATH, b"def build_release_windows(patches):\n    return []\n")
+        (data / manifest["modules"][LOCKED_NAME]["blob"]).write_bytes(other)
+        fault_case("a substituted module", "blob_digest_mismatch", trust_file, data, keys.key)
+
+        trust_file, data = write_bundle(work / "floor", keys, source, floor=2)
+        fault_case("a bundle below the release floor", "release_below_floor", trust_file, data, keys.key)
+
+        raising = source + f"\n_FAIL_MESSAGE = {CANARY!r}\nraise ImportError(_FAIL_MESSAGE)\n".encode()
+        raise_trust, raise_data = write_bundle(work / "raises", keys, raising)
+        fault_case("a signed module that raises while importing", "import_failed", raise_trust, raise_data, keys.key)
+
+        section("A  every product unavailable")
+        r = run(work, aux, good_trust, good_data, key=None, mode="acrobat_only")
+        check("A1 with only Reader and Pro requested and no key, the run exits 1, writes nothing, and still "
+              "names both products in the step output",
+              r.rc == 1 and r.payload.get("outcome") == "failed" and snapshot(aux) == before
+              and f"lockbox_unavailable={READER},{PRO}\n" in r.output and r.report.get("requests") == 0,
+              f"rc={r.rc} {r.output!r} {r.stderr[-300:]}")
+        reset(root)
+
+        section("C  a product that catches the loader's error itself")
+        r = run(work, aux, good_trust, good_data, key=None, mode="swallow")
+        cs = r.collectors
+        check("K1 a product whose own code catches a LockboxError still fails as not collected, and the "
+              "product before it is unaffected",
+              r.rc == 0 and cs.get("comfyui", {}).get("ok") is False
+              and cs.get("comfyui", {}).get("failure_reason") == "lockbox_unavailable:key_missing"
+              and cs.get("obs-studio", {}).get("ok") is True
+              and f"lockbox_unavailable={READER},{PRO},comfyui\n" in r.output,
+              str({p: cs.get(p, {}).get("failure_reason") for p in ORDER}) + r.output)
+        reset(root)
+
+        section("V  the lane's method-health validator")
+        r = run(work, aux, good_trust, good_data, key=None)
+        val = subprocess.run([sys.executable, "-B", str(aux / "scripts" / "validate_evidence_method_health.py")],
+                             capture_output=True, text=True, encoding="utf-8", errors="replace",
+                             env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"}, cwd=str(root), timeout=300)
+        check("V1 a tree carrying not-collected rows passes the method-health validator the writeback runs",
+              r.rc == 0 and any(x.get("method_id") == MARKER_METHOD for x in health_rows(aux))
+              and val.returncode == 0, (val.stdout + val.stderr)[-600:])
+
+        section("R  recovery")
+        # The tree still holds the not-collected rows from V; the next run has its key back.
+        r = run(work, aux, good_trust, good_data, key=keys.key)
+        after = snapshot(aux)
+        differ = sorted(p for p in set(after) | set(control_tree) if after.get(p) != control_tree.get(p))
+        check("R1 a no-fault run after a fault run exits 0 with all four collected and removes the "
+              "not-collected rows",
+              r.rc == 0 and all(r.collectors.get(p, {}).get("ok") for p in ORDER)
+              and r.payload.get("locked_code_health_rows_changed", 0) > 0
+              and not any(x.get("method_id") == MARKER_METHOD for x in health_rows(aux)),
+              f"rc={r.rc} {r.payload.get('locked_code_health_rows_changed')} {r.stderr[-300:]}")
+        check("R2 ...and leaves every data and record file byte-identical to the no-fault control", not differ,
+              str(differ[:8]))
+        reset(root)
+    print("=" * 92)
+    print(f"Results: {_PASS}/{_PASS + _FAIL} passed, {_FAIL} failed")
+    return 1 if _FAIL else 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception:  # noqa: BLE001 -- a crash is a failure, never a pass
+        traceback.print_exc()
+        print("CRASHED: no Results line")
+        sys.exit(2)

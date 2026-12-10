@@ -230,6 +230,12 @@ jobs:
           # exclusion is enforced inside build_collectors(), not by this step's arguments, so the
           # legacy path cannot collect PowerPoint even under an explicit --product-id.
           AUXSAYS_ORCHESTRATED_PRODUCTS: "microsoft-powerpoint"
+          # Dispatch inputs reach the script as environment values, never spliced into its text, so
+          # an input is only ever data the script validates below.
+          DISPATCH_SINCE: ${{ github.event.inputs.since }}
+          DISPATCH_PRODUCT_ID: ${{ github.event.inputs.product_id }}
+          DISPATCH_UPDATE_VERSION: ${{ github.event.inputs.update_version }}
+          DISPATCH_DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
           args=(--since-days 45 --max-pages 5)
 
@@ -240,7 +246,7 @@ jobs:
           # monitoring keeps the 45-day horizon. Validated as a real date and floored, because an
           # unbounded or malformed lower bound would turn every scheduled-shape run into a full
           # corpus walk.
-          raw_since="${{ github.event.inputs.since }}"
+          raw_since="${DISPATCH_SINCE:-}"
           since="$(printf '%s' "$raw_since" | tr -d '\r' | xargs)"
           if [ -n "$since" ]; then
             if ! printf '%s' "$since" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'; then
@@ -255,7 +261,7 @@ jobs:
             echo "Historical replay: lower bound $since (overrides the routine 45-day horizon)."
           fi
 
-          raw_product_id="${{ github.event.inputs.product_id }}"
+          raw_product_id="${DISPATCH_PRODUCT_ID:-}"
           product_id="$(printf '%s' "$raw_product_id" | tr -d '\r' | sed -E 's/^[[:space:]]*product_id:[[:space:]]*//' | xargs)"
 
           case "$product_id" in
@@ -278,7 +284,7 @@ jobs:
           # target_versions; this only forwards the flag, so a targeted run takes exactly the same
           # authority path as an ordinary one -- discovery, normalization, edition authority,
           # concreteness, role, dedupe, evidence writeback, reconciliation.
-          raw_versions="${{ github.event.inputs.update_version }}"
+          raw_versions="${DISPATCH_UPDATE_VERSION:-}"
           versions="$(printf '%s' "$raw_versions" | tr -d '\r' | xargs)"
           if [ -n "$versions" ]; then
             IFS=',' read -ra wanted <<< "$versions"
@@ -288,7 +294,7 @@ jobs:
             done
           fi
 
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+          if [ "${DISPATCH_DRY_RUN:-}" = "true" ]; then
             args+=(--dry-run)
           else
             args+=(--write)
@@ -777,14 +783,25 @@ jobs:
         # failure into the run's conclusion (red, and notified) instead of an annotation nobody reads.
         # The PowerPoint job (`always()`) and chain-ingest (`always()`, its cycle record reads the
         # writeback outputs, not this job's result) run as before.
+        # A product whose encrypted code could not be loaded was skipped by the collect step (its
+        # evidence untouched, a not-collected health row written) while the others wrote back; the
+        # collect step names those products in `lockbox_unavailable`, and this turns them red too,
+        # naming only the product ids.
         if: >-
           ${{ always() && (steps.second_tier_promotion_reader.outputs.status == 'failed' ||
-              steps.second_tier_promotion_pro.outputs.status == 'failed') }}
+              steps.second_tier_promotion_pro.outputs.status == 'failed' ||
+              steps.collect.outputs.lockbox_unavailable != '') }}
         env:
           READER: ${{ steps.second_tier_promotion_reader.outputs.status }}
           PRO: ${{ steps.second_tier_promotion_pro.outputs.status }}
+          LOCKED: ${{ steps.collect.outputs.lockbox_unavailable }}
         run: |
-          echo "::error::A fail-soft step failed (Acrobat Reader promotion: ${READER:-not run}; Acrobat Pro promotion: ${PRO:-not run}). The evidence writeback above was not held back; see that step's log."
+          if [ -n "${LOCKED:-}" ]; then
+            echo "::error::Products not collected because their code could not be loaded: ${LOCKED}. Their prior evidence is unchanged; every other product wrote back above."
+          fi
+          if [ "${READER:-}" = "failed" ] || [ "${PRO:-}" = "failed" ]; then
+            echo "::error::A fail-soft step failed (Acrobat Reader promotion: ${READER:-not run}; Acrobat Pro promotion: ${PRO:-not run}). The evidence writeback above was not held back; see that step's log."
+          fi
           exit 1
 
   powerpoint-orchestrated:

@@ -1247,6 +1247,17 @@ auxsays/scripts/tests/test_lockbox_validation.py = 77
 # step environments and nowhere else; keyed jobs install by hash, before the key; the run title is
 # the one the merge gate looks for; the verdict runs main's code.
 auxsays/scripts/tests/test_lockbox_workflow_lint.py = 52
+# --- encrypted production modules: a product whose code cannot be loaded fails alone -----------
+# The real collection runner, --write, in a scratch git repository with throwaway keys and a trust
+# file outside the tree. For each way the locked code can fail to load (no key, a wrong key,
+# damaged ciphertext, a bad signature, a substituted module, a bundle below the release floor, a
+# module that raises while importing), Acrobat Reader and Pro fail before sending a request, their
+# evidence, tier files, records and health are untouched apart from fresh not-collected rows, the
+# other products write back exactly as in a no-fault run, nothing locked reaches the log, and the
+# step output names the failed products. All unavailable exits 1 and writes nothing; the next
+# healthy run is byte-identical to a no-fault run. The collect job takes dispatch inputs as data,
+# and its last step fails the run naming only those product ids.
+auxsays/scripts/tests/test_lockbox_runner_isolation.py = 77
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

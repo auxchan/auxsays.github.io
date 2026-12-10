@@ -28,7 +28,9 @@ from lib.collector_write_surface import (  # noqa: E402
     ACROBAT_TIER3_PATH,
     NVIDIA_FORUM_STATE_PATH,
 )
+from patch_collectors import base as collector_base  # noqa: E402
 from lib.collector_txn import CollectorTransaction, UnexpectedMutation, GitUnavailable  # noqa: E402
+from lib.acquisition_methods import RUNNER_HEALTH_METHODS  # noqa: E402
 from lib import rejection_ledger  # noqa: E402
 from lib import collector_ownership as ownership  # noqa: E402
 from lib.log_redaction import log_safe  # noqa: E402
@@ -280,6 +282,11 @@ def normalize_failure_reason(exc: Exception) -> str:
     lets triage distinguish a bad record from a blocked/failed source without leaking specifics."""
     kind = type(exc).__name__
     low = kind.lower()
+    if kind == "LockboxError":
+        # The product's encrypted code could not be loaded. The code comes from the loader's fixed
+        # vocabulary; anything else (never expected) is reported as unspecified, never as text.
+        code = getattr(exc, "code", None)
+        return f"{LOCKBOX_UNAVAILABLE}:{code if code in _lockbox_codes() else 'unspecified'}"
     if kind == "UnexpectedMutation":
         category = "unexpected_mutation"
     elif kind == "OwnershipViolation":
@@ -298,6 +305,91 @@ def normalize_failure_reason(exc: Exception) -> str:
     else:
         category = "collector_error"
     return f"{category}:{kind}"
+
+
+# --- Encrypted product code ----------------------------------------------------
+# A product's collector may need modules that ship encrypted (lib/lockbox.py). The loader is imported by
+# `lib` only when a trust file or an encrypted bundle exists, and installs itself only when something is
+# locked, so with nothing locked every helper below does nothing and every run is exactly as before.
+#
+# When a product's locked code cannot be loaded (no key, a wrong key, a damaged or outdated bundle, code
+# that fails at import), that product alone fails, before it makes a request: its transaction rolls
+# back, so its evidence, records and pages are untouched. It is reported as
+# `lockbox_unavailable:<code>`, with an ::error annotation and a summary line, and named in the
+# `lockbox_unavailable` step output, which the workflow's last step turns into a failed run AFTER the
+# healthy products have been written back and deployed. Its method health gets one fresh `broken` row
+# per patch under a method of its own (`locked_code_load`), so the product reads as not collected rather
+# than as fresh from rows its last good run left behind. Those rows are removed once its code loads.
+LOCKBOX_UNAVAILABLE = "lockbox_unavailable"
+LOCKED_CODE_METHOD = "locked_code_load"
+if LOCKED_CODE_METHOD not in RUNNER_HEALTH_METHODS:  # the validator accepts only the registry's runner ids
+    raise RuntimeError("locked-code health method is not a registered runner method")
+LOCKED_CODE_NOTE = ("Not collected: this product's code could not be loaded for this run, so none of its "
+                    "sources was checked.")
+
+
+def _lockbox():
+    """The loader, when `lib` imported it (a trust file or a bundle exists); otherwise None."""
+    return sys.modules.get("lib.lockbox")
+
+
+def _lockbox_codes() -> frozenset[str]:
+    return getattr(_lockbox(), "CODES", frozenset())
+
+
+def _lockbox_mark() -> int:
+    lockbox = _lockbox()
+    return lockbox.raised_count() if lockbox is not None else 0
+
+
+def _lockbox_preflight(product_id: str) -> None:
+    """Load the product's locked modules before its collector is imported or makes a request."""
+    lockbox = _lockbox()
+    if lockbox is not None:
+        lockbox.load_product(product_id)
+
+
+def _lockbox_recheck(mark: int) -> None:
+    """Fail the product if its run raised a LockboxError that something inside it caught: its locked
+    code did not run, whatever the collector returned."""
+    lockbox = _lockbox()
+    code = lockbox.raised_since(mark) if lockbox is not None else None
+    if code is not None:
+        raise lockbox.LockboxError(code)
+
+
+def _locked_code_rows(product_id: str, reason: str, existing: list[dict[str, Any]], now: str) -> list[dict[str, Any]]:
+    """One fresh `broken` row per patch this product has active method health for, in file order."""
+    patches: list[tuple[str, str]] = []
+    for row in existing:
+        if (str(row.get("product_id") or "") != product_id or row.get("method_id") == LOCKED_CODE_METHOD
+                or str(row.get("status") or "") == "disabled"):
+            continue
+        _pid, version, build, _method = collector_base.method_health_key(row)
+        if version and (version, build) not in patches:
+            patches.append((version, build))
+    return [collector_base.method_health_row(
+        product_id=product_id, update_version=version, target_build=build, method_id=LOCKED_CODE_METHOD,
+        source_type="collection_runner", status="broken", candidates_found=0, accepted_reports=0,
+        rejected_reports=0, blocked_reason=reason, last_run=now, notes=LOCKED_CODE_NOTE)
+        for version, build in patches]
+
+
+def _settle_locked_code_health(unavailable: dict[str, str], loaded: set[str]) -> int:
+    """Write the not-collected rows of each unavailable product and remove those of each product whose
+    code loaded this run. Rows changed; 0 (and the file untouched) when there is nothing to do."""
+    path = collector_base.METHOD_HEALTH_PATH
+    existing = collector_base.load_method_health(path)
+    kept = [row for row in existing
+            if not (row.get("method_id") == LOCKED_CODE_METHOD and str(row.get("product_id") or "") in loaded)]
+    changed = len(existing) - len(kept)
+    if changed:
+        collector_base.write_method_health_file(kept, path)
+    now = collector_base.utc_now()
+    fresh = [row for pid, reason in unavailable.items() for row in _locked_code_rows(pid, reason, kept, now)]
+    if fresh:
+        changed += collector_base.upsert_method_health(fresh, path)[0]
+    return changed
 
 
 def _failure_result(product_id: str, write: bool, failure_reason: str) -> dict[str, Any]:
@@ -334,17 +426,30 @@ def _validate_ownership(product_id: str, txn, results: list[dict[str, Any]]) -> 
 
 
 def _emit_github_annotation(product_id: str, reason: str) -> None:
+    if reason.startswith(LOCKBOX_UNAVAILABLE + ":"):
+        # An error, not a warning: this product was not collected at all, and the run will be failed
+        # once the healthy products are written back. Only the product id and the code are printed.
+        print(f"::error title=Product code unavailable (not collected; evidence unchanged)::{product_id}: {reason}",
+              flush=True)
+        return
     # GitHub Actions warning annotation: a partial run is loudly visible, never silent.
     print(f"::warning title=Collector failed (last-known-good retained)::{product_id}: {reason}", flush=True)
 
 
-def _write_github_outputs(outcome: str, writeback_eligible: bool) -> None:
+def _lockbox_unavailable_ids(per_collector: list[dict[str, Any]]) -> list[str]:
+    return [c["product_id"] for c in per_collector
+            if not c["ok"] and str(c["failure_reason"] or "").startswith(LOCKBOX_UNAVAILABLE + ":")]
+
+
+def _write_github_outputs(outcome: str, writeback_eligible: bool, lockbox_unavailable: list[str] | None = None) -> None:
     out_path = os.environ.get("GITHUB_OUTPUT")
     if out_path:
         try:
             with open(out_path, "a", encoding="utf-8") as handle:
                 handle.write(f"outcome={outcome}\n")
                 handle.write(f"writeback_eligible={'true' if writeback_eligible else 'false'}\n")
+                # Product ids only (the workflow's last step fails the run when this is not empty).
+                handle.write(f"lockbox_unavailable={','.join(lockbox_unavailable or [])}\n")
         except OSError:
             pass
 
@@ -370,6 +475,10 @@ def _write_github_summary(outcome: str, writeback_eligible: bool, per_collector:
             if bad:
                 h.write(f"- Failed collectors (last-known-good retained, no rows overwritten): "
                         f"**{', '.join(c['product_id'] for c in bad)}**\n")
+            locked = _lockbox_unavailable_ids(per_collector)
+            if locked:
+                h.write(f"- Product code could not be loaded, so these were NOT collected (their method health "
+                        f"says so; the run is marked failed after writeback): **{', '.join(locked)}**\n")
             h.write("\n| Collector | Result | Runtime (s) | Methods | Accepted | Rejected | Health rows | Reason |\n")
             h.write("|---|---|---|---|---|---|---|---|\n")
             for c in per_collector:
@@ -454,6 +563,7 @@ def main(argv: list[str] | None = None) -> int:
     method_health: list[dict[str, Any]] = []
     succeeded_any = False
     hard_abort = False  # a rollback failure leaves the tree in an unknown state -> refuse writeback
+    code_loaded: set[str] = set()  # products whose encrypted code (if any) loaded this run
     run_started = time.monotonic()
     for product_id in product_ids:
         # Run-level reserve: once the run collection deadline is spent, stop STARTING new collectors so
@@ -482,6 +592,9 @@ def main(argv: list[str] | None = None) -> int:
         # Everything product-specific happens INSIDE this product's try: declaring its surface,
         # building its transaction, and importing and constructing its collector (registry entries
         # import their module only when called). A fault in any of them fails this product alone.
+        # Its encrypted modules, if it has any, are loaded first, before its collector is imported or
+        # sends a request; a LockboxError raised anywhere in its run, even one its own code caught,
+        # fails it the same way.
         txn = None
         try:
             surface = [EVIDENCE_PATH, GENERATED_DIR]
@@ -489,8 +602,12 @@ def main(argv: list[str] | None = None) -> int:
             txn = CollectorTransaction(REPO_ROOT, surface, require_git=True) if context.write else None
             if txn is not None:
                 txn.begin()  # raises GitUnavailable (fail closed) if git is missing / not a work tree
+            lockbox_mark = _lockbox_mark()
+            _lockbox_preflight(product_id)
+            code_loaded.add(product_id)
             collector = collectors[product_id]()
             results = collector.collect(context)
+            _lockbox_recheck(lockbox_mark)
             if txn is not None:
                 undeclared = txn.undeclared_mutations()
                 if undeclared:
@@ -576,6 +693,9 @@ def main(argv: list[str] | None = None) -> int:
     ledger_rows_this_run = 0
     ledger_rows_total = 0
     ledger_error = ""
+    lockbox_unavailable = _lockbox_unavailable_ids(per_collector)
+    unavailable_reasons = {c["product_id"]: c["failure_reason"] for c in per_collector
+                           if c["product_id"] in lockbox_unavailable}
     if context.write and method_health:
         method_health_changed, method_health_total, _rows = upsert_method_health(method_health)
         # One bounded ledger row per rejected candidate, derived from the SAME health rows
@@ -590,9 +710,16 @@ def main(argv: list[str] | None = None) -> int:
             print(f"::warning title=Rejection ledger not written (collection and writeback proceed)::"
                   f"{ledger_error}", flush=True)
 
+    # Method health of products whose encrypted code could not be loaded: written only when the run
+    # writes anything at all (all products unavailable -> exit 1, nothing written).
+    locked_code_rows_changed = 0
+    if context.write and writeback_eligible:
+        locked_code_rows_changed = _settle_locked_code_health(unavailable_reasons,
+                                                              code_loaded - set(lockbox_unavailable))
+
     runtime = {"total_runtime_s": total_runtime_s, "attempted": attempted,
                "completed": completed, "failed": len(failed)}
-    _write_github_outputs(outcome, writeback_eligible)
+    _write_github_outputs(outcome, writeback_eligible, lockbox_unavailable)
     _write_github_summary(outcome, writeback_eligible, per_collector, runtime)
 
     payload = {
@@ -605,6 +732,8 @@ def main(argv: list[str] | None = None) -> int:
         "collectors_completed": completed,
         "collectors_failed": len(failed),
         "failed_collectors": failed,
+        "lockbox_unavailable": lockbox_unavailable,
+        "locked_code_health_rows_changed": locked_code_rows_changed,
         "since": context.since,
         "max_pages": context.max_pages,
         "product_ids": product_ids,
