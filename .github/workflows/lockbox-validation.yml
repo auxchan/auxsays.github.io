@@ -10,8 +10,15 @@ name: lockbox validation
 # must exist before the trust file lists anything.
 #
 # Who can start it: only the owner, by dispatch from main, for a same-repository pull request the
-# owner opened and whose every commit GitHub attributes to the owner's account. `admit` checks all
-# of that from main's code before any job holds the key. The daily scheduled run validates main.
+# owner opened. As a supplemental check, GitHub's email-to-account mapping must attribute every commit
+# to the owner's account (a commit can claim an email, so this is not the authenticated part).
+# `admit` checks all of that from main's code before any job holds the key, and, when it would key a
+# job, that the `lockbox` environment exists and only main can deploy to it. The daily scheduled run
+# validates main.
+#
+# A red run vetoes its head in guarded_merge.py until that same run is re-run green: a new dispatch
+# does not clear it. Re-run the failed run (for example after a transient log read) rather than
+# dispatching again.
 #
 # The run title binds the run to the pull request and head; guarded_merge.py matches on it, on the
 # workflow path, the dispatch event, the main branch and the triggering account.
@@ -54,6 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
+      actions: read
       contents: read
       pull-requests: read
     outputs:

@@ -6,7 +6,8 @@ shadow; anything else is `? ?`, which never defers and echoes nothing. H2: only 
 locked module defers. H3: a suite that deletes, recreates, truncates or rewrites its sidecar without
 the runner's nonce cannot erase a record (run end to end through the runner). H4: the receipt schema
 moved on, and an old receipt is refused by name. H5: only the lock-box suites may touch the CI
-sentinel or the sidecar. H6: every process this code starts that could import an encrypted module
+sentinel or the sidecar, by name or by wiping the environment, and a wipe after import does not
+switch recording off. H6: every process this code starts that could import an encrypted module
 gets the key through child_env(), or is named here with the reason it cannot.
 
 Offline: temporary files and child Python processes only.
@@ -77,6 +78,79 @@ def switch_mentions(rel: str, text: str) -> list[int]:
             if SWITCH.search(line) and i not in allowed and not line.lstrip().startswith("#")]
 
 
+# A switch can also go without being named: the whole environment cleared, every AUXSAYS_* name
+# deleted by prefix, or a child started with an environment built from nothing. The loader reads the
+# switch once at import, so this matters for what runs AFTER the wipe: a child process, or a suite
+# that imports the lock box late.
+LOCKBOX_PREFIX = "AUXSAYS_LOCKBOX_"
+
+
+def _is_environ(node) -> bool:
+    return (isinstance(node, ast.Attribute) and node.attr == "environ") or (
+        isinstance(node, ast.Name) and node.id == "environ")
+
+
+def _environ_call(node, *names: str) -> bool:
+    """``node`` is the statement or expression ``os.environ.<name>(...)``."""
+    if isinstance(node, ast.Expr):
+        node = node.value
+    return (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+            and node.func.attr in names and _is_environ(node.func.value))
+
+
+def env_wipes(rel: str, text: str) -> list[int]:
+    """Lines of ``text`` that can remove a CI switch without naming it, outside the switch owners:
+      * ``os.environ.clear()``, unless the very next statement restores a snapshot with
+        ``os.environ.update(...)``; ``os.environ.popitem()``; assigning ``os.environ`` itself;
+      * ``del os.environ[...]`` or ``os.environ.pop(...)`` inside a loop or comprehension that walks
+        the environment itself, unless that loop visibly keeps the AUXSAYS_LOCKBOX_ names;
+      * a subprocess started with ``env=`` a mapping built without the current environment."""
+    if rel in SWITCH_OWNERS:
+        return []
+    tree = ast.parse(text)
+    hits: set[int] = set()
+    for node in ast.walk(tree):
+        for field in ("body", "orelse", "finalbody"):
+            stmts = getattr(node, field, None)
+            if not isinstance(stmts, list):
+                continue
+            for i, stmt in enumerate(stmts):
+                if _environ_call(stmt, "clear") and not (
+                        i + 1 < len(stmts) and _environ_call(stmts[i + 1], "update")):
+                    hits.add(stmt.lineno)
+        if _environ_call(node, "popitem"):
+            hits.add(node.lineno)
+        if isinstance(node, (ast.Assign, ast.AnnAssign)):
+            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+            if any(_is_environ(t) for t in targets):
+                hits.add(node.lineno)
+        walks = []
+        if isinstance(node, (ast.For, ast.AsyncFor)) and any(_is_environ(n) for n in ast.walk(node.iter)):
+            walks.append(node)
+        if isinstance(node, (ast.ListComp, ast.SetComp, ast.DictComp, ast.GeneratorExp)) and any(
+                _is_environ(n) for g in node.generators for n in ast.walk(g.iter)):
+            walks.append(node)
+        for walk in walks:
+            if LOCKBOX_PREFIX in ast.unparse(walk):
+                continue
+            for n in ast.walk(walk):
+                if (isinstance(n, ast.Delete) and any(isinstance(t, ast.Subscript) and _is_environ(t.value)
+                                                      for t in n.targets)) or _environ_call(n, "pop"):
+                    hits.add(n.lineno)
+        if (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                and isinstance(node.func.value, ast.Name) and node.func.value.id == "subprocess"
+                and node.func.attr in SPAWNS["subprocess"]):
+            env = next((k.value for k in node.keywords if k.arg == "env"), None)
+            # A literal, or dict() over a literal or nothing; dict(existing, X=1) copies a mapping.
+            if isinstance(env, (ast.Dict, ast.DictComp)) or (
+                    isinstance(env, ast.Call) and getattr(env.func, "id", None) == "dict"
+                    and (not env.args or isinstance(env.args[0], (ast.Dict, ast.DictComp)))):
+                src = ast.unparse(env)
+                if not any(_is_environ(n) for n in ast.walk(env)) and "child_env(" not in src:
+                    hits.add(node.lineno)
+    return sorted(hits)
+
+
 # ------------------------------------------------------------------------ H6: unrouted spawn sites
 SPAWNS = {"subprocess": {"run", "Popen", "call", "check_call", "check_output"},
           "os": {"system", "popen", "execv", "execve", "execvp", "execvpe", "execl", "execle", "execlp",
@@ -96,18 +170,33 @@ SPAWN_ALLOWED = {
 
 
 def spawn_sites(rel: str, text: str) -> list[tuple[str, int, bool]]:
-    """(enclosing function, line, routed) for every process-starting call in ``text``."""
+    """(enclosing function, line, routed) for every process-starting call in ``text``. Import
+    aliases are resolved: ``import subprocess as sp; sp.run(...)`` and ``from subprocess import run;
+    run(...)`` are spawn sites like ``subprocess.run(...)``."""
     tree = ast.parse(text)
     out = []
+    modules = {m: m for m in SPAWNS}  # local name -> spawning module
+    functions: set[str] = set()       # local names bound to a spawning function
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Import):
+            for a in n.names:
+                if a.name in SPAWNS:
+                    modules[a.asname or a.name] = a.name
+        elif isinstance(n, ast.ImportFrom) and not n.level and n.module in SPAWNS:
+            functions |= {a.asname or a.name for a in n.names if a.name in SPAWNS[n.module]}
+
+    def is_spawn(func) -> bool:
+        if isinstance(func, ast.Attribute) and isinstance(func.value, ast.Name):
+            return func.attr in SPAWNS.get(modules.get(func.value.id, ""), ())
+        return isinstance(func, ast.Name) and func.id in functions
 
     def visit(node, scope):
         for child in ast.iter_child_nodes(node):
             if isinstance(child, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
                 visit(child, scope + [child.name])
                 continue
-            if isinstance(child, ast.Call) and isinstance(child.func, ast.Attribute):
-                base = child.func.value
-                if isinstance(base, ast.Name) and child.func.attr in SPAWNS.get(base.id, ()):
+            if isinstance(child, ast.Call):
+                if is_spawn(child.func):
                     env = next((k.value for k in child.keywords if k.arg == "env"), None)
                     first = child.args[0] if child.args else None
                     routed = (env is not None and "child_env(" in ast.unparse(env)) or (
@@ -235,7 +324,7 @@ def run_suite() -> int:
 
     print()
     print("=" * 92)
-    print("H5  only the lock-box suites touch the CI sentinel or the sidecar")
+    print("H5  only the lock-box suites touch the CI sentinel or the sidecar, by name or by a wipe")
     print("=" * 92)
     hits = {}
     for rel, text in script_sources(include_tests=True).items():
@@ -253,6 +342,48 @@ def run_suite() -> int:
     check("H5.4 a classifier may name it only inside its constant",
           switch_mentions("tests/test_owned_method_lifecycle.py",
                           "LOCKBOX = frozenset({\n 'AUXSAYS_LOCKBOX_SIDECAR',\n})\nos.environ.pop('AUXSAYS_LOCKBOX_SIDECAR')\n") == [4])
+    wipes = {rel: lines for rel, text in script_sources(include_tests=True).items()
+             if (lines := env_wipes(rel, text))}
+    check("H5.5 no other file clears the environment, deletes AUXSAYS_* names by prefix, or starts a "
+          "child with an environment built from nothing", not wipes, str(wipes))
+    flagged = {
+        "a bare clear()": "import os\nos.environ.clear()\n",
+        "clear() not followed by a restore": "import os\nos.environ.clear()\nx = 1\nos.environ.update(s)\n",
+        "a prefix-deletion loop": "import os\nfor k in list(os.environ):\n    if k.startswith('AUXSAYS_'):\n"
+                                  "        del os.environ[k]\n",
+        "a pop over the environment": "import os\n[os.environ.pop(k) for k in list(os.environ) if 'AUX' in k]\n",
+        "popitem()": "import os\nos.environ.popitem()\n",
+        "replacing the environment": "import os\nos.environ = {}\n",
+        "a child with an environment built from nothing":
+            "import subprocess\nsubprocess.run(['python', 'x.py'], env={'PATH': '/bin'})\n",
+    }
+    for label, src in flagged.items():
+        check(f"H5.6 caught: {label}", env_wipes("tests/test_x.py", src) != [], src)
+    accepted = {
+        "clear() then restoring the snapshot": "import os\nos.environ.clear()\nos.environ.update(saved)\n",
+        "a loop that keeps the lock-box names":
+            "import os\nfor k in list(os.environ):\n    if k.startswith('AUXSAYS_') and "
+            "not k.startswith('AUXSAYS_LOCKBOX_'):\n        del os.environ[k]\n",
+        "popping named keys": "import os\nfor k in ('A', 'B'):\n    os.environ.pop(k, None)\n",
+        "a child on a copy of the environment":
+            "import os, subprocess\nsubprocess.run(['python'], env={**os.environ, 'X': '1'})\n",
+    }
+    for label, src in accepted.items():
+        check(f"H5.7 accepted: {label}", env_wipes("tests/test_x.py", src) == [], str(env_wipes("tests/test_x.py", src)))
+    sidecar = tmp / "wipe.sidecar"
+    sidecar.write_text("", encoding="utf-8")
+    import subprocess as sp
+    wiped = sp.run([sys.executable, "-c",
+                    "import os, sys\nsys.path.insert(0, sys.argv[1])\nfrom lib import lockbox as lb\n"
+                    "for k in list(os.environ):\n    if k.startswith('AUXSAYS_'):\n        del os.environ[k]\n"
+                    "os.environ.clear()\n"
+                    "try:\n    raise lb.LockboxError('key_missing', 'lib.rules')\nexcept lb.LockboxError:\n    pass\n",
+                    str(SCRIPTS)],
+                   capture_output=True, text=True,
+                   env={**os.environ, "AUXSAYS_LOCKBOX_CI_SENTINEL": "1", "AUXSAYS_LOCKBOX_SIDECAR": str(sidecar)})
+    check("H5.8 a suite that wipes its environment after importing the loader still records an error",
+          wiped.returncode == 0 and sidecar.read_text(encoding="utf-8") == "key_missing lib.rules\n",
+          f"rc={wiped.returncode} {sidecar.read_text(encoding='utf-8')!r} {wiped.stderr[-300:]}")
 
     print()
     print("=" * 92)
@@ -273,7 +404,15 @@ def run_suite() -> int:
     check("H6.6 a git child is exempt and a routed child passes",
           unrouted({"new.py": "import subprocess\nsubprocess.run(['git', 'status'])\n"
                               "subprocess.run(['python'], env=child_env())\n"}) == [])
-    import subprocess as sp
+    aliased = {
+        "import subprocess as sp": "import subprocess as sp, sys\nsp.run([sys.executable, 'x.py'])\n",
+        "from subprocess import run": "from subprocess import run\nrun(['python', 'x.py'])\n",
+        "from subprocess import Popen as P": "from subprocess import Popen as P\nP(['python', 'x.py'])\n",
+        "import os as _os": "import os as _os\n_os.system('python x.py')\n",
+    }
+    for label, src in aliased.items():
+        check(f"H6.8 an aliased spawn is caught ({label})", unrouted({"new.py": src}) == ["new.py:2 <module>"],
+              str(unrouted({"new.py": src})))
     aw = sp.run([sys.executable, "-c", "import sys, os; sys.path.insert(0, sys.argv[1]); "
                  "os.environ['AUXSAYS_LOCKBOX_KEY'] = 'k'; import automation_writeback as w; "
                  "print(w._child_env().get('AUXSAYS_LOCKBOX_KEY'))", str(SCRIPTS / "lib")],

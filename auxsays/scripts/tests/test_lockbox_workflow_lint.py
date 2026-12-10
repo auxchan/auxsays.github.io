@@ -64,8 +64,10 @@ def triggers(doc: dict) -> set[str]:
 
 
 def env_of(job: dict) -> str:
+    """The environment a job names, case-folded: GitHub environment names are not case-sensitive,
+    so `Lockbox` and `{name: LOCKBOX}` are the lockbox environment too."""
     e = job.get("environment")
-    return str(e.get("name") if isinstance(e, dict) else e or "")
+    return str(e.get("name") if isinstance(e, dict) else e or "").strip().casefold()
 
 
 def load_module(name: str, path: Path):
@@ -143,11 +145,18 @@ def run_suite() -> int:
              lambda d: d["jobs"]["log-scan"].update({"if": "always()"})),
             ("a keyed job that does not wait for admit", lambda d: d["jobs"]["shard"].update({"needs": []})),
             ("an admit job inside the environment",
-             lambda d: d["jobs"]["admit"].update({"environment": ENV_NAME}))):
+             lambda d: d["jobs"]["admit"].update({"environment": ENV_NAME})),
+            ("an unconditional job naming `Lockbox`",
+             lambda d: d["jobs"].update({"extra": {"runs-on": "ubuntu-latest", "environment": "Lockbox"}})),
+            ("an unconditional job naming {name: LOCKBOX}",
+             lambda d: d["jobs"].update({"extra": {"runs-on": "ubuntu-latest",
+                                                   "environment": {"name": "LOCKBOX"}}}))):
         d = json.loads(json.dumps({("on" if k is True else k): val for k, val in v.items()}))
         d.pop(True, None)
         mutate(d)
         check(f"W1.7 the lint refuses {label}", bool(lint_reachability(d)))
+    check("W1.8 a job in any workflow naming `Lockbox` or {name: LOCKBOX} counts as naming the environment",
+          env_of({"environment": "Lockbox"}) == ENV_NAME and env_of({"environment": {"name": "LOCKBOX"}}) == ENV_NAME)
 
     print()
     print("=" * 92)

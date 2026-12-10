@@ -21,6 +21,7 @@ import sys
 import tempfile
 import traceback
 from pathlib import Path
+from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[3]
 SCRIPTS = ROOT / "auxsays" / "scripts"
@@ -78,13 +79,28 @@ def compare(commits=None, status="ahead", total=None) -> dict:
     return {"status": status, "commits": commits, "total_commits": len(commits) if total is None else total}
 
 
+MAIN_ONLY = {"name": "lockbox", "deployment_branch_policy": {"protected_branches": False,
+                                                              "custom_branch_policies": True}}
+MAIN_POLICY = {"total_count": 1, "branch_policies": [{"name": "main", "type": "branch"}]}
+
+
 class Api:
-    def __init__(self, lv, pr=None, cmp=None, files=None):
+    def __init__(self, lv, pr=None, cmp=None, files=None, environment=MAIN_ONLY, policies=MAIN_POLICY,
+                 protected=({"name": "main"},)):
         self.lv, self.pr, self.cmp, self.files = lv, pr or pull(), cmp or compare(), files or {}
+        self.environment, self.policies, self.protected = environment, policies, list(protected)
         self.calls: list[str] = []
 
     def __call__(self, path, raw=False):
         self.calls.append(path)
+        if path.endswith("/environments/lockbox"):
+            if self.environment is None:
+                raise self.lv.NotFound("404")
+            return self.environment
+        if "/environments/lockbox/deployment-branch-policies" in path:
+            return self.policies
+        if "/branches?protected=true" in path:
+            return self.protected
         if "/pulls/" in path:
             return self.pr
         if "/compare/" in path:
@@ -199,6 +215,50 @@ def run_suite() -> int:
     check("V2.8 the daily run with something locked on main: keyed", keyed is True and not refusals)
     (keyed, refusals), _ = admit(sched, main=tree("main-shadow", trust(shadow=["lib.rules"])))
     check("V2.9 the daily run refuses a shadow module too", keyed is False and refusals)
+    (keyed, refusals), api = admit(api=Api(lv, files={BASE: trust(), SHA: trust()}))
+    check("V2.10 nothing locked: the environment is not even read",
+          keyed is False and not refusals and not any("environments" in c for c in api.calls), str(api.calls))
+    locked_files = {BASE: trust(), SHA: trust(["lib.rules"], floor=1)}
+    environments = {
+        "no lockbox environment": dict(environment=None),
+        "an environment every branch can deploy to": dict(environment={"name": "lockbox",
+                                                                       "deployment_branch_policy": None}),
+        "a branch policy listing main and another branch": dict(policies={"total_count": 2, "branch_policies": [
+            {"name": "main", "type": "branch"}, {"name": "dev", "type": "branch"}]}),
+        "a branch policy that is a wildcard": dict(policies={"total_count": 1, "branch_policies": [
+            {"name": "*", "type": "branch"}]}),
+        "a tag policy named main": dict(policies={"total_count": 1, "branch_policies": [
+            {"name": "main", "type": "tag"}]}),
+        "protected branches when another branch is protected": dict(
+            environment={"name": "lockbox", "deployment_branch_policy": {"protected_branches": True,
+                                                                         "custom_branch_policies": False}},
+            protected=({"name": "main"}, {"name": "release"})),
+    }
+    for label, kw in environments.items():
+        (keyed, refusals), _ = admit(api=Api(lv, files=locked_files, **kw))
+        check(f"V2.11 keyed work is refused: {label}", keyed is False and refusals, str(refusals))
+        (keyed, refusals), _ = admit(sched, api=Api(lv, **kw), main=main_locked)
+        check(f"V2.12 the daily run is refused too: {label}", keyed is False and refusals, str(refusals))
+    (keyed, refusals), _ = admit(api=Api(lv, files=locked_files, protected=({"name": "main"},), environment={
+        "name": "lockbox", "deployment_branch_policy": {"protected_branches": True, "custom_branch_policies": False}}))
+    check("V2.13 protected branches, when main is the only protected branch, is keyed", keyed and not refusals,
+          str(refusals))
+
+    real_run = lv.subprocess.run
+    answers = {"absent": "gh: Not Found (HTTP 404)", "unresolvable": "gh: No commit found for the ref x (HTTP 404)"}
+    kinds = {}
+    try:
+        for label, err in answers.items():
+            lv.subprocess.run = lambda *a, _e=err, **k: SimpleNamespace(returncode=1, stdout="", stderr=_e)
+            try:
+                lv.gh_api("repos/x/y/contents/z?ref=q")
+                kinds[label] = None
+            except Exception as exc:  # noqa: BLE001 - the class is what is checked
+                kinds[label] = type(exc).__name__
+    finally:
+        lv.subprocess.run = real_run
+    check("V2.14 only a plain Not Found is absence; an unresolvable ref is an error, not 'nothing locked'",
+          kinds == {"absent": "NotFound", "unresolvable": "RuntimeError"}, str(kinds))
 
     print()
     print("=" * 92)

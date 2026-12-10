@@ -37,8 +37,9 @@ shadow module at the live tip of main, at the pull request's base OR at its head
 gate also requires a green run of the protected validator (lockbox-validation.yml)
 dispatched by the owner from main for EXACTLY this pull request and head, and refuses
 when the trust file or the bundle on main changed after that run. A change to the
-verify keys or the bundle formats needs --trust-root-change as well. With nothing
-locked anywhere, the verdict is the one this gate gave before the lock box existed.
+verify keys or the bundle formats needs --trust-root-change as well, even while nothing is
+locked. Apart from that acknowledgment, with nothing locked anywhere the verdict is the one
+this gate gave before the lock box existed.
 This is a convention the automation keeps, not a server-side gate: `gh pr merge` or a
 direct push still bypasses it.
 """
@@ -135,7 +136,9 @@ class GhClient:
                               errors="replace",
                               input=json.dumps(body) if body is not None else None)
         if proc.returncode != 0:
-            kind = NotFound if "(HTTP 404)" in (proc.stderr or "") else RuntimeError
+            # Only a plain "Not Found" means absent. Another 404 (an unresolvable ref says "No
+            # commit found for the ref") is an error, never "nothing locked there".
+            kind = NotFound if "Not Found (HTTP 404)" in (proc.stderr or "") else RuntimeError
             raise kind(f"gh api {method} {path} failed: {proc.stderr.strip()[:400]}")
         return json.loads(proc.stdout or "{}")
 
@@ -287,8 +290,8 @@ def trust_facts(raw: bytes | None, parse) -> tuple | None:
 
 def lockbox_candidates(runs, number: int | None, head_sha: str, created_at: str) -> list[dict]:
     """Validator runs that answer for EXACTLY this pull request and head: the validator's path,
-    dispatched on main, under this title, created after the pull request, triggered by the owner.
-    Runs triggered by anyone else are ignored entirely: the validator refuses them before any keyed
+    dispatched on main, under this title, created after the pull request, started AND triggered by
+    the owner. Runs anyone else started or re-ran are ignored entirely: the validator refuses them before any keyed
     job, so neither their red nor their green says anything about this commit."""
     title = lockbox_title(number, head_sha) if number is not None else None
     kept = []
@@ -302,6 +305,8 @@ def lockbox_candidates(runs, number: int | None, head_sha: str, created_at: str)
         if not created_at or not r.get("created_at") or str(r["created_at"]) < created_at:
             continue
         if ((r.get("triggering_actor") or {}).get("login") or "") != LOCKBOX_DISPATCHER:
+            continue
+        if ((r.get("actor") or {}).get("login") or "") != LOCKBOX_DISPATCHER:
             continue
         kept.append(r)
     return kept
@@ -352,7 +357,8 @@ def lockbox_refusal(view: LockboxView, number: int | None, head_sha: str) -> tup
     conclusions = [(r.get("conclusion") or "").lower() for r in mine]
     red = sorted({c for c in conclusions if c in FAILING})
     if red:
-        return "lockbox_validation_failed", f"a validator run failed for this head: {', '.join(red)}"
+        return ("lockbox_validation_failed", f"a validator run failed for this head: {', '.join(red)}; "
+                "re-run that run once the cause is fixed (a new dispatch does not clear it)")
     if not mine:
         return ("lockbox_validation_missing",
                 f"{view.why}: no owner-dispatched {LOCKBOX_WORKFLOW_PATH} run on main is titled "

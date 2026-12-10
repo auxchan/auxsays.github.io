@@ -19,6 +19,7 @@ import json
 import sys
 import traceback
 from pathlib import Path
+from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[2]
 GATE = ROOT / "scripts" / "ci" / "guarded_merge.py"
@@ -215,7 +216,12 @@ def run_suite() -> int:
     trig = lb_run()
     trig["triggering_actor"] = {"login": "someone-else"}
     v = gate(gm, locked_everywhere(lb_runs=[trig]))
-    check("L3.4 the triggering actor is what counts, not the original actor",
+    check("L3.4 the triggering actor counts: the owner's run re-run by someone else is ignored",
+          v.code == "lockbox_validation_missing", v.code)
+    started = lb_run()
+    started["actor"] = {"login": "someone-else"}
+    v = gate(gm, locked_everywhere(lb_runs=[started]))
+    check("L3.5 the starting actor counts too: someone else's run re-run by the owner is ignored",
           v.code == "lockbox_validation_missing", v.code)
 
     print()
@@ -350,6 +356,20 @@ def run_suite() -> int:
     check("L7.7 the run query names the workflow, dispatch event and main",
           len(runs) == 2 and "lockbox-validation.yml/runs?event=workflow_dispatch&branch=main" in api.paths[0],
           api.paths[0])
+    real_run = gm.subprocess.run
+    kinds = {}
+    try:
+        for label, err in (("absent", "gh: Not Found (HTTP 404)"),
+                           ("unresolvable", "gh: No commit found for the ref x (HTTP 404)")):
+            gm.subprocess.run = lambda *a, _e=err, **k: SimpleNamespace(returncode=1, stdout="", stderr=_e)
+            try:
+                kinds[label] = gm.GhClient().file_at("x", "q")
+            except Exception as exc:  # noqa: BLE001 - the class is what is checked
+                kinds[label] = type(exc).__name__
+    finally:
+        gm.subprocess.run = real_run
+    check("L7.9 only a plain Not Found reads as absent; an unresolvable ref raises",
+          kinds == {"absent": None, "unresolvable": "RuntimeError"}, str(kinds))
     check("L7.8 the title is the one the workflow writes",
           gm.lockbox_title(NUMBER, HEAD) == f"lockbox-validation pr-{NUMBER} {HEAD}")
     seen = {}

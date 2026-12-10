@@ -1220,28 +1220,30 @@ auxsays/scripts/tests/test_lockbox_ci_semantics.py = 38
 # A sidecar line counts only with a code the loader raises and a locked or shadow module; only
 # key_missing for a locked module defers; a suite that deletes, recreates, truncates or rewrites its
 # sidecar without the runner's nonce fails instead of passing; a receipt of the old schema is refused
-# by name; only the lock-box suites name the CI switches; every child process that could import an
-# encrypted module is handed the key, or is named with the reason it cannot.
-auxsays/scripts/tests/test_lockbox_hardening.py = 34
+# by name; only the lock-box suites name the CI switches or wipe the environment that holds them, and
+# a wipe after import does not stop the records; every child process that could import an encrypted
+# module is handed the key, or is named with the reason it cannot.
+auxsays/scripts/tests/test_lockbox_hardening.py = 51
 # --- encrypted production modules: the merge gate asks for a protected validation -------------
 # With nothing locked at main, the base or the head, the gate answers exactly as before. Otherwise
 # it needs the owner's green validator run on main for exactly this pull request and head, against
 # the bundle main still has; red, missing, running, cancelled-only, stale, another account's run and
 # an unacknowledged change of verify keys or formats all refuse; the re-read before merging repeats
 # all of it.
-auxsays/scripts/tests/test_guarded_merge_lockbox.py = 58
+auxsays/scripts/tests/test_guarded_merge_lockbox.py = 60
 # --- encrypted production modules: the protected validator's own steps -------------------------
 # Admission reads GitHub's metadata only: owner dispatch from main, same-repository head at exactly
-# the requested commit, opened by the owner, every commit on the owner's account; the key is needed
-# only when something is locked; the disclosure scan finds the key raw, base64, hex and repr in the
+# the requested commit, opened by the owner, every commit mapped to the owner's account; the key is
+# needed only when something is locked, and then only into a lockbox environment that only main can
+# deploy to; an unresolvable ref is an error, not absence; the disclosure scan finds the key raw, base64, hex and repr in the
 # step summary and the job logs and never prints it; the trust rule and the verdict run from main.
-auxsays/scripts/tests/test_lockbox_validation.py = 61
+auxsays/scripts/tests/test_lockbox_validation.py = 76
 # --- encrypted production modules: no keyed job can run while nothing is locked ----------------
-# Only the validator names the lockbox environment; it starts only by dispatch or schedule; every
+# Only the validator names the lockbox environment, in any letter case; it starts only by dispatch or schedule; every
 # job that names it waits for admission and runs only when something is locked; the key is in two
 # step environments and nowhere else; keyed jobs install by hash, before the key; the run title is
 # the one the merge gate looks for; the verdict runs main's code.
-auxsays/scripts/tests/test_lockbox_workflow_lint.py = 47
+auxsays/scripts/tests/test_lockbox_workflow_lint.py = 50
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

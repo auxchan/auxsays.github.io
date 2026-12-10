@@ -5,11 +5,14 @@ Every step here runs from a checkout of main, never from the candidate, so a can
 how it is admitted, which gate it meets or what counts as a disclosure.
 
   admit       Refuse anything but an owner-dispatched run on main for an open, non-draft pull request
-              from this repository, based on main, at exactly the requested head, opened by the owner,
-              whose every commit the owner authored and committed (GitHub's own account metadata, not
-              a name or email string a commit can claim). Writes keyed=true|false: true only when
-              something is locked at main, at the base or at the candidate. A scheduled run checks
-              main itself. With nothing locked, no job that holds the key runs.
+              from this repository, based on main, at exactly the requested head, opened by the owner.
+              The actor, the triggering actor, the head repository and the pull request's author are
+              authenticated GitHub metadata. The commit check is supplemental: GitHub maps each
+              commit's author and committer EMAIL to an account, so it refuses unknown and foreign
+              emails, but a commit can claim the owner's email. Writes keyed=true|false: true only
+              when something is locked at main, at the base or at the candidate, and then only when
+              the `lockbox` environment exists and only main can deploy to it. A scheduled run
+              checks main itself. With nothing locked, no job that holds the key runs.
   gate        The merge-time trust rule (lockbox.gate_check) between main and the candidate.
   scan-files  Look for the key in files a keyed step leaves behind (the step summary, the receipt) in
               the forms a log could carry it: as is, base64, hex and Python repr. A hit empties the
@@ -44,6 +47,7 @@ KEY_ENVS = ("AUXSAYS_LOCKBOX_KEY", "AUXSAYS_LOCKBOX_KEY_NEXT")
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 MIN_NEEDLE = 16
 PASS, REFUSED, ERROR = 0, 1, 2
+ENVIRONMENT = "lockbox"
 
 
 class NotFound(RuntimeError):
@@ -64,7 +68,9 @@ def gh_api(path: str, *, raw: bool = False):
                           capture_output=True, text=not raw)
     if proc.returncode != 0:
         err = proc.stderr if isinstance(proc.stderr, str) else proc.stderr.decode("utf-8", "replace")
-        kind = NotFound if "(HTTP 404)" in err else RuntimeError
+        # Only a plain "Not Found" means absent. Any other 404 (an unresolvable ref says "No commit
+        # found for the ref") is an error, never "nothing locked there".
+        kind = NotFound if "Not Found (HTTP 404)" in err else RuntimeError
         raise kind(f"gh api {path.split('?')[0]} failed")
     return proc.stdout if raw else json.loads(proc.stdout or "null")
 
@@ -90,8 +96,10 @@ def pull_errors(pull: dict, *, repo: str, sha: str) -> list[str]:
 
 def commit_errors(compare: dict) -> list[str]:
     """Every commit between the base and the head must carry the owner's account as author and as
-    committer. Accounts come from GitHub's verified email mapping; a commit with an unknown email has
-    no account, and that refuses too."""
+    committer. Accounts come from GitHub's mapping of the commit's email to a verified account email;
+    a commit with an unknown email has no account, and that refuses too. This is supplemental: a
+    commit can claim the owner's email, so the authenticated checks are the actors, the head
+    repository and the pull request's author."""
     commits = compare.get("commits")
     total = compare.get("total_commits")
     if compare.get("status") != "ahead" or not isinstance(commits, list) or not isinstance(total, int):
@@ -105,6 +113,32 @@ def commit_errors(compare: dict) -> list[str]:
         if bad:
             errors.append(f"commit {str(c.get('sha'))[:12]}: {' and '.join(bad)} is not the owner's account")
     return errors
+
+
+def environment_errors(api, repo: str) -> list[str]:
+    """The `lockbox` environment must exist and only main may deploy to it, before any job is keyed
+    into it: GitHub creates a missing environment unprotected when a job names it, and an
+    environment open to every branch would hand its secret to any branch's workflow."""
+    try:
+        doc = api(f"repos/{repo}/environments/{ENVIRONMENT}")
+    except NotFound:
+        return [f"the {ENVIRONMENT} environment does not exist; the owner creates it, main only, first"]
+    policy = doc.get("deployment_branch_policy") if isinstance(doc, dict) else None
+    if not isinstance(policy, dict):
+        return [f"the {ENVIRONMENT} environment lets every branch deploy; restrict it to main"]
+    if policy.get("custom_branch_policies") is True and policy.get("protected_branches") is False:
+        listed = api(f"repos/{repo}/environments/{ENVIRONMENT}/deployment-branch-policies?per_page=100")
+        rules = [(p.get("name"), p.get("type", "branch")) for p in (listed.get("branch_policies") or [])]
+        if listed.get("total_count") == 1 and rules == [("main", "branch")]:
+            return []
+        return [f"the {ENVIRONMENT} environment's branch policy is not exactly main"]
+    if policy.get("protected_branches") is True and policy.get("custom_branch_policies") is False:
+        branches = api(f"repos/{repo}/branches?protected=true&per_page=100")
+        names = sorted(str(b.get("name")) for b in branches) if isinstance(branches, list) else None
+        if names == ["main"]:
+            return []
+        return [f"the {ENVIRONMENT} environment admits protected branches other than main"]
+    return [f"the {ENVIRONMENT} environment's branch policy is unreadable"]
 
 
 def trust_names(raw: bytes | None, parse) -> tuple[frozenset, frozenset] | None:
@@ -137,6 +171,8 @@ def admit(env: dict, *, api=gh_api, main_tree: Path, parse=None) -> tuple[bool, 
     trusts = {"main": trust_names(main_raw, parse)}
     if event == "schedule":
         keyed, refusals = keyed_decision(trusts)
+        if keyed and not refusals:
+            refusals = environment_errors(api, repo)
         return (keyed and not refusals), refusals
     if event != "workflow_dispatch":
         return False, [f"event {event or '?'} is not admitted"]
@@ -165,6 +201,8 @@ def admit(env: dict, *, api=gh_api, main_tree: Path, parse=None) -> tuple[bool, 
             raw = None
         trusts[where] = trust_names(raw, parse)
     keyed, refusals = keyed_decision(trusts)
+    if keyed and not refusals:
+        refusals = environment_errors(api, repo)
     return (keyed and not refusals), refusals
 
 

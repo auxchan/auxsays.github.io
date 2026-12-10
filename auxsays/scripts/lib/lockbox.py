@@ -26,6 +26,8 @@ nothing else: no key, ciphertext, source or path. Under CI the runner sets
 ``AUXSAYS_LOCKBOX_CI_SENTINEL=1`` and names a per-suite file in ``AUXSAYS_LOCKBOX_SIDECAR``; every
 LockboxError then appends ``<code> <module>`` to that file when it is created, whether or not
 anything catches it, so a suite whose own code swallows the error still cannot pass silently.
+Both are read once, when this module is imported, so a suite that later empties its environment
+does not switch recording off.
 
 With the trust file as shipped (no locked and no shadow modules, no blobs) ``install()`` adds no
 import hook and nothing here changes how any module is found or read.
@@ -61,6 +63,10 @@ SHADOW_FORCE_ENV = "AUXSAYS_LOCKBOX_SHADOW_FORCE"
 SENTINEL_ENV = "AUXSAYS_LOCKBOX_CI_SENTINEL"
 SIDECAR_ENV = "AUXSAYS_LOCKBOX_SIDECAR"
 KEY_ENVS = (KEY_ENV, KEY_ENV_NEXT)
+# The CI record switch is read ONCE, when this module is first imported (lib/__init__ imports it
+# before any suite code that imports lib runs). A suite that later clears, filters or rewrites its
+# environment therefore cannot turn recording off for the rest of its run.
+_CI_SIDECAR = (os.environ.get(SIDECAR_ENV) or None) if os.environ.get(SENTINEL_ENV) == "1" else None
 
 _HEX64 = re.compile(r"[0-9a-f]{64}\Z")
 _HEX40 = re.compile(r"[0-9a-f]{40}\Z")
@@ -96,10 +102,11 @@ def _record(code: str, module: str | None) -> None:
     and remembers which file it was. A sidecar that is gone, replaced, truncated or missing that
     line afterwards reads as a ``sidecar_removed`` record, so deleting or emptying it does not erase
     what was written here. It is not a boundary against code that reads the file and rewrites it in
-    place: that code runs in this process, and the protected validator is the backstop for it."""
-    if os.environ.get(SENTINEL_ENV) != "1":
-        return
-    target = os.environ.get(SIDECAR_ENV)
+    place: that code runs in this process, and the protected validator is the backstop for it.
+
+    The switch and the file name are the ones captured at import (``_CI_SIDECAR``), not the
+    environment as it is now."""
+    target = _CI_SIDECAR
     if not target:
         return
     try:
