@@ -61,6 +61,7 @@ SWITCH_OWNERS = {
     "tests/test_lockbox_ci_semantics.py": "a lock-box suite",
     "tests/test_lockbox_hardening.py": "this check",
     "tests/test_lockbox_runner_isolation.py": "a lock-box suite",
+    "tests/test_lockbox_disclosure_scan.py": "a lock-box suite",
 }
 # Files that may NAME a switch in one constant, to classify it, and nowhere else.
 SWITCH_CLASSIFIERS = {"tests/test_owned_method_lifecycle.py": "LOCKBOX"}

@@ -57,6 +57,13 @@ for p in (SCRIPTS, TESTS):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))
 
+# This suite reads a sealed module without its key on purpose (the scan must then fail, never pass on
+# nothing); those errors are its subject, not a locked module failing to load, so they must not reach
+# the CI runner's sidecar for this suite.
+for _name in ("AUXSAYS_LOCKBOX_CI_SENTINEL", "AUXSAYS_LOCKBOX_SIDECAR", "AUXSAYS_LOCKBOX_KEY",
+              "AUXSAYS_LOCKBOX_KEY_NEXT", "AUXSAYS_LOCKBOX_PLAINTEXT_DIR", "AUXSAYS_LOCKBOX_SHADOW_FORCE"):
+    os.environ.pop(_name, None)
+
 from lib import lockbox as lb  # noqa: E402
 from lib import lockbox_disclosure as D  # noqa: E402
 
