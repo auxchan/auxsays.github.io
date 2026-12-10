@@ -9,12 +9,16 @@ name: lockbox validation
 # and the `lockbox` environment is never entered. That environment (owner approval, main only)
 # must exist before the trust file lists anything.
 #
+# Dispatch only, for now: do not dispatch this workflow before the protected `lockbox` environment
+# exists. GitHub creates a missing environment, unprotected, when a workflow that references it
+# runs, so there is no schedule while nothing is locked. The daily run on main arrives with the
+# first locked module, after the owner has created that environment.
+#
 # Who can start it: only the owner, by dispatch from main, for a same-repository pull request the
 # owner opened. As a supplemental check, GitHub's email-to-account mapping must attribute every commit
 # to the owner's account (a commit can claim an email, so this is not the authenticated part).
 # `admit` checks all of that from main's code before any job holds the key, and, when it would key a
-# job, that the `lockbox` environment exists and only main can deploy to it. The daily scheduled run
-# validates main.
+# job, that the `lockbox` environment exists and only main can deploy to it.
 #
 # A red run vetoes its head in guarded_merge.py until that same run is re-run green: a new dispatch
 # does not clear it. Re-run the failed run (for example after a transient log read) rather than
@@ -23,7 +27,7 @@ name: lockbox validation
 # The run title binds the run to the pull request and head; guarded_merge.py matches on it, on the
 # workflow path, the dispatch event, the main branch and the triggering account.
 run-name: >-
-  ${{ github.event_name == 'schedule' && 'lockbox-validation daily main' || format('lockbox-validation pr-{0} {1}', inputs.pr, inputs.sha) }}
+  ${{ format('lockbox-validation pr-{0} {1}', inputs.pr, inputs.sha) }}
 
 on:
   workflow_dispatch:
@@ -36,8 +40,6 @@ on:
         description: the pull request's head commit (40 hex)
         required: true
         type: string
-  schedule:
-    - cron: "41 5 * * *"
 
 permissions: {}
 
@@ -204,7 +206,7 @@ jobs:
 
   # No environment, no key. The verdict is main's code judging the candidate's receipts, so a
   # candidate cannot decide its own verdict. A dispatch with nothing locked is red: it validated
-  # nothing. A scheduled run with nothing locked is green.
+  # nothing.
   verdict:
     needs: [admit, shard, log-scan]
     if: always()
@@ -217,13 +219,11 @@ jobs:
         env:
           KEYED: ${{ needs.admit.outputs.keyed }}
           ADMIT_RESULT: ${{ needs.admit.result }}
-          EVENT: ${{ github.event_name }}
         run: |
           if [ "$ADMIT_RESULT" != "success" ]; then
             echo "::error::admission concluded '$ADMIT_RESULT'"; exit 1
           fi
           if [ "$KEYED" = "true" ]; then exit 0; fi
-          if [ "$EVENT" = "schedule" ]; then echo "nothing is locked on main; nothing to validate"; exit 0; fi
           echo "::error::nothing is locked at main, the base or the candidate; this run validates nothing"
           exit 1
 

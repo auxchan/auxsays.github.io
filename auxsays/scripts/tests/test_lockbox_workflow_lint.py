@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Lint for every workflow that can come near the lock-box key.
 
-GitHub creates an unprotected environment the first time a running job names it, so no job may name
-the `lockbox` environment and be able to run before the owner has created and protected it. W1
-proves that from the workflow files: only the validator names the environment, nothing but a
-dispatch or the daily schedule starts it, and every job that names it waits for `admit` and runs
-only when admit found something locked, which with the trust file in this tree it does not.
+GitHub creates a missing environment, unprotected, when a workflow that references it runs, so no
+workflow that names the `lockbox` environment may start on its own before the owner has created and
+protected it. W1 proves that from the workflow files: only the validator names the environment,
+nothing but the owner's dispatch starts it while nothing is locked (a schedule is allowed only once
+something is), and every job that names it waits for `admit` and runs only when admit found
+something locked, which with the trust file in this tree it does not.
 
 W2 is where the key may be. W3 is what the keyed jobs may execute. W4 binds the validator to the
 merge gate and to main's code.
@@ -78,10 +79,12 @@ def load_module(name: str, path: Path):
     return mod
 
 
-def lint_reachability(doc: dict) -> list[str]:
-    """Every reason a job naming the environment could run while nothing is locked."""
+def lint_reachability(doc: dict, nothing_locked: bool = True) -> list[str]:
+    """Every reason a job naming the environment could run while nothing is locked. While nothing is
+    locked the validator is dispatch-only: a schedule would reference the environment before the
+    owner has created it."""
     errs = []
-    bad = triggers(doc) - {"workflow_dispatch", "schedule"}
+    bad = triggers(doc) - ({"workflow_dispatch"} if nothing_locked else {"workflow_dispatch", "schedule"})
     if bad:
         errs.append(f"triggers {sorted(bad)}")
     jobs = doc.get("jobs") or {}
@@ -118,20 +121,19 @@ def run_suite() -> int:
           naming == [f"{VALIDATOR.name}:log-scan", f"{VALIDATOR.name}:shard"], str(naming))
     check("W1.2 no environment name is an expression, which could resolve to lockbox",
           not any("${{" in env_of(job) for d in docs.values() for job in (d.get("jobs") or {}).values()))
-    errs = lint_reachability(v)
-    check("W1.3 the validator starts only by dispatch or schedule, and every keyed job waits for "
-          "admit and runs only on keyed == 'true'", not errs, "; ".join(errs))
+    lv = load_module("auxsays_lockbox_validation_lint", SCRIPTS / "ci" / "lockbox_validation.py")
+    lb = lv.load_lockbox()
+    # A malformed trust file counts as nothing locked here: the stricter rule.
+    nothing_locked = not lb.protected_names(lb.read_trust())
+    errs = lint_reachability(v, nothing_locked)
+    check("W1.3 the validator starts only by dispatch (a schedule only once something is locked), and "
+          "every keyed job waits for admit and runs only on keyed == 'true'", not errs, "; ".join(errs))
     check("W1.4 no pull_request_target, workflow_run or workflow_call anywhere names the key",
           not any(triggers(d) & {"pull_request_target", "workflow_run", "workflow_call"}
                   and "AUXSAYS_LOCKBOX_KEY" in texts[wf] for wf, d in docs.items()))
-    lv = load_module("auxsays_lockbox_validation_lint", SCRIPTS / "ci" / "lockbox_validation.py")
-    lb = lv.load_lockbox()
     shipped = (SCRIPTS / "lib" / "lockbox_trust.json").read_bytes()
-    keyed, refusals = lv.admit({"GITHUB_REF": "refs/heads/main", "GITHUB_EVENT_NAME": "schedule"},
-                               main_tree=ROOT, parse=lb.parse_trust)
-    check("W1.5 with the trust file in this tree, the daily run's admit writes keyed=false",
-          keyed is False and not refusals and lb.protected_names(lb.read_trust()) == set(),
-          f"{keyed} {refusals}")
+    check("W1.5 with the trust file in this tree nothing is locked, and the validator has no schedule",
+          lb.protected_names(lb.read_trust()) == set() and "schedule" not in triggers(v), str(triggers(v)))
     empty = lv.trust_names(shipped, lb.parse_trust)
     check("W1.6 nothing locked at main, base or candidate is keyed=false",
           lv.keyed_decision({"main": empty, "base": empty, "candidate": (frozenset(), frozenset())})
@@ -140,6 +142,8 @@ def run_suite() -> int:
     for label, mutate in (
             ("a push trigger", lambda d: d.setdefault("on", {}).update({"push": None})),
             ("a pull_request trigger", lambda d: d.setdefault("on", {}).update({"pull_request": None})),
+            ("a schedule while nothing is locked",
+             lambda d: d.setdefault("on", {}).update({"schedule": [{"cron": "41 5 * * *"}]})),
             ("a keyed job without the condition", lambda d: d["jobs"]["shard"].pop("if", None)),
             ("a keyed job with an always-true condition",
              lambda d: d["jobs"]["log-scan"].update({"if": "always()"})),
@@ -157,6 +161,10 @@ def run_suite() -> int:
         check(f"W1.7 the lint refuses {label}", bool(lint_reachability(d)))
     check("W1.8 a job in any workflow naming `Lockbox` or {name: LOCKBOX} counts as naming the environment",
           env_of({"environment": "Lockbox"}) == ENV_NAME and env_of({"environment": {"name": "LOCKBOX"}}) == ENV_NAME)
+    later = json.loads(json.dumps({("on" if k is True else k): val for k, val in v.items()}))
+    later.setdefault("on", {}).update({"schedule": [{"cron": "41 5 * * *"}]})
+    check("W1.9 once something is locked, the same lint allows the daily schedule",
+          lint_reachability(later, nothing_locked=False) == [], str(lint_reachability(later, nothing_locked=False)))
 
     print()
     print("=" * 92)

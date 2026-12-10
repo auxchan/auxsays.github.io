@@ -12,7 +12,8 @@ how it is admitted, which gate it meets or what counts as a disclosure.
               emails, but a commit can claim the owner's email. Writes keyed=true|false: true only
               when something is locked at main, at the base or at the candidate, and then only when
               the `lockbox` environment exists and only main can deploy to it. A scheduled run
-              checks main itself. With nothing locked, no job that holds the key runs.
+              checks main itself; the workflow has no schedule until something is locked. With
+              nothing locked, no job that holds the key runs.
   gate        The merge-time trust rule (lockbox.gate_check) between main and the candidate.
   scan-files  Look for the key in files a keyed step leaves behind (the step summary, the receipt) in
               the forms a log could carry it: as is, base64, hex and Python repr. A hit empties the

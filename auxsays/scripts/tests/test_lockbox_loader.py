@@ -329,7 +329,8 @@ def import_behaviour(tmp: Path) -> None:
           "lockbox:plaintext_mode_refused:lib.secretmod" in proc.stderr, proc.stderr[-200:])
     proc = child(b, "import os\nimport lib.secretmod as m\nenv = finder.child_env({})\n"
                     "print(m.answer(), sorted(env), env.get('AUXSAYS_LOCKBOX_KEY_NEXT') == os.environ.get('X_K'))\n",
-                 env={"AUXSAYS_LOCKBOX_KEY_NEXT": b.key, "X_K": b.key})
+                 # Recording off in this child: under CI, child_env would also hand on the runner's switch.
+                 env={"AUXSAYS_LOCKBOX_KEY_NEXT": b.key, "X_K": b.key, "AUXSAYS_LOCKBOX_CI_SENTINEL": ""})
     check("B13 child_env hands each key on under the name it arrived in (a rotation-slot key stays "
           "in the rotation slot)", proc.stdout.split() == ["42", "['AUXSAYS_LOCKBOX_KEY_NEXT']", "True"],
           proc.stdout + proc.stderr[-300:])

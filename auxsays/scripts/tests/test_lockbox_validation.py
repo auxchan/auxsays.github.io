@@ -209,12 +209,12 @@ def run_suite() -> int:
           keyed is False and any("shadow" in r for r in refusals), str(refusals))
     sched = env(GITHUB_EVENT_NAME="schedule", GITHUB_ACTOR="", GITHUB_TRIGGERING_ACTOR="", PR="", SHA="")
     (keyed, refusals), api = admit(sched)
-    check("V2.7 the daily run with nothing locked on main: keyed=false, no API call",
+    check("V2.7 a scheduled run (the workflow has none until something is locked) with nothing locked on main: keyed=false, no API call",
           keyed is False and not refusals and api.calls == [])
     (keyed, refusals), _ = admit(sched, main=main_locked)
-    check("V2.8 the daily run with something locked on main: keyed", keyed is True and not refusals)
+    check("V2.8 a scheduled run with something locked on main: keyed", keyed is True and not refusals)
     (keyed, refusals), _ = admit(sched, main=tree("main-shadow", trust(shadow=["lib.rules"])))
-    check("V2.9 the daily run refuses a shadow module too", keyed is False and refusals)
+    check("V2.9 a scheduled run refuses a shadow module too", keyed is False and refusals)
     (keyed, refusals), api = admit(api=Api(lv, files={BASE: trust(), SHA: trust()}))
     check("V2.10 nothing locked: the environment is not even read",
           keyed is False and not refusals and not any("environments" in c for c in api.calls), str(api.calls))
@@ -238,7 +238,7 @@ def run_suite() -> int:
         (keyed, refusals), _ = admit(api=Api(lv, files=locked_files, **kw))
         check(f"V2.11 keyed work is refused: {label}", keyed is False and refusals, str(refusals))
         (keyed, refusals), _ = admit(sched, api=Api(lv, **kw), main=main_locked)
-        check(f"V2.12 the daily run is refused too: {label}", keyed is False and refusals, str(refusals))
+        check(f"V2.12 a scheduled run is refused too: {label}", keyed is False and refusals, str(refusals))
     (keyed, refusals), _ = admit(api=Api(lv, files=locked_files, protected=({"name": "main"},), environment={
         "name": "lockbox", "deployment_branch_policy": {"protected_branches": True, "custom_branch_policies": False}}))
     check("V2.13 protected branches, when main is the only protected branch, is keyed", keyed and not refusals,
@@ -259,6 +259,13 @@ def run_suite() -> int:
         lv.subprocess.run = real_run
     check("V2.14 only a plain Not Found is absence; an unresolvable ref is an error, not 'nothing locked'",
           kinds == {"absent": "NotFound", "unresolvable": "RuntimeError"}, str(kinds))
+    import yaml
+    wf = yaml.safe_load((ROOT / ".github" / "workflows" / "lockbox-validation.yml").read_text(encoding="utf-8")) or {}
+    on = wf.get("on", wf.get(True)) or {}  # YAML 1.1 reads a bare `on:` key as True
+    on = {on} if isinstance(on, str) else set(on)
+    check("V2.15 while nothing is locked in this tree the validator is dispatch-only: no scheduled run "
+          "references the environment before the owner has created it",
+          bool(lb.protected_names(lb.read_trust()) or on == {"workflow_dispatch"}), str(sorted(on)))
 
     print()
     print("=" * 92)

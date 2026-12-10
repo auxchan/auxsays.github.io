@@ -116,6 +116,13 @@ def _record(code: str, module: str | None) -> None:
         pass
 
 
+def _ci_switch_env() -> dict:
+    """The CI record switch as captured at import, for a child process. A suite that wiped or rebuilt
+    its environment after the import still hands its children the runner's sidecar, so a child's
+    error is recorded too. Empty outside CI, so a child's environment is then exactly what it was."""
+    return {SENTINEL_ENV: "1", SIDECAR_ENV: _CI_SIDECAR} if _CI_SIDECAR else {}
+
+
 # ------------------------------------------------------------------------------------- primitives
 def _suite():
     from cryptography.hazmat.primitives import hpke
@@ -379,6 +386,7 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
     def child_env(self, base: dict | None = None) -> dict:
         """The one sanctioned way to hand the key to a child process."""
         env = dict(os.environ if base is None else base)
+        env.update(_ci_switch_env())
         env.update(self._key_env)  # each value under the name it arrived in
         return env
 
@@ -532,7 +540,11 @@ def install(scripts_dir: Path = SCRIPTS_DIR) -> LockboxFinder | None:
 
 def child_env(base: dict | None = None) -> dict:
     f = _installed()
-    return f.child_env(base) if f else dict(os.environ if base is None else base)
+    if f:
+        return f.child_env(base)
+    env = dict(os.environ if base is None else base)
+    env.update(_ci_switch_env())
+    return env
 
 
 def served_source(script_rel: str, scripts_dir: Path = SCRIPTS_DIR) -> str | None:
