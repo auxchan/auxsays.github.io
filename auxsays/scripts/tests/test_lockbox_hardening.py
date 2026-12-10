@@ -60,6 +60,7 @@ SWITCH_OWNERS = {
     "tests/test_lockbox_loader.py": "a lock-box suite",
     "tests/test_lockbox_ci_semantics.py": "a lock-box suite",
     "tests/test_lockbox_hardening.py": "this check",
+    "tests/test_lockbox_runner_isolation.py": "a lock-box suite",
 }
 # Files that may NAME a switch in one constant, to classify it, and nowhere else.
 SWITCH_CLASSIFIERS = {"tests/test_owned_method_lifecycle.py": "LOCKBOX"}
@@ -131,7 +132,7 @@ def _over_environ(it) -> bool:
     return _is_environ(it)
 
 
-def _switch_filter(comp) -> list[bool | None]:
+def _switch_filter(comp, consts=None) -> list[bool | None]:
     """For each switch name, whether a one-generator comprehension's ``if`` filter lets it through:
     True or False, or None when the filter cannot be judged. The filter is evaluated on that name over
     a small, side-effect-free part of Python (constants, the key, and/or/not, in/==, any/all over a
@@ -177,17 +178,17 @@ def _switch_filter(comp) -> list[bool | None]:
     out: list[bool | None] = []
     for name in SWITCH_NAMES:
         try:
-            out.append(all(bool(ev(cond, {target.id: name})) for cond in gen.ifs))
+            out.append(all(bool(ev(cond, {**(consts or {}), target.id: name})) for cond in gen.ifs))
         except (_Unknown, TypeError, ValueError):
             out.append(None)
     return out
 
 
-def _filter_keeps_switches(comp) -> bool:
+def _filter_keeps_switches(comp, consts=None) -> bool:
     """A comprehension over the environment keeps the switches only when its filter provably lets
     every switch name through; an allow-list, or a filter that cannot be judged, drops them."""
     return (len(comp.generators) == 1 and _over_environ(comp.generators[0].iter)
-            and all(r is True for r in _switch_filter(comp)))
+            and all(r is True for r in _switch_filter(comp, consts)))
 
 
 def _collects_switch(value) -> bool:
@@ -211,7 +212,7 @@ def _built_env(env) -> bool:
             and (not env.args or isinstance(env.args[0], (ast.Dict, ast.DictComp)) or _is_environ(env.args[0])))
 
 
-def _copies_environ(env) -> bool:
+def _copies_environ(env, consts=None) -> bool:
     """A built child environment that starts from the whole current environment: ``{**os.environ, ...}``,
     ``dict(os.environ, ...)``, a snapshot, or a comprehension over it whose filter keeps the switches.
     One value read out of the environment (``{'PATH': os.environ['PATH']}``) is not a copy."""
@@ -220,9 +221,9 @@ def _copies_environ(env) -> bool:
     if isinstance(env, ast.Dict):
         return any(k is None and (_is_environ(v) or _snapshot(v)) for k, v in zip(env.keys, env.values))
     if isinstance(env, ast.DictComp):
-        return _filter_keeps_switches(env)
+        return _filter_keeps_switches(env, consts)
     if isinstance(env, ast.Call) and getattr(env.func, "id", None) == "dict" and env.args:
-        return _is_environ(env.args[0]) or _copies_environ(env.args[0])
+        return _is_environ(env.args[0]) or _copies_environ(env.args[0], consts)
     return False
 
 
@@ -258,6 +259,7 @@ def env_wipes(rel: str, text: str) -> list[int]:
         return []
     tree = ast.parse(text)
     spawn_module = _spawn_resolver(tree)
+    consts = _module_constants(tree)
     hits: set[int] = set()
     snapshots: set[str] = set()
     derived: set[str] = set()  # names bound to something that can hold a switch name
@@ -307,10 +309,53 @@ def env_wipes(rel: str, text: str) -> list[int]:
                     hits.add(n.lineno)
         if isinstance(node, ast.Call) and spawn_module(node.func) == "subprocess":
             env = next((k.value for k in node.keywords if k.arg == "env"), None)
-            if (env is not None and _built_env(env) and not _copies_environ(env)
+            if isinstance(env, ast.Name):
+                env = _bound_value(tree, node, env.id)  # `e = {...}; run(..., env=e)`
+            if (env is not None and _built_env(env) and not _copies_environ(env, consts)
                     and "child_env(" not in ast.unparse(env)):
                 hits.add(node.lineno)
     return sorted(hits)
+
+
+def _module_constants(tree) -> dict:
+    """Module-level names bound exactly once, at the top level, to a literal tuple, list or set of strings
+    (``_SKIP = ("GIT_DIR", ...)``), so a filter such as ``k not in _SKIP`` can be judged. A name bound
+    anywhere else as well, or to anything else, stays unknown."""
+    counts: dict[str, int] = {}
+    for node in ast.walk(tree):
+        if isinstance(node, (ast.Assign, ast.AnnAssign, ast.AugAssign)):
+            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+            for t in targets:
+                for n in ast.walk(t):
+                    if isinstance(n, ast.Name):
+                        counts[n.id] = counts.get(n.id, 0) + 1
+    out: dict = {}
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+            v = node.value
+            if (isinstance(v, (ast.Tuple, ast.List, ast.Set)) and counts.get(node.targets[0].id) == 1
+                    and all(isinstance(e, ast.Constant) and isinstance(e.value, str) for e in v.elts)):
+                out[node.targets[0].id] = tuple(e.value for e in v.elts)
+    return out
+
+
+def _bound_value(tree, call, name: str):
+    """The value last bound to ``name`` before ``call``, in the innermost function holding the call (or
+    the module): the mapping a child gets when it is built first and passed by name. None when unknown."""
+    scope = tree
+    for node in ast.walk(tree):
+        if (isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef))
+                and node.lineno <= call.lineno <= (node.end_lineno or node.lineno)
+                and (scope is tree or node.lineno > scope.lineno)):
+            scope = node
+    best = None
+    for node in ast.walk(scope):
+        if isinstance(node, (ast.Assign, ast.AnnAssign)) and node.value is not None and node.lineno < call.lineno:
+            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+            if any(isinstance(t, ast.Name) and t.id == name for t in targets) and (
+                    best is None or node.lineno > best.lineno):
+                best = node
+    return best.value if best is not None else None
 
 
 # ------------------------------------------------------------------------ H6: unrouted spawn sites
@@ -541,15 +586,21 @@ def run_suite() -> int:
             "    del os.environ[k]\n",
         "an aliased subprocess with an environment built from nothing":
             "import subprocess as sp\nsp.run(['python'], env={'PATH': '/bin'})\n",
-        "a child env from a comprehension that filters out AUXSAYS_*":
+        "a child env filtered of AUXSAYS_*, inline and bound to a name before the call": (
             "import os, subprocess\nsubprocess.run(['python'], env={k: v for k, v in os.environ.items() "
             "if not k.startswith('AUXSAYS_')})\n",
-        "a child env from an allow-list comprehension":
+            "import os, subprocess\ndef go():\n    e = {k: v for k, v in os.environ.items() "
+            "if not k.startswith('AUXSAYS_')}\n    subprocess.run(['python'], env=e)\n"),
+        "a child env from an allow-list comprehension, inline and over a module-level tuple": (
             "import os, subprocess\nsubprocess.run(['python'], env={k: v for k, v in os.environ.items() "
             "if k in ('PATH', 'HOME')})\n",
+            "import os, subprocess\n_KEEP = ('PATH', 'HOME')\nsubprocess.run(['python'], "
+            "env={k: v for k, v in os.environ.items() if k in _KEEP})\n"),
     }
     for label, src in flagged.items():
-        check(f"H5.6 caught: {label}", env_wipes("tests/test_x.py", src) != [], src)
+        srcs = src if isinstance(src, tuple) else (src,)
+        check(f"H5.6 caught: {label}", all(env_wipes("tests/test_x.py", s) != [] for s in srcs),
+              str([env_wipes("tests/test_x.py", s) for s in srcs]))
     accepted = {
         "clear() then restoring the snapshot":
             "import os\nsaved = dict(os.environ)\nos.environ.clear()\nos.environ.update(saved)\n",
@@ -559,18 +610,26 @@ def run_suite() -> int:
         "popping named keys": "import os\nfor k in ('A', 'B'):\n    os.environ.pop(k, None)\n",
         "a child on a copy of the environment":
             "import os, subprocess\nsubprocess.run(['python'], env={**os.environ, 'X': '1'})\n",
-        "a child on dict(os.environ, X=1)":
+        "a child on dict(os.environ, X=1), inline and bound to a name before the call": (
             "import os, subprocess\nsubprocess.run(['python'], env=dict(os.environ, X='1'))\n",
-        "a child env filtered by names that are not the switches":
+            "import os, subprocess\ne = {'PATH': '/bin'}\ndef go():\n    e = dict(os.environ, X='1')\n"
+            "    subprocess.run(['python'], env=e)\n"),
+        "a child env filtered by names that are not the switches, inline and with a module-level tuple": (
             "import os, subprocess\nsubprocess.run(['python'], env={k: v for k, v in os.environ.items()\n"
             "    if 'OPENAI' not in k and not k.endswith('_API_KEY')})\n",
+            "import os, subprocess\n_SKIP = ('GIT_DIR', 'GIT_WORK_TREE')\ndef go():\n"
+            "    e = {k: v for k, v in os.environ.items()\n"
+            "         if k not in _SKIP and 'OPENAI' not in k and not k.endswith('_API_KEY')}\n"
+            "    subprocess.run(['python'], env=e)\n"),
         "patch.dict without clear": "import os\nfrom unittest import mock\nmock.patch.dict(os.environ, {'X': '1'})\n",
         "keys collected by a filter that leaves the switches out, then popped":
             "import os\nai = [k for k in os.environ if any(t in k.upper() for t in ('OPENAI', 'GEMINI'))]\n"
             "saved = {k: os.environ.pop(k) for k in ai}\n",
     }
     for label, src in accepted.items():
-        check(f"H5.7 accepted: {label}", env_wipes("tests/test_x.py", src) == [], str(env_wipes("tests/test_x.py", src)))
+        srcs = src if isinstance(src, tuple) else (src,)
+        check(f"H5.7 accepted: {label}", all(env_wipes("tests/test_x.py", s) == [] for s in srcs),
+              str([env_wipes("tests/test_x.py", s) for s in srcs]))
     sidecar = tmp / "wipe.sidecar"
     sidecar.write_text("", encoding="utf-8")
     import subprocess as sp

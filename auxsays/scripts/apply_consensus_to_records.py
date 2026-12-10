@@ -34,6 +34,7 @@ from patch_collectors.base import (
 from lib import evidence_facts, live_eligibility, maturity, monitoring_health, verdict_projection, verdict_reasons
 from lib import davinci_release_line
 from lib.log_redaction import log_safe
+from lib.acquisition_methods import source_health_rows
 from lib.report_counts import EvidenceStoreError, load_evidence_store
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -734,7 +735,11 @@ def _public_source_limitations(pid: str, ver: str, rows: list[dict[str, Any]], c
     # version-only product keeps the exact identity it had -- proven no-op across all 304 live
     # method-health identities. Branching on the product here would duplicate that one decision.
     target = patch_key(pid, ver, build)
-    method_rows = [row for row in _load_method_health_rows() if key_from(row) == target]
+    # The collection runner's own not-collected rows are left out (the shared source_health_rows filter):
+    # no source was checked, so "unavailable during the last check" would describe a check that never
+    # ran. The record stays exactly as its last collected run left it; the monitoring card says it was
+    # not collected.
+    method_rows = [row for row in source_health_rows(_load_method_health_rows()) if key_from(row) == target]
     statuses = {str(row.get("status") or "").strip().lower() for row in method_rows}
     # The monitoring authority's degraded set (stale and manual_review_needed included), not a
     # four-status subset of it: a sentence and the card must not disagree about one patch.

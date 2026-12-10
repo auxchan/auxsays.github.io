@@ -53,6 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import yaml  # noqa: E402
 
 import build_monitoring_projection as official  # noqa: E402
+from lib.acquisition_methods import is_runner_health_row  # noqa: E402
 from lib.monitoring_health import DISABLED, HEALTHY_STATUSES, load_thresholds  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -182,13 +183,40 @@ def community_state(rows: Iterable[Mapping[str, Any]], *, now: datetime, max_age
     healthy status (the per-patch authority's own set: success / no_results) AND ran within the
     published freshness window (`monitoring_max_age_days`) and not in the future. Active methods with
     none of that are `impaired`; no active method at all is `absent`.
+
+    The collection runner's own rows (RUNNER_HEALTH_METHODS) are no method: when the newest of them says
+    the product's last run collected nothing (`not_collected`), the product is `impaired` whatever its
+    methods' last good rows say.
     """
-    newest = _newest_by_method(rows)
+    rows = list(rows)
+    newest = _newest_by_method(r for r in rows if not _is_runner_row(r))
     active = {m: r for m, r in newest.items()
               if str(r.get("status") or "").strip().lower() != DISABLED}
     if not active:
         return "absent"
+    if not_collected(rows, now=now, max_age_days=max_age_days):
+        return "impaired"
     return "operating" if working_methods(active, now=now, max_age_days=max_age_days) else "impaired"
+
+
+def _is_runner_row(row: Mapping[str, Any]) -> bool:
+    return is_runner_health_row(row)  # the one shared test (acquisition_methods.source_health_rows)
+
+
+def not_collected(rows: Iterable[Mapping[str, Any]], *, now: datetime, max_age_days: int) -> bool:
+    """True when the runner recorded, within the freshness window, that this product was not collected
+    (its code could not be loaded), and no method has run for it since. The runner removes those rows
+    once the product is collected again."""
+    rows = list(rows)
+    window = timedelta(days=max_age_days)
+    marks = [at for r in rows if _is_runner_row(r)
+             and str(r.get("status") or "").strip().lower() not in HEALTHY_STATUSES
+             for at in [parse_instant(r.get("last_run"))] if at is not None and at <= now and now - at <= window]
+    if not marks:
+        return False
+    newest_mark = max(marks)
+    return not any(at is not None and at > newest_mark
+                   for r in rows if not _is_runner_row(r) for at in [parse_instant(r.get("last_run"))])
 
 
 def working_methods(newest: Mapping[str, Mapping[str, Any]], *, now: datetime, max_age_days: int) -> set[str]:
@@ -258,7 +286,7 @@ def community_limitation(rows: list[Mapping[str, Any]], *, now: datetime, max_ag
 def collection_measurement(rows: Iterable[Mapping[str, Any]]) -> dict[str, int]:
     """Measured collection, recorded beside the label and never deciding it: summed over the product's
     method-health rows, candidates evaluated and reports accepted, plus active vs configured methods."""
-    rows = list(rows)
+    rows = [r for r in rows if not _is_runner_row(r)]  # the runner's own rows are no method
     newest = _newest_by_method(rows)
     return {
         "methods_configured": len(newest),

@@ -41,6 +41,7 @@ Validated by `auxsays/scripts/tests/test_acquisition_method_registry.py`.
 """
 from __future__ import annotations
 
+from collections.abc import Mapping
 from typing import Any
 from urllib.parse import urlsplit
 
@@ -2633,12 +2634,44 @@ HEALTH_REPORTING_METHODS = frozenset({
 HEALTH_REPORTERS_AWAITING_FIRST_ROW: frozenset[str] = frozenset()
 
 
+# NOT A SOURCE. The collection runner writes this method id itself, never a collector: one `broken` row
+# per patch of a product whose encrypted code could not be loaded, so the product reads as not collected
+# instead of keeping only its last good rows, which would read as fresh. It finds nothing and is no
+# acquisition method, so it is not in METHODS; the health-file validator accepts it and the join below
+# never expects one. The runner removes the rows once that product's code loads again.
+RUNNER_HEALTH_METHODS = frozenset({"locked_code_load"})
+
+
+def is_runner_health_row(row: Any) -> bool:
+    """True for a row the collection runner wrote itself (RUNNER_HEALTH_METHODS), never a source's."""
+    return isinstance(row, Mapping) and str(row.get("method_id") or "").strip() in RUNNER_HEALTH_METHODS
+
+
+def source_health_rows(rows: Any) -> list:
+    """The method-health rows written by sources: the runner's own not-collected rows left out.
+
+    The one filter for every reader that judges a patch from what its sources found: live consensus
+    certification (lib.monitoring_health.certify_monitoring), the record limitation sentence and product
+    coverage. A not-collected row says no source was checked, so it can neither stand for a failing
+    source nor take a live claim away: the records stay exactly as the last collected run left them,
+    until the sources' own rows age out of the freshness window. Only the monitoring card shows it."""
+    return [row for row in rows if not is_runner_health_row(row)]
+
+
+def unregistered_health_methods(emitted: set[str] | frozenset[str]) -> list[str]:
+    """Method ids that have health rows but are no registry entry. The runner's own rows are not
+    sources, so they are never reported here: a committed not-collected row must not fail the suites
+    that read the committed health file."""
+    return sorted(set(emitted) - {m["method_id"] for m in METHODS} - RUNNER_HEALTH_METHODS)
+
+
 def health_join_errors(emitted: set[str] | frozenset[str], *,
                        manual_writers: set[str] | frozenset[str] = frozenset()) -> list[str]:
     """The registry <-> health-file join, both directions, as one function the registry suite and
     an activation rehearsal both call. `emitted` is the set of method ids that have a row."""
     errors: list[str] = []
-    undeclared = sorted(set(emitted) - HEALTH_REPORTING_METHODS - set(manual_writers))
+    undeclared = sorted(set(emitted) - HEALTH_REPORTING_METHODS - set(manual_writers)
+                        - RUNNER_HEALTH_METHODS)
     if undeclared:
         errors.append(f"emitted, undeclared: {undeclared}")
     silent = sorted(HEALTH_REPORTING_METHODS - set(emitted) - HEALTH_REPORTERS_AWAITING_FIRST_ROW)

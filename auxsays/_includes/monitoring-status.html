@@ -93,7 +93,8 @@
 {%- unless m_is_disabled -%}
 {%- if m_ts_ok -%}
 {%- assign mon_has_valid_usable_ts = true -%}
-{%- if m_run_s > mon_latest_s -%}{%- assign mon_latest_s = m_run_s -%}{%- assign mon_latest_raw = m_run_raw -%}{%- endif -%}
+{%- comment -%}The collection runner's own not-collected row (method locked_code_load) dates a run in which no source was checked, so it never sets the latest evidence run or the "checked" date. It still counts in the ladder above and below, where its broken status keeps the card from reading healthy.{%- endcomment -%}
+{%- if m_run_s > mon_latest_s and m.method_id != 'locked_code_load' -%}{%- assign mon_latest_s = m_run_s -%}{%- assign mon_latest_raw = m_run_raw -%}{%- endif -%}
 {%- if m_run_s >= mon_pub_s -%}
 {%- assign mon_has_post_release_valid = true -%}
 {%- assign m_age_s = mon_now_s | minus: m_run_s -%}
@@ -239,13 +240,20 @@
     {%- elsif m_mid contains 'obs_forum' -%}{%- assign m_family = 'OBS Project forum' -%}
     {%- elsif m_mid contains 'vendor_forum' -%}{%- assign m_family = 'Vendor community forum' -%}
     {%- endif -%}
+    {%- comment -%}NOT COLLECTED. The collection runner writes this row when the product's own collection code could not be loaded for a run: no source was checked, so it says so and dates the attempt, never a check.{%- endcomment -%}
+    {%- if m_mid == 'locked_code_load' -%}
+    {%- assign m_family = 'All community sources' -%}
+    {%- assign m_expl = 'Not collected: this product&rsquo;s collection code could not be loaded, so no source was checked' -%}
+    {%- if m_checked != '' -%}{%- assign m_checked = 'attempted ' | append: m_checked -%}{%- endif -%}
+    {%- elsif m_checked != '' -%}{%- assign m_checked = 'last checked ' | append: m_checked -%}
+    {%- endif -%}
   {%- if m_status2 == 'disabled' -%}
   {%- assign m_family_key = '|' | append: m_family | append: '|' -%}
   {%- unless mon_off_families contains m_family_key -%}{%- assign mon_off_families = mon_off_families | append: m_family_key -%}{%- endunless -%}
   {%- else -%}
   {%- assign m_on_key = '|' | append: m_family | append: '|' -%}
   {%- unless mon_on_families contains m_on_key -%}{%- assign mon_on_families = mon_on_families | append: m_on_key -%}{%- endunless -%}
-  <li class="update-monitoring-method update-monitoring-method--{{ m_status2 | replace: '_', '-' }}"><span class="update-monitoring-method__id">{{ m_family | escape }}</span> <span class="update-monitoring-method__state">{{ m_expl }}</span>{% if m_checked != '' %} <span class="update-monitoring-method__checked">last checked {{ m_checked }}</span>{% endif %}</li>
+  <li class="update-monitoring-method update-monitoring-method--{{ m_status2 | replace: '_', '-' }}"><span class="update-monitoring-method__id">{{ m_family | escape }}</span> <span class="update-monitoring-method__state">{{ m_expl }}</span>{% if m_checked != '' %} <span class="update-monitoring-method__checked">{{ m_checked }}</span>{% endif %}</li>
   {%- endif -%}
   {%- endif -%}
   {%- endfor -%}
