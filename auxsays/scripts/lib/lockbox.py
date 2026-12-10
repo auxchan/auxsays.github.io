@@ -75,6 +75,8 @@ _KID = re.compile(r"[0-9a-f]{16}\Z")
 _PATH = re.compile(r"(?:[A-Za-z_][A-Za-z0-9_]*/)*[A-Za-z_][A-Za-z0-9_]*\.py\Z")
 _TRUST_KEYS = {"verify_keys", "release_floor", "formats", "locked_modules", "shadow_modules"}
 _PRODUCT_KEY = "product_modules"  # optional; see parse_trust
+_BLOCKING_KEY = "disclosure_blocking"  # optional; see parse_trust
+_OPTIONAL_KEYS = {_PRODUCT_KEY, _BLOCKING_KEY}
 _MANIFEST_KEYS = {"format", "release", "key_id", "sig_key_id", "private_commit", "rollback_of", "modules"}
 _ENTRY_KEYS = {"path", "is_package", "blob", "blob_sha256", "source_digest"}
 
@@ -291,9 +293,13 @@ def parse_trust(raw: bytes) -> dict:
     ``product_modules`` is the one optional key: ``{product id: [module names]}``, the locked or shadow
     modules each collected product needs. The collection runner loads them before that product
     fetches anything, so a product whose code cannot be loaded fails before it spends a request. Every
-    name must be locked or shadow. Absent means no product needs one; it is returned as ``{}``."""
+    name must be locked or shadow. Absent means no product needs one; it is returned as ``{}``.
+
+    ``disclosure_blocking`` is the other optional key: the locked modules whose disclosure hits hold
+    output (lib/lockbox_disclosure.py) instead of only being reported. Every name must be locked.
+    Absent means every disclosure check is report-only; it is returned as ``[]``."""
     t = json.loads(raw.decode("utf-8"))
-    if not isinstance(t, dict) or set(t) - {_PRODUCT_KEY} != _TRUST_KEYS:
+    if not isinstance(t, dict) or set(t) - _OPTIONAL_KEYS != _TRUST_KEYS:
         raise ValueError("trust file keys")
     if not isinstance(t["verify_keys"], dict) or not all(
             isinstance(k, str) and _KID.match(k) and isinstance(v, str) for k, v in t["verify_keys"].items()):
@@ -317,6 +323,10 @@ def parse_trust(raw: bytes) -> dict:
             and all(isinstance(n, str) and n in served for n in names) and len(set(names)) == len(names)
             for p, names in products.items()):
         raise ValueError(_PRODUCT_KEY)
+    blocking = t.setdefault(_BLOCKING_KEY, [])
+    if not isinstance(blocking, list) or not all(
+            isinstance(n, str) and n in t["locked_modules"] for n in blocking) or len(set(blocking)) != len(blocking):
+        raise ValueError(_BLOCKING_KEY)
     return t
 
 
@@ -379,9 +389,19 @@ def _drop_warnings(names) -> None:
     Filtered by module name (what `warnings` matches a running frame against), so no other module's
     warnings change. Installed when the finder is made, before anything imports these modules: a
     filter added during an import made inside a caller's own ``warnings.catch_warnings()`` block would
-    be discarded when that block ends, and every later call would warn again."""
+    be discarded when that block ends, and every later call would warn again. The loader adds them
+    again when it runs a module, for a finder that was itself made inside such a block (adding a
+    filter that exists only moves it to the front)."""
     for name in sorted(names):
         warnings.filterwarnings("ignore", module=re.escape(name) + r"\Z")
+
+
+def _drop_syntax_warnings() -> None:
+    """Parsing locked source warns the way compiling it does, quoting the source and naming its line,
+    and the parse happens in the caller (a source scan), outside anything the loader can wrap. So a
+    process that holds locked code shows no syntax warning at all: added when the finder is made (so
+    a caller's own catch_warnings block cannot discard it) and again when source is handed out."""
+    warnings.filterwarnings("ignore", category=SyntaxWarning)
 
 
 class _Loader(importlib.abc.Loader):
@@ -396,7 +416,9 @@ class _Loader(importlib.abc.Loader):
     def exec_module(self, module):
         code, real = self._finder.code_for(self._name)
         module.__file__ = real
-        # (Its warnings were already switched off when the finder was made: see _drop_warnings.)
+        # Its warnings were switched off when the finder was made (see _drop_warnings); switched off
+        # again here in case that finder was made inside a caller's catch_warnings block.
+        _drop_warnings({self._name})
         # A locked module that raises while it runs its own top level fails as `import_failed`, never as
         # the exception it raised: an ImportError would fall into an `except ImportError` fallback, and
         # any traceback would name the module's <lockbox:...> frames. That holds for every exception,
@@ -443,6 +465,8 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
             self.locked = set(self._trust["locked_modules"])
             self.shadow = set(self._trust["shadow_modules"])
         _drop_warnings(self.locked | self.shadow)
+        if self.locked or self.shadow:
+            _drop_syntax_warnings()
 
     def child_env(self, base: dict | None = None) -> dict:
         """The one sanctioned way to hand the key to a child process."""
@@ -459,6 +483,10 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
         if self._trust is None:
             return []
         return list(self._trust[_PRODUCT_KEY].get(product_id, ()))
+
+    def disclosure_blocking(self) -> frozenset[str]:
+        """Locked modules whose disclosure hits hold output; empty (report-only) on a malformed trust."""
+        return frozenset(self._trust[_BLOCKING_KEY]) if self._trust is not None else frozenset()
 
     def serves(self, fullname: str) -> bool:
         if fullname in self.locked:
@@ -613,6 +641,11 @@ def install(scripts_dir: Path = SCRIPTS_DIR) -> LockboxFinder | None:
     return finder
 
 
+def active_finder() -> LockboxFinder | None:
+    """The installed finder, or None when nothing is locked: never installs one."""
+    return _installed()
+
+
 def load_product(product_id: str) -> None:
     """Load every module ``product_id`` needs from the lock box, before its collector runs.
 
@@ -648,7 +681,7 @@ def served_source(script_rel: str, scripts_dir: Path = SCRIPTS_DIR) -> str | Non
     src, _real = finder.plaintext_for(name)
     # A scan parses this text, and parsing warns the way compiling does, quoting the source and its
     # line. A process that has been handed locked source therefore shows no syntax warning.
-    warnings.filterwarnings("ignore", category=SyntaxWarning)
+    _drop_syntax_warnings()
     return src.decode("utf-8")
 
 

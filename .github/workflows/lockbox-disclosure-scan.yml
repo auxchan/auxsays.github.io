@@ -1,0 +1,122 @@
+name: lockbox disclosure scan
+
+# Detection after publication. Once a module is locked, its readable source must not appear anywhere
+# public: this reads main's tree (the encrypted bundle excepted), main's commits since the module was
+# locked within the chosen window, the head of every open pull request, and the logs and artifacts of
+# the runs completed in that window, and looks for copies of the locked modules (whole, reformatted,
+# renamed, excerpted, constants moved into data, base64 or hex). It prints only where: a path or run,
+# a commit, and fingerprint ids, never what matched. Any hit fails the run.
+#
+# Nothing is locked today, so the keyed job is skipped: `admit` writes keyed=false and the `lockbox`
+# environment is never entered.
+#
+# Dispatch only, for now: do not dispatch this workflow before the protected `lockbox` environment
+# exists. GitHub creates a missing environment, unprotected, when a workflow that references it runs,
+# so there is no schedule while nothing is locked. A daily run arrives with the first locked module,
+# after the owner has created that environment.
+run-name: lockbox-disclosure-scan
+
+on:
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: how far back to read commits and runs (hours)
+        required: false
+        default: "26"
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: lockbox-disclosure-scan
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONIOENCODING: "utf-8"
+
+defaults:
+  run:
+    shell: bash --noprofile --norc -eo pipefail {0}
+
+jobs:
+  # No environment, no key: main's admission check against GitHub's own metadata.
+  admit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      keyed: ${{ steps.admit.outputs.keyed }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          path: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Admit the scan
+        id: admit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python main/auxsays/scripts/ci/lockbox_validation.py admit-scan --main-tree main
+
+  # Entered only when admit found something locked at main.
+  scan:
+    needs: admit
+    if: needs.admit.outputs.keyed == 'true'
+    environment: lockbox
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Check out main with its history
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          path: repo
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-pinned dependencies
+        run: |
+          pip install --require-hashes --only-binary=:all: -r repo/auxsays/scripts/requirements-lockbox.txt
+
+      # The token reaches git for this step only, as a request header; nothing is stored.
+      - name: Fetch the open pull-request heads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --paginate --jq '.[].number' \
+            > "$RUNNER_TEMP/open-pulls.txt"
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          while read -r n; do
+            git -C repo -c "http.https://github.com/.extraheader=$auth" fetch --no-tags --quiet origin \
+              "+refs/pull/$n/head:refs/remotes/pull/$n"
+          done < "$RUNNER_TEMP/open-pulls.txt"
+          echo "open pull requests: $(wc -l < "$RUNNER_TEMP/open-pulls.txt")"
+
+      - name: Scan for readable locked code
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HOURS: ${{ inputs.hours }}
+          AUXSAYS_LOCKBOX_KEY: ${{ secrets.AUXSAYS_LOCKBOX_KEY }}
+        run: |
+          python repo/auxsays/scripts/ci/lockbox_validation.py disclosure-scan --repo repo \
+            --hours "${HOURS:-26}" --prs-file "$RUNNER_TEMP/open-pulls.txt"

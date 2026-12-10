@@ -175,10 +175,57 @@ jobs:
           retention-days: 7
           overwrite: true
 
+  # What the candidate adds against its merge base with main, scanned with main's code for readable
+  # copies of locked code (whole, reformatted, renamed, excerpted, constants moved into data, base64
+  # or hex). It prints only where: path, commit and fingerprint ids. Report-only unless main's trust
+  # file lists the module in `disclosure_blocking`; guarded_merge.py requires this job's success.
+  disclosure:
+    needs: admit
+    if: needs.admit.outputs.keyed == 'true'
+    environment: lockbox
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the candidate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ inputs.sha || github.sha }}
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Prove the candidate is the requested commit
+        env:
+          WANT: ${{ inputs.sha || github.sha }}
+        run: test "$(git -C candidate rev-parse HEAD)" = "$WANT"
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Install hash-pinned dependencies
+        run: |
+          pip install --require-hashes --only-binary=:all: -r main/auxsays/scripts/requirements-lockbox.txt
+
+      - name: Scan the change for readable locked code
+        env:
+          AUXSAYS_LOCKBOX_KEY: ${{ secrets.AUXSAYS_LOCKBOX_KEY }}
+        run: python main/auxsays/scripts/ci/lockbox_validation.py disclosure --main-tree main --candidate-tree candidate
+
   # The runner masks the key as written, not encoded. This reads the logs the shards already
   # published and fails on any encoded form, naming only the job and the form.
   log-scan:
-    needs: [admit, shard]
+    needs: [admit, shard, disclosure]
     if: always() && needs.admit.outputs.keyed == 'true'
     environment: lockbox
     runs-on: ubuntu-latest
@@ -208,7 +255,7 @@ jobs:
   # candidate cannot decide its own verdict. A dispatch with nothing locked is red: it validated
   # nothing.
   verdict:
-    needs: [admit, shard, log-scan]
+    needs: [admit, shard, disclosure, log-scan]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -277,11 +324,12 @@ jobs:
         if: needs.admit.outputs.keyed == 'true'
         run: python main/auxsays/scripts/ci/lockbox_validation.py gate --main-tree main --candidate-tree candidate
 
-      - name: Require the shards and the log scan to have succeeded
+      - name: Require the shards, the disclosure scan and the log scan to have succeeded
         if: always() && needs.admit.outputs.keyed == 'true'
         env:
           SHARD_RESULT: ${{ needs.shard.result }}
+          DISCLOSURE_RESULT: ${{ needs.disclosure.result }}
           SCAN_RESULT: ${{ needs.log-scan.result }}
         run: |
-          echo "shards: $SHARD_RESULT; log scan: $SCAN_RESULT"
-          [ "$SHARD_RESULT" = "success" ] && [ "$SCAN_RESULT" = "success" ]
+          echo "shards: $SHARD_RESULT; disclosure scan: $DISCLOSURE_RESULT; log scan: $SCAN_RESULT"
+          [ "$SHARD_RESULT" = "success" ] && [ "$DISCLOSURE_RESULT" = "success" ] && [ "$SCAN_RESULT" = "success" ]
