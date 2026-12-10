@@ -125,14 +125,18 @@ def unrouted(files: dict[str, str]) -> list[str]:
             if not routed and (rel, fn) not in SPAWN_ALLOWED]
 
 
-def production_files() -> dict[str, str]:
-    out = {}
-    for p in sorted(SCRIPTS.rglob("*.py")):
-        rel = p.relative_to(SCRIPTS).as_posix()
-        if rel.startswith("tests/") or "node_modules" in rel or "/." in "/" + rel:
-            continue
-        out[rel] = p.read_text(encoding="utf-8")
-    return out
+def script_sources(include_tests: bool) -> dict[str, str]:
+    """Scripts-relative path -> source, through the shared reader (it serves an encrypted module's
+    verified source and refuses a scan that cannot prove it saw every tracked module)."""
+    if str(SCRIPTS) not in sys.path:
+        sys.path.insert(0, str(SCRIPTS))
+    from lib import production_sources as ps
+    expect = ("orchestrate_evidence_run.py", "lib/automation_writeback.py") + (
+        ("tests/test_owned_method_lifecycle.py",) if include_tests else ())
+    prefix = "auxsays/scripts/"
+    return {s.rel[len(prefix):]: s.text for s in ps.iter_production_sources("**/*.py", expect=expect,
+                                                                             include_tests=include_tests)
+            if "node_modules" not in s.rel}
 
 
 def run_suite() -> int:
@@ -234,11 +238,8 @@ def run_suite() -> int:
     print("H5  only the lock-box suites touch the CI sentinel or the sidecar")
     print("=" * 92)
     hits = {}
-    for p in sorted(SCRIPTS.rglob("*.py")):
-        rel = p.relative_to(SCRIPTS).as_posix()
-        if "node_modules" in rel:
-            continue
-        lines = switch_mentions(rel, p.read_text(encoding="utf-8"))
+    for rel, text in script_sources(include_tests=True).items():
+        lines = switch_mentions(rel, text)
         if lines:
             hits[rel] = lines
     for p in sorted((ROOT / ".github" / "workflows").glob("*.y*ml")):
@@ -257,7 +258,7 @@ def run_suite() -> int:
     print("=" * 92)
     print("H6  every child that could import an encrypted module gets the key")
     print("=" * 92)
-    files = production_files()
+    files = script_sources(include_tests=False)
     missing = unrouted(files)
     check("H6.1 no unrouted spawn site", not missing, "; ".join(missing))
     stale = [k for k in SPAWN_ALLOWED if not any(fn == k[1] for fn, _, _ in spawn_sites(k[0], files.get(k[0], "")))]
