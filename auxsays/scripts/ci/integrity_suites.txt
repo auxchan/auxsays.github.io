@@ -1254,12 +1254,12 @@ auxsays/scripts/tests/test_lockbox_workflow_lint.py = 52
 # module that raises while importing, even SystemExit, or hides a failed locked import), Acrobat
 # Reader and Pro fail before sending a request, their evidence, tier files, records and health are
 # untouched apart from fresh not-collected rows, the other products write back exactly as in a
-# no-fault run, nothing locked reaches the log, and the step output names the failed products. A
-# product with live consensus records that is not collected keeps them: the post-collect writers
-# leave every record byte-identical. All unavailable exits 1 and writes nothing; the next healthy
-# run is byte-identical to a no-fault run. The collect job takes dispatch inputs as data, and its
+# no-fault run, nothing locked reaches the log (nor any warning from it, compiling included), and
+# the step output names the failed products. A product with live consensus records that is not
+# collected keeps them: the post-collect writers leave every record byte-identical. All
+# unavailable exits 1 and writes nothing; the next healthy run is byte-identical to a no-fault run. The collect job takes dispatch inputs as data, and its
 # last step fails the run naming only those product ids.
-auxsays/scripts/tests/test_lockbox_runner_isolation.py = 133
+auxsays/scripts/tests/test_lockbox_runner_isolation.py = 146
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

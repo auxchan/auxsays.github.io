@@ -13,7 +13,8 @@ stub. The clock is frozen and the network is refused at the socket.
      stubs write back.
   F  each fault (no key, a wrong key, damaged ciphertext, a bad signature, an untrusted signer, a
      substituted module, a bundle below the release floor, a signed module that raises while importing
-     (an exception, SystemExit or KeyboardInterrupt), a signed module that hides a failed locked import
+     (an exception, SystemExit or KeyboardInterrupt; also one whose compilation warns), a signed
+     module that hides a failed locked import
      of its own, a malformed trust file): the run exits 0;
      Reader and Pro fail with `lockbox_unavailable:<code>`; Acrobat makes 0 requests (except with a
      malformed trust file, whose product map is unknown, so nothing is loaded ahead); its evidence,
@@ -26,7 +27,10 @@ stub. The clock is frozen and the network is refused at the socket.
   C  a product that catches the loader's error itself still fails as not collected, also when it then
      fails some other way. A product whose code loads but whose collector then fails keeps its
      not-collected rows (it was still not collected).
-  W  a warning the locked module issues is never printed with its <lockbox: name or its text.
+  W  a warning from locked code is never printed with its <lockbox: name or its text: one it issues
+     at import or at a later call (also when the caller imported it inside its own catch_warnings
+     block), one its compilation raises (an invalid escape sequence: in a healthy run and in a fault
+     run), and one from parsing its served source the way a source scan does.
   V  over a tree that carries not-collected rows: the lane's method-health validator accepts it, the
      registry join does not call the runner's rows unregistered, product coverage reads impaired (not
      operating) without counting them as a method, the record limitation sentence ignores them, and the
@@ -51,6 +55,7 @@ import subprocess
 import sys
 import tempfile
 import traceback
+import warnings
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -88,6 +93,14 @@ DISABLED_ONLY = "20.001.20001"
 # module there), and how a record stores that state.
 LIVE_PRODUCT = "obs-studio"
 LIVE_STATE = "\nevidence_state: consensus_live\n"
+# Two lines whose COMPILATION warns (an invalid escape sequence, and `is` with a literal). The warning
+# would name the module's <lockbox: file and line and quote the escape.
+COMPILE_WARNS = b'\n_ZQ_PATTERN = "\\d+ zq-escape"\n_ZQ_SAME = _ZQ_PATTERN is "zq"\n'
+# A second locked module for the light probe below: it warns when compiled and when called.
+WARNS_PATH = "lib/zz_warns.py"
+CALL_CANARY = "zq-call-time-canary"
+WARNS_SRC = (b"import warnings\n" + COMPILE_WARNS
+             + f"\n\ndef warn_later():\n    warnings.warn({CALL_CANARY!r})\n".encode())
 
 # The child: install the finder for the bundle outside the tree, freeze the clocks, refuse the network
 # at the socket, count every request the Acrobat collector sends through its transport, register the
@@ -446,6 +459,41 @@ def locked_constants(source: str) -> set[str]:
     return {c for c in mine if not any(c in text for text in others)}
 
 
+# A light child (no runner): the finder for a bundle outside the tree, then one way locked code reaches
+# the warnings machinery after its import. "scoped": imported inside the caller's own catch_warnings
+# block, then called after that block ended. "parse": its served source parsed, as a source scan does.
+# Any other mode is a plain file path: the same text parsed outside the lock box (the control).
+PROBE = r'''
+import ast, sys, warnings
+from pathlib import Path
+
+scripts, trust_file, data_dir, mode = sys.argv[1:5]
+sys.dont_write_bytecode = True
+sys.path.insert(0, scripts)
+from lib import lockbox as lb
+sys.meta_path.insert(0, lb.LockboxFinder(scripts, data_dir=data_dir, trust_file=trust_file))
+if mode == "scoped":
+    with warnings.catch_warnings():
+        import lib.zz_warns as m
+    m.warn_later()
+elif mode == "parse":
+    ast.parse(lb.served_source("lib/zz_warns.py", Path(scripts)))
+else:
+    ast.parse(Path(mode).read_text(encoding="utf-8"))
+print("probe done")
+'''
+
+
+def probe(work: Path, aux: Path, trust_file: Path, data: Path, key: str, mode: str) -> subprocess.CompletedProcess:
+    script = work / "probe.py"
+    script.write_text(PROBE, encoding="utf-8")
+    env = {k: v for k, v in os.environ.items() if not k.startswith("AUXSAYS_LOCKBOX_")}
+    env.update({"PYTHONDONTWRITEBYTECODE": "1", "PYTHONIOENCODING": "utf-8", lb.KEY_ENV: key})
+    return subprocess.run([sys.executable, "-B", str(script), str(aux / "scripts"), str(trust_file), str(data),
+                           mode], capture_output=True, text=True, encoding="utf-8", errors="replace", env=env,
+                          timeout=300, cwd=str(work))
+
+
 # ------------------------------------------------------------------------------------ the workflow
 WORKFLOW = _REPO / ".github" / "workflows" / "obs-evidence-collection.yml"
 GATE = "Fail the run when a fail-soft step failed"
@@ -798,6 +846,39 @@ def main() -> int:
               f"rc={r.rc} {r.stderr[-400:]}")
         reset(root)
 
+        with warnings.catch_warnings(record=True) as seen:
+            warnings.simplefilter("always")
+            compile(source + COMPILE_WARNS, "zq_compile_probe.py", "exec", dont_inherit=True)
+            compile(WARNS_SRC, "zq_compile_probe2.py", "exec", dont_inherit=True)
+        kinds = [w.category for w in seen]
+        check("P6 the compile-warning sources below do warn when compiled outside the lock box (so the "
+              "checks that expect no warning are not vacuous)", kinds.count(SyntaxWarning) >= 4, str(kinds))
+        trust_file, data = write_bundle(work / "compile_warns", keys, source + COMPILE_WARNS)
+        r = run(work, aux, trust_file, data, key=keys.key)
+        check("P7 a locked module whose compilation warns loads and runs (all four collected), and no compile "
+              "warning is printed: no <lockbox: name, no SyntaxWarning and no quoted source in stdout or stderr",
+              r.rc == 0 and all(r.collectors.get(p, {}).get("ok") for p in ORDER)
+              and "<lockbox:" not in r.text and "SyntaxWarning" not in r.text and "zq-escape" not in r.text,
+              f"rc={r.rc} {r.stderr[-400:]}")
+        reset(root)
+        trust_file, data = write_bundle(work / "probe_warns", keys, source, extra={WARNS_PATH: WARNS_SRC})
+        p = probe(work, aux, trust_file, data, keys.key, "scoped")
+        check("P8 a locked module imported inside the caller's own catch_warnings block still never shows a "
+              "warning it issues at a later call, after that block ended (no <lockbox: name, no warning text)",
+              p.returncode == 0 and "probe done" in p.stdout and "<lockbox:" not in p.stdout + p.stderr
+              and CALL_CANARY not in p.stdout + p.stderr and "SyntaxWarning" not in p.stdout + p.stderr,
+              f"rc={p.returncode} {p.stderr[-400:]}")
+        p = probe(work, aux, trust_file, data, keys.key, "parse")
+        plain = work / "zq_plain_copy.txt"
+        plain.write_bytes(WARNS_SRC)
+        control_parse = probe(work, aux, trust_file, data, keys.key, str(plain))
+        check("P9 parsing the served source of a locked module (as a source scan does) shows no syntax "
+              "warning quoting it, while parsing the same text outside the lock box does",
+              p.returncode == 0 and "probe done" in p.stdout and "SyntaxWarning" not in p.stdout + p.stderr
+              and "zq-escape" not in p.stdout + p.stderr and control_parse.returncode == 0
+              and "SyntaxWarning" in control_parse.stderr,
+              f"rc={p.returncode} {p.stderr[-300:]} control={control_parse.stderr[-200:]}")
+
         def expect_health(tree_rows: list[dict], code: str) -> tuple[bool, str]:
             """Not-collected rows for both Acrobat products, and every other row as it should be."""
             markers = [r for r in tree_rows if r.get("method_id") == MARKER_METHOD]
@@ -840,8 +921,9 @@ def main() -> int:
             check(f"F {label}: each Acrobat product gets fresh not-collected rows; no other health row differs",
                   ok, detail)
             leaks = sorted(c for c in constants | {CANARY} if c in r.text)
-            check(f"F {label}: no <lockbox: frame, key or locked-module constant in stdout or stderr",
-                  "<lockbox:" not in r.text and keys.key not in r.text and not leaks, str(leaks[:5]))
+            check(f"F {label}: no <lockbox: frame, compile warning, key or locked-module constant in stdout or "
+                  "stderr", "<lockbox:" not in r.text and "SyntaxWarning" not in r.text and keys.key not in r.text
+                  and not leaks, str(leaks[:5]))
             check(f"F {label}: the step output, the annotations and the summary name both products",
                   f"lockbox_unavailable={READER},{PRO}\n" in r.output
                   and all(f"::error title=Product code unavailable (not collected; evidence unchanged)::{p}: "
@@ -889,6 +971,12 @@ def main() -> int:
             trust_file, data = write_bundle(work / exc.lower(), keys, exiting)
             fault_case(f"a signed module that raises {exc} while importing", "import_failed", trust_file, data,
                        keys.key)
+        # Compiled (and so warned) once per product before it fails: the warning must not show either.
+        warns_raising = (source + COMPILE_WARNS
+                         + f"\n_FAIL_MESSAGE = {CANARY!r}\nraise ImportError(_FAIL_MESSAGE)\n".encode())
+        trust_file, data = write_bundle(work / "compile_warns_raises", keys, warns_raising)
+        fault_case("a signed module whose compilation warns and that raises while importing", "import_failed",
+                   trust_file, data, keys.key)
         # The locked module imports a second locked module that fails, and hides that failure: it must not
         # load (and be cached for the next product) as if nothing had happened.
         dep = f"_FAIL_MESSAGE = {CANARY!r}\nraise ImportError(_FAIL_MESSAGE)\n".encode()

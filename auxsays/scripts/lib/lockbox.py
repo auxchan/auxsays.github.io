@@ -372,6 +372,18 @@ def _strict_manifest(m) -> bool:
     return True
 
 
+def _drop_warnings(names) -> None:
+    """Never show a warning issued by one of ``names``, at import or at any later call: its location
+    line would print the module's <lockbox:...> name and its text could quote the module.
+
+    Filtered by module name (what `warnings` matches a running frame against), so no other module's
+    warnings change. Installed when the finder is made, before anything imports these modules: a
+    filter added during an import made inside a caller's own ``warnings.catch_warnings()`` block would
+    be discarded when that block ends, and every later call would warn again."""
+    for name in sorted(names):
+        warnings.filterwarnings("ignore", module=re.escape(name) + r"\Z")
+
+
 class _Loader(importlib.abc.Loader):
     """Deliberately not an InspectLoader: no get_source and no get_code."""
 
@@ -384,10 +396,7 @@ class _Loader(importlib.abc.Loader):
     def exec_module(self, module):
         code, real = self._finder.code_for(self._name)
         module.__file__ = real
-        # Warnings a locked module issues, at import or later, are dropped: their location line would
-        # print its <lockbox:...> name and their text could quote it. Filtered by the module's own name
-        # (what `warnings` matches a frame against), so no other module's warnings change.
-        warnings.filterwarnings("ignore", module=re.escape(self._name) + r"\Z")
+        # (Its warnings were already switched off when the finder was made: see _drop_warnings.)
         # A locked module that raises while it runs its own top level fails as `import_failed`, never as
         # the exception it raised: an ImportError would fall into an `except ImportError` fallback, and
         # any traceback would name the module's <lockbox:...> frames. That holds for every exception,
@@ -433,6 +442,7 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
         else:
             self.locked = set(self._trust["locked_modules"])
             self.shadow = set(self._trust["shadow_modules"])
+        _drop_warnings(self.locked | self.shadow)
 
     def child_env(self, base: dict | None = None) -> dict:
         """The one sanctioned way to hand the key to a child process."""
@@ -557,7 +567,12 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
         path = self._verified_manifest(name)["modules"][name]["path"]
         code = None
         try:  # 7. a SyntaxError carries the offending line in .text: it never leaves this frame
-            code = compile(src, f"<lockbox:{path}>", "exec", dont_inherit=True)
+            # Compiling can itself warn (an invalid escape sequence, `is` with a literal). That warning
+            # names the <lockbox:...> file and line and quotes the source, and no per-module filter can
+            # match it (it is attributed to the file name, not the module), so none is shown here.
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")
+                code = compile(src, f"<lockbox:{path}>", "exec", dont_inherit=True)
         except (SyntaxError, ValueError):
             code = None
         del src
@@ -631,6 +646,9 @@ def served_source(script_rel: str, scripts_dir: Path = SCRIPTS_DIR) -> str | Non
     if finder is None or not finder.serves(name):
         return None
     src, _real = finder.plaintext_for(name)
+    # A scan parses this text, and parsing warns the way compiling does, quoting the source and its
+    # line. A process that has been handed locked source therefore shows no syntax warning.
+    warnings.filterwarnings("ignore", category=SyntaxWarning)
     return src.decode("utf-8")
 
 
