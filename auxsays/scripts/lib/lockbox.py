@@ -90,9 +90,13 @@ class LockboxError(RuntimeError):
 
 
 def _record(code: str, module: str | None) -> None:
-    """Append ``<code> <module>`` to the CI sidecar. Best effort by design, and never raises: the
-    runner creates the file before the suite starts and treats a file that is gone afterwards as a
-    record of its own, so a suite cannot erase what was written here."""
+    """Append ``<code> <module>`` to the CI sidecar. Best effort by design, and never raises.
+
+    The runner creates the file before the suite starts, with a first line holding a random nonce,
+    and remembers which file it was. A sidecar that is gone, replaced, truncated or missing that
+    line afterwards reads as a ``sidecar_removed`` record, so deleting or emptying it does not erase
+    what was written here. It is not a boundary against code that reads the file and rewrites it in
+    place: that code runs in this process, and the protected validator is the backstop for it."""
     if os.environ.get(SENTINEL_ENV) != "1":
         return
     target = os.environ.get(SIDECAR_ENV)

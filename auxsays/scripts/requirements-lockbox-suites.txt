@@ -1,0 +1,10 @@
+# Hash-pinned dependencies of the governed suites, for the jobs that will hold the lock-box key
+# (.github/workflows/lockbox-validation.yml). Production and the public CI install
+# requirements-ingest.txt; a keyed job installs this instead, so nothing it executes is chosen at
+# install time. Install ONLY as:
+#     pip install --require-hashes --only-binary=:all: -r auxsays/scripts/requirements-lockbox-suites.txt
+# Keep the version equal to what requirements-ingest.txt resolves to on the public runners.
+# Hashes cover the CPython 3.12 wheels for manylinux x86_64 (the hosted runners) and win_amd64.
+PyYAML==6.0.3 \
+    --hash=sha256:ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc \
+    --hash=sha256:5fcd34e47f6e0b794d17de1b4ff496c00986e1c83f7ab2fb8fcfe9616ff7477b

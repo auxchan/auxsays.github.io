@@ -1,0 +1,279 @@
+name: lockbox validation
+
+# Runs the governed suites WITH the lock-box key, against one exact pull-request head, so a change
+# to encrypted code can be shown to work before it merges. The public CI cannot: it has no key and
+# defers the suites that need one. guarded_merge.py requires a green run of this workflow, for the
+# pull request's current head, whenever anything is locked at main, at the base or at the head.
+#
+# Nothing is locked today, so every job that holds the key is skipped: `admit` writes keyed=false
+# and the `lockbox` environment is never entered. That environment (owner approval, main only)
+# must exist before the trust file lists anything.
+#
+# Who can start it: only the owner, by dispatch from main, for a same-repository pull request the
+# owner opened and whose every commit GitHub attributes to the owner's account. `admit` checks all
+# of that from main's code before any job holds the key. The daily scheduled run validates main.
+#
+# The run title binds the run to the pull request and head; guarded_merge.py matches on it, on the
+# workflow path, the dispatch event, the main branch and the triggering account.
+run-name: >-
+  ${{ github.event_name == 'schedule' && 'lockbox-validation daily main' || format('lockbox-validation pr-{0} {1}', inputs.pr, inputs.sha) }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: pull request number
+        required: true
+        type: number
+      sha:
+        description: the pull request's head commit (40 hex)
+        required: true
+        type: string
+  schedule:
+    - cron: "41 5 * * *"
+
+permissions: {}
+
+concurrency:
+  group: >-
+    lockbox-validation-${{ github.event_name }}-${{ inputs.pr || 'main' }}-${{ inputs.sha || github.sha }}
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONIOENCODING: "utf-8"
+
+defaults:
+  run:
+    shell: bash --noprofile --norc -eo pipefail {0}
+
+jobs:
+  # No environment, no key, and it never executes candidate code: it runs main's admission check
+  # against GitHub's own metadata.
+  admit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      keyed: ${{ steps.admit.outputs.keyed }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Admit the run
+        id: admit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          SHA: ${{ inputs.sha }}
+        run: python main/auxsays/scripts/ci/lockbox_validation.py admit --main-tree main
+
+  # The governed suites under the key. Entered only when admit found something locked.
+  shard:
+    needs: admit
+    if: needs.admit.outputs.keyed == 'true'
+    environment: lockbox
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5]
+    steps:
+      - name: Check out the candidate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ inputs.sha || github.sha }}
+          path: candidate
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Prove the candidate is the requested commit
+        env:
+          WANT: ${{ inputs.sha || github.sha }}
+        run: test "$(git -C candidate rev-parse HEAD)" = "$WANT"
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      # Everything the keyed step will execute is installed here, before any key is in an
+      # environment, and only by hash: wheels by sha256, the Liquid gem by its published sha256.
+      - name: Install hash-pinned dependencies
+        run: |
+          pip install --require-hashes --only-binary=:all: -r main/auxsays/scripts/requirements-lockbox.txt
+          pip install --require-hashes --only-binary=:all: -r main/auxsays/scripts/requirements-lockbox-suites.txt
+          gem fetch liquid -v 4.0.4
+          echo "4fcfebb1a045e47918388dbb7a0925e7c3893e58d2bd6c3b3c73ec17a2d8fdb3  liquid-4.0.4.gem" | sha256sum -c -
+          gem install --local --no-document --user-install liquid-4.0.4.gem
+          rm -f liquid-4.0.4.gem
+          echo "GEM_HOME=$(ruby -e 'print Gem.user_dir')" >> "$GITHUB_ENV"
+
+      # The key is in this step's environment and nowhere else. The step summary and the receipt are
+      # scanned for it in this same step, before the runner publishes either.
+      - name: Run the governed suites with the key
+        env:
+          AUXSAYS_LOCKBOX_KEY: ${{ secrets.AUXSAYS_LOCKBOX_KEY }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set +e
+          python candidate/auxsays/scripts/ci/run_integrity_tests.py --suite all --shard "$SHARD/5" \
+            --lockbox protected --receipt "$RUNNER_TEMP/lockbox-receipt/receipt.json"
+          suites=$?
+          python main/auxsays/scripts/ci/lockbox_validation.py scan-files \
+            --file "$GITHUB_STEP_SUMMARY" --file "$RUNNER_TEMP/lockbox-receipt/receipt.json"
+          scan=$?
+          echo "suites exit $suites, scan exit $scan"
+          [ "$suites" -eq 0 ] && [ "$scan" -eq 0 ]
+
+      - name: Prove the candidate was not modified
+        run: |
+          git -C candidate diff --exit-code
+          if [ -n "$(git -C candidate status --porcelain --untracked-files=normal)" ]; then
+            echo "::error::the suites changed the candidate checkout"
+            exit 1
+          fi
+
+      - name: Upload the shard receipt
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lockbox-receipt-shard-${{ matrix.shard }}-of-5
+          path: ${{ runner.temp }}/lockbox-receipt/receipt.json
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: true
+
+  # The runner masks the key as written, not encoded. This reads the logs the shards already
+  # published and fails on any encoded form, naming only the job and the form.
+  log-scan:
+    needs: [admit, shard]
+    if: always() && needs.admit.outputs.keyed == 'true'
+    environment: lockbox
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Scan this run's logs for the key
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUXSAYS_LOCKBOX_KEY: ${{ secrets.AUXSAYS_LOCKBOX_KEY }}
+        run: python main/auxsays/scripts/ci/lockbox_validation.py scan-logs --own-job log-scan
+
+  # No environment, no key. The verdict is main's code judging the candidate's receipts, so a
+  # candidate cannot decide its own verdict. A dispatch with nothing locked is red: it validated
+  # nothing. A scheduled run with nothing locked is green.
+  verdict:
+    needs: [admit, shard, log-scan]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Require something to validate
+        env:
+          KEYED: ${{ needs.admit.outputs.keyed }}
+          ADMIT_RESULT: ${{ needs.admit.result }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$ADMIT_RESULT" != "success" ]; then
+            echo "::error::admission concluded '$ADMIT_RESULT'"; exit 1
+          fi
+          if [ "$KEYED" = "true" ]; then exit 0; fi
+          if [ "$EVENT" = "schedule" ]; then echo "nothing is locked on main; nothing to validate"; exit 0; fi
+          echo "::error::nothing is locked at main, the base or the candidate; this run validates nothing"
+          exit 1
+
+      - name: Check out main
+        if: needs.admit.outputs.keyed == 'true'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Check out the candidate
+        if: needs.admit.outputs.keyed == 'true'
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ inputs.sha || github.sha }}
+          path: candidate
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python
+        if: needs.admit.outputs.keyed == 'true'
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        if: needs.admit.outputs.keyed == 'true'
+        run: |
+          pip install --require-hashes --only-binary=:all: -r main/auxsays/scripts/requirements-lockbox-suites.txt
+
+      - name: Download the shard receipts
+        if: needs.admit.outputs.keyed == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: lockbox-receipt-shard-*
+          path: ${{ runner.temp }}/lockbox-receipts
+
+      - name: Aggregate the receipts with main's rules
+        if: needs.admit.outputs.keyed == 'true'
+        env:
+          SHARD_RESULT: ${{ needs.shard.result }}
+          WANT: ${{ inputs.sha || github.sha }}
+        run: |
+          python main/auxsays/scripts/ci/aggregate_integrity_receipts.py \
+            --receipts "$RUNNER_TEMP/lockbox-receipts" --shards 5 --needs-result "$SHARD_RESULT" \
+            --expected-commit "$WANT" --run-id "$GITHUB_RUN_ID" --lockbox-mode protected \
+            --candidate-tree candidate
+
+      - name: Apply the trust rule between main and the candidate
+        if: needs.admit.outputs.keyed == 'true'
+        run: python main/auxsays/scripts/ci/lockbox_validation.py gate --main-tree main --candidate-tree candidate
+
+      - name: Require the shards and the log scan to have succeeded
+        if: always() && needs.admit.outputs.keyed == 'true'
+        env:
+          SHARD_RESULT: ${{ needs.shard.result }}
+          SCAN_RESULT: ${{ needs.log-scan.result }}
+        run: |
+          echo "shards: $SHARD_RESULT; log scan: $SCAN_RESULT"
+          [ "$SHARD_RESULT" = "success" ] && [ "$SCAN_RESULT" = "success" ]

@@ -447,9 +447,18 @@ def _commit_paths(repo: Path, commit: str) -> list[str]:
     return sorted({ln.strip() for ln in out.splitlines() if ln.strip()})
 
 
+def _child_env() -> dict:
+    """The environment for a child that may import an encrypted module. This file also runs as a
+    bare script, where `lib` is not importable: when the loader was never loaded here the key is
+    still in os.environ, and when it was, only its child_env() still holds the key."""
+    lb = sys.modules.get("lib.lockbox")
+    return lb.child_env() if lb is not None else dict(os.environ)
+
+
 def _run_validation(repo: Path, commands: list[str], result: WritebackResult) -> bool:
     for cmd in commands:
-        proc = subprocess.run(cmd, shell=True, cwd=str(repo), capture_output=True, text=True)
+        proc = subprocess.run(cmd, shell=True, cwd=str(repo), capture_output=True, text=True,
+                              env=_child_env())
         result.validation.append({"cmd": cmd, "exit_code": proc.returncode})
         print(f"WRITEBACK_VALIDATE: rc={proc.returncode} cmd={cmd}", flush=True)
         if proc.returncode != 0:
@@ -1033,7 +1042,7 @@ def _run_writeback(cfg: WritebackConfig) -> WritebackResult:
 
         if cfg.test_hook_before_push and fires < cfg.test_hook_fires:
             fires += 1
-            subprocess.run(cfg.test_hook_before_push, shell=True, cwd=str(repo))
+            subprocess.run(cfg.test_hook_before_push, shell=True, cwd=str(repo), env=_child_env())
 
         push = _git(repo, "push", cfg.remote, f"HEAD:{cfg.branch}", check=False)
         if push.returncode == 0:

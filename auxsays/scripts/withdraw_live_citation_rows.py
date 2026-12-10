@@ -173,6 +173,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import withdraw_windows_confirmed_and_duplicate_rows as aux079  # noqa: E402
 import withdraw_windows_identity_not_the_subject_rows as aux072  # noqa: E402
+from lib.lockbox import child_env  # noqa: E402
 from lib.patch_identity import is_build_aware, key_from, patch_key  # noqa: E402
 from lib.report_counts import counted_evidence_counts, windows_targets_from_front_matter  # noqa: E402
 from lib.source_segments import report_url_key  # noqa: E402
@@ -872,7 +873,7 @@ def regenerate(writers: tuple = WRITERS) -> list[dict[str, Any]]:
         for script, *argv in writers:
             extra = ["--output", str(Path(tmp) / "apply.json")] if script.startswith("apply_") else []
             proc = subprocess.run([sys.executable, str(SCRIPTS / script), *argv, *extra], cwd=str(SCRIPTS),
-                                  capture_output=True, text=True, encoding="utf-8")
+                                  capture_output=True, text=True, encoding="utf-8", env=child_env())
             lines = [line for line in (proc.stdout + proc.stderr).splitlines()
                      if line.strip() and not line.startswith("Output written to:")]
             done.append({"command": " ".join([script, *argv]), "returncode": proc.returncode,

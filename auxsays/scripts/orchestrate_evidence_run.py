@@ -50,6 +50,7 @@ from lib.orchestration import (  # noqa: E402
     run_summary, utc_now,
 )
 from lib import context_resolution as cr  # noqa: E402
+from lib.lockbox import child_env  # noqa: E402
 from lib import tier2_evidence as t2  # noqa: E402
 from lib import recent_reports as l3  # noqa: E402
 # The resolution budget is ordered with the authority's OWN concreteness predicate, never a local
@@ -76,7 +77,7 @@ from patch_collectors.base import (  # noqa: E402
 
 def _script(repo_root: Path, name: str, *args: str) -> dict[str, Any]:
     proc = subprocess.run([sys.executable, str(repo_root / "auxsays" / "scripts" / name), *args],
-                          cwd=str(repo_root), capture_output=True, text=True)
+                          cwd=str(repo_root), capture_output=True, text=True, env=child_env())
     return {"rc": proc.returncode, "tail": (proc.stdout or "").strip().splitlines()[-3:]}
 
 

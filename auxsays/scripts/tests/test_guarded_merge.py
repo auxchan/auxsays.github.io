@@ -61,12 +61,13 @@ PR163_RUN = {"id": 37626793286, "path": ".github/workflows/ci-integrity.yml",
              "head_sha": PR163_HEAD, "pull_requests": [{"number": PR163}]}
 
 OTHER_SHA = "1111111111111111111111111111111111111111"
+BASE_SHA = "2222222222222222222222222222222222222222"
 NO_SLEEP = lambda _seconds: None
 
 
 def pr(head: str = PR163_HEAD, **over) -> dict:
     """An otherwise perfectly mergeable pull request, so each test varies one thing."""
-    base = {"state": "open", "merged": False, "draft": False, "base": {"ref": "main"},
+    base = {"state": "open", "merged": False, "draft": False, "base": {"ref": "main", "sha": BASE_SHA},
             "head": {"sha": head}, "mergeable": True, "mergeable_state": "clean"}
     base.update(over)
     return base
@@ -102,6 +103,17 @@ class FakeClient:
             return list(self.runs)
         i = min(len(self.run_queries) - 1, len(self.runs_sequence) - 1)
         return list(self.runs_sequence[i])
+
+    # The lock-box view: no trust file anywhere, so nothing is locked and the verdicts below are
+    # the ones this gate gave before the lock box existed (test_guarded_merge_lockbox covers it).
+    def file_at(self, path, ref):
+        return None
+
+    def dir_at(self, path, ref):
+        return None
+
+    def lockbox_runs(self, created_since):
+        return []
 
     def merge(self, number, head_sha, method):
         if self.merge_error:
@@ -318,7 +330,8 @@ def run_suite() -> int:
             pass
     helptext = buf.getvalue()
     parser_flags = set(re.findall(r"--[a-z][a-z-]*", helptext)) - {"--help"}
-    check("R6.1 the CLI accepts --merge and nothing else", parser_flags == {"--merge"},
+    check("R6.1 the CLI accepts --merge and the trust-root acknowledgment, nothing else",
+          parser_flags == {"--merge", "--trust-root-change"},
           str(sorted(parser_flags)))
     for flag in ("--workflow", "--base", "--repo"):
         check(f"R6.2 {flag} is not a flag the gate accepts", flag not in parser_flags)
