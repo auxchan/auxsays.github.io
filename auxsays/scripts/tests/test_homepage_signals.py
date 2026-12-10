@@ -511,11 +511,16 @@ def windows_corpus() -> list[dict]:
     ]
 
 
-def _windows_cards(newest_active: int) -> dict:
-    """An evidence overview projection with the two Windows cards the corpus above is keyed to."""
+def _windows_cards(newest_active: int, newest_safeguard: int = 0, drop: str | None = None) -> dict:
+    """An evidence overview projection with the two Windows cards the corpus above is keyed to.
+    `drop` removes one count from the newest record's build card: a card missing either count is
+    read as no card, whatever the other count says."""
+    newest = {"scope": "build", "active": newest_active, "safeguard": newest_safeguard,
+              "resolved": 2 - newest_active, "undetermined": 0}
+    if drop:
+        del newest[drop]
     return {"pages": {
-        f"{WINDOWS_11}|24H2|26100.300": {"vendor_card": {"scope": "build", "active": newest_active, "safeguard": 0,
-                                                         "resolved": 2 - newest_active, "undetermined": 0}},
+        f"{WINDOWS_11}|24H2|26100.300": {"vendor_card": newest},
         f"{WINDOWS_11}|24H2|26100.250": {"vendor_card": {"scope": "version", "active": 3, "safeguard": 1}},
     }}
 
@@ -641,6 +646,8 @@ PARITY_CASES = {
     "windows card applies": ("windows", None, 2, _windows_cards(1)),
     "windows card does not apply": ("windows", None, 2, _windows_cards(0)),
     "windows without cards": ("windows", None, 2, None),
+    "windows card without a safeguard count": ("windows", None, 2, _windows_cards(1, drop="safeguard")),
+    "windows card without an active count": ("windows", None, 2, _windows_cards(0, 1, drop="active")),
 }
 
 
@@ -735,7 +742,8 @@ def section_p(out: dict, real_count: int) -> None:
     check("P branch: the limit keeps the first 10 products in feed order",
           [pid for _h, pid, _t in lim] == [f"lim-{i:02d}" for i in range(10)], str([pid for _h, pid, _t in lim]))
     win = {name: [h for h, _p, _t in rows_of(out.get(f"new:{name}", {}).get("html", ""))[0]]
-           for name in ("windows card applies", "windows card does not apply", "windows without cards")}
+           for name in ("windows card applies", "windows card does not apply", "windows without cards",
+                        "windows card without a safeguard count", "windows card without an active count")}
     check("P branch: a Windows 11 record whose own build carries a vendor issue is the signal, ahead of an older "
           "reported one",
           win["windows card applies"] == ["/updates/t/w-newest-official/", "/updates/t/w-control-official/"],
@@ -744,6 +752,9 @@ def section_p(out: dict, real_count: int) -> None:
           "none, the card covers the version, or there is no card), while another product keeps its own counters",
           win["windows card does not apply"] == win["windows without cards"]
           == ["/updates/t/w-control-official/", "/updates/t/w-old-reports/"], str(win))
+    check("P branch: a build card missing either count is read as no card, even when the other count is nonzero",
+          win["windows card without a safeguard count"] == win["windows card without an active count"]
+          == win["windows without cards"], str(win))
 
     real_html = out.get("new:real", {}).get("html", "<<missing>>")
     real_rows, _ = rows_of(real_html)
