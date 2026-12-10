@@ -95,7 +95,7 @@
     "auxsays/scripts/tests/test_lockbox_ci_semantics.py": 10.0,
     "auxsays/scripts/tests/test_lockbox_hardening.py": 5.0,
     "auxsays/scripts/tests/test_lockbox_loader.py": 5.0,
-    "auxsays/scripts/tests/test_lockbox_runner_isolation.py": 140.0,
+    "auxsays/scripts/tests/test_lockbox_runner_isolation.py": 260.0,
     "auxsays/scripts/tests/test_lockbox_validation.py": 2.0,
     "auxsays/scripts/tests/test_lockbox_workflow_lint.py": 3.0,
     "auxsays/scripts/tests/test_log_title_hygiene.py": 0.9,

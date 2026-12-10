@@ -42,6 +42,7 @@ import json
 import os
 import re
 import sys
+import warnings
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parents[1]
@@ -383,18 +384,27 @@ class _Loader(importlib.abc.Loader):
     def exec_module(self, module):
         code, real = self._finder.code_for(self._name)
         module.__file__ = real
+        # Warnings a locked module issues, at import or later, are dropped: their location line would
+        # print its <lockbox:...> name and their text could quote it. Filtered by the module's own name
+        # (what `warnings` matches a frame against), so no other module's warnings change.
+        warnings.filterwarnings("ignore", module=re.escape(self._name) + r"\Z")
         # A locked module that raises while it runs its own top level fails as `import_failed`, never as
         # the exception it raised: an ImportError would fall into an `except ImportError` fallback, and
-        # any traceback would name the module's <lockbox:...> frames. A locked import it makes keeps its
-        # own code. Raised outside the except block, so nothing chains to the original.
+        # any traceback would name the module's <lockbox:...> frames. That holds for every exception,
+        # SystemExit and KeyboardInterrupt included, which would otherwise end the whole run and print
+        # themselves. A locked import it makes keeps its own code. A module whose top level caught a
+        # LockboxError (from a locked import it made) also fails, so it is never cached half-loaded for
+        # the next product to find in sys.modules. Raised outside the except block, so nothing chains
+        # to the original.
+        mark = raised_count()
         failed = False
         try:
             exec(code, module.__dict__)
         except LockboxError:
             raise
-        except Exception:  # noqa: BLE001 -- replaced by a sanitised code below
+        except BaseException:  # noqa: BLE001 -- replaced by a sanitised code below
             failed = True
-        if failed:
+        if failed or raised_count() != mark:
             raise LockboxError("import_failed", self._name)
 
 

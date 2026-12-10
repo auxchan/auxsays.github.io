@@ -53,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import yaml  # noqa: E402
 
 import build_monitoring_projection as official  # noqa: E402
-from lib.acquisition_methods import RUNNER_HEALTH_METHODS  # noqa: E402
+from lib.acquisition_methods import is_runner_health_row  # noqa: E402
 from lib.monitoring_health import DISABLED, HEALTHY_STATUSES, load_thresholds  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -200,7 +200,7 @@ def community_state(rows: Iterable[Mapping[str, Any]], *, now: datetime, max_age
 
 
 def _is_runner_row(row: Mapping[str, Any]) -> bool:
-    return str(row.get("method_id") or "").strip() in RUNNER_HEALTH_METHODS
+    return is_runner_health_row(row)  # the one shared test (acquisition_methods.source_health_rows)
 
 
 def not_collected(rows: Iterable[Mapping[str, Any]], *, now: datetime, max_age_days: int) -> bool:

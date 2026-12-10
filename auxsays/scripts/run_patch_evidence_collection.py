@@ -384,13 +384,13 @@ def _locked_code_rows(product_id: str, reason: str, existing: list[dict[str, Any
         for version, build in patches]
 
 
-def _settle_locked_code_health(unavailable: dict[str, str], loaded: set[str]) -> int:
-    """Write the not-collected rows of each unavailable product and remove those of each product whose
-    code loaded this run. Rows changed; 0 (and the file untouched) when there is nothing to do."""
+def _settle_locked_code_health(unavailable: dict[str, str], collected: set[str]) -> int:
+    """Write the not-collected rows of each unavailable product and remove those of each product
+    collected this run. Rows changed; 0 (and the file untouched) when there is nothing to do."""
     path = collector_base.METHOD_HEALTH_PATH
     existing = collector_base.load_method_health(path)
     kept = [row for row in existing
-            if not (row.get("method_id") == LOCKED_CODE_METHOD and str(row.get("product_id") or "") in loaded)]
+            if not (row.get("method_id") == LOCKED_CODE_METHOD and str(row.get("product_id") or "") in collected)]
     changed = len(existing) - len(kept)
     if changed:
         collector_base.write_method_health_file(kept, path)
@@ -572,7 +572,6 @@ def main(argv: list[str] | None = None) -> int:
     method_health: list[dict[str, Any]] = []
     succeeded_any = False
     hard_abort = False  # a rollback failure leaves the tree in an unknown state -> refuse writeback
-    code_loaded: set[str] = set()  # products whose encrypted code (if any) loaded this run
     run_started = time.monotonic()
     for product_id in product_ids:
         # Run-level reserve: once the run collection deadline is spent, stop STARTING new collectors so
@@ -613,7 +612,6 @@ def main(argv: list[str] | None = None) -> int:
             if txn is not None:
                 txn.begin()  # raises GitUnavailable (fail closed) if git is missing / not a work tree
             _lockbox_preflight(product_id)
-            code_loaded.add(product_id)
             collector = collectors[product_id]()
             results = collector.collect(context)
             _lockbox_recheck(lockbox_mark)
@@ -722,14 +720,16 @@ def main(argv: list[str] | None = None) -> int:
                   f"{ledger_error}", flush=True)
 
     # Method health of products whose encrypted code could not be loaded: written only when the run
-    # writes anything at all (all products unavailable -> exit 1, nothing written).
+    # writes anything at all (all products unavailable -> exit 1, nothing written). Not-collected rows are
+    # removed only for a product that was COLLECTED this run: one whose code loaded but whose collector
+    # then failed another way still collected nothing, so its rows stay until a run collects it.
     locked_code_rows_changed = 0
+    collected = {c["product_id"] for c in per_collector if c["ok"]}
     # A failure here never holds back the healthy products' writeback: it is a warning, and the run is
     # failed anyway by the workflow's last step whenever a product was unavailable.
     if context.write and writeback_eligible:
         try:
-            locked_code_rows_changed = _settle_locked_code_health(unavailable_reasons,
-                                                                  code_loaded - set(lockbox_unavailable))
+            locked_code_rows_changed = _settle_locked_code_health(unavailable_reasons, collected)
         except Exception as exc:  # noqa: BLE001 -- the type name only, never the message
             print(f"::warning title=Not-collected health rows not written (writeback proceeds)::"
                   f"{type(exc).__name__}", flush=True)

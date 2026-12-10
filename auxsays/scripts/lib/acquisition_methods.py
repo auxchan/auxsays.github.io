@@ -41,6 +41,7 @@ Validated by `auxsays/scripts/tests/test_acquisition_method_registry.py`.
 """
 from __future__ import annotations
 
+from collections.abc import Mapping
 from typing import Any
 from urllib.parse import urlsplit
 
@@ -2639,6 +2640,22 @@ HEALTH_REPORTERS_AWAITING_FIRST_ROW: frozenset[str] = frozenset()
 # acquisition method, so it is not in METHODS; the health-file validator accepts it and the join below
 # never expects one. The runner removes the rows once that product's code loads again.
 RUNNER_HEALTH_METHODS = frozenset({"locked_code_load"})
+
+
+def is_runner_health_row(row: Any) -> bool:
+    """True for a row the collection runner wrote itself (RUNNER_HEALTH_METHODS), never a source's."""
+    return isinstance(row, Mapping) and str(row.get("method_id") or "").strip() in RUNNER_HEALTH_METHODS
+
+
+def source_health_rows(rows: Any) -> list:
+    """The method-health rows written by sources: the runner's own not-collected rows left out.
+
+    The one filter for every reader that judges a patch from what its sources found: live consensus
+    certification (lib.monitoring_health.certify_monitoring), the record limitation sentence and product
+    coverage. A not-collected row says no source was checked, so it can neither stand for a failing
+    source nor take a live claim away: the records stay exactly as the last collected run left them,
+    until the sources' own rows age out of the freshness window. Only the monitoring card shows it."""
+    return [row for row in rows if not is_runner_health_row(row)]
 
 
 def unregistered_health_methods(emitted: set[str] | frozenset[str]) -> list[str]:

@@ -27,6 +27,11 @@ uses, and `certify_monitoring` is the stricter, fail-closed predicate (H0-H7) th
     H6  every source family that contributed counted reports has a healthy active row, so disabling
         the method behind most of a patch's evidence cannot launder a pass on a side channel
 
+`certify_monitoring` reads only the sources' rows: the collection runner's own not-collected rows
+(`acquisition_methods.source_health_rows`) are dropped before H0, so a run that could not load a
+product's code leaves that product's live decisions as its sources' last rows give them. The card
+(and `ladder`) still shows those rows.
+
 A `disabled` row is neither healthy nor failing, as the ledger has always defined it. There is NO
 minimum number of source families for live consensus: that is a coverage disclosure the card keeps
 (INSUFFICIENT COVERAGE), not a reason a patch's own reports are invalid.
@@ -43,6 +48,7 @@ from typing import Any, Iterable, Mapping
 
 import yaml
 
+from .acquisition_methods import source_health_rows
 from .patch_identity import key_from
 
 DEGRADED_STATUSES = frozenset({"partial", "blocked", "broken", "stale", "low_confidence",
@@ -199,7 +205,9 @@ def certify_monitoring(product_id: str, rows: Iterable[Mapping[str, Any]], *, pu
     telemetry, but they are never expected (H7) and never count as a running pipeline."""
     owned = set(owned_methods.get(product_id, ()))
     manual = set(manual_only_methods)
-    rows = [row for row in rows if str(row.get("method_id") or "") not in manual]
+    # The collection runner's own not-collected rows are no method and no evidence either way: a patch
+    # keeps the decision its sources' rows give (acquisition_methods.source_health_rows).
+    rows = [row for row in source_health_rows(rows) if str(row.get("method_id") or "") not in manual]
     reasons: list[str] = []
 
     seen = {str(row.get("method_id") or "") for row in rows}
