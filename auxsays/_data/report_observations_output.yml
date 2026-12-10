@@ -2,9 +2,9 @@
 # Its ONE writer pushes this file through lib/automation_writeback.py; never edited by hand, never
 # written by a public lane. A cited row is used only while it is counted and its fingerprint matches.
 schema_version: 1
-rule_version: report-observations-3
+rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-09T16:34:13Z'
-source_commit: a426602f04cf197d4c545706f2896fe3be409d83
+generated_at: '2026-12-10T03:22:50Z'
+source_commit: 5d0f0cabfc75a422de8899b0752f280ff8d731b4
 vocabulary: {}
 observations: []
