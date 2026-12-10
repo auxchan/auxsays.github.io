@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-09T23:24:35Z",
+    "at": "2026-12-10T16:12:29Z",
     "outcome": "ok",
-    "requests": 12
+    "requests": 9
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -121,7 +121,7 @@
         "first_deferred_at": "2026-12-09T09:07:18Z",
         "queued_at": "2026-12-09T09:07:18Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
@@ -152,7 +152,7 @@
         "first_deferred_at": "2026-12-09T23:24:35Z",
         "queued_at": "2026-12-09T23:24:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -287,12 +287,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
-      "deferred": {
-        "first_deferred_at": "2026-12-09T09:07:18Z",
-        "queued_at": "2026-12-09T09:07:18Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -384,7 +378,7 @@
         "first_deferred_at": "2026-12-09T23:24:35Z",
         "queued_at": "2026-12-09T23:24:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -504,12 +498,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
-      "deferred": {
-        "first_deferred_at": "2026-12-09T09:07:18Z",
-        "queued_at": "2026-12-09T09:07:18Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -535,6 +523,43 @@
         ]
       ]
     },
+    "590759": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1789403037,
+      "deferred": {
+        "first_deferred_at": "2026-12-10T16:12:29Z",
+        "queued_at": "2026-12-10T16:12:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
+      "title_versions": [
+        "616.92"
+      ],
+      "window": []
+    },
+    "591090": {
+      "community_id": 13,
+      "community_slug": "game-ready-drivers",
+      "created": 1790226682,
+      "deferred": {
+        "first_deferred_at": "2026-12-10T16:12:29Z",
+        "queued_at": "2026-12-10T16:12:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14",
+      "title_versions": [
+        "616.92",
+        "617.14"
+      ],
+      "window": []
+    },
     "591391": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -547,7 +572,7 @@
         "first_deferred_at": "2026-12-09T23:24:35Z",
         "queued_at": "2026-12-09T23:24:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
@@ -669,12 +694,6 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-09T09:07:18Z",
-        "queued_at": "2026-12-09T09:07:18Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1796315132,
@@ -796,6 +815,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-10T16:12:29Z",
+        "queued_at": "2026-12-10T16:12:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -970,6 +995,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-10T16:12:29Z",
+        "queued_at": "2026-12-10T16:12:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796828304,
@@ -1250,6 +1281,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-10T16:12:29Z",
+        "queued_at": "2026-12-10T16:12:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1395,12 +1432,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
-      "deferred": {
-        "first_deferred_at": "2026-12-08T18:33:04Z",
-        "queued_at": "2026-12-08T18:33:04Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1430,7 +1461,7 @@
         "first_deferred_at": "2026-12-09T23:24:35Z",
         "queued_at": "2026-12-09T23:24:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
@@ -1550,23 +1581,21 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1796419961,
-      "deferred": {
-        "first_deferred_at": "2026-12-09T09:07:18Z",
-        "queued_at": "2026-12-09T09:07:18Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-06T15:26:55Z",
       "gap_reasons": [],
-      "last_activity": 1796420176,
-      "last_read_at": "2026-12-06T15:26:55Z",
+      "last_activity": 1796804318,
+      "last_read_at": "2026-12-10T16:13:01Z",
       "staff": false,
       "title": "RTX 5090 / 621.24: World of Warcraft (retail) DX12 GPU hang, GPU lost, reboot required",
       "title_versions": [
         "621.24"
       ],
-      "total_rows": 1,
+      "total_rows": 2,
       "window": [
+        [
+          3637512,
+          1796804318
+        ],
         [
           3636740,
           1796420176
@@ -1578,6 +1607,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796523560,
+      "deferred": {
+        "first_deferred_at": "2026-12-10T16:12:29Z",
+        "queued_at": "2026-12-10T16:12:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
       "last_activity": 1796523560,
@@ -1598,7 +1633,7 @@
         "first_deferred_at": "2026-12-09T23:24:35Z",
         "queued_at": "2026-12-09T23:24:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,
@@ -1616,7 +1651,7 @@
         "first_deferred_at": "2026-12-09T23:24:35Z",
         "queued_at": "2026-12-09T23:24:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,

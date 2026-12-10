@@ -144577,3 +144577,1846 @@ evidence:
   title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-17-012-20098-adobe-community-bug-report-https-community-adobe-com-questions-9-document-comparison-issue-acrobat-pro-dc-2017-012-20098-13
+  product_id: adobe-acrobat-pro
+  update_version: 17.012.20098
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/document-comparison-issue-acrobat-pro-dc-2017-012-20098-1311146
+  parent_title: 'Document Comparison Issue: Acrobat PRO DC 2017.012.20098'
+  report_title: 'Document Comparison Issue: Acrobat PRO DC 2017.012.20098'
+  report_text_excerpt: 'Document Comparison Issue: Acrobat PRO DC 2017.012.20098 I am running Acrobat PRO DC 2017.012.20098. I often compare lengthy documents, but on this program it always crashes. I''ve tagged both documents (36 pages each) but it still crashes. Is there a resolution to this issue?...'
+  captured_at: '2026-12-10T14:25:15Z'
+  source_date: '2017-10-03'
+  target_release_date: '2017-08-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2017.012.20098
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7b2b906bdae8c18a745c72ebb2eb664ad64a91f48bc2752d5a62e738f8ce383c
+  title_dedup_sha256: 022e4ccc3149d8eaf438e23f0960b55c410168315ded0c39297b3e701b7e8f23
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-023-20070-adobe-community-bug-report-https-community-adobe-com-questions-9-fillable-pdf-co-tax-form-104-won-t-save-my-data-1290262
+  product_id: adobe-acrobat-reader
+  update_version: 15.023.20070
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/fillable-pdf-co-tax-form-104-won-t-save-my-data-1290262
+  parent_title: Fillable pdf CO tax form 104 won't save my data
+  report_title: Fillable pdf CO tax form 104 won't save my data
+  report_text_excerpt: '...and 104Book.pdf. I''m using Windows 10, with the latest version of Acrobat Reader DC, 2015.023.20070. This problem does NOT happen with the federal f1040.pdf and f1040sa.pdf forms. I''m able to fill those forms and save them. And the vertical scrollbar is there. Please...'
+  captured_at: '2026-12-10T14:51:18Z'
+  source_date: '2017-03-14'
+  target_release_date: '2017-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.023.20070
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b7b2882dfd0c1070033520a04aa14d8daeec0c7ce77730a85f9348bf735819b5
+  title_dedup_sha256: 82f423386872b381568316f971028480f2b483bd8a6b8486a25951299db50fab
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-15-023-20056-adobe-community-bug-report-https-community-adobe-com-questions-12-issues-with-adobe-reader-crashing-during-saving-or-renami
+  product_id: adobe-acrobat-reader
+  update_version: 15.023.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/issues-with-adobe-reader-crashing-during-saving-or-renaming-1509720
+  parent_title: Issues with Adobe Reader Crashing during saving or renaming
+  report_title: Issues with Adobe Reader Crashing during saving or renaming
+  report_text_excerpt: '...As well, they''re on Mac OS X Sierra 10.12.4, with the version of Adobe Reader DC 2015.023.20056. I had installed a newer version of this software, but he seems to have installed over it in his work progression. Not to sure if this will gain any answers, just wanted...'
+  captured_at: '2026-12-10T14:51:18Z'
+  source_date: '2017-04-26'
+  target_release_date: '2017-01-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.023.20056
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 512e237346f9915c60f379289d3b1c60b8f6ae30362cb78d9d29acc296ff007e
+  title_dedup_sha256: 961a1b8ea815b34d3b209f9ba809f1ba6bfbae2b806d9f9c104edce39d179cb1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18353
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18353
+  parent_title: '[Regression] v0.48.0 – TextGenerateV2 ignores prompts and multi-image references, repeated execution fails'
+  report_title: '[Regression] v0.48.0 – TextGenerateV2 ignores prompts and multi-image references, repeated execution fails'
+  report_text_excerpt: '[Regression] v0.48.0 – TextGenerateV2 ignores prompts and multi-image references, repeated execution fails ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-...'
+  captured_at: '2026-12-10T15:29:36Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '[Regression] v0.48.0 – TextGenerateV2 ignores prompts and multi-image references, repeated execution...'
+  excerpt_norm_sha256: e6e489787d4420a1852d22654d940f0a69bd6c3a5c130ef3c3f34361372f3cd7
+  title_dedup_sha256: b2a97afe5eb5e0a648738d105258238a77b4794cc7218aa0839a28c3d1f9b216
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18357
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18357
+  parent_title: 'Ideogram 4.6 dev: edits silently ignore reference images with int8_convrot weights (bf16 works)'
+  report_title: 'Ideogram 4.6 dev: edits silently ignore reference images with int8_convrot weights (bf16 works)'
+  report_text_excerpt: 'Ideogram 4.6 dev: edits silently ignore reference images with int8_convrot weights (bf16 works) ### Platform - ComfyUI: master, v0.48.0 (commit 459abce5d, pulled 2026-12-10), fresh isolated install, no custom nodes - comfy-aimdo: 0.6.2 - torch 2.9.1+cu130, Python 3.12, Linux -...'
+  captured_at: '2026-12-10T15:29:36Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: core_version_untagged_build
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...images with int8_convrot weights (bf16 works) ### Platform - ComfyUI: master, v0.48.0 (commit 459abce5d, pulled 2026-12-10), fresh isolated install, no custom nodes...'
+  excerpt_norm_sha256: fced70b44d782639ca2878d5e41971e1910f60e2e547d29b5e00287bb2e9f23c
+  title_dedup_sha256: 0abcb3727360e610968453ef62fe869ba2787f252d0d5215e4ab26e435686d8b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-10T15:33:46Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097316-question-6097316
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097316/2026-12-security-update-kb5135566-26300-10248-erro
+  parent_title: 2026-12 Security Update (KB5135566) (26300.10248) error 0x800f0989 did not install - Microsoft Q&A
+  report_title: 2026-12 Security Update (KB5135566) (26300.10248) error 0x800f0989 did not install - Microsoft Q&A
+  report_text_excerpt: 2026-12 Security Update (KB5135566) (26300.10248) error 0x800f0989 did not install - Microsoft Q&A Security Update today did mot install is there a fix for this?
+  captured_at: '2026-12-10T15:48:15Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 89aec33944152edf7b1e5dc7895a208cd9a762bb552e4d29fcc30628211c653b
+  title_dedup_sha256: e368997ecc52adc71162919400dd5f175fd9d809ed2c6b83e787d91acca4f9da
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097379-question-6097379
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097379/2026-12-beveiligingsupdate-kb5135566-26300-10248-i
+  parent_title: 2026-12 Beveiligingsupdate (KB5135566) (26300.10248) Installatiefout - 0x800736b3 - Microsoft Q&A
+  report_title: 2026-12 Beveiligingsupdate (KB5135566) (26300.10248) Installatiefout - 0x800736b3 - Microsoft Q&A
+  report_text_excerpt: 2026-12 Beveiligingsupdate (KB5135566) (26300.10248) Installatiefout - 0x800736b3 - Microsoft Q&A Het installeren van 2026-12 Beveiligingsupdate (KB5135566) (26300.10248) lukt niet vanwege installatiefout - 0x800736b3. Hoe oplossen?
+  captured_at: '2026-12-10T15:48:15Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: e65e648a61d4f9d425e6cb201c850f2e871f7671f00f37566a6239f61c7449b3
+  title_dedup_sha256: ae7c2f280e2931f209062d2a0ab31407507d74aef4e3be264b5569a1d9fd89c2
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097225-question-6097225
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097225/an-update-will-not-install
+  parent_title: An update will not install - Microsoft Q&A
+  report_title: An update will not install - Microsoft Q&A
+  report_text_excerpt: 'An update will not install - Microsoft Q&A I cannot install 2026-12 Security Update (KB5135566) (26300.10248) - Install error received: 0x800f081f'
+  captured_at: '2026-12-10T15:48:15Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 65caf471052973519d3d200363a19f9da5a753ac49f1267c569bbbac7a6cd3c5
+  title_dedup_sha256: 54c9b9d998258670156f83b1620f221b99ab252e4e353205c25985da78da3217
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097244-question-6097244
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097244/repeated-error-0x800f081f
+  parent_title: Repeated error 0x800f081f - Microsoft Q&A
+  report_title: Repeated error 0x800f081f - Microsoft Q&A
+  report_text_excerpt: Repeated error 0x800f081f - Microsoft Q&A 2026-12 Security Update (KB5135566) (26300.10248) Failed to install on ‎09/‎12/‎2026 - 0x800f081f Also failed to install 26300.9974 in November so no security update for over a month. I thought the latest update was going to overcome...
+  captured_at: '2026-12-10T15:48:15Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 828643867afaa82c5e4a0d442269158d248220e1249547aadd076821d4d44793
+  title_dedup_sha256: 39b329d1d688a0e5ad47223c057dc8366e3b74f3753562a61bf56988c8a485a8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6097354-question-6097354
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097354/windows-update-kb5135566-26200-10248-not-installin
+  parent_title: Windows Update (KB5135566) (26200.10248) not installing - Microsoft Q&A
+  report_title: Windows Update (KB5135566) (26200.10248) not installing - Microsoft Q&A
+  report_text_excerpt: Windows Update (KB5135566) (26200.10248) not installing - Microsoft Q&A Windows 11 Home 25H2 version 26200.9974 Windows Update (KB5135566) (26200.10248) not installing (stops at 99% and returns to RETRY button). Even preview released in November did not install. Other updates...
+  captured_at: '2026-12-10T15:48:42Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26200.10248'
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2c4da5477ed4cfe3dde494065107630c584f2c12fa9167db3d92575bc406163c
+  title_dedup_sha256: 8686ff9fffa45931581a78978dda00a770f73103d8dfe0a40cbf562ffb30157c
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097144-question-6097144
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097144/windows-11-26h2-dism-repair-failure-error-0x800f09
+  parent_title: Windows 11 26H2 DISM Repair Failure – Error 0x800F0915 (Missing SmbDirect Payload) - Microsoft Q&A
+  report_title: Windows 11 26H2 DISM Repair Failure – Error 0x800F0915 (Missing SmbDirect Payload) - Microsoft Q&A
+  report_text_excerpt: Windows 11 26H2 DISM Repair Failure – Error 0x800F0915 (Missing SmbDirect Payload) - Microsoft Q&A I am experiencing a persistent Windows 11 26H2 component store corruption issue on my HP EliteBook 840 G6 (Build 26300.9974). DISM /Online /Cleanup-Image /ScanHealth reports that...
+  captured_at: '2026-12-10T15:50:17Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d46c7370bc64d6d5b11097dada1ed869041088a2d4ac11292002a55e1144051d
+  title_dedup_sha256: 611993048516725ef3d0d5bc74802a16d8d1c23189d3d6449209908c8f8b9ae7
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6096734-question-6096734
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096734/multi-client-dx11-frame-rate-dropped-after-kb51320
+  parent_title: Multi-client DX11 frame rate dropped after KB5132061 on an AMD iGPU (no crash, pure FPS loss) - Microsoft Q&A
+  report_title: Multi-client DX11 frame rate dropped after KB5132061 on an AMD iGPU (no crash, pure FPS loss) - Microsoft Q&A
+  report_text_excerpt: Multi-client DX11 frame rate dropped after KB5132061 on an AMD iGPU (no crash, pure FPS loss) - Microsoft Q&A Running 5-6 clients of a DX11 MMO on one machine, frame rate dropped noticeably after the update installed on 2026-11-16 07:20 and never recovered. No crash, no error...
+  captured_at: '2026-12-10T15:50:17Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_kb: KB5132061
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8c25c5de29ab6caf38c05ce13c7b393be0ed2d15745b7e662b837b5eb40925b7
+  title_dedup_sha256: b443bb90cb183e6952b1bbd4b0f92128bcef49693c5e06233746f0075662da90
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6096362-question-6096362
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096362/keyboard-driver-interfering-with-windows-sleep
+  parent_title: Keyboard driver interfering with Windows sleep - Microsoft Q&A
+  report_title: Keyboard driver interfering with Windows sleep - Microsoft Q&A
+  report_text_excerpt: Keyboard driver interfering with Windows sleep - Microsoft Q&A My question is about my keyboard driver. I use my windows laptop like a desktop computer. I have a USB keyboard and a USB mouse, among other peripherals. Ever since I bought my laptop in January 2024, Windows has...
+  captured_at: '2026-12-10T15:50:17Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Windows issue
+  workflow_area: Windows workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: de7e7187fbb99a462e6439b6389630a2126eb8cfe977a281b0f5d97be3e5e998
+  title_dedup_sha256: d2ac371caafa6d1fe272448e6df21768ded7a6d71ab2e8fd68fb797dd0b36a35
+  issue_bucket: unspecified windows issue
+  facts_rule_version: v1
