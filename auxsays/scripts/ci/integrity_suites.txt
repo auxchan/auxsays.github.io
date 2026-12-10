@@ -1357,7 +1357,7 @@ auxsays/scripts/tests/test_product_page_layout.py = 54
 # 73 -> 83 (R3-SEO): [F] "What AUXSAYS found" lists exactly the pages printing an actionable verdict with their own
 # verdict, scope and first sentence (F1-F8), a multi-line reason is cut without glued words (F9), and the deploy
 # check's own FINDING_RE parses every rendered row (F10).
-auxsays/scripts/tests/test_homepage_signals.py = 84
+auxsays/scripts/tests/test_homepage_signals.py = 98
 auxsays/scripts/tests/test_promote_local_playwright_captures.py = 36
 # The public projection of how evidence was gathered. The methodology page rendered the whole
 # method-health store (1,554,238 bytes; reddit_search 1,064 times) and the per-patch card

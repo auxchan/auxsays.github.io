@@ -20,6 +20,10 @@ WHAT IS PINNED HERE.
       records, the 10-row limit, the empty state) and the real record corpus -- and must emit
       the same rows: destination, product id and title, in the same order. (The words printed
       beside the title changed in GROWTH-1C and are held by [V], not by the frozen loop.)
+      The frozen loop reads each record's own official issue counters. A Windows 11 record's
+      counters describe its whole version, so the homepage now reads that record's build-scoped
+      vendor card instead (0 without one); the oracle is given those same counts, stated here
+      independently (`oracle_corpus`), and the Windows cases pin both outcomes and the fail-closed one.
   [B] the size budget at the real corpus size: the whole homepage (aux-home inside aux-base)
       renders under HOME_BYTE_CEILING with the first signal inside the first 50 KB, and the
       layout keeps no loop over the patch list nested inside another.
@@ -486,6 +490,64 @@ def empty_corpus() -> list[dict]:
 
 LIVE_URLS = {"urls": ["/updates/t/e-live/"]}
 
+WINDOWS_11 = "microsoft-windows-11"
+
+
+def windows_corpus() -> list[dict]:
+    """Windows 11 records whose official issue counters are version-wide, not about their own build.
+    The newest one's ONLY signal is such a counter (an official-only release, no reports), which is
+    the shape that first reached the real corpus with the 24H2/25H2/26H2 builds of 2026-12-08."""
+    t = BASE_T
+    win = {"product_id": WINDOWS_11, "update_version": "24H2"}
+    reports = {"update_report_count": 3, "evidence_state": "pilot_sample", "intelligence_stage": "pilot"}
+    return [
+        rec("w-newest-official", t - 1 * DAY, target_build="26100.300", official_active_issue_count=2, **win),
+        # another product with the same counter keeps reading it
+        rec("w-control-official", t - 2 * DAY, product_id="prod-w-control", official_active_issue_count=2),
+        # its card covers the version, not the build: read as no card
+        rec("w-version-card", t - 3 * DAY, target_build="26100.250", official_safeguard_hold_count=1, **win),
+        # reported, with no card at all: the representative whenever the newer ones carry no build issue
+        rec("w-old-reports", t - 8 * DAY, target_build="26100.200", official_active_issue_count=2, **win, **reports),
+    ]
+
+
+def _windows_cards(newest_active: int) -> dict:
+    """An evidence overview projection with the two Windows cards the corpus above is keyed to."""
+    return {"pages": {
+        f"{WINDOWS_11}|24H2|26100.300": {"vendor_card": {"scope": "build", "active": newest_active, "safeguard": 0,
+                                                         "resolved": 2 - newest_active, "undetermined": 0}},
+        f"{WINDOWS_11}|24H2|26100.250": {"vendor_card": {"scope": "version", "active": 3, "safeguard": 1}},
+    }}
+
+
+def _liquid_text(value) -> str:
+    return "" if value is None else str(value).strip()
+
+
+def oracle_corpus(records: list[dict], projection: dict | None) -> list[dict]:
+    """The records as the oracle reads them. The frozen loop counts a record's own
+    official_active_issue_count / official_safeguard_hold_count. For a Windows 11 record those
+    describe the whole version on the day the record was its line's newest, not this build, so the
+    homepage reads the build-scoped vendor card of the evidence overview projection instead, keyed
+    product|version|build, and 0 when there is no build-scoped card with both counts (fails closed).
+    Every other product keeps its own counters. Stated here independently of the include, so the
+    ranking is still the frozen loop's and only this one input follows the per-build rule."""
+    pages = (projection or {}).get("pages") or {}
+    out = []
+    for record in records:
+        if record.get("product_id") != WINDOWS_11:
+            out.append(record)
+            continue
+        key = "|".join([WINDOWS_11, _liquid_text(record.get("update_version")),
+                        _liquid_text(record.get("target_build"))])
+        card = (pages.get(key) or {}).get("vendor_card") or {}
+        build_card = (card.get("scope") == "build" and card.get("active") is not None
+                      and card.get("safeguard") is not None)
+        out.append({**record,
+                    "official_active_issue_count": int(card["active"]) if build_card else 0,
+                    "official_safeguard_hold_count": int(card["safeguard"]) if build_card else 0})
+    return out
+
 
 # ------------------------------------------------------------------------------- row extraction
 class Rows(HTMLParser):
@@ -570,12 +632,15 @@ def _sha256(path: Path) -> str:
 
 
 PARITY_CASES = {
-    # name: (corpus, live_eligibility or None, expected row count)
-    "ranking": ("ranking", LIVE_URLS, 7),
-    "ranking without projection": ("ranking", None, 7),
-    "fallbacks": ("fallbacks", None, 7),
-    "limit": ("limit", None, 10),
-    "empty": ("empty", None, 0),
+    # name: (corpus, live_eligibility or None, expected row count, evidence overview projection or None)
+    "ranking": ("ranking", LIVE_URLS, 7, None),
+    "ranking without projection": ("ranking", None, 7, None),
+    "fallbacks": ("fallbacks", None, 7, None),
+    "limit": ("limit", None, 10, None),
+    "empty": ("empty", None, 0, None),
+    "windows card applies": ("windows", None, 2, _windows_cards(1)),
+    "windows card does not apply": ("windows", None, 2, _windows_cards(0)),
+    "windows without cards": ("windows", None, 2, None),
 }
 
 
@@ -620,7 +685,7 @@ def oracle_rows(probe_html: str, limit: int = 10) -> list[tuple]:
 
 def section_p(out: dict, real_count: int) -> None:
     print("\n[P] parity with the reference oracle (the old nested loop, frozen)")
-    for name, (_corpus, _live, expected) in PARITY_CASES.items():
+    for name, (_corpus, _live, expected, _cards) in PARITY_CASES.items():
         new_html = out.get(f"new:{name}", {}).get("html", "<<missing>>")
         old_html = out.get(f"old:{name}", {}).get("html", "<<missing>>")
         new_rows, new_empty = rows_of(new_html)
@@ -669,6 +734,16 @@ def section_p(out: dict, real_count: int) -> None:
     lim, _ = rows_of(out.get("new:limit", {}).get("html", ""))
     check("P branch: the limit keeps the first 10 products in feed order",
           [pid for _h, pid, _t in lim] == [f"lim-{i:02d}" for i in range(10)], str([pid for _h, pid, _t in lim]))
+    win = {name: [h for h, _p, _t in rows_of(out.get(f"new:{name}", {}).get("html", ""))[0]]
+           for name in ("windows card applies", "windows card does not apply", "windows without cards")}
+    check("P branch: a Windows 11 record whose own build carries a vendor issue is the signal, ahead of an older "
+          "reported one",
+          win["windows card applies"] == ["/updates/t/w-newest-official/", "/updates/t/w-control-official/"],
+          str(win))
+    check("P branch: a Windows 11 record's version-wide counters never make it the signal (its build's card says "
+          "none, the card covers the version, or there is no card), while another product keeps its own counters",
+          win["windows card does not apply"] == win["windows without cards"]
+          == ["/updates/t/w-control-official/", "/updates/t/w-old-reports/"], str(win))
 
     real_html = out.get("new:real", {}).get("html", "<<missing>>")
     real_rows, _ = rows_of(real_html)
@@ -1267,24 +1342,34 @@ def main() -> int:
     started = time.time()
     real = real_corpus()
     corpora = {"real": real, "ranking": ranking_corpus(), "fallbacks": fallback_corpus(),
-               "limit": limit_corpus(), "empty": empty_corpus(),
+               "limit": limit_corpus(), "empty": empty_corpus(), "windows": windows_corpus(),
                "none": []}
     jobs: dict = {"probe": {"template": "{% assign list = page.list %}{% assign nums = page.nums %}" + PROBE,
                             "corpus": "none", "site": {},
                             "page": {"list": [{"k": "B"}, {"k": "a"}, {"k": "b"}, {"k": "C D"}],
                                      "nums": [{"n": 3}, {"n": None}, {"n": 1}]}}}
     new_block, old_block, scoring = shipped_block(), reference_block(), reference_scoring_probe()
-    for name, (corpus, live, _expected) in PARITY_CASES.items():
-        site = {"data": {"live_eligibility": live} if live else {}, "time": FIXED_TIME}
+    for name, (corpus, live, _expected, cards) in PARITY_CASES.items():
+        data = {}
+        if live:
+            data["live_eligibility"] = live
+        if cards:
+            data["evidence_overview_projection"] = cards
+        site = {"data": data, "time": FIXED_TIME}
+        corpora[f"oracle:{name}"] = oracle_corpus(corpora[corpus], cards)
         jobs[f"new:{name}"] = {"template": new_block + TRAILER, "corpus": corpus, "site": site}
-        jobs[f"old:{name}"] = {"template": old_block + TRAILER, "corpus": corpus, "site": site}
-        jobs[f"probe:{name}"] = {"template": scoring, "corpus": corpus, "site": site}
+        jobs[f"old:{name}"] = {"template": old_block + TRAILER, "corpus": f"oracle:{name}", "site": site}
+        jobs[f"probe:{name}"] = {"template": scoring, "corpus": f"oracle:{name}", "site": site}
     # The frozen loop itself is NOT run over the real records: that render IS the 124 MB page (about
     # 35 s here). The real corpus is held to the oracle through the reference's own per-record
     # scoring instead, and the oracle is held to the frozen loop on every synthetic corpus above.
+    # Neither side gets the deploy's evidence overview projection here (building it takes longer than
+    # this whole suite), so both read every Windows 11 record as carrying no build-scoped issue; the
+    # Windows cases above hold the selection with cards that apply and cards that do not.
     plain = {"data": {}, "time": FIXED_TIME}
+    corpora["oracle:real"] = oracle_corpus(real, None)
     jobs["new:real"] = {"template": new_block + TRAILER, "corpus": "real", "site": plain}
-    jobs["probe:real"] = {"template": scoring, "corpus": "real", "site": plain}
+    jobs["probe:real"] = {"template": scoring, "corpus": "oracle:real", "site": plain}
     jobs["page:real"] = {"template": body(HOME_LAYOUT), "base": body(BASE_LAYOUT), "corpus": "real",
                          "site": real_site(), "page": {"layout": "aux-home", "url": "/", "title": "Home"}}
     v_jobs, v_corpora = verdict_jobs()
