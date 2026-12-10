@@ -143892,3 +143892,688 @@ evidence:
   title_dedup_sha256: ed5415d3a752473d881b10ea4f26dddc3e25c9c5b4d6a0ca8079c3b7aa065bb1
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-word-crashes-when-using-pdfmaker-to-convert-to-pdf-1659842
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/word-crashes-when-using-pdfmaker-to-convert-to-pdf-1659842
+  parent_title: Word crashes when using PDFMaker to convert to PDF
+  report_title: Word crashes when using PDFMaker to convert to PDF
+  report_text_excerpt: '...have re-installed Acrobat (because repair install wouldn’t proceed) and repair-installed office, both of which were very annoying, as I now have to reset many many customizations, and it has not solved the problem. Versions: Acrobat Pro Continuous release v. 2026.003.22110...'
+  captured_at: '2026-12-10T06:55:31Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22110
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b203470b6f83ec3941e240f4abd96e567c7402d78d943a6a9f55a0233888663a
+  title_dedup_sha256: 53f140637669c7fadd71e4ae07812b848080f74d70b5ac6b1a8cb95f72737945
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20038-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-pro-and-standard-unstable-since-update-to-2018
+  product_id: adobe-acrobat-pro
+  update_version: 18.011.20038
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-and-standard-unstable-since-update-to-2018-011-20038-1316091
+  parent_title: Acrobat DC Pro and Standard unstable since update to 2018.011.20038
+  report_title: Acrobat DC Pro and Standard unstable since update to 2018.011.20038
+  report_text_excerpt: 'Acrobat DC Pro and Standard unstable since update to 2018.011.20038 We have about 50 installations of Acrobat DC Pro and Standard. All was well until we pushed out the most recent update to version 2018.011.20038. Now we are having multiple issues: Outlook plugins cause...'
+  captured_at: '2026-12-10T06:55:31Z'
+  source_date: '2018-03-05'
+  target_release_date: '2018-02-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2018.011.20038
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3ab5d5329af13c0fb68deabe12d875e8f1f1108429be17f82c60be89796a4d36
+  title_dedup_sha256: 6878f1d767bb15ea0ad23a08cda51464d0ac6605b487c5270074d760f6c95358
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-17-009-20044-adobe-community-bug-report-https-community-adobe-com-questions-9-printing-with-shellexecute-with-verb-printto-with-version
+  product_id: adobe-acrobat-reader
+  update_version: 17.009.20044
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/printing-with-shellexecute-with-verb-printto-with-version-2017-009-20044-1307652
+  parent_title: Printing with ShellExecute with verb 'PrintTo' with version 2017.009.20044
+  report_title: Printing with ShellExecute with verb 'PrintTo' with version 2017.009.20044
+  report_text_excerpt: Printing with ShellExecute with verb 'PrintTo' with version 2017.009.20044 Hi! Originally my printing worked, but after reinstall of Acrobat reader to version 2017.009.20044 problems started. I had problems with the Cannot connect to DDE Server. I have reinstalled Acrobat...
+  captured_at: '2026-12-10T07:17:09Z'
+  source_date: '2017-07-07'
+  target_release_date: '2017-04-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2017.009.20044
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 192f36dc2f56e776fe0bd3e5ecb33be7532f5f24f6dae30a4208341f6dbac2ba
+  title_dedup_sha256: 5acd732f244ed28ad272ea50cfe91075acee160eee25ad248d25d3bdaf014617
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18342
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18342
+  parent_title: 'MPS: loading the MiniMax H3 INT8 model with a LoRA already applied uses ~20 GB more memory than applying the LoRA to the already-loaded model'
+  report_title: 'MPS: loading the MiniMax H3 INT8 model with a LoRA already applied uses ~20 GB more memory than applying the LoRA to the already-loaded model'
+  report_text_excerpt: 'MPS: loading the MiniMax H3 INT8 model with a LoRA already applied uses ~20 GB more memory than applying the LoRA to the already-loaded model ### Expected Behavior Memory use with a LoRA applied should be about the same whether the model is first loaded with the LoRA, or...'
+  captured_at: '2026-12-10T07:47:22Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '.../it] 7%|▋ | 2/28 [03:13<1:26:56, 193.21s/it] ``` ### Environment - ComfyUI 0.48.0 (commit 96489a73), Comfy Desktop standalone `mac-mps` build - PyTorch 2.12.1, c...'
+  excerpt_norm_sha256: eb600ab3755fbe3c77b29a944e62ea934118a9e1eb4dd57dd01217442b50378b
+  title_dedup_sha256: a1419242c06199c00f1c8ecc988075dad14c6186416e4421921947cecd8b4cfb
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-10T07:49:55Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
