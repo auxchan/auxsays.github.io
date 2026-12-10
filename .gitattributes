@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# Encrypted module blobs are opaque bytes: never normalised, never diffed.
+*.lbx -text -diff

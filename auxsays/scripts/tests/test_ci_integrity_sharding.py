@@ -476,7 +476,7 @@ class ReceiptSet:
                 "assigned": list(slice_), "suites": [self.record(n) for n in slice_],
                 "completion_state": "complete", "mutation_check": "clean", "suites_failed": 0,
                 "exit_code": 0, "started_at": "2026-11-05T00:00:00Z",
-                "finished_at": "2026-11-05T00:08:00Z",
+                "finished_at": "2026-11-05T00:08:00Z", "lockbox_mode": "keyless",
             }
         self.raw: dict[str, bytes] = {}       # artifact -> raw receipt bytes overriding the dict
         self.extra_files: dict[str, str] = {}  # relative path -> content
@@ -738,6 +738,16 @@ def section_aggregator(runner, aggregator) -> None:
                 lambda r, change=change: r.shard(4)["suites"][0].update(change))
     refuses("a failed suite leaves coverage incomplete", "INCOMPLETE_COVERAGE",
             lambda r: r.shard(4)["suites"][0].update(verdict="fail"))
+
+    # The lock-box refusals. Each one counts as reached only if the aggregator REFUSED with it, so A9
+    # below fails if either case is accepted. (With the shipped empty trust file no suite may defer.)
+    for code, mutate in (
+            ("LOCKBOX_UNAVAILABLE", lambda r: r.shard(1).update(lockbox_mode="protected")),
+            ("LOCKBOX_SET_MISMATCH",
+             lambda r: r.shard(1)["suites"][0].update(verdict="lockbox_unavailable"))):
+        res = judge(mutate)
+        if not res["accepted"]:
+            reached.update({c for c, _ in res["reasons"]} & {code})
 
     check("A9 every refusal code the aggregator defines was reached by a negative case above",
           reached == set(aggregator.REASONS), f"unreached={sorted(set(aggregator.REASONS) - reached)}")

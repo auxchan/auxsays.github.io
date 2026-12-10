@@ -1200,6 +1200,23 @@ auxsays/scripts/tests/test_collector_failure_isolation.py = 35
 # set of tests reading a .py file directly is an exact inventory that can only shrink.
 auxsays/scripts/tests/test_production_source_scans.py = 65
 
+# --- encrypted production modules: the loader refuses anything it cannot prove ---------------
+# The loader for encrypted modules is exercised against throwaway keys and bundles built in a temp
+# directory: a correct bundle round-trips; every tampering (manifest bytes, signature, schema,
+# release floor, format, module set, ciphertext, key id, salted digest, a blob moved to another
+# path) refuses with one coded error that names no key, source or ciphertext; the error is never an
+# ImportError; the shipped trust file is empty, valid, and installs no import hook; a partial copy
+# of lib without the loader imports as before.
+auxsays/scripts/tests/test_lockbox_loader.py = 64
+# --- encrypted production modules: keyless CI defers only what it must -----------------------
+# In a scratch repository with a real bundle: a suite that needs a missing key reports "deferred"
+# only when it is derived as a member of the encrypted set and its only recorded refusal is the
+# missing key; any other refusal, a non-member, or a deleted sidecar fails. With a key, nothing may
+# be deferred, the key is self-checked first, and every failing suite logs strict check ids only,
+# never detail or a tail. The aggregate accepts a deferral only for a derived member and labels the
+# result as keyless.
+auxsays/scripts/tests/test_lockbox_ci_semantics.py = 38
+
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --
 # "diagnostic" names the domain, not a weaker guarantee.

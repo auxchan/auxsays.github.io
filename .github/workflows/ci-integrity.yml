@@ -123,6 +123,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r auxsays/scripts/requirements-ingest.txt
 
+      # The encrypted-module loader and its suites need the pinned cryptography. Hash-checked and
+      # wheels only, so no source build runs. Nothing is encrypted today; the suites build their own
+      # throwaway keys and bundles.
+      - name: Install the pinned encrypted-module dependencies
+        run: |
+          pip install --require-hashes --only-binary=:all: -r auxsays/scripts/requirements-lockbox.txt
+
       # test_public_method_health_presentation renders the SHIPPED Liquid template with the real
       # gem, and SKIPS those assertions when it is missing. Without this it reported "21/21 passed"
       # on the runner while silently dropping 51 of its 72 checks -- caught only by diffing CI check

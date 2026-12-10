@@ -194,7 +194,15 @@ TUNING = frozenset({
     "AUXSAYS_REQ_READ_SLICE_SECONDS", "AUXSAYS_REQ_TOTAL_DEADLINE_SECONDS",
     "AUXSAYS_RUN_COLLECTION_DEADLINE_SECONDS",
 })
-CLASSIFIED = REGISTRATION_FLAGS | frozenset(MODE_FLAGS) | TUNING
+# Encrypted-module plumbing (lib/lockbox.py, ci/run_integrity_tests.py). None of these selects,
+# enables or tunes an owned method: the key pair supplies the decryption key, PLAINTEXT_DIR is the
+# owner's local edit loop (refused under CI), SHADOW_FORCE serves a shadow module from its encrypted
+# copy, and CI_SENTINEL/SIDECAR route the loader's error records to the CI runner.
+LOCKBOX = frozenset({
+    "AUXSAYS_LOCKBOX_KEY", "AUXSAYS_LOCKBOX_KEY_NEXT", "AUXSAYS_LOCKBOX_PLAINTEXT_DIR",
+    "AUXSAYS_LOCKBOX_SHADOW_FORCE", "AUXSAYS_LOCKBOX_CI_SENTINEL", "AUXSAYS_LOCKBOX_SIDECAR",
+})
+CLASSIFIED = REGISTRATION_FLAGS | frozenset(MODE_FLAGS) | TUNING | LOCKBOX
 GATE_PREFIXES = ("AUXSAYS_", "BRAVE_SEARCH_API_KEY", "REDDIT_BEARER_TOKEN", "GITHUB_TOKEN", "GH_TOKEN")
 NAME_RE = re.compile(r"AUXSAYS_[A-Z0-9_]+")
 
