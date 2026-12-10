@@ -2641,6 +2641,13 @@ HEALTH_REPORTERS_AWAITING_FIRST_ROW: frozenset[str] = frozenset()
 RUNNER_HEALTH_METHODS = frozenset({"locked_code_load"})
 
 
+def unregistered_health_methods(emitted: set[str] | frozenset[str]) -> list[str]:
+    """Method ids that have health rows but are no registry entry. The runner's own rows are not
+    sources, so they are never reported here: a committed not-collected row must not fail the suites
+    that read the committed health file."""
+    return sorted(set(emitted) - {m["method_id"] for m in METHODS} - RUNNER_HEALTH_METHODS)
+
+
 def health_join_errors(emitted: set[str] | frozenset[str], *,
                        manual_writers: set[str] | frozenset[str] = frozenset()) -> list[str]:
     """The registry <-> health-file join, both directions, as one function the registry suite and

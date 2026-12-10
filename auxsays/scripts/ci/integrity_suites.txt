@@ -1257,7 +1257,7 @@ auxsays/scripts/tests/test_lockbox_workflow_lint.py = 52
 # step output names the failed products. All unavailable exits 1 and writes nothing; the next
 # healthy run is byte-identical to a no-fault run. The collect job takes dispatch inputs as data,
 # and its last step fails the run naming only those product ids.
-auxsays/scripts/tests/test_lockbox_runner_isolation.py = 77
+auxsays/scripts/tests/test_lockbox_runner_isolation.py = 101
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

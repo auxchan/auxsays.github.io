@@ -797,7 +797,7 @@ jobs:
           LOCKED: ${{ steps.collect.outputs.lockbox_unavailable }}
         run: |
           if [ -n "${LOCKED:-}" ]; then
-            echo "::error::Products not collected because their code could not be loaded: ${LOCKED}. Their prior evidence is unchanged; every other product wrote back above."
+            echo "::error::Products not collected because their code could not be loaded: ${LOCKED}. Their prior evidence is unchanged; the writeback step above shows what the other products wrote."
           fi
           if [ "${READER:-}" = "failed" ] || [ "${PRO:-}" = "failed" ]; then
             echo "::error::A fail-soft step failed (Acrobat Reader promotion: ${READER:-not run}; Acrobat Pro promotion: ${PRO:-not run}). The evidence writeback above was not held back; see that step's log."

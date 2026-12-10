@@ -433,9 +433,11 @@ class LockboxFinder(importlib.abc.MetaPathFinder):
 
     def product_modules(self, product_id: str) -> list[str]:
         """The modules ``product_id`` needs, from the trust file. With a malformed trust file the map is
-        unknown, so every name this finder claims (only ever to refuse it) is listed for every product."""
+        unknown, so nothing is listed: a product that never touches locked code still runs, and one that
+        does fails when it imports it (the runner also fails a product whose own code caught that error),
+        at the cost of the requests it made before the import."""
         if self._trust is None:
-            return sorted(self.locked)
+            return []
         return list(self._trust[_PRODUCT_KEY].get(product_id, ()))
 
     def serves(self, fullname: str) -> bool:

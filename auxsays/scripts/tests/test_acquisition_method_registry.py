@@ -250,8 +250,14 @@ def run() -> int:
     health_rows = (yaml.safe_load((_REPO / "auxsays" / "_data" / "evidence_method_health.yml")
                                   .read_text(encoding="utf-8")) or {}).get("methods") or []
     emitted = {str(r.get("method_id") or "") for r in health_rows if isinstance(r, dict)} - {""}
+    # The collection runner's own not-collected rows (am.RUNNER_HEALTH_METHODS) are not sources: once one
+    # is committed, this check must not turn red, so it is judged over the committed ids and over the
+    # same ids with those rows present.
+    unregistered = am.unregistered_health_methods(emitted)
     check("R24 every method id that reports health is a registry entry",
-          len(emitted) >= 15 and not (emitted - set(ids)), str(sorted(emitted - set(ids))))
+          len(emitted) >= 15 and not unregistered
+          and not am.unregistered_health_methods(emitted | am.RUNNER_HEALTH_METHODS)
+          and not (emitted - set(ids) - am.RUNNER_HEALTH_METHODS), str(unregistered))
     manual_writers = {"local_playwright_capture_promotion"}
     join = am.health_join_errors(emitted, manual_writers=manual_writers)
     check("R25 every emitted id is a declared health reporter, and every declared reporter has rows "

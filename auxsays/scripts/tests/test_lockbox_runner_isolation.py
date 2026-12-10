@@ -11,15 +11,23 @@ stub. The clock is frozen and the network is refused at the socket.
   S  setup: a warm-up run, committed; then a no-fault control run from that commit. The control
      proves the checks below are not vacuous: Acrobat makes requests, its surface changes, and the
      stubs write back.
-  F  each fault (no key, a wrong key, damaged ciphertext, a bad signature, a substituted module, a
-     bundle below the release floor, a signed module that raises while importing): the run exits 0;
-     Reader and Pro fail with `lockbox_unavailable:<code>`; Acrobat makes 0 requests; its evidence,
+  F  each fault (no key, a wrong key, damaged ciphertext, a bad signature, an untrusted signer, a
+     substituted module, a bundle below the release floor, a signed module that raises while importing,
+     a malformed trust file): the run exits 0;
+     Reader and Pro fail with `lockbox_unavailable:<code>`; Acrobat makes 0 requests (except with a
+     malformed trust file, whose product map is unknown, so nothing is loaded ahead); its evidence,
      tier files, generated records, ledger rows and method-health rows are byte-identical to before;
      the stubs write back exactly as in the control; each Acrobat product gets fresh not-collected
-     health rows and nothing else in the health file differs; no `<lockbox:` frame, key or module
+     health rows (none for a patch whose rows are all switched off) and nothing else in the health
+     file differs; no `<lockbox:` frame, key or module
      constant reaches stdout or stderr; the step output names both products.
   A  when every product is unavailable the run exits 1 and writes nothing.
-  V  the lane's method-health validator accepts a tree that carries not-collected rows.
+  C  a product that catches the loader's error itself still fails as not collected, also when it then
+     fails some other way.
+  V  over a tree that carries not-collected rows: the lane's method-health validator accepts it, the
+     registry join does not call the runner's rows unregistered, product coverage reads impaired (not
+     operating) without counting them as a method, the record limitation sentence ignores them, and the
+     monitoring card never dates a check from them.
   R  recovery: a fault run followed by a no-fault run leaves the tree byte-identical to the control.
 
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_lockbox_runner_isolation.py
@@ -66,6 +74,8 @@ COMMIT = "c" * 40
 DATA_DIRS = ("_data", "updates")
 # Newest records kept per product: Acrobat's rotation visits 10 a run, so 12 makes two runs differ.
 KEEP_RECORDS = {"obs-studio": 2, READER: 12, PRO: 12, "comfyui": 2}
+# A Reader patch whose only health row is switched off: it must never get a not-collected row.
+DISABLED_ONLY = "20.001.20001"
 
 # The child: install the finder for the bundle outside the tree, freeze the clocks, refuse the network
 # at the socket, count every request the Acrobat collector sends through its transport, register the
@@ -132,11 +142,13 @@ class Stub:
         self.pid, self.method, self.source_type = pid, method, source_type
 
     def collect(self, ctx):
-        if mode == "swallow" and self.pid == "comfyui":
+        if mode in ("swallow", "swallow_raise") and self.pid == "comfyui":
             try:  # code that needs a locked module it was not mapped to, and hides the failure
                 import lib.acrobat_tiering  # noqa: F401
             except Exception:
                 pass
+            if mode == "swallow_raise":  # ...and then fails some other way
+                raise RuntimeError("a later failure")
         version = base.newest_first(base.generated_records(self.pid))[0].update_version
         row = base.method_health_row(
             product_id=self.pid, update_version=version, method_id=self.method,
@@ -203,9 +215,7 @@ def git(root: Path, *args: str) -> str:
 
 
 def _load_yaml(path: Path):
-    text = path.read_text(encoding="utf-8")
-    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # flat data files; only read here, once
-    return yaml.load(text, Loader=loader)
+    return yaml.safe_load(path.read_text(encoding="utf-8"))  # flat data files; only read here, once
 
 
 def build_tree(root: Path) -> Path:
@@ -242,7 +252,11 @@ def build_tree(root: Path) -> Path:
     base.write_evidence_file([r for r in evidence["evidence"] if isinstance(r, dict) and keep(r)],
                              data / "consensus_evidence.yml")
     health = _load_yaml(data / "evidence_method_health.yml")
-    base.write_method_health_file([r for r in health["methods"] if isinstance(r, dict) and keep(r)],
+    off = base.method_health_row(
+        product_id=READER, update_version=DISABLED_ONLY, method_id="adobe_community_algolia_search",
+        source_type="adobe_community_bug_report", status="disabled", candidates_found=0, accepted_reports=0,
+        rejected_reports=0, blocked_reason=None, last_run="2026-11-01T06:00:00Z", notes="switched off (test)")
+    base.write_method_health_file([r for r in health["methods"] if isinstance(r, dict) and keep(r)] + [off],
                                   data / "evidence_method_health.yml")
     ledger = data / "rejection_ledger.yml"
     rows = _load_yaml(ledger)["rejections"]
@@ -320,12 +334,14 @@ class Keys:
         return base64.b64encode(self.priv).decode()
 
 
-def write_bundle(out: Path, keys: Keys, source: bytes, *, floor: int = 1) -> tuple[Path, Path]:
-    """A sealed bundle of the locked module and its trust file, both under ``out`` (outside the tree)."""
+def write_bundle(out: Path, keys: Keys, source: bytes, *, floor: int = 1,
+                 signer: Keys | None = None) -> tuple[Path, Path]:
+    """A sealed bundle of the locked module and its trust file, both under ``out`` (outside the tree).
+    ``signer`` signs the release in place of ``keys`` while the trust file still names ``keys``."""
     if out.exists():
         shutil.rmtree(out)
     data = out / "lockbox_data"
-    lb.build_release({LOCKED_PATH: source}, keys.pub, keys.sign_priv, 1, COMMIT, data)
+    lb.build_release({LOCKED_PATH: source}, keys.pub, (signer or keys).sign_priv, 1, COMMIT, data)
     trust = {"verify_keys": {lb.key_id(keys.sign_pub): base64.b64encode(keys.sign_pub).decode()},
              "release_floor": floor, "formats": [lb.FORMAT_VERSION], "locked_modules": [LOCKED_NAME],
              "shadow_modules": [], "product_modules": {READER: [LOCKED_NAME], PRO: [LOCKED_NAME]}}
@@ -462,11 +478,129 @@ def workflow_checks(work: Path) -> None:
           locked.stdout + "|" + promo.stdout)
 
 
+# ----------------------------------------------------------------------------- health consumers
+# Read in a child against the scratch tree after a fault run, so every consumer reads the tree's own
+# files through its own module paths: the registry join, product coverage and the record limitation.
+CONSUMERS = r'''
+import json, sys
+from datetime import datetime, timezone
+
+scripts, report, marker, readers = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4].split(",")
+sys.dont_write_bytecode = True
+sys.path.insert(0, scripts)
+from lib import acquisition_methods as am
+import apply_consensus_to_records as acr
+import build_coverage_projection as cov
+from patch_collectors import base
+
+rows = base.load_method_health(base.METHOD_HEALTH_PATH)
+now = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)
+plain = [r for r in rows if r.get("method_id") != marker]
+out = {"markers": sum(1 for r in rows if r.get("method_id") == marker),
+       "unregistered": am.unregistered_health_methods({str(r.get("method_id") or "") for r in rows} - {""}),
+       "coverage": {}}
+# Coverage is read as of the run's frozen clock: the copied corpus holds real rows dated after it, which
+# a run at that clock could not have seen. What is left is the warm-up's own rows (fresh, healthy) and
+# the fault run's not-collected rows.
+def asof(items):
+    return [r for r in items if (cov.parse_instant(r.get("last_run")) or now) <= now]
+
+
+for pid in readers:
+    mine = asof([r for r in rows if r.get("product_id") == pid])
+    clean = asof([r for r in plain if r.get("product_id") == pid])
+    out["coverage"][pid] = {
+        "state": cov.community_state(mine, now=now, max_age_days=14),
+        "state_without": cov.community_state(clean, now=now, max_age_days=14),
+        "measure": cov.collection_measurement(mine),
+        "measure_without": cov.collection_measurement(clean)}
+SENTENCE = "unavailable during the last check"
+marked = sorted({(str(r["product_id"]), str(r["update_version"]), str(r.get("target_build") or ""))
+                 for r in rows if r.get("method_id") == marker and r.get("product_id") in readers})
+
+
+def sentences():
+    return sum(1 for pid, ver, build in marked
+               if any(SENTENCE in s for s in acr._public_source_limitations(pid, ver, [], "low", build=build)))
+
+
+out["limitation_marked"] = len(marked)
+out["limitation_sentences"] = sentences()
+# The same patches with a real method's row in the marker's place DO publish the sentence, so 0 above
+# is a decision, not a sentence that can no longer appear.
+swapped = [dict(r, method_id="adobe_community_algolia_search") if r.get("method_id") == marker else r for r in rows]
+acr._load_method_health_rows = lambda: swapped
+out["limitation_sentences_if_real_method"] = sentences()
+with open(report, "w", encoding="utf-8") as handle:
+    json.dump(out, handle)
+'''
+TEMPLATE = _REPO / "auxsays" / "_includes" / "monitoring-status.html"
+
+
+def consumer_checks(work: Path, aux: Path) -> None:
+    """The consumers of method health, over the tree the last fault run left (it carries not-collected
+    rows for Reader and Pro)."""
+    from lib import acquisition_methods as am  # noqa: PLC0415
+
+    script = work / "consumers.py"
+    report = work / "consumers.json"
+    script.write_text(CONSUMERS, encoding="utf-8")
+    if report.exists():
+        report.unlink()
+    proc = subprocess.run([sys.executable, "-B", str(script), str(aux / "scripts"), str(report), MARKER_METHOD,
+                           ",".join(ACROBAT)], capture_output=True, text=True, encoding="utf-8",
+                          errors="replace", env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"}, cwd=str(work),
+                          timeout=600)
+    got = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+    detail = (proc.stdout + proc.stderr)[-400:]
+    check("V2 the registry join over that tree finds no unregistered method: the runner's rows are its own",
+          proc.returncode == 0 and got.get("markers", 0) > 0 and got.get("unregistered") == []
+          and am.RUNNER_HEALTH_METHODS == {MARKER_METHOD}, str(got.get("unregistered")) + detail)
+    cov = got.get("coverage") or {}
+    check("V3 product coverage reads Reader and Pro as impaired, not operating (operating without those "
+          "rows), and counts no extra configured or active method for them",
+          set(cov) == set(ACROBAT)
+          and all(cov[p]["state"] == "impaired" and cov[p]["state_without"] == "operating"
+                  and cov[p]["measure"]["methods_configured"] == cov[p]["measure_without"]["methods_configured"]
+                  and cov[p]["measure"]["methods_active"] == cov[p]["measure_without"]["methods_active"]
+                  for p in ACROBAT), json.dumps(cov)[:600] + detail)
+    check("V4 the record limitation never says sources were 'unavailable during the last check' for a "
+          "patch that was not collected (it would for a real method's failed row)",
+          got.get("limitation_marked", 0) > 0 and got.get("limitation_sentences") == 0
+          and got.get("limitation_sentences_if_real_method") == got.get("limitation_marked"),
+          json.dumps({k: got.get(k) for k in ("limitation_marked", "limitation_sentences",
+                                              "limitation_sentences_if_real_method")}) + detail)
+    # The card is Liquid, which this job cannot render; these are the two statements that decide it.
+    text = TEMPLATE.read_text(encoding="utf-8")
+    latest = [ln for ln in text.splitlines() if "assign mon_latest_s = m_run_s" in ln]
+    branch = text.find("{%- if m_mid == '" + MARKER_METHOD + "' -%}")
+    nxt = min([i for i in (text.find("{%- elsif", branch + 1), text.find("{%- endif", branch + 1)) if i > 0],
+              default=-1)
+    check("V5 the monitoring card never takes its latest evidence run (or its 'checked' date) from a "
+          "not-collected row, and states that row as not collected",
+          len(latest) == 1 and f"and m.method_id != '{MARKER_METHOD}'" in latest[0]
+          and branch > 0 and nxt > branch and "assign m_expl = 'Not collected" in text[branch:nxt],
+          str(latest)[:300])
+
+
 # ------------------------------------------------------------------------------------- the suite
 def main() -> int:
     section("Lock box: a product whose encrypted code cannot be loaded fails alone (real runner, --write)")
     with tempfile.TemporaryDirectory(prefix="auxsays-lockbox-wf-") as wtmp:
         workflow_checks(Path(wtmp))
+    # The reason the runner gives a loader error it is handed directly. Stand-ins named like the loader's
+    # error carry the code, so nothing is raised in this process.
+    import run_patch_evidence_collection as R  # noqa: PLC0415
+
+    def stand_in(code: str) -> Exception:
+        err = type("LockboxError", (RuntimeError,), {})()
+        err.code = code
+        return err
+
+    got = (R.normalize_failure_reason(stand_in("key_missing")), R.normalize_failure_reason(stand_in("zz-not-a-code")))
+    check("P4 the runner reports a loader error as lockbox_unavailable:<code>, and a code outside the "
+          "loader's vocabulary as unspecified, never as text",
+          got == ("lockbox_unavailable:key_missing", "lockbox_unavailable:unspecified"), str(got))
     source = ps.source_of(LOCKED_PATH).encode("utf-8")
     with tempfile.TemporaryDirectory(prefix="auxsays-lockbox-runner-") as tmp:
         root = Path(tmp) / "repo"
@@ -519,14 +653,16 @@ def main() -> int:
                      and all(r.get("status") == "broken" and r.get("blocked_reason") == f"lockbox_unavailable:{code}"
                              and r.get("last_run") == RUN_CLOCK and r.get("candidates_found") == 0
                              and r.get("accepted_reports") == 0 and "Not collected" in str(r.get("notes"))
-                             for r in markers))
+                             for r in markers)
+                     and not any(str(r.get("update_version")) == DISABLED_ONLY for r in markers))
             rest = [r for r in tree_rows if r.get("method_id") != MARKER_METHOD]
             want = ([r for r in health_control if r.get("product_id") in STUBS]
                     + [r for r in health_before if r.get("product_id") not in STUBS])
             same = _digest(sorted(map(_digest, rest))) == _digest(sorted(map(_digest, want)))
             return fresh and same, f"markers={len(markers)} fresh={fresh} rest_same={same}"
 
-        def fault_case(label: str, code: str, trust_file: Path, data: Path, key: str | None) -> None:
+        def fault_case(label: str, code: str, trust_file: Path, data: Path, key: str | None, *,
+                       zero_requests: bool = True) -> None:
             section(f"F  {label}: expect lockbox_unavailable:{code}")
             r = run(work, aux, trust_file, data, key=key)
             cs = r.collectors
@@ -538,8 +674,11 @@ def main() -> int:
                   str({p: cs.get(p, {}).get("failure_reason") for p in ACROBAT}))
             check(f"F {label}: both stubs are collected",
                   all(cs.get(p, {}).get("ok") is True for p in STUBS), str({p: cs.get(p) for p in STUBS}))
-            check(f"F {label}: Acrobat sends 0 requests and nothing reaches a socket",
-                  r.report.get("requests") == 0 and r.report.get("connects") == 0, str(r.report))
+            if zero_requests:
+                check(f"F {label}: Acrobat sends 0 requests and nothing reaches a socket",
+                      r.report.get("requests") == 0 and r.report.get("connects") == 0, str(r.report))
+            else:  # nothing is loaded ahead: the product fails when it imports the locked module
+                check(f"F {label}: nothing reaches a socket", r.report.get("connects") == 0, str(r.report))
             check(f"F {label}: the Acrobat surface (evidence, tier files, records, ledger, health) is unchanged",
                   product_surface(aux, ACROBAT) == acrobat_before)
             check(f"F {label}: the stubs write back exactly as in the control",
@@ -577,6 +716,9 @@ def main() -> int:
         (data / lb.MANIFEST).write_bytes(body.replace(b'"release":1', b'"release":2'))
         fault_case("a bad signature", "bad_signature", trust_file, data, keys.key)
 
+        trust_file, data = write_bundle(work / "signer", keys, source, signer=Keys())
+        fault_case("a release signed by an untrusted key", "unknown_sig_key", trust_file, data, keys.key)
+
         trust_file, data = write_bundle(work / "swap", keys, source)
         manifest = json.loads((data / lb.MANIFEST).read_bytes())
         other, _digest_other = lb.seal(keys.pub, LOCKED_PATH, b"def build_release_windows(patches):\n    return []\n")
@@ -590,10 +732,19 @@ def main() -> int:
         raise_trust, raise_data = write_bundle(work / "raises", keys, raising)
         fault_case("a signed module that raises while importing", "import_failed", raise_trust, raise_data, keys.key)
 
+        # A trust file that does not parse (here: a product mapped to a module that is not locked). The
+        # product map is then unknown, so nothing is loaded ahead and no product fails for it: the stubs
+        # still run, and Reader and Pro fail when they import the locked module.
+        trust_file, data = write_bundle(work / "badtrust", keys, source)
+        bad = json.loads(trust_file.read_text(encoding="utf-8"))
+        bad["product_modules"]["obs-studio"] = ["lib.not_a_locked_module"]
+        trust_file.write_text(json.dumps(bad), encoding="utf-8")
+        fault_case("a malformed trust file", "trust_malformed", trust_file, data, keys.key, zero_requests=False)
+
         section("A  every product unavailable")
         r = run(work, aux, good_trust, good_data, key=None, mode="acrobat_only")
-        check("A1 with only Reader and Pro requested and no key, the run exits 1, writes nothing, and still "
-              "names both products in the step output",
+        check("ALL-UNAVAILABLE with only Reader and Pro requested and no key, the run exits 1, writes "
+              "nothing, and still names both products in the step output",
               r.rc == 1 and r.payload.get("outcome") == "failed" and snapshot(aux) == before
               and f"lockbox_unavailable={READER},{PRO}\n" in r.output and r.report.get("requests") == 0,
               f"rc={r.rc} {r.output!r} {r.stderr[-300:]}")
@@ -610,6 +761,18 @@ def main() -> int:
               and f"lockbox_unavailable={READER},{PRO},comfyui\n" in r.output,
               str({p: cs.get(p, {}).get("failure_reason") for p in ORDER}) + r.output)
         reset(root)
+        r = run(work, aux, good_trust, good_data, key=None, mode="swallow_raise")
+        cs = r.collectors
+        check("K2 ...and also when it then fails with an unrelated exception: it is reported as not collected "
+              "(not as a collector error), named in the step output, and gets not-collected rows",
+              r.rc == 0 and cs.get("comfyui", {}).get("ok") is False
+              and cs.get("comfyui", {}).get("failure_reason") == "lockbox_unavailable:key_missing"
+              and cs.get("obs-studio", {}).get("ok") is True
+              and f"lockbox_unavailable={READER},{PRO},comfyui\n" in r.output
+              and any(x.get("method_id") == MARKER_METHOD and x.get("product_id") == "comfyui"
+                      for x in health_rows(aux)),
+              str({p: cs.get(p, {}).get("failure_reason") for p in ORDER}) + r.output)
+        reset(root)
 
         section("V  the lane's method-health validator")
         r = run(work, aux, good_trust, good_data, key=None)
@@ -619,19 +782,20 @@ def main() -> int:
         check("V1 a tree carrying not-collected rows passes the method-health validator the writeback runs",
               r.rc == 0 and any(x.get("method_id") == MARKER_METHOD for x in health_rows(aux))
               and val.returncode == 0, (val.stdout + val.stderr)[-600:])
+        consumer_checks(work, aux)
 
         section("R  recovery")
         # The tree still holds the not-collected rows from V; the next run has its key back.
         r = run(work, aux, good_trust, good_data, key=keys.key)
         after = snapshot(aux)
         differ = sorted(p for p in set(after) | set(control_tree) if after.get(p) != control_tree.get(p))
-        check("R1 a no-fault run after a fault run exits 0 with all four collected and removes the "
+        check("RECOVERY a no-fault run after a fault run exits 0 with all four collected and removes the "
               "not-collected rows",
               r.rc == 0 and all(r.collectors.get(p, {}).get("ok") for p in ORDER)
               and r.payload.get("locked_code_health_rows_changed", 0) > 0
               and not any(x.get("method_id") == MARKER_METHOD for x in health_rows(aux)),
               f"rc={r.rc} {r.payload.get('locked_code_health_rows_changed')} {r.stderr[-300:]}")
-        check("R2 ...and leaves every data and record file byte-identical to the no-fault control", not differ,
+        check("RECOVERY ...and leaves every data and record file byte-identical to the no-fault control", not differ,
               str(differ[:8]))
         reset(root)
     print("=" * 92)

@@ -586,15 +586,21 @@ def run_suite() -> int:
             "    del os.environ[k]\n",
         "an aliased subprocess with an environment built from nothing":
             "import subprocess as sp\nsp.run(['python'], env={'PATH': '/bin'})\n",
-        "a child env filtered of AUXSAYS_*, bound to a name before the call":
+        "a child env filtered of AUXSAYS_*, inline and bound to a name before the call": (
+            "import os, subprocess\nsubprocess.run(['python'], env={k: v for k, v in os.environ.items() "
+            "if not k.startswith('AUXSAYS_')})\n",
             "import os, subprocess\ndef go():\n    e = {k: v for k, v in os.environ.items() "
-            "if not k.startswith('AUXSAYS_')}\n    subprocess.run(['python'], env=e)\n",
-        "a child env from an allow-list comprehension over a module-level tuple":
+            "if not k.startswith('AUXSAYS_')}\n    subprocess.run(['python'], env=e)\n"),
+        "a child env from an allow-list comprehension, inline and over a module-level tuple": (
+            "import os, subprocess\nsubprocess.run(['python'], env={k: v for k, v in os.environ.items() "
+            "if k in ('PATH', 'HOME')})\n",
             "import os, subprocess\n_KEEP = ('PATH', 'HOME')\nsubprocess.run(['python'], "
-            "env={k: v for k, v in os.environ.items() if k in _KEEP})\n",
+            "env={k: v for k, v in os.environ.items() if k in _KEEP})\n"),
     }
     for label, src in flagged.items():
-        check(f"H5.6 caught: {label}", env_wipes("tests/test_x.py", src) != [], src)
+        srcs = src if isinstance(src, tuple) else (src,)
+        check(f"H5.6 caught: {label}", all(env_wipes("tests/test_x.py", s) != [] for s in srcs),
+              str([env_wipes("tests/test_x.py", s) for s in srcs]))
     accepted = {
         "clear() then restoring the snapshot":
             "import os\nsaved = dict(os.environ)\nos.environ.clear()\nos.environ.update(saved)\n",
@@ -604,21 +610,26 @@ def run_suite() -> int:
         "popping named keys": "import os\nfor k in ('A', 'B'):\n    os.environ.pop(k, None)\n",
         "a child on a copy of the environment":
             "import os, subprocess\nsubprocess.run(['python'], env={**os.environ, 'X': '1'})\n",
-        "a child on dict(os.environ, X=1), bound to a name before the call":
+        "a child on dict(os.environ, X=1), inline and bound to a name before the call": (
+            "import os, subprocess\nsubprocess.run(['python'], env=dict(os.environ, X='1'))\n",
             "import os, subprocess\ne = {'PATH': '/bin'}\ndef go():\n    e = dict(os.environ, X='1')\n"
-            "    subprocess.run(['python'], env=e)\n",
-        "a child env filtered by names that are not the switches, one list a module-level tuple":
+            "    subprocess.run(['python'], env=e)\n"),
+        "a child env filtered by names that are not the switches, inline and with a module-level tuple": (
+            "import os, subprocess\nsubprocess.run(['python'], env={k: v for k, v in os.environ.items()\n"
+            "    if 'OPENAI' not in k and not k.endswith('_API_KEY')})\n",
             "import os, subprocess\n_SKIP = ('GIT_DIR', 'GIT_WORK_TREE')\ndef go():\n"
             "    e = {k: v for k, v in os.environ.items()\n"
             "         if k not in _SKIP and 'OPENAI' not in k and not k.endswith('_API_KEY')}\n"
-            "    subprocess.run(['python'], env=e)\n",
+            "    subprocess.run(['python'], env=e)\n"),
         "patch.dict without clear": "import os\nfrom unittest import mock\nmock.patch.dict(os.environ, {'X': '1'})\n",
         "keys collected by a filter that leaves the switches out, then popped":
             "import os\nai = [k for k in os.environ if any(t in k.upper() for t in ('OPENAI', 'GEMINI'))]\n"
             "saved = {k: os.environ.pop(k) for k in ai}\n",
     }
     for label, src in accepted.items():
-        check(f"H5.7 accepted: {label}", env_wipes("tests/test_x.py", src) == [], str(env_wipes("tests/test_x.py", src)))
+        srcs = src if isinstance(src, tuple) else (src,)
+        check(f"H5.7 accepted: {label}", all(env_wipes("tests/test_x.py", s) == [] for s in srcs),
+              str([env_wipes("tests/test_x.py", s) for s in srcs]))
     sidecar = tmp / "wipe.sidecar"
     sidecar.write_text("", encoding="utf-8")
     import subprocess as sp

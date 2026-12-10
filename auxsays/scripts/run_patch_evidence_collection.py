@@ -349,6 +349,15 @@ def _lockbox_preflight(product_id: str) -> None:
         lockbox.load_product(product_id)
 
 
+def _lockbox_reason_since(mark: int) -> str | None:
+    """`lockbox_unavailable:<code>` for the first LockboxError raised since ``mark``, or None."""
+    lockbox = _lockbox()
+    code = lockbox.raised_since(mark) if lockbox is not None else None
+    if code is None:
+        return None
+    return f"{LOCKBOX_UNAVAILABLE}:{code if code in _lockbox_codes() else 'unspecified'}"
+
+
 def _lockbox_recheck(mark: int) -> None:
     """Fail the product if its run raised a LockboxError that something inside it caught: its locked
     code did not run, whatever the collector returned."""
@@ -596,13 +605,13 @@ def main(argv: list[str] | None = None) -> int:
         # sends a request; a LockboxError raised anywhere in its run, even one its own code caught,
         # fails it the same way.
         txn = None
+        lockbox_mark = _lockbox_mark()
         try:
             surface = [EVIDENCE_PATH, GENERATED_DIR]
             surface.extend(_extra_write_surface(product_id))
             txn = CollectorTransaction(REPO_ROOT, surface, require_git=True) if context.write else None
             if txn is not None:
                 txn.begin()  # raises GitUnavailable (fail closed) if git is missing / not a work tree
-            lockbox_mark = _lockbox_mark()
             _lockbox_preflight(product_id)
             code_loaded.add(product_id)
             collector = collectors[product_id]()
@@ -627,7 +636,9 @@ def main(argv: list[str] | None = None) -> int:
                     pass
         except Exception as exc:  # noqa: BLE001 -- isolate one collector; never crash the run
             ok = False
-            failure_reason = normalize_failure_reason(exc)
+            # A LockboxError raised during this product's run decides its reason even when the product
+            # caught it and then failed some other way: its locked code never ran.
+            failure_reason = _lockbox_reason_since(lockbox_mark) or normalize_failure_reason(exc)
             results = [_failure_result(product_id, context.write, failure_reason)]
             if type(exc).__name__ == "OwnershipViolation" and hasattr(exc, "public_reason"):
                 # bounded, public-safe structured diagnostic so the exact rule/surface/target is
@@ -713,9 +724,15 @@ def main(argv: list[str] | None = None) -> int:
     # Method health of products whose encrypted code could not be loaded: written only when the run
     # writes anything at all (all products unavailable -> exit 1, nothing written).
     locked_code_rows_changed = 0
+    # A failure here never holds back the healthy products' writeback: it is a warning, and the run is
+    # failed anyway by the workflow's last step whenever a product was unavailable.
     if context.write and writeback_eligible:
-        locked_code_rows_changed = _settle_locked_code_health(unavailable_reasons,
-                                                              code_loaded - set(lockbox_unavailable))
+        try:
+            locked_code_rows_changed = _settle_locked_code_health(unavailable_reasons,
+                                                                  code_loaded - set(lockbox_unavailable))
+        except Exception as exc:  # noqa: BLE001 -- the type name only, never the message
+            print(f"::warning title=Not-collected health rows not written (writeback proceeds)::"
+                  f"{type(exc).__name__}", flush=True)
 
     runtime = {"total_runtime_s": total_runtime_s, "attempted": attempted,
                "completed": completed, "failed": len(failed)}
