@@ -396,7 +396,14 @@ def _disclosure_fingerprints() -> Any:
     if not _DISCLOSURE:
         from lib import lockbox_disclosure as disclosure
         modules, _unreadable = disclosure.finder_modules(finder, SCRIPT_DIR)
-        _DISCLOSURE.append(disclosure.Fingerprints(modules, (), finder.disclosure_blocking()) if modules else None)
+        fp = None
+        if modules:
+            # Baseline: the checked-out commit, public already, so a module's fixed labels and lines that
+            # earlier runs wrote into records are not reported again; only what this run adds is new.
+            own = {"auxsays/scripts/" + m[1] for m in modules}
+            fp = disclosure.Fingerprints(modules, disclosure.checkout_baseline(REPO_ROOT.resolve().parent, own),
+                                         finder.disclosure_blocking(), shadow=finder.shadow - finder.locked)
+        _DISCLOSURE.append(fp)
     return _DISCLOSURE[0]
 
 
@@ -430,7 +437,7 @@ def _scan_surface(product_id: str, txn, hits: list[str]) -> None:
         after = disclosure.text_of(Path(path).read_bytes())
         before_bytes = txn.baseline_bytes(path)
         before = disclosure.text_of(before_bytes) if before_bytes is not None else None
-        found = fp.scan_change(rel, before, after) if after is not None else None
+        found = fp.scan_file_change(rel, before, after) if after is not None else None
         if found:
             hit = fp.hit(rel, "", found)
             hold = hold or hit.blocking

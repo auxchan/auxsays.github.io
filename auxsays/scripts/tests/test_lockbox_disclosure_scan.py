@@ -12,17 +12,20 @@ memory. Then:
       the constants moved into YAML (constants), and the module or an excerpt in base64 or hex
       (decoded and scanned again);
   D3  the whole real public repository, scanned against the same fingerprints, gives no hit;
-  D4  data files skip their provenance fields (titles, excerpts, URLs) and only those;
+  D4  data files skip their provenance fields (titles, excerpts, URLs) and only those; a fixed label
+      the module writes into records is not a hit;
   D5  what was public when the module was locked is not a disclosure; a change counts only the
-      lines it adds;
+      lines it adds; only the bundle is never read, and a module's own file only while in shadow;
   D6  the blocking switch is an explicit trust-file setting; absent, everything is report-only;
-  D7  merge path: the validator's `disclosure` step over base...head, and the merge gate's
-      requirement that the validator's disclosure job succeeded;
-  D8  detection: the dispatch-only scan of main's tree, main's commits, open pull requests and run
-      logs and artifacts;
+  D7  merge path: the validator's `disclosure` step over base...head (plaintext brought back or kept
+      at a locked module's own path, a new release's new code, a baseline read on main's own line),
+      and the merge gate's requirement that the validator's disclosure job succeeded;
+  D8  detection: the dispatch-only scan of main's tree, main's commits (shadow-era commits pass, a
+      plaintext brought back fails), open pull requests and every attempt's run logs and artifacts;
   D9  in the collection runner (the real main(), --write, in a scratch repository): report-only
       warns and counts; blocking holds the product back with its records byte-identical, a
-      not-collected row and a red final gate; with nothing locked nothing is imported;
+      not-collected row and a red final gate; lines already public in the checked-out commit are
+      not reported again; with nothing locked nothing is imported;
   D10 no output anywhere carries matched text or a content hash.
 
 Offline apart from a local git; needs the lock-box pins (cryptography with HPKE).
@@ -44,6 +47,7 @@ import sys
 import tempfile
 import tokenize
 import traceback
+import warnings
 import zipfile
 from collections import Counter
 from pathlib import Path
@@ -140,6 +144,23 @@ def zq_summary(lines: list[LedgerLine]) -> dict[str, int]:
     return {"lines": len(lines), "clean": clean, "recount": len(lines) - clean, "pallets": tagged}
 '''
 
+# What a later release of the synthetic module adds: new code main's version does not have.
+RELEASE_EXTRA = '''
+
+_ZQ_RETURN_RE = re.compile(r"\\breturned to zq dock (?:north|south) bay \\d{2}\\b", re.I)
+
+
+def zq_returns(lines: list[str]) -> list[str]:
+    """Dock-return lines, newest first, each listed once however often it was pasted."""
+    seen: set[str] = set()
+    out: list[str] = []
+    for line in reversed(lines):
+        if _ZQ_RETURN_RE.search(line) and line not in seen:
+            seen.add(line)
+            out.append(line)
+    return out
+'''
+
 _PASS = 0
 _FAIL = 0
 _ERRORS: list[str] = []
@@ -182,6 +203,11 @@ def captured(fn, *args, **kwargs):
 
 def detectors(found: Counter) -> set[str]:
     return {"encoded" if f.startswith("encoded-") else f.split("-")[0] for f in found}
+
+
+def hit_paths(out: str) -> list[str]:
+    """The paths the validator's disclosure step named, sorted."""
+    return sorted(m.group(1) for m in re.finditer(r"readable locked code in (\S+) @ [0-9a-f]{12}: ", out))
 
 
 # ------------------------------------------------------------------------------------ transforms
@@ -275,9 +301,11 @@ def finder_for(scripts: Path, key: str | None):
     return lb.LockboxFinder(scripts, trust_file=scripts / "lib" / "lockbox_trust.json")
 
 
-def git(root: Path, *args: str) -> str:
+def git(root: Path, *args: str, dated: str | None = None) -> str:
     env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
     env["GIT_CONFIG_NOSYSTEM"] = "1"
+    if dated:
+        env["GIT_AUTHOR_DATE"] = env["GIT_COMMITTER_DATE"] = dated
     out = subprocess.run(["git", "-c", "core.autocrlf=false", "-c", "user.name=test",
                           "-c", "user.email=test@example.invalid", "-c", "commit.gpgsign=false",
                           "-c", "safe.directory=*", "-C", str(root), *args],
@@ -356,6 +384,17 @@ def _run(tmp: Path, keys: Keys) -> int:
     check("D1.6 ids are a detector name and two ordinals, numbered 1..n, never derived from content",
           all(v == [f"{k}-1-{i}" for i in range(1, len(v) + 1)] for k, v in ids.items())
           and all(re.fullmatch(r"kgram-1-\d+", f) for f in fp._kgram_module), str({k: len(v) for k, v in ids.items()}))
+    syntax_filters = [(f[0], f[3].pattern if f[3] is not None else None) for f in warnings.filters
+                      if f[2] is SyntaxWarning]
+    with warnings.catch_warnings(record=True) as seen:
+        compile("zq = '\\d'\n", "zq_real_file.py", "exec", dont_inherit=True)
+        ast.parse("zq = '\\d'\n")
+    check("D1.7 a process holding locked code hides syntax warnings only from text parsed without a file name "
+          "and from the loader's own compile; a real file's syntax warning still shows",
+          ("ignore", r"<unknown>\Z") in syntax_filters and ("ignore", "<lockbox:") in syntax_filters
+          and all(m is not None for a, m in syntax_filters if a == "ignore")
+          and [w.filename for w in seen if w.category is SyntaxWarning] == ["zq_real_file.py"],
+          f"{syntax_filters} {[w.filename for w in seen]}")
 
     section("D2  each planted copy is caught, by its own detector")
     consts = constants_of(SOURCE)
@@ -412,6 +451,32 @@ def _run(tmp: Path, keys: Keys) -> int:
     check("D4.4 Markdown front matter skips its title; the body is read",
           not fp.scan("updates/r.md", md) and bool(fp.scan("updates/r.md", md + "\n" + block + "\n")))
     check("D4.5 a Python file is never treated as data", bool(fp.scan("lib/x.py", f"title = {consts[-1]!r}\n")))
+    label = next(c for c in consts if D.is_label(D._norm_constant(c)))
+    regex = next(c for c in consts if "ZQ-" in c)
+    check("D4.6 a fixed label the module writes into its records is not a hit; a copied regular expression is",
+          not fp.scan("auxsays/_data/ledger.yml", f"rows:\n  - id: r1\n    reason: {label}\n")
+          and not fp.scan("lib/x.py", f"REASON = {label!r}\n")
+          and bool(fp.scan("auxsays/_data/ledger.yml", yaml.safe_dump({"pattern": regex}))))
+    provenance = {"title", "excerpt", "url", "link", "href", "permalink", "report_title", "report_excerpt",
+                  "report_text_excerpt", "parent_title", "listing_card_title", "source_url"}
+
+    def under(field: str) -> str:
+        return f"rows:\n  - {field}: |\n{indented}\n    id: r1\n"
+
+    skipped_each = [f for f in sorted(D.PROVENANCE_FIELDS) if fp.scan("auxsays/_data/rows.yml", under(f))]
+    read_each = [f for f in ("matched_text", "matched_context", "description", "source_name", "update_link_evidence")
+                 if not fp.scan("auxsays/_data/rows.yml", under(f))]
+    check("D4.7 the provenance fields are exactly titles, excerpts and URLs, each one skipped; a matcher's "
+          "accepted span and every other field are read",
+          D.PROVENANCE_FIELDS == provenance and D.PROVENANCE_SUFFIXES == ("_title", "_url", "_excerpt")
+          and not skipped_each and not read_each, f"{skipped_each} {read_each}")
+    deep = "[" * 200_000 + json.dumps(block) + "]" * 200_000
+    try:
+        deep_found, deep_error = fp.scan("x/deep.json", deep), ""
+    except RecursionError as exc:
+        deep_found, deep_error = Counter(), type(exc).__name__
+    check("D4.8 a JSON file nested too deeply to walk is read line by line instead of crashing the scan",
+          not deep_error and bool(deep_found), deep_error)
 
     section("D5  what was public at lock time is not a disclosure; a change counts what it adds")
     public = f"LABEL = {consts[-1]!r}\n" + "\n".join(SOURCE.splitlines()[22:26]) + "\n"
@@ -423,9 +488,17 @@ def _run(tmp: Path, keys: Keys) -> int:
     check("D5.3 a change that only keeps or moves the lines adds nothing",
           not fp.scan_change("docs/n.md", before, block + "\n# notes\n"))
     check("D5.4 a change that adds them is found", bool(fp.scan_change("docs/n.md", "# notes\n", before)))
-    check("D5.5 the bundle and the module's own file are never read",
+    own = "auxsays/scripts/" + SYN_PATH
+    shadow_fp = D.Fingerprints(modules, shadow=[SYN_NAME])
+    check("D5.5 the bundle is never read, but any other file under lockbox_data/ is",
           fp.excluded("auxsays/scripts/lockbox_data/lib.zq_ledger.lbx")
-          and fp.excluded("auxsays/scripts/" + SYN_PATH) and not fp.excluded("auxsays/scripts/lib/other.py"))
+          and not fp.excluded("auxsays/scripts/lockbox_data/zq_ledger.py")
+          and not fp.excluded("auxsays/scripts/lockbox_data/MANIFEST.json")
+          and not fp.excluded("auxsays/scripts/lib/other.py"))
+    check("D5.6 a module's own file is skipped only while the module is in shadow; once locked it is read, "
+          "whole (plaintext kept there unchanged is still a copy)",
+          shadow_fp.excluded(own) and not fp.excluded(own)
+          and bool(fp.scan_file_change(own, SOURCE, SOURCE)) and not fp.scan_change(own, SOURCE, SOURCE))
 
     section("D6  blocking is an explicit trust-file setting; absent, everything is report-only")
     base_trust = json.loads((scripts / "lib" / "lockbox_trust.json").read_text(encoding="utf-8"))
@@ -511,10 +584,11 @@ def _run(tmp: Path, keys: Keys) -> int:
     green = gm.lockbox_refusal(view({"disclosure": "success", "verdict": "success"}), 7, "h" * 40)
     missing = gm.lockbox_refusal(view({"verdict": "success"}), 7, "h" * 40)
     skipped = gm.lockbox_refusal(view({"disclosure": "skipped", "verdict": "success"}), 7, "h" * 40)
+    failed = gm.lockbox_refusal(view({"disclosure": "failure", "verdict": "success"}), 7, "h" * 40)
     check("D7.6 the merge gate clears a head only when its fresh green validator run has a successful "
-          "disclosure job; a run without one, or with it skipped, is refused",
-          green is None and (missing or ("",))[0] == "lockbox_disclosure_not_success"
-          and (skipped or ("",))[0] == "lockbox_disclosure_not_success", f"{green} {missing} {skipped}")
+          "disclosure job; a run without one, or with it skipped or failed, is refused",
+          green is None and all((r or ("",))[0] == "lockbox_disclosure_not_success" for r in (missing, skipped, failed)),
+          f"{green} {missing} {skipped} {failed}")
 
     class Client:
         def __init__(self):
@@ -569,6 +643,94 @@ def _run(tmp: Path, keys: Keys) -> int:
           and "disclosure" in (jobs.get("verdict") or {}).get("needs", [])
           and (verdict_last.get("env") or {}).get("DISCLOSURE_RESULT") == "${{ needs.disclosure.result }}"
           and '[ "$DISCLOSURE_RESULT" = "success" ]' in str(verdict_last.get("run")))
+
+    pre = git(cand, "rev-parse", "HEAD").strip()
+    (cand_scripts / SYN_PATH).write_text(SOURCE, encoding="utf-8")
+    (cand_scripts / "lockbox_data" / "zq_ledger.py").write_text(SOURCE, encoding="utf-8")
+    commit_all(cand, "the plaintext comes back")
+    rc_own, out_own = captured(lv.disclosure, main_tree, cand, env)
+    git(cand, "reset", "-q", "--hard", pre)
+    own_hits = hit_paths(out_own)
+    check("D7.11 a locked module's plaintext brought back at its own path, or dropped under lockbox_data/, is "
+          "reported; the bundle itself is not read",
+          rc_own == lv.PASS and {own, "auxsays/scripts/lockbox_data/zq_ledger.py"} <= set(own_hits)
+          and not any(p.endswith(".lbx") for p in own_hits), str(own_hits))
+
+    lk = tmp / "lk"
+    lk_scripts = lk / "auxsays" / "scripts"
+    (lk_scripts / "lib").mkdir(parents=True)
+    shadow_trust = {"verify_keys": {lb.key_id(keys.sign_pub): base64.b64encode(keys.sign_pub).decode()},
+                    "release_floor": 1, "formats": [lb.FORMAT_VERSION], "locked_modules": [],
+                    "shadow_modules": [SYN_NAME]}
+    (lk_scripts / "lib" / "lockbox_trust.json").write_text(json.dumps(shadow_trust), encoding="utf-8")
+    (lk_scripts / SYN_PATH).write_text(SOURCE, encoding="utf-8")
+    git(lk, "init", "-q")
+    git(lk, "update-ref", "refs/remotes/origin/main", commit_all(lk, "the module in shadow"))
+    lk_main = tmp / "lk_main"
+    shutil.copytree(lk_scripts, lk_main / "auxsays" / "scripts")
+    (lk_scripts / SYN_PATH).write_text(SOURCE + "\n# edited while in shadow\n", encoding="utf-8")
+    edited = commit_all(lk, "an edit while in shadow")
+    rc_edit, out_edit = captured(lv.disclosure, lk_main, lk, env)
+    git(lk, "update-ref", "refs/remotes/origin/main", edited)  # merged: the lock below leaves the file as it is
+    seal(lk_scripts, keys)  # locks the module; its plaintext file stays
+    commit_all(lk, "lock it, keeping the plaintext")
+    rc_keep, out_keep = captured(lv.disclosure, lk_main, lk, env)
+    check("D7.12 while a module is in shadow its own file is not read; a change that locks it but keeps the "
+          "plaintext file is reported, the file read whole",
+          rc_edit == lv.PASS and "::" not in out_edit and rc_keep == lv.PASS and hit_paths(out_keep) == [own],
+          out_edit[-200:] + out_keep[-300:])
+
+    rel = tmp / "rel"
+    rel_scripts = rel / "auxsays" / "scripts"
+    seal(rel_scripts, keys)
+    git(rel, "init", "-q")
+    git(rel, "update-ref", "refs/remotes/origin/main", commit_all(rel, "release one"))
+    seal(rel_scripts, keys, SOURCE + RELEASE_EXTRA)
+    (rel / "docs").mkdir()
+    (rel / "docs" / "returns.md").write_text("# Returns\n\n```python\n" + RELEASE_EXTRA.strip() + "\n```\n",
+                                             encoding="utf-8")
+    commit_all(rel, "release two, and its new code copied into a document")
+    rc_rel, out_rel = captured(lv.disclosure, main_tree, rel, env)
+    check("D7.13 every version is fingerprinted: a copy of only what a new release adds, absent from main's "
+          "version, is reported",
+          rc_rel == lv.PASS and hit_paths(out_rel) == ["docs/returns.md"], out_rel[-300:])
+
+    pre = git(cand, "rev-parse", "HEAD").strip()
+    branch = git(cand, "symbolic-ref", "--short", "HEAD").strip()
+    git(cand, "checkout", "-q", "--orphan", "planted")
+    git(cand, "rm", "-r", "-f", "-q", ".")
+    (cand / "docs").mkdir(exist_ok=True)
+    (cand / "docs" / "old.md").write_text(SOURCE, encoding="utf-8")
+    (cand_scripts / "lib").mkdir(parents=True, exist_ok=True)
+    (cand_scripts / "lib" / "lockbox_trust.json").write_text(
+        json.dumps({"locked_modules": [SYN_NAME], "shadow_modules": []}), encoding="utf-8")
+    git(cand, "add", "-A")
+    git(cand, "commit", "-qm", "an old commit listing the module beside a copy", dated="2001-01-01 00:00:00 +0000")
+    planted = git(cand, "rev-parse", "HEAD").strip()
+    git(cand, "checkout", "-q", "-f", branch)
+    merged = git(cand, "commit-tree", f"{pre}^{{tree}}", "-p", planted, "-p", pre, "-m", "merge an old history").strip()
+    git(cand, "reset", "-q", "--hard", merged)
+    rc_s4, out_s4 = captured(lv.disclosure, main_tree, cand, env)
+    git(cand, "reset", "-q", "--hard", pre)
+    # ...and the same history merged into main earlier, as a second parent: off main's first-parent line.
+    # The merge rewrites the trust file (same content), so a plain log would follow both parents.
+    git(cand, "checkout", "-q", "--detach", lock_commit)
+    trust_at = cand_scripts / "lib" / "lockbox_trust.json"
+    trust_at.write_text(json.dumps(json.loads(trust_at.read_text(encoding="utf-8")), indent=2), encoding="utf-8")
+    git(cand, "add", "-A")
+    merge_tree = git(cand, "write-tree").strip()
+    git(cand, "checkout", "-q", "-f", branch)
+    main_merge = git(cand, "commit-tree", merge_tree, "-p", lock_commit, "-p", planted,
+                     "-m", "main merged an old history").strip()
+    git(cand, "update-ref", "refs/remotes/origin/main", main_merge)
+    rc_s4m, out_s4m = captured(lv.disclosure, main_tree, cand, env)
+    git(cand, "update-ref", "refs/remotes/origin/main", lock_commit)
+    git(cand, "branch", "-q", "-D", "planted")
+    check("D7.14 the baseline's watermark is read on main's own first-parent line: an old-dated commit "
+          "listing the module beside a copy, merged in by the candidate or merged into main as a second "
+          "parent, cannot become the baseline that hides the candidate's copy",
+          rc_s4 == lv.PASS and "docs/notes.md" in hit_paths(out_s4)
+          and rc_s4m == lv.PASS and "docs/notes.md" in hit_paths(out_s4m), out_s4[-200:] + out_s4m[-200:])
 
     section("D8  detection: main's tree and commits, open pull requests, run logs and artifacts")
     pr_head = tmp / "pr_blob.md"
@@ -680,6 +842,49 @@ def _run(tmp: Path, keys: Keys) -> int:
                   for ln in str(s.get("run") or "").splitlines() if "pip install" in ln)
           and not any("${{" in str(s.get("run") or "") for j in sjobs.values() for s in j.get("steps") or []),
           str(secrets_at))
+
+    hist = tmp / "hist"
+    h_scripts = hist / "auxsays" / "scripts"
+    (h_scripts / "lib").mkdir(parents=True)
+    (h_scripts / "lib" / "lockbox_trust.json").write_text(json.dumps(shadow_trust), encoding="utf-8")
+    (h_scripts / SYN_PATH).write_text(SOURCE, encoding="utf-8")
+    git(hist, "init", "-q")
+    commit_all(hist, "the module in shadow")
+    (h_scripts / SYN_PATH).write_text(SOURCE + "\n# edited while in shadow\n", encoding="utf-8")
+    commit_all(hist, "an edit while in shadow")
+    (h_scripts / SYN_PATH).unlink()
+    seal(h_scripts, keys)
+    commit_all(hist, "lock it")
+    no_runs = lambda p, raw=False: {"workflow_runs": []}  # noqa: E731
+    rc_hist, out_hist = captured(lv.disclosure_scan, hist, scan_env, 26, api=no_runs, prs=[])
+    (h_scripts / SYN_PATH).write_text(SOURCE, encoding="utf-8")
+    commit_all(hist, "the plaintext comes back")
+    rc_back, out_back = captured(lv.disclosure_scan, hist, scan_env, 26, api=no_runs, prs=[])
+    back_where = sorted(re.sub(r"^::error::disclosure-scan: readable locked code in (\S+)(?: @ [0-9a-f]{12})?: .*$",
+                               r"\1", ln) for ln in out_back.splitlines() if ln.startswith("::error::"))
+    check("D8.9 detection reads a locked module's own file: a commit made while it was in shadow passes, and "
+          "plaintext brought back after the lock fails the run, named in main's tree and in that commit",
+          rc_hist == lv.PASS and "::error::" not in out_hist and rc_back == lv.REFUSED
+          and back_where == [own, own], f"{out_hist[-200:]} {back_where}")
+
+    def api_attempts(path, raw=False):
+        if "/actions/runs?" in path:
+            return {"workflow_runs": [{"id": 5, "run_attempt": 2}]}
+        for attempt, job in (("1", 6), ("2", 7)):
+            if f"/runs/5/attempts/{attempt}/jobs" in path:
+                return {"jobs": [{"id": job, "name": "build", "status": "completed"}], "total_count": 1}
+        if path.endswith(("/jobs/6/logs", "/jobs/7/logs")):
+            return b"a log line\n"
+        if "/runs/5/artifacts" in path:
+            raise RuntimeError("the artifact list could not be read")
+        return {}
+
+    got = [(where, text is not None) for where, text in
+           lv.published_texts({"GITHUB_REPOSITORY": "o/r", "GITHUB_RUN_ID": "1"}, 26, api=api_attempts, disc=D)]
+    check("D8.10 every attempt's job logs are read (an earlier attempt's stay public), and an artifact list "
+          "that cannot be read is counted unreadable rather than ending the scan",
+          got == [("run 5 job build log", True), ("run 5 attempt 2 job build log", True),
+                  ("run 5 artifact list", False)], str(got))
 
     section("D9  in the collection runner")
     runner_checks(tmp, keys)
@@ -800,6 +1005,20 @@ def runner_checks(tmp: Path, keys: Keys) -> None:
           "steps.collect.outputs.disclosure_hold != ''" in cond
           and str((gate.get("env") or {}).get("HELD", "")).replace(" ", "") == "${{steps.collect.outputs.disclosure_hold}}"
           and ran.returncode == 1 and len(errs) == 1 and ": comfyui." in errs[0], ran.stdout[-300:])
+    src_lines = source.decode().splitlines()
+    (root / "docs").mkdir(exist_ok=True)
+    (root / "docs" / "already-public.md").write_text(
+        "\n".join(src_lines[len(src_lines) // 2:len(src_lines) // 2 + 20]) + "\n", encoding="utf-8")
+    T.git(root, "add", "-A")
+    T.git(root, "commit", "-qm", "the same lines, already public")
+    public_run = T.run(work, aux, trust_file, data, key=keys.key, mode="leak")
+    T.git(root, "reset", "-q", "--hard", "HEAD~1")
+    T.reset(root)
+    check("D9.9 the runner's baseline is the checked-out commit: lines already public there are not reported "
+          "again (blocking on: no hit, no hold, everything collected)",
+          public_run.rc == 0 and all(public_run.collectors.get(p, {}).get("ok") for p in T.ORDER)
+          and public_run.payload.get("disclosure_hits") == 0 and "disclosure_hold=" not in public_run.output,
+          f"rc={public_run.rc} {public_run.payload.get('disclosure_hits')} {public_run.stderr[-300:]}")
 
 
 def keys_for(T, keys: Keys):

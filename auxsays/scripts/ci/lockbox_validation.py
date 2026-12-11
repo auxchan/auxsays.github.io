@@ -240,15 +240,20 @@ def gate(main_tree: Path, candidate_tree: Path, lockbox=None) -> list[str]:
 
 
 # ------------------------------------------------------------------------------------- disclosure
-def fingerprints(trees: list[Path], env: dict, *, repo: Path | None = None, lockbox=None, disc=None):
-    """(fingerprints or None, unreadable module names) of every module locked or shadowed in any of
-    ``trees``, decrypted with main's loader. The first tree is main: only its trust file decides
-    which modules' hits block. A finder takes the key out of the process environment, so it is put
-    back from ``env`` before each one. ``repo`` (a full clone) supplies the public-at-lock baseline."""
+def fingerprints(trees: list[Path], env: dict, *, repo: Path | None = None, rev: str = "HEAD",
+                 lockbox=None, disc=None):
+    """(fingerprints or None, unreadable module names) of every version of every module locked or
+    shadowed in any of ``trees`` (main's, and a release's new code), decrypted with main's loader. The
+    first tree is main: only its trust file decides which modules' hits block. A module's own file is
+    open (not read) only while it is in shadow and locked in no tree. A finder takes the key out of the
+    process environment, so it is put back from ``env`` before each one. ``repo`` (a full clone)
+    supplies the public-at-lock baseline, from the watermark on ``rev``'s first-parent history."""
     lb, D = lockbox or load_lockbox(), disc or load_disclosure()
-    modules: dict[str, tuple[str, str, str]] = {}
+    modules: list[tuple[str, str, str]] = []
     unreadable: set[str] = set()
     blocking: frozenset = frozenset()
+    locked: set[str] = set()
+    shadow: set[str] = set()
     for i, tree in enumerate(trees):
         for name in KEY_ENVS:
             if env.get(name):
@@ -257,17 +262,21 @@ def fingerprints(trees: list[Path], env: dict, *, repo: Path | None = None, lock
         finder = lb.LockboxFinder(scripts, trust_file=tree / TRUST_REL)
         if i == 0:
             blocking = finder.disclosure_blocking()
+        locked |= finder.locked
+        shadow |= finder.shadow
         found, bad = D.finder_modules(finder, scripts)
         unreadable.update(bad)
         for m in found:
-            modules.setdefault(m[0], m)
+            if m not in modules:  # one entry per distinct version
+                modules.append(m)
     for name in KEY_ENVS:
         os.environ.pop(name, None)
     if unreadable or not modules:
         return None, sorted(unreadable)
-    paths = {"auxsays/scripts/" + m[1] for m in modules.values()}
-    baseline = D.baseline_texts(repo, modules, lambda p: D.excluded_path(paths, p)) if repo else []
-    return D.Fingerprints(modules.values(), baseline, blocking), []
+    paths = frozenset("auxsays/scripts/" + m[1] for m in modules)
+    names = {m[0] for m in modules}
+    baseline = D.baseline_texts(repo, names, lambda p: D.baseline_skip(paths, p), rev) if repo else []
+    return D.Fingerprints(modules, baseline, blocking, shadow=shadow - locked), []
 
 
 def report_hits(hits, label: str, disc) -> tuple[int, int]:
@@ -286,8 +295,9 @@ def disclosure(main_tree: Path, candidate_tree: Path, env: dict, *, base_ref: st
     """What the candidate adds against its merge base with main, scanned for readable copies of
     locked code. Report-only unless main's trust file lists the module in `disclosure_blocking`."""
     D = disc or load_disclosure()
-    fp, unreadable = fingerprints([main_tree, candidate_tree], env, repo=candidate_tree, lockbox=lockbox,
-                                  disc=D)
+    # The baseline's watermark is read on main's own line (base_ref), never on the candidate's history.
+    fp, unreadable = fingerprints([main_tree, candidate_tree], env, repo=candidate_tree, rev=base_ref,
+                                  lockbox=lockbox, disc=D)
     if unreadable:
         print(f"::error::disclosure: {len(unreadable)} locked module(s) could not be read, so nothing was "
               f"scanned: {', '.join(unreadable)}")
@@ -297,7 +307,7 @@ def disclosure(main_tree: Path, candidate_tree: Path, env: dict, *, base_ref: st
         return PASS
     head = D._git(candidate_tree, "rev-parse", "HEAD").decode().strip()
     base = D._git(candidate_tree, "merge-base", base_ref, head).decode().strip()
-    hits, read = D.scan_range(fp, candidate_tree, base, head)
+    hits, read = D.scan_range(fp, candidate_tree, base, head, module_files=True)
     found, blocking = report_hits(hits, "disclosure", D)
     print(f"disclosure: {read} changed file(s) read, {found} with readable locked code, {blocking} blocking")
     return REFUSED if blocking else PASS
@@ -352,14 +362,26 @@ def published_texts(env: dict, hours: int, *, api=gh_api, disc):
             rid = str(run.get("id"))
             if rid == own:
                 continue
-            for job in run_jobs(api, repo, rid, str(run.get("run_attempt") or 1)):
+            # every attempt's logs: an earlier attempt's stay public after a re-run
+            for attempt in range(1, int(run.get("run_attempt") or 1) + 1):
                 try:
-                    text = api(f"repos/{repo}/actions/jobs/{job['id']}/logs", raw=True)
-                    text = disc.text_of(text if isinstance(text, bytes) else text.encode())
+                    jobs = run_jobs(api, repo, rid, str(attempt))
                 except RuntimeError:
-                    text = None
-                yield f"run {rid} job {job.get('name') or job.get('id')} log", text
-            arts = api(f"repos/{repo}/actions/runs/{rid}/artifacts?per_page=100")
+                    yield f"run {rid} attempt {attempt} job list", None
+                    continue
+                for job in jobs:
+                    try:
+                        text = api(f"repos/{repo}/actions/jobs/{job['id']}/logs", raw=True)
+                        text = disc.text_of(text if isinstance(text, bytes) else text.encode())
+                    except RuntimeError:
+                        text = None
+                    which = f" attempt {attempt}" if attempt > 1 else ""
+                    yield f"run {rid}{which} job {job.get('name') or job.get('id')} log", text
+            try:
+                arts = api(f"repos/{repo}/actions/runs/{rid}/artifacts?per_page=100")
+            except RuntimeError:  # unreadable: counted, never a pass
+                yield f"run {rid} artifact list", None
+                continue
             for art in arts.get("artifacts") or []:
                 if art.get("expired"):
                     continue
@@ -401,7 +423,10 @@ def disclosure_scan(repo: Path, env: dict, hours: int, *, api=gh_api, lockbox=No
     commits = D._git(repo, "rev-list", "--first-parent", f"--since={_since(hours)}", f"{watermark}..HEAD")
     for sha in commits.decode().split():
         parents = D._git(repo, "rev-list", "--parents", "-n", "1", sha).decode().split()[1:]
-        h, n = D.scan_range(fp, repo, parents[0], sha) if parents else ([], 0)
+        # A commit made while a module was in shadow (in shadow at the commit and at its parent) may
+        # carry its plaintext; one that brings it back after the lock may not.
+        h, n = D.scan_range(fp, repo, parents[0], sha, open_paths=D.open_paths_at(fp, repo, parents[0], sha)) \
+            if parents else ([], 0)
         hits += h
         read += n
     for number in prs:

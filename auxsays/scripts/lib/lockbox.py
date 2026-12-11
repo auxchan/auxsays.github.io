@@ -400,8 +400,13 @@ def _drop_syntax_warnings() -> None:
     """Parsing locked source warns the way compiling it does, quoting the source and naming its line,
     and the parse happens in the caller (a source scan), outside anything the loader can wrap. So a
     process that holds locked code shows no syntax warning at all: added when the finder is made (so
-    a caller's own catch_warnings block cannot discard it) and again when source is handed out."""
-    warnings.filterwarnings("ignore", category=SyntaxWarning)
+    a caller's own catch_warnings block cannot discard it) and again when source is handed out.
+
+    Scoped to what such a parse or compile is named: `<unknown>` (the name ast.parse and compile give
+    text with no file) and `<lockbox:...>` (the loader's own compile). A syntax warning from any real
+    file still shows."""
+    warnings.filterwarnings("ignore", category=SyntaxWarning, module=r"<unknown>\Z")
+    warnings.filterwarnings("ignore", category=SyntaxWarning, module=r"<lockbox:")
 
 
 class _Loader(importlib.abc.Loader):

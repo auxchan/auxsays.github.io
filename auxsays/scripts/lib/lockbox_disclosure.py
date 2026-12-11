@@ -15,21 +15,41 @@ Four detectors, each with its own fingerprints:
             unit counts only once it matches enough of one module's k-grams;
   constant  every string constant of 16 or more characters in the module's syntax tree (regular
             expressions included), compared with quotes and backslashes removed and whitespace
-            collapsed, so a constant moved into YAML or JSON is still found;
+            collapsed, so a constant moved into YAML or JSON is still found. A label-shaped constant
+            (one word of letters, digits, `_ . : -`, such as a reason code) is not fingerprinted: a
+            module writes its own fixed labels into the records it produces, and those are output by
+            design, not a copy of the code;
   encoded   base64 and hex runs of 64 or more characters, decoded and scanned again with the three
             above.
 Anything already public when the module was locked (the baseline) is removed from every detector:
-it is not a disclosure.
+it is not a disclosure. The merge path and the detection scan take the baseline from the tree at the
+lock watermark on main's own first-parent history (never from a candidate's history, which its author
+controls); the collection runner takes it from the checked-out commit, which is public already (a
+copy that is already on main is the detection scan's to find).
+
+Known limits (each would need a detector of its own): an excerpt with every name changed and no
+constant long enough to fingerprint; compressed text (gzip, then base64); hex split by spaces;
+constants used as JSON object keys (YAML keys are read).
+
+What is read: every file, except the encrypted bundle (`*.lbx` under lockbox_data/) and the own file of
+a module in shadow (public by design until it is locked). The own file of a LOCKED module is read in
+full, like any plaintext under lockbox_data/: the likeliest accident is the plaintext coming back where
+it was (a revert, or a modify/delete conflict resolved by keeping the file).
 
 A hit is reported as WHERE only: a path, a commit and fingerprint ids. An id is a detector name and
 two ordinals (`constant-1-4`: the first module's fourth constant), never derived from content.
 
-Data files (YAML, JSON, Markdown front matter) skip declared provenance fields (titles, excerpts,
-URLs): they hold what users wrote, and users legitimately write the phrases the locked code looks for.
+Data files (YAML, JSON, Markdown front matter) skip declared provenance fields: titles, excerpts and
+URLs, which hold what users or sources wrote (users legitimately write the phrases the locked code looks
+for). Nothing else is skipped: the spans a matcher accepted (`matched_text`, `update_link_evidence`)
+are what the code derived, so they are read.
 
 Report-only is the default. A locked module whose hits should hold output is listed in the trust
 file's optional `disclosure_blocking`; with an empty trust file there are no fingerprints and every
-check here does nothing.
+check here does nothing. Before a module is ever listed there, two things must hold: every layer has
+reported 0 hits for it through its 8 shadow cycles, and the monitoring card shows a product held back
+by a disclosure hold with its own wording (today such a product renders with the "code could not be
+loaded" wording, because the card may not read the raw `blocked_reason`).
 """
 from __future__ import annotations
 
@@ -57,14 +77,17 @@ CONSTANT_MIN_NORMALISED = 14
 ENCODED_MIN_CHARS = 64
 MAX_SCAN_BYTES = 64 * 1024 * 1024
 
-# Data-file fields that carry what a user or a source wrote, never what the collector derived.
+# Data-file fields that carry what a user or a source wrote (titles, excerpts, URLs), never what the
+# collector derived.
 PROVENANCE_FIELDS = frozenset({
-    "title", "excerpt", "url", "link", "href", "permalink", "description",
+    "title", "excerpt", "url", "link", "href", "permalink",
     "report_title", "report_excerpt", "report_text_excerpt", "parent_title", "listing_card_title",
-    "matched_text", "matched_context", "source_url", "source_name",
+    "source_url",
 })
 PROVENANCE_SUFFIXES = ("_title", "_url", "_excerpt")
 DATA_SUFFIXES = (".yml", ".yaml", ".json", ".md", ".markdown")
+TRUST_REL = "auxsays/scripts/lib/lockbox_trust.json"
+_LABEL = re.compile(r"[A-Za-z0-9_.:-]+\Z")
 
 _KEY_LINE = re.compile(r"^( *)(- +)?(['\"]?)([A-Za-z_][\w.-]*)\3 *:(?: |$)(.*)")
 _TOKEN = re.compile(r"""(?P<s>[rRbBuUfF]{0,2}(?:'(?:\\.|[^'\\\n])*'|"(?:\\.|[^"\\\n])*"))"""
@@ -86,6 +109,12 @@ class Hit(NamedTuple):
 def is_provenance(field: str) -> bool:
     f = field.lower()
     return f in PROVENANCE_FIELDS or f.endswith(PROVENANCE_SUFFIXES)
+
+
+def is_label(constant: str) -> bool:
+    """A normalised constant that is one word of letters, digits and `_ . : -`: a reason code or other
+    fixed label, written into records by design."""
+    return _LABEL.match(constant) is not None
 
 
 # ------------------------------------------------------------------------------- what is scanned
@@ -130,12 +159,11 @@ def data_view(path: str, text: str) -> list[str]:
     fields in YAML, JSON and Markdown front matter."""
     suffix = PurePosixPath(path).suffix.lower()
     if suffix == ".json":
-        try:
-            doc = json.loads(text)
-        except ValueError:
-            return text.splitlines()
         out: list[str] = []
-        _json_lines(doc, out)
+        try:
+            _json_lines(json.loads(text), out)
+        except (ValueError, RecursionError):  # not JSON, or nested too deeply to walk: read every line
+            return text.splitlines()
         return out
     lines = text.splitlines()
     if suffix in (".yml", ".yaml"):
@@ -227,15 +255,20 @@ class Fingerprints:
     """In-memory fingerprints of the locked modules. Never serialised: no pickling, and its repr says
     only how many there are.
 
-    ``modules`` is ``[(module name, scripts-relative path, source text)]``. ``baseline`` is
-    ``[(path, text)]`` already public when the modules were locked: whatever it matches is removed.
-    ``blocking`` names the modules whose hits hold output; every other hit is report-only."""
+    ``modules`` is ``[(module name, scripts-relative path, source text)]``; one name may come more than
+    once, one entry per version (main's and a release's new one). ``baseline`` is ``[(path, text)]``
+    already public when the modules were locked: whatever it matches is removed. ``blocking`` names the
+    modules whose hits hold output; every other hit is report-only. ``shadow`` names the modules in
+    shadow and locked nowhere: only their own files are public by design and never read."""
 
     def __init__(self, modules: Iterable[tuple[str, str, str]], baseline: Iterable[tuple[str, str]] = (),
-                 blocking: Iterable[str] = ()):
+                 blocking: Iterable[str] = (), shadow: Iterable[str] = ()):
         mods = sorted(modules, key=lambda m: m[1])
-        self.names = tuple(m[0] for m in mods)
+        self.names = tuple(dict.fromkeys(m[0] for m in mods))
+        self.path_of = {m[0]: "auxsays/scripts/" + m[1] for m in mods}
         self.paths = frozenset("auxsays/scripts/" + m[1] for m in mods)
+        shadow = set(shadow)
+        self.open_paths = frozenset("auxsays/scripts/" + m[1] for m in mods if m[0] in shadow)
         blocking = set(blocking)
         self.blocking = frozenset(i + 1 for i, m in enumerate(mods) if m[0] in blocking)
         self._shingles: dict[int, str] = {}
@@ -290,6 +323,8 @@ class Fingerprints:
         seen: set[str] = set()
         for value in _module_constants(source):
             norm = _norm_constant(value)
+            if is_label(norm):  # a fixed output label the module writes into records by design
+                continue
             if len(norm) >= CONSTANT_MIN_NORMALISED and norm not in seen:
                 seen.add(norm)
                 n += 1
@@ -365,8 +400,17 @@ class Fingerprints:
         """True when any hit belongs to a module whose hits hold output."""
         return any(int(fid.rsplit("-", 2)[-2]) in self.blocking for fid in found)
 
-    def excluded(self, path: str) -> bool:
-        return excluded_path(self.paths, path)
+    def excluded(self, path: str, open_paths: frozenset | None = None) -> bool:
+        """True for a path never read: the bundle, and the own file of a module in shadow (or of
+        ``open_paths`` when given: the modules in shadow at one commit)."""
+        return excluded_path(self.open_paths if open_paths is None else open_paths, path)
+
+    def scan_file_change(self, path: str, before: str | None, after: str) -> Counter:
+        """What a change to ``path`` adds; the own file of a module that is not in shadow is read whole,
+        since any plaintext there is a copy, whether it was added now or kept."""
+        if path.replace("\\", "/") in self.paths:
+            return self.scan(path, after)
+        return self.scan_change(path, before, after)
 
     def hit(self, path: str, commit: str, found: Counter) -> Hit:
         return Hit(path, commit, found, self.blocks(found))
@@ -407,11 +451,45 @@ def report_line(hit: Hit) -> str:
     return f"{hit.path}{where}: {describe(hit.found)}"
 
 
-def excluded_path(module_paths: Iterable[str], path: str) -> bool:
-    """Paths a scan never reads: the locked modules' own files (public by design while in shadow,
-    absent once locked) and the encrypted bundle."""
+def is_bundle(path: str) -> bool:
+    """An encrypted blob of the bundle: `*.lbx` under lockbox_data/. Nothing else there is skipped."""
+    p = "/" + path.replace("\\", "/")
+    return p.endswith(".lbx") and "/lockbox_data/" in p
+
+
+def excluded_path(open_paths: Iterable[str], path: str) -> bool:
+    """Paths a scan never reads: the bundle and ``open_paths``, the own files of modules in shadow
+    (public by design until locked). A locked module's own file is read: plaintext there is a copy."""
+    return is_bundle(path) or path.replace("\\", "/") in open_paths
+
+
+def baseline_skip(module_paths: Iterable[str], path: str) -> bool:
+    """What a baseline never takes in: every module's own file (public while in shadow, and the
+    whole module) and everything under lockbox_data/."""
     p = path.replace("\\", "/")
-    return p in module_paths or p.endswith(".lbx") or "/lockbox_data/" in "/" + p
+    return p in module_paths or "/lockbox_data/" in "/" + p
+
+
+def trust_state(repo: Path, rev: str) -> tuple[set[str], set[str]]:
+    """(locked, shadow) names in the trust file at ``rev``; both empty when it is absent or unreadable
+    (so nothing is open there)."""
+    text = blob_text(repo, rev, TRUST_REL)
+    try:
+        t = json.loads(text) if text is not None else {}
+        return set(t.get("locked_modules") or []), set(t.get("shadow_modules") or [])
+    except (ValueError, AttributeError, TypeError):
+        return set(), set()
+
+
+def open_paths_at(fp: "Fingerprints", repo: Path, *revs: str) -> frozenset:
+    """The own files of the modules in shadow, and locked nowhere, in the trust file at every one of
+    ``revs``: what a commit made while a module was in shadow may carry without being a disclosure.
+    A commit that brings plaintext back after the lock (its parent has the module locked) is read."""
+    names = None
+    for rev in revs:
+        locked, shadow = trust_state(repo, rev)
+        names = (shadow - locked) if names is None else names & (shadow - locked)
+    return frozenset(fp.path_of[n] for n in names or () if n in fp.path_of)
 
 
 def text_of(data: bytes) -> str | None:
@@ -456,16 +534,18 @@ def _git(repo: Path, *args: str, data: bytes | None = None) -> bytes:
     return proc.stdout
 
 
-def lock_watermark(repo: Path, names: Iterable[str],
-                   trust_rel: str = "auxsays/scripts/lib/lockbox_trust.json") -> str | None:
-    """The oldest commit whose trust file lists any of ``names`` (locked or shadow): the moment they
-    stopped being ordinary public code. None in a shallow clone (the true first commit may be missing)
-    or when no commit lists them."""
+def lock_watermark(repo: Path, names: Iterable[str], rev: str = "HEAD",
+                   trust_rel: str = TRUST_REL) -> str | None:
+    """The oldest commit on ``rev``'s first-parent history (main's own line) whose trust file lists any
+    of ``names`` (locked or shadow): the moment they stopped being ordinary public code. Only that line
+    is walked, so a commit carried in by a pull request (of any date, through any merge) can never be
+    taken as the watermark. None in a shallow clone (the true first commit may be missing) or when no
+    commit lists them."""
     names = set(names)
     try:
         if _git(repo, "rev-parse", "--is-shallow-repository").strip() != b"false":
             return None
-        shas = _git(repo, "log", "--reverse", "--format=%H", "--", trust_rel).decode().split()
+        shas = _git(repo, "log", "--first-parent", "--reverse", "--format=%H", rev, "--", trust_rel).decode().split()
     except (RuntimeError, OSError, subprocess.SubprocessError):
         return None
     for sha in shas:
@@ -522,17 +602,24 @@ def changed_paths(repo: Path, base: str, head: str) -> list[str]:
     return [p.decode("utf-8", "replace") for p in out.split(b"\0") if p]
 
 
-def scan_range(fp: Fingerprints, repo: Path, base: str, head: str) -> tuple[list[Hit], int]:
-    """(hits, files read) for what ``head`` adds against ``base``: each changed file's new lines."""
+def scan_range(fp: Fingerprints, repo: Path, base: str, head: str, *, open_paths: frozenset | None = None,
+               module_files: bool = False) -> tuple[list[Hit], int]:
+    """(hits, files read) for what ``head`` adds against ``base``: each changed file's new lines, and a
+    module's own file (unless open: in shadow) whole. ``open_paths`` replaces the modules in shadow
+    for this range (see open_paths_at). With ``module_files`` a module's own file present at ``head``
+    is read even when the range does not change it (the merge path: a lock that keeps the plaintext)."""
     hits, read = [], 0
-    for path in changed_paths(repo, base, head):
-        if fp.excluded(path):
+    paths = changed_paths(repo, base, head)
+    if module_files:
+        paths += [p for p in sorted(fp.paths) if p not in paths]
+    for path in paths:
+        if fp.excluded(path, open_paths):
             continue
         after = blob_text(repo, head, path)
-        if after is None:  # deleted, binary or too large
+        if after is None:  # deleted, absent, binary or too large
             continue
         read += 1
-        found = fp.scan_change(path, blob_text(repo, base, path), after)
+        found = fp.scan_file_change(path, blob_text(repo, base, path), after)
         if found:
             hits.append(fp.hit(path, head, found))
     return hits, read
@@ -549,11 +636,23 @@ def scan_tree(fp: Fingerprints, repo: Path, rev: str) -> tuple[list[Hit], int]:
     return hits, read
 
 
-def baseline_texts(repo: Path, names: Iterable[str], skip=lambda _p: False) -> list[tuple[str, str]]:
-    """What was public when the modules were locked: the tree at the lock watermark, without the
-    modules' own files. Empty when the watermark cannot be read (a shallow clone), so a scan then
-    reports more, never less."""
-    watermark = lock_watermark(repo, names)
+def baseline_texts(repo: Path, names: Iterable[str], skip=lambda _p: False,
+                   rev: str = "HEAD") -> list[tuple[str, str]]:
+    """What was public when the modules were locked: the tree at the lock watermark on ``rev``'s
+    first-parent history, without ``skip`` (the modules' own files). Empty when the watermark cannot
+    be read (a shallow clone), so a scan then reports more, never less."""
+    watermark = lock_watermark(repo, names, rev)
     if watermark is None:
         return []
     return list(tree_texts(repo, watermark, skip))
+
+
+def checkout_baseline(repo: Path, module_paths: Iterable[str]) -> list[tuple[str, str]]:
+    """The collection runner's baseline: the tree of the checked-out commit, which is public already,
+    without the modules' own files and lockbox_data/. Empty when it cannot be read (reports more,
+    never less)."""
+    paths = frozenset(module_paths)
+    try:
+        return list(tree_texts(repo, "HEAD", lambda p: baseline_skip(paths, p)))
+    except (RuntimeError, OSError, subprocess.SubprocessError, ValueError):
+        return []

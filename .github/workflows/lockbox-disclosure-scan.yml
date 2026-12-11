@@ -98,17 +98,16 @@ jobs:
         run: |
           pip install --require-hashes --only-binary=:all: -r repo/auxsays/scripts/requirements-lockbox.txt
 
-      # The token reaches git for this step only, as a request header; nothing is stored.
+      # The repository is public: pull-request heads fetch without credentials, so the token reaches
+      # only the API call that lists them.
       - name: Fetch the open pull-request heads
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --paginate --jq '.[].number' \
             > "$RUNNER_TEMP/open-pulls.txt"
-          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           while read -r n; do
-            git -C repo -c "http.https://github.com/.extraheader=$auth" fetch --no-tags --quiet origin \
-              "+refs/pull/$n/head:refs/remotes/pull/$n"
+            git -C repo fetch --no-tags --quiet origin "+refs/pull/$n/head:refs/remotes/pull/$n"
           done < "$RUNNER_TEMP/open-pulls.txt"
           echo "open pull requests: $(wc -l < "$RUNNER_TEMP/open-pulls.txt")"
 
