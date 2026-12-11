@@ -147608,3 +147608,251 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-after-scanning-the-second-page-the-program-stops-working-w
+  product_id: adobe-acrobat-pro
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/after-scanning-the-second-page-the-program-stops-working-with-a-message-adobe-acrobat-dc-has-stopped-working-the-same-happens-when-i-go-to-preferences-have-ver-2017-009-20058-windows-10-16ram-250-ssd-1308164
+  parent_title: After scanning the second page the program stops working with a message Adobe Acrobat DC has stopped working. The same happens when I go to Preferences. Have ver. 2017.009.20058. Windows 10, 16RAM, 250 SSD
+  report_title: After scanning the second page the program stops working with a message Adobe Acrobat DC has stopped working. The same happens when I go to Preferences. Have ver. 2017.009.20058. Windows 10, 16RAM, 250 SSD
+  report_text_excerpt: After scanning the second page the program stops working with a message Adobe Acrobat DC has stopped working. The same happens when I go to Preferences. Have ver. 2017.009.20058. Windows 10, 16RAM, 250 SSD After scanning the second page the program stops working with a message...
+  captured_at: '2026-12-11T09:12:44Z'
+  source_date: '2017-07-23'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2017.009.20058
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a6c1f9150d8998a425dd4547d0a2e807335ac7a2c157fca55ab489d7dbc9035e
+  title_dedup_sha256: 82e23bb947def8a163c902b4ad89ee64e9cdb26e2a0f1a293003b09202ede5f5
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-mac-2017-009-20058-constant-crash-corrupted-edi
+  product_id: adobe-acrobat-pro
+  update_version: 17.009.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-mac-2017-009-20058-constant-crash-corrupted-edits-1309203
+  parent_title: Acrobat DC Mac 2017.009.20058 constant crash + Corrupted Edits
+  report_title: Acrobat DC Mac 2017.009.20058 constant crash + Corrupted Edits
+  report_text_excerpt: Acrobat DC Mac 2017.009.20058 constant crash + Corrupted Edits When working with larger files, without a pattern, without warning Acrobat crashes. Even saving every couple minutes doesn't help. ALSO. After a crash or a normal quit, on occasion, periodically, the edits that...
+  captured_at: '2026-12-11T09:12:44Z'
+  source_date: '2017-07-21'
+  target_release_date: '2017-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2017.009.20058
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c6619bb01128d84a0793ba7283ba2d582e97b5d2d1c0dd9b588a2225c1fe8eb5
+  title_dedup_sha256: 464b96308346fff39194d698770409c0e2c718299415d3272b846215aa2eea75
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-624-adobe-reader-dc-2019-010-20098-us-en-welcome-pdf-freezes
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20098
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/adobe-reader-dc-2019-010-20098-us-en-welcome-pdf-freezes-675797
+  parent_title: Adobe Reader DC (2019.010.20098) US-EN Welcome.PDF Freezes
+  report_title: Adobe Reader DC (2019.010.20098) US-EN Welcome.PDF Freezes
+  report_text_excerpt: Adobe Reader DC (2019.010.20098) US-EN Welcome.PDF Freezes In our organization we do not Sign-On to Adobe Cloud using Adobe Reader. We used the Adobe Customization Wizard to disable Sign-on to Adobe Cloud. We have had some people in our org click on thee Welcome.PDF after...
+  captured_at: '2026-12-11T09:34:20Z'
+  source_date: '2019-03-06'
+  target_release_date: '2019-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20098
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1c4df6db3cf45b5d72ad1b9446559185de864471001079420a37f1d686c92bf4
+  title_dedup_sha256: 16aa1dba919aea47022e87f6278d89c1e9bf6e69b366629dfd9374d4bdadab8f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-12-unable-to-print-pdf-files-using-acrobat-reader-dc-ver-201
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20098
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/unable-to-print-pdf-files-using-acrobat-reader-dc-ver-2019-010-20098-1524488
+  parent_title: 'Unable to Print .pdf files using Acrobat Reader DC ver: 2019.010.20098'
+  report_title: 'Unable to Print .pdf files using Acrobat Reader DC ver: 2019.010.20098'
+  report_text_excerpt: 'Unable to Print .pdf files using Acrobat Reader DC ver: 2019.010.20098 I used to be able to print .pdf files using the free Reader app on my 2012 Apple Macmini, but that function now fails. The machine is running High Sierra, OS X 10.13.6. and I can use Reader to open .pdf...'
+  captured_at: '2026-12-11T09:34:20Z'
+  source_date: '2019-03-18'
+  target_release_date: '2019-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20098
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 13837e4ae9fd2f77104ffe8dafeb433c72884aa7a400b2707ff4a8237e9acea0
+  title_dedup_sha256: 0ecdeed594da596244601c643e16eb0fc77e86df9006ce39b6c7fe6c8dbd6889
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-problems-after-update-to-2019-010
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20098
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-problems-after-update-to-2019-010-20098-1517287
+  parent_title: Adobe Acrobat Reader DC problems after update to 2019.010.20098
+  report_title: Adobe Acrobat Reader DC problems after update to 2019.010.20098
+  report_text_excerpt: Adobe Acrobat Reader DC problems after update to 2019.010.20098 Adobe Acrobat Reader DC version 2019.010.20098 for Mac Sluggish and slow. Takes long time to close or quit. Need to force quit most times. Now takes forever to open certain files, especially editable / savable...
+  captured_at: '2026-12-11T09:34:20Z'
+  source_date: '2019-03-15'
+  target_release_date: '2019-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20098
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 656704689f9739f339729f2b53fb7c12eabc59093fdc02c5ab838e37d44b9ebb
+  title_dedup_sha256: 0196c04b70730b97fae7723da339e81a0a17e5466a203793f91f64ed6b04a963
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-dc-reader-freezes-when-scrolling-and-printing-2019
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20098
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-dc-reader-freezes-when-scrolling-and-printing-2019-010-20098-1517182
+  parent_title: Adobe DC Reader Freezes When Scrolling and Printing - 2019.010.20098
+  report_title: Adobe DC Reader Freezes When Scrolling and Printing - 2019.010.20098
+  report_text_excerpt: Adobe DC Reader Freezes When Scrolling and Printing - 2019.010.20098 We have Adobe DC Reader 2019.010.20098 installed on terminal server Windows Server 2012. Users having an issue with the Adobe DC reader freeze when scrolling and printing about 8 to 10 seconds. I have made...
+  captured_at: '2026-12-11T09:34:20Z'
+  source_date: '2019-03-20'
+  target_release_date: '2019-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20098
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 52153a4ca8e867903265b60de8bf15a64d28b3f34fc61c3a78438e338e0dc363
+  title_dedup_sha256: c479f62e5646afe29756d62cef2b7493c4d61f84a2fee2f3cc916059b2149a16
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-12-cannot-print-in-color-adobe-reader-2019-010-20098-on-a-ma
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20098
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/cannot-print-in-color-adobe-reader-2019-010-20098-on-a-mac-1516699
+  parent_title: 'Cannot print in color:  Adobe Reader 2019.010.20098 on a Mac'
+  report_title: 'Cannot print in color:  Adobe Reader 2019.010.20098 on a Mac'
+  report_text_excerpt: 'Cannot print in color: Adobe Reader 2019.010.20098 on a Mac I just downloaded Reader today to my Macbook and am trying to print in color. So far I have tried: unchecking the box that says "print in grayscale" going to Advanced and checking every combination of boxes i can...'
+  captured_at: '2026-12-11T09:34:20Z'
+  source_date: '2019-02-25'
+  target_release_date: '2019-02-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20098
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8f711aa143ea44b87054f31b51e67aaf43addfaa23507192d76617773fb76c05
+  title_dedup_sha256: 73e6c99683b010bc256aaa56deb26ccf9cbbe6d4dc301d4a8525f2d6d173ec4f
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-19-010-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-xfa-form-won-t-save-in-acrobat-reader-version-2019-010-20
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/xfa-form-won-t-save-in-acrobat-reader-version-2019-010-20064-1516163
+  parent_title: XFA Form won't save in Acrobat Reader Version 2019.010.20064
+  report_title: XFA Form won't save in Acrobat Reader Version 2019.010.20064
+  report_text_excerpt: XFA Form won't save in Acrobat Reader Version 2019.010.20064 I have created a form using Livecycle designer (ES4 ). I have made it reader enabled, so that Acrobat Reader users can save the form. This form just recently stopped saving data. We are unable to save data when using...
+  captured_at: '2026-12-11T09:34:20Z'
+  source_date: '2018-12-18'
+  target_release_date: '2018-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20064
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f9011c52ca8e6c4de498fdc4fdd8e7664d9364c6246b0b3b9d6c118a4932e252
+  title_dedup_sha256: 566f87a7e3dbf517bd3cdda2feb80e428910d60de5214435c8e74d21e01d0fc8
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
