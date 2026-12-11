@@ -19,7 +19,7 @@ update_published_at: '2026-10-02T00:00:00Z'
 update_last_checked: '2026-10-02T01:12:47Z'
 source_last_checked: '2026-11-05T09:02:46Z'
 official_body_last_checked: '2026-11-05T09:02:46Z'
-record_last_updated: '2026-12-11T11:20:54.439305Z'
+record_last_updated: '2026-12-11T23:46:18.092722Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -221,6 +221,7 @@ accepted_report_sources:
   workflow_area: render/export
 evidence_source_limitations:
 - Current reports are Reddit-heavy, so production users should test before updating.
+- Some community sources were unavailable during the last check; unavailable sources were not counted as reports.
 update_decision_label: INSUFFICIENT DATA
 update_decision_body: 'No verdict yet: 4 user reports are matched to this exact update, but no problem in them has
   been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only for some products,

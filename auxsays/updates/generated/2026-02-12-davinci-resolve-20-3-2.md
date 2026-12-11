@@ -20,7 +20,7 @@ update_published_at: '2026-02-12T00:00:00Z'
 update_last_checked: '2026-05-14T04:15:50Z'
 source_last_checked: '2026-06-02T21:25:17Z'
 official_body_last_checked: '2026-06-02T21:25:17Z'
-record_last_updated: '2026-12-11T11:20:16.771615Z'
+record_last_updated: '2026-12-11T23:45:37.676284Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -535,6 +535,7 @@ accepted_report_sources:
   workflow_area: general DaVinci Resolve workflow
 evidence_source_limitations:
 - Current reports are Reddit-heavy, so production users should test before updating.
+- Some community sources were unavailable during the last check; unavailable sources were not counted as reports.
 practical_recommendations:
 - Test on copied projects before moving client work to this version.
 - Keep a known-good Resolve version available.

@@ -147856,3 +147856,1543 @@ evidence:
   title_dedup_sha256: 566f87a7e3dbf517bd3cdda2feb80e428910d60de5214435c8e74d21e01d0fc8
   issue_bucket: form behavior regression
   facts_rule_version: v1
+- id: acrobat-17-009-20044-adobe-community-bug-report-https-community-adobe-com-questions-9-installation-error-acrobat-dc-pro-new-purchase-fix-or-stan
+  product_id: adobe-acrobat-pro
+  update_version: 17.009.20044
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/installation-error-acrobat-dc-pro-new-purchase-fix-or-standalone-installer-request-1306793
+  parent_title: Installation Error - Acrobat DC Pro  - New Purchase - Fix or Standalone Installer request
+  report_title: Installation Error - Acrobat DC Pro  - New Purchase - Fix or Standalone Installer request
+  report_text_excerpt: '...s), 2 error(s) ----------- Payload: Adobe Acrobat DC 17.9.20044.0 Adobe Acrobat\Setup.exe_17.009.20044 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603 So far I have removed all adobe products , also...'
+  captured_at: '2026-12-11T21:31:19Z'
+  source_date: '2017-07-04'
+  target_release_date: '2017-04-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 17.009.20044
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 63b223b7b1848a4a4fdf750c74bb2c30e1c78100d931396446ed09ab6422dde2
+  title_dedup_sha256: 8df3abb4a8f18fb9855bb0b189947cb31df812f6afbb688af9cda8e738fe4411
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-installation-failure-1299267
+  product_id: adobe-acrobat-pro
+  update_version: 15.023.20053
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-installation-failure-1299267
+  parent_title: acrobat DC installation failure
+  report_title: acrobat DC installation failure
+  report_text_excerpt: 'acrobat DC installation failure I get these errors when trying to install Acrobat through CC. Payload: Adobe Acrobat DC 15.23.20053.0 Adobe Acrobat\Setup.exe_15.023.20053 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with...'
+  captured_at: '2026-12-11T21:31:19Z'
+  source_date: '2017-03-29'
+  target_release_date: '2017-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 15.023.20053
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fc06fb0688fe19f94938677929068615d8017b879a78110f5868bdb43f367023
+  title_dedup_sha256: 26489ec5e98ae493f52f0f916918d5a296bc557df56d4f2ef731b06a36a1a0f9
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-008-20074-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-2019-008-20074-locking-up-1514930
+  product_id: adobe-acrobat-reader
+  update_version: 19.008.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-2019-008-20074-locking-up-1514930
+  parent_title: Acrobat Reader DC 2019.008.20074 locking up
+  report_title: Acrobat Reader DC 2019.008.20074 locking up
+  report_text_excerpt: Acrobat Reader DC 2019.008.20074 locking up I was using Acrobat reader very successfully for many years until a few days ago. I noticed the PDF logos had changed and assumed an update had been done overnight. When I tried to open any PDF that was successfully opening a few...
+  captured_at: '2026-12-11T21:53:12Z'
+  source_date: '2018-10-10'
+  target_release_date: '2018-10-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.008.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ecd1a8b4cfa22e93b9b58a7aa7a534986286d52b09328e9c86663c3017d57032
+  title_dedup_sha256: dda6634bf9646f42451881aac3904ca5d555ce68afb82f63b8dbf8005d5863b2
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-19-008-20074-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-vers-2019-008-20074-printing-error-damaged
+  product_id: adobe-acrobat-reader
+  update_version: 19.008.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-vers-2019-008-20074-printing-error-damaged-logos-1515079
+  parent_title: Acrobat Reader Vers. 2019.008.20074 printing error, damaged logos.
+  report_title: Acrobat Reader Vers. 2019.008.20074 printing error, damaged logos.
+  report_text_excerpt: Acrobat Reader Vers. 2019.008.20074 printing error, damaged logos. I point out that because of a bug in the Adobe Acrobat Reader software, recognized by many users both on wiki forums and several of our customers, I opened a case in Adobe to report it. It's not a driver or...
+  captured_at: '2026-12-11T21:53:12Z'
+  source_date: '2018-10-11'
+  target_release_date: '2018-10-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.008.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 686864dafaae08e5fbe82cc6f47c593ed9688c164df48a8aa438a1544f712a60
+  title_dedup_sha256: 3711a45825bf2e28cc5555f487d4dc3c9155e0be7b34877ecc8e1d9d6a704722
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18387
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18387
+  parent_title: ComfyUI cache ignores numeric type changes
+  report_title: ComfyUI cache ignores numeric type changes
+  report_text_excerpt: 'ComfyUI cache ignores numeric type changes ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-disabled) if...'
+  captured_at: '2026-12-11T22:23:54Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...ComfyUI v0.45.0 and then confirmed it on the official Windows Portable release v0.48.0 using only built-in nodes. After changing `64` to `64.0`, PreviewAny still dis...'
+  excerpt_norm_sha256: fef33e03b9c0f9fd2c24c46be3b9901ed4db241d12a51bf45b1864e2bd5e1db6
+  title_dedup_sha256: 3978c915196f7cf291296ac8154b4c49f4a24fd17487b0d88e18f482e95bb00f
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: comfyui-0-45-0-github-issue-18387
+  product_id: comfyui
+  update_version: 0.45.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18387
+  parent_title: ComfyUI cache ignores numeric type changes
+  report_title: ComfyUI cache ignores numeric type changes
+  report_text_excerpt: 'ComfyUI cache ignores numeric type changes ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-disabled) if...'
+  captured_at: '2026-12-11T22:23:54Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: declared_core_version_differs
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.45.0
+  matched_field: report_text
+  matched_context: '...t could return an old cached result. I first reproduced this issue on ComfyUI v0.45.0 and then confirmed it on the official Windows Portable release v0.48.0 using on...'
+  excerpt_norm_sha256: fef33e03b9c0f9fd2c24c46be3b9901ed4db241d12a51bf45b1864e2bd5e1db6
+  title_dedup_sha256: 3978c915196f7cf291296ac8154b4c49f4a24fd17487b0d88e18f482e95bb00f
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6098432-windows-server-2022-rds-5-minute-black
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098432/windows-server-2022-rds-5-minute-black-screen-afte
+  parent_title: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams - Microsoft Q&A'
+  report_title: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams - Microsoft Q&A'
+  report_text_excerpt: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams Hello, I am looking for help with a serious issue affecting our Windows Server 2022 RDS environment. We have been investigating this for...'
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26304.1215.5447.8183
+  match_basis: 26304.1215.5447.8183
+  counted: true
+  exclusion_reason: null
+  issue_theme: launch / open failure
+  workflow_area: startup
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: fb6adef79ddcc5560758236b67cb696ca8d2f226a23cad1695caff76f617ce20
+  title_dedup_sha256: cb1021daf55758c311906fcaf9a648ca6cc51b768eda02f034631078648b08dc
+  issue_bucket: launch / open failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6098432-windows-server-2022-rds-5-minute-black
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098432/windows-server-2022-rds-5-minute-black-screen-afte
+  parent_title: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams - Microsoft Q&A'
+  report_title: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams - Microsoft Q&A'
+  report_text_excerpt: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams Hello, I am looking for help with a serious issue affecting our Windows Server 2022 RDS environment. We have been investigating this for...'
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: launch / open failure
+  workflow_area: startup
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: fb6adef79ddcc5560758236b67cb696ca8d2f226a23cad1695caff76f617ce20
+  title_dedup_sha256: cb1021daf55758c311906fcaf9a648ca6cc51b768eda02f034631078648b08dc
+  issue_bucket: launch / open failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6098432-windows-server-2022-rds-5-minute-black
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098432/windows-server-2022-rds-5-minute-black-screen-afte
+  parent_title: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams - Microsoft Q&A'
+  report_title: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams - Microsoft Q&A'
+  report_text_excerpt: 'Windows Server 2022 RDS: 5-minute black screen after KB5131090 and KB5133464 — StateRepository self-deadlock triggered by Microsoft Teams Hello, I am looking for help with a serious issue affecting our Windows Server 2022 RDS environment. We have been investigating this for...'
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26276.513.5241.9675
+  match_basis: 26276.513.5241.9675
+  counted: true
+  exclusion_reason: null
+  issue_theme: launch / open failure
+  workflow_area: startup
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: fb6adef79ddcc5560758236b67cb696ca8d2f226a23cad1695caff76f617ce20
+  title_dedup_sha256: cb1021daf55758c311906fcaf9a648ca6cc51b768eda02f034631078648b08dc
+  issue_bucket: launch / open failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-11T22:26:28Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098522-question-6098522
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098522/update-failure-for-kb5143579-26300-10251-error-0x8
+  parent_title: Update Failure for (KB5143579) (26300.10251)   error 0x800736b3 - Microsoft Q&A
+  report_title: Update Failure for (KB5143579) (26300.10251)   error 0x800736b3 - Microsoft Q&A
+  report_text_excerpt: Update Failure for (KB5143579) (26300.10251) error 0x800736b3 - Microsoft Q&A This Update will not load. I keep getting the same error code
+  captured_at: '2026-12-11T22:38:56Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9665b6c68faaf0c10e3fc5cb4da6c33879f30bb14a43eb4bcbd08b7f457ee414
+  title_dedup_sha256: 45f46712842264f29c85abfc60df3f41bb5dd75877fceac64e16ecd5a66ea98a
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097577-question-6097577
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097577/kb5135566-26300-10248-fails-with-0x800f081f-on-26h
+  parent_title: KB5135566 (26300.10248) fails with 0x800f081f on 26H2. The CBS log shows CBS_E_SOURCE_MISSING for the KB5043080 checkpoint, with 10.0.26100.1 manifests missing - Microsoft Q&A
+  report_title: KB5135566 (26300.10248) fails with 0x800f081f on 26H2. The CBS log shows CBS_E_SOURCE_MISSING for the KB5043080 checkpoint, with 10.0.26100.1 manifests missing - Microsoft Q&A
+  report_text_excerpt: KB5135566 (26300.10248) fails with 0x800f081f on 26H2. The CBS log shows CBS_E_SOURCE_MISSING for the KB5043080 checkpoint, with 10.0.26100.1 manifests missing - Microsoft Q&A Windows 11 Pro 26H2, build 26300.9974, is stuck on the December security update. KB5135566...
+  captured_at: '2026-12-11T22:39:31Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4f0f59b4c02b9211b5e2bf2379317c57ffe2bbb2e9b6d7d7b450cbde3b2240e0
+  title_dedup_sha256: 66c13d0f0b28734c7c345e81a6192ac7ae01004c48a63180f3fab5bad5846fd1
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098583-question-6098583
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098583/2026-12-security-update-kb5135566-26300-10248-erro
+  parent_title: 2026-12 Security Update (KB5135566) (26300.10248) error 0x800f0989 Failed to Install - Microsoft Q&A
+  report_title: 2026-12 Security Update (KB5135566) (26300.10248) error 0x800f0989 Failed to Install - Microsoft Q&A
+  report_text_excerpt: 2026-12 Security Update (KB5135566) (26300.10248) error 0x800f0989 Failed to Install - Microsoft Q&A One of my computers failed to install the KB5135566 regardless of what I have tried and from what I have read this is most likely an issue with the software distribution...
+  captured_at: '2026-12-11T22:39:31Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: cc018c715e5e8d406a1a662f753db148fbba0f1c57368e4049027f382eb96973
+  title_dedup_sha256: d57a67b7021504b24c0e5efe4394337c7cc69b22b55173f4dd86432cd14fb0f8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098320-question-6098320
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098320/update-for-2026-12-security-update-kb513556-26300
+  parent_title: Update for 2026-12 Security Update (KB513556) (26300.10248) - Microsoft Q&A
+  report_title: Update for 2026-12 Security Update (KB513556) (26300.10248) - Microsoft Q&A
+  report_text_excerpt: Update for 2026-12 Security Update (KB513556) (26300.10248) - Microsoft Q&A The Security Update failed to install. Retried 6 times to install with no success.
+  captured_at: '2026-12-11T22:39:31Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9ec08c1f664158d8f770dfc9305b9df38a45a0e419c2f3f3ed51b7a8d3ad1c1e
+  title_dedup_sha256: 6f0527859d2f0547d49485dbb4e377f829b1df4cec71029524f447b86d4982b7
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097561-question-6097561
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097561/fix-install-update-error
+  parent_title: Fix install update error - Microsoft Q&A
+  report_title: Fix install update error - Microsoft Q&A
+  report_text_excerpt: 'Fix install update error - Microsoft Q&A how to fix install error: 2026-12 Security Update (KB5135566) (26300.10248) in my PC? I have retried few times.'
+  captured_at: '2026-12-11T22:39:31Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f56ab6a72623251cc3190325a552688c353f92cf7707ca189c25521473be32a3
+  title_dedup_sha256: ed7813da255a3a1a7b36ae9acd7538b02c8f999b5e9f86fa7b73b977b8b882d9
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6098543-question-6098543
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098543/cable-card-device-stopped-working-after-windows-se
+  parent_title: Cable Card Device stopped working after Windows Security Update KB5132061 - Microsoft Q&A
+  report_title: Cable Card Device stopped working after Windows Security Update KB5132061 - Microsoft Q&A
+  report_text_excerpt: Cable Card Device stopped working after Windows Security Update KB5132061 - Microsoft Q&A I still use a CableCard device to view/record network TV via a Hauppauge DCR-2650. After the subject security update was installed, NextPVR (the recording app) is no longer able to access...
+  captured_at: '2026-12-11T22:41:11Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5132061
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5132061
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9fe4b5c1a04e2066de1066ac774af6abbf5dde04fb3f2597d99aad45abad1ac8
+  title_dedup_sha256: ae7286bdb3dc0116772e8b21cd999195852f0cf53799bfd960be0fc59a0a4861
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6097786-question-6097786
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097786/windows-hello-face-sign-in-fails-after-kb5132061-o
+  parent_title: Windows Hello face sign-in fails after KB5132061 on Windows 11 25H2 - Microsoft Q&A
+  report_title: Windows Hello face sign-in fails after KB5132061 on Windows 11 25H2 - Microsoft Q&A
+  report_text_excerpt: Windows Hello face sign-in fails after KB5132061 on Windows 11 25H2 - Microsoft Q&A Hello, After installing KB5132061 (Windows 11 25H2, build 26200.9974), Windows Hello face sign-in stops working on our HP devices with IR cameras. Removing the update restores face sign-in,...
+  captured_at: '2026-12-11T22:41:11Z'
+  source_date: '2026-12-10'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9974'
+  match_basis: exact_os_build
+  matched_kb: KB5132061
+  matched_os_build: '26200.9974'
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 061a73e3685e4cb1f45781003bafc93a6d96aaa15cbb6f8ff717440e687dbc81
+  title_dedup_sha256: 7f97ceafc1de998ff24d447b853663d1474de57d675afc15bdf9e6906bd254ab
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637531
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593898/memory-leak-in-62147-released-12126-poolmon-nvrmnvle-tags/?comment=3637531
+  parent_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-11T23:01:11Z'
+  source_date: '2026-12-09T11:53:57Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Lea...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637531
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593898/memory-leak-in-62147-released-12126-poolmon-nvrmnvle-tags/?comment=3637531
+  parent_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-11T23:01:11Z'
+  source_date: '2026-12-09T11:53:57Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...river Uninstaller) in Safe Mode. The leak persisted. 2. I tested driver version 617.42 (clean install via DDU) – the leak was still present. 3. I downgraded to driver...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3637531
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593898/memory-leak-in-62147-released-12126-poolmon-nvrmnvle-tags/?comment=3637531
+  parent_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-11T23:01:11Z'
+  source_date: '2026-12-09T11:53:57Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...0 SUPER · OS: Windows 11 (64-bit) · Driver in question: 621.47 · Stable Driver: 610.88 (currently using) Issue Description: After installing driver 621.47, my system...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637531
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593898/memory-leak-in-62147-released-12126-poolmon-nvrmnvle-tags/?comment=3637531
+  parent_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-11T23:02:01Z'
+  source_date: '2026-12-09T11:53:57Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Lea...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637531
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593898/memory-leak-in-62147-released-12126-poolmon-nvrmnvle-tags/?comment=3637531
+  parent_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-11T23:02:01Z'
+  source_date: '2026-12-09T11:53:57Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...river Uninstaller) in Safe Mode. The leak persisted. 2. I tested driver version 617.42 (clean install via DDU) – the leak was still present. 3. I downgraded to driver...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3637531
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593898/memory-leak-in-62147-released-12126-poolmon-nvrmnvle-tags/?comment=3637531
+  parent_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_title: Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-11T23:02:01Z'
+  source_date: '2026-12-09T11:53:57Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...0 SUPER · OS: Windows 11 (64-bit) · Driver in question: 621.47 · Stable Driver: 610.88 (currently using) Issue Description: After installing driver 621.47, my system...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1

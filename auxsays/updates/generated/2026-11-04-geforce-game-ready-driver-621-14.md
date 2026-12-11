@@ -19,7 +19,7 @@ update_published_at: '2026-11-04T00:00:00Z'
 update_last_checked: '2026-11-19T10:05:12Z'
 source_last_checked: '2026-12-02T05:45:45Z'
 official_body_last_checked: '2026-12-02T05:45:45Z'
-record_last_updated: '2026-12-10T17:17:35.107810Z'
+record_last_updated: '2026-12-11T23:49:33.791398Z'
 patch_file_size: 1.04 GB
 patch_file_size_note: Installer size as NVIDIA lists it for the Windows desktop DCH package.
 patch_file_size_status: captured
@@ -273,5 +273,4 @@ accepted_report_sources:
   workflow_area: rendering
 evidence_source_limitations:
 - This is a surfaced user-report sample, not a live telemetry feed.
-- Some community sources were unavailable during the last check; unavailable sources were not counted as reports.
 ---

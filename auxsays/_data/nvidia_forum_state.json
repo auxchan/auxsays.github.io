@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-11T06:27:35Z",
+    "at": "2026-12-11T23:00:19Z",
     "outcome": "ok",
-    "requests": 13
+    "requests": 14
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -117,6 +117,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1779883452,
+      "deferred": {
+        "first_deferred_at": "2026-12-11T23:00:19Z",
+        "queued_at": "2026-12-11T23:00:19Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
       "last_activity": 1793136765,
@@ -137,24 +143,6 @@
           1779910667
         ]
       ]
-    },
-    "588913": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1785317555,
-      "deferred": {
-        "first_deferred_at": "2026-12-09T23:24:35Z",
-        "queued_at": "2026-12-09T23:24:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "BSOD 0x7F double-fault — kernel-stack overflow from unbounded recursion in nvlddmkm.sys (610.62) on",
-      "title_versions": [
-        "610.62"
-      ],
-      "window": []
     },
     "589999": {
       "community_id": 13,
@@ -285,7 +273,7 @@
         "first_deferred_at": "2026-12-11T06:27:35Z",
         "queued_at": "2026-12-11T06:27:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
@@ -374,6 +362,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-11T23:00:19Z",
+        "queued_at": "2026-12-11T23:00:19Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -496,7 +490,7 @@
         "first_deferred_at": "2026-12-11T06:27:35Z",
         "queued_at": "2026-12-11T06:27:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -531,7 +525,7 @@
         "first_deferred_at": "2026-12-10T16:12:29Z",
         "queued_at": "2026-12-10T16:12:29Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "last_activity": null,
       "staff": false,
@@ -549,7 +543,7 @@
         "first_deferred_at": "2026-12-10T16:12:29Z",
         "queued_at": "2026-12-10T16:12:29Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "last_activity": null,
       "staff": false,
@@ -568,6 +562,12 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
+      "deferred": {
+        "first_deferred_at": "2026-12-11T23:00:19Z",
+        "queued_at": "2026-12-11T23:00:19Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1796931881,
@@ -692,7 +692,7 @@
         "first_deferred_at": "2026-12-11T06:27:35Z",
         "queued_at": "2026-12-11T06:27:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
@@ -815,12 +815,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-12-10T16:12:29Z",
-        "queued_at": "2026-12-10T16:12:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -995,16 +989,10 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-10T16:12:29Z",
-        "queued_at": "2026-12-10T16:12:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
-      "last_activity": 1796828304,
-      "last_read_at": "2026-12-09T23:25:15Z",
+      "last_activity": 1796929260,
+      "last_read_at": "2026-12-11T23:01:07Z",
       "staff": true,
       "title": "GeForce GRD 621.24 Feedback Thread (Released 11/12/26)",
       "title_versions": [
@@ -1281,12 +1269,6 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-10T16:12:29Z",
-        "queued_at": "2026-12-10T16:12:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1436,7 +1418,7 @@
         "first_deferred_at": "2026-12-11T06:27:35Z",
         "queued_at": "2026-12-11T06:27:35Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1463,6 +1445,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-11T23:00:19Z",
+        "queued_at": "2026-12-11T23:00:19Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1796962625,
@@ -1611,7 +1599,7 @@
         "first_deferred_at": "2026-12-10T16:12:29Z",
         "queued_at": "2026-12-10T16:12:29Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1628,19 +1616,18 @@
     "593898": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
+      "coverage": [],
       "created": 1796817237,
-      "deferred": {
-        "first_deferred_at": "2026-12-09T23:24:35Z",
-        "queued_at": "2026-12-09T23:24:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-11T23:00:47Z",
+      "gap_reasons": [],
+      "last_activity": 1796817237,
+      "last_read_at": "2026-12-11T23:00:47Z",
       "staff": false,
       "title": "Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags)",
       "title_versions": [
         "621.47"
       ],
+      "total_rows": 0,
       "window": []
     },
     "593912": {
@@ -1658,6 +1645,24 @@
         "621.47"
       ],
       "total_rows": 0,
+      "window": []
+    },
+    "593973": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1796977059,
+      "deferred": {
+        "first_deferred_at": "2026-12-11T23:00:19Z",
+        "queued_at": "2026-12-11T23:00:19Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black",
+      "title_versions": [
+        "621.47"
+      ],
       "window": []
     }
   }
