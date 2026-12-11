@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-08T17:12:26Z'
+  captured_at: '2026-12-11T04:42:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -20,6 +20,7 @@ reports:
   source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 26.003.22182
+  window_end: '2026-12-08'
   window_start: '2026-12-01'
   window_version: 26.003.22182
 - attribution_state: not_established
@@ -1163,7 +1164,7 @@ reports:
   window_start: '2018-10-22'
   window_version: 19.008.20080
 - attribution_state: not_established
-  captured_at: '2026-09-09T01:17:22Z'
+  captured_at: '2026-12-11T04:42:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1183,7 +1184,7 @@ reports:
   window_start: '2018-10-02'
   window_version: 19.008.20071
 - attribution_state: not_established
-  captured_at: '2026-09-09T01:17:22Z'
+  captured_at: '2026-12-11T04:42:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true

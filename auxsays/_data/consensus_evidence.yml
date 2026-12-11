@@ -146763,3 +146763,848 @@ evidence:
   title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-19-008-20071-adobe-community-bug-report-https-community-adobe-com-questions-12-printing-problem-with-latest-release-2019-008-20071-15153
+  product_id: adobe-acrobat-pro
+  update_version: 19.008.20071
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/printing-problem-with-latest-release-2019-008-20071-1515377
+  parent_title: Printing Problem with Latest Release (2019.008.20071)
+  report_title: Printing Problem with Latest Release (2019.008.20071)
+  report_text_excerpt: Printing Problem with Latest Release (2019.008.20071) We have a significant problem with the latest release of Acrobat DC, can anyone please help? We publish booklets which are produced in MS Publisher and saved there as pdfs. People then buy the pdfs and print them at home....
+  captured_at: '2026-12-11T04:42:45Z'
+  source_date: '2018-10-04'
+  target_release_date: '2018-10-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.008.20071
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3e99e8459004cfe0cc3d07d6f91a0d50f3a4a79272b8a74a6ebb4eecd250286e
+  title_dedup_sha256: 9d78304d2b164b45c6a9c1e4c5252b2cb701e2133c3961a59d39de4dd34e59b1
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-15-010-20056-adobe-community-bug-report-https-community-adobe-com-questions-18-adobe-acrobat-reader-dc-version-2015-010-20056-keeps-cras
+  product_id: adobe-acrobat-reader
+  update_version: 15.010.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/adobe-acrobat-reader-dc-version-2015-010-20056-keeps-crashing-mac-osx-593698
+  parent_title: Adobe Acrobat Reader DC version 2015.010.20056 keeps crashing Mac OSX
+  report_title: Adobe Acrobat Reader DC version 2015.010.20056 keeps crashing Mac OSX
+  report_text_excerpt: Adobe Acrobat Reader DC version 2015.010.20056 keeps crashing Mac OSX Hi, I'm trying to fill out an application using Adobe Acrobat Reader DC version 2015.010.20056 that I just recently updated to. However now whenever I try to do the smallest change in the document it keeps...
+  captured_at: '2026-12-11T05:07:33Z'
+  source_date: '2016-02-17'
+  target_release_date: '2016-01-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.010.20056
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a870c1e385f3c1726f3bf460342aa1feca8b6a9d5c7fdc697be0cb533919f3d5
+  title_dedup_sha256: 3a89d9a86c8869194de4c002b492366e0fec081b1be2a1c5552a8aa9c96dac80
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20034-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-2019-012-20034-will-not-launch-in-windo
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20034
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-2019-012-20034-will-not-launch-in-windows-10-1709-or-1809-1517690
+  parent_title: Acrobat Reader DC 2019.012.20034 will NOT launch in Windows 10 (1709 or 1809)
+  report_title: Acrobat Reader DC 2019.012.20034 will NOT launch in Windows 10 (1709 or 1809)
+  report_text_excerpt: Acrobat Reader DC 2019.012.20034 will NOT launch in Windows 10 (1709 or 1809) Acrobat Reader DC 2019.012.20034 will NOT launch in Windows 10 (1709 or 1809), but it will launch in Windows 7. On Windows 10, the process is running in Task Manager but the application is not...
+  captured_at: '2026-12-11T05:07:33Z'
+  source_date: '2019-05-24'
+  target_release_date: '2019-05-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20034
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4bfd5e8a0fc6cb75fbe8eb6a6ba1e8227592122f82d816600bfef3056748a24d
+  title_dedup_sha256: b1159c4b5e6bac733b12de290278c87525f237e97e3a4125e74da8f6c7668651
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20034-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-2019-012-20034-keeps-crashing-and-tools-p
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20034
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-2019-012-20034-keeps-crashing-and-tools-pane-is-empty-1518010
+  parent_title: Adobe Reader DC 2019.012.20034 - keeps crashing and tools pane is empty
+  report_title: Adobe Reader DC 2019.012.20034 - keeps crashing and tools pane is empty
+  report_text_excerpt: Adobe Reader DC 2019.012.20034 - keeps crashing and tools pane is empty Today I opened reader to mark up a document and I found the tools pane was empty. It's been a while since I looked at the tools pane but it's a safe bet that the last time was on a previous version. I...
+  captured_at: '2026-12-11T05:07:33Z'
+  source_date: '2019-07-10'
+  target_release_date: '2019-05-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20034
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d575ede1cfb63252f8523b49072d33bafa22ff7c7d11e4c41fce061d6761594c
+  title_dedup_sha256: 1f82a92af6d624e16b4549c4cd224d0dda6dc7fc5f46689550d64915d34e4df1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,275 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-11T05:48:31Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: adf2713f876633b5c0d4157382edc9a04ae91d1ab4614a52f0bd29d08fe1598f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637651
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637651
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'NVIDIA Display Driver Bug Report GPU: MSI GeForce RTX 5060 Ti 8GB SHADOW 2X OC PLUS (GDDR7) CPU: AMD Ryzen 5 7500F (6 Cores / 12 Threads) Display Configuration: ASUS VG248Q1B – 24-inch, Full HD (1920×1080), 144Hz gaming monitor. Connection type: To be confirmed (DisplayPort or...'
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-10T14:17:04Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...S Build 26300.10248 (64-bit). Driver Version: NVIDIA GeForce Game Ready Driver 621.47. Driver Regression: The FPS drops and performance inconsistencies have been ob...'
+  excerpt_norm_sha256: fdbb07526bf4a606552c78c67f2388d17e0088e4ccdc7d0238fbd612944ceb11
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637580
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637580
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 regression] Laptop internal panel (eDP, NVIDIA-GPU-only mode) renders washed-out colors after user logon; NvAPI_DISP_ColorAccuracyMode fails with NVAPI_ERROR(-1) GPU: NVIDIA GeForce RTX 4060 Laptop GPU (ASUS TUF Gaming A15 FA507UV, BIOS 313), running in "NVIDIA GPU...'
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-10T00:29:54Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.47 regression] Laptop internal panel (eDP, NVIDIA-GPU-only mode) renders washed-ou...'
+  excerpt_norm_sha256: 61707430cf86588aa403b14cbd9642b8f617d71ec2dde415f9ec206afb3fde2d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637687
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637687
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Thanks, Manuel, for finding the time, together with the team in the lab, to investigate this issue. I imagine the driver is extremely complex. Unfortunately, I deleted the recordings I had made a couple of days ago, but I managed to recover some screenshots I took at the end...
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-10T20:21:27Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: power or thermal limit
+  workflow_area: power and thermals
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...LG UltraGear 200Hz IPS. The first screenshot shows the score I got with driver 621.47. The second one shows the result with driver 616.92. With 616.92 I was getting...'
+  excerpt_norm_sha256: 99ea01d284f40ab5c70ac9abedf3155a43b282e25ce92b44f3bcf512b307643e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: power or thermal limit
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637572
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593912/grd-62147-questionconcern/?comment=3637572
+  parent_title: GRD 621.47 Question/Concern
+  report_title: GRD 621.47 Question/Concern
+  report_text_excerpt: GRD 621.47 Question/Concern Hi guys. My laptop has an RTX 5060 8GB VRAM, and I am currently on GRD 621.01. I was going to update to latest GRD 621.47, but read online that the Driver can cause signal loss with display, as well as black screen/BSOD with 40x and 50x GPUs. Is...
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-09T21:02:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: GRD 621.47 Question/Concern Hi guys. My laptop has an RTX 5060 8GB VRAM, and I am currentl...
+  excerpt_norm_sha256: 70ecb7817a395e0622b5ff52a0ed533517df55c89ee9a35c9cf891396c5dc678
+  title_dedup_sha256: e55ab019c7a6ca86505399f0fccc3f3f969c18f5907948e76c7702b42de8849d
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3637572
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593912/grd-62147-questionconcern/?comment=3637572
+  parent_title: GRD 621.47 Question/Concern
+  report_title: GRD 621.47 Question/Concern
+  report_text_excerpt: GRD 621.47 Question/Concern Hi guys. My laptop has an RTX 5060 8GB VRAM, and I am currently on GRD 621.01. I was going to update to latest GRD 621.47, but read online that the Driver can cause signal loss with display, as well as black screen/BSOD with 40x and 50x GPUs. Is...
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-09T21:02:49Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '.../Concern Hi guys. My laptop has an RTX 5060 8GB VRAM, and I am currently on GRD 621.01. I was going to update to latest GRD 621.47, but read online that the Driver ca...'
+  excerpt_norm_sha256: 70ecb7817a395e0622b5ff52a0ed533517df55c89ee9a35c9cf891396c5dc678
+  title_dedup_sha256: e55ab019c7a6ca86505399f0fccc3f3f969c18f5907948e76c7702b42de8849d
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-14-nvidia-forum-comment-3637580
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637580
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 regression] Laptop internal panel (eDP, NVIDIA-GPU-only mode) renders washed-out colors after user logon; NvAPI_DISP_ColorAccuracyMode fails with NVAPI_ERROR(-1) GPU: NVIDIA GeForce RTX 4060 Laptop GPU (ASUS TUF Gaming A15 FA507UV, BIOS 313), running in "NVIDIA GPU...'
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-10T00:29:54Z'
+  target_release_date: '2026-09-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.14'
+  matched_field: report_text
+  matched_context: '...ate was installed around the issue onset). Driver Regression: Last good driver 617.14 (32.0.16.1714). ASUS OEM driver 32.0.15.5597 (555.97) also works correctly. Iss...'
+  excerpt_norm_sha256: 61707430cf86588aa403b14cbd9642b8f617d71ec2dde415f9ec206afb3fde2d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3637687
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637687
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Thanks, Manuel, for finding the time, together with the team in the lab, to investigate this issue. I imagine the driver is extremely complex. Unfortunately, I deleted the recordings I had made a couple of days ago, but I managed to recover some screenshots I took at the end...
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-10T20:21:27Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: power or thermal limit
+  workflow_area: power and thermals
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...the score I got with driver 621.47. The second one shows the result with driver 616.92. With 616.92 I was getting slightly higher maximum FPS and noticeably higher mi...'
+  excerpt_norm_sha256: 99ea01d284f40ab5c70ac9abedf3155a43b282e25ce92b44f3bcf512b307643e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: power or thermal limit
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3637584
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637584
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Unfortunately 610.88 is the last real good driver. If you're affected by any issues revert to this one and you'll be 99% fine. I really hope the driver dev team finds a way to step up their game.
+  captured_at: '2026-12-11T06:28:23Z'
+  source_date: '2026-12-10T02:13:05Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: Unfortunately 610.88 is the last real good driver. If you're affected by any issues revert to this o...
+  excerpt_norm_sha256: ebef0b9cf0e673e6a95ebf5a302c7ff09195a1c100022937d59ce7eb5663102c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637651
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637651
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'NVIDIA Display Driver Bug Report GPU: MSI GeForce RTX 5060 Ti 8GB SHADOW 2X OC PLUS (GDDR7) CPU: AMD Ryzen 5 7500F (6 Cores / 12 Threads) Display Configuration: ASUS VG248Q1B – 24-inch, Full HD (1920×1080), 144Hz gaming monitor. Connection type: To be confirmed (DisplayPort or...'
+  captured_at: '2026-12-11T06:31:06Z'
+  source_date: '2026-12-10T14:17:04Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...S Build 26300.10248 (64-bit). Driver Version: NVIDIA GeForce Game Ready Driver 621.47. Driver Regression: The FPS drops and performance inconsistencies have been ob...'
+  excerpt_norm_sha256: fdbb07526bf4a606552c78c67f2388d17e0088e4ccdc7d0238fbd612944ceb11
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637580
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637580
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 regression] Laptop internal panel (eDP, NVIDIA-GPU-only mode) renders washed-out colors after user logon; NvAPI_DISP_ColorAccuracyMode fails with NVAPI_ERROR(-1) GPU: NVIDIA GeForce RTX 4060 Laptop GPU (ASUS TUF Gaming A15 FA507UV, BIOS 313), running in "NVIDIA GPU...'
+  captured_at: '2026-12-11T06:31:06Z'
+  source_date: '2026-12-10T00:29:54Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.47 regression] Laptop internal panel (eDP, NVIDIA-GPU-only mode) renders washed-ou...'
+  excerpt_norm_sha256: 61707430cf86588aa403b14cbd9642b8f617d71ec2dde415f9ec206afb3fde2d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637687
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637687
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Thanks, Manuel, for finding the time, together with the team in the lab, to investigate this issue. I imagine the driver is extremely complex. Unfortunately, I deleted the recordings I had made a couple of days ago, but I managed to recover some screenshots I took at the end...
+  captured_at: '2026-12-11T06:31:06Z'
+  source_date: '2026-12-10T20:21:27Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: power or thermal limit
+  workflow_area: power and thermals
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...LG UltraGear 200Hz IPS. The first screenshot shows the score I got with driver 621.47. The second one shows the result with driver 616.92. With 616.92 I was getting...'
+  excerpt_norm_sha256: 99ea01d284f40ab5c70ac9abedf3155a43b282e25ce92b44f3bcf512b307643e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: power or thermal limit
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637572
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593912/grd-62147-questionconcern/?comment=3637572
+  parent_title: GRD 621.47 Question/Concern
+  report_title: GRD 621.47 Question/Concern
+  report_text_excerpt: GRD 621.47 Question/Concern Hi guys. My laptop has an RTX 5060 8GB VRAM, and I am currently on GRD 621.01. I was going to update to latest GRD 621.47, but read online that the Driver can cause signal loss with display, as well as black screen/BSOD with 40x and 50x GPUs. Is...
+  captured_at: '2026-12-11T06:31:06Z'
+  source_date: '2026-12-09T21:02:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: GRD 621.47 Question/Concern Hi guys. My laptop has an RTX 5060 8GB VRAM, and I am currentl...
+  excerpt_norm_sha256: 70ecb7817a395e0622b5ff52a0ed533517df55c89ee9a35c9cf891396c5dc678
+  title_dedup_sha256: e55ab019c7a6ca86505399f0fccc3f3f969c18f5907948e76c7702b42de8849d
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3637687
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637687
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Thanks, Manuel, for finding the time, together with the team in the lab, to investigate this issue. I imagine the driver is extremely complex. Unfortunately, I deleted the recordings I had made a couple of days ago, but I managed to recover some screenshots I took at the end...
+  captured_at: '2026-12-11T06:31:06Z'
+  source_date: '2026-12-10T20:21:27Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: power or thermal limit
+  workflow_area: power and thermals
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...the score I got with driver 621.47. The second one shows the result with driver 616.92. With 616.92 I was getting slightly higher maximum FPS and noticeably higher mi...'
+  excerpt_norm_sha256: 99ea01d284f40ab5c70ac9abedf3155a43b282e25ce92b44f3bcf512b307643e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: power or thermal limit
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3637584
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637584
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Unfortunately 610.88 is the last real good driver. If you're affected by any issues revert to this one and you'll be 99% fine. I really hope the driver dev team finds a way to step up their game.
+  captured_at: '2026-12-11T06:31:06Z'
+  source_date: '2026-12-10T02:13:05Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: Unfortunately 610.88 is the last real good driver. If you're affected by any issues revert to this o...
+  excerpt_norm_sha256: ebef0b9cf0e673e6a95ebf5a302c7ff09195a1c100022937d59ce7eb5663102c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
