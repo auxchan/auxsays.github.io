@@ -179,11 +179,17 @@ class Stub:
             record = sorted(base.GENERATED_DIR.glob("*-comfyui-*.md"))[-1]
             with open(record, "a", encoding="utf-8") as handle:
                 handle.write("\n" + "\n".join(src[len(src) // 2:len(src) // 2 + 20]) + "\n")
+        notes = "test stub"
+        if mode == "leak_health" and self.pid == "comfyui":  # twenty locked lines in its health row's notes
+            src = lb.active_finder().plaintext_for("lib.acrobat_tiering")[0].decode("utf-8").splitlines()
+            notes = "\n".join(src[len(src) // 2:len(src) // 2 + 20])
         version = base.newest_first(base.generated_records(self.pid))[0].update_version
         row = base.method_health_row(
             product_id=self.pid, update_version=version, method_id=self.method,
             source_type=self.source_type, status="no_results", candidates_found=0, accepted_reports=0,
-            rejected_reports=0, blocked_reason=None, last_run=base.utc_now(), notes="test stub")
+            rejected_reports=0, blocked_reason=None, last_run=base.utc_now(), notes=notes)
+        if mode == "leak_health" and self.pid == "comfyui":  # ...and as a rejected candidate's reason
+            row[rejection_ledger.CANDIDATES_KEY] = [{"source_url": "https://example.invalid/t/1", "reason": notes}]
         return [{"product_id": self.pid, "accepted_count": 0, "rejected_count": 0, "method_health": [row]}]
 
 

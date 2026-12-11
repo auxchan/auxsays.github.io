@@ -177,8 +177,9 @@ jobs:
 
   # What the candidate adds against its merge base with main, scanned with main's code for readable
   # copies of locked code (whole, reformatted, renamed, excerpted, constants moved into data, base64
-  # or hex). It prints only where: path, commit and fingerprint ids. Report-only unless main's trust
-  # file lists the module in `disclosure_blocking`; guarded_merge.py requires this job's success.
+  # or hex). It prints only where: path and commit, and the counts. Report-only unless main's trust
+  # file lists the module in `disclosure_blocking`; a changed file it cannot read fails it in either
+  # mode. guarded_merge.py requires this job's success.
   disclosure:
     needs: admit
     if: needs.admit.outputs.keyed == 'true'

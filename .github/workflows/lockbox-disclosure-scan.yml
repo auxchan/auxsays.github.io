@@ -4,8 +4,9 @@ name: lockbox disclosure scan
 # public: this reads main's tree (the encrypted bundle excepted), main's commits since the module was
 # locked within the chosen window, the head of every open pull request, and the logs and artifacts of
 # the runs completed in that window, and looks for copies of the locked modules (whole, reformatted,
-# renamed, excerpted, constants moved into data, base64 or hex). It prints only where: a path or run,
-# a commit, and fingerprint ids, never what matched. Any hit fails the run.
+# renamed, excerpted, constants moved into data, base64 or hex, printed into a log). It prints only
+# where: a path or run and a commit, and the run's counts; never what matched, which fingerprints, or
+# how many in one file. Any hit fails the run, and so does anything that could not be read.
 #
 # Nothing is locked today, so the keyed job is skipped: `admit` writes keyed=false and the `lockbox`
 # environment is never entered.

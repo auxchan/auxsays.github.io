@@ -1264,14 +1264,17 @@ auxsays/scripts/tests/test_lockbox_runner_isolation.py = 148
 # --- encrypted production modules: readable copies of locked code ---------------------------------
 # A synthetic module is sealed and fingerprinted in memory; a reformat, renames, a comment strip, an
 # excerpt, its constants in YAML and base64 or hex copies are each caught by their own detector, and
-# the whole public repository gives no hit. Data provenance fields, a module's own fixed labels and
-# what was public at lock time are skipped; only the bundle is never read, and a module's own file
-# only while in shadow. The validator scans what a change adds (every version of each module) and the
-# merge gate needs that job green; the dispatch-only scan reads main, its recent commits, open pull
-# requests and every attempt's run logs and artifacts.
-# In the runner a hit is report-only unless the trust file lists the module: then the product is
-# held back with its records byte-identical. No output carries matched text or a content hash.
-auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 70
+# the whole public repository gives no hit. Copies behind per-line prefixes (log timestamps and
+# markers, diff signs, line numbers, Markdown quotes), in UTF-16/UTF-32 or inside a binary file are
+# found. Data provenance fields, a module's own fixed labels and what was public at lock time are
+# skipped; only the bundle is never read, and a shadow module's own file is left out only for that
+# module's own fingerprints. A file that cannot be read fails the scan. The validator scans what a
+# change adds (every version of each module) and the merge gate needs that job green; the dispatch-only
+# scan reads main, its recent commits, open pull requests and every attempt's run logs and artifacts.
+# In the runner (written files, health rows, ledger rows, the printed payload) a hit is report-only
+# unless the trust file lists the module: then the product is held back with its records
+# byte-identical. Output names where and how many, never matched text, a content hash or which parts.
+auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 83
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

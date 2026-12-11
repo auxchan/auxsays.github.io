@@ -20,14 +20,15 @@ how it is admitted, which gate it meets or what counts as a disclosure.
               file and fails. The match itself is never printed.
   scan-logs   The same over the logs of this run's jobs, which the runner already published.
   disclosure  What the candidate adds against its merge base with main, scanned for readable copies of
-              locked code (lib/lockbox_disclosure.py). Prints only where: path, commit, fingerprint
-              ids. Report-only unless main's trust file lists the module in `disclosure_blocking`.
+              locked code (lib/lockbox_disclosure.py). Prints only where (path and commit) and the
+              counts. Report-only unless main's trust file lists the module in `disclosure_blocking`;
+              a changed file that cannot be read fails the step in either mode.
   admit-scan  The detection scan's admission (lockbox-disclosure-scan.yml): the owner's dispatch on
               main; keyed only when main's trust file lists something and the environment is
               main-only.
   disclosure-scan  Detection after publication: main's tree, main's commits since the lock watermark
-              within the window, open pull-request heads, and recent run logs and artifacts. Any hit
-              fails the run; where only is printed.
+              within the window, open pull-request heads, and recent run logs and artifacts. Any hit,
+              or anything that cannot be read, fails the run; where only is printed.
 
 Exit 0 pass, 1 refused or disclosure found, 2 the step could not reach an answer.
 """
@@ -280,7 +281,8 @@ def fingerprints(trees: list[Path], env: dict, *, repo: Path | None = None, rev:
 
 
 def report_hits(hits, label: str, disc) -> tuple[int, int]:
-    """Print each hit as WHERE only (path, commit, fingerprint ids); (hits, blocking hits)."""
+    """Print each hit as WHERE only (path and commit; never ids or a count of what matched);
+    (hits, blocking hits)."""
     blocking = 0
     for hit in hits:
         level = "error" if hit.blocking else "warning"
@@ -288,6 +290,13 @@ def report_hits(hits, label: str, disc) -> tuple[int, int]:
         print(f"::{level}::{label} ({mode}): readable locked code in {disc.report_line(hit)}")
         blocking += hit.blocking
     return len(hits), blocking
+
+
+def report_unreadable(paths, commit: str, label: str, disc) -> int:
+    """Print each file a scan could not read as an error naming where only; how many."""
+    for path in paths:
+        print(f"::error::{label}: could not be read, so it was not checked: {disc.unreadable_line(path, commit)}")
+    return len(paths)
 
 
 def disclosure(main_tree: Path, candidate_tree: Path, env: dict, *, base_ref: str = "origin/main",
@@ -307,10 +316,13 @@ def disclosure(main_tree: Path, candidate_tree: Path, env: dict, *, base_ref: st
         return PASS
     head = D._git(candidate_tree, "rev-parse", "HEAD").decode().strip()
     base = D._git(candidate_tree, "merge-base", base_ref, head).decode().strip()
-    hits, read = D.scan_range(fp, candidate_tree, base, head, module_files=True)
+    hits, read, unreadable = D.scan_range(fp, candidate_tree, base, head, module_files=True)
     found, blocking = report_hits(hits, "disclosure", D)
-    print(f"disclosure: {read} changed file(s) read, {found} with readable locked code, {blocking} blocking")
-    return REFUSED if blocking else PASS
+    unread = report_unreadable(unreadable, head, "disclosure", D)
+    print(f"disclosure: {read} changed file(s) read, {found} with readable locked code, {blocking} blocking, "
+          f"{unread} unreadable")
+    # A file that could not be read is never a pass, in either mode: the step cannot say it is clean.
+    return REFUSED if blocking else ERROR if unread else PASS
 
 
 def admit_scan(env: dict, *, api=gh_api, main_tree: Path, parse=None) -> tuple[bool, list[str]]:
@@ -337,16 +349,17 @@ def _since(hours: int, now: float | None = None) -> str:
 
 
 def _zip_texts(data: bytes, disc):
-    """(member name, text) of every readable member of an artifact zip."""
+    """(member name, text, or None when it cannot be read) of every file in an artifact zip."""
     import io
     import zipfile
     with zipfile.ZipFile(io.BytesIO(data)) as zf:
         for info in zf.infolist():
-            if info.is_dir() or info.file_size > disc.MAX_SCAN_BYTES:
+            if info.is_dir():
                 continue
-            text = disc.text_of(zf.read(info))
-            if text is not None:
-                yield info.filename, text
+            if info.file_size > disc.MAX_SCAN_BYTES:  # too large to read: counted, never a pass
+                yield info.filename, None
+                continue
+            yield info.filename, disc.text_of(zf.read(info))
 
 
 def published_texts(env: dict, hours: int, *, api=gh_api, disc):
@@ -419,27 +432,31 @@ def disclosure_scan(repo: Path, env: dict, hours: int, *, api=gh_api, lockbox=No
     if watermark is None:
         print("::error::disclosure-scan: the lock watermark is unreadable (a shallow clone?); nothing was scanned")
         return ERROR
-    hits, read = D.scan_tree(fp, repo, D._git(repo, "rev-parse", "HEAD").decode().strip())
+    head_sha = D._git(repo, "rev-parse", "HEAD").decode().strip()
+    hits, read, unreadable = D.scan_tree(fp, repo, head_sha)
+    unread = report_unreadable(unreadable, head_sha, "disclosure-scan", D)
     commits = D._git(repo, "rev-list", "--first-parent", f"--since={_since(hours)}", f"{watermark}..HEAD")
     for sha in commits.decode().split():
         parents = D._git(repo, "rev-list", "--parents", "-n", "1", sha).decode().split()[1:]
+        if not parents:
+            continue
         # A commit made while a module was in shadow (in shadow at the commit and at its parent) may
-        # carry its plaintext; one that brings it back after the lock may not.
-        h, n = D.scan_range(fp, repo, parents[0], sha, open_paths=D.open_paths_at(fp, repo, parents[0], sha)) \
-            if parents else ([], 0)
+        # carry that module's own file; one that brings it back after the lock may not.
+        h, n, bad = D.scan_range(fp, repo, parents[0], sha, open_paths=D.open_paths_at(fp, repo, parents[0], sha))
         hits += h
         read += n
+        unread += report_unreadable(bad, sha, "disclosure-scan", D)
     for number in prs:
         head = f"refs/remotes/pull/{number}"
         base = D._git(repo, "merge-base", "HEAD", head).decode().strip()
-        h, n = D.scan_range(fp, repo, base, D._git(repo, "rev-parse", head).decode().strip())
+        pr_sha = D._git(repo, "rev-parse", head).decode().strip()
+        h, n, bad = D.scan_range(fp, repo, base, pr_sha)
         hits += [hit._replace(path=f"pull request {number}: {hit.path}") for hit in h]
         read += n
-    unread = 0
+        unread += report_unreadable([f"pull request {number}: {p}" for p in bad], pr_sha, "disclosure-scan", D)
     for where, text in published_texts(env, hours, api=api, disc=D):
         if text is None:
-            unread += 1
-            print(f"::warning::disclosure-scan: {where} could not be read")
+            unread += report_unreadable([where], "", "disclosure-scan", D)
             continue
         read += 1
         found = fp.scan_lines(text.splitlines())
