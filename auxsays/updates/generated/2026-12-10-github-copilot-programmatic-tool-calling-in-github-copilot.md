@@ -17,9 +17,9 @@ update_version: Programmatic tool calling in GitHub Copilot
 update_logo_text: GIT
 update_published_at: '2026-12-10T19:34:24Z'
 update_last_checked: '2026-12-10T22:35:00Z'
-source_last_checked: '2026-12-10T22:35:00Z'
-official_body_last_checked: '2026-12-10T22:35:00Z'
-record_last_updated: '2026-12-10T22:35:00Z'
+source_last_checked: '2026-12-11T08:43:19Z'
+official_body_last_checked: '2026-12-11T08:43:19Z'
+record_last_updated: '2026-12-11T08:43:19Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -88,21 +88,27 @@ official_source_attempts:
   status: captured-from-rss-feed
   body_captured: true
   checksums_captured: false
+- at: '2026-12-11T08:43:19Z'
+  url: https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app,\
-  \ and the Copilot SDK, available in public preview.\n\n\n Instead of returning to the model after every individual tool\
-  \ call, the model can write a short JavaScript program that Copilot runs through the run_program tool to chain dependent\
-  \ calls, loop over items, filter large outputs, and return only the final result. Fewer model round trips mean faster multi-step\
-  \ tasks, less noise in your context window, and lower token spend on predictable workflows.\n\n\n\n\n\n How it works\n Programs\
-  \ run locally in a restricted JavaScript environment built into the Copilot runtime, with no direct access to your filesystem,\
-  \ network, or shell outside Copilot's existing tools. Every program and every tool call it invokes still goes through your\
-  \ normal permission prompts, hooks, and sandbox settings.\n\n\n Opt in\n Programmatic tool calling is off by default during\
-  \ public preview:\n\n\n\n GitHub Copilot CLI (v1.0.123+): Run /settings programmaticToolCalling on (or toggle programmaticToolCalling\
-  \ under Behavior in /settings ), then restart Copilot CLI.\n GitHub Copilot app (v1.7.0+): Enable Programmatic tool calling\
-  \ under Settings → Experimental (applies to new sessions).\n Copilot SDK (v2.0.11+): Set tools.programmaticToolCalling.enabled\
-  \ to true in your session options.\n\n Availability\n Programmatic tool calling is available in public preview for all GitHub\
-  \ Copilot plans, off by default. On Copilot Business and Copilot Enterprise, access follows your organization's existing\
-  \ Copilot policies.\n\n\n Get started in the Copilot SDK documentation .\n\n\n The post Programmatic tool calling in GitHub\
-  \ Copilot appeared first on The GitHub Blog ."
+  \ Visual Studio Code, and the Copilot SDK, available in public preview.\n\n\n Instead of returning to the model after every\
+  \ individual tool call, the model can write a short JavaScript program that Copilot runs through the run_program tool to\
+  \ chain dependent calls, loop over items, filter large outputs, and return only the final result. Fewer model round trips\
+  \ mean faster multi-step tasks, less noise in your context window, and lower token spend on predictable workflows.\n\n\n\
+  \n\n\n How it works\n Programs run locally in a restricted JavaScript environment built into the Copilot runtime, with no\
+  \ direct access to your filesystem, network, or shell outside Copilot's existing tools. Every program and every tool call\
+  \ it invokes still goes through your normal permission prompts, hooks, and sandbox settings.\n\n\n Opt in\n Programmatic\
+  \ tool calling is off by default during public preview:\n\n\n\n GitHub Copilot CLI (v1.0.123+): Run /settings programmaticToolCalling\
+  \ on (or toggle programmaticToolCalling under Behavior in /settings ), then restart Copilot CLI.\n GitHub Copilot app (v1.7.0+):\
+  \ Enable Programmatic tool calling under Settings → Experimental (applies to new sessions).\n Visual Studio Code (v1.150.0+):\
+  \ Enable chat.copilot.programmaticToolCalling.enabled in Settings (applies to new and resumed sessions).\n Copilot SDK (v2.0.11+):\
+  \ Set tools.programmaticToolCalling.enabled to true in your session options.\n\n Availability\n Programmatic tool calling\
+  \ is available in public preview for all GitHub Copilot plans, off by default. On Copilot Business and Copilot Enterprise,\
+  \ access follows your organization's existing Copilot policies.\n\n\n Get started in the Copilot SDK documentation .\n\n\
+  \n The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
