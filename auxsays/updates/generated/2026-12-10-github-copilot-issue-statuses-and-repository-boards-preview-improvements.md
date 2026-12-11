@@ -18,8 +18,8 @@ update_version: Issue statuses and repository boards preview improvements
 update_logo_text: GIT
 update_published_at: '2026-12-10T19:43:04Z'
 update_last_checked: '2026-12-10T22:35:00Z'
-source_last_checked: '2026-12-11T08:43:19Z'
-official_body_last_checked: '2026-12-11T08:43:19Z'
+source_last_checked: '2026-12-11T12:21:50Z'
+official_body_last_checked: '2026-12-11T12:21:50Z'
 record_last_updated: '2026-12-10T22:35:00Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -87,6 +87,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-11T08:43:19Z'
+  url: https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-11T12:21:50Z'
   url: https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
   status: captured-from-rss-feed
   body_captured: true
