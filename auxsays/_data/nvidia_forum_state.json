@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-11T23:00:19Z",
+    "at": "2026-12-12T12:58:36Z",
     "outcome": "ok",
-    "requests": 14
+    "requests": 11
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -121,7 +121,7 @@
         "first_deferred_at": "2026-12-11T23:00:19Z",
         "queued_at": "2026-12-11T23:00:19Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:51Z",
       "gap_reasons": [],
@@ -273,7 +273,7 @@
         "first_deferred_at": "2026-12-11T06:27:35Z",
         "queued_at": "2026-12-11T06:27:35Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
@@ -366,7 +366,7 @@
         "first_deferred_at": "2026-12-11T23:00:19Z",
         "queued_at": "2026-12-11T23:00:19Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -490,7 +490,7 @@
         "first_deferred_at": "2026-12-11T06:27:35Z",
         "queued_at": "2026-12-11T06:27:35Z",
         "reason": "thread_cap",
-        "times_deferred": 2
+        "times_deferred": 3
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -517,42 +517,52 @@
         ]
       ]
     },
-    "590759": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1789403037,
-      "deferred": {
-        "first_deferred_at": "2026-12-10T16:12:29Z",
-        "queued_at": "2026-12-10T16:12:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "DisplayPort No Signal / Black Screen after Sleep Mode (NVIDIA Driver 616.92)",
-      "title_versions": [
-        "616.92"
-      ],
-      "window": []
-    },
     "591090": {
-      "community_id": 13,
-      "community_slug": "game-ready-drivers",
+      "community_id": 5,
+      "community_slug": "geforce-graphics-cards",
+      "coverage": [],
       "created": 1790226682,
-      "deferred": {
-        "first_deferred_at": "2026-12-10T16:12:29Z",
-        "queued_at": "2026-12-10T16:12:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-12T12:59:04Z",
+      "gap_reasons": [],
+      "last_activity": 1796912873,
+      "last_read_at": "2026-12-12T12:59:04Z",
       "staff": false,
       "title": "RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14",
       "title_versions": [
         "616.92",
         "617.14"
       ],
-      "window": []
+      "total_rows": 7,
+      "window": [
+        [
+          3637656,
+          1796912873
+        ],
+        [
+          3637654,
+          1796912597
+        ],
+        [
+          3633020,
+          1794116940
+        ],
+        [
+          3633017,
+          1794113198
+        ],
+        [
+          3628077,
+          1791061695
+        ],
+        [
+          3626661,
+          1790242010
+        ],
+        [
+          3626651,
+          1790235680
+        ]
+      ]
     },
     "591391": {
       "community_id": 13,
@@ -566,7 +576,7 @@
         "first_deferred_at": "2026-12-11T23:00:19Z",
         "queued_at": "2026-12-11T23:00:19Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
@@ -688,12 +698,6 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-11T06:27:35Z",
-        "queued_at": "2026-12-11T06:27:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1796315132,
@@ -815,6 +819,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-12T12:58:36Z",
+        "queued_at": "2026-12-12T12:58:36Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -989,6 +999,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-12T12:58:36Z",
+        "queued_at": "2026-12-12T12:58:36Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1269,6 +1285,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-12T12:58:36Z",
+        "queued_at": "2026-12-12T12:58:36Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1414,12 +1436,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
-      "deferred": {
-        "first_deferred_at": "2026-12-11T06:27:35Z",
-        "queued_at": "2026-12-11T06:27:35Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1449,7 +1465,7 @@
         "first_deferred_at": "2026-12-11T23:00:19Z",
         "queued_at": "2026-12-11T23:00:19Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
@@ -1595,12 +1611,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796523560,
-      "deferred": {
-        "first_deferred_at": "2026-12-10T16:12:29Z",
-        "queued_at": "2026-12-10T16:12:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
       "last_activity": 1796523560,
@@ -1655,7 +1665,7 @@
         "first_deferred_at": "2026-12-11T23:00:19Z",
         "queued_at": "2026-12-11T23:00:19Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,

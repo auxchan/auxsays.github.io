@@ -149459,3 +149459,1022 @@ evidence:
   title_dedup_sha256: 3bd9794b9402ce53cc3b41c070287bb6ba09da33c2b18f15d1b6429bf7e9bcbf
   issue_bucket: crash or freeze
   facts_rule_version: v1
+- id: acrobat-15-016-20045-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-pro-dc-won-t-print-a3-at-scale-image-of-page-in-t
+  product_id: adobe-acrobat-pro
+  update_version: 15.016.20045
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/acrobat-pro-dc-won-t-print-a3-at-scale-image-of-page-in-the-print-window-not-showing-what-comes-out-of-the-printer-acrobat-pro-dc-won-t-print-a3-at-scale-image-of-page-in-the-print-window-not-showing-what-comes-out-of-the-printer-acrobat-pro-dc-608185
+  parent_title: Acrobat Pro DC won't print A3 at scale. Image of page in the Print window not showing what comes out of the printer., Acrobat Pro DC won't print A3 at scale. Image of page in the Print window not showing what comes out of the printer., Acrobat Pro DC
+  report_title: Acrobat Pro DC won't print A3 at scale. Image of page in the Print window not showing what comes out of the printer., Acrobat Pro DC won't print A3 at scale. Image of page in the Print window not showing what comes out of the printer., Acrobat Pro DC
+  report_text_excerpt: '...window not showing what comes out of the printer., Acrobat Pro DC I am using version 2015.016.20045 on a MacBook Pro running 10.11.5. I have only had this problem since updating Acrobat and we replaced our printer but like for like. When I go to print, within printer...'
+  captured_at: '2026-12-12T11:28:20Z'
+  source_date: '2016-07-10'
+  target_release_date: '2016-06-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.016.20045
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a8f506ab47d139f12f55a50ce6768f2e7c46b58f3c5e51ca1685a946fbdd837c
+  title_dedup_sha256: 6314a59ef000627b85bdc73a148b43d9c2dd784060e29f9d542a266f38dc9e92
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-15-016-20045-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-crashes-when-creating-multi-pdf-s-608223
+  product_id: adobe-acrobat-pro
+  update_version: 15.016.20045
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/acrobat-crashes-when-creating-multi-pdf-s-608223
+  parent_title: Acrobat crashes when creating multi pdf's
+  report_title: Acrobat crashes when creating multi pdf's
+  report_text_excerpt: Acrobat crashes when creating multi pdf's I am on a mac os x el capitan version 10.11.5 using Adobe Acrobat Pro Version 2015 Release 2015.016.20045. Every time I try and create a PDF from multiple PDF's by dragging the multi pdf's from my desktop to the acrobat combine files...
+  captured_at: '2026-12-12T11:28:20Z'
+  source_date: '2016-06-20'
+  target_release_date: '2016-06-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.016.20045
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f372da02eaf441dfe8a88856029303e9a9013b55afb8ada7b8a78a627e606d93
+  title_dedup_sha256: 04b20088527adf9cadec1ac9f1722d34fd6226f42cebb366883e63e1aa457292
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-17-012-20095-adobe-community-bug-report-https-community-adobe-com-questions-12-hyperlink-in-pdf-does-not-open-my-browser-1510865
+  product_id: adobe-acrobat-reader
+  update_version: 17.012.20095
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/hyperlink-in-pdf-does-not-open-my-browser-1510865
+  parent_title: Hyperlink in PDF Does not Open My Browser
+  report_title: Hyperlink in PDF Does not Open My Browser
+  report_text_excerpt: Hyperlink in PDF Does not Open My Browser I have the latest Acrobat Reader DC Version 2017.012.20095 on my PC with Windows 10. I just confirmed that it would not open my browser when I click on a hyperlink in a document. Other applications (MS-Word, ThunderBird, etc.) seem to...
+  captured_at: '2026-12-12T11:51:29Z'
+  source_date: '2017-08-21'
+  target_release_date: '2017-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2017.012.20095
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f43e9d30102bcc3cc26d71bd19ff2d8c141471f44cb6896a44864912f0385492
+  title_dedup_sha256: 95b37d8100a3d881292868beb0496e7ce4f41b7bfda53c384ee4ad952359d61d
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20065-adobe-community-bug-report-https-community-adobe-com-questions-12-error-1635-when-trying-to-update-1520355
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20065
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/error-1635-when-trying-to-update-1520355
+  parent_title: Error 1635 when trying to update
+  report_title: Error 1635 when trying to update
+  report_text_excerpt: Error 1635 when trying to update I have now spent 3 days trying to update Adobe Reader DC to version 2020.009.20065. I have no trouble installing 20063 but when I check for updates, I get the 1635 error. I cannot uninstall the program either with out the Adobe cleaner tool. I...
+  captured_at: '2026-12-12T11:51:29Z'
+  source_date: '2020-06-02'
+  target_release_date: '2020-05-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20065
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 622f7adc15734ce115eb337629246f20ea3cacba705b50c2e3fd3e5981802407
+  title_dedup_sha256: 5191e76e89cd733b66081376b54755e23273691ee74bc2acdbc2d28151cb02b7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-12T12:23:37Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099834-question-6099834
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099834/update-failure
+  parent_title: Update failure - Microsoft Q&A
+  report_title: Update failure - Microsoft Q&A
+  report_text_excerpt: Update failure - Microsoft Q&A I have a HP windows 11 Home laptop where the security update 2026-12 KB5143579 26300.10251 refuses to install. I keep getting error code 0x80070306. I have restarted multiple time, along with disabling all suggested devices and software. Is there...
+  captured_at: '2026-12-12T12:36:08Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 7602dd1620eb2339a3ddf962103a8f804587ae7d6f6283fd8ccb27e9da631a8f
+  title_dedup_sha256: cc6cb51c0b877518c369b9c949aec11c2d96f8de4446d16ed6545566df6c8d26
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099824-question-6099824
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099824/cae-7113077596
+  parent_title: 'cae # 7113077596 - Microsoft Q&A'
+  report_title: 'cae # 7113077596 - Microsoft Q&A'
+  report_text_excerpt: 'cae # 7113077596 - Microsoft Q&A A download and install doesn''t work: 2026-12 Security Update (KB5143579) (26300.10251) Install error - 0x800f081f'
+  captured_at: '2026-12-12T12:36:08Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: e8aa0cd0a9060b44463f388c72ccd178cb4ac0c45e46ecf1b546cac68c183d78
+  title_dedup_sha256: 47337f52106d0f221a3c11f75ebf0a9f9f7b6a15754f2965ddefc83e6c16a07f
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099745-question-6099745
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099745/2026-12-security-update-refusing-to-install-after
+  parent_title: 2026-12 Security Update refusing to install after many attempts - Microsoft Q&A
+  report_title: 2026-12 Security Update refusing to install after many attempts - Microsoft Q&A
+  report_text_excerpt: '2026-12 Security Update refusing to install after many attempts - Microsoft Q&A Install Error - Windows 11 Pro: 0x800f081f will not Install after several Windows Command Options still as of 12/11/2026. Hopefully Microsoft can fix this 2026-12 Security Update (KB5143579)...'
+  captured_at: '2026-12-12T12:36:08Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 28c16a2d065ba009277fc89fe72f66ff5789567e6209840b698d2e6930fac399
+  title_dedup_sha256: 951367a6447ecb237829eeea6b6fe33dc611475e9279319488981908160b66aa
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099632-question-6099632
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099632/2026-12-security-update-kb5143579-26300-10251-fail
+  parent_title: 2026-12 Security Update (KB5143579) (26300.10251) Failure - Microsoft Q&A
+  report_title: 2026-12 Security Update (KB5143579) (26300.10251) Failure - Microsoft Q&A
+  report_text_excerpt: 2026-12 Security Update (KB5143579) (26300.10251) Failure - Microsoft Q&A Whenever I update, it gets downloaded but installation phase at 90% it shows :Failed to install on ‎11-‎12-‎2026 - 0x800736b3. This is first time I get this issue.
+  captured_at: '2026-12-12T12:36:08Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 56c912202126db5fbfb9006d7642031befb317a1f77d3a7154cbd964e742c84f
+  title_dedup_sha256: abf9a203da2f5ef0d1a63473f6e967f877d2cbc58a80b2844602aeebba899749
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099678-question-6099678
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099678/kb5135566-and-kb5143579-wont-install-same-install
+  parent_title: KB5135566 and KB5143579 won't install, same install error - 0x800f0989 - Microsoft Q&A
+  report_title: KB5135566 and KB5143579 won't install, same install error - 0x800f0989 - Microsoft Q&A
+  report_text_excerpt: 'KB5135566 and KB5143579 won''t install, same install error - 0x800f0989 - Microsoft Q&A I have 26H2 version. I don''t understand what has happened. I''ve googled, I''ve looked for advice on YT, I know about this advice here: https://learn.microsoft.com/en-...'
+  captured_at: '2026-12-12T12:36:08Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5143579
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5143579
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9939d00277264e74f3112675c87312c35e84a7881b642591a2885c74da1668b3
+  title_dedup_sha256: 281a8d582debfccfc2962b1f412922b8cec4dad07dff6e59cfbe14c898d7997b
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098845-question-6098845
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098845/kb5143579-automatically-reinstalled-after-restore
+  parent_title: KB5143579 automatically reinstalled after restore and broke Bluetooth again. Why is Microsoft still pushing it? - Microsoft Q&A
+  report_title: KB5143579 automatically reinstalled after restore and broke Bluetooth again. Why is Microsoft still pushing it? - Microsoft Q&A
+  report_text_excerpt: KB5143579 automatically reinstalled after restore and broke Bluetooth again. Why is Microsoft still pushing it? - Microsoft Q&A On December 10, 2026, I spent 4 hours troubleshooting Bluetooth on my ASUS Windows 11 Professional laptop after a Microsoft update. My Samsung phone...
+  captured_at: '2026-12-12T12:36:08Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 888ca599e309da4532659d85ca5b3f665fb4713e2fb25b9f46d1ea0e423bf6e0
+  title_dedup_sha256: 09276883b63fab7a424ce486faf54bad6482b597afa5ada3d948166a441393ed
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099555-question-6099555
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099555/windows-11-26h2-unbootable-after-kb5135566-update
+  parent_title: Windows 11 26H2 unbootable after KB5135566 update – SrtTrail.txt reports corrupt boot binary, DISM 0x800f0915 and 0x800f082f – Need recovery without losing applications or data - Microsoft Q&A
+  report_title: Windows 11 26H2 unbootable after KB5135566 update – SrtTrail.txt reports corrupt boot binary, DISM 0x800f0915 and 0x800f082f – Need recovery without losing applications or data - Microsoft Q&A
+  report_text_excerpt: Windows 11 26H2 unbootable after KB5135566 update – SrtTrail.txt reports corrupt boot binary, DISM 0x800f0915 and 0x800f082f – Need recovery without losing applications or data - Microsoft Q&A My HP laptop running Windows 11 26H2 (Home Single Language, x64, current build...
+  captured_at: '2026-12-12T12:36:48Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5135566
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5135566
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8ca7aa809ebe31681f9dfe1650bc580e89e7762c17ab20960a57ac70c41056a2
+  title_dedup_sha256: 5a9939b19dfb41420c1f418aee8c650e0014f38d19a94f5744c08ea318a03bef
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-14-nvidia-forum-comment-3633020
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3633020
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: Since this survives DDU, a clean boot, and several browsers and players, I would treat it as a driver or display-path issue rather than an app setting. I would first confirm the monitor is connected directly to the RTX 5080, then test a local low-resolution video with no...
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-11-08T05:49:00Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...nd check whether RTX Video HDR is also stuck. It is also worth trying the newer 621.14 driver with a clean install, since the reports here are on 616.92 and 617.14, a...'
+  excerpt_norm_sha256: 742588653b65fb1630a36ac6e54f4e149b17892edc0130ff20b8d2d35135cf4e
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-14-nvidia-forum-comment-3626633
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626633
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14 RTX Video Super Resolution will not activate on my RTX 5080. It remains **Inactive** in the NVIDIA App and NVIDIA Control Panel regardless of application or source resolution....
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-09-24T05:11:22Z'
+  target_release_date: '2026-09-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.14'
+  matched_field: report_text
+  matched_context: '...per Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14 RTX Video Super Resolution will not activate on my RTX 5080. It remains **Inact...'
+  excerpt_norm_sha256: 35e351d3bc3f2269f6f41dc5eb8ff8dfb2e8a2c7912d313c025670dc534205c8
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-14-nvidia-forum-comment-3633020
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3633020
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: Since this survives DDU, a clean boot, and several browsers and players, I would treat it as a driver or display-path issue rather than an app setting. I would first confirm the monitor is connected directly to the RTX 5080, then test a local low-resolution video with no...
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-11-08T05:49:00Z'
+  target_release_date: '2026-09-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.14'
+  matched_field: report_text
+  matched_context: '...er 621.14 driver with a clean install, since the reports here are on 616.92 and 617.14, and noting the exact display connection and refresh rate when reporting back.'
+  excerpt_norm_sha256: 742588653b65fb1630a36ac6e54f4e149b17892edc0130ff20b8d2d35135cf4e
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3626633
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626633
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14 RTX Video Super Resolution will not activate on my RTX 5080. It remains **Inactive** in the NVIDIA App and NVIDIA Control Panel regardless of application or source resolution....
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-09-24T05:11:22Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14 RTX Video Super Resolution will not activate on my RTX 5080. It remain...'
+  excerpt_norm_sha256: 35e351d3bc3f2269f6f41dc5eb8ff8dfb2e8a2c7912d313c025670dc534205c8
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3633020
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3633020
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: Since this survives DDU, a clean boot, and several browsers and players, I would treat it as a driver or display-path issue rather than an app setting. I would first confirm the monitor is connected directly to the RTX 5080, then test a local low-resolution video with no...
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-11-08T05:49:00Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...ing the newer 621.14 driver with a clean install, since the reports here are on 616.92 and 617.14, and noting the exact display connection and refresh rate when repor...'
+  excerpt_norm_sha256: 742588653b65fb1630a36ac6e54f4e149b17892edc0130ff20b8d2d35135cf4e
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3626661
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626661
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: 'On my system, RTX Video Super Resolution is functioning correctly across both local and web video playback. I’ve tested it with PotPlayer, MPC-HC, Microsoft Edge, and Google Chrome, and VSR consistently activates when expected. System configuration: Windows 11 Pro 25H2 NVIDIA...'
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-09-24T09:26:50Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...hen expected. System configuration: Windows 11 Pro 25H2 NVIDIA Studio Driver 616.92 (not Game Ready) GPU: RTX 5060 Monitor: 1440p (2560×1440) For local playback...'
+  excerpt_norm_sha256: 308fae14fb9e38a8bb27682d6ad7f186643d033a45428d213e75ca627bc73808
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3626726
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626726
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: 'Thanks — your setup is especially useful for comparison because you’re also running **Windows 11 25H2 with an RTX 50-series GPU**, but VSR is working correctly for you. I’ve done quite a bit more testing since my original post. I created local, non-DRM test files in: - H.264 —...'
+  captured_at: '2026-12-12T12:59:16Z'
+  source_date: '2026-09-24T17:26:36Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...ition to showing the Video Status Indicator? 7. Did you install **Studio Driver 616.92** cleanly, or did you simply switch from Game Ready to Studio through the NVIDI...'
+  excerpt_norm_sha256: 495c04d0abdf36695466c2bbf96e0c462d34938a006b884f0554c63db9e8d2bc
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-14-nvidia-forum-comment-3633020
+  product_id: nvidia-studio-driver
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3633020
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: Since this survives DDU, a clean boot, and several browsers and players, I would treat it as a driver or display-path issue rather than an app setting. I would first confirm the monitor is connected directly to the RTX 5080, then test a local low-resolution video with no...
+  captured_at: '2026-12-12T13:00:10Z'
+  source_date: '2026-11-08T05:49:00Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...nd check whether RTX Video HDR is also stuck. It is also worth trying the newer 621.14 driver with a clean install, since the reports here are on 616.92 and 617.14, a...'
+  excerpt_norm_sha256: 742588653b65fb1630a36ac6e54f4e149b17892edc0130ff20b8d2d35135cf4e
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3626633
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626633
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14 RTX Video Super Resolution will not activate on my RTX 5080. It remains **Inactive** in the NVIDIA App and NVIDIA Control Panel regardless of application or source resolution....
+  captured_at: '2026-12-12T13:00:10Z'
+  source_date: '2026-09-24T05:11:22Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14 RTX Video Super Resolution will not activate on my RTX 5080. It remain...'
+  excerpt_norm_sha256: 35e351d3bc3f2269f6f41dc5eb8ff8dfb2e8a2c7912d313c025670dc534205c8
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3633020
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3633020
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: Since this survives DDU, a clean boot, and several browsers and players, I would treat it as a driver or display-path issue rather than an app setting. I would first confirm the monitor is connected directly to the RTX 5080, then test a local low-resolution video with no...
+  captured_at: '2026-12-12T13:00:10Z'
+  source_date: '2026-11-08T05:49:00Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...ing the newer 621.14 driver with a clean install, since the reports here are on 616.92 and 617.14, and noting the exact display connection and refresh rate when repor...'
+  excerpt_norm_sha256: 742588653b65fb1630a36ac6e54f4e149b17892edc0130ff20b8d2d35135cf4e
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3626661
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626661
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: 'On my system, RTX Video Super Resolution is functioning correctly across both local and web video playback. I’ve tested it with PotPlayer, MPC-HC, Microsoft Edge, and Google Chrome, and VSR consistently activates when expected. System configuration: Windows 11 Pro 25H2 NVIDIA...'
+  captured_at: '2026-12-12T13:00:10Z'
+  source_date: '2026-09-24T09:26:50Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...hen expected. System configuration: Windows 11 Pro 25H2 NVIDIA Studio Driver 616.92 (not Game Ready) GPU: RTX 5060 Monitor: 1440p (2560×1440) For local playback...'
+  excerpt_norm_sha256: 308fae14fb9e38a8bb27682d6ad7f186643d033a45428d213e75ca627bc73808
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3626726
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/591090/rtx-video-super-resolution-always-inactive-on-rtx-5080-windows-11-25h2-drivers-61692-61714/?comment=3626726
+  parent_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_title: RTX Video Super Resolution Always Inactive on RTX 5080 – Windows 11 25H2 – Drivers 616.92 & 617.14
+  report_text_excerpt: 'Thanks — your setup is especially useful for comparison because you’re also running **Windows 11 25H2 with an RTX 50-series GPU**, but VSR is working correctly for you. I’ve done quite a bit more testing since my original post. I created local, non-DRM test files in: - H.264 —...'
+  captured_at: '2026-12-12T13:00:10Z'
+  source_date: '2026-09-24T17:26:36Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...ition to showing the Video Status Indicator? 7. Did you install **Studio Driver 616.92** cleanly, or did you simply switch from Game Ready to Studio through the NVIDI...'
+  excerpt_norm_sha256: 495c04d0abdf36695466c2bbf96e0c462d34938a006b884f0554c63db9e8d2bc
+  title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

@@ -2324,7 +2324,7 @@ reports:
   window_start: '2021-05-11'
   window_version: 21.001.20155
 - attribution_state: not_established
-  captured_at: '2026-09-09T06:55:24Z'
+  captured_at: '2026-12-12T11:51:29Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
