@@ -174,11 +174,22 @@ class Stub:
                 pass
             if mode == "swallow_raise":  # ...and then fails some other way
                 raise RuntimeError("a later failure")
+        if mode == "leak" and self.pid == "comfyui":  # writes twenty lines of the locked module's source
+            src = lb.active_finder().plaintext_for("lib.acrobat_tiering")[0].decode("utf-8").splitlines()
+            record = sorted(base.GENERATED_DIR.glob("*-comfyui-*.md"))[-1]
+            with open(record, "a", encoding="utf-8") as handle:
+                handle.write("\n" + "\n".join(src[len(src) // 2:len(src) // 2 + 20]) + "\n")
+        notes = "test stub"
+        if mode == "leak_health" and self.pid == "comfyui":  # twenty locked lines in its health row's notes
+            src = lb.active_finder().plaintext_for("lib.acrobat_tiering")[0].decode("utf-8").splitlines()
+            notes = "\n".join(src[len(src) // 2:len(src) // 2 + 20])
         version = base.newest_first(base.generated_records(self.pid))[0].update_version
         row = base.method_health_row(
             product_id=self.pid, update_version=version, method_id=self.method,
             source_type=self.source_type, status="no_results", candidates_found=0, accepted_reports=0,
-            rejected_reports=0, blocked_reason=None, last_run=base.utc_now(), notes="test stub")
+            rejected_reports=0, blocked_reason=None, last_run=base.utc_now(), notes=notes)
+        if mode == "leak_health" and self.pid == "comfyui":  # ...and as a rejected candidate's reason
+            row[rejection_ledger.CANDIDATES_KEY] = [{"source_url": "https://example.invalid/t/1", "reason": notes}]
         return [{"product_id": self.pid, "accepted_count": 0, "rejected_count": 0, "method_health": [row]}]
 
 
@@ -462,7 +473,10 @@ def locked_constants(source: str) -> set[str]:
 # A light child (no runner): the finder for a bundle outside the tree, then one way locked code reaches
 # the warnings machinery after its import. "scoped": imported inside the caller's own catch_warnings
 # block, then called after that block ended. "parse": its served source parsed, as a source scan does.
-# Any other mode is a plain file path: the same text parsed outside the lock box (the control).
+# "finder_in_catch": the finder itself made inside the caller's catch_warnings block, the module imported
+# and called after it. "served_in_catch": the source handed out inside such a block, parsed after it.
+# Any other mode is a plain file path: the same text parsed outside the lock box, in a process that
+# made no finder (the control: a process holding locked code shows no syntax warning at all).
 PROBE = r'''
 import ast, sys, warnings
 from pathlib import Path
@@ -471,14 +485,30 @@ scripts, trust_file, data_dir, mode = sys.argv[1:5]
 sys.dont_write_bytecode = True
 sys.path.insert(0, scripts)
 from lib import lockbox as lb
-sys.meta_path.insert(0, lb.LockboxFinder(scripts, data_dir=data_dir, trust_file=trust_file))
+
+
+def install():
+    sys.meta_path.insert(0, lb.LockboxFinder(scripts, data_dir=data_dir, trust_file=trust_file))
+
+
+if mode == "finder_in_catch":
+    with warnings.catch_warnings():
+        install()
+    import lib.zz_warns as m
+    m.warn_later()
+elif mode in ("scoped", "parse", "served_in_catch"):  # the control holds no locked code
+    install()
 if mode == "scoped":
     with warnings.catch_warnings():
         import lib.zz_warns as m
     m.warn_later()
 elif mode == "parse":
     ast.parse(lb.served_source("lib/zz_warns.py", Path(scripts)))
-else:
+elif mode == "served_in_catch":
+    with warnings.catch_warnings():
+        src = lb.served_source("lib/zz_warns.py", Path(scripts))
+    ast.parse(src)
+elif mode != "finder_in_catch":
     ast.parse(Path(mode).read_text(encoding="utf-8"))
 print("probe done")
 '''
@@ -878,6 +908,18 @@ def main() -> int:
               and "zq-escape" not in p.stdout + p.stderr and control_parse.returncode == 0
               and "SyntaxWarning" in control_parse.stderr,
               f"rc={p.returncode} {p.stderr[-300:]} control={control_parse.stderr[-200:]}")
+        p = probe(work, aux, trust_file, data, keys.key, "finder_in_catch")
+        check("P10 a lock-box finder made inside the caller's own catch_warnings block still never shows a "
+              "warning its module issues when imported and called after that block ended",
+              p.returncode == 0 and "probe done" in p.stdout and "<lockbox:" not in p.stdout + p.stderr
+              and CALL_CANARY not in p.stdout + p.stderr and "SyntaxWarning" not in p.stdout + p.stderr,
+              f"rc={p.returncode} {p.stderr[-400:]}")
+        p = probe(work, aux, trust_file, data, keys.key, "served_in_catch")
+        check("P11 locked source handed out inside the caller's own catch_warnings block and parsed after it "
+              "shows no syntax warning quoting it",
+              p.returncode == 0 and "probe done" in p.stdout and "SyntaxWarning" not in p.stdout + p.stderr
+              and "zq-escape" not in p.stdout + p.stderr,
+              f"rc={p.returncode} {p.stderr[-300:]}")
 
         def expect_health(tree_rows: list[dict], code: str) -> tuple[bool, str]:
             """Not-collected rows for both Acrobat products, and every other row as it should be."""

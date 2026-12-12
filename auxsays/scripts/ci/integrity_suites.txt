@@ -1228,7 +1228,8 @@ auxsays/scripts/tests/test_lockbox_hardening.py = 66
 # --- encrypted production modules: the merge gate asks for a protected validation -------------
 # With nothing locked at main, the base or the head, the gate answers exactly as before. Otherwise
 # it needs the owner's green validator run on main for exactly this pull request and head, against
-# the bundle main still has; red, missing, running, cancelled-only, stale, another account's run and
+# the bundle main still has, whose disclosure job succeeded; red, missing, running, cancelled-only,
+# stale, another account's run and
 # an unacknowledged change of verify keys or formats all refuse; the re-read before merging repeats
 # all of it.
 auxsays/scripts/tests/test_guarded_merge_lockbox.py = 60
@@ -1241,11 +1242,11 @@ auxsays/scripts/tests/test_guarded_merge_lockbox.py = 60
 # while nothing is locked the validator is dispatch-only.
 auxsays/scripts/tests/test_lockbox_validation.py = 77
 # --- encrypted production modules: no keyed job can run while nothing is locked ----------------
-# Only the validator names the lockbox environment, in any letter case; it starts only by dispatch
-# while nothing is locked (a schedule only once something is); every
-# job that names it waits for admission and runs only when something is locked; the key is in two
-# step environments and nowhere else; keyed jobs install by hash, before the key; the run title is
-# the one the merge gate looks for; the verdict runs main's code.
+# Only the validator and the disclosure scan name the lockbox environment, in any letter case; each
+# starts only by dispatch while nothing is locked (a schedule only once something is); every
+# job that names it waits for admission and runs only when something is locked; in the validator the
+# key is in its key steps' environments and nowhere else; keyed jobs install by hash, before the key;
+# the run title is the one the merge gate looks for; the verdict runs main's code.
 auxsays/scripts/tests/test_lockbox_workflow_lint.py = 52
 # --- encrypted production modules: a product whose code cannot be loaded fails alone -----------
 # The real collection runner, --write, in a scratch git repository with throwaway keys and a trust
@@ -1259,7 +1260,21 @@ auxsays/scripts/tests/test_lockbox_workflow_lint.py = 52
 # collected keeps them: the post-collect writers leave every record byte-identical. All
 # unavailable exits 1 and writes nothing; the next healthy run is byte-identical to a no-fault run. The collect job takes dispatch inputs as data, and its
 # last step fails the run naming only those product ids.
-auxsays/scripts/tests/test_lockbox_runner_isolation.py = 146
+auxsays/scripts/tests/test_lockbox_runner_isolation.py = 148
+# --- encrypted production modules: readable copies of locked code ---------------------------------
+# A synthetic module is sealed and fingerprinted in memory; a reformat, renames, a comment strip, an
+# excerpt, its constants in YAML and base64 or hex copies are each caught by their own detector, and
+# the whole public repository gives no hit. Copies behind per-line prefixes (log timestamps and
+# markers, diff signs, line numbers, Markdown quotes), in UTF-16/UTF-32 or inside a binary file are
+# found. Data provenance fields, a module's own fixed labels and what was public at lock time are
+# skipped; only the bundle is never read, and a shadow module's own file is left out only for that
+# module's own fingerprints. A file that cannot be read fails the scan. The validator scans what a
+# change adds (every version of each module) and the merge gate needs that job green; the dispatch-only
+# scan reads main, its recent commits, open pull requests and every attempt's run logs and artifacts.
+# In the runner (written files, health rows, ledger rows, the printed payload) a hit is report-only
+# unless the trust file lists the module: then the product is held back with its records
+# byte-identical. Output names where and how many, never matched text, a content hash or which parts.
+auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 83
 
 [diagnostic]
 # Deterministic and offline; broader surface or presentation-level. Also blocking in CI --

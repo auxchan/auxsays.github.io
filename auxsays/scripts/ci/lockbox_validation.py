@@ -19,6 +19,16 @@ how it is admitted, which gate it meets or what counts as a disclosure.
               the forms a log could carry it: as is, base64, hex and Python repr. A hit empties the
               file and fails. The match itself is never printed.
   scan-logs   The same over the logs of this run's jobs, which the runner already published.
+  disclosure  What the candidate adds against its merge base with main, scanned for readable copies of
+              locked code (lib/lockbox_disclosure.py). Prints only where (path and commit) and the
+              counts. Report-only unless main's trust file lists the module in `disclosure_blocking`;
+              a changed file that cannot be read fails the step in either mode.
+  admit-scan  The detection scan's admission (lockbox-disclosure-scan.yml): the owner's dispatch on
+              main; keyed only when main's trust file lists something and the environment is
+              main-only.
+  disclosure-scan  Detection after publication: main's tree, main's commits since the lock watermark
+              within the window, open pull-request heads, and recent run logs and artifacts. Any hit,
+              or anything that cannot be read, fails the run; where only is printed.
 
 Exit 0 pass, 1 refused or disclosure found, 2 the step could not reach an answer.
 """
@@ -55,13 +65,21 @@ class NotFound(RuntimeError):
     pass
 
 
-def load_lockbox():
-    spec = importlib.util.spec_from_file_location("auxsays_validation_lockbox", SCRIPTS / "lib" / "lockbox.py")
+def _load(alias: str, rel: str):
+    spec = importlib.util.spec_from_file_location(alias, SCRIPTS / "lib" / rel)
     if spec is None or spec.loader is None:
-        raise RuntimeError("cannot load lib/lockbox.py")
+        raise RuntimeError(f"cannot load lib/{rel}")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+def load_lockbox():
+    return _load("auxsays_validation_lockbox", "lockbox.py")
+
+
+def load_disclosure():
+    return _load("auxsays_validation_disclosure", "lockbox_disclosure.py")
 
 
 def gh_api(path: str, *, raw: bool = False):
@@ -222,6 +240,235 @@ def gate(main_tree: Path, candidate_tree: Path, lockbox=None) -> list[str]:
     return lb.gate_check(main_trust, cand_trust, manifest)
 
 
+# ------------------------------------------------------------------------------------- disclosure
+def fingerprints(trees: list[Path], env: dict, *, repo: Path | None = None, rev: str = "HEAD",
+                 lockbox=None, disc=None):
+    """(fingerprints or None, unreadable module names) of every version of every module locked or
+    shadowed in any of ``trees`` (main's, and a release's new code), decrypted with main's loader. The
+    first tree is main: only its trust file decides which modules' hits block. A module's own file is
+    open (not read) only while it is in shadow and locked in no tree. A finder takes the key out of the
+    process environment, so it is put back from ``env`` before each one. ``repo`` (a full clone)
+    supplies the public-at-lock baseline, from the watermark on ``rev``'s first-parent history."""
+    lb, D = lockbox or load_lockbox(), disc or load_disclosure()
+    modules: list[tuple[str, str, str]] = []
+    unreadable: set[str] = set()
+    blocking: frozenset = frozenset()
+    locked: set[str] = set()
+    shadow: set[str] = set()
+    for i, tree in enumerate(trees):
+        for name in KEY_ENVS:
+            if env.get(name):
+                os.environ[name] = env[name]
+        scripts = tree / "auxsays" / "scripts"
+        finder = lb.LockboxFinder(scripts, trust_file=tree / TRUST_REL)
+        if i == 0:
+            blocking = finder.disclosure_blocking()
+        locked |= finder.locked
+        shadow |= finder.shadow
+        found, bad = D.finder_modules(finder, scripts)
+        unreadable.update(bad)
+        for m in found:
+            if m not in modules:  # one entry per distinct version
+                modules.append(m)
+    for name in KEY_ENVS:
+        os.environ.pop(name, None)
+    if unreadable or not modules:
+        return None, sorted(unreadable)
+    paths = frozenset("auxsays/scripts/" + m[1] for m in modules)
+    names = {m[0] for m in modules}
+    baseline = D.baseline_texts(repo, names, lambda p: D.baseline_skip(paths, p), rev) if repo else []
+    return D.Fingerprints(modules, baseline, blocking, shadow=shadow - locked), []
+
+
+def report_hits(hits, label: str, disc) -> tuple[int, int]:
+    """Print each hit as WHERE only (path and commit; never ids or a count of what matched);
+    (hits, blocking hits)."""
+    blocking = 0
+    for hit in hits:
+        level = "error" if hit.blocking else "warning"
+        mode = "blocking" if hit.blocking else "report-only"
+        print(f"::{level}::{label} ({mode}): readable locked code in {disc.report_line(hit)}")
+        blocking += hit.blocking
+    return len(hits), blocking
+
+
+def report_unreadable(paths, commit: str, label: str, disc) -> int:
+    """Print each file a scan could not read as an error naming where only; how many."""
+    for path in paths:
+        print(f"::error::{label}: could not be read, so it was not checked: {disc.unreadable_line(path, commit)}")
+    return len(paths)
+
+
+def disclosure(main_tree: Path, candidate_tree: Path, env: dict, *, base_ref: str = "origin/main",
+               lockbox=None, disc=None) -> int:
+    """What the candidate adds against its merge base with main, scanned for readable copies of
+    locked code. Report-only unless main's trust file lists the module in `disclosure_blocking`."""
+    D = disc or load_disclosure()
+    # The baseline's watermark is read on main's own line (base_ref), never on the candidate's history.
+    fp, unreadable = fingerprints([main_tree, candidate_tree], env, repo=candidate_tree, rev=base_ref,
+                                  lockbox=lockbox, disc=D)
+    if unreadable:
+        print(f"::error::disclosure: {len(unreadable)} locked module(s) could not be read, so nothing was "
+              f"scanned: {', '.join(unreadable)}")
+        return ERROR
+    if fp is None:
+        print("disclosure: nothing is locked; nothing to scan")
+        return PASS
+    head = D._git(candidate_tree, "rev-parse", "HEAD").decode().strip()
+    base = D._git(candidate_tree, "merge-base", base_ref, head).decode().strip()
+    hits, read, unreadable = D.scan_range(fp, candidate_tree, base, head, module_files=True)
+    found, blocking = report_hits(hits, "disclosure", D)
+    unread = report_unreadable(unreadable, head, "disclosure", D)
+    print(f"disclosure: {read} changed file(s) read, {found} with readable locked code, {blocking} blocking, "
+          f"{unread} unreadable")
+    # A file that could not be read is never a pass, in either mode: the step cannot say it is clean.
+    return REFUSED if blocking else ERROR if unread else PASS
+
+
+def admit_scan(env: dict, *, api=gh_api, main_tree: Path, parse=None) -> tuple[bool, list[str]]:
+    """(keyed, refusals) for the detection scan: an owner's dispatch on main, keyed only when main's
+    trust file lists something and the `lockbox` environment exists and only main can deploy to it."""
+    parse = parse or load_lockbox().parse_trust
+    if env.get("GITHUB_REF") != MAIN_REF:
+        return False, ["the scan runs only from main"]
+    if env.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
+        return False, [f"event {env.get('GITHUB_EVENT_NAME') or '?'} is not admitted"]
+    refusals = [f"{name} is not the owner" for name in ("GITHUB_ACTOR", "GITHUB_TRIGGERING_ACTOR")
+                if env.get(name) != OWNER]
+    if refusals:
+        return False, refusals
+    raw = (main_tree / TRUST_REL).read_bytes() if (main_tree / TRUST_REL).exists() else None
+    facts = trust_names(raw, parse)
+    keyed = facts is None or bool(facts[0] or facts[1])
+    refusals = environment_errors(api, env.get("GITHUB_REPOSITORY", "")) if keyed else []
+    return (keyed and not refusals), refusals
+
+
+def _since(hours: int, now: float | None = None) -> str:
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime((now or time.time()) - hours * 3600))
+
+
+def _zip_texts(data: bytes, disc):
+    """(member name, text, or None when it cannot be read) of every file in an artifact zip."""
+    import io
+    import zipfile
+    with zipfile.ZipFile(io.BytesIO(data)) as zf:
+        for info in zf.infolist():
+            if info.is_dir():
+                continue
+            if info.file_size > disc.MAX_SCAN_BYTES:  # too large to read: counted, never a pass
+                yield info.filename, None
+                continue
+            yield info.filename, disc.text_of(zf.read(info))
+
+
+def published_texts(env: dict, hours: int, *, api=gh_api, disc):
+    """(where, text, or None when unreadable) of every job log and artifact file of the runs
+    completed in the last ``hours``, this run excepted."""
+    repo, own = env.get("GITHUB_REPOSITORY", ""), str(env.get("GITHUB_RUN_ID") or "")
+    since = _since(hours)
+    page = 1
+    while True:
+        doc = api(f"repos/{repo}/actions/runs?status=completed&created=%3E%3D{since}&per_page=100&page={page}")
+        runs = list(doc.get("workflow_runs") or [])
+        for run in runs:
+            rid = str(run.get("id"))
+            if rid == own:
+                continue
+            # every attempt's logs: an earlier attempt's stay public after a re-run
+            for attempt in range(1, int(run.get("run_attempt") or 1) + 1):
+                try:
+                    jobs = run_jobs(api, repo, rid, str(attempt))
+                except RuntimeError:
+                    yield f"run {rid} attempt {attempt} job list", None
+                    continue
+                for job in jobs:
+                    try:
+                        text = api(f"repos/{repo}/actions/jobs/{job['id']}/logs", raw=True)
+                        text = disc.text_of(text if isinstance(text, bytes) else text.encode())
+                    except RuntimeError:
+                        text = None
+                    which = f" attempt {attempt}" if attempt > 1 else ""
+                    yield f"run {rid}{which} job {job.get('name') or job.get('id')} log", text
+            try:
+                arts = api(f"repos/{repo}/actions/runs/{rid}/artifacts?per_page=100")
+            except RuntimeError:  # unreadable: counted, never a pass
+                yield f"run {rid} artifact list", None
+                continue
+            for art in arts.get("artifacts") or []:
+                if art.get("expired"):
+                    continue
+                where = f"run {rid} artifact {art.get('name')}"
+                try:
+                    data = api(f"repos/{repo}/actions/artifacts/{art['id']}/zip", raw=True)
+                    members = list(_zip_texts(data if isinstance(data, bytes) else data.encode(), disc))
+                except Exception:  # noqa: BLE001 -- unreadable: counted, never a pass
+                    yield where, None
+                    continue
+                for name, text in members:
+                    yield f"{where} file {name}", text
+        if len(runs) < 100:
+            return
+        page += 1
+
+
+def disclosure_scan(repo: Path, env: dict, hours: int, *, api=gh_api, lockbox=None, disc=None,
+                    prs: list[str] = ()) -> int:
+    """Detection, after publication: main's tree (the bundle excepted), each commit on main since the
+    lock watermark within the last ``hours``, each open pull request's head against its merge base, and
+    the logs and artifacts of the runs completed in that window. Any hit fails; it is reported as where
+    only. ``repo`` is a full clone of main, with each open pull request's head fetched as
+    refs/remotes/pull/<number>."""
+    D = disc or load_disclosure()
+    fp, unreadable = fingerprints([repo], env, repo=repo, lockbox=lockbox, disc=D)
+    if unreadable:
+        print(f"::error::disclosure-scan: {len(unreadable)} locked module(s) could not be read, so nothing "
+              f"was scanned: {', '.join(unreadable)}")
+        return ERROR
+    if fp is None:
+        print("disclosure-scan: nothing is locked; nothing to scan")
+        return PASS
+    watermark = D.lock_watermark(repo, fp.names)
+    if watermark is None:
+        print("::error::disclosure-scan: the lock watermark is unreadable (a shallow clone?); nothing was scanned")
+        return ERROR
+    head_sha = D._git(repo, "rev-parse", "HEAD").decode().strip()
+    hits, read, unreadable = D.scan_tree(fp, repo, head_sha)
+    unread = report_unreadable(unreadable, head_sha, "disclosure-scan", D)
+    commits = D._git(repo, "rev-list", "--first-parent", f"--since={_since(hours)}", f"{watermark}..HEAD")
+    for sha in commits.decode().split():
+        parents = D._git(repo, "rev-list", "--parents", "-n", "1", sha).decode().split()[1:]
+        if not parents:
+            continue
+        # A commit made while a module was in shadow (in shadow at the commit and at its parent) may
+        # carry that module's own file; one that brings it back after the lock may not.
+        h, n, bad = D.scan_range(fp, repo, parents[0], sha, open_paths=D.open_paths_at(fp, repo, parents[0], sha))
+        hits += h
+        read += n
+        unread += report_unreadable(bad, sha, "disclosure-scan", D)
+    for number in prs:
+        head = f"refs/remotes/pull/{number}"
+        base = D._git(repo, "merge-base", "HEAD", head).decode().strip()
+        pr_sha = D._git(repo, "rev-parse", head).decode().strip()
+        h, n, bad = D.scan_range(fp, repo, base, pr_sha)
+        hits += [hit._replace(path=f"pull request {number}: {hit.path}") for hit in h]
+        read += n
+        unread += report_unreadable([f"pull request {number}: {p}" for p in bad], pr_sha, "disclosure-scan", D)
+    for where, text in published_texts(env, hours, api=api, disc=D):
+        if text is None:
+            unread += report_unreadable([where], "", "disclosure-scan", D)
+            continue
+        read += 1
+        found = fp.scan_lines(text.splitlines())
+        if found:
+            hits.append(D.Hit(where, "", found, True))
+    for hit in hits:
+        print(f"::error::disclosure-scan: readable locked code in {D.report_line(hit)}")
+    print(f"disclosure-scan: {read} file(s), log(s) and artifact file(s) read, {len(hits)} with readable "
+          f"locked code, {unread} unreadable")
+    return REFUSED if hits else ERROR if unread else PASS
+
+
 # ------------------------------------------------------------------------------------------- scan
 def key_forms(value: str) -> list[tuple[str, bytes]]:
     """(category, needle) for every form a key can take in text. Hex needles are lower case and are
@@ -336,10 +583,20 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--file", type=Path, action="append", default=[])
     lg = sub.add_parser("scan-logs")
     lg.add_argument("--own-job", default="")
+    d = sub.add_parser("disclosure")
+    d.add_argument("--main-tree", type=Path, required=True)
+    d.add_argument("--candidate-tree", type=Path, required=True)
+    asc = sub.add_parser("admit-scan")
+    asc.add_argument("--main-tree", type=Path, required=True)
+    ds = sub.add_parser("disclosure-scan")
+    ds.add_argument("--repo", type=Path, required=True)
+    ds.add_argument("--hours", default="26")
+    ds.add_argument("--prs-file", type=Path)
     args = ap.parse_args(argv)
     env = dict(os.environ)
-    if args.cmd == "admit":
-        keyed, refusals = admit(env, main_tree=args.main_tree)
+    if args.cmd in ("admit", "admit-scan"):
+        decide = admit if args.cmd == "admit" else admit_scan
+        keyed, refusals = decide(env, main_tree=args.main_tree)
         for r in refusals:
             print(f"::error::refused: {r}")
         print(f"keyed={'true' if keyed else 'false'}")
@@ -355,6 +612,16 @@ def main(argv: list[str] | None = None) -> int:
         return REFUSED if errors else PASS
     if args.cmd == "scan-files":
         return scan_files(args.file, env)
+    if args.cmd == "disclosure":
+        return disclosure(args.main_tree, args.candidate_tree, env)
+    if args.cmd == "disclosure-scan":
+        if not re.fullmatch(r"[1-9][0-9]{0,3}", str(args.hours).strip()):
+            print("::error::disclosure-scan: hours must be a whole number from 1 to 9999")
+            return ERROR
+        prs = []
+        if args.prs_file and args.prs_file.exists():
+            prs = [n for n in args.prs_file.read_text(encoding="utf-8").split() if re.fullmatch(r"[1-9][0-9]{0,6}", n)]
+        return disclosure_scan(args.repo, env, int(args.hours), prs=prs)
     return scan_logs(env, own_job=args.own_job)
 
 
