@@ -21,10 +21,12 @@ Four detectors, each with its own fingerprints:
             design, not a copy of the code;
   encoded   base64 and hex runs of 64 or more characters, decoded and scanned again with the three
             above.
-Text is read twice: as it is, and with common per-line prefixes removed (GitHub's log timestamp,
-`##[group]`-style log markers, unified-diff `+`/`-`/space, `cat -n` or `grep -n` line numbers,
-Markdown and doctest `>`), so a module printed into a run log, a committed patch or a quoted listing is
-read like the module itself. Each fingerprint counts as often as the view that holds it most.
+Text is read twice: as it is, and with terminal colour codes and common per-line prefixes removed
+(GitHub's log timestamp, `##[group]`-style log markers, unified-diff `+`/`-`/space, `cat -n` line
+numbers, `grep -n` / `git grep -n` / Select-String `path:line:` (and grep's `path-line-` context
+lines), a Python logging time stamp and level, Markdown and doctest `>`), so a module printed into a run
+log, a committed patch, a search result or a quoted listing is read like the module itself. Each
+fingerprint counts as often as the view that holds it most.
 Anything already public when the module was locked (the baseline) is removed from every detector:
 it is not a disclosure. The merge path and the detection scan take the baseline from the tree at the
 lock watermark on main's own first-parent history (never from a candidate's history, which its author
@@ -32,10 +34,13 @@ controls); the collection runner takes it from the checked-out commit, which is 
 copy that is already on main is the detection scan's to find).
 
 Known limits (each would need a detector of its own): an excerpt with every name changed and no
-constant long enough to fingerprint; compressed text (gzip, then base64); hex split by spaces;
-constants used as JSON object keys (YAML keys are read); a copy of only the module's comments (comments
-are never fingerprinted, as `#` lines or as prose); constants rebuilt with `+` from pieces shorter than
-the constant minimum (implicit concatenation of adjacent literals is read as one constant).
+constant long enough to fingerprint; compressed text (gzip, then base64; a deflated zip member; the
+compressed streams of a docx, png or pdf); hex split by spaces; constants used as JSON object keys
+(YAML keys are read); a copy of only the module's comments (comments are never fingerprinted, as `#`
+lines or as prose); constants rebuilt with `+` from pieces shorter than the constant minimum (implicit
+concatenation of adjacent literals is read as one constant); an excerpt without a long enough constant
+written on one line as an escaped string (json.dumps or repr of the lines: the whole module that way is
+still found by its constants).
 
 What is read: every file, except the encrypted bundle (`*.lbx` under lockbox_data/ that starts with the
 lock-box blob header). The own file of a module in shadow (public by design until it is locked) is not
@@ -43,10 +48,12 @@ matched against THAT module's fingerprints, but it is read against every other m
 above all: a new shadow module seeded from a locked module's plaintext is a copy. The own file of a
 LOCKED module is read in full, like any plaintext under lockbox_data/: the likeliest accident is the
 plaintext coming back where it was (a revert, or a modify/delete conflict resolved by keeping the file).
-UTF-16 and UTF-32 text (with a byte-order mark, or recognised by its NUL columns) is decoded; any other
-file holding NUL bytes is read through its printable runs (ASCII and UTF-16LE). A file that still cannot
-be read (over 64 MB, or a plaintext file under a bundle name) is UNREADABLE: the merge path and the
-detection scan report it as an error, never as a pass.
+UTF-16 and UTF-32 text (with a byte-order mark, or recognised by its NUL columns) is decoded; a file
+holding a NUL byte anywhere, or decoded as UTF-16 or UTF-32, is also read through its printable runs
+(ASCII and UTF-16LE) over the whole file, so text of one encoding appended to a file of the other is
+still read. A file that still cannot be read (over 64 MB, or a plaintext file under a bundle name) is
+UNREADABLE: the merge path and the detection scan report it as an error, never as a pass. A run log or
+an artifact member over 64 MB is read in overlapping parts instead.
 
 A hit is reported as WHERE only: a path (or run) and a commit, and a run's total is a count. No public
 output carries a fingerprint id, an ordinal or a per-file count of what matched: those would let
@@ -95,6 +102,7 @@ CONSTANT_MIN_CHARS = 16
 CONSTANT_MIN_NORMALISED = 14
 ENCODED_MIN_CHARS = 64
 MAX_SCAN_BYTES = 64 * 1024 * 1024
+CHUNK_OVERLAP = 1024 * 1024  # bytes each part of an oversized log or artifact member shares with the last
 
 # Data-file fields that carry what a user or a source wrote (titles, excerpts, URLs), never what the
 # collector derived.
@@ -118,12 +126,16 @@ _IMPORT = re.compile(r"(?:from \S+ )?import ")
 _PREFIX = re.compile(
     r"\s*(?:"
     r"\d{4}-\d\d-\d\dT[\d:.]+Z ?"   # a GitHub job log's timestamp
+    r"|\d{4}-\d\d-\d\d \d\d:\d\d:\d\d(?:[.,]\d+)?(?: ?-)? ?"  # a Python logging time stamp
+    r"|(?:[\w.]+ - )?(?:DEBUG|INFO|WARNING|ERROR|CRITICAL)(?::[\w.]*:| - |: | )"  # a logging level
     r"|##\[[^\]\n]*\]"              # a log marker: ##[group], ##[debug], ##[error] ...
+    r"|(?:[A-Za-z]:)?[^\s:]+(?::\d+[:-]|-\d+-)"  # grep -n, git grep -n, Select-String: path:line:
     r"|\d+(?:\t|[:|] ?| +)"         # a line number: cat -n, nl, grep -n
     r"|>+ ?"                        # a Markdown quote or a doctest prompt
     r"|[+-]"                        # a unified diff's added or removed line
     r")")
-_PREFIX_ROUNDS = 4
+_PREFIX_ROUNDS = 5
+_ANSI = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")  # terminal colour and cursor codes
 BUNDLE_HEADER = b"AUXLBX"  # how every lock-box blob starts (lib/lockbox.py MAGIC)
 _RUNS = re.compile(rb"[\t\n\r\x20-\x7e]{6,}")
 _WIDE_RUNS = re.compile(rb"(?:[\t\n\r\x20-\x7e]\x00){6,}")
@@ -211,17 +223,18 @@ def value_lines(doc) -> list[str]:
 
 
 def prefix_view(lines: list[str]) -> list[str] | None:
-    """``lines`` with common per-line prefixes removed (log timestamps and markers, diff markers, line
-    numbers, quote marks); None when no line carries one."""
+    """``lines`` with terminal colour codes and common per-line prefixes removed (log timestamps,
+    levels and markers, diff markers, line numbers, search-result paths, quote marks); None when no
+    line carries one."""
     out, changed = [], False
     for line in lines:
-        stripped = line
+        stripped = _ANSI.sub("", line) if "\x1b" in line else line
         for _ in range(_PREFIX_ROUNDS):
             m = _PREFIX.match(stripped)
             if not m or not m.group():
                 break
             stripped = stripped[m.end():]
-        changed = changed or stripped is not line
+        changed = changed or stripped != line
         out.append(stripped)
     return out if changed else None
 
@@ -627,18 +640,48 @@ def printable_runs(data: bytes) -> str:
 
 def text_of(data: bytes) -> str | None:
     """The text a scan reads in a file's bytes; None only for a file too large to read (unreadable).
-    UTF-8 is read as it is; UTF-16 and UTF-32 are decoded; anything else holding NUL bytes in its
-    first 8 KB is read through its printable runs."""
+    UTF-8 is read as it is; UTF-16 and UTF-32 (told by the first 8 KB) are decoded. A file holding a
+    NUL byte anywhere, or decoded as UTF-16 or UTF-32, is read through its printable runs over the
+    whole file as well: one encoding appended to a file of another (PowerShell 5.1's `>>` onto a
+    UTF-8 file, or `Add-Content` onto its UTF-16 output) is then read in both."""
     if len(data) > MAX_SCAN_BYTES:
         return None
-    sample = data[:8192]
-    wide = _wide_encoding(sample)
+    wide = _wide_encoding(data[:8192])
     if wide is not None:
         enc, bom = wide
-        return data[bom:].decode(enc, "replace")
-    if b"\0" in sample:
-        return printable_runs(data)
+        return data[bom:].decode(enc, "replace") + "\n" + printable_runs(data)
+    if b"\0" in data:
+        return data.decode("utf-8", "replace") + "\n" + printable_runs(data)
     return data.decode("utf-8", "replace")
+
+
+def chunk_texts(read, limit: int | None = None, overlap: int | None = None) -> Iterator[str]:
+    """The text of a stream too large to read at once (a run log, an artifact member), in parts of at
+    most ``limit`` bytes (default MAX_SCAN_BYTES), each sharing ``overlap`` bytes with the one before
+    so a copy across a boundary is still read whole in one part. ``read(n)`` returns up to n bytes,
+    b"" at the end. A stream within the limit is one part, read like a file."""
+    limit = MAX_SCAN_BYTES if limit is None else limit
+    overlap = min(CHUNK_OVERLAP if overlap is None else overlap, limit // 4)
+    overlap -= overlap % 2  # parts start on even offsets, so UTF-16 text stays aligned
+    tail = b""
+    while True:
+        parts, want = [tail], limit - len(tail)
+        while want > 0:
+            got = read(want)
+            if not got:
+                break
+            parts.append(got)
+            want -= len(got)
+        data = b"".join(parts)
+        if len(data) <= len(tail):  # nothing new
+            return
+        text = text_of(data)
+        if text is None:  # a part larger than a file may be: never passed over
+            raise ValueError("a part is larger than the scan limit")
+        yield text
+        if want > 0:  # the stream ended inside this part
+            return
+        tail = data[len(data) - overlap:] if overlap else b""
 
 
 def read_file(path: str, data: bytes) -> tuple[bool, str | None]:

@@ -44,6 +44,7 @@ import re
 import subprocess
 import sys
 import time
+from collections import Counter
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parents[1]
@@ -348,28 +349,43 @@ def _since(hours: int, now: float | None = None) -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime((now or time.time()) - hours * 3600))
 
 
-def _zip_texts(data: bytes, disc):
-    """(member name, text, or None when it cannot be read) of every file in an artifact zip."""
-    import io
-    import zipfile
-    with zipfile.ZipFile(io.BytesIO(data)) as zf:
-        for info in zf.infolist():
-            if info.is_dir():
-                continue
-            if info.file_size > disc.MAX_SCAN_BYTES:  # too large to read: counted, never a pass
-                yield info.filename, None
-                continue
-            yield info.filename, disc.text_of(zf.read(info))
+def _zip_texts(zf, disc):
+    """(member name, text, or None when it cannot be read) of every file in an open artifact zip. A
+    member larger than a file may be is read in overlapping parts (one entry per part), so a large
+    site archive is read, never reported unreadable for its size alone."""
+    for info in zf.infolist():
+        if info.is_dir():
+            continue
+        try:
+            with zf.open(info) as fh:
+                for text in disc.chunk_texts(fh.read):
+                    yield info.filename, text
+        except Exception:  # noqa: BLE001 -- a damaged member: counted, never a pass
+            yield info.filename, None
+
+
+def _never_ran(job: dict) -> bool:
+    """A job that was skipped or never started (no steps): GitHub keeps no log for it."""
+    steps = job.get("steps")
+    return (job.get("status") != "completed" or job.get("conclusion") == "skipped"
+            or (isinstance(steps, list) and not steps))
 
 
 def published_texts(env: dict, hours: int, *, api=gh_api, disc):
     """(where, text, or None when unreadable) of every job log and artifact file of the runs
-    completed in the last ``hours``, this run excepted."""
+    completed in the last ``hours``, this run excepted. A log or artifact member too large to read
+    at once comes as several entries with the same where, one per overlapping part."""
+    import io
+    import zipfile
     repo, own = env.get("GITHUB_REPOSITORY", ""), str(env.get("GITHUB_RUN_ID") or "")
     since = _since(hours)
     page = 1
     while True:
-        doc = api(f"repos/{repo}/actions/runs?status=completed&created=%3E%3D{since}&per_page=100&page={page}")
+        try:
+            doc = api(f"repos/{repo}/actions/runs?status=completed&created=%3E%3D{since}&per_page=100&page={page}")
+        except RuntimeError:  # the window cannot be listed: unreadable, never a pass
+            yield "the list of recent runs", None
+            return
         runs = list(doc.get("workflow_runs") or [])
         for run in runs:
             rid = str(run.get("id"))
@@ -383,13 +399,25 @@ def published_texts(env: dict, hours: int, *, api=gh_api, disc):
                     yield f"run {rid} attempt {attempt} job list", None
                     continue
                 for job in jobs:
-                    try:
-                        text = api(f"repos/{repo}/actions/jobs/{job['id']}/logs", raw=True)
-                        text = disc.text_of(text if isinstance(text, bytes) else text.encode())
-                    except RuntimeError:
-                        text = None
                     which = f" attempt {attempt}" if attempt > 1 else ""
-                    yield f"run {rid}{which} job {job.get('name') or job.get('id')} log", text
+                    where = f"run {rid}{which} job {job.get('name') or job.get('id')} log"
+                    try:
+                        data = api(f"repos/{repo}/actions/jobs/{job['id']}/logs", raw=True)
+                    except NotFound:
+                        if _never_ran(job):  # skipped or never started: there is no log to read
+                            continue
+                        yield where, None
+                        continue
+                    except RuntimeError:
+                        yield where, None
+                        continue
+                    data = data if isinstance(data, bytes) else data.encode()
+                    try:
+                        parts = list(disc.chunk_texts(io.BytesIO(data).read))
+                    except ValueError:
+                        parts = [None]
+                    for text in parts or [""]:
+                        yield where, text
             try:
                 arts = api(f"repos/{repo}/actions/runs/{rid}/artifacts?per_page=100")
             except RuntimeError:  # unreadable: counted, never a pass
@@ -401,12 +429,13 @@ def published_texts(env: dict, hours: int, *, api=gh_api, disc):
                 where = f"run {rid} artifact {art.get('name')}"
                 try:
                     data = api(f"repos/{repo}/actions/artifacts/{art['id']}/zip", raw=True)
-                    members = list(_zip_texts(data if isinstance(data, bytes) else data.encode(), disc))
+                    zf = zipfile.ZipFile(io.BytesIO(data if isinstance(data, bytes) else data.encode()))
                 except Exception:  # noqa: BLE001 -- unreadable: counted, never a pass
                     yield where, None
                     continue
-                for name, text in members:
-                    yield f"{where} file {name}", text
+                with zf:
+                    for name, text in _zip_texts(zf, disc):
+                        yield f"{where} file {name}", text
         if len(runs) < 100:
             return
         page += 1
@@ -448,20 +477,27 @@ def disclosure_scan(repo: Path, env: dict, hours: int, *, api=gh_api, lockbox=No
         unread += report_unreadable(bad, sha, "disclosure-scan", D)
     for number in prs:
         head = f"refs/remotes/pull/{number}"
-        base = D._git(repo, "merge-base", "HEAD", head).decode().strip()
-        pr_sha = D._git(repo, "rev-parse", head).decode().strip()
+        try:
+            base = D._git(repo, "merge-base", "HEAD", head).decode().strip()
+            pr_sha = D._git(repo, "rev-parse", head).decode().strip()
+        except RuntimeError:  # its head was not fetched, or shares no history with main: never a pass
+            unread += report_unreadable([f"pull request {number} (its head could not be read)"], "",
+                                        "disclosure-scan", D)
+            continue
         h, n, bad = D.scan_range(fp, repo, base, pr_sha)
         hits += [hit._replace(path=f"pull request {number}: {hit.path}") for hit in h]
         read += n
         unread += report_unreadable([f"pull request {number}: {p}" for p in bad], pr_sha, "disclosure-scan", D)
+    published: dict = {}  # where -> what its parts matched, so a log read in parts is one hit
     for where, text in published_texts(env, hours, api=api, disc=D):
         if text is None:
             unread += report_unreadable([where], "", "disclosure-scan", D)
             continue
-        read += 1
-        found = fp.scan_lines(text.splitlines())
-        if found:
-            hits.append(D.Hit(where, "", found, True))
+        if where not in published:
+            read += 1
+            published[where] = Counter()
+        published[where] += fp.scan_lines(text.splitlines())
+    hits += [D.Hit(where, "", found, True) for where, found in published.items() if found]
     for hit in hits:
         print(f"::error::disclosure-scan: readable locked code in {D.report_line(hit)}")
     print(f"disclosure-scan: {read} file(s), log(s) and artifact file(s) read, {len(hits)} with readable "

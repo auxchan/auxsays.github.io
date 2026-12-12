@@ -10,15 +10,17 @@ memory. Then:
   D2  each planted copy is caught, and by the detector meant for it: a black-style reformat and
       identifier renames (token k-grams), a comment strip, a ten-line excerpt (three-line shingles),
       the constants moved into YAML (constants), and the module or an excerpt in base64 or hex
-      (decoded and scanned again); a constant-free excerpt behind each per-line prefix a log, a
-      patch, a numbered listing or a quote adds;
+      (decoded and scanned again); a constant-free excerpt behind each per-line prefix a log (with
+      or without terminal colours), a patch, a numbered listing, a search result, a logging
+      prefix or a quote adds;
   D3  the whole real public repository, scanned against the same fingerprints, gives no hit;
   D4  data files skip their provenance fields (titles, excerpts, URLs) and only those; a fixed label
       the module writes into records is not a hit;
   D5  what was public when the module was locked is not a disclosure; a change counts only the
       lines it adds; only the bundle is never read; a shadow module's own file is left out only for
-      that module's own fingerprints; UTF-16/32 text is decoded and a binary file read through its
-      printable runs;
+      that module's own fingerprints, even for a copy only shingles find; UTF-16/32 text is decoded,
+      a binary file read through its printable runs, and a file mixing encodings read in both; a
+      prefixed copy already public at lock time is in the baseline;
   D6  the blocking switch is an explicit trust-file setting; absent, everything is report-only;
   D7  merge path: the validator's `disclosure` step over base...head (plaintext brought back or kept
       at a locked module's own path, a new release's new code, a baseline read on main's own line, a
@@ -26,7 +28,9 @@ memory. Then:
       merge gate's requirement that the validator's disclosure job succeeded;
   D8  detection: the dispatch-only scan of main's tree, main's commits (shadow-era commits pass, a
       plaintext brought back fails), open pull requests (fetched without credentials) and every
-      attempt's run logs (GitHub's format: a timestamp on every line) and artifacts;
+      attempt's run logs (GitHub's format: a timestamp on every line) and artifacts; a skipped job
+      has no log to miss; a log or member over the size limit is read in parts; whatever cannot be
+      read (a tree file, the run listing, a pull request's head) is an error, never a pass;
   D9  in the collection runner (the real main(), --write, in a scratch repository): report-only
       warns and counts; blocking holds the product back with its records byte-identical, a
       not-collected row and a red final gate; lines already public in the checked-out commit are
@@ -476,6 +480,17 @@ def _run(tmp: Path, keys: Keys) -> int:
         ("p3", "as the added lines of a unified diff", ["+" + ln for ln in plain_free]),
         ("p4", "as a numbered listing (cat -n)", [f"{i:6d}\t{ln}" for i, ln in enumerate(plain_free, 1)]),
         ("p5", "quoted in Markdown", ["> " + ln for ln in plain_free]),
+        ("p6", "as grep -n / git grep -n output (path:line:)",
+         [f"auxsays/scripts/lib/zq_ledger.py:{i}:{ln}" for i, ln in enumerate(plain_free, 40)]),
+        ("p7", "as grep context lines (path-line-)", [f"docs/notes.md-{i}-{ln}" for i, ln in enumerate(plain_free, 40)]),
+        ("p8", "as Select-String output (a drive-letter path)",
+         [f"C:\\Users\\dev\\zq_ledger.py:{i}:{ln}" for i, ln in enumerate(plain_free, 40)]),
+        ("p9", "in a job log with terminal colours (git diff --color)",
+         stamped([f"\x1b[32m+{ln}\x1b[m" for ln in plain_free]).splitlines()),
+        ("p10", "behind a Python logging time stamp and level",
+         [f"2026-12-10 10:00:00,{i:03d} " + ("INFO " if i % 2 else "- zq - WARNING - ") + ln
+          for i, ln in enumerate(plain_free)]),
+        ("p11", "behind logging's default level and logger name", ["INFO:root:" + ln for ln in plain_free]),
     ]
     for tag, label, lines_ in prefixed:
         found = fp.scan_lines(lines_)
@@ -576,6 +591,35 @@ def _run(tmp: Path, keys: Keys) -> int:
     blob_text = D.text_of(blob)
     check("D5.8 a binary file is read through its printable runs: a copy embedded in it is found",
           blob_text is not None and bool(fp.scan("assets/img/x.png", blob_text)), str(blob_text is not None))
+    free_text = "\n".join(constant_free(SOURCE)) + "\n"
+    ascii_head = ("# " + "x" * 70 + "\n") * 150  # 10.8 KB: past the 8 KB an encoding is told by
+    appended = {"whole": ascii_head.encode() + SOURCE.encode("utf-16-le"),
+                "constant-free": ascii_head.encode() + free_text.encode("utf-16-le")}
+    found_appended = {k: sorted(detectors(fp.scan("docs/session.log", D.text_of(v) or ""))) for k, v in appended.items()}
+    check("D5.9 a UTF-16 copy appended after more than 8 KB of plain text (PowerShell 5.1's `>>` onto a UTF-8 "
+          "file) is found, whole or without a constant",
+          all(found_appended.values()), str(found_appended))
+    utf16_head = "notes\r\n".encode("utf-16")
+    added_plain = {"whole": utf16_head + SOURCE.encode(), "constant-free": utf16_head + free_text.encode()}
+    found_plain = {k: sorted(detectors(fp.scan("docs/notes.txt", D.text_of(v) or ""))) for k, v in added_plain.items()}
+    check("D5.10 a plain-text copy appended to a UTF-16 file (PowerShell 5.1's `>`, then Add-Content) is found, "
+          "whole or without a constant",
+          all(found_plain.values()), str(found_plain))
+    short = "\n".join(constant_free(SOURCE)[:4]) + "\n"  # one small function: too few k-grams to count
+    short_found = both.scan_file_change(draft_own, None, short)
+    short_kgrams = max(Counter(D._module_of(f) for f in both._raw(short.splitlines())
+                               if f.startswith("kgram-")).values(), default=0)  # the most of one module
+    check("D5.11 a few constant-free lines of a locked module, too short for the k-gram threshold, copied into "
+          "a shadow module whose file sorts before it, are a blocking hit on the locked module (shingles)",
+          both.names[0] == "lib.zq_draft" and short_kgrams < D.KGRAM_MIN_MATCHES
+          and detectors(short_found) == {"shingle"} and both.blocks(short_found),
+          f"{sorted(detectors(short_found))} {short_kgrams}")
+    old_log = stamped(constant_free(SOURCE))
+    logged = D.Fingerprints(modules, baseline=[("docs/old-run.log", old_log)])
+    check("D5.12 lines already public at lock time behind a per-line prefix (a timestamped log) are in the "
+          "baseline: the same log, or the lines without the prefix, are not reported again",
+          not logged.scan("docs/new-run.log", old_log) and not logged.scan_lines(constant_free(SOURCE))
+          and bool(fp.scan("docs/new-run.log", old_log)))
 
     section("D6  blocking is an explicit trust-file setting; absent, everything is report-only")
     base_trust = json.loads((scripts / "lib" / "lockbox_trust.json").read_text(encoding="utf-8"))
@@ -871,9 +915,12 @@ def _run(tmp: Path, keys: Keys) -> int:
             if "/actions/runs?" in path:
                 return {"workflow_runs": [{"id": 5, "run_attempt": 1}]}
             if "/runs/5/artifacts" in path:
-                return {"artifacts": [{"id": 9, "name": "a", "expired": False}]}
+                return {"artifacts": [{"id": 9, "name": "a", "expired": False},
+                                      {"id": 10, "name": "b", "expired": False}]}
             if path.endswith("/artifacts/9/zip"):
                 return zbig.getvalue()
+            if path.endswith("/artifacts/10/zip"):
+                return b"not a zip archive"
             return {}
 
         rc_odd3, out_odd3 = captured(lv.disclosure_scan, cand, scan_env, 26, api=api_big, prs=[], disc=D)
@@ -887,9 +934,10 @@ def _run(tmp: Path, keys: Keys) -> int:
           rc_odd == lv.ERROR and hit_paths(out_odd) == ["docs/dump.txt"] and unreadable_paths(out_odd) == bad
           and f" @ {odd_commit[:12]}" in out_odd and "1 with readable locked code, 0 blocking, 2 unreadable" in out_odd,
           out_odd[-400:])
-    check("D8.12 detection reports what it cannot read in main's tree, in a commit and in an artifact "
-          "(a member too large to read), never passing over it",
-          rc_odd3 == lv.REFUSED and set(unreadable_paths(out_odd3)) == set(bad) | {"run 5 artifact a file big.txt"}
+    check("D8.12 detection reports what it cannot read in main's tree, in a commit and in an artifact (one "
+          "that is not a zip), never passing over it; an artifact member too large to read at once is read "
+          "in parts, not reported",
+          rc_odd3 == lv.REFUSED and set(unreadable_paths(out_odd3)) == set(bad) | {"run 5 artifact b"}
           and "docs/dump.txt" in hit_paths(out_odd3), out_odd3[-400:])
 
     section("D8  detection: main's tree and commits, open pull requests, run logs and artifacts")
@@ -1079,6 +1127,108 @@ def _run(tmp: Path, keys: Keys) -> int:
                             for n in (12, 34)]
           and not any("fake-token-value" in c or "extraheader" in c.lower() for c in git_calls),
           f"rc={fetched.returncode} {calls} {fetched.stderr[-200:]}")
+
+    def safely(fn, *args, **kwargs):
+        try:  # an error escaping the scan is the check failing, not the suite crashing
+            return captured(fn, *args, **kwargs)
+        except Exception as exc:  # noqa: BLE001
+            return "raised", type(exc).__name__
+
+    def api_jobs(logs: dict):
+        """One run whose jobs are a started one, a skipped one and one cancelled before its first step;
+        ``logs`` maps a job id to its log, or to None when GitHub answers 404."""
+        def api_(path, raw=False):
+            if "/actions/runs?" in path:
+                return {"workflow_runs": [{"id": 5, "run_attempt": 1}]}
+            if "/runs/5/attempts/1/jobs" in path:
+                return {"jobs": [
+                    {"id": 7, "name": "collect", "status": "completed", "conclusion": "success",
+                     "steps": [{"name": "Run the collector"}]},
+                    {"id": 8, "name": "chain-ingest", "status": "completed", "conclusion": "skipped", "steps": []},
+                    {"id": 9, "name": "keyed", "status": "completed", "conclusion": "cancelled", "steps": []},
+                ], "total_count": 3}
+            for job, log in logs.items():
+                if path.endswith(f"/jobs/{job}/logs"):
+                    if log is None:
+                        raise lv.NotFound("absent")
+                    return log
+            if "/runs/5/artifacts" in path:
+                return {"artifacts": []}
+            return {}
+        return api_
+
+    clean_log = stamped(["all good"] * 5).encode()
+    rc_skip, out_skip = safely(lv.disclosure_scan, clean, scan_env, 26, api=api_jobs({7: clean_log, 8: None, 9: None}),
+                               prs=[])
+    rc_gone, out_gone = safely(lv.disclosure_scan, clean, scan_env, 26, api=api_jobs({7: None, 8: None, 9: None}),
+                               prs=[])
+    rc_kept, out_kept = safely(lv.disclosure_scan, clean, scan_env, 26, api=api_jobs({7: clean_log, 8: log_text, 9: None}),
+                               prs=[])
+    check("D8.13 a job that was skipped or never started has no log (GitHub answers 404): that is not an "
+          "unreadable log, so a clean window passes; a started job's missing log is still unreadable, and a "
+          "log a skipped job does have is still read",
+          rc_skip == lv.PASS and "::" not in out_skip
+          and rc_gone == lv.ERROR and unreadable_paths(out_gone) == ["run 5 job collect log"]
+          and rc_kept == lv.REFUSED and "run 5 job chain-ingest log" in out_kept,
+          f"{rc_skip} {rc_gone} {rc_kept} {str(out_skip)[-200:]} {str(out_gone)[-200:]}")
+
+    filler = ("y" * 70 + "\n") * 5000  # 355 KB: over the lowered limit below
+    zlarge = io.BytesIO()
+    with zipfile.ZipFile(zlarge, "w") as zf:
+        zf.writestr("site/clean.tar", filler)
+        zf.writestr("site/copy.tar", filler + block + "\n" + filler)  # the copy lies in the third part
+    straddle = 199_800 // 72  # the log's copy crosses the first part's end, inside the second part
+    big_log = stamped(["y" * 42] * straddle + constant_free(SOURCE) + ["y" * 42] * 3000).encode()
+
+    def api_large(path, raw=False):
+        if "/actions/runs?" in path:
+            return {"workflow_runs": [{"id": 5, "run_attempt": 1}]}
+        if "/runs/5/attempts/1/jobs" in path:
+            return {"jobs": [{"id": 7, "name": "collect", "status": "completed", "steps": [{"name": "s"}]}],
+                    "total_count": 1}
+        if path.endswith("/jobs/7/logs"):
+            return big_log
+        if "/runs/5/artifacts" in path:
+            return {"artifacts": [{"id": 9, "name": "github-pages", "expired": False}]}
+        if path.endswith("/artifacts/9/zip"):
+            return zlarge.getvalue()
+        return {}
+
+    try:
+        D.MAX_SCAN_BYTES = 200_000
+        rc_large, out_large = safely(lv.disclosure_scan, clean, scan_env, 26, api=api_large, prs=[], disc=D)
+    finally:
+        D.MAX_SCAN_BYTES = max_bytes
+    large_hits = sorted(re.sub(r"^::error::disclosure-scan: readable locked code in ", "", ln)
+                        for ln in str(out_large).splitlines() if "readable locked code in" in ln)
+    check("D8.14 a run log or artifact member larger than a file may be is read in overlapping parts: one "
+          "holding nothing passes, a copy past the first part (or across a part's end) is found once",
+          rc_large == lv.REFUSED and not unreadable_paths(str(out_large)) and len(big_log) > 2 * 200_000
+          and large_hits == ["run 5 artifact github-pages file site/copy.tar", "run 5 job collect log"],
+          f"{rc_large} {large_hits} {str(out_large)[-300:]}")
+
+    lone = tmp / "lone"
+    shutil.copytree(cand_scripts, lone / "auxsays" / "scripts")
+    (lone / "auxsays" / "scripts" / "lockbox_data" / "stray.lbx").write_text("not a bundle\n", encoding="utf-8")
+    git(lone, "init", "-q")
+    git(lone, "add", "-A")
+    git(lone, "commit", "-qm", "lock the module beside a stray file, long ago", dated="2001-01-01 00:00:00 +0000")
+    rc_lone, out_lone = safely(lv.disclosure_scan, lone, scan_env, 26, api=no_runs, prs=[])
+    check("D8.15 a clean tree holding one file that cannot be read, and no commit in the window, is an error "
+          "naming that file, never a pass",
+          rc_lone == lv.ERROR and unreadable_paths(str(out_lone)) == ["auxsays/scripts/lockbox_data/stray.lbx"]
+          and "0 with readable locked code, 1 unreadable" in str(out_lone), str(out_lone)[-300:])
+
+    def api_list_fails(path, raw=False):
+        raise RuntimeError("the run listing failed")
+
+    rc_list, out_list = safely(lv.disclosure_scan, clean, scan_env, 26, api=api_list_fails, prs=[])
+    rc_nopr, out_nopr = safely(lv.disclosure_scan, clean, scan_env, 26, api=no_runs, prs=["99"])
+    check("D8.16 a run listing that fails, or an open pull request whose head was not fetched, is an error "
+          "line naming what could not be read, never an uncaught failure",
+          rc_list == lv.ERROR and unreadable_paths(str(out_list)) == ["the list of recent runs"]
+          and rc_nopr == lv.ERROR and unreadable_paths(str(out_nopr)) == ["pull request 99 (its head could not be read)"],
+          f"{rc_list} {rc_nopr} {str(out_list)[-200:]} {str(out_nopr)[-200:]}")
 
     section("D9  in the collection runner")
     runner_checks(tmp, keys)
