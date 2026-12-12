@@ -24,7 +24,7 @@ reports:
   window_start: '2026-12-01'
   window_version: 26.003.22182
 - attribution_state: not_established
-  captured_at: '2026-12-11T09:12:44Z'
+  captured_at: '2026-12-12T05:51:04Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -46,7 +46,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-11T09:12:44Z'
+  captured_at: '2026-12-12T05:51:04Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2484,6 +2484,27 @@ reports:
   window_start: '2018-10-08'
   window_version: 19.008.20074
 - attribution_state: not_established
+  captured_at: '2026-12-12T06:13:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.011.20055|18.011.20055
+  report_date: '2018-07-27'
+  report_excerpt: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2
+    years later. Hi, There are already posts on this forum on this subject that date back few good months
+    and they all end with no resolution - I will not link to them. I'm just looking to make a...
+  report_id: adobe-acrobat-reader:deebce8752907df0
+  report_title: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2 years
+    later.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/latest-adobe-reader-dc-citrix-xenapp-6-5-server-2008-r2-sp1-sluggish-mouse-2-years-later-675262
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20055
+  window_end: '2018-08-14'
+  window_start: '2018-07-10'
+  window_version: 18.011.20055
+- attribution_state: not_established
   captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -2564,7 +2585,7 @@ reports:
   window_start: '2017-11-29'
   window_version: 18.009.20050
 - attribution_state: not_established
-  captured_at: '2026-09-09T04:36:20Z'
+  captured_at: '2026-12-12T06:13:22Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

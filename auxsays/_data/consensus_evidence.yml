@@ -149396,3 +149396,66 @@ evidence:
   title_dedup_sha256: f20bafc6e485d77e2235c57df79c3e8ef123cc09e0c4b1d913d86ec4aeecbb1c
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-pdfmaker-for-outlook-becomes-unresponsive-after-canc
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-pdfmaker-for-outlook-becomes-unresponsive-after-cancelling-pdf-conversion-1660065
+  parent_title: Adobe PDFMaker for Outlook becomes unresponsive after cancelling PDF conversion
+  report_title: Adobe PDFMaker for Outlook becomes unresponsive after cancelling PDF conversion
+  report_text_excerpt: '...365 Classic Outlook, 64-bit. Outlook version 2611 (Build 16.0.20625.20206). Acrobat 2026.003.22110 Regardless of what causes an individual email conversion to hang, cancelling the conversion should never leave the entire add-in unusable. Please investigate the...'
+  captured_at: '2026-12-12T05:51:04Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22110
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4e8817c4d69472722f672885afd4658a67b2ef3f9bc37908b7a312ec285d48df
+  title_dedup_sha256: c20e1a55017a049604d8d9c9cf10a6b23a9a4ef22c46f14e6bfb54c4e5b47e06
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: comfyui-0-45-0-github-issue-18389
+  product_id: comfyui
+  update_version: 0.45.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18389
+  parent_title: UI stuck on splash screen over HTTP/1.1 from a LAN origin in Chrome 158/159; same build loads in 2 s over HTTP/2
+  report_title: UI stuck on splash screen over HTTP/1.1 from a LAN origin in Chrome 158/159; same build loads in 2 s over HTTP/2
+  report_text_excerpt: 'UI stuck on splash screen over HTTP/1.1 from a LAN origin in Chrome 158/159; same build loads in 2 s over HTTP/2 ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-12T06:44:15Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.45.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.45.0
+  matched_field: report_text
+  matched_context: '...so Brave 159.1.101.63 and Edge 159.0.4402.55) - Server: Ubuntu 26.04.1, ComfyUI 0.45.0, comfyui-frontend-package 1.59.4 (also reproduced with 1.61.19), aiohttp 3.14.5...'
+  excerpt_norm_sha256: 27ac2841eca44a95baa6b934fe4c06111e0432cb30bf498f23fa7e51f7f69b04
+  title_dedup_sha256: 3bd9794b9402ce53cc3b41c070287bb6ba09da33c2b18f15d1b6429bf7e9bcbf
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
