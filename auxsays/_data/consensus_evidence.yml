@@ -150478,3 +150478,299 @@ evidence:
   title_dedup_sha256: e6ca6fd6a9ffbeb1c30f8cbc60f7feb7ec7150bcf69c09bc51886962b9e0536b
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-15-010-20060-adobe-community-bug-report-https-community-adobe-com-questions-18-send-for-signature-hangs-acrobat-603299
+  product_id: adobe-acrobat-pro
+  update_version: 15.010.20060
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/send-for-signature-hangs-acrobat-603299
+  parent_title: Send for signature hangs Acrobat
+  report_title: Send for signature hangs Acrobat
+  report_text_excerpt: Send for signature hangs Acrobat Acrobat DC 2015.010.20060 When ever I attempt to send a document for signatures DC completes the upload, opens the Send dialog enter recipients... And Hangs - If I look at my CPU usage I See Acrobat taking 18% and 2 AcroCEFs taking...
+  captured_at: '2026-12-12T21:02:57Z'
+  source_date: '2016-03-26'
+  target_release_date: '2016-03-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.010.20060
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 27ad4e2843b613924e6ea00c71838a9dfd82d7eef50129b614dcd7826a5115e3
+  title_dedup_sha256: c2511059136bb986fe6cd4a5d2b5cbdd8cbcdc348d519abf423050d0140c2cd2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20063-adobe-community-bug-report-https-community-adobe-com-questions-12-unable-to-print-mixed-letter-and-legal-size-pdf-using-a-m
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20063
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/unable-to-print-mixed-letter-and-legal-size-pdf-using-a-mac-with-brother-printer-1521033
+  parent_title: Unable to print mixed letter and legal size PDF using a Mac with Brother printer
+  report_title: Unable to print mixed letter and legal size PDF using a Mac with Brother printer
+  report_text_excerpt: '...2016) running Catalina, Brother HL-L6200DWT printer and using Adobe Acrobat Reader DC 2020.009.20063. I have all of the settings set correctly per the Adobe: https://helpx.adobe.com/acrobat/kb/print-mixed-page-sizes-acrobat.html I contacted Brother support as well and...'
+  captured_at: '2026-12-12T21:28:25Z'
+  source_date: '2020-08-13'
+  target_release_date: '2020-05-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20063
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cb7bab0129101857ba5b376b0bda861411fd6ce37bb078ab4e93d8edbfec535b
+  title_dedup_sha256: 77e3e11d679183ec2b65ffbc5e3a5a7afc135cf404722622b65753bebf485599
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-20-009-20063-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-2020-009-20063-on-mac-search-and-highlight-s
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20063
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-2020-009-20063-on-mac-search-and-highlight-stops-working-1520991
+  parent_title: 'Adobe Reader 2020.009.20063 on Mac: search and highlight stops working'
+  report_title: 'Adobe Reader 2020.009.20063 on Mac: search and highlight stops working'
+  report_text_excerpt: 'Adobe Reader 2020.009.20063 on Mac: search and highlight stops working All of a sudden my Adobe Reader app will not allow me to Search (anything - not found) and highlight does not work. In chatting with Adobe Support, I uninstalled, reinstalled, signed back in and same...'
+  captured_at: '2026-12-12T21:28:25Z'
+  source_date: '2020-08-06'
+  target_release_date: '2020-05-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20063
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6ea6c4b536226068fc1070f8273d2a4362b5eabb4deb4d2aa24e348ea9019548
+  title_dedup_sha256: 5fdcdb2bb9b498fabbe82f26adfd46967437e4d5fba2776a68b6308555f26e33
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20063-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-vession-2020-009-20063-error-1520567
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20063
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-vession-2020-009-20063-error-1520567
+  parent_title: Adobe Acrobat Reader vession 2020.009.20063 error
+  report_title: Adobe Acrobat Reader vession 2020.009.20063 error
+  report_text_excerpt: Adobe Acrobat Reader vession 2020.009.20063 error Anyone facing the below error after installing and unable to open Adobe Acrobat Reader? Exception Processing Message 0xc0000135 Parameters 0x00007FFA50D96640 0x00007FFA50D96640 0x00007FFA50D96640 0x000007FFA50D96640
+  captured_at: '2026-12-12T21:28:25Z'
+  source_date: '2020-06-22'
+  target_release_date: '2020-05-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20063
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 965e81e9b3f9d35967d57ee20d35c7161f52229b509a0c2458725ea9b7c2bebb
+  title_dedup_sha256: 00703f6d7f0ca1935d12550c0592a2e0749a47bc98739b46399dfa44e73adae5
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18408
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18408
+  parent_title: Обнаружена ошибка
+  report_title: Обнаружена ошибка
+  report_text_excerpt: 'Обнаружена ошибка <img width="1815" height="1080" alt="image" src="https://github.com/user-attachments/assets/a28286d6-4485-4f78-ba4d-91b2cc7593ff" /> Узел вызвал ошибку во время выполнения. # ComfyUI Error Report ## Error Details - **Node ID:** 70 - **Node Type:** KSampler -...'
+  captured_at: '2026-12-12T22:01:25Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ``` ## System Information - **ComfyUI Version:** 0.48.0 - **Arguments:** [redacted by the debug report] --preview-method auto --use-pyt...'
+  excerpt_norm_sha256: 95320ae87be400e84d27061cbb6830200f08748c8554a53627210d7770c538ef
+  title_dedup_sha256: 24ae7044584cae225fe4f4b026795425e795c1b458ce78495b16897479891d1b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18403
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18403
+  parent_title: '[Bug] Qwen-Image 2.1 MXFP8 mixed model decodes to pure white noise after #17964 whole-forward malloc-graph scope; fixed by --disable-comfy-compiler'
+  report_title: '[Bug] Qwen-Image 2.1 MXFP8 mixed model decodes to pure white noise after #17964 whole-forward malloc-graph scope; fixed by --disable-comfy-compiler'
+  report_text_excerpt: '[Bug] Qwen-Image 2.1 MXFP8 mixed model decodes to pure white noise after #17964 whole-forward malloc-graph scope; fixed by --disable-comfy-compiler ### Summary After updating ComfyUI, the Qwen-Image 2.1 **MXFP8 mixed-precision** diffusion model produces a pure white-noise...'
+  captured_at: '2026-12-12T22:01:25Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...X, 32 GB RAM - GPU: NVIDIA GeForce RTX 5070 Ti (16 GB), driver 621.47 - ComfyUI 0.48.0, Python 3.13.17, PyTorch 2.15.0+cu132 - comfy-aimdo 0.6.2, comfy-kitchen 0.2.43...'
+  excerpt_norm_sha256: 4e3b11add67078d6295e01417db5951807f666943f3e8dc01d08325285c5b2b5
+  title_dedup_sha256: e931fb65fc5e668bd53df500107c43c672ed328e4a6dbbb050b1f59b45dfa8cf
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14328
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14328
+  parent_title: Intermittent RTSP media source degradation and TCP backpressure on Apple Silicon during continuous operation
+  report_title: Intermittent RTSP media source degradation and TCP backpressure on Apple Silicon during continuous operation
+  report_text_excerpt: t - Apple M6 Mac mini, 12 CPU cores, 16 GB RAM - macOS 27.2.1 (Build 26B131) - OBS Studio 33.0.3, running natively on Apple Silicon - MediaMTX v1.21.3 - EmpireTech IPC-Color4K-T-S2 camera - Wired Ethernet and PoE camera connection - Continuous public livestream operating approxim
+  captured_at: '2026-12-12T22:45:54Z'
+  source_date: '2026-12-12'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: camera/source regression
+  workflow_area: camera source workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 50e8ae6786ebabead2140686e83be505e1a559aea1f887d55abda59358777e40
+  title_dedup_sha256: ca98603b1667c52a0134d50dcde7d8c2f489e5c8b14e489d7974dfbb8706a903
+  issue_bucket: capture-source issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-1-github-issue-14328
+  product_id: obs-studio
+  update_version: 33.0.1
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14328
+  parent_title: Intermittent RTSP media source degradation and TCP backpressure on Apple Silicon during continuous operation
+  report_title: Intermittent RTSP media source degradation and TCP backpressure on Apple Silicon during continuous operation
+  report_text_excerpt: '### Operating System Info macOS 27 ### Other OS _No response_ ### OBS Studio Version 33.0.1 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL https://obsproject.com/logs/beedhlxpALt1W0qO ### OBS Studio Crash Log URL _No response_ ### Expected Behavior OBS S'
+  captured_at: '2026-12-12T22:51:26Z'
+  source_date: '2026-12-12'
+  patch_version_matched: true
+  matched_version: 33.0.1
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: camera/source regression
+  workflow_area: camera source workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 5137fb10eee0f0243c4e5a1926ec113548e7eef2119925e7a05cabc026772abe
+  title_dedup_sha256: ca98603b1667c52a0134d50dcde7d8c2f489e5c8b14e489d7974dfbb8706a903
+  issue_bucket: capture-source issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-0-github-issue-14326
+  product_id: obs-studio
+  update_version: 33.0.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14326
+  parent_title: SRT listener output stays "reconnecting" forever if its encoders take longer than the retry delay to stop
+  report_title: SRT listener output stays "reconnecting" forever if its encoders take longer than the retry delay to stop
+  report_text_excerpt: '04 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.0 (code below unchanged in master, 7cad8fc22) ### OBS Studio Log URL https://obsproject.com/logs/gwwvsVgOugoLQkQ9 ### OBS Studio Crash Log URL _No response_ ### Expected Behavior After'
+  captured_at: '2026-12-12T23:01:36Z'
+  source_date: '2026-12-12'
+  patch_version_matched: true
+  matched_version: 33.0.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 1ea20d940d385e5b778469a9f40593fd2b2292c03a026b9acf59bda6f9e22ded
+  title_dedup_sha256: 34a086ecadf73d32a1802e80773ec82014dc857d850b69ce6b80ca078bcceb86
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
+- id: obs-studio-33-0-0-github-issue-14327
+  product_id: obs-studio
+  update_version: 33.0.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14327
+  parent_title: SIGFPE in `av_interleaved_write_frame` when an SRT listener output reconnects with packets left from the previous connection
+  report_title: SIGFPE in `av_interleaved_write_frame` when an SRT listener output reconnects with packets left from the previous connection
+  report_text_excerpt: '04 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.0 (`obs-ffmpeg-mpegts.c` identical in master) ### OBS Studio Log URL https://obsproject.com/logs/sFQFXGxtqdBro7ae ### OBS Studio Crash Log URL _No response_ ### Expected Behavior The ou'
+  captured_at: '2026-12-12T23:01:36Z'
+  source_date: '2026-12-12'
+  patch_version_matched: true
+  matched_version: 33.0.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: linux
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 5ecff3a84f36f255fdad3c9bc5fc0c994fb7b641aca976d8506eec9625153da5
+  title_dedup_sha256: 90b486331b3b3f0b8e8f41cc141399a6488323d3da834e689fb6fc8c60fadf02
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
