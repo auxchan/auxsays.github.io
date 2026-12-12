@@ -17,9 +17,9 @@ update_version: Remix and reference projects in your Agent Runners prompts
 update_logo_text: NET
 update_published_at: '2026-12-10T00:00:00Z'
 update_last_checked: '2026-12-11T08:43:41Z'
-source_last_checked: '2026-12-11T12:21:50Z'
-official_body_last_checked: '2026-12-11T12:21:50Z'
-record_last_updated: '2026-12-11T08:43:41Z'
+source_last_checked: '2026-12-12T00:44:34Z'
+official_body_last_checked: '2026-12-12T00:44:34Z'
+record_last_updated: '2026-12-12T00:44:34Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -81,6 +81,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-12T00:44:34Z'
+  url: https://www.netlify.com/changelog/2026-12-10-agent-runners-tag-projects/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 10, 2026 Remix and reference projects in your Agent Runners prompts\
   \ agent runners ai workflow You can now tag other projects on your team in your Agent Runners prompts. Type @ followed by\
   \ a project’s name, pick it from the list, and the agent uses that project as context for the run.\n\n\n\n\n\n Tagging a\
@@ -94,8 +99,9 @@ official_patch_notes_body: "← All changelog entries December 10, 2026 Remix an
   \ a starter you’ve already refined, like “Build a site for Riverside Dental, starting from @agency-clinic-starter, with\
   \ Riverside’s logo and colors.”\n\n You can tag any project you have access to on your team, including ones your teammates\
   \ built.\n\n\n Try it on your next agent run , or learn more about Agent Runners in the Netlify docs.\n\n\n Previous: December\
-  \ 9, 2026 New `netlify curl` CLI command Changelog\n\n Every Netlify release, in your inbox One short email when something\
-  \ ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ 9, 2026 New `netlify curl` CLI command Next: December 11, 2026 GPT-6.3 Astra now available in AI Gateway and Agent Runners\
+  \ Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\n Email address Subscribe\n\
+  Prefer a feed? Follow the changelog via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
