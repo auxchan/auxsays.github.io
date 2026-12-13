@@ -17,8 +17,8 @@ update_version: Remix and reference projects in your Agent Runners prompts
 update_logo_text: NET
 update_published_at: '2026-12-10T00:00:00Z'
 update_last_checked: '2026-12-11T08:43:41Z'
-source_last_checked: '2026-12-12T14:47:59Z'
-official_body_last_checked: '2026-12-12T14:47:59Z'
+source_last_checked: '2026-12-13T00:32:20Z'
+official_body_last_checked: '2026-12-13T00:32:20Z'
 record_last_updated: '2026-12-12T00:44:34Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-11T08:43:41Z'
-  url: https://www.netlify.com/changelog/2026-12-10-agent-runners-tag-projects/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-11T12:21:50Z'
   url: https://www.netlify.com/changelog/2026-12-10-agent-runners-tag-projects/
   status: captured-from-official-html
@@ -92,6 +87,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-12T14:47:59Z'
+  url: https://www.netlify.com/changelog/2026-12-10-agent-runners-tag-projects/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-13T00:32:20Z'
   url: https://www.netlify.com/changelog/2026-12-10-agent-runners-tag-projects/
   status: captured-from-official-html
   body_captured: true
