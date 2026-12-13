@@ -150774,3 +150774,628 @@ evidence:
   title_dedup_sha256: 90b486331b3b3f0b8e8f41cc141399a6488323d3da834e689fb6fc8c60fadf02
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: acrobat-25-001-20693-adobe-community-bug-report-https-community-adobe-com-questions-9-xfa-signature-integrity-broken-25-001-20623-1304578
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20693
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/xfa-signature-integrity-broken-25-001-20623-1304578
+  parent_title: XFA Signature Integrity broken ~25.001.20623
+  report_title: XFA Signature Integrity broken ~25.001.20623
+  report_text_excerpt: XFA Signature Integrity broken ~25.001.20623 Monthly I have to bill using a XFA-based PDF created by Adobe LifeCycle. This month I think after Update 25.001.20623 but only tried with Version 25.001.20693 signing the document does not work anymore all other JavaScript functions...
+  captured_at: '2026-12-13T03:42:09Z'
+  source_date: '2025-09-15'
+  target_release_date: '2025-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20693
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8177ba33f618792c5d67c7d375d25691b23010117b2d95374619ae6dc7d050c2
+  title_dedup_sha256: a1ff883c16920a7f3cd0ba3e83a1328c57d4aa4ab4bf8fe6ee0dca367400baad
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18413
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18413
+  parent_title: 'Qwen-Image-2.1 edit crashes on AMD ROCm: segfault in Qwen35VisionPatchEmbed conv3d (cudnn disabled + bias)'
+  report_title: 'Qwen-Image-2.1 edit crashes on AMD ROCm: segfault in Qwen35VisionPatchEmbed conv3d (cudnn disabled + bias)'
+  report_text_excerpt: 'Qwen-Image-2.1 edit crashes on AMD ROCm: segfault in Qwen35VisionPatchEmbed conv3d (cudnn disabled + bias) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-...'
+  captured_at: '2026-12-13T04:18:00Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...sabled) if you need help) ### Expected Behavior Made with aid of IA: ComfyUI 0.48.0 sets torch.backends.cudnn.enabled = False on AMD, so all convs run through ATen...'
+  excerpt_norm_sha256: 96a20d45e9f95cfece84da3eb20429fddab3944a560f6bf34a7bd1b8c376330f
+  title_dedup_sha256: a3fcd3633394605242f3cf468f6a023d0d3b071edc1e7ba72736c1b3e4c86d9b
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18416
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18416
+  parent_title: 'Z-Image fp8 checkpoints silently lose fp16 inference: torch.std() fails on fp8 inside the allow_fp16 probe'
+  report_title: 'Z-Image fp8 checkpoints silently lose fp16 inference: torch.std() fails on fp8 inside the allow_fp16 probe'
+  report_text_excerpt: 'Z-Image fp8 checkpoints silently lose fp16 inference: torch.std() fails on fp8 inside the allow_fp16 probe ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-...'
+  captured_at: '2026-12-13T04:18:00Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: core_version_untagged_build
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...ave been allowed fp16 inference. ### Steps to Reproduce Environment: ComfyUI v0.48.0-24-g6fe8a3463, PyTorch 2.9.0+cu130, RTX 2070 (sm_75, no bf16 support), 8 GB VRA...'
+  excerpt_norm_sha256: e5e13b4286e6342f05d2d41363a52dd5a8d5b9e179a605e922beab32cf9e16e5
+  title_dedup_sha256: 06be7b7100d643b67c3a33e7bb8e8c3f22a5e0858c4e6be157e7b6226e6c06a4
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18414
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18414
+  parent_title: 'TextGenerate fails with `AssertionError: Writable weights require prefetch` when started with `--disable-async-offload` (v0.48.0)'
+  report_title: 'TextGenerate fails with `AssertionError: Writable weights require prefetch` when started with `--disable-async-offload` (v0.48.0)'
+  report_text_excerpt: 'TextGenerate fails with `AssertionError: Writable weights require prefetch` when started with `--disable-async-offload` (v0.48.0) ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists Reproduced with `--disable-all-custom-nodes` and an empty...'
+  captured_at: '2026-12-13T04:18:00Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...ritable weights require prefetch` when started with `--disable-async-offload` (v0.48.0) ### Custom Node Testing - [x] I have tried disabling custom nodes and the iss...'
+  excerpt_norm_sha256: 88dcf07f9c083c8f8f68d962bb720515bf83556734583216d9e518d0db8fd317
+  title_dedup_sha256: c36901a7820f5bed3e1ad209d27adfe82bb5cb876dd2e1de4f2d8c2ffe479553
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18414
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18414
+  parent_title: 'TextGenerate fails with `AssertionError: Writable weights require prefetch` when started with `--disable-async-offload` (v0.48.0)'
+  report_title: 'TextGenerate fails with `AssertionError: Writable weights require prefetch` when started with `--disable-async-offload` (v0.48.0)'
+  report_text_excerpt: 'TextGenerate fails with `AssertionError: Writable weights require prefetch` when started with `--disable-async-offload` (v0.48.0) ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists Reproduced with `--disable-all-custom-nodes` and an empty...'
+  captured_at: '2026-12-13T04:18:00Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...equire prefetch ``` The same graph returns text when the flag is left out. On v0.47.0 it also worked with the flag set (that was with custom nodes loaded; I did not...'
+  excerpt_norm_sha256: 88dcf07f9c083c8f8f68d962bb720515bf83556734583216d9e518d0db8fd317
+  title_dedup_sha256: c36901a7820f5bed3e1ad209d27adfe82bb5cb876dd2e1de4f2d8c2ffe479553
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-13T04:21:06Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637747
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637747
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: ========== ENGLISCH ========== TITEL RTX 3070 Ti GPU hang while gaming (nvlddmkm 153 / LiveKernelEvent 141), even after DDU TEXT Hi everyone, my PC ran games without problems for years. Since around December 5th (Windows update and NVIDIA driver 621.47 on the same day) the...
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-11T08:11:48Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...problems for years. Since around December 5th (Windows update and NVIDIA driver 621.47 on the same day) the graphics card keeps hanging while gaming, for example in R...'
+  excerpt_norm_sha256: 36a58c121787fa44bc7670543bbe95ce229434c239ef9b373258a05f1e95e806
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637982
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637982
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-12T23:47:04Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Le...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637822
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637822
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: am writing to report an issue with my graphics card, a Galax GeForce RTX 5060 1-Click OC Teclab Lite 8GB GDDR7. I have been experiencing intermittent black screens and loss of video signal specifically during low-load scenarios, such as video playback (YouTube, Brave browser)...
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-11T19:54:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...2GB DDR4 - PSU: MSI 650W - OS: Windows 11 Home (Build 26100) - Driver Version: [621.47 WHQL] Troubleshooting already performed: - Performed a clean driver reinstalla...'
+  excerpt_norm_sha256: d5a512c6bfade0a4a5f921b33ab0f0526827c5fc059566b5d74b256d4cd9bddd
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637982
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637982
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-12T23:47:04Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...river Uninstaller) in Safe Mode. The leak persisted. 2. I tested driver version 617.42 (clean install via DDU) – the leak was still present. 3. I downgraded to driver...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637978
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637978
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: una basura estos controladores, desde que sacaron el hilo 621 llevan dando puros problemas, los unicos estables son el 617.42, los demas solo producen crasheos, recalentamientos y pantallas congeladas.
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-12T23:25:50Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ue sacaron el hilo 621 llevan dando puros problemas, los unicos estables son el 617.42, los demas solo producen crasheos, recalentamientos y pantallas congeladas.'
+  excerpt_norm_sha256: 1af7d9f9beadc90105e6dd980fb58e4246b624c77b4eba7ee3b82fa2cddd511b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637747
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637747
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: ========== ENGLISCH ========== TITEL RTX 3070 Ti GPU hang while gaming (nvlddmkm 153 / LiveKernelEvent 141), even after DDU TEXT Hi everyone, my PC ran games without problems for years. Since around December 5th (Windows update and NVIDIA driver 621.47 on the same day) the...
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-11T08:11:48Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...OS: Windows 11 26H2 Monitor: 1440p 165 Hz Already tried Rolled back to driver 617.42 Clean install with DDU in safe mode Checked temperatures during a crash: GPU 62...'
+  excerpt_norm_sha256: 36a58c121787fa44bc7670543bbe95ce229434c239ef9b373258a05f1e95e806
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3637982
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637982
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-13T04:57:20Z'
+  source_date: '2026-12-12T23:47:04Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...0 SUPER · OS: Windows 11 (64-bit) · Driver in question: 621.47 · Stable Driver: 610.88 (currently using) Issue Description: After installing driver 621.47, my system...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637982
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637982
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-12T23:47:04Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Le...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637822
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637822
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: am writing to report an issue with my graphics card, a Galax GeForce RTX 5060 1-Click OC Teclab Lite 8GB GDDR7. I have been experiencing intermittent black screens and loss of video signal specifically during low-load scenarios, such as video playback (YouTube, Brave browser)...
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-11T19:54:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...2GB DDR4 - PSU: MSI 650W - OS: Windows 11 Home (Build 26100) - Driver Version: [621.47 WHQL] Troubleshooting already performed: - Performed a clean driver reinstalla...'
+  excerpt_norm_sha256: d5a512c6bfade0a4a5f921b33ab0f0526827c5fc059566b5d74b256d4cd9bddd
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637747
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637747
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: ========== ENGLISCH ========== TITEL RTX 3070 Ti GPU hang while gaming (nvlddmkm 153 / LiveKernelEvent 141), even after DDU TEXT Hi everyone, my PC ran games without problems for years. Since around December 5th (Windows update and NVIDIA driver 621.47 on the same day) the...
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-11T08:11:48Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...problems for years. Since around December 5th (Windows update and NVIDIA driver 621.47 on the same day) the graphics card keeps hanging while gaming, for example in R...'
+  excerpt_norm_sha256: 36a58c121787fa44bc7670543bbe95ce229434c239ef9b373258a05f1e95e806
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637982
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637982
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-12T23:47:04Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...river Uninstaller) in Safe Mode. The leak persisted. 2. I tested driver version 617.42 (clean install via DDU) – the leak was still present. 3. I downgraded to driver...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637978
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637978
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: una basura estos controladores, desde que sacaron el hilo 621 llevan dando puros problemas, los unicos estables son el 617.42, los demas solo producen crasheos, recalentamientos y pantallas congeladas.
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-12T23:25:50Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ue sacaron el hilo 621 llevan dando puros problemas, los unicos estables son el 617.42, los demas solo producen crasheos, recalentamientos y pantallas congeladas.'
+  excerpt_norm_sha256: 1af7d9f9beadc90105e6dd980fb58e4246b624c77b4eba7ee3b82fa2cddd511b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637747
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637747
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: ========== ENGLISCH ========== TITEL RTX 3070 Ti GPU hang while gaming (nvlddmkm 153 / LiveKernelEvent 141), even after DDU TEXT Hi everyone, my PC ran games without problems for years. Since around December 5th (Windows update and NVIDIA driver 621.47 on the same day) the...
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-11T08:11:48Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...OS: Windows 11 26H2 Monitor: 1440p 165 Hz Already tried Rolled back to driver 617.42 Clean install with DDU in safe mode Checked temperatures during a crash: GPU 62...'
+  excerpt_norm_sha256: 36a58c121787fa44bc7670543bbe95ce229434c239ef9b373258a05f1e95e806
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3637982
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3637982
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Memory Leak in 621.47 (Released 12/1/26) (PoolMon NVRM/NvLE tags) Subject: Critical Kernel Memory Leak (Non-Paged Pool) in Driver 621.47 (nvlddmkm.sys / NVRM / NvLE tags) Description: Hello NVIDIA Support Team, I am writing to report a critical memory leak issue that occurs...'
+  captured_at: '2026-12-13T04:59:22Z'
+  source_date: '2026-12-12T23:47:04Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...0 SUPER · OS: Windows 11 (64-bit) · Driver in question: 621.47 · Stable Driver: 610.88 (currently using) Issue Description: After installing driver 621.47, my system...'
+  excerpt_norm_sha256: 60059c3b56a53a73b119ee9f999b7b4c7e0d9b6a2ebe00350d1fd2dca23bbc50
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
