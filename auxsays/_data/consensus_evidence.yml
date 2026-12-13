@@ -152789,3 +152789,628 @@ evidence:
   title_dedup_sha256: 14d88b9f40a76e8b1fbae608650f3033668a32765919374d941cf8797c9aee53
   issue_bucket: audio mixer or routing issues
   facts_rule_version: v1
+- id: acrobat-24-002-20759-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-2024-002-20759-crashing-often-on-windows-2019-serv
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20759
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/reader-2024-002-20759-crashing-often-on-windows-2019-server-1505585
+  parent_title: Reader 2024.002.20759 crashing often on Windows 2019 Server
+  report_title: Reader 2024.002.20759 crashing often on Windows 2019 Server
+  report_text_excerpt: 'Reader 2024.002.20759 crashing often on Windows 2019 Server Hello - hoping someone can help me. We are seeing multiple crahses of the Acrobat exe. I have enabled crash dumps in the registry and can provide them if needed. Here is the crash detail: ExceptionAddress: 5f8ed6d5...'
+  captured_at: '2026-12-13T20:48:11Z'
+  source_date: '2024-05-28'
+  target_release_date: '2024-05-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20759
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4a49a4657b53a17ec43b4dffd91aee5033e18e17c3b55c0e3d0e0d508fadaaea
+  title_dedup_sha256: c974ad7f2f280e4e02e26ade54e17088007faa187d536e076b152edd54111ed1
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100418-windows-11-recurring-tpm-error-0x80290
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates delivered through...'
+  captured_at: '2026-12-13T21:23:54Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca26911003dde52996d21bd02379e05579b29c9d31eb779eafe5b4f79ccc9a3b
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3637748
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:00:11Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The dis...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3637748
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:00:11Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...cted versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to remain off longer befor...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3637748
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:00:11Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...d. Affected versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to remain off long...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-14-nvidia-forum-comment-3637748
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:00:11Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...tablished. Affected versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to remain...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3637748
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:00:11Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...t yet established. Affected versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3637748
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:01:12Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The dis...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3637748
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:01:12Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...cted versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to remain off longer befor...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3637748
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:01:12Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...d. Affected versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to remain off long...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-14-nvidia-forum-comment-3637748
+  product_id: nvidia-studio-driver
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:01:12Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...tablished. Affected versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to remain...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3637748
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/studio-drivers/39/593973/urgent-studio-62147-rtx-5060-hdmi-wake-leaves-desktop-unusable-and-ctrlaltdel-goes-black/?comment=3637748
+  parent_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_title: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black'
+  report_text_excerpt: 'URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black The display repeatedly wakes from Windows display-off standby without deliberate input. On December 11, 2026, the issue escalated on Studio Driver 621.47 WHQL: after a spontaneous...'
+  captured_at: '2026-12-13T22:01:12Z'
+  source_date: '2026-12-11T08:17:39Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_both_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...t yet established. Affected versions (all NVIDIA Studio WHQL, not Game Ready): 617.42, 621.14, 621.24, 621.40 and 621.47. On 621.47 the monitor initially appeared to...'
+  excerpt_norm_sha256: 4cf0e33793b7496123c5522f57e7c46f21b9e9a7a3673aa8d260944a55557f5c
+  title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1

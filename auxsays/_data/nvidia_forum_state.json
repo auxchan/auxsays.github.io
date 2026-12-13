@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-13T04:56:48Z",
+    "at": "2026-12-13T21:59:30Z",
     "outcome": "ok",
-    "requests": 9
+    "requests": 11
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -109,38 +109,6 @@
         [
           3587314,
           1768428759
-        ]
-      ]
-    },
-    "586563": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "coverage": [],
-      "created": 1779883452,
-      "deferred": {
-        "first_deferred_at": "2026-12-11T23:00:19Z",
-        "queued_at": "2026-12-11T23:00:19Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
-      "first_read_at": "2026-11-22T20:46:51Z",
-      "gap_reasons": [],
-      "last_activity": 1793136765,
-      "last_read_at": "2026-11-22T20:46:51Z",
-      "staff": false,
-      "title": "latest 610.47 Studio driver.",
-      "title_versions": [
-        "610.47"
-      ],
-      "total_rows": 2,
-      "window": [
-        [
-          3631638,
-          1793136765
-        ],
-        [
-          3611247,
-          1779910667
         ]
       ]
     },
@@ -269,6 +237,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-13T21:59:30Z",
+        "queued_at": "2026-12-13T21:59:30Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -356,6 +330,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-13T21:59:30Z",
+        "queued_at": "2026-12-13T21:59:30Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -474,6 +454,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-13T21:59:30Z",
+        "queued_at": "2026-12-13T21:59:30Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -554,6 +540,12 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
+      "deferred": {
+        "first_deferred_at": "2026-12-13T21:59:30Z",
+        "queued_at": "2026-12-13T21:59:30Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1796931881,
@@ -678,7 +670,7 @@
         "first_deferred_at": "2026-12-13T04:56:48Z",
         "queued_at": "2026-12-13T04:56:48Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
@@ -801,12 +793,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-12-12T12:58:36Z",
-        "queued_at": "2026-12-12T12:58:36Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -981,12 +967,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-12T12:58:36Z",
-        "queued_at": "2026-12-12T12:58:36Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1267,12 +1247,6 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-12T12:58:36Z",
-        "queued_at": "2026-12-12T12:58:36Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1422,7 +1396,7 @@
         "first_deferred_at": "2026-12-13T04:56:48Z",
         "queued_at": "2026-12-13T04:56:48Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1449,6 +1423,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-13T21:59:30Z",
+        "queued_at": "2026-12-13T21:59:30Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1797119224,
@@ -1597,7 +1577,7 @@
         "first_deferred_at": "2026-12-13T04:56:48Z",
         "queued_at": "2026-12-13T04:56:48Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1648,19 +1628,18 @@
     "593973": {
       "community_id": 39,
       "community_slug": "studio-drivers",
+      "coverage": [],
       "created": 1796977059,
-      "deferred": {
-        "first_deferred_at": "2026-12-11T23:00:19Z",
-        "queued_at": "2026-12-11T23:00:19Z",
-        "reason": "thread_cap",
-        "times_deferred": 3
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-13T21:59:58Z",
+      "gap_reasons": [],
+      "last_activity": 1796977059,
+      "last_read_at": "2026-12-13T21:59:58Z",
       "staff": false,
       "title": "URGENT: Studio 621.47: RTX 5060 HDMI wake leaves desktop unusable and Ctrl+Alt+Del goes black",
       "title_versions": [
         "621.47"
       ],
+      "total_rows": 0,
       "window": []
     }
   }

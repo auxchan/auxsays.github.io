@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-13T03:14:47Z'
+  captured_at: '2026-12-13T20:22:53Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1026,7 +1026,7 @@ reports:
   window_start: '2020-05-12'
   window_version: 20.009.20063
 - attribution_state: not_established
-  captured_at: '2026-09-09T03:32:08Z'
+  captured_at: '2026-12-13T20:22:53Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2102,6 +2102,26 @@ reports:
   window_end: '2023-11-14'
   window_start: '2023-10-17'
   window_version: 23.006.20360
+- attribution_state: not_established
+  captured_at: '2026-12-13T20:48:11Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.003.20244|23.003.20244
+  report_date: '2023-08-07'
+  report_excerpt: Adobe Acrobat Reader printing jibberish Okay, I have been waiting for someone to post
+    the problem, I am sure that I am not the only one. Recently (2-3 weeks) I have been getting clients
+    reporting that their PDF prints are jibberish, they display fine, but when printing to ANY...
+  report_id: adobe-acrobat-reader:0676d135397a47bd
+  report_title: Adobe Acrobat Reader printing jibberish
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-printing-jibberish-1284402
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.003.20244
+  window_end: '2023-08-08'
+  window_start: '2023-07-11'
+  window_version: 23.003.20244
 - attribution_state: not_established
   captured_at: '2026-12-04T01:41:07Z'
   classification: recent_report
