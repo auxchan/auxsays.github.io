@@ -4,11 +4,11 @@
 schema_version: 1
 rule_version: provisional-assessment-7
 fingerprint_rule: assessment-inputs-2
-generated_at: '2026-12-13T03:24:52Z'
-source_commit: 7d87f8e2fd3f7410bb35edb3f3509ea558e94acd
+generated_at: '2026-12-13T21:58:26Z'
+source_commit: a6b4d155193be50e466548c7dce969a305d0f98c
 pages:
 - page: blackmagic-davinci|20.3.2|
-  fingerprint: sha256:df53cb9544c7aeb9fbad95c08a06ed2c93d741963bca9bb4ad1d72752ca7252e
+  fingerprint: sha256:f7891bb4b4370010ac0efc73601b4507ec79451261b2b68b6eab48a455d02bbd
   reports: 31
   verdict: ''
   scope: ''
@@ -22,13 +22,13 @@ pages:
     Severity and data loss: 'Not established. The failure described is not established for any report from a source whose reading is validated. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 31. The reading of that statement is not validated for forum and reddit sources, so their silence is not read as ''no regression''.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: 'Newest accepted report for this product collected 2026-11-05; the evidence store''s newest 2026-12-12: collection is stale (more than 14 days behind), so this assessment does not relax on it. The failure is established for 0 of 31 separate reports.'
+    Collection health: 'Newest accepted report for this product collected 2026-11-05; the evidence store''s newest 2026-12-13: collection is stale (more than 14 days behind), so this assessment does not relax on it. The failure is established for 0 of 31 separate reports.'
   recommendation: ''
   body: ''
-  retained: Collection for this product has added no accepted report since 2026-11-05, while the evidence store was collected up to 2026-12-12, so newer reports may be missing; AUXSAYS keeps its temporary volume-based precaution rather than relax on old evidence.
+  retained: Collection for this product has added no accepted report since 2026-11-05, while the evidence store was collected up to 2026-12-13, so newer reports may be missing; AUXSAYS keeps its temporary volume-based precaution rather than relax on old evidence.
   other_setups: ''
 - page: blackmagic-davinci|21|
-  fingerprint: sha256:a0bd2056aa8cf814c64ee7a3af5cde97d5d0117d9f58c704405f7ac555fd26d7
+  fingerprint: sha256:0652ea2e6105711825acb38597029865d4af674169d33cdba6df481435a5db3d
   reports: 49
   verdict: ''
   scope: ''
@@ -42,13 +42,13 @@ pages:
     Severity and data loss: 'Not established. The failure described is not established for any report from a source whose reading is validated. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 49. The reading of that statement is not validated for reddit sources, so their silence is not read as ''no regression''.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: 'Newest accepted report for this product collected 2026-11-05; the evidence store''s newest 2026-12-12: collection is stale (more than 14 days behind), so this assessment does not relax on it. The failure is established for 0 of 49 separate reports.'
+    Collection health: 'Newest accepted report for this product collected 2026-11-05; the evidence store''s newest 2026-12-13: collection is stale (more than 14 days behind), so this assessment does not relax on it. The failure is established for 0 of 49 separate reports.'
   recommendation: ''
   body: ''
-  retained: Collection for this product has added no accepted report since 2026-11-05, while the evidence store was collected up to 2026-12-12, so newer reports may be missing; AUXSAYS keeps its temporary volume-based precaution rather than relax on old evidence.
+  retained: Collection for this product has added no accepted report since 2026-11-05, while the evidence store was collected up to 2026-12-13, so newer reports may be missing; AUXSAYS keeps its temporary volume-based precaution rather than relax on old evidence.
   other_setups: ''
 - page: microsoft-windows-11|25H2|26200.7462
-  fingerprint: sha256:e413b472c58e12474dc2087aa786de521a32703ce6d0e44142fec45a8593bb5b
+  fingerprint: sha256:3822beb8f5a57fd227653724da2406dad30f31cc0eb21f06d5e26147b8088149
   reports: 48
   verdict: ''
   scope: ''
@@ -63,13 +63,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 27; not named: 21. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 0 of 48 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 0 of 48 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 48 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: microsoft-windows-11|25H2|26200.7623
-  fingerprint: sha256:c14947181f11daa2a015b60a9c636ac98cc629abc06e6d3e5412c6b17dd87af3
+  fingerprint: sha256:4b3bd5da85906cac37491a437dd7dbdffbdcd65472f411502b8d70e04ce42874
   reports: 40
   verdict: ''
   scope: ''
@@ -84,13 +84,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 20; not named: 20. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 0 of 40 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 0 of 40 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 40 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: microsoft-windows-11|25H2|26200.7840
-  fingerprint: sha256:b0f89540f9b2e8c96907e74d0af137cfb19fe5e7cd8fa5e449cf6c2637c13f88
+  fingerprint: sha256:65974f285a6ce4d081557fc13a054a0d1cba799d3ae9ad7d0a95ecbd268f302a
   reports: 33
   verdict: ''
   scope: ''
@@ -105,13 +105,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 16; not named: 17. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 0 of 33 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 0 of 33 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 33 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: microsoft-windows-11|26H2|26300.9974
-  fingerprint: sha256:2da73967af291a29b4361ca4320367f92dbad5576df7f69d86518cd224c4a7fb
+  fingerprint: sha256:787a4a1a8fd522b14826790fc15f78df3dd722ab8faca8b321a67689558a5198
   reports: 44
   verdict: ''
   scope: ''
@@ -126,13 +126,13 @@ pages:
     Affected setups: 'Operating system named by the report or its tracker record: Windows 30; not named: 14. This is where problems were reported, not a measure of which systems are affected.'
     Maintainer response: 'Not established for this page. AUXSAYS holds no maintainer record for these reports: their sources publish none, or AUXSAYS does not read one yet.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 0 of 44 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 0 of 44 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 0 of the 44 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for microsoft sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.1|
-  fingerprint: sha256:69fd5bc5039d3b433f2591a6293782fd84676a02dded3fce2e9bbbe0438c4172
+  fingerprint: sha256:e016c349a6a8c5f1c8cf42d29d5dbfded74ef515145f8a748e7824fba24f0b30
   reports: 43
   verdict: ''
   scope: ''
@@ -145,17 +145,17 @@ pages:
     Recurring problems: 'Failure modes established from the reports'' own text for 5 of 43: crashes 5. A shared failure mode is not proof of one shared defect. Evidence classes: failures not shown to recur 5 (the failure of 38 of 43 reports is unknown); not classified 38 of 43 (failure not established).'
     Severity and data loss: 'Blocking failures (crash, hang, failed start or install, system failure, data loss): 5; a feature degraded: 0; not established: 38. Data loss is stated in 0. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 43. The reading of that statement is not validated for forum and tracker sources, so their silence is not read as ''no regression''.'
     Affected setups: 'Operating system named by the report or its tracker record: Windows 24, macOS 5, Linux 10; not named: 4. This is where problems were reported, not a measure of which systems are affected.'
-    Maintainer response: 'What the tracker shows for the 42 accepted reports with a current record: confirmed as a defect: 2 (labelled a regression: 0; still open: 2; closed as completed by another account: 0; closed another way: 0); closed by its own reporter: 5; closed as a duplicate: 1; closed administratively (not planned with no stated cause, or for inactivity): 19; closed as completed by another account with no maintainer label (what was done is not stated): 3; open with a maintainer label but not confirmed: 0; open without a maintainer label: 12. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 1 of 43. Tracker records read between 2026-12-10 and 2026-12-12.'
+    Maintainer response: 'What the tracker shows for the 42 accepted reports with a current record: confirmed as a defect: 2 (labelled a regression: 0; still open: 2; closed as completed by another account: 0; closed another way: 0); closed by its own reporter: 5; closed as a duplicate: 1; closed administratively (not planned with no stated cause, or for inactivity): 19; closed as completed by another account with no maintainer label (what was done is not stated): 3; open with a maintainer label but not confirmed: 0; open without a maintainer label: 12. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 1 of 43. Tracker records read between 2026-12-11 and 2026-12-13.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels.'
     Fixes and open problems: 'Confirmed and still open (unresolved): 2; confirmed and closed as completed by an account other than the reporter: 0. The tracker does not name the release that contains a fix, and a fix is not assumed to carry into a later release.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 5 of 43 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 5 of 43 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 5 of the 43 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.2|
-  fingerprint: sha256:332f074f1d89816a6640d7a379eaa20756ddc877b0bc658e65d9a2f418b0e0fb
-  reports: 102
+  fingerprint: sha256:f0c6a5b8bec5330f00862f6dd25d050eba1450ffd82e6f08e8259a23f8d9cbda
+  reports: 103
   verdict: ''
   scope: ''
   basis: ''
@@ -163,20 +163,20 @@ pages:
   page_wide: false
   version_conflicts: []
   lines:
-    Independent corroboration: '102 separate reports (one per report link; reports with identical text are one reporter). Failure modes reported by more than one separate report: crashes (6).'
-    Recurring problems: 'Failure modes established from the reports'' own text for 6 of 102: crashes 6. A shared failure mode is not proof of one shared defect. Evidence classes: failures not shown to recur 6 (the failure of 96 of 102 reports is unknown); not classified 96 of 102 (failure not established).'
-    Severity and data loss: 'Blocking failures (crash, hang, failed start or install, system failure, data loss): 6; a feature degraded: 0; not established: 96. Data loss is stated in 0. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 102. The reading of that statement is not validated for forum and tracker sources, so their silence is not read as ''no regression''.'
-    Affected setups: 'Operating system named by the report or its tracker record: Windows 49, macOS 17, Linux 22; not named: 14. This is where problems were reported, not a measure of which systems are affected.'
-    Maintainer response: 'What the tracker shows for the 98 accepted reports with a current record: confirmed as a defect: 4 (labelled a regression: 0; still open: 2; closed as completed by another account: 2; closed another way: 0); closed by its own reporter: 4; closed as a duplicate: 5; closed administratively (not planned with no stated cause, or for inactivity): 36; closed as completed by another account with no maintainer label (what was done is not stated): 10; open with a maintainer label but not confirmed: 0; open without a maintainer label: 39. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 4 of 102. Tracker records read between 2026-12-10 and 2026-12-12.'
+    Independent corroboration: '103 separate reports (one per report link; reports with identical text are one reporter). Failure modes reported by more than one separate report: crashes (6).'
+    Recurring problems: 'Failure modes established from the reports'' own text for 6 of 103: crashes 6. A shared failure mode is not proof of one shared defect. Evidence classes: failures not shown to recur 6 (the failure of 97 of 103 reports is unknown); not classified 97 of 103 (failure not established).'
+    Severity and data loss: 'Blocking failures (crash, hang, failed start or install, system failure, data loss): 6; a feature degraded: 0; not established: 97. Data loss is stated in 0. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 103. The reading of that statement is not validated for forum and tracker sources, so their silence is not read as ''no regression''.'
+    Affected setups: 'Operating system named by the report or its tracker record: Windows 49, macOS 17, Linux 22; not named: 15. This is where problems were reported, not a measure of which systems are affected.'
+    Maintainer response: 'What the tracker shows for the 98 accepted reports with a current record: confirmed as a defect: 4 (labelled a regression: 0; still open: 2; closed as completed by another account: 2; closed another way: 0); closed by its own reporter: 4; closed as a duplicate: 5; closed administratively (not planned with no stated cause, or for inactivity): 36; closed as completed by another account with no maintainer label (what was done is not stated): 10; open with a maintainer label but not confirmed: 0; open without a maintainer label: 39. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 5 of 103. Tracker records read between 2026-12-11 and 2026-12-13.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels. Confirmed resolutions: 2 confirmed reports were closed as completed by an account other than the reporter; the tracker does not name the release that contains the fix, so it is not assumed in this version.'
     Fixes and open problems: 'Confirmed and still open (unresolved): 2; confirmed and closed as completed by an account other than the reporter: 2. The tracker does not name the release that contains a fix, and a fix is not assumed to carry into a later release. Version conflicts, weighed with their provenance and not removed: issue 13436 (filed against an earlier version: 32.0.4; a confirmed problem still present here, not introduced by this version). The tracker''s milestone is not read. A report that is about another version leaves this count only through the audited withdrawal path.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 6 of 102 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 6 of 103 separate reports.
   recommendation: ''
   body: ''
-  retained: The failure described is established for 6 of the 102 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
+  retained: The failure described is established for 6 of the 103 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.2.2|
-  fingerprint: sha256:5be65e415936b1fab52f522d44d7d4e52eed898305948707f211612342492f59
+  fingerprint: sha256:4c46e7f66139e1be53379ec276cdd5994268bf1c3dc1b5b066afb8231d192810
   reports: 58
   verdict: ''
   scope: ''
@@ -189,16 +189,16 @@ pages:
     Recurring problems: 'Failure modes established from the reports'' own text for 4 of 58: crashes 4. A shared failure mode is not proof of one shared defect. Evidence classes: failures not shown to recur 4 (the failure of 54 of 58 reports is unknown); not classified 54 of 58 (failure not established).'
     Severity and data loss: 'Blocking failures (crash, hang, failed start or install, system failure, data loss): 4; a feature degraded: 0; not established: 54. Data loss is stated in 0. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 0; not established: 58. The reading of that statement is not validated for forum and tracker sources, so their silence is not read as ''no regression''.'
     Affected setups: 'Operating system named by the report or its tracker record: Windows 25, macOS 16, Linux 7; not named: 10. This is where problems were reported, not a measure of which systems are affected.'
-    Maintainer response: 'What the tracker shows for the 49 accepted reports with a current record: confirmed as a defect: 3 (labelled a regression: 0; still open: 2; closed as completed by another account: 1; closed another way: 0); closed by its own reporter: 2; closed as a duplicate: 5; closed administratively (not planned with no stated cause, or for inactivity): 12; closed as completed by another account with no maintainer label (what was done is not stated): 2; open with a maintainer label but not confirmed: 1; open without a maintainer label: 24. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 9 of 58. Tracker records read between 2026-12-10 and 2026-12-12.'
+    Maintainer response: 'What the tracker shows for the 49 accepted reports with a current record: confirmed as a defect: 3 (labelled a regression: 0; still open: 2; closed as completed by another account: 1; closed another way: 0); closed by its own reporter: 2; closed as a duplicate: 5; closed administratively (not planned with no stated cause, or for inactivity): 12; closed as completed by another account with no maintainer label (what was done is not stated): 2; open with a maintainer label but not confirmed: 1; open without a maintainer label: 24. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 9 of 58. Tracker records read between 2026-12-11 and 2026-12-13.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels. Confirmed resolutions: 1 confirmed report was closed as completed by an account other than the reporter; the tracker does not name the release that contains the fix, so it is not assumed in this version.'
     Fixes and open problems: 'Confirmed and still open (unresolved): 2; confirmed and closed as completed by an account other than the reporter: 1. The tracker does not name the release that contains a fix, and a fix is not assumed to carry into a later release.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 4 of 58 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 4 of 58 separate reports.
   recommendation: ''
   body: ''
   retained: The failure described is established for 4 of the 58 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|33.0.1|
-  fingerprint: sha256:1b7160e216461f8113ad0c43dfcc0f69c36fcba1f77c511a52851514edd9bb13
+  fingerprint: sha256:059ee3f113b5d2937aa2d06b05a4d614a1f9ec866fc3aab7a3d5d1c15842b2ee
   reports: 55
   verdict: WAIT
   scope: if you use macOS
@@ -211,10 +211,10 @@ pages:
     Recurring problems: 'Failure modes established from the reports'' own text for 5 of 55: crashes 5. A shared failure mode is not proof of one shared defect. Evidence classes: configuration-specific problems 3 (issue 14118 (a degraded feature; Windows, named by the one reporter only); issue 14144 (a degraded feature; Windows, named by the one reporter only); issue 14163 (a degraded feature; macOS; closed as completed by an account other than the reporter, a fix not assumed in this version)); failures not shown to recur 5 (the failure of 50 of 55 reports is unknown); not classified 47 of 55 (failure not established; 3 more with no established failure are placed by their regression).'
     Severity and data loss: 'Blocking failures (crash, hang, failed start or install, system failure, data loss): 5; a feature degraded: 0; not established: 50. Data loss is stated in 0. Stated as beginning with this version by the report itself or confirmed as a regression by its tracker record: 3; not established: 52. The reading of that statement is not validated for forum and tracker sources, so their silence is not read as ''no regression''. Regressions of this version: issue 14118 (a degraded feature; Windows, named by the one reporter only), issue 14144 (a degraded feature; Windows, named by the one reporter only) and issue 14163 (a degraded feature; macOS; closed as completed by an account other than the reporter, a fix not assumed in this version). Deciding no WAIT by itself: issue 14118 (not blocking; only its reporter names Windows); issue 14144 (not blocking; only its reporter names Windows).'
     Affected setups: 'Operating system named by the report or its tracker record: Windows 25, macOS 8, Linux 5; not named: 17. This is where problems were reported, not a measure of which systems are affected.'
-    Maintainer response: 'What the tracker shows for the 41 accepted reports with a current record: confirmed as a defect: 6 (labelled a regression: 3; still open: 4; closed as completed by another account: 2; closed another way: 0); closed by its own reporter: 2; closed as a duplicate: 1; closed administratively (not planned with no stated cause, or for inactivity): 13; closed as completed by another account with no maintainer label (what was done is not stated): 5; open with a maintainer label but not confirmed: 0; open without a maintainer label: 14. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 14 of 55. Tracker records read between 2026-12-10 and 2026-12-12.'
+    Maintainer response: 'What the tracker shows for the 41 accepted reports with a current record: confirmed as a defect: 6 (labelled a regression: 3; still open: 4; closed as completed by another account: 2; closed another way: 0); closed by its own reporter: 2; closed as a duplicate: 1; closed administratively (not planned with no stated cause, or for inactivity): 13; closed as completed by another account with no maintainer label (what was done is not stated): 5; open with a maintainer label but not confirmed: 0; open without a maintainer label: 14. A closure is not a resolution and no dismissal counts as positive evidence; a closure by another account does not show that a maintainer was involved. Accepted reports without a current record: 14 of 55. Tracker records read between 2026-12-11 and 2026-12-13.'
     Positive outcomes: 'Successful installations: not established. No source AUXSAYS reads records one, and a closed or dismissed report, or a lack of complaints, is not one. Resolutions the reporters write in their own words are not read: that reading is not validated on blind labels. Confirmed resolutions: 2 confirmed reports were closed as completed by an account other than the reporter; the tracker does not name the release that contains the fix, so it is not assumed in this version.'
     Fixes and open problems: 'Confirmed and still open (unresolved): 4; confirmed and closed as completed by an account other than the reporter: 2. The tracker does not name the release that contains a fix, and a fix is not assumed to carry into a later release.'
-    Collection health: Newest accepted report for this product collected 2026-12-12; the evidence store's newest 2026-12-12. The failure is established for 5 of 55 separate reports.
+    Collection health: Newest accepted report for this product collected 2026-12-13; the evidence store's newest 2026-12-13. The failure is established for 5 of 55 separate reports.
   recommendation: 'WAIT if you use macOS. Provisional assessment of 55 separate accepted reports: the project''s maintainers have confirmed 1 regression introduced in this version: issue 14163 (a degraded feature; macOS; closed as completed by an account other than the reporter, a fix not assumed in this version). Other setups, unless a reviewed finding on this page names them: The failure described is established for 5 of the 55 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS makes no recommendation from them. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there. Maintainer decisions, where a tracker records them, are weighed as supplementary evidence; unknown dimensions stay unknown and are listed below.'
   body: '55 accepted patch-specific problem reports. The project''s maintainers have confirmed 1 regression introduced in this version: issue 14163 (a degraded feature; macOS; closed as completed by an account other than the reporter, a fix not assumed in this version). AUXSAYS recommends delaying this version on an affected setup unless you need its changes. Other setups, unless a reviewed finding on this page names them: The failure described is established for 5 of the 55 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS makes no recommendation from them. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there. This is a provisional assessment of the reports; it does not establish how likely the problem is on your system. A newer version is not necessarily safer.'
   retained: 'The failure described is established for 5 of the 55 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there. Regressions of this version found and covered by this precaution: issue 14118 (a degraded feature; Windows, named by the one reporter only), issue 14144 (a degraded feature; Windows, named by the one reporter only) and issue 14163 (a degraded feature; macOS; closed as completed by an account other than the reporter, a fix not assumed in this version).'
