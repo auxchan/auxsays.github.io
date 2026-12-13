@@ -151399,3 +151399,1393 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-20-006-20042-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-2020-006-20042-search-not-working-124
+  product_id: adobe-acrobat-pro
+  update_version: 20.006.20042
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-2020-006-20042-search-not-working-1246100
+  parent_title: Adobe Acrobat Pro DC (2020.006.20042) Search Not Working
+  report_title: Adobe Acrobat Pro DC (2020.006.20042) Search Not Working
+  report_text_excerpt: Adobe Acrobat Pro DC (2020.006.20042) Search Not Working Just recently, the search function in Adobe Acrobat Pro DC ( version 2020.006.20042) stopped working. It was working a day or so ago. One one file, I searched on the word and I found there were matches but when I chose...
+  captured_at: '2026-12-13T13:22:28Z'
+  source_date: '2020-04-15'
+  target_release_date: '2020-03-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.006.20042
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5167f0f36c7bbfedb4869515fe9625e932fc2b648f20a385d4fdfab5c66ba7f1
+  title_dedup_sha256: 65912d282b3689666e4eaf895f1b42a875b2831bf916dcdbb51f281e379bd0a6
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20623-adobe-community-bug-report-https-community-adobe-com-questions-9-xfa-signature-integrity-broken-25-001-20623-1304578
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20623
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/xfa-signature-integrity-broken-25-001-20623-1304578
+  parent_title: XFA Signature Integrity broken ~25.001.20623
+  report_title: XFA Signature Integrity broken ~25.001.20623
+  report_text_excerpt: XFA Signature Integrity broken ~25.001.20623 Monthly I have to bill using a XFA-based PDF created by Adobe LifeCycle. This month I think after Update 25.001.20623 but only tried with Version 25.001.20693 signing the document does not work anymore all other JavaScript functions...
+  captured_at: '2026-12-13T13:52:11Z'
+  source_date: '2025-09-15'
+  target_release_date: '2025-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20623
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8177ba33f618792c5d67c7d375d25691b23010117b2d95374619ae6dc7d050c2
+  title_dedup_sha256: a1ff883c16920a7f3cd0ba3e83a1328c57d4aa4ab4bf8fe6ee0dca367400baad
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18421
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18421
+  parent_title: 'ACE Music v1 Flash: error when using --use-ck-attention'
+  report_title: 'ACE Music v1 Flash: error when using --use-ck-attention'
+  report_text_excerpt: 'ACE Music v1 Flash: error when using --use-ck-attention ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-...'
+  captured_at: '2026-12-13T14:21:20Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...Nov 25 2026, 18:13:16) [GCC 13.3.0] [2026-12-13 09:51:40.561] ComfyUI version: 0.48.0 [2026-12-13 09:51:40.561] comfy-aimdo version: 0.6.2 [2026-12-13 09:51:40.561]...'
+  excerpt_norm_sha256: 1a002dadf62111c4b700313fe849fcd730ca395b37eb3daef2c5d36059555a35
+  title_dedup_sha256: a003e10c367f2ea4efe8fcac02757e5c9a25dcd2b3295a2bd8c0f6db6d8047ea
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-13T14:24:42Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100350-question-6100350
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100350/install-error-0x800f0831-during-windows-11-pro-upd
+  parent_title: install error 0x800f0831 during windows 11 pro update for "2026-12 Update (KB5143899) (26300.10253)" - Microsoft Q&A
+  report_title: install error 0x800f0831 during windows 11 pro update for "2026-12 Update (KB5143899) (26300.10253)" - Microsoft Q&A
+  report_text_excerpt: install error 0x800f0831 during windows 11 pro update for "2026-12 Update (KB5143899) (26300.10253)" - Microsoft Q&A install error 0x800f0831 during windows 11 pro update for "2026-12 Update (KB5143899) (26300.10253)"
+  captured_at: '2026-12-13T14:38:29Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2acb91cdeefc77c6c32118967d1fd79300110483b08d67afda84c4c832faeb72
+  title_dedup_sha256: e3589823489da252449654ea67cc4689fa69d32bc54994d6ab1382d91414e323
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100293-question-6100293
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100293/microsoft-military-family-365-outlook-will-not-ope
+  parent_title: Microsoft Military Family 365 Outlook will not open after downloading and installing 2026-12 Update (KB5143899) (26300.10253). - Microsoft Q&A
+  report_title: Microsoft Military Family 365 Outlook will not open after downloading and installing 2026-12 Update (KB5143899) (26300.10253). - Microsoft Q&A
+  report_text_excerpt: Microsoft Military Family 365 Outlook will not open after downloading and installing 2026-12 Update (KB5143899) (26300.10253). - Microsoft Q&A About 0400 EST this morning after staring up my desktop I saw the notice to download and install "2026-12 Update (KB5143899)...
+  captured_at: '2026-12-13T14:38:29Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 32ac09b9821b4df7b21cb2a0b0496e9764ad0ad25badc47b5247f4cc2eb29517
+  title_dedup_sha256: 9314ab43e735dee465f7a42e63a4c78b4ff5c33d030d8a81cbd3443bb15b8b51
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099972-question-6099972
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099972/windows-11-26h2-update-failures-kb5132057-0x800f09
+  parent_title: Windows 11 26H2 – Update failures KB5132057 (0x800f0989), KB5135566 (0x800736b3) and DISM repair error 0x800f0915 - Microsoft Q&A
+  report_title: Windows 11 26H2 – Update failures KB5132057 (0x800f0989), KB5135566 (0x800736b3) and DISM repair error 0x800f0915 - Microsoft Q&A
+  report_text_excerpt: Windows 11 26H2 – Update failures KB5132057 (0x800f0989), KB5135566 (0x800736b3) and DISM repair error 0x800f0915 - Microsoft Q&A Hello everyone, I am experiencing recurring Windows Update installation failures and have recently discovered that the problem started earlier than...
+  captured_at: '2026-12-13T14:39:58Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 40e0d59125c8a74730af2ae9c5d293202c0f7be7c00a8345e5c1b01f01639d0b
+  title_dedup_sha256: bddc7065129370708680c3ab4739d40014f2bf7c76974a8cc4f8b6efa28f476c
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100418-question-6100418
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100418/windows-11-recurring-tpm-error-0x8029040e-after-bi
+  parent_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_title: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11: Recurring TPM error 0x8029040E after BIOS update, Teams and Minecraft Education authentication failures, DISM 0x800F0915 - Microsoft Q&A Hello everyone, I am experiencing a recurring and complex Windows 11 authentication issue following automatic BIOS updates...'
+  captured_at: '2026-12-13T14:39:58Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 68d924ad8e9c7248ca2fc2c1eb66a69d92272491cdee40c2ed419daf9d2b68d8
+  title_dedup_sha256: 90910a665e1d30cfb0276fc4457fc4d83b406305256a363707a231375965e429
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: obs-studio-32-1-2-obs-forum-thread-196156
+  product_id: obs-studio
+  update_version: 32.1.2
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/nvidia-audio-effects-noise-removal-filter-is-broken-after-restarting-obs.196156/
+  parent_title: NVIDIA Audio Effects noise removal filter is broken after restarting OBS
+  report_title: NVIDIA Audio Effects noise removal filter is broken after restarting OBS
+  report_text_excerpt: noise removal filter while OBS is already running. Testing I've already done - Tested OBS 32.1.2 and 32.2.2. - NVIDIA Audio Effects SDK is detected successfully. - Confirmed denoiser_48k.trtpkg exists. - Tested different NVIDIA Noise Removal methods. - Changing filter settings do
+  captured_at: '2026-12-13T15:19:33Z'
+  source_date: '2026-08-20'
+  patch_version_matched: true
+  matched_version: 32.1.2
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 5c0b2af22cf1ecdb7bc3c8001820ad3f55ab5c25720adcf98e91f29393a42289
+  title_dedup_sha256: 14d88b9f40a76e8b1fbae608650f3033668a32765919374d941cf8797c9aee53
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
