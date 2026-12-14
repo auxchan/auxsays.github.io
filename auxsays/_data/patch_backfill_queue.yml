@@ -116,9 +116,7 @@
   source_label: Figma release notes
   documented_update_count: 239
   coverage_state: documented
-  backfill_status: queued
-  backfill_executor: official_ingest_lane
-  backfill_blocker: records_deferred
+  backfill_status: complete
 - product_id: canva
   company_id: canva
   product_name: Canva
