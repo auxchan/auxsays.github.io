@@ -17,8 +17,8 @@ update_version: GPT-6.3 Astra in GitHub Copilot
 update_logo_text: GIT
 update_published_at: '2026-12-12T00:36:06Z'
 update_last_checked: '2026-12-12T09:00:45Z'
-source_last_checked: '2026-12-13T17:00:27Z'
-official_body_last_checked: '2026-12-13T17:00:27Z'
+source_last_checked: '2026-12-13T23:56:47Z'
+official_body_last_checked: '2026-12-13T23:56:47Z'
 record_last_updated: '2026-12-12T09:00:45Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -82,11 +82,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-12T09:00:45Z'
-  url: https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
-  status: captured-from-rss-feed
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-12T14:47:59Z'
   url: https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
   status: captured-from-rss-feed
@@ -103,6 +98,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-13T17:00:27Z'
+  url: https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-13T23:56:47Z'
   url: https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
   status: captured-from-rss-feed
   body_captured: true
