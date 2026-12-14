@@ -153536,3 +153536,1437 @@ evidence:
   title_dedup_sha256: 70850cb72dafe23580f0f3639a9f9ec54cdf01ac7cb06c570e3b7c0bc1bac6b0
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-19-012-20035-adobe-community-bug-report-https-community-adobe-com-questions-9-text-recognition-not-working-1238239
+  product_id: adobe-acrobat-pro
+  update_version: 19.012.20035
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/text-recognition-not-working-1238239
+  parent_title: Text Recognition not working
+  report_title: Text Recognition not working
+  report_text_excerpt: '...run Adobe Cleaner multiple times, and nothing fixes the issue. I''m on the latest version (2019.012.20035) of Adobe Acrobat DC, have a Intel(R) Core TIM i7-6700HQ CPU @ 2.60GHz processor, have 8 GB of RAM. I am using Windows 10 Pro (1903 - the latest version, build...'
+  captured_at: '2026-12-14T14:44:39Z'
+  source_date: '2019-07-15'
+  target_release_date: '2019-06-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20035
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5a18da216208462039a24291c6d91074987b8bfeeb200c8e04d3c5d3db969408
+  title_dedup_sha256: 5d69f66a23ee3bcd4cc5f8035f31baf7d27aa1a8814cbe6e5c3f6dde5e7b9036
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-26-003-22210-incorrectly-marks-an-existing
+  product_id: adobe-acrobat-reader
+  update_version: 26.003.22210
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-26-003-22210-incorrectly-marks-an-existing-digital-signature-as-invalid-after-adding-a-second-signature-the-same-pdf-validates-correctly-in-version-26-002-21901-is-this-a-known-regression-1660332
+  parent_title: Acrobat Reader 26.003.22210 incorrectly marks an existing digital signature as invalid after adding a second signature. The same PDF validates correctly in version 26.002.21901. Is this a known regression?
+  report_title: Acrobat Reader 26.003.22210 incorrectly marks an existing digital signature as invalid after adding a second signature. The same PDF validates correctly in version 26.002.21901. Is this a known regression?
+  report_text_excerpt: Acrobat Reader 26.003.22210 incorrectly marks an existing digital signature as invalid after adding a second signature. The same PDF validates correctly in version 26.002.21901. Is this a known regression? Hello, I have encountered a possible regression in digital signature...
+  captured_at: '2026-12-14T15:08:59Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22210
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f54d1c1a02fc23ebc2c1d7408f132d16dd1c5fb1dc0a9cb9aca64553d7fb3503
+  title_dedup_sha256: ed23b79ad0ee7ea3c45d514537ddae5906c53c5c215c6cd985a860015ad22123
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18445
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18445
+  parent_title: Qwen-Image 2.1 MXFP8 batch 4 decodes to flat gray noise with async offload (INT8 control clean; separate aimdo malloc_graph crash)
+  report_title: Qwen-Image 2.1 MXFP8 batch 4 decodes to flat gray noise with async offload (INT8 control clean; separate aimdo malloc_graph crash)
+  report_text_excerpt: 'Qwen-Image 2.1 MXFP8 batch 4 decodes to flat gray noise with async offload (INT8 control clean; separate aimdo malloc_graph crash) > This is a controlled follow-up to #18403 from the same reporter, with a full console log, an INT8 batch-4 control, and the output images. If...'
+  captured_at: '2026-12-14T15:45:04Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...in #18403, I am happy to close this and paste it there. ## Summary On ComfyUI 0.48.0 (Windows portable), Qwen-Image 2.1 **MXFP8 mixed** completes all 50 sampling st...'
+  excerpt_norm_sha256: cd45c5062d45c06d7b3f7307cc2b50ec5e9eb84a3d4ca43535f3efaa0f8d1ab6
+  title_dedup_sha256: e3c5092fd46a1c9a40df1548c42dc5e9708abdfb289473bb3e993b18369a3246
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18447
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18447
+  parent_title: 'Hooked conditioning fails under dynamic VRAM: "mat1 and mat2 must have the same dtype, but got Half and BFloat16"'
+  report_title: 'Hooked conditioning fails under dynamic VRAM: "mat1 and mat2 must have the same dtype, but got Half and BFloat16"'
+  report_text_excerpt: 'Hooked conditioning fails under dynamic VRAM: "mat1 and mat2 must have the same dtype, but got Half and BFloat16" ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (the log below is with `--disable-all-custom-nodes`; the workflow uses...'
+  captured_at: '2026-12-14T15:45:04Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.47.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...above. Start ComfyUI with `--disable-dynamic-vram` and it renders. Tested on v0.47.0 (`4ff9e84`); the code involved is unchanged on current master (`893424f`). ###...'
+  excerpt_norm_sha256: 515803f934c0472911782fa6c268d6ba9555fed56fece53e4e457c4dfee35ec3
+  title_dedup_sha256: 2fd0791f26b755d50a49b8e30720026d55f2304bac2be8cd780887c593f71ef2
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101620-question-6101620
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101620/windows-11-task-manager-permanently-displays-1-dis
+  parent_title: Windows 11 Task Manager permanently displays 1% disk usage despite almost zero disk activity after December 2026 update - Microsoft Q&A
+  report_title: Windows 11 Task Manager permanently displays 1% disk usage despite almost zero disk activity after December 2026 update - Microsoft Q&A
+  report_text_excerpt: Windows 11 Task Manager permanently displays 1% disk usage despite almost zero disk activity after December 2026 update - Microsoft Q&A Hello, Since installing the December 2026 Windows 11 update, I have noticed an unusual behavior in Task Manager. Under the Processes tab,...
+  captured_at: '2026-12-14T16:05:20Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 28ad88dc2daa3eb40b7293a6465aa7e3cd568c7b8fa0cf8090770eae12ed7f81
+  title_dedup_sha256: 88c56cc251a31bedec88af26204a36228d3b998d8aba7cdb5f160b633175b848
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101581-question-6101581
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101581/error-message
+  parent_title: Error message - Microsoft Q&A
+  report_title: Error message - Microsoft Q&A
+  report_text_excerpt: Error message - Microsoft Q&A While installing 2026-12 Update (KB5143899) 26300.10253) I receive " install error 0x800f081f"
+  captured_at: '2026-12-14T16:05:20Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5f1fefb2e51beb635f480a9fd22c4ce010b4c746066b29b06509ede7dc769fd8
+  title_dedup_sha256: 5883efa8713ca594835276711d103dbd44fff90c7d09ff9e9c2b4f4040479563
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101635-question-6101635
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101635/install-error-0x800f0831
+  parent_title: Install error - 0x800f0831 - Microsoft Q&A
+  report_title: Install error - 0x800f0831 - Microsoft Q&A
+  report_text_excerpt: Install error - 0x800f0831 - Microsoft Q&A when I try to run my updates, I repeatedly see the same install error - Install error - 0x800f0831 for Update (KB5143899) (26300.10253)
+  captured_at: '2026-12-14T16:05:20Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 3dd8acbad92baa9da0d1644d7b6b14f85289e8a63c24a2979b9b778f4fc893a7
+  title_dedup_sha256: 5c25a2e6866f0981fe813aa3cc056887ae6b9796ada30c9a62c7a6c67ba9dfbe
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101315-question-6101315
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101315/usb-headset-has-no-playback-after-kb5143579-26300
+  parent_title: USB headset has no playback after KB5143579 (26300.10251), microphone still works - Microsoft Q&A
+  report_title: USB headset has no playback after KB5143579 (26300.10251), microphone still works - Microsoft Q&A
+  report_text_excerpt: 'USB headset has no playback after KB5143579 (26300.10251), microphone still works - Microsoft Q&A Since KB5143579 (build 26300.10251) was installed on 10 December 2026, my USB audio headset has had no playback. It worked on the previous build, 26300.10248. Setup: Windows 11...'
+  captured_at: '2026-12-14T16:06:16Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8a9ae9614af6d55dd80b3e2a11cc931dcda602e0d596ac39242bb12763eb0edb
+  title_dedup_sha256: 55687fb8fcd1f6f46d6257b2a1fe6436d9d899f63ee43cd72ea5caff0b4c98e4
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101576-question-6101576
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101576/can-a-store-msix-isolate-decoder-workers-in-an-ide
+  parent_title: Can a Store MSIX isolate decoder workers in an identity-free LPAC and register Explorer thumbnails without becoming a file opener? - Microsoft Q&A
+  report_title: Can a Store MSIX isolate decoder workers in an identity-free LPAC and register Explorer thumbnails without becoming a file opener? - Microsoft Q&A
+  report_text_excerpt: Can a Store MSIX isolate decoder workers in an identity-free LPAC and register Explorer thumbnails without becoming a file opener? - Microsoft Q&A We are preparing Universal Thumbnails, an offline Windows Shell thumbnail provider, for Microsoft Store distribution as a single...
+  captured_at: '2026-12-14T16:06:16Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8b78150aaf8acf3200125a26baeb687c5ed6df10add721d0fa1982898a9c45a2
+  title_dedup_sha256: 9bfd8366ee3993c1682953562c307ceaa8903bdbfb4632e08dbdd4042d416d9f
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101625-question-6101625
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101625/windows-11-26h2-fails-to-boot-after-december-2026
+  parent_title: Windows 11 26H2 fails to boot after December 2026 update – DISM 0x800f0915, MumX corruption and TRUST_E_NOSIGNATURE - Microsoft Q&A
+  report_title: Windows 11 26H2 fails to boot after December 2026 update – DISM 0x800f0915, MumX corruption and TRUST_E_NOSIGNATURE - Microsoft Q&A
+  report_text_excerpt: Windows 11 26H2 fails to boot after December 2026 update – DISM 0x800f0915, MumX corruption and TRUST_E_NOSIGNATURE - Microsoft Q&A Hello everyone, I am experiencing a serious boot issue on my ASUS Vivobook after installing the December 2026 Windows 11 cumulative update. I...
+  captured_at: '2026-12-14T16:07:17Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: boot failure
+  workflow_area: startup / boot
+  platform: windows
+  severity: critical
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9c2e7169867fab3925e8774430ec34cfecaa8a4d8056701cbaef6b4ddf68eaf6
+  title_dedup_sha256: 1b1362104e739d7ecd70eadc5b1912e5dc3d3d107ded8333304ee20885ec4b0e
+  issue_bucket: boot failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100972-question-6100972
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100972/windows-11-kb5135566-26h2-update-failure
+  parent_title: Windows 11 kb5135566/26h2 update failure - Microsoft Q&A
+  report_title: Windows 11 kb5135566/26h2 update failure - Microsoft Q&A
+  report_text_excerpt: Windows 11 kb5135566/26h2 update failure - Microsoft Q&A I updated to windows 11 kb5135566 and my pc kept crashing, I tried resetting windows but now it boot loops. I've tried the cmds dism and sfc thing but nothing came of it and displayed error 87, I've tried rolling back...
+  captured_at: '2026-12-14T16:07:17Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5135566
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5135566
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: boot failure
+  workflow_area: startup / boot
+  platform: windows
+  severity: critical
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4d977265a264d37308b3064398540afb63356f17e840ec8a17b760ce2ef0c338
+  title_dedup_sha256: e12e4368370138324770698c1a0c0901ffd87c2690ba26d888e78d2fc8a9b342
+  issue_bucket: boot failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100954-question-6100954
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100954/december-update-failing-to-install-on-26h2
+  parent_title: December update failing to install on 26H2 - Microsoft Q&A
+  report_title: December update failing to install on 26H2 - Microsoft Q&A
+  report_text_excerpt: December update failing to install on 26H2 - Microsoft Q&A I see that Microsoft is investigating reports that some Windows devices are failing to install the December 2026 security update ( KB5135566 ) and later updates. This problem appears to be linked to a previously...
+  captured_at: '2026-12-14T16:07:17Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5135566
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5135566
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9f32ae1619d79f6ef61b7f28060e25a58a95c6551263542224e4945966c907cd
+  title_dedup_sha256: bb062e2b3aa1f1357be7cab33c5d5dd241f0a4ae2a20db4f2a6168fb8372b476
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6101309-question-6101309
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101309/reproducible-delayed-0xc0000225-boot-failures-afte
+  parent_title: Reproducible delayed 0xc0000225 boot failures after several restarts on Windows 11 25H2 (Build 26200.9457) + WU driver updates - Microsoft Q&A
+  report_title: Reproducible delayed 0xc0000225 boot failures after several restarts on Windows 11 25H2 (Build 26200.9457) + WU driver updates - Microsoft Q&A
+  report_text_excerpt: Reproducible delayed 0xc0000225 boot failures after several restarts on Windows 11 25H2 (Build 26200.9457) + WU driver updates - Microsoft Q&A Hi everyone, I would like to report a reproducible critical boot issue we recently encountered across two separate, identical Windows...
+  captured_at: '2026-12-14T16:15:15Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-09-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.9457'
+  match_basis: exact_os_build
+  matched_os_build: '26200.9457'
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.9457'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: eb3c451ed5dacfe280ad457ff2617695fc8386a349854a87cb681d031bae3e4a
+  title_dedup_sha256: 0cca7081d21c60039e835043cf4eed724df55587559e7ce460470bd0182c97a9
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638222
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638222
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '(Submitted via the official Display Driver Feedback Form as well, sharing here for visibility and tracking.) System Configuration: GPU: GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G (VBIOS: F60) Driver: GeForce Game Ready Driver 621.47 (also reproduced on older driver builds via...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T07:26:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...Force RTX 5070 Ti GAMING OC 16G (VBIOS: F60) Driver: GeForce Game Ready Driver 621.47 (also reproduced on older driver builds via DDU) Motherboard / OS: GIGABYTE Z8...'
+  excerpt_norm_sha256: fc20dc08080697595284f81a046cf2b6531686944d89774766c6aeddcbd1d9d0
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638274
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638274
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active, I get what looks like inverse ghosting (dark trails) when moving the camera, most noticeably in contrasted areas. It does not show up in screenshots. ON 621.x DRIVERS,...
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T12:20:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active,...
+  excerpt_norm_sha256: 9c4e57ea7fca29cff379eee4fa82816ed52a576f54a6c73d39291ca97a50dde1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638248
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638248
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Bug: VRAM clock MAXED out all the time/idle. GPU: RTX 5070 CPU: Intel i5-14600kf Display Configuration - Samsung QN90c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM clock maxed...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T09:45:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...Samsung QN90c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM cloc...'
+  excerpt_norm_sha256: 76d35ec7196e548aef415eebb0d615fd4dc2ecee7bc9f68d6466178786f71f3f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638174
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638174
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 3050 Ti Laptop GPU (4GB VRAM, VBIOS 94.07.36.00.5c, PCI 0000:01:00.0, Hybrid Mode) Driver: 621.47 (32.0.16.2147, installed 12/5/2026) CPU: AMD Ryzen 7 5800H with Radeon Graphics (iGPU driver 31.0.12044.3) RAM: 16GB DDR4 3200MHz System: Lenovo Legion 5...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T02:24:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...top GPU (4GB VRAM, VBIOS 94.07.36.00.5c, PCI 0000:01:00.0, Hybrid Mode) Driver: 621.47 (32.0.16.2147, installed 12/5/2026) CPU: AMD Ryzen 7 5800H with Radeon Graphics...'
+  excerpt_norm_sha256: 4044776d4559a3f1169f4e27abb90238aeb1fb865ac7348d3edcb4f9ce706335
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638168
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638168
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T02:00:24Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...river regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Dis...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638167
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638167
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T02:00:05Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...river regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Dis...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638081
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638081
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 4090 (driver 621.47, Windows version 32.0.16.2147, dated 27 Nov 2026). The CPU''s integrated AMD Radeon Graphics is also enabled (AMD driver 32.0.21045.29003). CPU: AMD Ryzen 9 7950X 16-Core. Motherboard: ASUS ROG Crosshair X670E Hero, BIOS 3601. 64 GB...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-13T16:29:58Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'GPU: NVIDIA GeForce RTX 4090 (driver 621.47, Windows version 32.0.16.2147, dated 27 Nov 2026). The CPU''s integrated AMD Rad...'
+  excerpt_norm_sha256: 5c324f1444d03575b55ea2567d1a00292bc17711fd7153a67c60b58c0cd42fd0
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638063
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638063
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.xx regression] Chrome/Edge video drops ~5 frames every 30–60 s on RTX 5080 – Firefox fine, fixed by rolling back to 617.42 GPU: ASUS GeForce RTX 5080 (desktop) CPU: AMD Ryzen 7 9800X3D Display Configuration: single 2560x1440 @ 240 Hz monitor, DisplayPort, 10-bit, Windows...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-13T15:09:20Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...rating System: Windows 11 26H2 (build 26300) Driver Regression: Yes. Present on 621.47 (and reported on other 621.xx). Last good driver: 617.42 (DDU clean install – i...'
+  excerpt_norm_sha256: 4af677b9b31f0e53e9c30eb1f98722f8e6d1e6ef195cefccc1495ea7617fb74f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638040
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638040
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2 / NeoForge 26.1.2.129 (OpenGL only, no Vulkan backend in this version). Exit: 0xC0000005, 6-21 s after launch, every time. No crash-report, only hs_err. Last line before death:...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-13T11:33:43Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2 / NeoForge 26.1.2.129 (OpenGL only, no Vul...'
+  excerpt_norm_sha256: 512503cd9e20663db8833386eda258d382c47601e8124d4be3878fd7f4ddd700
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3638274
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638274
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active, I get what looks like inverse ghosting (dark trails) when moving the camera, most noticeably in contrasted areas. It does not show up in screenshots. ON 621.x DRIVERS,...
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T12:20:22Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active, I get what looks like inverse ghosting (...
+  excerpt_norm_sha256: 9c4e57ea7fca29cff379eee4fa82816ed52a576f54a6c73d39291ca97a50dde1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3638248
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638248
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Bug: VRAM clock MAXED out all the time/idle. GPU: RTX 5070 CPU: Intel i5-14600kf Display Configuration - Samsung QN90c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM clock maxed...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T09:45:41Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM clock maxed out a...'
+  excerpt_norm_sha256: 76d35ec7196e548aef415eebb0d615fd4dc2ecee7bc9f68d6466178786f71f3f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3638063
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638063
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.xx regression] Chrome/Edge video drops ~5 frames every 30–60 s on RTX 5080 – Firefox fine, fixed by rolling back to 617.42 GPU: ASUS GeForce RTX 5080 (desktop) CPU: AMD Ryzen 7 9800X3D Display Configuration: single 2560x1440 @ 240 Hz monitor, DisplayPort, 10-bit, Windows...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-13T15:09:20Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ps ~5 frames every 30–60 s on RTX 5080 – Firefox fine, fixed by rolling back to 617.42 GPU: ASUS GeForce RTX 5080 (desktop) CPU: AMD Ryzen 7 9800X3D Display Configur...'
+  excerpt_norm_sha256: 4af677b9b31f0e53e9c30eb1f98722f8e6d1e6ef195cefccc1495ea7617fb74f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3638168
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638168
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T02:00:24Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...1080 over HDMI, using the cable supplied with the monitor. Last working driver: 610.88 at ~120 Hz (119 Hz reported by Windows). After updating to 621.47 with the sam...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3638167
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638167
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-14T02:00:05Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...1080 over HDMI, using the cable supplied with the monitor. Last working driver: 610.88 at ~120 Hz (119 Hz reported by Windows). After updating to 621.47 with the sam...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3638015
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638015
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: GPU:GeForce GTX1650(Laptop) CPU:Intel Core i5 9300H Display Configuration - :ASUS TUF Gaming VG279QGL1A(HDMI) Operating System:Microsoft Windows 11 Home(26H2) Driver Regression - :From version 610.88 or earlier Affected Applications/Games:FINAL FANTASY XII THE ZODIAC AGE(Steam...
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-13T07:33:09Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...rating System:Microsoft Windows 11 Home(26H2) Driver Regression - :From version 610.88 or earlier Affected Applications/Games:FINAL FANTASY XII THE ZODIAC AGE(Steam V...'
+  excerpt_norm_sha256: 398d06fc1ffb1e833924b52e87ea7928e3d929eb6e1f84c3e4fa4fddffc099a4
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-62-nvidia-forum-comment-3638040
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638040
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2 / NeoForge 26.1.2.129 (OpenGL only, no Vulkan backend in this version). Exit: 0xC0000005, 6-21 s after launch, every time. No crash-report, only hs_err. Last line before death:...'
+  captured_at: '2026-12-14T16:30:35Z'
+  source_date: '2026-12-13T11:33:43Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2...'
+  excerpt_norm_sha256: 512503cd9e20663db8833386eda258d382c47601e8124d4be3878fd7f4ddd700
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638274
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638274
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active, I get what looks like inverse ghosting (dark trails) when moving the camera, most noticeably in contrasted areas. It does not show up in screenshots. ON 621.x DRIVERS,...
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T12:20:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active,...
+  excerpt_norm_sha256: 9c4e57ea7fca29cff379eee4fa82816ed52a576f54a6c73d39291ca97a50dde1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638248
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638248
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Bug: VRAM clock MAXED out all the time/idle. GPU: RTX 5070 CPU: Intel i5-14600kf Display Configuration - Samsung QN90c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM clock maxed...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T09:45:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...Samsung QN90c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM cloc...'
+  excerpt_norm_sha256: 76d35ec7196e548aef415eebb0d615fd4dc2ecee7bc9f68d6466178786f71f3f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638222
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638222
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '(Submitted via the official Display Driver Feedback Form as well, sharing here for visibility and tracking.) System Configuration: GPU: GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G (VBIOS: F60) Driver: GeForce Game Ready Driver 621.47 (also reproduced on older driver builds via...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T07:26:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...Force RTX 5070 Ti GAMING OC 16G (VBIOS: F60) Driver: GeForce Game Ready Driver 621.47 (also reproduced on older driver builds via DDU) Motherboard / OS: GIGABYTE Z8...'
+  excerpt_norm_sha256: fc20dc08080697595284f81a046cf2b6531686944d89774766c6aeddcbd1d9d0
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638174
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638174
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 3050 Ti Laptop GPU (4GB VRAM, VBIOS 94.07.36.00.5c, PCI 0000:01:00.0, Hybrid Mode) Driver: 621.47 (32.0.16.2147, installed 12/5/2026) CPU: AMD Ryzen 7 5800H with Radeon Graphics (iGPU driver 31.0.12044.3) RAM: 16GB DDR4 3200MHz System: Lenovo Legion 5...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T02:24:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...top GPU (4GB VRAM, VBIOS 94.07.36.00.5c, PCI 0000:01:00.0, Hybrid Mode) Driver: 621.47 (32.0.16.2147, installed 12/5/2026) CPU: AMD Ryzen 7 5800H with Radeon Graphics...'
+  excerpt_norm_sha256: 4044776d4559a3f1169f4e27abb90238aeb1fb865ac7348d3edcb4f9ce706335
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638168
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638168
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T02:00:24Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...river regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Dis...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638167
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638167
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T02:00:05Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...river regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Dis...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638081
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638081
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 4090 (driver 621.47, Windows version 32.0.16.2147, dated 27 Nov 2026). The CPU''s integrated AMD Radeon Graphics is also enabled (AMD driver 32.0.21045.29003). CPU: AMD Ryzen 9 7950X 16-Core. Motherboard: ASUS ROG Crosshair X670E Hero, BIOS 3601. 64 GB...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-13T16:29:58Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'GPU: NVIDIA GeForce RTX 4090 (driver 621.47, Windows version 32.0.16.2147, dated 27 Nov 2026). The CPU''s integrated AMD Rad...'
+  excerpt_norm_sha256: 5c324f1444d03575b55ea2567d1a00292bc17711fd7153a67c60b58c0cd42fd0
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638063
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638063
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.xx regression] Chrome/Edge video drops ~5 frames every 30–60 s on RTX 5080 – Firefox fine, fixed by rolling back to 617.42 GPU: ASUS GeForce RTX 5080 (desktop) CPU: AMD Ryzen 7 9800X3D Display Configuration: single 2560x1440 @ 240 Hz monitor, DisplayPort, 10-bit, Windows...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-13T15:09:20Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...rating System: Windows 11 26H2 (build 26300) Driver Regression: Yes. Present on 621.47 (and reported on other 621.xx). Last good driver: 617.42 (DDU clean install – i...'
+  excerpt_norm_sha256: 4af677b9b31f0e53e9c30eb1f98722f8e6d1e6ef195cefccc1495ea7617fb74f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638040
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638040
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2 / NeoForge 26.1.2.129 (OpenGL only, no Vulkan backend in this version). Exit: 0xC0000005, 6-21 s after launch, every time. No crash-report, only hs_err. Last line before death:...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-13T11:33:43Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2 / NeoForge 26.1.2.129 (OpenGL only, no Vul...'
+  excerpt_norm_sha256: 512503cd9e20663db8833386eda258d382c47601e8124d4be3878fd7f4ddd700
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3638274
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638274
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active, I get what looks like inverse ghosting (dark trails) when moving the camera, most noticeably in contrasted areas. It does not show up in screenshots. ON 621.x DRIVERS,...
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T12:20:22Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: G-Sync ghosting on 621.47, and above 70 fps with Vulkan on 617.42 (RTX 3060 Laptop) With G-Sync active, I get what looks like inverse ghosting (...
+  excerpt_norm_sha256: 9c4e57ea7fca29cff379eee4fa82816ed52a576f54a6c73d39291ca97a50dde1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3638248
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638248
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Bug: VRAM clock MAXED out all the time/idle. GPU: RTX 5070 CPU: Intel i5-14600kf Display Configuration - Samsung QN90c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM clock maxed...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T09:45:41Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...c, HDMI 2.1. Operating System: Windows 11 26h2 Driver Regression - 621.47 bug - 617.42 fix Affected Applications/Games: All Issue Description - VRAM clock maxed out a...'
+  excerpt_norm_sha256: 76d35ec7196e548aef415eebb0d615fd4dc2ecee7bc9f68d6466178786f71f3f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3638063
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638063
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.xx regression] Chrome/Edge video drops ~5 frames every 30–60 s on RTX 5080 – Firefox fine, fixed by rolling back to 617.42 GPU: ASUS GeForce RTX 5080 (desktop) CPU: AMD Ryzen 7 9800X3D Display Configuration: single 2560x1440 @ 240 Hz monitor, DisplayPort, 10-bit, Windows...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-13T15:09:20Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ps ~5 frames every 30–60 s on RTX 5080 – Firefox fine, fixed by rolling back to 617.42 GPU: ASUS GeForce RTX 5080 (desktop) CPU: AMD Ryzen 7 9800X3D Display Configur...'
+  excerpt_norm_sha256: 4af677b9b31f0e53e9c30eb1f98722f8e6d1e6ef195cefccc1495ea7617fb74f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3638168
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638168
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T02:00:24Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...1080 over HDMI, using the cable supplied with the monitor. Last working driver: 610.88 at ~120 Hz (119 Hz reported by Windows). After updating to 621.47 with the sam...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3638167
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638167
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Driver regression report: HDMI black screen at ~120 Hz after updating to GeForce 621.47 GPU: RTX 5070 Ti CPU: Intel Core i5-12400F OS: Windows 11 Pro, build 26300 Display: LG UltraGear (EDID product code 5CDF), 1920 × 1080 over HDMI, using the cable supplied with the monitor....'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-14T02:00:05Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...1080 over HDMI, using the cable supplied with the monitor. Last working driver: 610.88 at ~120 Hz (119 Hz reported by Windows). After updating to 621.47 with the sam...'
+  excerpt_norm_sha256: 5f49ed32fe1b1cd867090b7b0be008c53ae2c0fd33ebc817c734e9dc3533f238
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3638015
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638015
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: GPU:GeForce GTX1650(Laptop) CPU:Intel Core i5 9300H Display Configuration - :ASUS TUF Gaming VG279QGL1A(HDMI) Operating System:Microsoft Windows 11 Home(26H2) Driver Regression - :From version 610.88 or earlier Affected Applications/Games:FINAL FANTASY XII THE ZODIAC AGE(Steam...
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-13T07:33:09Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...rating System:Microsoft Windows 11 Home(26H2) Driver Regression - :From version 610.88 or earlier Affected Applications/Games:FINAL FANTASY XII THE ZODIAC AGE(Steam V...'
+  excerpt_norm_sha256: 398d06fc1ffb1e833924b52e87ea7928e3d929eb6e1f84c3e4fa4fddffc099a4
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-62-nvidia-forum-comment-3638040
+  product_id: nvidia-studio-driver
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638040
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2 / NeoForge 26.1.2.129 (OpenGL only, no Vulkan backend in this version). Exit: 0xC0000005, 6-21 s after launch, every time. No crash-report, only hs_err. Last line before death:...'
+  captured_at: '2026-12-14T16:33:23Z'
+  source_date: '2026-12-13T11:33:43Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: 'Same fault on 610.62 as well, so this is not tied to the 621.47 release. App: Minecraft Java 26.1.2...'
+  excerpt_norm_sha256: 512503cd9e20663db8833386eda258d382c47601e8124d4be3878fd7f4ddd700
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
