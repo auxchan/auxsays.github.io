@@ -153414,3 +153414,125 @@ evidence:
   title_dedup_sha256: 7a5a5b5857e9a251b219e2aa48b8801765979f6d0eab96eea24133f19b005846
   issue_bucket: black screen or display loss
   facts_rule_version: v1
+- id: acrobat-20-013-20074-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-freeze-when-open-print-dialog-version-2020-0
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-freeze-when-open-print-dialog-version-2020-013-20074-1522633
+  parent_title: Adobe reader freeze, when open print dialog - version 2020.013.20074
+  report_title: Adobe reader freeze, when open print dialog - version 2020.013.20074
+  report_text_excerpt: Adobe reader freeze, when open print dialog - version 2020.013.20074 We have troubles with adobe reader across our company. Reader freeze when open print dialog. There doesnt matter, which printer´s are added to windows. The only one solution is remove appdata\local\adobe,...
+  captured_at: '2026-12-14T08:05:09Z'
+  source_date: '2021-01-22'
+  target_release_date: '2020-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.013.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d06e614115acf4bbae45cb0692cf2303a91ae82aabc3149a4caf49f37e6b4863
+  title_dedup_sha256: 408dda967e5b2a59c756b4cb31d93dfa91bbf4a53d2a0378d669c330e4e4d11e
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: comfyui-0-46-0-github-issue-18434
+  product_id: comfyui
+  update_version: 0.46.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18434
+  parent_title: 'Qwen3-VL-4B GGUF on CUDA: top_p mask slice assignment raises ''single memory location'''
+  report_title: 'Qwen3-VL-4B GGUF on CUDA: top_p mask slice assignment raises ''single memory location'''
+  report_text_excerpt: 'Qwen3-VL-4B GGUF on CUDA: top_p mask slice assignment raises ''single memory location'' ## Summary `TextGenerateV2` with **Qwen3-VL-4B GGUF on CUDA** aborts while sampling with a `top_p` mask: ``` RuntimeError: unsupported operation: some elements of the input tensor and the...'
+  captured_at: '2026-12-14T08:34:50Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-11-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.46.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.46.0
+  matched_field: report_text
+  matched_context: '...ma.py` (`processed_probs`), not in the model loader. ## Environment - ComfyUI 0.46.0, PyTorch 2.13.0+cu130, CUDA 13.0, NVIDIA RTX 3060 6 GB, Linux. - `city96/ComfyU...'
+  excerpt_norm_sha256: af0db2775cbd3b14f275ad21eb878f56a8db4b83a24853c859ac06c62bd9b417
+  title_dedup_sha256: 8210d2c079a3f06958b9404664a490b3217287e4a9611c43f370acb15035df64
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-46-0-github-issue-18430
+  product_id: comfyui
+  update_version: 0.46.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18430
+  parent_title: 'gfx1100: strided k/v makes fused SDPA 5x slower (Wan 2.2 14B, ROCm 10.1)'
+  report_title: 'gfx1100: strided k/v makes fused SDPA 5x slower (Wan 2.2 14B, ROCm 10.1)'
+  report_text_excerpt: 'gfx1100: strided k/v makes fused SDPA 5x slower (Wan 2.2 14B, ROCm 10.1) ### Custom Node Testing - [x] I reproduced this with `--disable-all-custom-nodes`. The A/B below is the same workflow on the same machine, with and without a runtime patch loaded as a custom node; the...'
+  captured_at: '2026-12-14T08:34:50Z'
+  source_date: '2026-12-13'
+  target_release_date: '2026-11-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.46.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: linux
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.46.0
+  matched_field: report_text
+  matched_context: '...00 XTX : native Using pytorch attention Python version: 3.12.3 ComfyUI version: 0.46.0 Skipping loading of custom nodes To see the GUI go to: http://0.0.0.0:8188 got...'
+  excerpt_norm_sha256: 6dc282ee0ab0975bfd954a798698e8e9184ea03dc80e83555138b6c64dc8dd2f
+  title_dedup_sha256: 8cb6f1adeff05b2320bfcad3273a7040e1b48fa52c6b5f8e4b9400e962da2db7
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14330
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14330
+  parent_title: Cant minmize obs in the notification bar with the new update
+  report_title: Cant minmize obs in the notification bar with the new update
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/crashes/UMqc3wp8mOB2rlcg ### OBS Studio Crash Log URL _No response_ ### Expected Behavior Normally it minimize in the notification b'
+  captured_at: '2026-12-14T09:22:50Z'
+  source_date: '2026-12-14'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 27a938ddf4707677f4552829bd26389c78f5c8969bd22e450bd5943f10eda877
+  title_dedup_sha256: 70850cb72dafe23580f0f3639a9f9ec54cdf01ac7cb06c570e3b7c0bc1bac6b0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

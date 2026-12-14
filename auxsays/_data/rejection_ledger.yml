@@ -6307,6 +6307,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/reader-26-2-22031-0-accessibility-api-process-enumeration-saturates-ui-thread-disabling-assistive-technology-resolves-it-1656620
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/why-can-t-i-use-the-free-adobe-reader-anymore-1655186
   reason: wrong_product
   run_id: 47242221379-1
@@ -6337,11 +6347,31 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-haengt-sich-immer-auf-wenn-man-mehrere-dokumente-am-mac-oeffnet-1655239
+  reason: missing_exact_patch_version_match
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-1655184
   reason: missing_exact_patch_version_match
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-change-figure-tag-to-artifact-in-tags-panel-1654497
+  reason: missing_exact_patch_version_match
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -6392,6 +6422,26 @@ rejections:
   run_id: 47242221379-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-11'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
+  reason: missing_exact_patch_version_match
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/since-the-2-november-2026-update-digital-signatures-on-1-2-random-pages-of-a-10-page-pdf-are-showing-invalid-red-cross-marks-while-others-remain-valid-please-roll-back-the-update-or-provide-a-permanent-fix-1656394
+  reason: missing_product_attribution
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -13993,6 +14043,186 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/a-slight-change-for-next-adobe-acrobat-reader-dc-2020-013-20074-1522454
+  reason: not_a_real_issue_report
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-update-1525034
+  reason: not_a_real_issue_report
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/find-text-doesn-t-find-in-21-001-20135-1522909
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/how-to-disable-automatic-comment-pop-up-for-photos-1522491
+  reason: not_a_real_issue_report
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/open-multiple-documents-in-one-window-1522552
+  reason: not_a_real_issue_report
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/html-appears-in-sig-block-and-can-not-sign-15897
+  reason: not_a_real_issue_report
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-20-013-20074-wont-scan-multiple-pages-1255721
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-2020-013-20074-keeps-crashing-1255066
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/align-greyed-out-for-text-and-in-prepare-form-1254976
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cant-install-acrobat-dc-in-cc-1254918
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/compare-documents-false-positive-for-differences-1255491
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/deleting-page-1261538
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/double-click-doesn-t-open-pdf-on-the-2nd-file-1255568
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-1722-when-installing-acrobat-dc-continuous-update-21-001-20135-1256079
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/getting-rid-of-go-mobile-with-acrobat-advertisement-1256627
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/problemi-grafici-con-acrobat-pro-dc-2020-013-20074-1255241
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/using-the-edit-function-inside-acrobat-dc-pro-version-2020-013-20074-destroys-compliant-tags-1255811
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 20.013.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/watermark-saved-settings-no-source-file-selected-1255912
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
   update_version: 21.001.20135
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -15997,6 +16227,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/template-was-created-and-i-could-briefly-find-in-desktop-app-created-a-second-and-now-it-says-i-have-0-templates-1654517
+  reason: missing_exact_patch_version_match
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-624/scup-publishing-for-reader-acrobat-this-nov-2026-1655315
   reason: not_a_real_issue_report
   run_id: 47242221379-1
@@ -16017,11 +16257,31 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-1655184
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-keeps-crashing-on-macos-27-apple-m4-even-after-reinstalling-macos-compare-files-unusable-1656640
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-change-figure-tag-to-artifact-in-tags-panel-1654497
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -16041,7 +16301,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -16087,6 +16347,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
+  reason: wrong_product
+  run_id: 49237548668-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-14'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22075
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/since-the-2-november-2026-update-digital-signatures-on-1-2-random-pages-of-a-10-page-pdf-are-showing-invalid-red-cross-marks-while-others-remain-valid-please-roll-back-the-update-or-provide-a-permanent-fix-1656394
   reason: missing_product_attribution
   run_id: 47242221379-1
@@ -16111,7 +16381,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -16141,7 +16411,7 @@ rejections:
   reason: wrong_product
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -16161,7 +16431,7 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -16271,7 +16541,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-14'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -47371,7 +47641,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-14'
 - product_id: obs-studio
   update_version: 33.0.2
   target_build: ''

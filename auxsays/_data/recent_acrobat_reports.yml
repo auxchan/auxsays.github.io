@@ -46,7 +46,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-13T13:22:28Z'
+  captured_at: '2026-12-14T07:43:20Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -66,7 +66,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-11-18T07:22:36Z'
+  captured_at: '2026-12-14T07:43:20Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -82,6 +82,7 @@ reports:
   source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 26.003.22075
+  window_end: '2026-11-16'
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
