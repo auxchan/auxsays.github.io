@@ -4,7 +4,27 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
+  classification: recent_report
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  release_window_key: microsoft-powerpoint|2611|20625.20206
+  report_date: '2026-12-14'
+  report_excerpt: Powerpoint problem(emergency) Powerpoint problem(emergency) When I click on the powerpoint
+    app to open a file, then it stops working. It does not open, and showed a thinks like 3 options exist
+    there (repair now, help , and cancel).What is the problem going on here in...
+  report_id: microsoft-powerpoint:1c428a3f0f2de6cc
+  report_title: Powerpoint problem(emergency)
+  source_family: Microsoft Q&A
+  source_report_id: '6102161'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102161/powerpoint-problem-emergency
+  strict_exclusion_reason: missing_powerpoint_version
+  window_build: '20625.20206'
+  window_start: '2026-12-08'
+  window_version: '2611'
+- attribution_state: not_established
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -23,7 +43,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -43,7 +63,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -63,7 +83,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -81,7 +101,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -102,7 +122,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -121,7 +141,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -141,7 +161,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -161,7 +181,7 @@ reports:
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -184,7 +204,7 @@ reports:
   window_start: '2026-12-01'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -224,7 +244,7 @@ reports:
   window_start: '2026-12-01'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -390,7 +410,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -883,7 +903,7 @@ reports:
   window_start: '2026-09-08'
   window_version: '2608'
 - attribution_state: not_established
-  captured_at: '2026-09-07T06:39:56Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -900,6 +920,7 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/5995795/export-powerpoint-slides-at-300-dpi-not-working
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20326.20132'
+  window_end: '2026-09-08'
   window_start: '2026-09-01'
   window_version: '2608'
 - attribution_state: not_established
@@ -1324,7 +1345,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1367,7 +1388,7 @@ reports:
   window_start: '2025-01-30'
   window_version: '2501'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1388,7 +1409,7 @@ reports:
   window_start: '2024-12-05'
   window_version: '2411'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1452,7 +1473,7 @@ reports:
   window_start: '2024-11-12'
   window_version: '2410'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1473,7 +1494,7 @@ reports:
   window_start: '2024-05-14'
   window_version: '2404'
 - attribution_state: not_established
-  captured_at: '2026-12-13T23:35:07Z'
+  captured_at: '2026-12-14T11:01:03Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
