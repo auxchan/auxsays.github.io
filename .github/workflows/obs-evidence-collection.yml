@@ -108,7 +108,9 @@ jobs:
     # AUX-137: +4 min for the maintainer-records refresh step, which is capped at exactly 4, so the job keeps the
     # headroom test_deploy_verification_and_lost_race D4 measures (10.7 min, as before the step); 56 min remain
     # before the next slot.
-    timeout-minutes: 304
+    # +10 min for the offline replay step, which is capped at exactly 10 and skips itself once the job has
+    # used 270 minutes, so the D4 headroom is unchanged; 46 min remain before the next slot.
+    timeout-minutes: 314
     outputs:
       # G91: chain-ingest's `Cycle reached main` step reads these. This lane's cycle reached main
       # only when its writeback pushed or had nothing to push; empty (a skipped writeback after a
@@ -120,6 +122,10 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
     steps:
+      - name: Note when the job started
+        # Read by the offline replay step, which skips itself once the job has used 270 minutes.
+        run: echo "REPLAY_JOB_STARTED_EPOCH=$(date +%s)" >> "$GITHUB_ENV"
+
       - name: Checkout
         uses: actions/checkout@v7
         with:
@@ -237,6 +243,11 @@ jobs:
           # exclusion is enforced inside build_collectors(), not by this step's arguments, so the
           # legacy path cannot collect PowerPoint even under an explicit --product-id.
           AUXSAYS_ORCHESTRATED_PRODUCTS: "microsoft-powerpoint"
+          # Scheduled runs record Acrobat Reader's and Pro's inputs once (responses and clock values, never
+          # request headers) for the offline replay step below. The directory is under the runner's temp
+          # area: never cached, uploaded or printed, and deleted by that step. Empty (recording off) for
+          # every other trigger.
+          AUXSAYS_LOCKBOX_CAPTURE_DIR: ${{ github.event_name == 'schedule' && format('{0}/lockbox-capture', runner.temp) || '' }}
           # Dispatch inputs reach the script as environment values, never spliced into its text, so
           # an input is only ever data the script validates below.
           DISPATCH_SINCE: ${{ github.event.inputs.since }}
@@ -782,6 +793,23 @@ jobs:
             echo "- writeback outcome token: \`${WB_OUTCOME:-n/a}\`"
             echo "- lost writeback race, nothing pushed: **${WB_LOST_RACE:-false}**"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Replay the recorded Acrobat inputs offline (report only)
+        # Replays the inputs the collect step recorded, twice, in local `git clone` copies of this
+        # checkout (from a shallow checkout git copies the objects rather than sharing them) with the
+        # network refused, and byte-compares the two runs (and the first with what the collect step
+        # wrote). Report only: it never fails the run, never touches the checkout, prints only
+        # identical / DIFFERS <path> <offset> / INVALID / TRUNCATED / skip reasons and seconds, and adds
+        # one `lockbox_replay ...` line to the job summary. Capped at 10 minutes, and it skips itself
+        # once the job has used 270 minutes so it can never cost the job its deadline. `!cancelled()`
+        # rather than `always()`: a cancelled run does not spend time replaying.
+        id: lockbox_replay
+        if: ${{ !cancelled() && github.event_name == 'schedule' && steps.collect.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          AUXSAYS_LOCKBOX_CAPTURE_DIR: ${{ runner.temp }}/lockbox-capture
+        run: python auxsays/scripts/lockbox_replay.py --scratch "$RUNNER_TEMP/lockbox-replay" --max-job-minutes 270
 
       - name: Fail the run when a fail-soft step failed
         # The second-tier promotion steps are fail-soft so that their own crash cannot discard this

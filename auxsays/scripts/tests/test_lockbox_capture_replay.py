@@ -1,0 +1,776 @@
+#!/usr/bin/env python3
+"""Record Acrobat's inputs once in a collection run, replay them twice offline, byte-compare the results.
+
+The real collection runner (run_patch_evidence_collection.main, --write) runs Acrobat Pro and Reader in
+a scratch git repository: a copy of auxsays/scripts and _data with each product's newest records. The
+transport is a fake beneath runtime_budget.bounded_request (as in test_acrobat_rotation_coverage) that
+answers with reports naming the searched version, so the runs write evidence, tier files and records.
+The network is refused at the socket in every child.
+
+  I  inert: with the capture setting unset (or blank) the run is byte-identical (exit code, stdout,
+     stderr, binary diff, untracked files) to the same run with the hooks removed from the runner, at a
+     frozen clock; the transport and clocks the products see are the originals; nothing is written.
+  R  a recording run changes nothing the run writes or prints; it holds responses, clock values and the
+     fidelity reference and never a request header; replaying it twice in local `git clone` copies
+     gives `Gate D: identical` and `Fidelity: identical`, leaves the checkout untouched and deletes
+     the recording.
+  N  a planted nondeterminism (one clock left unfrozen in the replay) gives `DIFFERS <path> <offset>`
+     and INVALID; a random clock under the run budget changes nothing, because the recording serves it.
+  M  a request the recording does not hold is a replay_miss and gives TRUNCATED.
+  W  a network attempt during a replay raises (not as an OSError, so nothing can treat it as an
+     ordinary failure) and gives INVALID; every connect, send and name-lookup entry point is covered.
+  H  a replay child that crashes is a harness error, never a difference between A1 and A2; env-scoped
+     git config never reaches the child half-filtered; a failure to locate the checkout still ends with
+     the summary line and the recording deleted; the clone's git calls stay inside the time budget.
+  J  the step skips itself once the job has used 270 minutes, or without a job start time or a
+     complete recording, and prints only the allowed lines; one summary line per run.
+  L  the workflow: the collect job's cap is 314; the replay step is report-only (continue-on-error),
+     capped at 10 minutes, skipped past 270 job minutes, scheduled-only and not on a cancelled run,
+     after writeback and before the
+     final gate, holds no secret; recordings stay under the runner's temp area and are never cached or
+     uploaded; no scheduled workflow names the lockbox environment or a lockbox secret.
+
+Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_lockbox_capture_replay.py
+"""
+from __future__ import annotations
+
+import contextlib
+import io
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import traceback
+from pathlib import Path
+
+import yaml
+
+_REPO = Path(__file__).resolve().parents[3]
+_SCRIPTS = _REPO / "auxsays" / "scripts"
+_WORKFLOWS = _REPO / ".github" / "workflows"
+if str(_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS))
+
+import lockbox_replay as lr  # noqa: E402
+from lib import lockbox_capture as lc  # noqa: E402
+from lib import production_sources as ps  # noqa: E402
+
+_PASS = 0
+_FAIL = 0
+_ERRORS: list[str] = []
+
+PRO, READER = "adobe-acrobat-pro", "adobe-acrobat-reader"
+KEEP_RECORDS = 12
+COLLECT_WF = "obs-evidence-collection.yml"
+ALLOWED = [re.compile(p) for p in (
+    r"^A[12] seconds: \d+\.\d$", r"^Gate D: (identical|DIFFERS \S+ \d+)$", r"^INVALID( [a-z ]+)?$",
+    r"^TRUNCATED replay_miss$", r"^Fidelity: (identical|DIFFERS \S+ \d+|not run)$",
+    r"^S5: not run \(no locked module\)$", r"^skip: [a-z0-9 ().,_]+$", r"^Replay seconds: \d+\.\d$")]
+SUMMARY = re.compile(r"^lockbox_replay gate_d=(identical|invalid|truncated|skipped) fidelity=(identical|differs|not_run) "
+                     r"s5=not_run duration_s=\d+\.\d level2_fresh=(\d+|na) level3_fresh=(\d+|na) "
+                     r"record_cap_stop=(0|1|na) method_error=(0|1|na) reason=[a-z0-9_]+$")
+
+# The child: refuse the network, put the fake transport beneath bounded_request, optionally freeze the
+# clocks at the function level (as the runner-isolation suite does), and run the real main().
+DRIVER = r'''
+import hashlib, json, os, socket, sys, time, urllib.parse
+from datetime import datetime, timezone
+
+scripts, mode, report = sys.argv[1:4]
+sys.dont_write_bytecode = True
+sys.path.insert(0, scripts)
+CONNECTS = []
+
+
+def _refuse(*args, **kwargs):
+    CONNECTS.append(1)
+    raise OSError("network refused by the test")
+
+
+socket.socket.connect = _refuse
+socket.create_connection = _refuse
+socket.getaddrinfo = _refuse
+
+import run_patch_evidence_collection as R
+from patch_collectors import base
+from patch_collectors import runtime_budget as rb
+from lib import rejection_ledger
+
+REAL = {"datetime": datetime, "time": time, "clock": time.monotonic}
+SEEN = {"requests": 0, "headers": [], "originals": True, "sessions": 0}
+TOPIC_OF = {}
+
+from lib import lockbox_capture as LC
+_REAL_START = LC.start
+
+
+def _counting_start(env, runner):  # a session that starts and is abandoned later is still a session
+    session = _REAL_START(env, runner)
+    SEEN["sessions"] += session is not None
+    return session
+
+
+LC.start = _counting_start
+
+
+class _Resp:
+    def __init__(self, payload, status=200):
+        self.status, self.headers = status, {"Content-Type": "application/json", "Set-Cookie": "zq-cookie-canary"}
+        self.body = json.dumps(payload).encode()
+
+
+def _fake_request(url, *, budget, endpoint_family="", headers=None, data=None, method=None, max_bytes=0):
+    SEEN["requests"] += 1
+    SEEN["headers"].extend(str(v) for v in (headers or {}).values())
+    if mode.startswith("inert"):  # the products must see the original transport and clocks
+        SEEN["originals"] = SEEN["originals"] and rb.bounded_request is _fake_request \
+            and R.time is REAL["time"] and base.datetime is REAL["datetime"] \
+            and rb.RuntimeBudget.__init__.__kwdefaults__["clock"] is REAL["clock"]
+    if "searchToken" in url:
+        return _Resp({"client_id": "APP", "token": "T", "availableIndexes": ["idx"]})
+    if "algolia.net" in url:
+        params = json.loads(data.decode())["params"]
+        hid = int(hashlib.sha256(params.encode()).hexdigest()[:6], 16) * 10
+        TOPIC_OF[hid] = urllib.parse.parse_qs(params).get("query", [""])[0]
+        return _Resp({"hits": [{"id": hid}]})
+    if "getTopics" in url:
+        ids = [int(v) for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query) if k == "topicIds[]"]
+        out = []
+        for i in ids:
+            query = TOPIC_OF.get(i, "")
+            version = query.split('"')[1] if query.count('"') >= 2 else ""
+            edition = "Acrobat Pro" if "Pro" in query else "Acrobat Reader"
+            if version:
+                out.append({"id": i, "url": f"https://community.adobe.com/questions-9/report-{i}",
+                            "title": f"{edition} crash",
+                            "firstPost": {"content": f"<p>Adobe {edition} {version} crashes on launch after the update.</p>",
+                                          "creationDate": "2026-11-20T00:00:00Z"}})
+        return _Resp(out)
+    return _Resp({}, status=404)
+
+
+rb.bounded_request = _fake_request
+if mode.endswith("frozen"):
+    from patch_collectors import adobe_acrobat_community as ac
+    stamp = "2026-12-02T06:00:00Z"
+    fixed = datetime(2026, 12, 2, 6, 0, tzinfo=timezone.utc)
+
+    class _Fixed(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return fixed
+
+    base.utc_now = lambda: stamp
+    ac.utc_now = lambda: stamp
+    ac._now = lambda: fixed
+    rejection_ledger.today_utc = lambda: stamp[:10]
+    rejection_ledger.datetime = _Fixed
+    R.datetime = _Fixed
+    import importlib
+    for name in ("apply_consensus_to_records", "lib.method_routing", "lib.source_off_switch",
+                 "patch_collectors.reddit_source"):  # every other module on the path that reads the wall clock
+        module = importlib.import_module(name)
+        if getattr(module, "datetime", None) is datetime:
+            module.datetime = _Fixed
+    frozen = lambda: 1000.0  # noqa: E731
+    time.monotonic = frozen
+    rb.RuntimeBudget.__init__.__kwdefaults__["clock"] = frozen
+    REAL["clock"] = frozen
+argv = ["--write", "--since", "2026-10-01", "--max-pages", "1", "--product-id", "adobe-acrobat-pro",
+        "--product-id", "adobe-acrobat-reader"]
+rc = 1
+try:
+    rc = R.main(argv)
+finally:
+    with open(report, "w", encoding="utf-8") as handle:
+        json.dump({"requests": SEEN["requests"], "connects": len(CONNECTS), "headers": SEEN["headers"],
+                   "originals": SEEN["originals"], "sessions": SEEN["sessions"]}, handle)
+sys.exit(rc)
+'''
+
+# A replay child with one planted fault, after the real harness arms the replay. Runs from the clone.
+WRAPPER = r'''
+import socket, sys
+from pathlib import Path
+
+scripts = Path.cwd() / "auxsays" / "scripts"
+sys.path.insert(0, str(scripts))
+import lockbox_replay as lr
+from lib import lockbox_capture as lc
+
+fault = sys.argv[1]
+real_start = lc.start
+if fault == "harnesscrash":  # the harness itself fails (as a git or import failure would) before the runner
+    def _broken(*args, **kwargs):
+        raise RuntimeError("harness failure")
+    lc.versions_of = _broken
+if fault == "harnessexit":  # the harness exits before its version check, with nothing on stderr
+    def _exit(*args, **kwargs):
+        raise SystemExit(3)
+    lc.versions_of = _exit
+if fault == "runnercrash":  # the versions match, then the runner itself raises
+    import types
+    _runner = types.ModuleType("run_patch_evidence_collection")
+
+    def _runner_main(argv):
+        raise RuntimeError("runner failure")
+    _runner.main = _runner_main
+    sys.modules["run_patch_evidence_collection"] = _runner
+
+
+def start(env, runner):
+    if fault == "budgetclock":  # a random clock under the budget: only the recording may decide what it reads
+        import random
+        from patch_collectors import runtime_budget as rb
+        rng, now = random.SystemRandom(), [1000.0]
+
+        def jittery():
+            now[0] += 1 + rng.random() * 50
+            return now[0]
+        rb.RuntimeBudget.__init__.__kwdefaults__["clock"] = jittery
+    session = real_start(env, runner)
+    if fault == "unfrozen":  # leave the base module's wall clock real
+        import datetime as _d
+        from patch_collectors import base
+        base.datetime = _d.datetime
+    if fault == "network":  # code that reaches for the network and swallows the failure
+        try:
+            socket.create_connection(("203.0.113.9", 443), timeout=1)
+        except Exception:
+            pass
+    return session
+
+
+lc.start = start
+args = sys.argv[2:]
+sys.exit(lr.harness(Path(args[args.index("--recording") + 1]), Path(args[args.index("--status") + 1])))
+'''
+
+
+def check(label: str, condition: bool, detail: str = "") -> None:
+    global _PASS, _FAIL
+    if condition:
+        _PASS += 1
+        print(f"  PASS  {label}")
+    else:
+        _FAIL += 1
+        _ERRORS.append(label)
+        print(f"  FAIL  {label}" + (f"  [{detail[:600]}]" if detail else ""))
+
+
+def section(title: str) -> None:
+    print("=" * 92)
+    print(title)
+    print("=" * 92)
+
+
+# --------------------------------------------------------------------------------------------- tree
+def _git_env() -> dict:
+    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
+    env["GIT_CONFIG_NOSYSTEM"] = "1"
+    return env
+
+
+def git(root: Path, *args: str) -> str:
+    out = subprocess.run(
+        ["git", "-c", "core.autocrlf=false", "-c", "core.longpaths=true", "-c", "user.name=test",
+         "-c", "user.email=test@example.invalid", "-c", "commit.gpgsign=false",
+         "-c", f"safe.directory={root.as_posix()}", "-C", str(root), *args],
+        capture_output=True, text=True, encoding="utf-8", errors="replace", env=_git_env(), timeout=300)
+    if out.returncode != 0:
+        raise RuntimeError(f"git {args[0]} failed: {out.stderr[-300:]}")
+    return out.stdout
+
+
+def strip_hooks(source: str) -> tuple[str, int]:
+    """The runner without its capture hooks: the import, the start call and its comment, and each
+    `if capture is not None:` block. Returns the text and how many pieces were removed."""
+    lines, out, removed, i = source.split("\n"), [], 0, 0
+    while i < len(lines):
+        line = lines[i]
+        stripped = line.strip()
+        if stripped == "from lib import lockbox_capture  # noqa: E402":
+            removed, i = removed + 1, i + 1
+            continue
+        if stripped.startswith("# CAPTURE (lib/lockbox_capture.py)"):
+            removed, i = removed + 1, i + 3  # two comment lines and the start call
+            continue
+        if stripped == "if capture is not None:":
+            removed, i = removed + 1, i + 2
+            continue
+        out.append(line)
+        i += 1
+    return "\n".join(out), removed
+
+
+def build_tree(root: Path) -> Path:
+    from patch_collectors import base  # noqa: PLC0415
+    from lib import rejection_ledger  # noqa: PLC0415
+
+    aux = root / "auxsays"
+    skip = shutil.ignore_patterns("__pycache__", "tests", "node_modules")
+    shutil.copytree(_SCRIPTS, aux / "scripts", ignore=skip)
+    shutil.copytree(_REPO / "auxsays" / "_data", aux / "_data", ignore=skip)
+    shutil.copyfile(_REPO / "auxsays" / "_config.yml", aux / "_config.yml")
+    src_records = _REPO / "auxsays" / "updates" / "generated"
+    dst_records = aux / "updates" / "generated"
+    dst_records.mkdir(parents=True)
+    kept: set[tuple[str, str]] = set()
+    for pid in (PRO, READER):
+        mine = sorted((n for n in os.listdir(src_records) if f"-{pid}-" in n and n.endswith(".md")), reverse=True)
+        for name in mine[:KEEP_RECORDS]:
+            shutil.copyfile(src_records / name, dst_records / name)
+            data, _body = base.load_front_matter_and_body(dst_records / name)
+            kept.add((pid, str(data.get("update_version") or "").strip()))
+
+    def keep(row: dict) -> bool:
+        return (str(row.get("product_id") or ""), str(row.get("update_version") or "").strip()) in kept
+
+    data = aux / "_data"
+    evidence = yaml.safe_load((data / "consensus_evidence.yml").read_text(encoding="utf-8"))
+    base.write_evidence_file([r for r in evidence["evidence"] if isinstance(r, dict) and keep(r)],
+                             data / "consensus_evidence.yml")
+    health = yaml.safe_load((data / "evidence_method_health.yml").read_text(encoding="utf-8"))
+    base.write_method_health_file([r for r in health["methods"] if isinstance(r, dict) and keep(r)],
+                                  data / "evidence_method_health.yml")
+    ledger = data / "rejection_ledger.yml"
+    rows = yaml.safe_load(ledger.read_text(encoding="utf-8"))["rejections"]
+    ledger.write_text(rejection_ledger.dump([r for r in rows if isinstance(r, dict) and keep(r)]), encoding="utf-8")
+    git(root, "init", "-q", "-b", "main")
+    git(root, "add", "-A")
+    git(root, "commit", "-qm", "base")
+    # The same tree with the runner as it was before the hooks, on its own branch.
+    runner = aux / "scripts" / "run_patch_evidence_collection.py"
+    source = ps.source_of("run_patch_evidence_collection.py")  # the copy above is this file, byte for byte
+    text, removed = strip_hooks(source)
+    git(root, "checkout", "-q", "-b", "nohooks")
+    runner.write_bytes(text.encode("utf-8"))
+    git(root, "commit", "-qam", "no hooks")
+    git(root, "checkout", "-q", "main")
+    check("S1 the hook-free runner differs from the runner only by its 5 hook pieces, and names no capture",
+          removed == 5 and "capture" not in text and text != source, str(removed))
+    return aux
+
+
+def reset(root: Path, branch: str = "main") -> None:
+    git(root, "checkout", "-q", "-f", branch)
+    git(root, "reset", "-q", "--hard", "HEAD")
+    git(root, "clean", "-qfdx")
+
+
+class Run:
+    def __init__(self, proc: subprocess.CompletedProcess, report: dict, bundle: list) -> None:
+        self.rc, self.report, self.bundle = proc.returncode, report, bundle
+        self.stdout, self.stderr = proc.stdout, proc.stderr
+
+
+def run(work: Path, root: Path, mode: str, capture: str | None = None) -> Run:
+    driver = work / "driver.py"
+    driver.write_text(DRIVER, encoding="utf-8")
+    report = work / "report.json"
+    report.unlink(missing_ok=True)
+    env = dict(os.environ)
+    for name in ("GITHUB_OUTPUT", "GITHUB_STEP_SUMMARY", "GITHUB_ENV", lc.CAPTURE_ENV):
+        env.pop(name, None)
+    env.update(PYTHONDONTWRITEBYTECODE="1", PYTHONHASHSEED="0", AUXSAYS_ENABLE_ACROBAT_CONSENSUS="true")
+    if capture is not None:
+        env[lc.CAPTURE_ENV] = capture
+    proc = subprocess.run([sys.executable, str(driver), str(root / "auxsays" / "scripts"), mode, str(report)],
+                          capture_output=True, env=env, cwd=str(root), timeout=900)
+    data = json.loads(report.read_text(encoding="utf-8")) if report.is_file() else {}
+    return Run(proc, data, lc.bundle_of(root, proc.returncode, proc.stdout, proc.stderr))
+
+
+def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = None, keep: bool = True,
+              started: str | None = "now", budget: float = lr.DEFAULT_BUDGET_SECONDS
+              ) -> tuple[dict, list[str], str]:
+    lines: list[str] = []
+    summary = work / "summary.md"
+    summary.write_text("", encoding="utf-8")
+    old = {k: os.environ.get(k) for k in ("GITHUB_STEP_SUMMARY", lr.JOB_STARTED_ENV)}
+    os.environ["GITHUB_STEP_SUMMARY"] = str(summary)
+    if started is None:
+        os.environ.pop(lr.JOB_STARTED_ENV, None)
+    else:
+        os.environ[lr.JOB_STARTED_ENV] = str(int(time.time())) if started == "now" else started
+    harness = None
+    if fault:
+        wrapper = work / "wrapper.py"
+        wrapper.write_text(WRAPPER, encoding="utf-8")
+        harness = [sys.executable, str(wrapper), fault]
+    scratch = work / "replay-scratch"
+    try:
+        fields = lr.replay(recording, scratch, root, harness_cmd=harness, keep=keep, out=lines.append,
+                           budget_seconds=budget)
+    finally:
+        for k, v in old.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    shutil.rmtree(scratch, ignore_errors=True)
+    return fields, lines, summary.read_text(encoding="utf-8")
+
+
+def allowed(lines: list[str]) -> bool:
+    return bool(lines) and all(any(p.match(line) for p in ALLOWED) for line in lines)
+
+
+# --------------------------------------------------------------------------------------------- checks
+def inert_checks(work: Path, root: Path) -> None:
+    section("I  with the capture setting unset, the run is the run without the hooks")
+    reset(root, "nohooks")
+    control = run(work, root, "inert_frozen")
+    reset(root, "main")
+    unset = run(work, root, "inert_frozen")
+    check("I1 the hook-free control collects: exit 0, Acrobat requests sent, its files changed",
+          control.rc == 0 and control.report.get("requests", 0) > 0 and dict(control.bundle)["diff"] != b"",
+          f"rc={control.rc} {control.report} {control.stderr[-300:]!r}")
+    verdict = lc.compare_bundles(control.bundle, unset.bundle)
+    check("I2 unset: exit code, stdout, stderr, binary diff and untracked files are byte-identical to the "
+          "hook-free runner", verdict == "identical", verdict)
+    check("I3 unset: every request went to the original transport, with the original clocks", unset.report.get(
+        "originals") is True and unset.report.get("sessions") == 0
+        and unset.report.get("requests") == control.report.get("requests"), str(unset.report))
+    for value in ("", "   "):
+        reset(root, "main")
+        blank = run(work, root, "inert_frozen", capture=value)
+        check(f"I4 a blank setting ({value!r}) is off too: byte-identical, originals seen, no session started",
+              lc.compare_bundles(control.bundle, blank.bundle) == "identical" and blank.report.get("originals") is True
+              and blank.report.get("sessions") == 0,
+              f"{lc.compare_bundles(control.bundle, blank.bundle)} {blank.report}")
+    check("I5 the network was never reached", control.report.get("connects") == 0 == unset.report.get("connects"))
+    reset(root, "nohooks")
+    return control
+
+
+def record_checks(work: Path, root: Path, control: Run) -> Path:
+    section("R  record once, replay twice")
+    reset(root, "main")
+    frozen_dir = work / "capture-frozen"
+    rec_frozen = run(work, root, "record_frozen", capture=str(frozen_dir))
+    verdict = lc.compare_bundles(control.bundle, rec_frozen.bundle)
+    check("R1 recording changes nothing the run writes or prints (byte-identical to the hook-free run)",
+          verdict == "identical" and (frozen_dir / lc.COMPLETE_MARKER).is_file(), verdict)
+    reset(root, "main")
+    head = git(root, "rev-parse", "HEAD").strip()
+    capture = work / "capture"
+    rec = run(work, root, "record", capture=str(capture))
+    meta, entries = lc.load_recording(capture) if (capture / lc.COMPLETE_MARKER).is_file() else ({}, [])
+    check("R2 a recording run exits 0 and completes its recording: responses, both products, the baseline",
+          rec.rc == 0 and len(entries) == rec.report.get("requests") > 0 and meta.get("products") == [PRO, READER]
+          and meta.get("head") == head and (capture / lc.BASELINE_DIFF).is_file(),
+          f"rc={rec.rc} {len(entries)} {rec.report.get('requests')} {rec.stderr[-400:]!r}")
+    tapes = meta.get("clocks") or {}
+    check("R3 ...with the wall and monotonic clock values the products read, and a non-empty fidelity "
+          "reference", all(tapes.get(k, {}).get("window") for k in ("wall", "mono"))
+          and (capture / lc.SURFACE_DIFF).stat().st_size > 0 if meta else False, str({k: {p: len(v) for p, v in t.items()}
+                                                                                       for k, t in tapes.items()}))
+    blob = b"".join(p.read_bytes() for p in capture.rglob("*") if p.is_file())
+    answered = {v for e in entries for v in (e.get("headers") or {}).values()}  # a response may repeat one
+    secrets = sorted({h for h in rec.report.get("headers", []) if len(h) >= 8 and h not in answered})
+    leaked = [h for h in secrets if h.encode() in blob]
+    stored = {k for e in entries for k in (e.get("headers") or {})}
+    check("R4 request headers are never stored (none of the header values sent appears in the recording)",
+          bool(secrets) and not leaked, str(leaked[:3]))
+    check("R5 of the response headers only Content-Type and Retry-After are kept (a cookie is not)",
+          stored <= {"Content-Type", "Retry-After"} and b"zq-cookie-canary" not in blob, str(stored))
+    check("R6 settings that look like credentials never travel with a recording",
+          not any(p in k for k in meta.get("settings", {}) for p in ("KEY", "TOKEN", "SECRET"))
+          and meta.get("settings", {}).get("AUXSAYS_ENABLE_ACROBAT_CONSENSUS") == "true", str(meta.get("settings")))
+    status_before = git(root, "status", "--porcelain", "--untracked-files=all")
+    time.sleep(1.1)  # the replays run at a later second than the recording: an unfrozen clock would show
+    fields, lines, summary = do_replay(work, root, capture)
+    check("R7 replaying twice: Gate D identical, fidelity identical, the locked build not run",
+          "Gate D: identical" in lines and "Fidelity: identical" in lines
+          and "S5: not run (no locked module)" in lines and fields["gate_d"] == "identical", str(lines))
+    check("R8 every printed line is an allowed status or a timing", allowed(lines), str(lines))
+    check("R9 one machine-readable summary line per run", len(summary.splitlines()) == 1
+          and bool(SUMMARY.match(summary.strip())) and "gate_d=identical fidelity=identical" in summary, summary)
+    check("R10 the summary carries the window facts from the replayed run (Level-2/3 rows, cap stop, errors)",
+          all(fields[k].isdigit() for k in ("level2_fresh", "level3_fresh", "record_cap_stop", "method_error")),
+          str(fields))
+    check("R11 the checkout is untouched by the replay (HEAD and status)", git(root, "rev-parse", "HEAD").strip()
+          == head and git(root, "status", "--porcelain", "--untracked-files=all") == status_before)
+    keep = work / "capture-copy"
+    shutil.copytree(capture, keep)
+    do_replay(work, root, keep, keep=False)
+    check("R12 the step deletes the recording when it is done", not keep.exists())
+    return capture
+
+
+def fault_checks(work: Path, root: Path, capture: Path) -> None:
+    section("N  a planted nondeterminism / M  a replay miss / W  a network attempt")
+    fields, lines, _ = do_replay(work, root, capture, fault="unfrozen")
+    differs = [line for line in lines if line.startswith("Gate D: DIFFERS ")]
+    check("N1 one clock left unfrozen: `Gate D: DIFFERS <path> <offset>` and INVALID",
+          len(differs) == 1 and re.match(r"^Gate D: DIFFERS \S+ \d+$", differs[0]) is not None
+          and "INVALID" in lines and fields["gate_d"] == "invalid", str(lines))
+    check("N2 ...and every line printed is still an allowed one", allowed(lines), str(lines))
+    fields, lines, _ = do_replay(work, root, capture, fault="budgetclock")
+    check("N3 the budget's own clock is served from the recording: a random clock under it changes nothing",
+          "Gate D: identical" in lines and "Fidelity: identical" in lines and fields["gate_d"] == "identical",
+          str(lines))
+    missing = work / "capture-miss"
+    shutil.copytree(capture, missing)
+    entries = json.loads((missing / lc.RESPONSES).read_text(encoding="utf-8"))
+    (missing / lc.RESPONSES).write_text(json.dumps(entries[:-1]), encoding="utf-8")
+    fields, lines, _ = do_replay(work, root, missing, keep=False)
+    check("M1 a request the recording does not hold: replay_miss, TRUNCATED, no Gate D verdict",
+          "TRUNCATED replay_miss" in lines and fields["gate_d"] == "truncated"
+          and not any(line.startswith("Gate D:") for line in lines), str(lines))
+    fields, lines, _ = do_replay(work, root, capture, fault="network")
+    check("W1 a network attempt in a replay, even one the code swallows: INVALID",
+          "INVALID network attempt in replay" in lines and fields["gate_d"] == "invalid", str(lines))
+    probe = subprocess.run([sys.executable, "-c", W2_PROBE, str(_SCRIPTS)], capture_output=True, text=True,
+                           timeout=120)
+    check("W2 every connect, send and name-lookup entry point raises in a replay, and never as an OSError",
+          probe.stdout.strip() == ",".join(["raised"] * len(W2_CALLS)) + f" {len(W2_CALLS)}",
+          probe.stdout + probe.stderr[-300:])
+
+
+def harness_checks(work: Path, root: Path, capture: Path) -> None:
+    section("H  a broken harness, the child's git config, errors around the step")
+    for label, fault, text in (
+            ("H1", "harnesscrash", "a replay child that crashes before the runner"),
+            ("H2", "runnercrash", "a replay child whose runner raises"),
+            ("H3", "harnessexit", "a replay child that exits before its version check, silently")):
+        fields, lines, summary = do_replay(work, root, capture, fault=fault)
+        check(f"{label} {text} is a harness error: INVALID, no Gate D verdict, never a difference or a pass",
+              "INVALID harness error" in lines and fields["gate_d"] == "invalid"
+              and fields["reason"] == "harness_error" and not any(line.startswith("Gate D:") for line in lines)
+              and allowed(lines) and bool(SUMMARY.match(summary.strip())), str(lines))
+    family = {"GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": "core.longpaths", "GIT_CONFIG_VALUE_0": "true"}
+    old = {k: os.environ.get(k) for k in family}
+    os.environ.update(family)
+    try:
+        env = lr.child_env({})
+    finally:
+        for k, v in old.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    probe = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], env=env, capture_output=True, text=True,
+                           timeout=60)
+    check("H4 env-scoped git config never reaches the replay child half-filtered: git still works there",
+          not any(k in env for k in family) and probe.returncode == 0, f"{sorted(k for k in env if k.startswith('GIT_'))} {probe.stderr[-200:]}")
+    gone = work / "capture-for-error"
+    shutil.copytree(capture, gone)
+    summary_file = work / "summary-error.md"
+    summary_file.write_text("", encoding="utf-8")
+    saved_top, saved_env = lc.git_toplevel, {k: os.environ.get(k) for k in ("GITHUB_STEP_SUMMARY", lr.JOB_STARTED_ENV)}
+
+    def _no_toplevel(path):
+        raise RuntimeError("no checkout")
+    lc.git_toplevel = _no_toplevel
+    os.environ["GITHUB_STEP_SUMMARY"] = str(summary_file)
+    os.environ[lr.JOB_STARTED_ENV] = str(int(time.time()))
+    buffer = io.StringIO()
+    crashed = ""
+    try:
+        with contextlib.redirect_stdout(buffer):
+            lr.main(["--recording", str(gone), "--scratch", str(work / "replay-scratch-error")])
+    except Exception as exc:  # noqa: BLE001 -- a crash here is the failure being checked
+        crashed = type(exc).__name__
+    finally:
+        lc.git_toplevel = saved_top
+        for k, v in saved_env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    printed = buffer.getvalue().splitlines()
+    check("H5 a failure to locate the checkout still ends with one summary line and the recording deleted",
+          not crashed and bool(SUMMARY.match(summary_file.read_text(encoding="utf-8").strip()))
+          and "reason=error_runtimeerror" in summary_file.read_text(encoding="utf-8")
+          and printed[:1] == ["skip: replay error (runtimeerror)"]
+          and not gone.exists() and allowed(printed),
+          f"{crashed} {printed} {summary_file.read_text(encoding='utf-8')!r} exists={gone.exists()}")
+    timeouts: list = []
+    saved_git = lr._git
+
+    def _slow_git(*args, **kwargs):
+        timeouts.append(kwargs.get("timeout"))
+        raise subprocess.TimeoutExpired("git", kwargs.get("timeout") or 0)
+    lr._git = _slow_git
+    try:
+        fields, lines, _ = do_replay(work, root, capture, budget=30)
+    finally:
+        lr._git = saved_git
+    check("H6 the clone's git calls are bounded by what is left of the replay budget (a hung clone is a skip)",
+          bool(timeouts) and all(t is not None and 0 < t <= 30 for t in timeouts)
+          and fields["reason"] == "time_budget" and allowed(lines), f"{timeouts} {lines}")
+
+
+W2_CALLS = (
+    "socket.create_connection(('203.0.113.9', 443))",
+    "urllib.request.urlopen('http://203.0.113.9/')",
+    "socket.getaddrinfo('example.invalid', 443)",
+    "socket.gethostbyname('example.invalid')",
+    "socket.gethostbyname_ex('example.invalid')",
+    "socket.gethostbyaddr('203.0.113.9')",
+    "socket.getnameinfo(('203.0.113.9', 443), 0)",
+    "socket.socket().connect(('203.0.113.9', 443))",
+    "socket.socket().connect_ex(('203.0.113.9', 443))",
+    "socket.socket(socket.AF_INET, socket.SOCK_DGRAM).sendto(b'x', ('203.0.113.9', 53))",
+    "socket.socket(socket.AF_INET, socket.SOCK_DGRAM).sendmsg([b'x'], [], 0, ('203.0.113.9', 53))",
+)
+# Every entry point must be replaced BEFORE any is called, so a missing one is reported without ever
+# reaching the network.
+W2_PROBE = r"""
+import socket, sys, urllib.request
+sys.path.insert(0, sys.argv[1])
+import lockbox_replay as lr
+ENTRY = [(socket, "create_connection"), (urllib.request, "urlopen"), (socket, "getaddrinfo"),
+         (socket, "gethostbyname"), (socket, "gethostbyname_ex"), (socket, "gethostbyaddr"),
+         (socket, "getnameinfo"), (socket.socket, "connect"), (socket.socket, "connect_ex"),
+         (socket.socket, "sendto"), (socket.socket, "sendmsg")]
+before = [getattr(owner, name, None) for owner, name in ENTRY]
+a = lr.install_network_block()
+left = [name for (owner, name), old in zip(ENTRY, before) if getattr(owner, name, None) is old]
+if left:
+    print("unpatched:" + ",".join(left))
+    sys.exit(0)
+out = []
+for call in CALLS:
+    try:
+        eval(call)
+        out.append("open")
+    except lr.ReplayNetworkBlocked as e:
+        out.append("raised" if not isinstance(e, OSError) else "oserror")
+print(",".join(out), len(a))
+""".replace("CALLS", repr(W2_CALLS))
+
+
+def skip_checks(work: Path, root: Path, capture: Path) -> None:
+    section("J  when the step skips itself")
+    over = str(int(time.time()) - 270 * 60 - 5)
+    fields, lines, summary = do_replay(work, root, capture, started=over)
+    check("J1 past 270 job minutes: skipped before any clone, one summary line",
+          lines[0] == "skip: job has used 270 minutes" and fields["reason"] == "job_minutes"
+          and not (work / "replay-scratch").exists() and bool(SUMMARY.match(summary.strip())), str(lines))
+    under = str(int(time.time()) - 269 * 60)
+    fields, lines, _ = do_replay(work, root, work / "no-such-recording", started=under)
+    check("J2 at 269 minutes it goes on (and without a complete recording says so)",
+          lines[0] == "skip: no complete recording" and fields["reason"] == "no_recording", str(lines))
+    fields, lines, _ = do_replay(work, root, capture, started=None)
+    check("J3 without a job start time it does not run", lines[0] == "skip: job start time unknown", str(lines))
+    gone = work / "capture-abandoned"
+    gone.mkdir()
+    (gone / "abandoned").write_text("products_not_adjacent\n", encoding="utf-8")
+    fields, lines, _ = do_replay(work, root, gone, keep=False)
+    check("J4 an abandoned recording is a skip that names only its reason code",
+          lines[0] == "skip: recording abandoned (products_not_adjacent)" and allowed(lines), str(lines))
+
+
+def _run_text(step: dict) -> str:
+    """The step's shell with comments removed (quote-aware enough for these one-line commands)."""
+    out = []
+    for line in str(step.get("run") or "").splitlines():
+        if line.lstrip().startswith("#"):
+            continue
+        out.append(line)
+    return "\n".join(out)
+
+
+def workflow_checks() -> None:
+    section("L  the collect job and every scheduled workflow")
+    doc = yaml.safe_load((_WORKFLOWS / COLLECT_WF).read_text(encoding="utf-8"))
+    job = doc["jobs"]["collect"]
+    steps = [s for s in job["steps"] if isinstance(s, dict)]
+    check("L1 the collect job's cap is 314 minutes", job.get("timeout-minutes") == 314, str(job.get("timeout-minutes")))
+    replays = [i for i, s in enumerate(steps) if "lockbox_replay.py" in _run_text(s)]
+    check("L2 exactly one step runs the replay", len(replays) == 1, str(replays))
+    if len(replays) != 1:
+        return
+    i = replays[0]
+    step = steps[i]
+    ids = [s.get("id") for s in steps]
+    names = [s.get("name") for s in steps]
+    check("L3 it runs after the writeback and the run summary, and before the final gate",
+          ids.index("writeback") < i and names.index("Run summary (pipeline stages)") < i
+          < names.index("Fail the run when a fail-soft step failed"), str(i))
+    check("L4 it is report-only: continue-on-error, never failing the run", step.get("continue-on-error") is True)
+    check("L5 it is capped at 10 minutes", step.get("timeout-minutes") == 10, str(step.get("timeout-minutes")))
+    run_text = _run_text(step)
+    check("L6 it skips itself past 270 job minutes, timed from the job's first step",
+          "--max-job-minutes 270" in run_text and steps[0].get("run", "").strip()
+          == 'echo "REPLAY_JOB_STARTED_EPOCH=$(date +%s)" >> "$GITHUB_ENV"', run_text)
+    cond = str(step.get("if") or "")
+    check("L7 it runs only on scheduled runs whose collect step succeeded, and never on a cancelled run",
+          "github.event_name == 'schedule'" in cond and "steps.collect.outcome == 'success'" in cond
+          and "!cancelled()" in cond and "always()" not in cond, cond)
+    check("L8 its environment is the recording directory under the runner's temp area and nothing else",
+          step.get("env") == {lc.CAPTURE_ENV: "${{ runner.temp }}/lockbox-capture"}
+          and "secrets." not in json.dumps(step), str(step.get("env")))
+    collect = next(s for s in steps if s.get("id") == "collect")
+    check("L9 the collect step records only on scheduled runs, under the runner's temp area",
+          (collect.get("env") or {}).get(lc.CAPTURE_ENV)
+          == "${{ github.event_name == 'schedule' && format('{0}/lockbox-capture', runner.temp) || '' }}",
+          str((collect.get("env") or {}).get(lc.CAPTURE_ENV)))
+    text = (_WORKFLOWS / COLLECT_WF).read_text(encoding="utf-8")
+    check("L10 the recording directory is named only by those two steps",
+          text.count("lockbox-capture") == 2 and "lockbox-replay" in run_text, str(text.count("lockbox-capture")))
+    stores = []
+    scheduled = []
+    for path in sorted(_WORKFLOWS.glob("*.y*ml")):
+        wf = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        on = wf.get("on", wf.get(True)) or {}
+        if isinstance(on, dict) and "schedule" in on:
+            scheduled.append(path)
+        for jname, j in (wf.get("jobs") or {}).items():
+            for s in (j or {}).get("steps") or []:
+                uses = str((s or {}).get("uses") or "")
+                if "upload-artifact" in uses or "actions/cache" in uses:
+                    where = json.dumps((s or {}).get("with") or {})
+                    if "lockbox-capture" in where or "lockbox-replay" in where or lc.CAPTURE_ENV in where \
+                            or re.search(r'"\$\{\{ *runner\.temp *\}\}/?"', where):
+                        stores.append(f"{path.name}:{jname}")
+    check("L11 no cache or artifact step in any workflow stores a recording", not stores, str(stores))
+    named = []
+    for path in scheduled:
+        raw = path.read_text(encoding="utf-8")
+        wf = yaml.safe_load(raw) or {}
+        for jname, j in (wf.get("jobs") or {}).items():
+            env = (j or {}).get("environment")
+            env_name = env.get("name") if isinstance(env, dict) else env
+            if "lockbox" in str(env_name or "").lower():
+                named.append(f"{path.name}:{jname}")
+        if re.search(r"secrets\.[A-Za-z0-9_]*lockbox", raw, re.IGNORECASE):
+            named.append(f"{path.name}:secret")
+    check("L12 no scheduled workflow names the lockbox environment or a lockbox secret",
+          bool(scheduled) and (_WORKFLOWS / COLLECT_WF) in scheduled and not named, str(named))
+
+
+def main() -> int:
+    work = Path(tempfile.mkdtemp(prefix="lbx_capture_"))
+    try:
+        workflow_checks()
+        root = work / "repo"
+        root.mkdir()
+        section("S  setup")
+        build_tree(root)
+        control = inert_checks(work, root)
+        capture = record_checks(work, root, control)
+        fault_checks(work, root, capture)
+        harness_checks(work, root, capture)
+        skip_checks(work, root, capture)
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+    print("=" * 92)
+    print(f"Results: {_PASS}/{_PASS + _FAIL} passed, {_FAIL} failed")
+    return 1 if _FAIL else 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception:  # noqa: BLE001 -- a crash is a failure, never a pass
+        traceback.print_exc()
+        print("CRASHED: no Results line")
+        sys.exit(2)
