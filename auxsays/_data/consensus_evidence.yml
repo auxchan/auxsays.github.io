@@ -155327,3 +155327,1186 @@ evidence:
   title_dedup_sha256: 1d946fd020c8203e994df4829ca1804a4720dfe4515476068ca64ce6e812a429
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-19-010-20091-adobe-community-bug-report-https-community-adobe-com-questions-9-when-pdfing-keep-getting-acrobat-distiller-has-stopped-wor
+  product_id: adobe-acrobat-pro
+  update_version: 19.010.20091
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/when-pdfing-keep-getting-acrobat-distiller-has-stopped-working-1234646
+  parent_title: When PDFing keep getting "Acrobat distiller has stopped working"
+  report_title: When PDFing keep getting "Acrobat distiller has stopped working"
+  report_text_excerpt: '...Job Options. I tried printing to Postscript, and opening the .ps file in Distiller, and got the same result. My hard drive has over 75% space remaining. System details: Windows 10 Enterprise Acrobat DC, Version 2019.010.20091 FrameMaker 2017, Version 14.0.4.511 Any ideas?'
+  captured_at: '2026-12-15T16:11:03Z'
+  source_date: '2019-02-19'
+  target_release_date: '2019-02-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20091
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9db74ecfda653a34668c107cf972ac89972460e7b5308844a2f274f1f642e277
+  title_dedup_sha256: f08c61370c508eaad45d3eb71298778a97b2a13464fc7ab8336bb2c6d70d8dc5
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18475
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18475
+  parent_title: '[ROCm, Linux] Ace Music Flash v1 - OOM on VaeDecodeAudio'
+  report_title: '[ROCm, Linux] Ace Music Flash v1 - OOM on VaeDecodeAudio'
+  report_text_excerpt: '[ROCm, Linux] Ace Music Flash v1 - OOM on VaeDecodeAudio ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-...'
+  captured_at: '2026-12-15T17:12:40Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: out of memory
+  workflow_area: GPU and system memory
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...ed Behavior - ### Actual Behavior - ### Steps to Reproduce Launch ComfyUI v0.49.0 > open default "Ace Music Flash v1" workflow from templates > Run > OOM on Vae...'
+  excerpt_norm_sha256: 48561acf003c553ebbd3ed213dc51e88ed556b26db8eff7310da531e6a1ea052
+  title_dedup_sha256: 2a743a64d4302683805fc6e94a5b7ac69e8460e691d9c33c2cb067c915854db7
+  issue_bucket: out of memory
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-15T17:17:02Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102927-question-6102927
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102927/how-to-fix-file-history-not-backing-up-files-after
+  parent_title: How to fix File History not backing up files after September 2026 Security Updates? - Microsoft Q&A
+  report_title: How to fix File History not backing up files after September 2026 Security Updates? - Microsoft Q&A
+  report_text_excerpt: 'How to fix File History not backing up files after September 2026 Security Updates? - Microsoft Q&A I''m on Windows 11 Pro 26H2, OS build: 26300.10253.'
+  captured_at: '2026-12-15T17:31:49Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Windows issue
+  workflow_area: Windows workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f5b3865a3fbde08a3c03c536b454af4bf74faba8bd6d86681921dfa1bcf40d34
+  title_dedup_sha256: 40a2dc3ad888801dba88ccaa3f7ff2cc401ec9da9f081cc3f0ad93471f3a4626
+  issue_bucket: unspecified windows issue
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102654-question-6102654
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102654/how-to-fix-install-error-0x80070005-for-2026-12-up
+  parent_title: How to fix Install error - 0x80070005 for 2026-12 Update (KB5143899) (26300.10253) - Microsoft Q&A
+  report_title: How to fix Install error - 0x80070005 for 2026-12 Update (KB5143899) (26300.10253) - Microsoft Q&A
+  report_text_excerpt: How to fix Install error - 0x80070005 for 2026-12 Update (KB5143899) (26300.10253) - Microsoft Q&A I have Windows 11 Pro 26H2 OS Build 26300.10075 that will not install 2026-12 Update (KB5143899) (26300.10253). Windows has been stuck on this one update for days. No other...
+  captured_at: '2026-12-15T17:31:49Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 99f2d2147411483e535beb397dcbe2d74c5d9d9b2615bea0445ed86abc2e3215
+  title_dedup_sha256: 034cd42fc2bdbddcc41e33f5097a7bdf2003a0c727abd55274c7abd9f66603ee
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102911-question-6102911
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102911/how-to-fix-network-error-0x80070035-in-windows-11
+  parent_title: How to Fix Network Error 0x80070035 in Windows 11 Home Edition? - Microsoft Q&A
+  report_title: How to Fix Network Error 0x80070035 in Windows 11 Home Edition? - Microsoft Q&A
+  report_text_excerpt: How to Fix Network Error 0x80070035 in Windows 11 Home Edition? - Microsoft Q&A How to Fix Network Error 0x80070035 in Windows 11 Home Edition, version 26H2, build 26300.10253, when attempting to access a NAS device on a private home network?
+  captured_at: '2026-12-15T17:31:49Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: c91c79d415979c994fd7dcb2f6bd3ab84459f4640dadd5c0fc105e5601377b39
+  title_dedup_sha256: 7a304ea0d520ebc396a3fc76e892d852cee70271196ae32e044f334761c69add
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103006-question-6103006
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103006/usb-audio-1-0-headset-playback-freezes-after-30-ms
+  parent_title: USB Audio 1.0 headset playback freezes after 30 ms on Windows 11 26H2 (26300.10253) unless the mic is open - Microsoft Q&A
+  report_title: USB Audio 1.0 headset playback freezes after 30 ms on Windows 11 26H2 (26300.10253) unless the mic is open - Microsoft Q&A
+  report_text_excerpt: USB Audio 1.0 headset playback freezes after 30 ms on Windows 11 26H2 (26300.10253) unless the mic is open - Microsoft Q&A On a fresh Windows 11 Pro 26H2 install (Build 26300.10253, usbaudio.sys 10.0.26100.10248), my SteelSeries Arctis Nova 7 wireless USB-C dongle is...
+  captured_at: '2026-12-15T17:31:49Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 00aadecd638838d14f6cc72dcffd7bf0610f2dcb5277414166457b9defa43da9
+  title_dedup_sha256: ca86210ba3ead958405ddda5f6eb6e4a2451df006c0169f628a0c26d3ab8970e
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102998-question-6102998
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102998/feedback-hub-2-2607-201-0-select-a-category-spinne
+  parent_title: Feedback Hub (2.2607.201.0) "Select a category" spinner hangs indefinitely with no error message on Windows 11 26H2 (26300.10253) - Microsoft Q&A
+  report_title: Feedback Hub (2.2607.201.0) "Select a category" spinner hangs indefinitely with no error message on Windows 11 26H2 (26300.10253) - Microsoft Q&A
+  report_text_excerpt: Feedback Hub (2.2607.201.0) "Select a category" spinner hangs indefinitely with no error message on Windows 11 26H2 (26300.10253) - Microsoft Q&A Problem DescriptionIn the Windows 11 Feedback Hub app ( v ), when creating a new Problem report via Report a problem , the Select a...
+  captured_at: '2026-12-15T17:31:49Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2f8bdb076c362975f64152f48ece6643eaea5c0c9f38baad37f1bf6f55f33bde
+  title_dedup_sha256: 5ff227323f9102c4651ab613545469358021f11daa07ba56c875eec753ca2bdb
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102584-question-6102584
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102584/windows-update-forces-unwanted-graphics-driver-dow
+  parent_title: Windows Update forces unwanted graphics driver downgrade to older version (7079) on Windows 11 26H2 (Build 26300.10253) - Microsoft Q&A
+  report_title: Windows Update forces unwanted graphics driver downgrade to older version (7079) on Windows 11 26H2 (Build 26300.10253) - Microsoft Q&A
+  report_text_excerpt: Windows Update forces unwanted graphics driver downgrade to older version (7079) on Windows 11 26H2 (Build 26300.10253) - Microsoft Q&A Even after manually installing the latest graphics driver, Windows Update repeatedly overwrites and downgrades it to an older OEM-targeted...
+  captured_at: '2026-12-15T17:31:49Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: c31365e556ed2157f5666803120f02138f6d076a6ea54b0d5b53d3ef3463d959
+  title_dedup_sha256: 2ee4ce172981f6d497d45d753636c92269f5aa83080fde186becb8a11ecf6ed9
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102633-question-6102633
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102633/windows-11-home-bitlocker-decryption-stuck-at-64-5
+  parent_title: Windows 11 Home BitLocker decryption stuck at 64.5% – Error 0x803100D6 - Microsoft Q&A
+  report_title: Windows 11 Home BitLocker decryption stuck at 64.5% – Error 0x803100D6 - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 Home BitLocker decryption stuck at 64.5% – Error 0x803100D6 - Microsoft Q&A Hello, I have an ASUS Vivobook running Windows 11 Home (build 26300.10251). BitLocker decryption on my C: drive is stuck at 64.5% and the conversion status is DecryptionSuspended. My current...'
+  captured_at: '2026-12-15T17:32:46Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 5baaf0dbfaf71443dfc42eeb0e5fb6933b051dbb1a09e944ae994613c35c0f22
+  title_dedup_sha256: c1352d87fee1aa194e765dfc51048f99eb5dbeb6284beae8c89b072b1a1648ea
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102905-question-6102905
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102905/windows-code-10-error-for-an-i2c-touchpad-device-o
+  parent_title: Windows code 10 error for an I2C touchpad device on a new Lenovo laptop. - Microsoft Q&A
+  report_title: Windows code 10 error for an I2C touchpad device on a new Lenovo laptop. - Microsoft Q&A
+  report_text_excerpt: 'Windows code 10 error for an I2C touchpad device on a new Lenovo laptop. - Microsoft Q&A We are experiencing a recurring issue with an I2C HID touchpad device on a new Lenovo laptop running the following version of Windows: Operating System: Microsoft Windows 11 Pro 26H2 OS...'
+  captured_at: '2026-12-15T17:35:56Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9974'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9974'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f6abb1beca9ef177844dc3eacca82daf6965dcb00667d8ca51aba03c7015905d
+  title_dedup_sha256: cda31af17025d72a960bf10824ef70abf28d08570f95f263e26ff8da83931141
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638599
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638599
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Ive had some big issues with the new 621.47 GPU : Nvidia Geforce 3060 12gb CPU : R3 3600 RAM : 16gb DDR4 Recently since ive had the new driver update before i updated it ( i updated it on sunday 13th i think ) and i didnt have any issues, since i updated to it my games have...'
+  captured_at: '2026-12-15T17:57:15Z'
+  source_date: '2026-12-15T17:25:23Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Ive had some big issues with the new 621.47 GPU : Nvidia Geforce 3060 12gb CPU : R3 3600 RAM : 16gb DDR4 Recently since...'
+  excerpt_norm_sha256: f4fed367e6be2e291dd53865ba47352bc7271aed034f6fbbc2ef333de7dfdc7d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638397
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638397
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Serious rendering regression report - GeForce GRD 621.47 (WHQL, released 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS) - Driver: 621.24 / 32.0.16.2124 - OS: Windows 11 Pro - 26H2 Build 26300.10253 - Display: 3440x1440 Issue: After updating to 621.47, running...'
+  captured_at: '2026-12-15T17:57:15Z'
+  source_date: '2026-12-14T21:35:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Serious rendering regression report - GeForce GRD 621.47 (WHQL, released 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS)...'
+  excerpt_norm_sha256: eb35eeac79db57a7764fd985bffdeec963e24d1cf0399a9791368e3a46ff8ecd
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638371
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638371
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: [Regression] Deathloop crashes on startup (0xC0000005) on GTX 1650 Mobile (Turing) with drivers 576.xx and newer Description: Deathloop consistently crashes immediately on launch with an access violation error (0xC0000005) on GTX 1650 Mobile (Turing architecture without...'
+  captured_at: '2026-12-15T17:57:15Z'
+  source_date: '2026-12-14T19:04:13Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...any NVIDIA GeForce Game Ready Driver from branch 576.xx or newer (tested up to 621.47). 2. Launch Deathloop (Epic Games Store). 3. The game crashes right at the star...'
+  excerpt_norm_sha256: d76ef8d3f9e76ae726091367baa4eae649f8cfdee6104c6973d9b197f117194a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3638397
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638397
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Serious rendering regression report - GeForce GRD 621.47 (WHQL, released 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS) - Driver: 621.24 / 32.0.16.2124 - OS: Windows 11 Pro - 26H2 Build 26300.10253 - Display: 3440x1440 Issue: After updating to 621.47, running...'
+  captured_at: '2026-12-15T17:57:15Z'
+  source_date: '2026-12-14T21:35:41Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...leased 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS) - Driver: 621.24 / 32.0.16.2124 - OS: Windows 11 Pro - 26H2 Build 26300.10253 - Display: 3440x14...'
+  excerpt_norm_sha256: eb35eeac79db57a7764fd985bffdeec963e24d1cf0399a9791368e3a46ff8ecd
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3638410
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638410
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: I’ve almost never had issues updating my drivers, but this time, with this particular driver, I was experiencing drops from a stable 228 fps down to 20 fps every 9 to 13 seconds while playing *Escape from Tarkov*. I rolled back to driver 621.01, and everything returned to normal.
+  captured_at: '2026-12-15T17:57:15Z'
+  source_date: '2026-12-14T22:49:20Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...ery 9 to 13 seconds while playing *Escape from Tarkov*. I rolled back to driver 621.01, and everything returned to normal.'
+  excerpt_norm_sha256: d6d9152ad77a91edcdf0e2b26605165bf953eea7de6ec499886b9bf61b013e48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638599
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638599
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Ive had some big issues with the new 621.47 GPU : Nvidia Geforce 3060 12gb CPU : R3 3600 RAM : 16gb DDR4 Recently since ive had the new driver update before i updated it ( i updated it on sunday 13th i think ) and i didnt have any issues, since i updated to it my games have...'
+  captured_at: '2026-12-15T18:00:07Z'
+  source_date: '2026-12-15T17:25:23Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Ive had some big issues with the new 621.47 GPU : Nvidia Geforce 3060 12gb CPU : R3 3600 RAM : 16gb DDR4 Recently since...'
+  excerpt_norm_sha256: f4fed367e6be2e291dd53865ba47352bc7271aed034f6fbbc2ef333de7dfdc7d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638397
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638397
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Serious rendering regression report - GeForce GRD 621.47 (WHQL, released 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS) - Driver: 621.24 / 32.0.16.2124 - OS: Windows 11 Pro - 26H2 Build 26300.10253 - Display: 3440x1440 Issue: After updating to 621.47, running...'
+  captured_at: '2026-12-15T18:00:07Z'
+  source_date: '2026-12-14T21:35:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Serious rendering regression report - GeForce GRD 621.47 (WHQL, released 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS)...'
+  excerpt_norm_sha256: eb35eeac79db57a7764fd985bffdeec963e24d1cf0399a9791368e3a46ff8ecd
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638371
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638371
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: [Regression] Deathloop crashes on startup (0xC0000005) on GTX 1650 Mobile (Turing) with drivers 576.xx and newer Description: Deathloop consistently crashes immediately on launch with an access violation error (0xC0000005) on GTX 1650 Mobile (Turing architecture without...'
+  captured_at: '2026-12-15T18:00:07Z'
+  source_date: '2026-12-14T19:04:13Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...any NVIDIA GeForce Game Ready Driver from branch 576.xx or newer (tested up to 621.47). 2. Launch Deathloop (Epic Games Store). 3. The game crashes right at the star...'
+  excerpt_norm_sha256: d76ef8d3f9e76ae726091367baa4eae649f8cfdee6104c6973d9b197f117194a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3638397
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638397
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Serious rendering regression report - GeForce GRD 621.47 (WHQL, released 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS) - Driver: 621.24 / 32.0.16.2124 - OS: Windows 11 Pro - 26H2 Build 26300.10253 - Display: 3440x1440 Issue: After updating to 621.47, running...'
+  captured_at: '2026-12-15T18:00:07Z'
+  source_date: '2026-12-14T21:35:41Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: flicker or wrong colors
+  workflow_area: rendering
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...leased 2026-12-1) System: - GPU: NVIDIA GeForce RTX 5080 16GB (ASUS) - Driver: 621.24 / 32.0.16.2124 - OS: Windows 11 Pro - 26H2 Build 26300.10253 - Display: 3440x14...'
+  excerpt_norm_sha256: eb35eeac79db57a7764fd985bffdeec963e24d1cf0399a9791368e3a46ff8ecd
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: flicker or wrong colors
+  facts_rule_version: v1

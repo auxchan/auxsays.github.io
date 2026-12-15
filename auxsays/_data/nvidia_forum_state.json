@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-15T05:48:59Z",
+    "at": "2026-12-15T17:56:31Z",
     "outcome": "ok",
-    "requests": 9
+    "requests": 12
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -111,24 +111,6 @@
           1768428759
         ]
       ]
-    },
-    "586563": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1779883452,
-      "deferred": {
-        "first_deferred_at": "2026-12-14T16:29:59Z",
-        "queued_at": "2026-12-14T16:29:59Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "latest 610.47 Studio driver.",
-      "title_versions": [
-        "610.47"
-      ],
-      "window": []
     },
     "589999": {
       "community_id": 13,
@@ -255,6 +237,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-15T17:56:31Z",
+        "queued_at": "2026-12-15T17:56:31Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -342,6 +330,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-15T17:56:31Z",
+        "queued_at": "2026-12-15T17:56:31Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -460,6 +454,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-15T17:56:31Z",
+        "queued_at": "2026-12-15T17:56:31Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -544,7 +544,7 @@
         "first_deferred_at": "2026-12-15T05:48:59Z",
         "queued_at": "2026-12-15T05:48:59Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
@@ -666,12 +666,6 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-15T05:48:59Z",
-        "queued_at": "2026-12-15T05:48:59Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1796315132,
@@ -793,12 +787,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-12-14T16:29:59Z",
-        "queued_at": "2026-12-14T16:29:59Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -973,6 +961,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-15T17:56:31Z",
+        "queued_at": "2026-12-15T17:56:31Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1253,6 +1247,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-15T17:56:31Z",
+        "queued_at": "2026-12-15T17:56:31Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1796233907,
@@ -1402,7 +1402,7 @@
         "first_deferred_at": "2026-12-15T05:48:59Z",
         "queued_at": "2026-12-15T05:48:59Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1428,23 +1428,41 @@
         "older_comments_outside_window"
       ],
       "created": 1796133662,
-      "deferred": {
-        "first_deferred_at": "2026-12-15T05:48:59Z",
-        "queued_at": "2026-12-15T05:48:59Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
-      "last_activity": 1797262556,
-      "last_read_at": "2026-12-14T16:30:31Z",
+      "last_activity": 1797355523,
+      "last_read_at": "2026-12-15T17:57:12Z",
       "staff": true,
       "title": "GeForce GRD 621.47 Feedback Thread (Released 12/1/26)",
       "title_versions": [
         "621.47"
       ],
-      "total_rows": 114,
+      "total_rows": 120,
       "window": [
+        [
+          3638599,
+          1797355523
+        ],
+        [
+          3638522,
+          1797333238
+        ],
+        [
+          3638410,
+          1797288560
+        ],
+        [
+          3638397,
+          1797284141
+        ],
+        [
+          3638371,
+          1797275053
+        ],
+        [
+          3638357,
+          1797273281
+        ],
         [
           3638300,
           1797257756
@@ -1520,30 +1538,6 @@
         [
           3637827,
           1797023469
-        ],
-        [
-          3637826,
-          1797022309
-        ],
-        [
-          3637822,
-          1797018862
-        ],
-        [
-          3637801,
-          1797008657
-        ],
-        [
-          3637747,
-          1796976708
-        ],
-        [
-          3637715,
-          1796957719
-        ],
-        [
-          3637713,
-          1796957308
         ]
       ]
     },
@@ -1582,7 +1576,7 @@
         "first_deferred_at": "2026-12-15T05:48:59Z",
         "queued_at": "2026-12-15T05:48:59Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1635,12 +1629,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
-      "deferred": {
-        "first_deferred_at": "2026-12-14T16:29:59Z",
-        "queued_at": "2026-12-14T16:29:59Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
