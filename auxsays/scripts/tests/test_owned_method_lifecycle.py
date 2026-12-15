@@ -197,10 +197,12 @@ TUNING = frozenset({
 # Encrypted-module plumbing (lib/lockbox.py, ci/run_integrity_tests.py). None of these selects,
 # enables or tunes an owned method: the key pair supplies the decryption key, PLAINTEXT_DIR is the
 # owner's local edit loop (refused under CI), SHADOW_FORCE serves a shadow module from its encrypted
-# copy, and CI_SENTINEL/SIDECAR route the loader's error records to the CI runner.
+# copy, and CI_SENTINEL/SIDECAR route the loader's error records to the CI runner. CAPTURE_DIR is where
+# a scheduled run records Acrobat's inputs for the offline replay step (lib/lockbox_capture.py).
 LOCKBOX = frozenset({
     "AUXSAYS_LOCKBOX_KEY", "AUXSAYS_LOCKBOX_KEY_NEXT", "AUXSAYS_LOCKBOX_PLAINTEXT_DIR",
     "AUXSAYS_LOCKBOX_SHADOW_FORCE", "AUXSAYS_LOCKBOX_CI_SENTINEL", "AUXSAYS_LOCKBOX_SIDECAR",
+    "AUXSAYS_LOCKBOX_CAPTURE_DIR",
 })
 # The owner's per-source off switches (lib/source_off_switch.py). Each stops one forum source -- every
 # method that reads it, in every product -- when its repository variable is exactly "true"; unset or

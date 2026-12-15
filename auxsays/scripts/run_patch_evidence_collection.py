@@ -34,6 +34,7 @@ from lib.acquisition_methods import RUNNER_HEALTH_METHODS  # noqa: E402
 from lib import rejection_ledger  # noqa: E402
 from lib import collector_ownership as ownership  # noqa: E402
 from lib import source_off_switch as source_switch  # noqa: E402
+from lib import lockbox_capture  # noqa: E402
 from lib.log_redaction import log_safe  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
 
@@ -705,6 +706,9 @@ def main(argv: list[str] | None = None) -> int:
     for line in source_switch.notice_lines(switched_off):
         print(line, flush=True)
     transport_guard = source_switch.install_transport_guard(switched_off)
+    # CAPTURE (lib/lockbox_capture.py): records Acrobat Reader's and Pro's inputs once, for the offline
+    # replay step after writeback. None, with nothing touched, unless the capture directory is set.
+    capture = lockbox_capture.start(os.environ, sys.modules[__name__])
     budget = rb.RuntimeBudget()
     rb.set_run_budget(budget)  # cleared after the collector loop; lets DaVinci/OBS/Windows/Premiere total-bound their body reads via bounded_read
     context = CollectorContext(
@@ -741,6 +745,8 @@ def main(argv: list[str] | None = None) -> int:
         if budget.run_expired():
             rb.emit("run_budget_stop", reason="run_collection_deadline", not_started=product_id)
             break
+        if capture is not None:
+            capture.product_start(product_id, context, product_ids)
         budget.start_collector(product_id)
         rb.emit("collector_start", product_id=product_id, remaining_run_s=round(budget.remaining_run(), 1))
         ok = True
@@ -852,7 +858,11 @@ def main(argv: list[str] | None = None) -> int:
             "rejected_count": rejected_count,
             "results": results,
         })
+        if capture is not None:
+            capture.product_end(product_id)
 
+    if capture is not None:
+        capture.finish()
     source_switch.uninstall_transport_guard(transport_guard)
     rb.set_run_budget(None)  # clear the module-global active budget (test isolation; next run sets its own)
     total_runtime_s = round(time.monotonic() - run_started, 1)
