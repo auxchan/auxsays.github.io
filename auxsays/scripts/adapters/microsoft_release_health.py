@@ -49,6 +49,16 @@ SUPPORTED_PROFILES = {"windows_release_health", "generic", ""}
 SAFEGUARD_ID_RE = re.compile(r"safeguard\s*(?:hold)?\s*(?:id)?\s*[:#]?\s*(\d{6,9})", re.I)
 MAX_ROLLUP_BULLETS = 6
 MAX_SUMMARY_CHARS = 220
+# The 6 bullets above are a DISPLAY cap. The rows it cuts are still stored, beside the body and as identifiers only
+# (state, originating build and KB, resolving KB and build: no title, no description), with an explicit statement that
+# the stored list is complete. lib/patch_decision reads that statement, not the display marker, to decide whether the
+# roll-up names every issue; without it a 7th row hid the remedy for every 24H2 page.
+ROWS_BEYOND_FIELD = "official_issue_rows_beyond_display"
+LIST_COMPLETE_FIELD = "official_issue_list_complete"
+# What a release-history row that names neither a KB nor an update type is: the source states no type for it, which is
+# what the record then says, instead of the writer's generic default "official-source" (which reads like a type). Set
+# only from the row's own empty cells; a KB or type is never borrowed from another row or a sibling line.
+UPDATE_TYPE_NOT_STATED = "not stated by source"
 
 
 def _request_options(source: dict[str, Any]) -> dict[str, Any]:
@@ -509,6 +519,8 @@ def _records_from_release_history(
                 continue
             seen.add(key)
             update_type = cells[idx_type] if (idx_type is not None and idx_type < len(cells)) else ""
+            if not kb and not update_type.strip():
+                update_type = UPDATE_TYPE_NOT_STATED
             records.append(_record(source, source_url, version, build, kb, published,
                                    update_type=update_type))
     records.sort(key=lambda r: (str(r.get("published_at") or ""), str(r.get("version") or "")),
@@ -631,6 +643,28 @@ def _issue_rollup_text(software: str, version: str, issues: list[dict[str, Any]]
     return "\n".join(lines)
 
 
+def _issue_rows_beyond_display(issues: list[dict[str, Any]]) -> tuple[list[dict[str, str]], bool]:
+    """(rows, complete) for the issues the display cap cuts: IDENTIFIERS ONLY, never the summary or the raw status
+    text. `complete` says every listed row is stored. It is False when a cut row carries a safeguard ID, because a
+    hold is not one of the identifiers stored here and a reader of the list would otherwise miss it (fails closed:
+    the roll-up then reads as cut short, as before)."""
+    rows: list[dict[str, str]] = []
+    complete = True
+    for issue in issues[MAX_ROLLUP_BULLETS:]:
+        resolved = issue.get("state") == "resolved"
+        resolving_build = BUILD_RE.search(issue.get("status_raw") or "") if resolved else None
+        rows.append({
+            "state": "resolved" if resolved else "active",
+            "originating_build": issue.get("originating_build") or "",
+            "originating_kb": issue.get("originating_kb") or "",
+            "resolving_kb": issue.get("resolving_kb") or "",
+            "resolving_build": resolving_build.group(0) if resolving_build else "",
+        })
+        if issue.get("safeguard_id"):
+            complete = False
+    return rows, complete
+
+
 def _status_url_for(source: dict[str, Any], version: str) -> str:
     ingestion = source.get("ingestion", {}) or {}
     template = ingestion.get("status_url_template")
@@ -692,6 +726,11 @@ def _enrich_records_with_status(source: dict[str, Any], records: list[dict[str, 
         record["official_resolved_issue_count"] = resolved
         record["official_safeguard_hold_count"] = safeguards
         record["official_known_issues_present"] = bool(active or safeguards)
+        # Always supplied with a roll-up (an empty list when nothing was cut), so a list that shrinks back under the
+        # cap clears the stored rows instead of leaving stale ones (write_update_record handles the empty case).
+        beyond, complete = _issue_rows_beyond_display(issues)
+        record[ROWS_BEYOND_FIELD] = beyond
+        record[LIST_COMPLETE_FIELD] = complete
         record["body"] = (str(record.get("body") or "").rstrip() + "\n\n" + _issue_rollup_text(software, version, issues)).strip()
 
 

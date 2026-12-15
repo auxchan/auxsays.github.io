@@ -62,6 +62,7 @@ import yaml  # noqa: E402
 import build_coverage_projection as cov  # noqa: E402
 import build_monitoring_projection as official  # noqa: E402
 from lib import product_signals  # noqa: E402
+from lib import release_health_gaps  # noqa: E402
 
 ROOT = cov.ROOT
 REPO = ROOT.parent
@@ -79,6 +80,7 @@ FLAG_ORDER = (
     "enabled_lane_impaired",     # an enabled official lane that is stale, refused, broken or unknown
     "execution_missing",         # a scheduled lane that has not run recently enough
     "known_release_missing",     # an independently verified official release the store does not hold
+    "resolving_release_missing",  # a release a stored vendor status roll-up names as a fix, with no record on its line
     "community_unsupported",     # community methods configured, none working
     "backfill_queued",           # remediation rows queued with nothing that executes them
     "debt_review_due",           # a debt entry past its review date
@@ -275,12 +277,14 @@ def _flag(code: str, product: str | None, detail: str, **extra: Any) -> dict:
 def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | None = None,
            records: dict[str, list[dict]] | None = None,
            last_accepted: dict[str, datetime] | None = None, backfill: list[dict] | None = None,
-           backfill_executor: bool | None = None, signals: Mapping | None = None) -> dict:
+           backfill_executor: bool | None = None, signals: Mapping | None = None,
+           release_gaps: list[dict] | None = None) -> dict:
     """The whole assessment as one JSON-able dict. Every input is injectable for tests."""
     inputs = inputs or cov.load_inputs(now=now)
     if state is None:
         state = json.loads(official.STATE_PATH.read_text(encoding="utf-8")) \
             if official.STATE_PATH.exists() else {}
+    records_given = records is not None
     records = load_records() if records is None else records
     if last_accepted is None:
         last_accepted = load_last_accepted()
@@ -289,6 +293,10 @@ def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | 
         backfill_executor = backfill_has_executor()
     if signals is None:
         signals = cov.load_yaml(SIGNALS_PATH) or {} if SIGNALS_PATH.exists() else {}
+    if release_gaps is None:
+        # Read from the same store as `records`: a caller that injected its own records gets no gaps from disk.
+        release_gaps = [] if records_given else release_health_gaps.missing_resolving_releases(
+            release_health_gaps.load_line_records(RECORDS_DIR))
 
     product_rows, company_rows = cov.build(inputs, now=now)
     coverage = {r["product_id"]: r for r in product_rows}
@@ -426,6 +434,17 @@ def assess(*, now: datetime, inputs: cov.Inputs | None = None, state: Mapping | 
             if operating:
                 flags.append(_flag("debt_resolved", pid,
                                    "the official lane now operates; remove or close this debt entry"))
+
+    # Releases a stored Release Health roll-up names as resolving a known issue, with no record on that servicing
+    # line (lib/release_health_gaps). Telemetry only: it changes no source health, no page and no record.
+    for gap in release_gaps or []:
+        flags.append(_flag(release_health_gaps.FLAG_CODE, str(gap.get("product_id") or ""),
+                           f"{gap.get('update_version')} (build branch {gap.get('branch')}): the official status "
+                           f"roll-up names {gap.get('kb')} as resolving a known issue, and no record of this line "
+                           "carries it",
+                           versions=[str(gap.get("kb") or "")], update_version=str(gap.get("update_version") or ""),
+                           branch=str(gap.get("branch") or ""), named_by=str(gap.get("named_by") or ""),
+                           checked=str(gap.get("checked") or "")))
 
     # Run-level scheduled execution. The ingest workflow has no schedule of its own (the evidence
     # collection lane dispatches it), so a stopped chain shows up only here.

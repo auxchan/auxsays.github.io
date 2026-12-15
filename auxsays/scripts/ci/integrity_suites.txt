@@ -774,6 +774,11 @@ auxsays/scripts/tests/test_vendor_card_line_status.py = 12
 # the assessment's vendor line, the newer-release flag and the feed/home badges; fixtures, rendered includes with
 # in-suite template mutants, and two live-tree checks that assert how much they covered. Needs ruby + liquid.
 auxsays/scripts/tests/test_known_issue_applicability.py = 30
+# Release Health rows the 6-bullet display cap cuts are stored beside the body as identifiers only, with an explicit
+# completeness flag the parser reads instead of the display marker; the remedy lines they unblock; two active issues
+# that began in one build named once; the update type a KB-less source row states; and the missing-release detector
+# (telemetry only, keyed on the line's own branch). Adapter, writer and page explanation, offline.
+auxsays/scripts/tests/test_release_health_rows_beyond_cap.py = 45
 # The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
 # status authority (never "checked" for a refused source); in-suite mutants. Needs ruby + liquid.
 auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9
