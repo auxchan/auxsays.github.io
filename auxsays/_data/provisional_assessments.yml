@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: provisional-assessment-7
 fingerprint_rule: assessment-inputs-2
-generated_at: '2026-12-15T09:00:54Z'
-source_commit: 91ada21245e58d2e713e4ea1d6aefcf0cb3d59bf
+generated_at: '2026-12-15T14:12:00Z'
+source_commit: 67883b3002b4b2d1ee596d7482ca71ff07c1a86d
 pages:
 - page: blackmagic-davinci|20.3.2|
   fingerprint: sha256:d57257a1968e790bb8b1755c96de2b29bc852a46eb6b06f1170cc4137dea7117
@@ -154,7 +154,7 @@ pages:
   retained: The failure described is established for 5 of the 43 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.1.2|
-  fingerprint: sha256:5d9e10027951322274a7c7a067f831bb4769ef8e80347fcd48ee934a0176dc6b
+  fingerprint: sha256:09cf3ee0f4a15cdef28fc4da22bde47bfd895769ee4ba14eedbd342878b57084
   reports: 103
   verdict: ''
   scope: ''
@@ -176,7 +176,7 @@ pages:
   retained: The failure described is established for 6 of the 103 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|32.2.2|
-  fingerprint: sha256:d33100331ad298ba8c59b04ffea25465acf1a170a7f55746602d64b440cd553d
+  fingerprint: sha256:1013d63138b04a760fc41617c4e548f8f6ccd62591a51e77c1a2d0cf022970e6
   reports: 59
   verdict: ''
   scope: ''
@@ -198,7 +198,7 @@ pages:
   retained: The failure described is established for 4 of the 59 separate reports, fewer than half, so AUXSAYS cannot weigh them yet; AUXSAYS keeps its temporary volume-based precaution. The reading of the failure in report text is not validated for forum and tracker sources, so it is not used there.
   other_setups: ''
 - page: obs-studio|33.0.1|
-  fingerprint: sha256:8b3abf02f4066428a6e26320c5af15d90992e86e35a106bda106b9803cb4b944
+  fingerprint: sha256:9496e8cd49db01a9151b0c344bde73b71009519c7bc3e6915237d9f92507434c
   reports: 55
   verdict: WAIT
   scope: if you use macOS
