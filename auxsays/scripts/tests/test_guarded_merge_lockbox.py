@@ -95,7 +95,8 @@ def lb_run(conclusion: str = "success", status: str = "completed", rid: int = 9,
 class Client:
     """Trust files and bundle listings by ref; validator runs as a sequence across reads."""
 
-    def __init__(self, files=None, dirs=None, lb_runs=(), lb_sequence=None, ci=None, prs=None):
+    def __init__(self, files=None, dirs=None, lb_runs=(), lb_sequence=None, ci=None, prs=None, jobs=None):
+        self.jobs = dict(jobs or {})  # run id -> job list; absent: every validator job succeeded
         self.files = dict(files or {})
         self.dirs = dict(dirs or {})
         self.lb_sequence = [list(s) for s in lb_sequence] if lb_sequence else [list(lb_runs)]
@@ -123,6 +124,10 @@ class Client:
     def lockbox_runs(self, created_since):
         self.lb_reads += 1
         return list(self.lb_sequence[min(self.lb_reads - 1, len(self.lb_sequence) - 1)])
+
+    def run_jobs(self, run_id):
+        return list(self.jobs.get(run_id, [{"name": n, "conclusion": "success"} for n in
+                                           ("admit", "shard", "disclosure", "log-scan", "verdict")]))
 
     def merge(self, number, head_sha, method):
         self.merges.append({"number": number, "sha": head_sha})

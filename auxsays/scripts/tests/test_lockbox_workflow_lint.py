@@ -3,10 +3,10 @@
 
 GitHub creates a missing environment, unprotected, when a workflow that references it runs, so no
 workflow that names the `lockbox` environment may start on its own before the owner has created and
-protected it. W1 proves that from the workflow files: only the validator names the environment,
-nothing but the owner's dispatch starts it while nothing is locked (a schedule is allowed only once
-something is), and every job that names it waits for `admit` and runs only when admit found
-something locked, which with the trust file in this tree it does not.
+protected it. W1 proves that from the workflow files: only the validator and the disclosure scan name
+the environment, nothing but the owner's dispatch starts either while nothing is locked (a schedule is
+allowed only once something is), and every job that names it waits for `admit` and runs only when
+admit found something locked, which with the trust file in this tree it does not.
 
 W2 is where the key may be. W3 is what the keyed jobs may execute. W4 binds the validator to the
 merge gate and to main's code.
@@ -27,12 +27,17 @@ import yaml
 ROOT = Path(__file__).resolve().parents[3]
 WORKFLOWS = ROOT / ".github" / "workflows"
 VALIDATOR = WORKFLOWS / "lockbox-validation.yml"
+# The detection scan: its own rules are checked in test_lockbox_disclosure_scan.py.
+SCAN = WORKFLOWS / "lockbox-disclosure-scan.yml"
 SCRIPTS = ROOT / "auxsays" / "scripts"
 ENV_NAME = "lockbox"
 KEYED_IFS = {"needs.admit.outputs.keyed == 'true'",
              "always() && needs.admit.outputs.keyed == 'true'"}
 KEY_STEPS = {("shard", "Run the governed suites with the key"),
              ("log-scan", "Scan this run's logs for the key")}
+# Every validator step that may hold the key: the two above and the disclosure scan, whose own
+# checks (the same rules) live in test_lockbox_disclosure_scan.py.
+VALIDATOR_KEY_STEPS = KEY_STEPS | {("disclosure", "Scan the change for readable locked code")}
 SECRET_RE = re.compile(r"secrets\.")
 PIN_RE = re.compile(r"[\w.-]+/[\w.-]+@[0-9a-f]{40}\Z")
 
@@ -117,17 +122,22 @@ def run_suite() -> int:
     print("=" * 92)
     naming = sorted(f"{wf}:{j}" for wf, d in docs.items() for j, job in (d.get("jobs") or {}).items()
                     if env_of(job) == ENV_NAME)
-    check("W1.1 only the validator's shard and log-scan jobs name the environment",
-          naming == [f"{VALIDATOR.name}:log-scan", f"{VALIDATOR.name}:shard"], str(naming))
+    check("W1.1 only the validator's shard, disclosure and log-scan jobs and the disclosure scan's scan job "
+          "name the environment",
+          naming == [f"{SCAN.name}:scan", f"{VALIDATOR.name}:disclosure", f"{VALIDATOR.name}:log-scan",
+                     f"{VALIDATOR.name}:shard"], str(naming))
     check("W1.2 no environment name is an expression, which could resolve to lockbox",
           not any("${{" in env_of(job) for d in docs.values() for job in (d.get("jobs") or {}).values()))
     lv = load_module("auxsays_lockbox_validation_lint", SCRIPTS / "ci" / "lockbox_validation.py")
     lb = lv.load_lockbox()
     # A malformed trust file counts as nothing locked here: the stricter rule.
     nothing_locked = not lb.protected_names(lb.read_trust())
-    errs = lint_reachability(v, nothing_locked)
-    check("W1.3 the validator starts only by dispatch (a schedule only once something is locked), and "
-          "every keyed job waits for admit and runs only on keyed == 'true'", not errs, "; ".join(errs))
+    errs = [f"{wf}: {e}" for wf, d in docs.items()
+            if any(env_of(job) == ENV_NAME for job in (d.get("jobs") or {}).values())
+            for e in lint_reachability(d, nothing_locked)]
+    check("W1.3 every workflow naming the environment starts only by dispatch (a schedule only once "
+          "something is locked), and every keyed job waits for admit and runs only on keyed == 'true'",
+          not errs and VALIDATOR.name in docs and SCAN.name in docs, "; ".join(errs))
     check("W1.4 no pull_request_target, workflow_run or workflow_call anywhere names the key",
           not any(triggers(d) & {"pull_request_target", "workflow_run", "workflow_call"}
                   and "AUXSAYS_LOCKBOX_KEY" in texts[wf] for wf, d in docs.items()))
@@ -171,7 +181,8 @@ def run_suite() -> int:
     print("W2  where the key may be")
     print("=" * 92)
     holders = [wf for wf, t in texts.items() if "AUXSAYS_LOCKBOX_KEY" in t]
-    check("W2.1 no other workflow names the key", holders == [VALIDATOR.name], str(holders))
+    check("W2.1 no workflow but the validator and the disclosure scan names the key",
+          holders == sorted([SCAN.name, VALIDATOR.name]), str(holders))
     check("W2.2 no workflow sets the plaintext or shadow-force switches",
           not any(n in t for t in texts.values()
                   for n in ("AUXSAYS_LOCKBOX_PLAINTEXT_DIR", "AUXSAYS_LOCKBOX_SHADOW_FORCE")))
@@ -182,11 +193,11 @@ def run_suite() -> int:
         for s in job.get("steps") or []:
             if SECRET_RE.search(str(s.get("run") or "")) or SECRET_RE.search(json.dumps(s.get("with") or {})):
                 where.append(f"{jname}:{s.get('name')}:run/with")
-            if SECRET_RE.search(json.dumps(s.get("env") or {})) and (jname, s.get("name")) not in KEY_STEPS:
+            if SECRET_RE.search(json.dumps(s.get("env") or {})) and (jname, s.get("name")) not in VALIDATOR_KEY_STEPS:
                 where.append(f"{jname}:{s.get('name')}")
     if SECRET_RE.search(json.dumps(v.get("env") or {})):
         where.append("workflow env")
-    check("W2.3 a secret appears only in the env of the two key steps", not where, str(where))
+    check("W2.3 a secret appears only in the env of the key steps", not where, str(where))
     for jname, sname in KEY_STEPS:
         step = next((s for s in jobs.get(jname, {}).get("steps") or [] if s.get("name") == sname), {})
         check(f"W2.4 {jname}: the key step names the key secret under the loader's name",

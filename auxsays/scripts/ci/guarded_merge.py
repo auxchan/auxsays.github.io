@@ -35,7 +35,8 @@ ENCRYPTED MODULES. Pull-request CI runs without the decryption key, so once anyt
 locked it cannot prove the locked code works. While the trust file lists a locked or
 shadow module at the live tip of main, at the pull request's base OR at its head, this
 gate also requires a green run of the protected validator (lockbox-validation.yml)
-dispatched by the owner from main for EXACTLY this pull request and head, and refuses
+dispatched by the owner from main for EXACTLY this pull request and head, whose
+`disclosure` job (the scan for readable copies of locked code) succeeded, and refuses
 when the trust file or the bundle on main changed after that run. A change to the
 verify keys or the bundle formats needs --trust-root-change as well, even while nothing is
 locked. Apart from that acknowledgment, with nothing locked anywhere the verdict is the one
@@ -97,6 +98,9 @@ LOCKBOX_TRUST_PATH = "auxsays/scripts/lib/lockbox_trust.json"
 LOCKBOX_DATA_PATH = "auxsays/scripts/lockbox_data"
 LOCKBOX_LIB = Path(__file__).resolve().parents[1] / "lib" / "lockbox.py"
 LOCKBOX_RUN_PAGES = 10
+# The validator job that scans the change for readable locked code; a run whose disclosure scan
+# did not succeed never clears a head.
+LOCKBOX_DISCLOSURE_JOB = "disclosure"
 
 
 def lockbox_title(number: int, head_sha: str) -> str:
@@ -183,6 +187,21 @@ class GhClient:
             raise RuntimeError(f"validator run list truncated: {len(runs)} of {total} returned")
         return runs
 
+    def run_jobs(self, run_id) -> list[dict]:
+        """Every job of the latest attempt of one run. A list shorter than the API's total raises."""
+        jobs: list[dict] = []
+        total = None
+        for page in range(1, LOCKBOX_RUN_PAGES + 1):
+            data = self._api(f"actions/runs/{run_id}/jobs?filter=latest&per_page=100&page={page}")
+            batch = list(data.get("jobs") or [])
+            total = data.get("total_count")
+            jobs += batch
+            if not isinstance(total, int) or len(jobs) >= total or not batch:
+                break
+        if not isinstance(total, int) or total > len(jobs):
+            raise RuntimeError(f"job list of run {run_id} truncated: {len(jobs)} of {total} returned")
+        return jobs
+
     def workflow_runs(self, head_sha: str) -> list[dict]:
         # Query BY SHA. There is no branch in this request on purpose: a branch
         # name would happily hand back a green run for a commit nobody is merging.
@@ -260,6 +279,8 @@ class LockboxView:
     created_at: str = ""
     bundle_now: tuple | None = None
     bundle_at: dict = field(default_factory=dict)
+    # run id -> {job name: conclusion} of each successful validator run for this head
+    jobs_of: dict = field(default_factory=dict)
 
 
 NOT_REQUIRED = LockboxView(required=False, why="nothing locked at main, base or head")
@@ -335,14 +356,17 @@ def lockbox_view(client, pr: dict, head_sha: str, number: int, *, acknowledged: 
     created_at = str(pr.get("created_at") or "")
     runs = tuple(client.lockbox_runs(created_at)) if created_at else ()
     now = bundle_fingerprint(client, EXPECTED_BASE)
-    at = {}
+    at, jobs_of = {}, {}
     for r in lockbox_candidates(runs, number, head_sha, created_at):
         sha = r.get("head_sha") or ""
-        if (r.get("conclusion") or "").lower() == "success" and sha and sha not in at:
-            at[sha] = bundle_fingerprint(client, sha)
+        if (r.get("conclusion") or "").lower() == "success":
+            jobs_of[r.get("id")] = {str(j.get("name")): (j.get("conclusion") or "").lower()
+                                    for j in client.run_jobs(r.get("id"))}
+            if sha and sha not in at:
+                at[sha] = bundle_fingerprint(client, sha)
     return LockboxView(required=True, why="locked at " + ", ".join(locked_at),
                        trust_root_change=roots_change, acknowledged=acknowledged, runs=runs,
-                       created_at=created_at, bundle_now=now, bundle_at=at)
+                       created_at=created_at, bundle_now=now, bundle_at=at, jobs_of=jobs_of)
 
 
 def lockbox_refusal(view: LockboxView, number: int | None, head_sha: str) -> tuple[str, str] | None:
@@ -381,6 +405,10 @@ def lockbox_refusal(view: LockboxView, number: int | None, head_sha: str) -> tup
     if not fresh:
         return ("lockbox_bundle_changed_since_validation",
                 "the trust file or the bundle on main changed after the validator ran; dispatch it again")
+    if not any((view.jobs_of.get(r.get("id")) or {}).get(LOCKBOX_DISCLOSURE_JOB) == "success" for r in fresh):
+        return ("lockbox_disclosure_not_success",
+                f"no fresh successful validator run has a successful '{LOCKBOX_DISCLOSURE_JOB}' job for this "
+                "head; dispatch the validator again")
     return None
 
 
