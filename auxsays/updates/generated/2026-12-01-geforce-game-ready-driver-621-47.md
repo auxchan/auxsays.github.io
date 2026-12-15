@@ -17,9 +17,9 @@ update_version: '621.47'
 update_logo_text: GRD
 update_published_at: '2026-12-01T00:00:00Z'
 update_last_checked: '2026-12-02T05:45:45Z'
-source_last_checked: '2026-12-15T12:03:12Z'
-official_body_last_checked: '2026-12-15T12:03:12Z'
-record_last_updated: '2026-12-14T17:38:32.680047Z'
+source_last_checked: '2026-12-15T20:18:05Z'
+official_body_last_checked: '2026-12-15T20:18:05Z'
+record_last_updated: '2026-12-15T19:06:46.780117Z'
 patch_file_size: 1.04 GB
 patch_file_size_note: Installer size as NVIDIA lists it for the Windows desktop DCH package.
 patch_file_size_status: captured
@@ -27,21 +27,21 @@ update_status: current
 update_feed_title: GeForce Game Ready Driver 621.47
 update_detail_title: GeForce Game Ready Driver 621.47
 update_consensus_label: Negative
-update_report_count: 6
+update_report_count: 7
 update_consensus_confidence: Low
 quick_verdict: GeForce Game Ready Driver 621.47 has an official AUXSAYS record. Confirmed patch-specific consensus is deferred
   until the consensus refresh pipeline is active.
 official_summary: NVIDIA published GeForce Game Ready Driver 621.47 on 2026-12-01.
 release_summary: NVIDIA lists GeForce Game Ready Driver 621.47 (branch R620) for Windows desktop, released 2026-12-01.
-consensus_report: '6 user reports found for GeForce Game Ready Driver 621.47. Current reports mention crash or driver reset,
+consensus_report: '7 user reports found for GeForce Game Ready Driver 621.47. Current reports mention crash or driver reset,
   flicker or wrong colors, and performance or stutter. Small sample size; production users should test before updating. Sources
   represented: NVIDIA GeForce forum (user reports).'
 evidence_state: pilot_sample
 evidence_state_label: Verified reports
 intelligence_stage: pilot
 official_source_captured: true
-confirmed_patch_specific_report_count: 6
-evidence_last_checked: '2026-12-14T16:30:35Z'
+confirmed_patch_specific_report_count: 7
+evidence_last_checked: '2026-12-15T17:57:15Z'
 known_issues_present: null
 consensus_collection_status: pilot_initial_sample
 consensus_match_policy: confirmed_patch_specific_reports_v1
@@ -72,6 +72,9 @@ status_events:
 - at: '2026-12-14T17:38:32.680047Z'
   label: User reports found
   note: User report count updated to 6.
+- at: '2026-12-15T19:06:46.780117Z'
+  label: User reports found
+  note: User report count updated to 7.
 official_patch_notes_source_type: download_portal
 primary_official_source: https://www.nvidia.com/en-us/geforce/drivers/
 fallback_official_sources: []
@@ -94,11 +97,6 @@ official_sources:
   trust_level: official
   extraction_status: linked_not_captured
 official_source_attempts:
-- at: '2026-12-14T11:24:03Z'
-  url: https://www.nvidia.com/en-us/drivers/details/288950/
-  status: captured-from-official-nvidia-driver-listing
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-14T18:52:17Z'
   url: https://www.nvidia.com/en-us/drivers/details/288950/
   status: captured-from-official-nvidia-driver-listing
@@ -115,6 +113,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-15T12:03:12Z'
+  url: https://www.nvidia.com/en-us/drivers/details/288950/
+  status: captured-from-official-nvidia-driver-listing
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-15T20:18:05Z'
   url: https://www.nvidia.com/en-us/drivers/details/288950/
   status: captured-from-official-nvidia-driver-listing
   body_captured: true
@@ -164,7 +167,7 @@ release_date_precision: day
 source_origin: NVIDIA official
 collection_method: public driver-lookup endpoint
 collection_authorization: owner risk acceptance; NVIDIA permission not established
-update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 621.47. 6 user reports are matched to this exact update,
+update_consensus_summary: 'INSUFFICIENT DATA: GeForce Game Ready Driver 621.47. 7 user reports are matched to this exact update,
   but no problem in them has been reviewed and confirmed for a verdict, and the number of reports alone sets a verdict only
   for some products, at 30 or more separate accepted reports. If one matches your setup, test before relying on this update.'
 evidence_samples:
@@ -264,6 +267,15 @@ accepted_report_sources:
   patch_version_matched: true
   issue: black screen or display loss in display output
   workflow_area: display output
+- source_name: NVIDIA GeForce forum (user reports)
+  source_type: nvidia forum comment
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638599
+  source_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  source_date: '2026-12-15'
+  version_matched: '621.47'
+  patch_version_matched: true
+  issue: crash or driver reset in system stability
+  workflow_area: system stability
 evidence_source_limitations:
 - Small sample size; production users should test before updating.
 - Some community sources were unavailable during the last check; unavailable sources were not counted as reports.

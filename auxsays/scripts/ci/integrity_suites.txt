@@ -1297,6 +1297,19 @@ auxsays/scripts/tests/test_lockbox_runner_isolation.py = 148
 # unless the trust file lists the module: then the product is held back with its records
 # byte-identical. Output names where and how many, never matched text, a content hash or which parts.
 auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 97
+# --- encrypted production modules: record Acrobat's inputs once, replay them twice offline ---------
+# The real runner records Acrobat Pro and Reader in a scratch git repository over a fake transport.
+# With the capture setting unset or blank the run is byte-identical (exit code, stdout, stderr, binary
+# diff, untracked files) to the runner without its hooks, and the products see the original transport
+# and clocks; recording changes nothing the run writes or prints and never stores a request header.
+# Two replays in local clones with the network refused are byte-identical and equal what the run
+# wrote; one unfrozen clock gives DIFFERS and INVALID, a random clock under the run budget changes
+# nothing, a missing response TRUNCATED, a network attempt INVALID, a crashed replay child a harness
+# error (never a difference). The step skips itself past 270 job minutes, prints only status lines and
+# seconds, writes one summary line and deletes the recording even when it fails; the workflow keeps it
+# report-only, capped, scheduled-only, skipped on a cancelled run, uncached, unuploaded, with no
+# lockbox environment or secret in any scheduled workflow.
+auxsays/scripts/tests/test_lockbox_capture_replay.py = 47
 # --- one off switch per forum source ----------------------------------------------------------------
 # Setting AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA, _ADOBE_COMMUNITY or _TECH_COMMUNITY to "true" (any
 # case, trimmed; nothing else) stops that source alone at the next run. Under an offline recording
