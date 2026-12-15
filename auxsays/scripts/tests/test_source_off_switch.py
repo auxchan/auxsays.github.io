@@ -36,6 +36,7 @@ import io
 import json
 import os
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
@@ -119,18 +120,45 @@ def recording_transport():
     """Every http.client connection in the process reaches this recorder instead of the network.
     Installed BELOW the transport guard, so a request the guard refuses never appears here."""
     log: list[dict] = []
-    saved = (http.client.HTTPConnection.connect, http.client.HTTPSConnection.connect, time.sleep)
+    saved = (http.client.HTTPConnection.connect, http.client.HTTPSConnection.connect, time.sleep,
+             socket.create_connection, socket.socket.connect, socket.socket.connect_ex)
 
     def connect(conn):
         conn.sock = _FakeSock(conn, log)
 
+    loopback = ("127.0.0.1", "::1", "localhost")
+
+    def _remote(address) -> bool:
+        return not (isinstance(address, tuple) and address and address[0] in loopback)
+
+    def no_network(address, *a, **k):
+        # Anything that bypasses http.client (curl is a separate process and is never used by these
+        # collectors) would open a real socket: refuse it, so the suite can never reach a real host.
+        if _remote(address):
+            raise OSError("test_source_off_switch: real network refused")
+        return saved[3](address, *a, **k)
+
+    def no_network_sock(sock, address):
+        if _remote(address):
+            raise OSError("test_source_off_switch: real network refused")
+        return saved[4](sock, address)
+
+    def no_network_sock_ex(sock, address):
+        if _remote(address):
+            raise OSError("test_source_off_switch: real network refused")
+        return saved[5](sock, address)
+
     http.client.HTTPConnection.connect = connect
     http.client.HTTPSConnection.connect = connect
     time.sleep = lambda *_a, **_k: None
+    socket.create_connection = no_network
+    socket.socket.connect = no_network_sock
+    socket.socket.connect_ex = no_network_sock_ex
     try:
         yield log
     finally:
-        http.client.HTTPConnection.connect, http.client.HTTPSConnection.connect, time.sleep = saved
+        (http.client.HTTPConnection.connect, http.client.HTTPSConnection.connect, time.sleep,
+         socket.create_connection, socket.socket.connect, socket.socket.connect_ex) = saved
 
 
 def install_recorder(path: str) -> None:
@@ -138,7 +166,19 @@ def install_recorder(path: str) -> None:
     import atexit
     cm = recording_transport()
     log = cm.__enter__()
-    atexit.register(lambda: Path(path).write_text(json.dumps(log), encoding="utf-8"))
+    # Keep the context manager referenced for the life of the process: a generator-based one that is
+    # garbage-collected runs its `finally` and silently restores the real transport.
+    _RECORDERS.append(cm)
+    fake = http.client.HTTPSConnection.connect
+
+    def dump() -> None:
+        Path(path).write_text(json.dumps({"active": http.client.HTTPSConnection.connect is fake
+                                          and socket.create_connection.__name__ == "no_network",
+                                          "log": log}), encoding="utf-8")
+    atexit.register(dump)
+
+
+_RECORDERS: list = []
 
 
 def _request_line(entry: dict) -> tuple[str, str]:
@@ -188,7 +228,9 @@ def sha(path: Path) -> str:
 def _sub(code: str, env_extra: dict[str, str], timeout: int = 600) -> tuple[int, str, list[dict]]:
     with tempfile.TemporaryDirectory() as tmp:
         rec = str(Path(tmp) / "calls.json")
-        env = {k: v for k, v in os.environ.items() if k not in ALL_ENV and k != "GITHUB_TOKEN"}
+        env = dict(os.environ)
+        for name in (*ALL_ENV, "GITHUB_TOKEN"):
+            env.pop(name, None)
         env.update(PYTHONDONTWRITEBYTECODE="1", PYTHONIOENCODING="utf-8", **env_extra)
         env.pop("GITHUB_STEP_SUMMARY", None)
         env.pop("GITHUB_OUTPUT", None)
@@ -196,8 +238,11 @@ def _sub(code: str, env_extra: dict[str, str], timeout: int = 600) -> tuple[int,
                    f"import test_source_off_switch as T; T.install_recorder({rec!r}); ")
         proc = subprocess.run([sys.executable, "-c", prelude + code], cwd=str(_SCRIPTS), env=env,
                               capture_output=True, text=True, encoding="utf-8", timeout=timeout)
-        log = json.loads(Path(rec).read_text(encoding="utf-8")) if Path(rec).exists() else []
-        return proc.returncode, proc.stdout + proc.stderr, log
+        dump = json.loads(Path(rec).read_text(encoding="utf-8")) if Path(rec).exists() else {}
+        if not dump.get("active"):
+            # A "zero calls" result means nothing unless the recorder was still in place at exit.
+            raise AssertionError(f"the recording transport was not active in the subprocess: {dump!r:.200}")
+        return proc.returncode, proc.stdout + proc.stderr, dump["log"]
 
 
 def _first_version(product_id: str) -> str:
@@ -422,7 +467,8 @@ def test_orchestrator() -> None:
     check("stub returns no candidates and a disabled owner row",
           accepted == [] and rejected == [] and row["status"] == "disabled" and row["blocked_reason"] == S.OFF_REASON
           and row["target_build"] == "1.2")
-    tree = ast.parse((_SCRIPTS / "orchestrate_evidence_run.py").read_text(encoding="utf-8"))
+    from lib.production_sources import source_of
+    tree = ast.parse(source_of("orchestrate_evidence_run.py"))
     run = next(n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == "_run_methods")
     swap = [n.lineno for n in ast.walk(run) if isinstance(n, ast.Assign) and isinstance(n.value, ast.Call)
             and getattr(n.value.func, "id", "") == "_switched_off_method"]
@@ -543,8 +589,13 @@ def test_logged_out() -> None:
             bad.append(target)
     check("no Cookie, Authorization, userinfo or token parameter on any forum request", not bad, str(bad[:3]))
     algolia = [e for e in by_source[S.ADOBE_COMMUNITY] if "algolia" in e["host"]]
-    check("the Algolia request carries only the anonymous key the token endpoint served",
-          all("anonymous-search-key" in e["raw"] and "cookie" not in e["raw"].lower() for e in algolia))
+    check(f"the Algolia requests (n={len(algolia)}) carry only the anonymous key the token endpoint served",
+          bool(algolia) and all("anonymous-search-key" in e["raw"] and "cookie" not in e["raw"].lower()
+                                for e in algolia))
+    hosts: dict[str, int] = {}
+    for e in forum:
+        hosts[e["host"]] = hosts.get(e["host"], 0) + 1
+    print("requests per forum host:", json.dumps(dict(sorted(hosts.items()))))
     print(json.dumps({s: sorted({_request_line(e)[0] + " " + urllib.parse.urlsplit(_request_line(e)[1]).hostname
                                  + urllib.parse.urlsplit(_request_line(e)[1]).path.split("?")[0][:40]
                                  for e in rows})[:6] for s, rows in by_source.items()}, indent=1))
