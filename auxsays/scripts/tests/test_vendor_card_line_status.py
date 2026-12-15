@@ -17,7 +17,9 @@ WHAT IS PINNED:
       in-suite mutant (the override removed) brings the contradiction back.
   [K] this tree: every page whose block prints a Release Health line carries vendor_card with the block's active
       count; every page that would contradict itself carries it; the block's text is not touched by the card (one
-      check per property).
+      check per property). The block's count is read from its one sentence about THIS build ("... lists N active
+      known issues that began at or before this build"), never from a remedy line's caution, which counts the issues
+      at or before the build of the fixing update named there.
 
 A page "would contradict itself" when its block prints its servicing line's Release Health count and its record's
 own (frozen) active counter states another number. The set is read from the tree the suite runs on, never a list of
@@ -170,17 +172,25 @@ def run() -> int:
     proj = eo.project(records, groups, verdict["pages"], reasons, eo.load_reviewed(_AUX / "_data" / eo.REVIEWED_NAME),
                       eo.split_products_from(_AUX), lifecycle=lifecycle)["pages"]
     by_key = {vp.page_key(r): r for r in records}
-    block = {}
+    # The block's count for THIS build is the one sentence that says so (EXPLAIN_LINE_APPLIES). Other Release Health
+    # lines also say "lists N active": a "What you can do" line's caution counts the issues at or before the build of
+    # the FIXING update, a later build than this page's, and must never be read as this page's count.
+    applies_re = re.compile(r"lists (no|\d+) active known issues? that began at or before this build[.:]")
+    assert "lists {issues} that began at or before this build." in pd.EXPLAIN_LINE_APPLIES, pd.EXPLAIN_LINE_APPLIES
+    block, found = {}, {}
     for k, row in proj.items():
         for slot in (row.get("explanation") or {}).get("slots") or []:
             for ln in slot["lines"]:
-                m = re.search(r"lists (no|\d+) active", ln.get("text", ""))
+                m = applies_re.search(ln.get("text", ""))
                 if ln.get("basis") == pd.BASIS_LINE_STATUS and m:
-                    block[k] = 0 if m.group(1) == "no" else int(m.group(1))
+                    found.setdefault(k, []).append(0 if m.group(1) == "no" else int(m.group(1)))
+    block = {k: ns[0] for k, ns in found.items()}
+    twice = [k for k, ns in found.items() if len(ns) != 1]
     off = [k for k, n in block.items() if (proj[k].get("vendor_card") or {}).get("active") != n]
     stray = [k for k, row in proj.items() if "vendor_card" in row and k not in block]
-    check("K1 every page whose block prints a Release Health line carries vendor_card with the block's active count, "
-          "and no other page carries one", block and not off and not stray, (len(block), off[:5], stray[:5]))
+    check("K1 every page whose block prints a Release Health line for this build (exactly one) carries vendor_card "
+          "with the block's active count, and no other page carries one",
+          block and not twice and not off and not stray, (len(block), twice[:5], off[:5], stray[:5]))
     # The pages that would contradict themselves: the block prints the line's count, the record's own counter
     # states another one. Read from this tree (see the module docstring), never named.
     keys = sorted(k for k in block if k in by_key and own_active(by_key[k]) != block[k])
