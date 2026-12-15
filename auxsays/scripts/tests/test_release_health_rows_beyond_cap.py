@@ -29,6 +29,7 @@ sys.path.insert(0, str(_REPO / "auxsays" / "scripts"))
 from adapters import microsoft_release_health as mrh  # noqa: E402
 from lib import evidence_overview, patch_decision as pd, release_health_gaps as gaps  # noqa: E402
 from lib import write_update_record as wur  # noqa: E402
+from lib.production_sources import source_of  # noqa: E402
 import assess_coverage  # noqa: E402
 
 _PASS = 0
@@ -298,7 +299,7 @@ def run() -> int:
                                    records={}, last_accepted={}, backfill=[], backfill_executor=True, signals={})
     check("a caller that injects its own records gets no gaps read from disk",
           quiet["flag_counts"].get(gaps.FLAG_CODE) == 0)
-    src = Path(gaps.__file__).read_text(encoding="utf-8")
+    src = source_of("lib/release_health_gaps.py")
     check("the detector imports no fetch and writes nothing",
           "fetch" not in src.split('"""', 2)[2] and "write" not in src.split('"""', 2)[2].replace("written", ""))
     check("the line read is the one every page uses (evidence_overview.line_statuses)",
