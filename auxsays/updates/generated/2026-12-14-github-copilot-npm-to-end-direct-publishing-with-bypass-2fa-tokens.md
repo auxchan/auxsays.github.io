@@ -18,8 +18,8 @@ update_version: npm to end direct publishing with bypass-2FA tokens
 update_logo_text: GIT
 update_published_at: '2026-12-14T20:10:38Z'
 update_last_checked: '2026-12-15T02:49:54Z'
-source_last_checked: '2026-12-15T02:49:54Z'
-official_body_last_checked: '2026-12-15T02:49:54Z'
+source_last_checked: '2026-12-15T07:59:47Z'
+official_body_last_checked: '2026-12-15T07:59:47Z'
 record_last_updated: '2026-12-15T02:49:54Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -77,6 +77,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-15T02:49:54Z'
+  url: https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-15T07:59:47Z'
   url: https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/
   status: captured-from-rss-feed
   body_captured: true

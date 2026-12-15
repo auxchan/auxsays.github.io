@@ -17,8 +17,8 @@ update_version: Package firewall now supports Python packages
 update_logo_text: GIT
 update_published_at: '2026-12-14T18:23:16Z'
 update_last_checked: '2026-12-14T18:52:27Z'
-source_last_checked: '2026-12-15T02:49:54Z'
-official_body_last_checked: '2026-12-15T02:49:54Z'
+source_last_checked: '2026-12-15T07:59:47Z'
+official_body_last_checked: '2026-12-15T07:59:47Z'
 record_last_updated: '2026-12-14T18:52:27Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-15T02:49:54Z'
+  url: https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-15T07:59:47Z'
   url: https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/
   status: captured-from-rss-feed
   body_captured: true
