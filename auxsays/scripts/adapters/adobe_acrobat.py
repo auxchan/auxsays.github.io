@@ -73,6 +73,25 @@ PLACEHOLDER_VERSION_RE = re.compile(r"\b(\d{2}\.\d{3}\.\d{0,5}[xX]{1,6})(?![\w.]
 INSTALLER_BUILD_RE = re.compile(
     r"\b(Windows|Macintosh|macOS)\s+installers\b(?:\s*\([^()]*\))*?\s*\((\d{2}\.\d{3}\.\d{4,6})\)", re.I)
 CAPTION_RE = re.compile(r"<caption\b[^>]*>(.*?)</caption>|<h[1-6]\b[^>]*>(.*?)</h[1-6]>", re.I | re.S)
+# Many detail pages leave the build out of every caption ("Windows installers (32-bit)") and name it only
+# in the installer FILE NAMES in the table under it: AcrobatDCUpd2500120531.msp is 25.001.20531. A file
+# name is read only from the "Installer" column of a table whose caption declares a platform's installers,
+# never from an "Install over" base, a link target, a navigation link or any other table.
+TABLE_RE = re.compile(r"<table\b[^>]*>(.*?)</table>", re.I | re.S)
+TABLE_ROW_RE = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.I | re.S)
+TABLE_CELL_RE = re.compile(r"<t([hd])\b[^>]*>(.*?)</t\1>", re.I | re.S)
+TABLE_CAPTION_RE = re.compile(r"<caption\b[^>]*>(.*?)</caption>", re.I | re.S)
+INSTALLER_TABLE_RE = re.compile(r"^(Windows|Macintosh|macOS)\s+installers\b", re.I)
+# A file name: a name part, the build's digits with no separators, optional "_MUI"-style suffixes, an
+# extension. The digits are the LAST run before the suffixes, so "AcrobatDCx64Upd" keeps its "64".
+INSTALLER_FILE_RE = re.compile(r"^([A-Za-z][A-Za-z0-9]*?)(\d+)((?:_[A-Za-z]{2,8})*)\.([A-Za-z0-9]{2,4})$")
+# The platform an installer file runs on, from its extension. Any other extension on a file that names
+# the release's build leaves its platform unknown, and the release is refused.
+INSTALLER_EXTENSION_PLATFORM = {"msp": "Windows", "exe": "Windows", "dmg": "macOS", "pkg": "macOS"}
+# The edition an installer belongs to: the table's "Product" column and the file name's own prefix.
+INSTALLER_PRODUCT_EDITION = {"reader": "adobe-acrobat-reader", "acrobat": "adobe-acrobat-pro"}
+INSTALLER_PREFIX_EDITION = (("acrordr", "adobe-acrobat-reader"), ("adberdr", "adobe-acrobat-reader"),
+                            ("acrobat", "adobe-acrobat-pro"))
 HREF_RE = re.compile(r"""href\s*=\s*["']([^"'#]+)""", re.I)
 # Detail pages ONE fetch() may request to resolve placeholder rows. Off (0) unless a source opts in
 # with `ingestion.placeholder_detail_fetch_limit`: with no follow the row is refused, never dropped.
@@ -103,6 +122,10 @@ REFUSE_PLACEHOLDER_NAMES_LISTED = "placeholder_build_names_listed_release"
 # is waiting, and still within the one follow per run. A resolved page never expires.
 PLACEHOLDER_FETCH_RETRY_DAYS = 7
 PLACEHOLDER_REREAD_DAYS = 14
+# The detail-page reader that produced a remembered answer. A page that named no build to an OLDER
+# reader is due for a re-read at once (still inside the one follow per run, oldest answer first), because
+# the newer reader may find the build the older one could not. Every answer is stamped with it.
+PLACEHOLDER_PARSER_VERSION = 2
 # Headings (set the current track/platform section) or table rows / list items (a release).
 SECTION_TOKEN_RE = re.compile(
     r"<h[1-6]\b[^>]*>(?P<heading>.*?)</h[1-6]>"
@@ -416,14 +439,86 @@ def _records_from_acrobat_release_notes(
     return records
 
 
-def builds_from_detail(html: str, token: str) -> tuple[list[tuple[str, str]], str]:
-    """The builds a release detail page names for placeholder ``token``, from its installer captions.
+def _cell_text(html: str) -> str:
+    return re.sub(r"\s+", " ", strip_tags(html or "")).strip()
+
+
+def _installer_edition(product_cell: str, name_part: str) -> tuple[str, bool]:
+    """(edition, conflict) of one installer row: from the table's Product column and from the file
+    name's own prefix. Either alone decides; both must agree; neither leaves the edition unknown ("")."""
+    by_cell = INSTALLER_PRODUCT_EDITION.get(product_cell.strip().lower(), "")
+    lowered = name_part.lower()
+    by_name = next((edition for prefix, edition in INSTALLER_PREFIX_EDITION if lowered.startswith(prefix)), "")
+    if by_cell and by_name and by_cell != by_name:
+        return "", True
+    return by_cell or by_name, False
+
+
+def installer_file_builds(html: str, token: str) -> tuple[dict[tuple[str, str], set[str]], str]:
+    """{(edition, platform): builds} the installer FILE NAMES on a release detail page name for
+    placeholder ``token``, or ({}, refusal reason).
+
+    Only the "Installer" column of a table captioned as a platform's installers is read. A file name
+    counts only when its digits fit the placeholder digit for digit (``25.001.205xx`` needs exactly
+    ``25001205dd``): a file for any other build -- an older package, a prerequisite, a base -- is not this
+    release's and is ignored. A file that does fit is associated exactly or the release is refused: its
+    extension must name a known platform that agrees with its table's caption, and its edition, when the
+    Product column and the name prefix both state one, must agree. An unknown edition is kept under ""
+    (it still counts against a second build on its platform, but backs no edition)."""
+    head, _, tail = str(token or "").rpartition(".")
+    major, _, minor = head.partition(".")
+    if not (major.isdigit() and minor.isdigit() and tail):
+        return {}, REFUSE_PLACEHOLDER_UNRESOLVED
+    digits = re.compile("^" + re.escape(major + minor) + re.sub(r"[xX]", r"\\d", re.escape(tail)) + "$")
+    found: dict[tuple[str, str], set[str]] = {}
+    for table in TABLE_RE.finditer(html or ""):
+        body = table.group(1)
+        caption = TABLE_CAPTION_RE.search(body)
+        cap = INSTALLER_TABLE_RE.match(_cell_text(caption.group(1))) if caption else None
+        if not cap:
+            continue
+        caption_platform = "Windows" if cap.group(1).lower() == "windows" else "macOS"
+        installer_col = product_col = None
+        for row in TABLE_ROW_RE.finditer(body):
+            cells = [(kind.lower(), _cell_text(inner)) for kind, inner in TABLE_CELL_RE.findall(row.group(1))]
+            if cells and all(kind == "h" for kind, _ in cells):
+                names = [text.lower() for _, text in cells]
+                installer_col = next((i for i, n in enumerate(names) if n.startswith("installer")), None)
+                product_col = next((i for i, n in enumerate(names) if n.startswith("product")), None)
+                continue
+            if installer_col is None or installer_col >= len(cells):
+                continue
+            product = cells[product_col][1] if product_col is not None and product_col < len(cells) else ""
+            for name in cells[installer_col][1].split():
+                parts = INSTALLER_FILE_RE.match(name)
+                if not parts or not digits.match(parts.group(2)):
+                    continue
+                platform = INSTALLER_EXTENSION_PLATFORM.get(parts.group(4).lower())
+                if platform is None or platform != caption_platform:
+                    return {}, REFUSE_PLACEHOLDER_AMBIGUOUS
+                edition, conflict = _installer_edition(product, parts.group(1))
+                if conflict:
+                    return {}, REFUSE_PLACEHOLDER_AMBIGUOUS
+                run = parts.group(2)
+                build = f"{run[:len(major)]}.{run[len(major):len(major) + len(minor)]}.{run[len(major) + len(minor):]}"
+                found.setdefault((edition, platform), set()).add(build)
+    return found, ""
+
+
+def builds_from_detail(html: str, token: str, product_id: str = "") -> tuple[list[tuple[str, str]], str]:
+    """The builds a release detail page names for placeholder ``token``: from its installer captions,
+    and from the installer file names in its installer tables (``installer_file_builds``).
 
     Each build must fit the placeholder digit for digit (``26.002.2xxxx`` -> ``26.002.2dddd``); a
-    caption naming any other build is ignored. One build per platform or nothing: two different
-    Windows builds for one release is ambiguous and refused. Identical builds on both platforms are
-    one release ("Windows, macOS"); different ones are kept apart, each on its own platform, as the
-    adapter keeps every platform-specific release."""
+    caption or file naming any other build is ignored. One build per platform or nothing: two different
+    Windows builds for one release -- across captions, file names and editions -- are ambiguous and
+    refused; the 32-bit, 64-bit, MUI and non-MUI installers of ONE build are one build. Identical builds
+    on both platforms are one release ("Windows, macOS"); different ones are kept apart, each on its own
+    platform, as the adapter keeps every platform-specific release.
+
+    With ``product_id``, a platform known only from file names is kept only when an installer of THAT
+    edition names it: a Reader page row never backs an Acrobat Pro record, or the reverse. A caption
+    names no edition, so a caption build stands for both, as before."""
     pattern = re.compile("^" + re.sub(r"[xX]", r"\\d", re.escape(token)) + "$")
     found: dict[str, set[str]] = {"Windows": set(), "macOS": set()}
     for match in CAPTION_RE.finditer(html or ""):
@@ -431,9 +526,19 @@ def builds_from_detail(html: str, token: str) -> tuple[list[tuple[str, str]], st
         for cap in INSTALLER_BUILD_RE.finditer(text):
             if pattern.match(cap.group(2)):
                 found["Windows" if cap.group(1).lower() == "windows" else "macOS"].add(cap.group(2))
-    if any(len(builds) > 1 for builds in found.values()):
+    files, why = installer_file_builds(html, token)
+    if why == REFUSE_PLACEHOLDER_AMBIGUOUS:
+        return [], why
+    every = {platform: set(builds) for platform, builds in found.items()}
+    for (_edition, platform), builds in files.items():
+        every[platform] |= builds
+    if any(len(builds) > 1 for builds in every.values()):
         return [], REFUSE_PLACEHOLDER_AMBIGUOUS
-    win, mac = sorted(found["Windows"]), sorted(found["macOS"])
+    if product_id:
+        for platform in every:
+            if not found[platform] and not files.get((product_id, platform)):
+                every[platform] = set()
+    win, mac = sorted(every["Windows"]), sorted(every["macOS"])
     if not win and not mac:
         return [], REFUSE_PLACEHOLDER_UNRESOLVED
     if win == mac:
@@ -474,11 +579,15 @@ def placeholder_fetch_limit(source: dict[str, Any]) -> int:
 def _memo_expired(entry: dict[str, Any], now: datetime) -> bool:
     """A remembered answer is due for another read: a failed request after
     PLACEHOLDER_FETCH_RETRY_DAYS, a page that named no fitting build after PLACEHOLDER_REREAD_DAYS.
-    A resolved page never expires; an entry with no readable timestamp is due."""
+    A resolved page never expires; an entry with no readable timestamp is due, and so is a page that
+    named no build to an older reader (PLACEHOLDER_PARSER_VERSION). Once re-read it carries the current
+    stamp and a new read time, so it waits its full interval and the next oldest answer is read first."""
     if entry.get("builds"):
         return False
-    days = (PLACEHOLDER_FETCH_RETRY_DAYS if entry.get("reason") == REFUSE_PLACEHOLDER_FETCH_FAILED
-            else PLACEHOLDER_REREAD_DAYS)
+    failed = entry.get("reason") == REFUSE_PLACEHOLDER_FETCH_FAILED
+    if not failed and entry.get("parser") != PLACEHOLDER_PARSER_VERSION:
+        return True
+    days = PLACEHOLDER_FETCH_RETRY_DAYS if failed else PLACEHOLDER_REREAD_DAYS
     try:
         read_at = datetime.fromisoformat(str(entry.get("read_at") or "").replace("Z", "+00:00"))
     except ValueError:
@@ -490,7 +599,8 @@ def _memo_expired(entry: dict[str, Any], now: datetime) -> bool:
 
 def _make_resolver(index_url: str, options: dict[str, Any], scan_state: dict[str, Any] | None,
                    limit: int, *, allow: frozenset[str] = frozenset(),
-                   wanted: list[tuple[str, str, str]] | None = None, now: datetime | None = None):
+                   wanted: list[tuple[str, str, str]] | None = None, now: datetime | None = None,
+                   product_id: str = ""):
     """A resolver for the parser. Order: the persisted memo while its answer is current (no request),
     the process cache and this process's failures (no request), then a real request ONLY for a URL in
     ``allow`` and only while this PROCESS has sent fewer than ``limit``. A page that would need a
@@ -510,6 +620,7 @@ def _make_resolver(index_url: str, options: dict[str, Any], scan_state: dict[str
         memo[url] = ({"token": token, "builds": [[b, p] for b, p in builds], "read_at": now.strftime(
             "%Y-%m-%dT%H:%M:%SZ")} if builds else {"token": token, "builds": [], "reason": reason,
                                                      "read_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")})
+        memo[url]["parser"] = PLACEHOLDER_PARSER_VERSION
         while len(memo) > PLACEHOLDER_MEMO_LIMIT:
             memo.pop(next(iter(memo)))
 
@@ -546,7 +657,7 @@ def _make_resolver(index_url: str, options: dict[str, Any], scan_state: dict[str
                 remember(url, token, [], REFUSE_PLACEHOLDER_FETCH_FAILED)
                 return [], REFUSE_PLACEHOLDER_FETCH_FAILED
             _FETCH_CACHE[url] = html
-        builds, reason = builds_from_detail(html, token)
+        builds, reason = builds_from_detail(html, token, product_id)
         remember(url, token, builds, reason)
         return builds, reason
 
@@ -614,14 +725,16 @@ def fetch(source: dict[str, Any], limit: int = 3, *, scan_state: dict[str, Any] 
         wanted: list[tuple[str, str, str]] = []
         _records_from_acrobat_release_notes(
             source, final_url, html, limit, product_id,
-            resolver=_make_resolver(final_url, options, scan_state, follow_limit, wanted=wanted, now=now))
+            resolver=_make_resolver(final_url, options, scan_state, follow_limit, wanted=wanted, now=now,
+                                product_id=product_id))
         choice = _choose_follow(wanted)
         refusals: list[dict[str, str]] = []
         stats: dict[str, int] = {}
         records = _records_from_acrobat_release_notes(
             source, final_url, html, limit, product_id,
             resolver=_make_resolver(final_url, options, scan_state, follow_limit,
-                                    allow=frozenset({choice} if choice else ()), now=now),
+                                    allow=frozenset({choice} if choice else ()), now=now,
+                                    product_id=product_id),
             refusals=refusals, stats=stats)
         probe["listing_refusals"] = probe["listing_refusals"] + refusals
         # Judged against the records this check returns (all candidates' refusals, last candidate's records).
