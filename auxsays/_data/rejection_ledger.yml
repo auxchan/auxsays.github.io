@@ -3823,6 +3823,166 @@ rejections:
   first_seen: '2026-12-11'
   last_seen: '2026-12-11'
 - product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-643/confirm-security-dialog-box-appearing-when-saving-as-a-pdf-748903
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/deformation-distorsion-when-creating-pdf-833174
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-editing-previously-added-text-1236487
+  reason: missing_exact_patch_version_match
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-freezing-when-opening-file-issues-with-stamp-palette-1237997
+  reason: missing_exact_patch_version_match
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/classic-menu-bar-in-adobe-acrobat-dc-pro-2019-locked-1238083
+  reason: missing_exact_patch_version_match
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/click-a-checkbox-field-text-changes-script-1236783
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/comparing-pdfs-formatting-change-not-detected-1237669
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/english-language-tools-interface-1237620
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-while-exporting-pdf-to-excel-1236119
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/insufficient-data-for-image-as-of-april-26-2019-1236998
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/licenses-versions-and-support-due-date-1254869
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/long-number-in-text-field-rounded-by-barcode-1237890
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-comparision-showing-false-positives-1236408
+  reason: missing_exact_patch_version_match
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdfs-behaving-inconsistently-1236683
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/share-to-email-as-attachment-new-outlook-dialog-box-missing-minimize-button-default-signature-1237961
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.010.20100
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/why-do-i-have-an-error-converting-from-dwg-to-pdf-1237782
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
   update_version: 19.012.20034
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -7121,7 +7281,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -12382,6 +12542,166 @@ rejections:
   run_id: 47622862266-1
   first_seen: '2026-12-06'
   last_seen: '2026-12-06'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-pro-dc-read-out-loud-unable-to-adjust-pitch-or-words-per-minute-1523804
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-becomes-unresponsive-when-launching-and-closing-files-1518421
+  reason: missing_exact_patch_version_match
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/aip-plugin-for-adobe-acrobat-reader-not-installing-1518385
+  reason: version_named_but_working
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/arialmt-font-missing-1518213
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/blank-pop-up-window-freezes-application-1519169
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/error-upgrading-to-version-19-012-20040-1518325
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/find-does-not-work-in-19-012-20040-17853-useless-1518457
+  reason: missing_product_attribution
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/not-responding-after-upgrade-adobe-acrobat-reader-dc-19-012-20040-upgrading-to-19-021-20047-1518668
+  reason: version_named_but_rollback_target
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/update-and-installation-issues-with-acrobat-dc-reader-ver-2019-012-20040-1518526
+  reason: not_a_real_issue_report
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/acrobat-pro-dc-19-012-20040-17853-demanding-sign-in-upon-every-start-how-to-disable-prompt-676266
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/3d-pdf-crashing-acrobat-dc-mac-2019-012-20040-1239370
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-create-pdf-2-0-1239776
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-19-021-20048-how-to-downgrade-to-19-012-20040-1240912
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/huge-slowness-almost-impossible-to-resize-the-acrobat-window-1239568
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/remove-signin-option-from-adobe-acrobat-dc-19-012-20040-1239060
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/word-change-bars-disappear-in-adobe-acrobat-pro-dc-pdf-1240829
+  reason: wrong_product
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20047
   target_build: ''
@@ -18252,6 +18572,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: blackmagic-davinci
+  update_version: 21.2.2
+  target_build: ''
+  method_id: creative_cow_forum_search
+  source_type: creator_forum_report
+  source_url: https://creativecow.net/forums/thread/input-sound
+  reason: missing_exact_patch_version_match
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -20347,6 +20677,16 @@ rejections:
   target_build: '22631.7219'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7219'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -20607,6 +20947,16 @@ rejections:
   target_build: '22631.7376'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -20867,6 +21217,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -21122,6 +21482,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7582'
@@ -21382,6 +21752,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7584'
@@ -21642,6 +22022,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7652'
@@ -21902,6 +22292,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7654'
@@ -22162,6 +22562,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7711'
@@ -22422,6 +22832,16 @@ rejections:
   run_id: 48251726500-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -22682,6 +23102,16 @@ rejections:
   run_id: 48251726500-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -22942,6 +23372,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -23202,6 +23642,16 @@ rejections:
   run_id: 48715184661-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-11'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -23452,6 +23902,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -27532,6 +27992,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8524'
@@ -27792,6 +28262,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8655'
@@ -28052,6 +28532,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -28312,6 +28802,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8875'
@@ -28572,6 +29072,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -28832,6 +29342,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8973'
@@ -29097,6 +29617,16 @@ rejections:
   target_build: '26100.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -29357,6 +29887,16 @@ rejections:
   target_build: '26100.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -29612,6 +30152,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -29872,6 +30422,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -30132,6 +30692,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -30392,6 +30962,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9711'
@@ -30652,6 +31232,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -30912,6 +31502,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -31177,6 +31777,16 @@ rejections:
   target_build: '26200.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -31437,6 +32047,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -31697,6 +32317,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -31942,6 +32572,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -36022,6 +36662,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8524'
@@ -36282,6 +36932,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -36542,6 +37202,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8737'
@@ -36802,6 +37472,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8875'
@@ -37062,6 +37742,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -37322,6 +38012,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8973'
@@ -37587,6 +38287,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -37847,6 +38557,16 @@ rejections:
   target_build: '26200.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -38102,6 +38822,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -38367,6 +39097,16 @@ rejections:
   target_build: '26200.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -38627,6 +39367,16 @@ rejections:
   target_build: '26200.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
@@ -38862,6 +39612,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9711'
@@ -39127,6 +39887,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -39387,6 +40157,16 @@ rejections:
   target_build: '26200.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -39642,6 +40422,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -41707,6 +42497,16 @@ rejections:
   target_build: '28000.2179'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2179'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -41967,6 +42767,16 @@ rejections:
   target_build: '28000.2269'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -42227,6 +43037,16 @@ rejections:
   target_build: '28000.2340'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -42482,6 +43302,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -42742,6 +43572,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2608'
@@ -43002,6 +43842,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2704'
@@ -43262,6 +44112,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2804'
@@ -43522,6 +44382,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2954'
@@ -43782,6 +44652,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2956'
@@ -44042,6 +44922,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3086'
@@ -44302,6 +45192,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3231'
@@ -44562,6 +45462,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3237'
@@ -44822,6 +45732,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3365'
@@ -45082,6 +46002,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3501'
@@ -45342,6 +46272,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -45602,6 +46542,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -45862,6 +46812,16 @@ rejections:
   run_id: 48715184661-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-11'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -46112,6 +47072,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -46332,6 +47302,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -46597,6 +47577,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -46857,6 +47847,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -47107,6 +48107,16 @@ rejections:
   target_build: '26300.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 49060470429-1
@@ -47322,6 +48332,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -47582,6 +48602,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -47842,6 +48872,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -48097,6 +49137,16 @@ rejections:
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -48357,6 +49407,16 @@ rejections:
   target_build: '26300.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -48612,6 +49672,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -49832,3 +50902,13 @@ rejections:
   run_id: 48938354768-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: obs-studio
+  update_version: 33.0.3
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14338
+  reason: generic_or_no_concrete_issue
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'

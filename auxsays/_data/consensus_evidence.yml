@@ -155113,3 +155113,96 @@ evidence:
   title_dedup_sha256: 14d88b9f40a76e8b1fbae608650f3033668a32765919374d941cf8797c9aee53
   issue_bucket: audio mixer or routing issues
   facts_rule_version: v1
+- id: acrobat-19-012-20040-adobe-community-bug-report-https-community-adobe-com-questions-9-can-t-dsave-pdfs-or-update-adobe-acrobat-reader-dc-2019-01
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/can-t-dsave-pdfs-or-update-adobe-acrobat-reader-dc-2019-012-20040-on-my-mac-1268688
+  parent_title: Can't dsave PDFs or update Adobe Acrobat Reader DC 2019.012.20040 on my Mac
+  report_title: Can't dsave PDFs or update Adobe Acrobat Reader DC 2019.012.20040 on my Mac
+  report_text_excerpt: Can't dsave PDFs or update Adobe Acrobat Reader DC 2019.012.20040 on my Mac I have Adobe I have Adobe Acrobat Reader DC 2019.012.20040. Iam unable to save PDF files (unedited) on my Mac. 2019.012.20040. Thought it my be due to update so I tried to update to the latest version...
+  captured_at: '2026-12-15T04:32:18Z'
+  source_date: '2022-03-03'
+  target_release_date: '2019-08-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20040
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 19475bf9f889f3a0d08ee152fad963bad5fbef4be2df2b5d0bb27b6ac3bca6cf
+  title_dedup_sha256: 42e1c4de7a2c3e167b71b1649c15b5f6ad10f75032fce9f2451fe8ef89482fd4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20040-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-dc-share-button-shows-blank-column-1518361
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-dc-share-button-shows-blank-column-1518361
+  parent_title: Acrobat DC Share button shows blank column
+  report_title: Acrobat DC Share button shows blank column
+  report_text_excerpt: '...screenshot below). Every once and awhile it will work once or twice but then stops working again. Below are the troubleshooting steps I''ve already attempted Fresh reinstall, including using the Adobe cleaner. Multiple different PDF files Adobe Version is 19.012.20040'
+  captured_at: '2026-12-15T04:32:18Z'
+  source_date: '2019-10-03'
+  target_release_date: '2019-08-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 19.012.20040
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 55a044c025d67160d34a2f48893bd8dd634c3b9e49046e762c6139904ab0112c
+  title_dedup_sha256: f9538c76e3b81c52620352f14a10552c3c6f8506b70df8e58ea11862f44233fd
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-19-012-20040-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-2019-012-20040-pdf-default-layout-and-zoom-n
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20040
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-2019-012-20040-pdf-default-layout-and-zoom-not-working-1518210
+  parent_title: Adobe reader 2019.012.20040 pdf default layout and zoom not working
+  report_title: Adobe reader 2019.012.20040 pdf default layout and zoom not working
+  report_text_excerpt: Adobe reader 2019.012.20040 pdf default layout and zoom not working Hi guys My Adobe reader 2019.012.20040 pdf default layout and zoom is not working. I have set it to 100% but it doesn't save the default. I have read all the Google suggestions (edit>preferences>>page...
+  captured_at: '2026-12-15T04:32:18Z'
+  source_date: '2019-09-16'
+  target_release_date: '2019-08-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20040
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a2492bd9b700bcb735c469608ed908b9a19d720cef1e2ed070d00205340a52cd
+  title_dedup_sha256: a9b15d1c830909f8753039f33fd93cd2b5c209e361526a5aec89a4b808de0a48
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
