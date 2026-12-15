@@ -1568,7 +1568,16 @@ RH_STATUS_URL = "https://learn.microsoft.com/en-us/windows/release-health/status
 _RH_COUNTS_RE = re.compile(r"^Microsoft Release Health status \(official\) for Windows 11 (?P<line>[0-9]{2}H[12]): "
                            r"(?P<active>\d+) active known issue\(s\), (?P<resolved>\d+) resolved, "
                            r"(?P<safeguard>\d+) safeguard hold\(s\)\.", re.M | re.ASCII)
-_RH_MORE_RE = re.compile(r"^- …and \d+ more known issue", re.M)
+_RH_MORE_RE = re.compile(r"^- …and (?P<n>\d+) more known issue", re.M)
+# The rows the roll-up's 6-bullet display cut, stored beside it by the adapter as IDENTIFIERS ONLY (state, originating
+# build and KB, resolving KB and build; never Microsoft's title or description), and the adapter's explicit statement
+# that every row the status page listed is stored, displayed or not. That flag, not the display marker, is what tells
+# a reader the roll-up is complete: a record written before the identifiers were kept has the marker and no flag, and
+# stays cut short (fails closed).
+RH_ROWS_BEYOND_FIELD = "official_issue_rows_beyond_display"
+RH_LIST_COMPLETE_FIELD = "official_issue_list_complete"
+_RH_ID_BUILD_RE = re.compile(r"^[0-9]{5}\.[0-9]{1,5}$", re.ASCII)
+_RH_ID_KB_RE = re.compile(r"^KB[0-9]{7}$", re.ASCII)
 _RH_SAFEGUARD_RE = re.compile(r"; safeguard ID [0-9]+\.$", re.ASCII)
 _BUILD_RE = re.compile(r"^(\d+)\.(\d+)$", re.ASCII)
 _MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
@@ -1611,8 +1620,8 @@ def release_health_line_status(record: dict[str, Any] | None,
     tail = body[header.end():]
     bullets = [line for line in tail.splitlines() if line.startswith("- ")]
     rows = list(_WIN_ROW_RE.finditer(body, header.end()))
-    truncated = bool(_RH_MORE_RE.search(tail))
-    if len(rows) + (1 if truncated else 0) != len(bullets):
+    more = _RH_MORE_RE.search(tail)
+    if len(rows) + (1 if more else 0) != len(bullets):
         return None
 
     def resolved_build(kb: str) -> str:
@@ -1625,6 +1634,16 @@ def release_health_line_status(record: dict[str, Any] | None,
                "statement": re.sub(r"\s+", " ", m.group(0)).strip()}
               for m in rows]
     active = int(counts.group("active"))
+    complete = not more
+    if more:
+        beyond = rows_beyond_display(rec, int(more.group("n")))
+        if beyond is not None:
+            issues += [dict(row, resolved_build=resolved_build(row["resolved_by"]) if row["resolved_by"] else "")
+                       for row in beyond]
+            complete = (sum(1 for i in issues if i["state"] == "active") == active
+                        and sum(1 for i in issues if i["state"] == "resolved") == int(counts.group("resolved")))
+            if not complete:
+                issues = issues[:len(rows)]
     return {
         "line": version,
         "branch": own.group(1),
@@ -1632,12 +1651,43 @@ def release_health_line_status(record: dict[str, Any] | None,
         "resolved": int(counts.group("resolved")),
         "safeguard": int(counts.group("safeguard")),
         "issues": issues,
-        "origins_complete": not truncated and sum(1 for i in issues if i["state"] == "active") == active,
+        "rows_complete": complete,
+        "origins_complete": complete and sum(1 for i in issues if i["state"] == "active") == active,
         "checked": checked,
         "url": RH_STATUS_URL.format(version_slug=version.lower()),
         "record": _text(rec.get("permalink") or rec.get("url")),
         "header": re.sub(r"\s+", " ", body[counts.start():counts.end()]).strip(),
     }
+
+
+def rows_beyond_display(record: Mapping[str, Any] | None, expected: int) -> list[dict[str, Any]] | None:
+    """The roll-up rows beyond the display cap, read from the identifiers the adapter stored beside the body, or None
+    (fails closed: the roll-up then stays cut short). None unless the record states its list is complete
+    (RH_LIST_COMPLETE_FIELD is exactly True) and stores exactly `expected` rows -- the number the body's own marker
+    says were cut -- each with a closed-grammar state, build and KBs. Identifiers only: a row carries no title or
+    description, so its `statement` is built from those identifiers alone."""
+    rec = record or {}
+    stored = rec.get(RH_ROWS_BEYOND_FIELD)
+    if rec.get(RH_LIST_COMPLETE_FIELD) is not True or not isinstance(stored, list) or len(stored) != expected \
+            or expected < 1:
+        return None
+    out = []
+    for row in stored:
+        if not isinstance(row, Mapping):
+            return None
+        state = _text(row.get("state")).lower()
+        build, kb = _text(row.get("originating_build")), _text(row.get("originating_kb"))
+        resolved = _text(row.get("resolving_kb"))
+        if state not in ("active", "resolved") or (build and not _RH_ID_BUILD_RE.match(build)) \
+                or (kb and not _RH_ID_KB_RE.match(kb)) or (resolved and not _RH_ID_KB_RE.match(resolved)) \
+                or (resolved and state != "resolved") or (build and not kb):
+            return None
+        origin = f"originating OS Build {build} {kb}" if build else (f"originating {kb}" if kb else "originating N/A")
+        out.append({"state": state, "build": build, "kb": kb if build else "", "resolved_by": resolved,
+                    "safeguard": False, "identifiers_only": True,
+                    "statement": f"- {state.capitalize()} (identifiers only): {origin}"
+                                 + (f"; resolved by {resolved}" if resolved else "") + "."})
+    return out
 
 
 # Sibling servicing branches: one cumulative update ships to both branches of a pair under ONE KB with the SAME
@@ -1662,6 +1712,16 @@ def _build_relation(build: str, page_build: str) -> str:
     return "this build" if x == y else "before this build" if x < y else "after this build"
 
 
+def named_once(items: list[str]) -> str:
+    """"A", "A and B", "A, B and C": each item once, in first-seen order. Two active issues that began in one build
+    are two issues but one build: the sentence's count ("2 active known issues") counts the issues, and the list
+    names where they began, so a repeated "Build X (KB Y)" names nothing new and reads as a defect."""
+    parts = list(dict.fromkeys(items))
+    if not parts:
+        return ""
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
 def line_origins(status: dict[str, Any], page_build: str) -> str:
     """"Build 26300.9818 (KB5127936, this build) and Build 26300.9711 (KB5127648, before this build)", or "" when
     the roll-up does not state an originating build for every active issue (fails closed)."""
@@ -1670,8 +1730,7 @@ def line_origins(status: dict[str, Any], page_build: str) -> str:
     active = [i for i in status.get("issues") or [] if i.get("state") == "active"]
     if not active or any(not (i.get("build") and i.get("kb")) for i in active):
         return ""
-    parts = [f"Build {i['build']} ({i['kb']}, {_build_relation(i['build'], page_build)})" for i in active]
-    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+    return named_once([f"Build {i['build']} ({i['kb']}, {_build_relation(i['build'], page_build)})" for i in active])
 
 
 def status_on_line(status: Mapping[str, Any] | None, record: Mapping[str, Any] | None) -> bool:
@@ -1859,11 +1918,10 @@ def remedy_caution(status: Mapping[str, Any] | None, remedy_build: str, remedy_k
             hits.append(issue)
     if not hits:
         return ""
-    parts = [f"Build {_text(i.get('build'))} ({_text(i.get('kb'))})" for i in hits]
     return EXPLAIN_REMEDY_CAUTION.format(
         vendor=vendor, issues="an active known issue" if len(hits) == 1 else f"{len(hits)} active known issues",
         target=_text(remedy_build), kb=_text(remedy_kb),
-        builds=parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1])
+        builds=named_once([f"Build {_text(i.get('build'))} ({_text(i.get('kb'))})" for i in hits]))
 
 
 def _remedy_cites(status: Mapping[str, Any] | None, remedy_build: str, remedy_kb: str,
@@ -2281,9 +2339,8 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
         text = EXPLAIN_LINE_APPLIES.format(vendor=vendor, product=product, line=applies["line"],
                                            date=applies["checked"], issues=_issues_phrase(len(active)))
         if active:
-            parts = [f"Build {i['build']} ({i['kb']}, {_build_relation(i['build'], page_build)})" for i in active]
-            text = text[:-1] + ": " + (parts[0] if len(parts) == 1
-                                       else ", ".join(parts[:-1]) + " and " + parts[-1]) + "."
+            text = text[:-1] + ": " + named_once(
+                [f"Build {i['build']} ({i['kb']}, {_build_relation(i['build'], page_build)})" for i in active]) + "."
         if applies["safeguard"]:
             text += " " + EXPLAIN_LINE_SAFEGUARD.format(
                 k=applies["safeguard"], verb="carries" if applies["safeguard"] == 1 else "carry",
