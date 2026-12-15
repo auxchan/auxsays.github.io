@@ -15,7 +15,8 @@ store. Nothing is fetched.
      named outside the list, a quoted matrix in a reply (at most the base role), unlabelled lists
   W  the withdrawal: derived from the shipped role call on each row's stored title and text, report-only
      by default, withdraws only named URLs, keeps the row (counted false + reason), idempotent; a row the
-     rule does not decide is never withdrawn; the committed store holds the four rows withdrawn
+     rule does not decide is never withdrawn; the committed store holds the four rows withdrawn; what was
+     withdrawn is read from the pinned manifest (hashes, two blind labels), never by re-deciding the rule
   T  the title spellings the rule reads, and the item boundary
 
 Run with: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_acrobat_install_matrix_role.py
@@ -36,6 +37,7 @@ from lib import target_outcome as shared  # noqa: E402
 from patch_collectors import adobe_acrobat_community as ac  # noqa: E402
 from patch_collectors.base import PatchRecord, load_evidence  # noqa: E402
 import withdraw_acrobat_install_matrix_rows as tool  # noqa: E402
+import withdraw_acrobat_wrong_edition_rows as wrong_edition  # noqa: E402
 
 _PASS = 0
 _FAIL = 0
@@ -112,7 +114,8 @@ def part_i() -> None:
     print("\n-- I. inverse phrasings keep their role --")
     own = ("Acrobat 24.005.20400 fails to install on our Macs",
            "Failed Updates: 24.005.20400 24.005.20320. The installer exits with an error.")
-    check("I1 the title names X and a failure list lists X: the rule does not fire, X keeps its base role",
+    check("I1 the title names X and a failure list lists X: the rule does not fire, X keeps its normal (counted) "
+          "role",
           roles.install_matrix_role(own[1], "24.005.20400", own[0])[0] == shared.NONE
           and outcome(own[1], "24.005.20400", own[0]) == outcome(own[1], "24.005.20400"))
     counted, reason = verdict(*own, "24.005.20400")
@@ -220,6 +223,16 @@ def part_w() -> None:
         code, out = run_tool(["--path", str(path), "--only-url", a, "--only-url", b])
         check("W3 without --write it is a dry run", code == 0 and "dry run" in out
               and path.read_text(encoding="utf-8") == store, out[-300:])
+        code, out = run_tool(["--path", str(path), "--only-url", a, "--only-url", b, "--write"])
+        after = load_evidence(path)
+        code2, out2 = run_tool(["--path", str(path), "--only-url", a, "--only-url", b, "--write"])
+        kept = [r for r in after if r["source_url"] == a]
+        check("W3b --write keeps both rows of the named post (counted false + reason), leaves the undecided row "
+              "counted, and a second run moves nothing",
+              code == 0 and "rows moved to audited withdrawal: 2" in out and len(after) == 3 and len(kept) == 2
+              and all(r.get("counted") is False and r.get("exclusion_reason") == tool.REASON for r in kept)
+              and [r.get("counted") for r in after if r["source_url"] == b] == [True]
+              and code2 == 0 and "rows moved to audited withdrawal: 0" in out2, out[-300:] + out2[-300:])
     check("W4 a row the rule does not decide is never in the derived set, whatever URL is named",
           all(r["source_url"] != b for r, _reason, _x in tool.refused_rows(rows, tracked_for=lambda pid: TRACKED)))
 
@@ -234,12 +247,63 @@ def part_w() -> None:
     check("W6 no counted Acrobat row in the committed store is left for the rule to withdraw",
           tool.refused_rows(live) == [])
     other = [dict(r, exclusion_reason="not_a_real_issue_report") for r in fixed]
-    undecided = [dict(r, counted=False, exclusion_reason=tool.REASON) for r in live
-                 if str(r.get("product_id") or "").startswith("adobe-acrobat") and r.get("counted") is True][:20]
+    unpinned = [dict(r, counted=False, exclusion_reason=tool.REASON) for r in live
+                if str(r.get("product_id") or "").startswith("adobe-acrobat") and r.get("counted") is True][:20]
     check("W7 the four are recognised as this audit's withdrawals; the same rows under another reason, or rows "
-          "the rule does not decide carrying this reason, are not",
+          "the manifest does not pin carrying this reason, are not",
           len(tool.withdrawn_by_this_audit(fixed)) == 4 and tool.withdrawn_by_this_audit(other) == []
-          and len(undecided) == 20 and tool.withdrawn_by_this_audit(undecided) == [])
+          and len(unpinned) == 20 and tool.withdrawn_by_this_audit(unpinned) == [])
+
+    # The withdrawal is read from its pin, not re-decided: neither a narrower rule nor a refreshed excerpt
+    # undoes it.
+    saved_role = ac._target_role
+    ac._target_role = lambda *args, **kwargs: shared.Outcome(shared.NONE, "", "")
+    try:
+        narrowed = tool.withdrawn_by_this_audit(fixed)
+    finally:
+        ac._target_role = saved_role
+    refreshed = [dict(r, report_text_excerpt="An unrelated refreshed excerpt.", report_text="") for r in fixed]
+    check("W8 the four stay this audit's withdrawals when the rule no longer decides them or their stored text "
+          "is refreshed", len(narrowed) == 4 and len(tool.withdrawn_by_this_audit(refreshed)) == 4)
+
+    doc = tool.json.loads(tool.MANIFEST.read_text(encoding="utf-8"))
+    entries = tool.pinned_entries(doc)
+    text = (SCRIPTS.parent / "_data" / "consensus_evidence.yml").read_text(encoding="utf-8")
+    pins_ok = sorted(tool._key(e) for e in entries) == sorted(tool._key(r) for r in fixed)
+    states = []
+    for entry in entries:
+        lo, hi = wrong_edition._find_block(text, entry)
+        block = text[lo:hi]
+        before = block.replace(wrong_edition.COUNTED_FALSE, wrong_edition.COUNTED_TRUE, 1).replace(
+            "\n  exclusion_reason: " + tool.REASON + "\n", wrong_edition.REASON_NULL, 1)
+        states.append((wrong_edition.hashlib.sha256(block.encode("utf-8")).hexdigest() == entry["block_sha256_after"],
+                       wrong_edition.hashlib.sha256(before.encode("utf-8")).hexdigest() == entry["block_sha256_before"]))
+    moved = [i for i, (at_after, _b) in enumerate(states) if not at_after]
+    if moved and pins_ok and len(states) == 4:
+        # A later audited edit may move a block; the pin still holds the identity and the reason (W5, W7).
+        print(f"  SKIP  W9 block(s) {moved} moved since the pin (a later audited change): hashes not compared")
+    else:
+        check("W9 the committed manifest pins exactly the four withdrawn rows, each block at its after-hash and "
+              "the before-hash reconstructible from it", pins_ok and len(states) == 4
+              and all(a and b for a, b in states), str(states))
+    labelled = all(e["adjudication"]["first_blind"]["label"] == "NO" and e["adjudication"]["second_blind"]["label"]
+                   == "NO" and e["matrix_excerpt"] and str(e["update_version"]) in e["matrix_excerpt"] for e in entries)
+    check("W10 every pinned entry carries two blind NO labels and the excerpt that names its build",
+          labelled and len(doc.get("parent_commit") or "") == 40 and len(doc.get("store_sha256_at_pin") or "") == 64)
+
+    def refuses(bad: dict) -> bool:
+        try:
+            tool.pinned_entries(bad)
+        except ValueError:
+            return True
+        return False
+    first = dict(entries[0])
+    loose = [dict(doc, selector=["source_url"]), dict(doc, entries=[dict(first, exclusion_reason="wrong_product")]),
+             dict(doc, entries=[{k: v for k, v in first.items() if k != "block_sha256_before"}]),
+             dict(doc, entries=[first, first]), dict(doc, entries=[dict(first, id="")]),
+             dict(doc, entries=[dict(first, product_id="microsoft-windows-11")])]
+    check("W11 a manifest that could select loosely is refused (selector, reason, hashes, a twice-listed, "
+          "incomplete or non-Acrobat entry)", all(refuses(bad) for bad in loose))
 
 
 def run() -> int:

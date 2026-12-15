@@ -19,6 +19,11 @@ the command line, so the blast radius is visible in the invocation; a row the ru
 is never withdrawn, whatever URL is named. Idempotent: a row already withdrawn is left alone. The
 block-scoped text edit is imported from the Acrobat wrong-edition tool, so there is one selector.
 
+What was withdrawn is PINNED in audit/acrobat_install_matrix_withdrawal.json: each row's identity, the
+hashes of its block before and after, the reason, the commit the store was taken from and two blind
+labels. Whether a stored row stopped counting through this audit is read from that pin, never by
+re-deciding today's rule: a later change to the rule or a refreshed excerpt neither undoes nor widens it.
+
 Run:   python auxsays/scripts/withdraw_acrobat_install_matrix_rows.py                  (report only)
        python auxsays/scripts/withdraw_acrobat_install_matrix_rows.py --only-url URL   (dry run)
        ... --only-url URL --write                                                      (persist)
@@ -26,6 +31,7 @@ Run:   python auxsays/scripts/withdraw_acrobat_install_matrix_rows.py           
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -38,6 +44,38 @@ from withdraw_acrobat_wrong_edition_rows import withdraw  # noqa: E402
 
 ACROBAT = ("adobe-acrobat-reader", "adobe-acrobat-pro")
 REASON = "version_named_but_reference_only"
+MANIFEST = Path(__file__).resolve().parent / "audit" / "acrobat_install_matrix_withdrawal.json"
+SELECTOR = ("product_id", "update_version", "id", "source_url")
+
+
+def _key(row: dict) -> tuple[str, ...]:
+    return tuple(str(row.get(field) or "").strip() for field in SELECTOR)
+
+
+def pinned_entries(doc: dict | None = None) -> list[dict]:
+    """The withdrawal entries of the committed manifest (or of ``doc``), refusing one that could select
+    loosely: the four-field selector, an Acrobat product, a full identity, both block hashes and this
+    tool's reason on every entry, no identity twice."""
+    if doc is None:
+        doc = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    if list(doc.get("selector") or []) != list(SELECTOR) or doc.get("reason") != REASON:
+        raise ValueError("install-matrix manifest: unexpected selector or reason")
+    entries = doc.get("entries")
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("install-matrix manifest: no entries")
+    seen: set[tuple[str, ...]] = set()
+    for entry in entries:
+        key = _key(entry)
+        if not all(key) or key[0] not in ACROBAT or entry.get("role") != "withdraw":
+            raise ValueError(f"install-matrix manifest: incomplete or out-of-scope entry {key}")
+        if entry.get("exclusion_reason") != REASON:
+            raise ValueError(f"install-matrix manifest: entry reason is not {REASON}: {key}")
+        if not all(len(str(entry.get(h) or "")) == 64 for h in ("block_sha256_before", "block_sha256_after")):
+            raise ValueError(f"install-matrix manifest: entry lacks its block hashes: {key}")
+        if key in seen:
+            raise ValueError(f"install-matrix manifest: identity listed twice: {key}")
+        seen.add(key)
+    return entries
 
 
 def stored_post(row: dict) -> tuple[str, str]:
@@ -85,15 +123,15 @@ def _rule_excerpt(row: dict, cache: dict[str, list[str]], tracked_for) -> str | 
     return role.excerpt if role.vetoes and role.basis == MATRIX_BASIS else None
 
 
-def withdrawn_by_this_audit(rows: list[dict], tracked_for=None) -> list[dict]:
-    """Stored rows that stopped counting through THIS audited withdrawal: the row carries this tool's reason
-    AND the rule, re-decided now on the stored row, still gives its credited build the base role. Another
-    audit's evidence-loss check uses this to tell this withdrawal from an unaudited loss."""
-    tracked_for = tracked_for or collector._tracked_versions
-    cache: dict[str, list[str]] = {}
+def withdrawn_by_this_audit(rows: list[dict], doc: dict | None = None) -> list[dict]:
+    """Stored rows that stopped counting through THIS audited withdrawal: the row's identity is a pinned
+    entry of the manifest and the row stores that entry's reason. The rule is not re-decided, so the answer
+    does not move when the rule or the stored excerpt later changes. Another audit's evidence-loss check
+    uses this to tell this withdrawal from an unaudited loss."""
+    pinned = {_key(entry): str(entry["exclusion_reason"]) for entry in pinned_entries(doc)}
     return [row for row in rows
-            if row.get("counted") is not True and str(row.get("exclusion_reason") or "") == REASON
-            and _rule_excerpt(row, cache, tracked_for) is not None]
+            if row.get("counted") is not True and _key(row) in pinned
+            and str(row.get("exclusion_reason") or "") == pinned[_key(row)]]
 
 
 def main(argv: list[str] | None = None) -> int:
