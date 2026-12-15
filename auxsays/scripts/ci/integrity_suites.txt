@@ -1181,6 +1181,21 @@ auxsays/scripts/tests/test_acrobat_discovery_yield.py = 56
 # --- Acrobat: audited withdrawal of one stored paid-Acrobat row on Reader (pinned forum manifest) ---
 auxsays/scripts/tests/test_acrobat_forum_category_withdrawal.py = 28
 
+# --- Acrobat: placeholder releases resolved from the vendor page's installer listing --------------
+# A listed release whose build is only a placeholder token is resolved from the installer file names on
+# the detail page the lane already follows (same one read per run). One record per build and platform; a
+# build that does not fit the token, two builds on one platform, or an unknown file type is refused;
+# navigation links and older builds on the page never count; the unresolved-release rotation advances.
+# Minimised installer-table fixture plus synthetic refusal cases. Index records are byte-identical.
+auxsays/scripts/tests/test_acrobat_installer_listing.py = 32
+
+# --- Acrobat: base builds listed under an update's install report are not the reported build -------
+# A post titled after the update being installed that lists, as labelled lists, the versions it was
+# installed over had those base builds counted against them. They now take the reference role; a build
+# the title names keeps its normal role, and an untitled post is unchanged. Inverse phrasings pinned.
+# The four stored rows this misattributed are withdrawn by audit (never re-attributed, never deleted).
+auxsays/scripts/tests/test_acrobat_install_matrix_role.py = 30
+
 # --- one broken collector costs only its own product its cycle ---------------------------
 # Every collector registry entry is lazy: importing the runner, building the registry and declaring
 # each product's write surface import no collector module. Importing, building and declaring the
