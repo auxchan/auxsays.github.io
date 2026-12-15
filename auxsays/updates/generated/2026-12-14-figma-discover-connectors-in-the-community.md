@@ -17,8 +17,8 @@ update_version: Discover connectors in the Community
 update_logo_text: FIG
 update_published_at: '2026-12-14T00:00:00.000Z'
 update_last_checked: '2026-12-15T02:49:09Z'
-source_last_checked: '2026-12-15T07:59:33Z'
-official_body_last_checked: '2026-12-15T07:59:33Z'
+source_last_checked: '2026-12-15T12:03:10Z'
+official_body_last_checked: '2026-12-15T12:03:10Z'
 record_last_updated: '2026-12-15T02:49:09Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -75,6 +75,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-15T07:59:33Z'
+  url: https://www.figma.com/release-notes/?title=discover-connectors-in-the-community
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-15T12:03:10Z'
   url: https://www.figma.com/release-notes/?title=discover-connectors-in-the-community
   status: captured-from-rss-feed
   body_captured: true

@@ -18,8 +18,8 @@ update_version: DeepSeek V4.1 Flash 1214 now available in AI Gateway and Agent R
 update_logo_text: NET
 update_published_at: '2026-12-14T00:00:00Z'
 update_last_checked: '2026-12-15T02:50:02Z'
-source_last_checked: '2026-12-15T07:59:47Z'
-official_body_last_checked: '2026-12-15T07:59:47Z'
+source_last_checked: '2026-12-15T12:03:14Z'
+official_body_last_checked: '2026-12-15T12:03:14Z'
 record_last_updated: '2026-12-15T02:50:02Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -78,6 +78,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-15T07:59:47Z'
+  url: https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-15T12:03:14Z'
   url: https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/
   status: captured-from-official-html
   body_captured: true
