@@ -10,8 +10,9 @@ every request, and temporary scan state. Nothing is fetched.
   N  what is never read: builds outside installer tables (navigation, other tables), the "Install over"
      column, link targets, files for another build; a 4-digit placeholder stays refused
   A  exact association or refusal: two builds on one platform, an unknown extension, an extension that
-     disagrees with its table, an edition the Product column and the file name disagree on; MUI and
-     non-MUI, 32-bit and 64-bit of ONE build are one build; an edition's own file never backs the other
+     disagrees with its table, an edition the Product column and the file name disagree on, a name that
+     carries a fitting build it cannot parse; MUI and non-MUI, 32-bit and 64-bit of ONE build are one
+     build; an edition's own file never backs the other
   C  caption builds behave as before
   R  the rotation advances: answers from the older reader are re-read one per run, oldest first, each
      once, then wait their full interval; request bounds unchanged
@@ -260,6 +261,14 @@ def part_a() -> None:
                    "</caption></table>" + table("Windows installers", [("Acrobat", "AcrobatDCUpd2500120533.msp", "")]))
     check("A13 a caption build and a file build that differ on one platform are refused",
           lambda: aa.builds_from_detail(page(cap_vs_file), TOKEN, P) == ([], amb))
+    separated = page(table("Windows installers", [WIN, ("Acrobat", "AcrobatDC_2500120533.msp", "DC base")]))
+    check("A14 a file whose fitting build sits after a separator the name shape does not parse refuses the "
+          "release instead of being skipped",
+          lambda: aa.builds_from_detail(separated, TOKEN, P) == ([], amb)
+          and aa.installer_file_builds(separated, TOKEN) == ({}, amb))
+    trailing = page(table("Macintosh installers", [MAC, ("Acrobat", "AcrobatDC2500120527x64.dmg", "DC base")]))
+    check("A15 ... and so does a file whose fitting build is followed by text the name shape does not allow",
+          lambda: aa.builds_from_detail(trailing, TOKEN, P) == ([], amb))
 
 
 def part_c() -> None:

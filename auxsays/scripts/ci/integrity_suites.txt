@@ -1187,7 +1187,7 @@ auxsays/scripts/tests/test_acrobat_forum_category_withdrawal.py = 28
 # build that does not fit the token, two builds on one platform, or an unknown file type is refused;
 # navigation links and older builds on the page never count; the unresolved-release rotation advances.
 # Minimised installer-table fixture plus synthetic refusal cases. Index records are byte-identical.
-auxsays/scripts/tests/test_acrobat_installer_listing.py = 32
+auxsays/scripts/tests/test_acrobat_installer_listing.py = 34
 
 # --- Acrobat: base builds listed under an update's install report are not the reported build -------
 # A post titled after the update being installed that lists, as labelled lists, the versions it was

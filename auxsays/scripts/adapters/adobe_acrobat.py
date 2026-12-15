@@ -464,7 +464,9 @@ def installer_file_builds(html: str, token: str) -> tuple[dict[tuple[str, str], 
     release's and is ignored. A file that does fit is associated exactly or the release is refused: its
     extension must name a known platform that agrees with its table's caption, and its edition, when the
     Product column and the name prefix both state one, must agree. An unknown edition is kept under ""
-    (it still counts against a second build on its platform, but backs no edition)."""
+    (it still counts against a second build on its platform, but backs no edition). A name that carries a
+    fitting digit run the file-name shape does not parse as its build (a separator before the digits, text
+    after them) cannot be associated, so it refuses the release rather than being skipped."""
     head, _, tail = str(token or "").rpartition(".")
     major, _, minor = head.partition(".")
     if not (major.isdigit() and minor.isdigit() and tail):
@@ -492,6 +494,8 @@ def installer_file_builds(html: str, token: str) -> tuple[dict[tuple[str, str], 
             for name in cells[installer_col][1].split():
                 parts = INSTALLER_FILE_RE.match(name)
                 if not parts or not digits.match(parts.group(2)):
+                    if any(digits.match(run) for run in re.findall(r"\d+", name)):
+                        return {}, REFUSE_PLACEHOLDER_AMBIGUOUS
                     continue
                 platform = INSTALLER_EXTENSION_PLATFORM.get(parts.group(4).lower())
                 if platform is None or platform != caption_platform:
