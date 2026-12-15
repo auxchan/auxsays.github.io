@@ -11,18 +11,22 @@ The network is refused at the socket in every child.
      stderr, binary diff, untracked files) to the same run with the hooks removed from the runner, at a
      frozen clock; the transport and clocks the products see are the originals; nothing is written.
   R  a recording run changes nothing the run writes or prints; it holds responses, clock values and the
-     fidelity reference and never a request header; replaying it twice in `git clone --shared` copies
+     fidelity reference and never a request header; replaying it twice in local `git clone` copies
      gives `Gate D: identical` and `Fidelity: identical`, leaves the checkout untouched and deletes
      the recording.
   N  a planted nondeterminism (one clock left unfrozen in the replay) gives `DIFFERS <path> <offset>`
      and INVALID; a random clock under the run budget changes nothing, because the recording serves it.
   M  a request the recording does not hold is a replay_miss and gives TRUNCATED.
   W  a network attempt during a replay raises (not as an OSError, so nothing can treat it as an
-     ordinary failure) and gives INVALID.
+     ordinary failure) and gives INVALID; every connect, send and name-lookup entry point is covered.
+  H  a replay child that crashes is a harness error, never a difference between A1 and A2; env-scoped
+     git config never reaches the child half-filtered; a failure to locate the checkout still ends with
+     the summary line and the recording deleted; the clone's git calls stay inside the time budget.
   J  the step skips itself once the job has used 270 minutes, or without a job start time or a
      complete recording, and prints only the allowed lines; one summary line per run.
   L  the workflow: the collect job's cap is 314; the replay step is report-only (continue-on-error),
-     capped at 10 minutes, skipped past 270 job minutes, scheduled-only, after writeback and before the
+     capped at 10 minutes, skipped past 270 job minutes, scheduled-only and not on a cancelled run,
+     after writeback and before the
      final gate, holds no secret; recordings stay under the runner's temp area and are never cached or
      uploaded; no scheduled workflow names the lockbox environment or a lockbox secret.
 
@@ -30,6 +34,8 @@ Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_lockbox_capture
 """
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import os
 import re
@@ -198,6 +204,22 @@ from lib import lockbox_capture as lc
 
 fault = sys.argv[1]
 real_start = lc.start
+if fault == "harnesscrash":  # the harness itself fails (as a git or import failure would) before the runner
+    def _broken(*args, **kwargs):
+        raise RuntimeError("harness failure")
+    lc.versions_of = _broken
+if fault == "harnessexit":  # the harness exits before its version check, with nothing on stderr
+    def _exit(*args, **kwargs):
+        raise SystemExit(3)
+    lc.versions_of = _exit
+if fault == "runnercrash":  # the versions match, then the runner itself raises
+    import types
+    _runner = types.ModuleType("run_patch_evidence_collection")
+
+    def _runner_main(argv):
+        raise RuntimeError("runner failure")
+    _runner.main = _runner_main
+    sys.modules["run_patch_evidence_collection"] = _runner
 
 
 def start(env, runner):
@@ -364,7 +386,8 @@ def run(work: Path, root: Path, mode: str, capture: str | None = None) -> Run:
 
 
 def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = None, keep: bool = True,
-              started: str | None = "now") -> tuple[dict, list[str], str]:
+              started: str | None = "now", budget: float = lr.DEFAULT_BUDGET_SECONDS
+              ) -> tuple[dict, list[str], str]:
     lines: list[str] = []
     summary = work / "summary.md"
     summary.write_text("", encoding="utf-8")
@@ -381,7 +404,8 @@ def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = No
         harness = [sys.executable, str(wrapper), fault]
     scratch = work / "replay-scratch"
     try:
-        fields = lr.replay(recording, scratch, root, harness_cmd=harness, keep=keep, out=lines.append)
+        fields = lr.replay(recording, scratch, root, harness_cmd=harness, keep=keep, out=lines.append,
+                           budget_seconds=budget)
     finally:
         for k, v in old.items():
             if v is None:
@@ -502,19 +526,125 @@ def fault_checks(work: Path, root: Path, capture: Path) -> None:
     fields, lines, _ = do_replay(work, root, capture, fault="network")
     check("W1 a network attempt in a replay, even one the code swallows: INVALID",
           "INVALID network attempt in replay" in lines and fields["gate_d"] == "invalid", str(lines))
-    probe = subprocess.run([sys.executable, "-c", (
-        "import socket, sys, urllib.request\n"
-        f"sys.path.insert(0, {str(_SCRIPTS)!r})\n"
-        "import lockbox_replay as lr\n"
-        "a = lr.install_network_block()\n"
-        "out = []\n"
-        "for f in (lambda: socket.create_connection(('203.0.113.9', 443)), lambda: urllib.request.urlopen('http://203.0.113.9/'),\n"
-        "          lambda: socket.getaddrinfo('example.invalid', 443), lambda: socket.socket().connect(('203.0.113.9', 443))):\n"
-        "    try:\n        f(); out.append('open')\n"
-        "    except lr.ReplayNetworkBlocked as e:\n        out.append('raised' if not isinstance(e, OSError) else 'oserror')\n"
-        "print(','.join(out), len(a))\n")], capture_output=True, text=True, timeout=120)
-    check("W2 every network entry point raises in a replay, and never as an OSError",
-          probe.stdout.strip() == "raised,raised,raised,raised 4", probe.stdout + probe.stderr[-300:])
+    probe = subprocess.run([sys.executable, "-c", W2_PROBE, str(_SCRIPTS)], capture_output=True, text=True,
+                           timeout=120)
+    check("W2 every connect, send and name-lookup entry point raises in a replay, and never as an OSError",
+          probe.stdout.strip() == ",".join(["raised"] * len(W2_CALLS)) + f" {len(W2_CALLS)}",
+          probe.stdout + probe.stderr[-300:])
+
+
+def harness_checks(work: Path, root: Path, capture: Path) -> None:
+    section("H  a broken harness, the child's git config, errors around the step")
+    for label, fault, text in (
+            ("H1", "harnesscrash", "a replay child that crashes before the runner"),
+            ("H2", "runnercrash", "a replay child whose runner raises"),
+            ("H3", "harnessexit", "a replay child that exits before its version check, silently")):
+        fields, lines, summary = do_replay(work, root, capture, fault=fault)
+        check(f"{label} {text} is a harness error: INVALID, no Gate D verdict, never a difference or a pass",
+              "INVALID harness error" in lines and fields["gate_d"] == "invalid"
+              and fields["reason"] == "harness_error" and not any(line.startswith("Gate D:") for line in lines)
+              and allowed(lines) and bool(SUMMARY.match(summary.strip())), str(lines))
+    family = {"GIT_CONFIG_COUNT": "1", "GIT_CONFIG_KEY_0": "core.longpaths", "GIT_CONFIG_VALUE_0": "true"}
+    old = {k: os.environ.get(k) for k in family}
+    os.environ.update(family)
+    try:
+        env = lr.child_env({})
+    finally:
+        for k, v in old.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    probe = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], env=env, capture_output=True, text=True,
+                           timeout=60)
+    check("H4 env-scoped git config never reaches the replay child half-filtered: git still works there",
+          not any(k in env for k in family) and probe.returncode == 0, f"{sorted(k for k in env if k.startswith('GIT_'))} {probe.stderr[-200:]}")
+    gone = work / "capture-for-error"
+    shutil.copytree(capture, gone)
+    summary_file = work / "summary-error.md"
+    summary_file.write_text("", encoding="utf-8")
+    saved_top, saved_env = lc.git_toplevel, {k: os.environ.get(k) for k in ("GITHUB_STEP_SUMMARY", lr.JOB_STARTED_ENV)}
+
+    def _no_toplevel(path):
+        raise RuntimeError("no checkout")
+    lc.git_toplevel = _no_toplevel
+    os.environ["GITHUB_STEP_SUMMARY"] = str(summary_file)
+    os.environ[lr.JOB_STARTED_ENV] = str(int(time.time()))
+    buffer = io.StringIO()
+    crashed = ""
+    try:
+        with contextlib.redirect_stdout(buffer):
+            lr.main(["--recording", str(gone), "--scratch", str(work / "replay-scratch-error")])
+    except Exception as exc:  # noqa: BLE001 -- a crash here is the failure being checked
+        crashed = type(exc).__name__
+    finally:
+        lc.git_toplevel = saved_top
+        for k, v in saved_env.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+    printed = buffer.getvalue().splitlines()
+    check("H5 a failure to locate the checkout still ends with one summary line and the recording deleted",
+          not crashed and bool(SUMMARY.match(summary_file.read_text(encoding="utf-8").strip()))
+          and "reason=error_runtimeerror" in summary_file.read_text(encoding="utf-8")
+          and printed[:1] == ["skip: replay error (runtimeerror)"]
+          and not gone.exists() and allowed(printed),
+          f"{crashed} {printed} {summary_file.read_text(encoding='utf-8')!r} exists={gone.exists()}")
+    timeouts: list = []
+    saved_git = lr._git
+
+    def _slow_git(*args, **kwargs):
+        timeouts.append(kwargs.get("timeout"))
+        raise subprocess.TimeoutExpired("git", kwargs.get("timeout") or 0)
+    lr._git = _slow_git
+    try:
+        fields, lines, _ = do_replay(work, root, capture, budget=30)
+    finally:
+        lr._git = saved_git
+    check("H6 the clone's git calls are bounded by what is left of the replay budget (a hung clone is a skip)",
+          bool(timeouts) and all(t is not None and 0 < t <= 30 for t in timeouts)
+          and fields["reason"] == "time_budget" and allowed(lines), f"{timeouts} {lines}")
+
+
+W2_CALLS = (
+    "socket.create_connection(('203.0.113.9', 443))",
+    "urllib.request.urlopen('http://203.0.113.9/')",
+    "socket.getaddrinfo('example.invalid', 443)",
+    "socket.gethostbyname('example.invalid')",
+    "socket.gethostbyname_ex('example.invalid')",
+    "socket.gethostbyaddr('203.0.113.9')",
+    "socket.getnameinfo(('203.0.113.9', 443), 0)",
+    "socket.socket().connect(('203.0.113.9', 443))",
+    "socket.socket().connect_ex(('203.0.113.9', 443))",
+    "socket.socket(socket.AF_INET, socket.SOCK_DGRAM).sendto(b'x', ('203.0.113.9', 53))",
+    "socket.socket(socket.AF_INET, socket.SOCK_DGRAM).sendmsg([b'x'], [], 0, ('203.0.113.9', 53))",
+)
+# Every entry point must be replaced BEFORE any is called, so a missing one is reported without ever
+# reaching the network.
+W2_PROBE = r"""
+import socket, sys, urllib.request
+sys.path.insert(0, sys.argv[1])
+import lockbox_replay as lr
+ENTRY = [(socket, "create_connection"), (urllib.request, "urlopen"), (socket, "getaddrinfo"),
+         (socket, "gethostbyname"), (socket, "gethostbyname_ex"), (socket, "gethostbyaddr"),
+         (socket, "getnameinfo"), (socket.socket, "connect"), (socket.socket, "connect_ex"),
+         (socket.socket, "sendto"), (socket.socket, "sendmsg")]
+before = [getattr(owner, name, None) for owner, name in ENTRY]
+a = lr.install_network_block()
+left = [name for (owner, name), old in zip(ENTRY, before) if getattr(owner, name, None) is old]
+if left:
+    print("unpatched:" + ",".join(left))
+    sys.exit(0)
+out = []
+for call in CALLS:
+    try:
+        eval(call)
+        out.append("open")
+    except lr.ReplayNetworkBlocked as e:
+        out.append("raised" if not isinstance(e, OSError) else "oserror")
+print(",".join(out), len(a))
+""".replace("CALLS", repr(W2_CALLS))
 
 
 def skip_checks(work: Path, root: Path, capture: Path) -> None:
@@ -572,8 +702,9 @@ def workflow_checks() -> None:
           "--max-job-minutes 270" in run_text and steps[0].get("run", "").strip()
           == 'echo "REPLAY_JOB_STARTED_EPOCH=$(date +%s)" >> "$GITHUB_ENV"', run_text)
     cond = str(step.get("if") or "")
-    check("L7 it runs only on scheduled runs whose collect step succeeded",
-          "github.event_name == 'schedule'" in cond and "steps.collect.outcome == 'success'" in cond, cond)
+    check("L7 it runs only on scheduled runs whose collect step succeeded, and never on a cancelled run",
+          "github.event_name == 'schedule'" in cond and "steps.collect.outcome == 'success'" in cond
+          and "!cancelled()" in cond and "always()" not in cond, cond)
     check("L8 its environment is the recording directory under the runner's temp area and nothing else",
           step.get("env") == {lc.CAPTURE_ENV: "${{ runner.temp }}/lockbox-capture"}
           and "secrets." not in json.dumps(step), str(step.get("env")))
@@ -627,6 +758,7 @@ def main() -> int:
         control = inert_checks(work, root)
         capture = record_checks(work, root, control)
         fault_checks(work, root, capture)
+        harness_checks(work, root, capture)
         skip_checks(work, root, capture)
     finally:
         shutil.rmtree(work, ignore_errors=True)

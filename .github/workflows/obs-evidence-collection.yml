@@ -795,14 +795,16 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Replay the recorded Acrobat inputs offline (report only)
-        # Replays the inputs the collect step recorded, twice, in `git clone --shared` copies of this
-        # checkout with the network refused, and byte-compares the two runs (and the first with what the
-        # collect step wrote). Report only: it never fails the run, never touches the checkout, prints
-        # only identical / DIFFERS <path> <offset> / INVALID / TRUNCATED / skip reasons and seconds, and
-        # adds one `lockbox_replay ...` line to the job summary. Capped at 10 minutes, and it skips itself
-        # once the job has used 270 minutes so it can never cost the job its deadline.
+        # Replays the inputs the collect step recorded, twice, in local `git clone` copies of this
+        # checkout (from a shallow checkout git copies the objects rather than sharing them) with the
+        # network refused, and byte-compares the two runs (and the first with what the collect step
+        # wrote). Report only: it never fails the run, never touches the checkout, prints only
+        # identical / DIFFERS <path> <offset> / INVALID / TRUNCATED / skip reasons and seconds, and adds
+        # one `lockbox_replay ...` line to the job summary. Capped at 10 minutes, and it skips itself
+        # once the job has used 270 minutes so it can never cost the job its deadline. `!cancelled()`
+        # rather than `always()`: a cancelled run does not spend time replaying.
         id: lockbox_replay
-        if: ${{ always() && github.event_name == 'schedule' && steps.collect.outcome == 'success' }}
+        if: ${{ !cancelled() && github.event_name == 'schedule' && steps.collect.outcome == 'success' }}
         continue-on-error: true
         timeout-minutes: 10
         env:
