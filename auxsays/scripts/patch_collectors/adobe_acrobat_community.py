@@ -1048,15 +1048,27 @@ def _tracked_versions(product_id: str) -> list[str]:
     return [str(record.update_version or "").strip() for record in generated_records(product_id)]
 
 
-def _target_role(report_text: str, product_id: str, target: str, tracked: list[str] | None = None):
+def _target_role(report_text: str, product_id: str, target: str, tracked: list[str] | None = None,
+                 title: str = ""):
     """The role the report gives ``target`` (lib/acrobat_build_roles.py), read over every spelling
     of every build this product tracks. Naming the build is not the same as blaming it:
     "26.001.21745 works fine, it is .21789 that crashes", "rolled back to 26.001.21745", "The
     integration worked correctly with: ... 26.1.21691" and "the last update I was able to install
     successfully is 22.002.20212" all name a build as the one that WORKS. This is the defect PR #79
-    fixed for OBS and DaVinci; the Acrobat role rules sit on top of that shared classifier."""
+    fixed for OBS and DaVinci; the Acrobat role rules sit on top of that shared classifier.
+    ``title`` is the post's own title: the update it names decides which listed builds are bases."""
     tracked = list(tracked) if tracked is not None else _tracked_versions(product_id)
-    return acrobat_target_outcome(report_text, target, tracked, acrobat_version_aliases)
+    return acrobat_target_outcome(report_text, target, tracked, acrobat_version_aliases, title=title)
+
+
+def _post_title(candidate: dict[str, Any]) -> str:
+    """The thread's own title(s): the parent title and, when it differs, the report title."""
+    parts: list[str] = []
+    for field in ("parent_title", "report_title"):
+        value = str(candidate.get(field) or "").strip()
+        if value and value not in parts:
+            parts.append(value)
+    return " | ".join(parts)
 
 
 def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str, Any], captured_at: str) -> dict[str, Any]:
@@ -1172,7 +1184,8 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     # fixed for OBS and DaVinci; the shared-build relaxation above widens acceptance, so the veto
     # has to be in place with it, not after it. Silence and any affirmative statement pass through.
     elif (role := _target_role(report_text, product_id, record.update_version,
-                               tracked := _tracked_versions(product_id))).vetoes:
+                               tracked := _tracked_versions(product_id),
+                               title=_post_title(candidate))).vetoes:
         reason = f"version_named_but_{role.outcome}"
     # MULTIPLE BUILDS NAMED. A person comparing versions names several: the one that broke, the one
     # they want to revert to, the one a release note mentions, the one they were on before. The

@@ -187,6 +187,78 @@ _INSTALL_FAILURE = re.compile(
     r"\b(?:(?:fails?|failed|failing|unable|cannot|can\s+not|will\s+not|refuses?)\s+(?:to\s+)?"
     r"(?:install|update|deploy)\w*|install(?:ation|er|s)?\s+(?:fails?|failed|errors?))\b", re.I)
 
+# --- install matrices ------------------------------------------------------------------------------
+# An admin deploying ONE update can report it across machines as labelled lists of the versions it was
+# installed OVER ("Successful updates: A, B  Failed updates: C"). Every build in such a list is a base
+# the update was installed on, not the build the report is about: that is the update the title names
+# ("Update fails while installing X"). A failed-updates list names the bases where the TITLE's update
+# failed, so read as an ordinary failure cue it blames a build that did nothing. The rule is narrow:
+#   * it applies only when the title names a build or a placeholder token (the update being installed);
+#   * only to a build every occurrence of which sits inside such a list, as a list item;
+#   * never to a build equal to, or fitting, a build the title names -- that one keeps its normal role;
+#   * it gives the base role (reference), never a failing role.
+_MATRIX_LABEL = re.compile(
+    r"(?<![A-Za-z])(?:"
+    r"(?:successful(?:ly)?|succeeded|working|unaffected|failed|failing|unsuccessful)\s+"
+    r"(?:updates?|upgrades?|installs?|installations?|deployments?)"
+    r"|(?:updates?|upgrades?|installs?|installations?)\s+(?:succeeded|successful|worked|failed)"
+    r"|base\s+(?:versions?|builds?)"
+    r"|(?:updated|upgraded|updating|upgrading|installed|installing|install)\s+(?:from|over)"
+    r"|working|unaffected"
+    r")(?:\s*\([^()]{0,30}\))?\s*(?::|\s[-–]\s)", re.I)
+# One list item: a three-part dotted build (any digit grouping) or a placeholder token, optionally
+# bracketed and followed by a short annotation with no version in it ("(Intel)", "(64-bit)"). A longer
+# dotted number (an OS build such as 10.0.19045.1234) is not an Acrobat build, so it ends the list.
+_MATRIX_ITEM = re.compile(
+    r"[\[(]?(?P<build>(?<![\d.])\d{2,4}\.\d{1,3}\.(?:\d{4,6}|\d{0,5}[xX]{1,6})(?![\dxX])(?!\.\d))"
+    r"[\])]?(?:\s*\([A-Za-z0-9 \-]{0,20}\))?")
+_MATRIX_SEP = re.compile(r"(?:[\s,;/&|•*\-]|\band\b|\bor\b)*", re.I)
+# A build or a placeholder token as a title writes it: "25.001.2047x", "2025.001.20474", "25.1.20474".
+_TITLE_BUILD = re.compile(r"(?<![\d.])(?:20)?(\d{2})\.(\d{1,3})\.(\d{4,6}|\d{0,5}[xX]{1,6})(?![\dxX])(?!\.\d)")
+MATRIX_BASIS = "install_matrix_base_build"
+
+
+def title_builds(title: str) -> set[str]:
+    """Every build or placeholder token the title names, written canonically (``25.001.2047x``)."""
+    return {f"{m.group(1)}.{int(m.group(2)):03d}.{m.group(3).lower()}"
+            for m in _TITLE_BUILD.finditer(str(title or ""))}
+
+
+def _fits(build: str, named: str) -> bool:
+    """``build`` is ``named``, or fits it digit for digit when ``named`` is a placeholder token."""
+    return bool(re.fullmatch(re.sub(r"x", r"\\d", re.escape(named.lower())), build.lower()))
+
+
+def matrix_item_spans(text: str) -> list[tuple[int, int]]:
+    """(start, end) of every build listed as an item directly under an install-matrix label."""
+    spans: list[tuple[int, int]] = []
+    body = str(text or "")
+    for label in _MATRIX_LABEL.finditer(body):
+        pos = label.end()
+        while True:
+            gap = _MATRIX_SEP.match(body, pos)
+            item = _MATRIX_ITEM.match(body, gap.end() if gap else pos)
+            if not item:
+                break
+            spans.append(item.span("build"))
+            pos = item.end()
+    return spans
+
+
+def install_matrix_role(text: str, target: str, title: str) -> tuple[str, str]:
+    """(REFERENCE, excerpt) when ``target`` is named only as an install-matrix base, else (NONE, "")."""
+    named = title_builds(title)
+    if not named or any(_fits(target, n) for n in named):
+        return NONE, ""
+    occurrences = [m.span() for m in re.finditer(
+        r"(?<![0-9])" + re.escape(target) + r"(?![0-9])(?!\.\d)", text)]
+    spans = matrix_item_spans(text)
+    if not occurrences or not all(any(s <= a and b <= e for s, e in spans) for a, b in occurrences):
+        return NONE, ""
+    start = occurrences[0][0]
+    return REFERENCE, " ".join(text[max(0, start - 60):occurrences[0][1]].split())[:160]
+
+
 _CONTRACTIONS = (
     (re.compile(r"\bwon['’]t\b", re.I), "will not"),
     (re.compile(r"\bcan['’]t\b", re.I), "can not"),
@@ -321,11 +393,12 @@ def header_role(text: str, target: str) -> tuple[str, str]:
 
 
 def acrobat_target_outcome(text: str, target: str, tracked: Iterable[str],
-                           aliases: Callable[[str], Iterable[str]]) -> Outcome:
+                           aliases: Callable[[str], Iterable[str]], title: str = "") -> Outcome:
     """What an Acrobat report says about ``target``, with the role rules above applied.
 
     Outcomes use ``lib.target_outcome``'s vocabulary, so callers keep its veto set and its reason
     names: WORKING / ROLLBACK / FIXED / REFERENCE veto; AFFECTED blames; NONE is silence.
+    ``title`` is the report's own title, read only by the install-matrix rule.
     """
     identity = str(target or "").strip()
     tracked = list(tracked)
@@ -334,6 +407,13 @@ def acrobat_target_outcome(text: str, target: str, tracked: Iterable[str],
     body = _expand(normalize_builds(str(text or ""), tracked, aliases))
     if not identity or identity not in body:
         return Outcome(NONE, "target_not_in_text", "")
+
+    # 0. A build listed only as an install-matrix base, in a report whose title names the update
+    #    being installed, is a base the update went onto -- never the build the report is about.
+    matrix, matrix_excerpt = install_matrix_role(
+        body, identity, normalize_builds(str(title or ""), tracked, aliases))
+    if matrix == REFERENCE:
+        return Outcome(REFERENCE, MATRIX_BASIS, matrix_excerpt)
 
     # 1. A structured header that names the target as working or last-good is the author's own
     #    explicit role statement. It outranks proximity cues.

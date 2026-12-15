@@ -248,6 +248,14 @@ def main() -> int:
                         str(e["exclusion_reason"]))
         unaudited = [k for k in stopped
                      if str(rows[k].get("exclusion_reason") or "") not in withdrawn_by.get((k[3], k[4]), set())]
+        # The one other audited withdrawal that may reach a kept row: the Acrobat install-matrix withdrawal,
+        # accepted only where the row is an entry of its pinned manifest (audit/acrobat_install_matrix_withdrawal.json:
+        # identity, block hashes, two blind labels) AND the row stores that entry's reason. Its rule is not
+        # re-decided here, so a later change to that rule cannot turn this check red. Any other row stays a loss.
+        if unaudited:
+            import withdraw_acrobat_install_matrix_rows as matrix_audit  # noqa: PLC0415
+            by_matrix = {id(r) for r in matrix_audit.withdrawn_by_this_audit([rows[k] for k in unaudited])}
+            unaudited = [k for k in unaudited if id(rows[k]) not in by_matrix]
         check("C3 each kept row still counts, or was withdrawn by another audited manifest", not unaudited,
               str(unaudited[:3]))
     check("C4 every adjudicated CORRECT row is kept", all(k["adjudicated"] in ("CORRECT", "UNCLEAR", "INCORRECT") for k in kept)

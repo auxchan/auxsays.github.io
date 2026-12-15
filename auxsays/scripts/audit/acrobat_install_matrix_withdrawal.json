@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "purpose": "Pinned audited withdrawal of four stored Acrobat rows (two posts, Reader and Pro) that counted 24.004.20272 although each post names it only as a base an update was installed over. Rows are kept; only counted and exclusion_reason change; nothing is re-attributed.",
+  "reason": "version_named_but_reference_only",
+  "tool": "auxsays/scripts/withdraw_acrobat_install_matrix_rows.py",
+  "rule": "lib.acrobat_build_roles.install_matrix_role, reached through patch_collectors.adobe_acrobat_community._target_role on the row's stored title and text",
+  "acceptance": "A row counts as withdrawn by this audit when its (product_id, update_version, id, source_url) is an entry here and the row stores this entry's exclusion_reason. The rule is not re-decided: a later change to the rule or to the stored text does not undo or widen this withdrawal.",
+  "selector": [
+    "product_id",
+    "update_version",
+    "id",
+    "source_url"
+  ],
+  "products": [
+    "adobe-acrobat-reader",
+    "adobe-acrobat-pro"
+  ],
+  "edit": {
+    "counted": false,
+    "exclusion_reason": "version_named_but_reference_only",
+    "row_retained": true
+  },
+  "parent_commit": "3b7bc0fca4e861ba0747ad1592b2227ab85d8688",
+  "store_path": "auxsays/_data/consensus_evidence.yml",
+  "store_sha256_at_pin": "79126a329967a3d6c0377871281b3c68709d8d4705ce63ee7157aa4d58d4d145",
+  "adjudication_packet": {
+    "blind_packet_sha256": "8901440794d3c70bae810fab2fa7ec2b2f7f7b419ba576497f66c9e2d0126d27",
+    "labels_first_sha256": "69e11996c196748beb00f48e1b9f45bf5e73657ea4858f597707245dae1675b1",
+    "labels_second_sha256": "08f173c0f3286a213d0e3a9e4a90d99c40110de739e04a769b6c187b612233cf",
+    "blind_key_sha256": "cb3c34c537a5697b09ad09b4342ad381f17d2e3a1803d285ba63ee1622e389cb",
+    "packet_entries": 14,
+    "how": "Two labellers saw the packet only (no key, no other label) and answered YES, NO or CANNOT TELL for each row; both answered NO for all four entries here."
+  },
+  "entries": [
+    {
+      "role": "withdraw",
+      "product_id": "adobe-acrobat-pro",
+      "update_version": "24.004.20272",
+      "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-mac-while-installing-25-001-2047x",
+      "source_url": "https://community.adobe.com/questions-9/acrobat-update-fails-on-mac-while-installing-25-001-2047x-optional-update-1302866",
+      "record_file": "auxsays/updates/generated/2024-11-14-adobe-acrobat-pro-24-004-20272.md",
+      "block_sha256_before": "d0bbfa302e8b0b54e9cff338270a74c13b2d74117f6a5fcddaaee1ce28adedb3",
+      "exclusion_reason": "version_named_but_reference_only",
+      "block_sha256_after": "e71d76369ab20ea3f536734950abf191afc424d9720c6d9eca3d96af7bc3583e",
+      "basis": "The stored text names 24.004.20272 only inside a labelled install-matrix list of the bases one update was installed over, under a title that names the update being installed; the failures it reports are on other builds. matrix_excerpt is the rule's excerpt of the stored text at the pin. Both blind labels answered NO, for that reason.",
+      "matrix_excerpt": "le base versions) Successful Updates (Sample): 25.001.20438 24.004.20272",
+      "adjudication": {
+        "packet_row": "B09",
+        "first_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is listed among successful update bases, not as the failing build."
+        },
+        "second_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is a base version whose update succeeded"
+        }
+      }
+    },
+    {
+      "role": "withdraw",
+      "product_id": "adobe-acrobat-reader",
+      "update_version": "24.004.20272",
+      "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-mac-while-installing-25-001-2047x",
+      "source_url": "https://community.adobe.com/questions-9/acrobat-update-fails-on-mac-while-installing-25-001-2047x-optional-update-1302866",
+      "record_file": "auxsays/updates/generated/2024-11-14-adobe-acrobat-reader-24-004-20272.md",
+      "block_sha256_before": "5ba50aa7c609c2b5e912d1c1c0ea0d4adf5cfbb4315219ae8e7e8d71e16541cb",
+      "exclusion_reason": "version_named_but_reference_only",
+      "block_sha256_after": "5e2420e0035dd6cd351402e353dce14f1f1d085e658e7bc4b0ba758d79a41245",
+      "basis": "The stored text names 24.004.20272 only inside a labelled install-matrix list of the bases one update was installed over, under a title that names the update being installed; the failures it reports are on other builds. matrix_excerpt is the rule's excerpt of the stored text at the pin. Both blind labels answered NO, for that reason.",
+      "matrix_excerpt": "le base versions) Successful Updates (Sample): 25.001.20438 24.004.20272",
+      "adjudication": {
+        "packet_row": "B12",
+        "first_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is listed among successful update bases; post also does not say Reader."
+        },
+        "second_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is a base version whose update succeeded"
+        }
+      }
+    },
+    {
+      "role": "withdraw",
+      "product_id": "adobe-acrobat-pro",
+      "update_version": "24.004.20272",
+      "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-macos-while-installing-25-001-2047",
+      "source_url": "https://community.adobe.com/questions-9/acrobat-update-fails-on-macos-while-installing-25-001-2047x-optional-update-apr-28-2025-1302625",
+      "record_file": "auxsays/updates/generated/2024-11-14-adobe-acrobat-pro-24-004-20272.md",
+      "block_sha256_before": "64c0f7c1566b35d92a5ab447fa0690fac0a6ff6a121568b55d365c7ebdcf67f9",
+      "exclusion_reason": "version_named_but_reference_only",
+      "block_sha256_after": "5ab1f5a2f7d60621d71b5d3c30a0bb26f12ff7428b9cc4b8be4b21f544930757",
+      "basis": "The stored text names 24.004.20272 only inside a labelled install-matrix list of the bases one update was installed over, under a title that names the update being installed; the failures it reports are on other builds. matrix_excerpt is the rule's excerpt of the stored text at the pin. Both blind labels answered NO, for that reason.",
+      "matrix_excerpt": "ns): Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272",
+      "adjudication": {
+        "packet_row": "B10",
+        "first_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is listed among successful update bases, not as the failing build."
+        },
+        "second_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is a base version whose update succeeded"
+        }
+      }
+    },
+    {
+      "role": "withdraw",
+      "product_id": "adobe-acrobat-reader",
+      "update_version": "24.004.20272",
+      "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-update-fails-on-macos-while-installing-25-001-2047",
+      "source_url": "https://community.adobe.com/questions-9/acrobat-update-fails-on-macos-while-installing-25-001-2047x-optional-update-apr-28-2025-1302625",
+      "record_file": "auxsays/updates/generated/2024-11-14-adobe-acrobat-reader-24-004-20272.md",
+      "block_sha256_before": "989b9f3ac5dddab257b439df19602132006cb6b75b71848765c33bed99808547",
+      "exclusion_reason": "version_named_but_reference_only",
+      "block_sha256_after": "6c651f406bf39af3fd6be1d1e99eebd1abaed1df2c95c36f54e807f904911ea7",
+      "basis": "The stored text names 24.004.20272 only inside a labelled install-matrix list of the bases one update was installed over, under a title that names the update being installed; the failures it reports are on other builds. matrix_excerpt is the rule's excerpt of the stored text at the pin. Both blind labels answered NO, for that reason.",
+      "matrix_excerpt": "ns): Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272",
+      "adjudication": {
+        "packet_row": "B04",
+        "first_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is a base version the update installed over successfully; the failure is on other bases. Post also does not say Reader."
+        },
+        "second_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Successful Updates (Sample): 25.001.20438 25.001.20467 24.004.20272 Failed Updates (Sample): 24.005.20400 24.005.20320",
+          "reason": "24.004.20272 is listed as a base version whose update succeeded; the failures are on 24.005.x"
+        }
+      }
+    }
+  ]
+}
