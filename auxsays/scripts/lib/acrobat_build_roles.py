@@ -206,10 +206,11 @@ _MATRIX_LABEL = re.compile(
     r"|(?:updated|upgraded|updating|upgrading|installed|installing|install)\s+(?:from|over)"
     r"|working|unaffected"
     r")(?:\s*\([^()]{0,30}\))?\s*(?::|\s[-–]\s)", re.I)
-# One list item: a dotted build (any digit grouping) or a placeholder token, optionally bracketed and
-# followed by a short annotation with no version in it ("(Intel)", "(64-bit)").
+# One list item: a three-part dotted build (any digit grouping) or a placeholder token, optionally
+# bracketed and followed by a short annotation with no version in it ("(Intel)", "(64-bit)"). A longer
+# dotted number (an OS build such as 10.0.19045.1234) is not an Acrobat build, so it ends the list.
 _MATRIX_ITEM = re.compile(
-    r"[\[(]?(?P<build>(?<![\d.])\d{2,4}\.\d{1,3}\.(?:\d{4,6}(?:\.\d+)?|\d{0,5}[xX]{1,6})(?![\dxX])(?!\.\d))"
+    r"[\[(]?(?P<build>(?<![\d.])\d{2,4}\.\d{1,3}\.(?:\d{4,6}|\d{0,5}[xX]{1,6})(?![\dxX])(?!\.\d))"
     r"[\])]?(?:\s*\([A-Za-z0-9 \-]{0,20}\))?")
 _MATRIX_SEP = re.compile(r"(?:[\s,;/&|•*\-]|\band\b|\bor\b)*", re.I)
 # A build or a placeholder token as a title writes it: "25.001.2047x", "2025.001.20474", "25.1.20474".

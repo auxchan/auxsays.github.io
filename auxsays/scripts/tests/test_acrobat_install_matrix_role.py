@@ -92,7 +92,8 @@ def part_m() -> None:
                               "24.005.20400")
     check("M3 'Base version:' and 'Updated from:' lists are base lists too", not counted
           and reason == "version_named_but_reference_only", reason)
-    counted, reason = verdict(TITLE, "Working: 25.001.20438, Failed - 24.005.20400; 24.005.20320", "24.005.20320")
+    counted, reason = verdict(TITLE, "Working: 25.001.20438, Failed updates - 24.005.20400; 24.005.20320",
+                              "24.005.20320")
     check("M4 comma, semicolon and ' - ' separated items are list items", not counted
           and reason == "version_named_but_reference_only", reason)
     counted, reason = verdict("Acrobat 25.001.20474 will not install",
