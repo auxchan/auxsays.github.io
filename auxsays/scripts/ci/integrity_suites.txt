@@ -1298,11 +1298,11 @@ auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 97
 # diff, untracked files) to the runner without its hooks, and the products see the original transport
 # and clocks; recording changes nothing the run writes or prints and never stores a request header.
 # Two replays in shared clones with the network refused are byte-identical and equal what the run
-# wrote; one unfrozen clock gives DIFFERS and INVALID, a missing response TRUNCATED, a network attempt
-# INVALID. The step skips itself past 270 job minutes, prints only status lines and seconds, writes
+# wrote; one unfrozen clock gives DIFFERS and INVALID, a random clock under the run budget changes
+# nothing, a missing response TRUNCATED, a network attempt INVALID. The step skips itself past 270 job minutes, prints only status lines and seconds, writes
 # one summary line and deletes the recording; the workflow keeps it report-only, capped, scheduled-only,
 # uncached, unuploaded, with no lockbox environment or secret in any scheduled workflow.
-auxsays/scripts/tests/test_lockbox_capture_replay.py = 40
+auxsays/scripts/tests/test_lockbox_capture_replay.py = 41
 # --- one off switch per forum source ----------------------------------------------------------------
 # Setting AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA, _ADOBE_COMMUNITY or _TECH_COMMUNITY to "true" (any
 # case, trimmed; nothing else) stops that source alone at the next run. Under an offline recording

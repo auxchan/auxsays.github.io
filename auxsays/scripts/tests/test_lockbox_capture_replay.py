@@ -15,7 +15,7 @@ The network is refused at the socket in every child.
      gives `Gate D: identical` and `Fidelity: identical`, leaves the checkout untouched and deletes
      the recording.
   N  a planted nondeterminism (one clock left unfrozen in the replay) gives `DIFFERS <path> <offset>`
-     and INVALID.
+     and INVALID; a random clock under the run budget changes nothing, because the recording serves it.
   M  a request the recording does not hold is a replay_miss and gives TRUNCATED.
   W  a network attempt during a replay raises (not as an OSError, so nothing can treat it as an
      ordinary failure) and gives INVALID.
@@ -201,6 +201,15 @@ real_start = lc.start
 
 
 def start(env, runner):
+    if fault == "budgetclock":  # a random clock under the budget: only the recording may decide what it reads
+        import random
+        from patch_collectors import runtime_budget as rb
+        rng, now = random.SystemRandom(), [1000.0]
+
+        def jittery():
+            now[0] += 1 + rng.random() * 50
+            return now[0]
+        rb.RuntimeBudget.__init__.__kwdefaults__["clock"] = jittery
     session = real_start(env, runner)
     if fault == "unfrozen":  # leave the base module's wall clock real
         import datetime as _d
@@ -478,6 +487,10 @@ def fault_checks(work: Path, root: Path, capture: Path) -> None:
           len(differs) == 1 and re.match(r"^Gate D: DIFFERS \S+ \d+$", differs[0]) is not None
           and "INVALID" in lines and fields["gate_d"] == "invalid", str(lines))
     check("N2 ...and every line printed is still an allowed one", allowed(lines), str(lines))
+    fields, lines, _ = do_replay(work, root, capture, fault="budgetclock")
+    check("N3 the budget's own clock is served from the recording: a random clock under it changes nothing",
+          "Gate D: identical" in lines and "Fidelity: identical" in lines and fields["gate_d"] == "identical",
+          str(lines))
     missing = work / "capture-miss"
     shutil.copytree(capture, missing)
     entries = json.loads((missing / lc.RESPONSES).read_text(encoding="utf-8"))

@@ -94,7 +94,7 @@
     "auxsays/scripts/tests/test_learn_report_identity.py": 2.1,
     "auxsays/scripts/tests/test_live_promotion.py": 10.2,
     "auxsays/scripts/tests/test_live_render_projection.py": 1.4,
-    "auxsays/scripts/tests/test_lockbox_capture_replay.py": 120.0,
+    "auxsays/scripts/tests/test_lockbox_capture_replay.py": 520.0,
     "auxsays/scripts/tests/test_lockbox_ci_semantics.py": 10.0,
     "auxsays/scripts/tests/test_lockbox_disclosure_scan.py": 240.0,
     "auxsays/scripts/tests/test_lockbox_hardening.py": 5.0,
