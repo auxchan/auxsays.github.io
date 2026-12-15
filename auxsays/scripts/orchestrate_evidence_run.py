@@ -1322,10 +1322,11 @@ def main(argv: list[str] | None = None) -> int:
     ) if (args.write and allow) else None
 
     # PER-SOURCE OFF SWITCH (lib/source_off_switch.py): announced, and guarded at the transport, before
-    # the graph runs. Nothing is patched when no source is off.
+    # the graph runs. Nothing is patched when no source is off. The notice goes to STDERR: this lane's
+    # stdout is the run-summary JSON the workflow tees into graph-summary.json and parses.
     switched_off = source_switch.off_sources()
     for line in source_switch.notice_lines(switched_off):
-        print(line, flush=True)
+        print(line, file=sys.stderr, flush=True)
     learn_off = source_switch.LEARN_QNA in switched_off
     since = (datetime.now(timezone.utc) - timedelta(days=max(0, args.since_days))).date().isoformat()
     pipeline = Pipeline(repo_root, product_ids,

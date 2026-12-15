@@ -71,8 +71,16 @@ SOURCE_TYPE = {
 
 # Every method that reads the source. A method in this map is not called while its source is off,
 # and its health row becomes `disabled`. Methods that only DISCOVER a forum URL through another host
-# (open-web federation, the Wayback recheck, Brave search) are not listed: they keep running for
-# their other providers, and the transport guard refuses whatever they would send to the forum.
+# (the Wayback recheck, Brave search) are not listed: they keep running for their other providers,
+# and the transport guard refuses whatever they would send to the forum.
+#
+# PowerPoint's `open_web_discovery` IS listed under Learn Q&A. It is not a discover-through-another-
+# host method: its first provider is Learn's own Q&A search feed, it fetches Learn question pages
+# itself, and its health row is written under the Learn Q&A family (source_type
+# microsoft_learn_qna). Left running with Learn off, every Learn request it made was refused by the
+# guard and its row read `broken` -- a source error the owner never had -- under the Learn family.
+# Its other provider, Stack Exchange, stays covered while Learn is off by PowerPoint's own
+# `stack_exchange_search` primary, which reads the same Super User / Stack Overflow API.
 METHODS = {
     LEARN_QNA: frozenset({
         "learn_qna_search_rss",
@@ -80,6 +88,7 @@ METHODS = {
         "learn_qna_segment_context",
         "learn_qna_question_hydration",
         "learn_qna_thread_reply_harvest",
+        "open_web_discovery",
     }),
     ADOBE_COMMUNITY: frozenset({
         "adobe_community_algolia_search",

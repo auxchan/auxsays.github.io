@@ -15,10 +15,31 @@ the source runs as normal.
 ## What happens when a source is switched off
 
 - From the next run on, AUXSAYS sends no request to that forum.
-- Reports already collected from it stay as they are. Nothing is deleted or withdrawn. Removing
-  them is a separate decision.
+- Reports already collected from it are kept. Nothing is deleted or withdrawn, and the report
+  counts do not change. Removing them is a separate decision.
 - The source's checks are marked "disabled" with the reason `switched_off_by_owner`.
 - The other sources keep running.
+- **Some pages change what they say** (see the next section). The stored reports are kept, but the
+  site no longer treats that source as being watched.
+
+## What the public pages show while a source is off
+
+The site only shows a consensus verdict as live when every forum behind it is still being checked.
+A switched-off forum is not being checked, so:
+
+- **Microsoft Learn Q&A or Microsoft Tech Community off:** every Windows 11 update that currently
+  shows a live consensus verdict loses it at the next run. Its reports and counts are kept, but the
+  verdict is shown as an early sample instead of a live consensus. (On 2026-12-15 that was 4 Windows
+  11 updates; OBS Studio's live verdicts do not use these forums and stay live.)
+- **Adobe Community off:** no live verdict changes today. But every Acrobat Reader, Acrobat Pro and
+  Premiere Pro page shows its monitoring as **OFFICIAL SOURCE ONLY**, including pages that already
+  have community reports. Premiere Pro's official release check also reads one page on
+  community.adobe.com when Adobe's help site refuses it (which it currently does), so with Adobe
+  Community off that check fails and its run shows as degraded.
+- Pages for products that read only other sources do not change.
+
+Everything returns to normal on the first run after the switch is turned back on and the forum
+answers again.
 - Microsoft's official release-notes pages on learn.microsoft.com are not part of the Learn Q&A
   switch. They keep running.
 - The Adobe Community switch also stops the one Premiere release announcement that AUXSAYS reads
@@ -79,8 +100,8 @@ After the next run of **Patch Evidence Collection** (on the repository's **Actio
 
    | Source | `method_id` in its rows |
    |---|---|
-   | Learn Q&A | `learn_qna_search_rss`, `learn_qna_powerpoint_tags`, `learn_qna_segment_context` |
-   | Adobe Community | `adobe_community_algolia_search` (Acrobat Reader, Acrobat Pro, Premiere Pro) |
+   | Learn Q&A | `learn_qna_search_rss`, `learn_qna_powerpoint_tags`, `learn_qna_segment_context`, `open_web_discovery` |
+   | Adobe Community | `adobe_community_algolia_search` and `adobe_community_search` (Acrobat Reader, Acrobat Pro, Premiere Pro); `adobe_community_bug_tab_index`, `adobe_community_known_url_recheck` (Premiere Pro) |
    | Tech Community | `techcommunity_windows_sitemap`, `tech_community_discussions` |
 
 If the line is missing, check that the variable name is spelled exactly as in the table and that its

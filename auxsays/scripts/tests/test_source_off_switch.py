@@ -20,6 +20,13 @@ docs/runbooks/forum-source-off-switch.md). Guarantees under test, per source:
   [O] other sources keep running: the other sources are still requested and their rows untouched;
   [U] unset or garbage values give byte-identical runner output and an unpatched transport;
   [W] the workflows pass each variable from vars.* at workflow level and no job or step overrides it;
+  [G] the real PowerPoint graph method nodes (primary, fallback, finalize) with a source off: every
+      row under that source's family -- open_web_discovery included -- is a disabled owner row, no
+      request to it reaches the transport, and the other sources still run;
+  [K] the Acrobat rotation cursor, retry queue and run summary do not read a switched-off row as a
+      check, so switching Adobe Community back on resumes the same walk;
+  [D] the runbook names every switched method with stored rows and says what the pages show while a
+      source is off (lost live consensus, OFFICIAL SOURCE ONLY);
   [L] logged out: no request to the three forums carries a Cookie, Authorization, token parameter
       or userinfo (recorded from a real dry run).
 
@@ -478,6 +485,15 @@ def test_orchestrator() -> None:
     main = next(n for n in ast.walk(tree) if isinstance(n, ast.FunctionDef) and n.name == "main")
     src = ast.unparse(main)
     check("context resolution is unbound when Learn Q&A is off", "args.no_context_resolution or learn_off" in src)
+    # The lane's stdout is the run-summary JSON the workflow tees into graph-summary.json and parses;
+    # an owner notice printed there made the summary unreadable ("terminal: ?").
+    notice_loop = next((n for n in ast.walk(main) if isinstance(n, ast.For)
+                        and "notice_lines" in ast.unparse(n.iter)), None)
+    prints = [n for n in ast.walk(notice_loop) if isinstance(n, ast.Call)
+              and getattr(n.func, "id", "") == "print"] if notice_loop is not None else []
+    check("the graph's owner notice goes to stderr, never into the stdout summary JSON",
+          bool(prints) and all(any(k.arg == "file" and ast.unparse(k.value) == "sys.stderr" for k in p.keywords)
+                               for p in prints), ast.unparse(notice_loop) if notice_loop is not None else "no loop")
     check("the transport guard wraps the graph run",
           src.index("install_transport_guard") < src.index("pipeline.run(") < src.index("uninstall_transport_guard"))
     pipe = types.SimpleNamespace(patch_targets=[{"product_id": "microsoft-powerpoint", "update_version": "16.0",
@@ -489,6 +505,109 @@ def test_orchestrator() -> None:
     check("Learn off: each target gets a disabled segment-context row",
           len(rows) == 1 and rows[0]["method_id"] == "learn_qna_segment_context" and rows[0]["status"] == "disabled")
     check("Learn on: no extra row", none == [])
+
+
+# ===================================================================================== [G]
+GRAPH_TARGETS = 2
+
+
+_GRAPH: dict = {}
+
+
+def _graph_base():
+    """The production PowerPoint pipeline (dry, the production method map) after its own
+    DISCOVER_PATCH_TARGETS and PLAN_METHODS nodes, cut to the first GRAPH_TARGETS targets. Built once:
+    neither node reads a switch or the network. The later nodes (QA, promote, audit) read no switch
+    and cost ~2 minutes a run, so they are not run here."""
+    if not _GRAPH:
+        import orchestrate_evidence_run as O
+        from patch_collectors.base import CollectorContext
+        tmp = tempfile.mkdtemp(prefix="offswitch-graph-")
+        pipe = O.Pipeline(_REPO, ["microsoft-powerpoint"], write=False, checkpoint_dir=Path(tmp),
+                          context=CollectorContext(write=False, since="2026-11-01", max_pages=1),
+                          context_fetch=None)
+        state = O.OrchestrationState(run_id="offswitch", trigger="test", product_ids=["microsoft-powerpoint"])
+        with switches(), recording_transport() as log:
+            state = pipe.plan_methods_node(pipe.discover_patch_targets(state))
+        assert not log, "discovery/planning must not touch the network"
+        state.patch_targets = state.patch_targets[:GRAPH_TARGETS]
+        _GRAPH.update(O=O, pipe=pipe, state=state, seen={k: set(v) for k, v in pipe._seen.items()},
+                      run_urls=dict(pipe._run_urls), tmp=tmp)
+    return _GRAPH
+
+
+def _run_graph(off: str, *, finalize: bool = False):
+    """Run the production method nodes of the PowerPoint graph -- RUN_PRIMARY_METHODS, NORMALIZE,
+    VERIFY, CHECK_ACCEPTED_EVIDENCE, RUN_FALLBACK_METHODS and (``finalize``) FINALIZE_EVIDENCE -- with
+    ``off`` switched off, behind the production transport guard and the recording transport.
+    Returns (state, health rows as FINALIZE_EVIDENCE builds them, transport log, guard refusals)."""
+    import copy
+    g = _graph_base()
+    pipe = g["pipe"]
+    from patch_collectors import microsoft_powerpoint as ppt
+    ppt.reset_symptom_cache()  # what Pipeline.run does at every run start
+    pipe._seen = {k: set(v) for k, v in g["seen"].items()}
+    pipe._run_urls = dict(g["run_urls"])
+    state = copy.deepcopy(g["state"])
+    with switches(**env_for(off)), recording_transport() as log:
+        guard = S.install_transport_guard(S.off_sources())
+        try:
+            for node in (pipe.run_primary_methods, pipe.normalize_candidates, pipe.verify_candidates,
+                         pipe.check_accepted_evidence, pipe.run_fallback_methods):
+                state = node(state)
+            # FINALIZE_EVIDENCE's own health list, built the way it builds it.
+            health = [r["health_row"] for r in state.method_results]
+            health += pipe._switched_off_context_rows(state, health)
+            if finalize:
+                state = pipe.finalize_evidence(state)
+        finally:
+            S.uninstall_transport_guard(guard)
+        refused = list(guard.refused) if guard is not None else []
+    return state, health, log, refused
+
+
+def test_graph() -> None:
+    section("[G][Z][R][O] the real PowerPoint graph runs with a source off")
+    state, health, log, refused = _run_graph(S.LEARN_QNA, finalize=True)
+    check("Learn off: the method nodes walked the targets", len(state.patch_targets) == GRAPH_TARGETS
+          and len({r["patch_key"] for r in state.method_results}) == GRAPH_TARGETS)
+    check("Learn off: FINALIZE_EVIDENCE upserts the method rows plus one segment-context row per target",
+          (state.health_changes or {}).get("would_upsert") == len(state.method_results) + GRAPH_TARGETS
+          == len(health), f"{state.health_changes} vs {len(state.method_results)} + {GRAPH_TARGETS}")
+    check("Learn off: zero requests to Learn Q&A reached the transport", not calls_to(log, S.LEARN_QNA),
+          str(calls_to(log, S.LEARN_QNA)[:3]))
+    check("Learn off: no method even ASKED the guard for Learn Q&A (every Learn method is switched off)",
+          not refused, str(refused[:3]))
+    learn_family = [h for h in health if h.get("source_type") == S.SOURCE_TYPE[S.LEARN_QNA]]
+    check("Learn off: every row under the Learn Q&A family is a disabled owner row",
+          bool(learn_family) and all(h.get("status") == "disabled" and h.get("blocked_reason") == S.OFF_REASON
+                                     for h in learn_family),
+          str(sorted({(h.get("method_id"), h.get("status")) for h in learn_family})))
+    for method in ("learn_qna_search_rss", "learn_qna_powerpoint_tags", "open_web_discovery",
+                   "learn_qna_segment_context"):
+        rows = [h for h in health if h.get("method_id") == method]
+        check(f"Learn off: {method} has a fresh disabled owner row per target",
+              len(rows) == GRAPH_TARGETS and all(h.get("status") == "disabled"
+                                                 and h.get("blocked_reason") == S.OFF_REASON for h in rows),
+              str([(h.get("status"), h.get("blocked_reason")) for h in rows]))
+    other = {S.source_for_url(_request_line(e)[1]) or urllib.parse.urlsplit(_request_line(e)[1]).hostname
+             for e in log}
+    check("Learn off: the other sources are still requested (Stack Exchange, GitHub, Tech Community)",
+          {"api.stackexchange.com", "api.github.com", S.TECH_COMMUNITY} <= other, str(sorted(map(str, other))))
+    for method in ("stack_exchange_search", "github_officedev_issues", "tech_community_discussions"):
+        check(f"Learn off: {method} still runs (not disabled)",
+              any(h.get("method_id") == method and h.get("status") != "disabled" for h in health))
+
+    state, health, log, refused = _run_graph(S.TECH_COMMUNITY)
+    check("Tech Community off: zero requests to it reached the transport", not calls_to(log, S.TECH_COMMUNITY))
+    rows = [h for h in health if h.get("method_id") == "tech_community_discussions"]
+    check("Tech Community off: tech_community_discussions is a disabled owner row per target",
+          len(rows) == GRAPH_TARGETS and all(h.get("status") == "disabled"
+                                             and h.get("blocked_reason") == S.OFF_REASON for h in rows))
+    check("Tech Community off: Learn Q&A is still requested", bool(calls_to(log, S.LEARN_QNA)))
+    check("Tech Community off: no Learn-family row is disabled",
+          not any(h.get("status") == "disabled" for h in health
+                  if h.get("source_type") == S.SOURCE_TYPE[S.LEARN_QNA]))
 
 
 # ===================================================================================== [R][S][O]
@@ -524,6 +643,24 @@ def test_write_mode_rows() -> None:
     check("each is a FRESH disabled row with the owner reason",
           all(r["status"] == "disabled" and r["blocked_reason"] == S.OFF_REASON and r["last_run"] >= started
               and "switched off by the site owner" in r["notes"] for r in algolia_after))
+    # [K] The Algolia row's last_run IS the Acrobat rotation cursor (lib/acrobat_rotation.py). A
+    # switched-off row is not a check: the cursor, the retry queue and the run summary must read the
+    # same after a switched-off run as before it, so switching back on resumes the same walk.
+    from datetime import datetime, timezone
+    from lib import acrobat_rotation as rot
+    now = datetime.now(timezone.utc)
+    pid = "adobe-acrobat-reader"
+    check("[K] the rotation module names the switch's own reason", rot.SWITCHED_OFF_REASON == S.OFF_REASON)
+    checked_before, checked_after = rot.last_checked(pid, stored, now), rot.last_checked(pid, after, now)
+    check("[K] rotation cursor kept: every record's last check time is unchanged by the switched-off run",
+          checked_after == checked_before and len(set(checked_before.values())) > 1,
+          f"distinct check times {len(set(checked_before.values()))} -> {len(set(checked_after.values()))}")
+    check("[K] rotation retry queue unchanged", rot.retry_due(pid, after, now) == rot.retry_due(pid, stored, now))
+    # Every Reader Algolia row is now a switched-off row, so no persisted row describes an attempt.
+    check("[K] the run summary counts no switched-off row as an attempt",
+          rot.coverage_summary(pid, after).get("records_attempted") == 0,
+          f"records_attempted {rot.coverage_summary(pid, after).get('records_attempted')} "
+          f"(switched-off rows: {len(algolia_after)})")
     mixed = {r["method_id"]: r for r in after if r.get("product_id") == "zzz-mixed"}
     check("mixed product: Learn row disabled", mixed.get("learn_qna_search_rss", {}).get("status") == "disabled")
     check("mixed product: Tech Community row untouched (still success)",
@@ -559,6 +696,34 @@ def test_workflow_wiring() -> None:
             scopes = [job.get("env") or {}] + [(s or {}).get("env") or {} for s in job.get("steps") or []]
             overrides += [f"{job_id}:{k}" for sc in scopes for k in sc if k in ALL_ENV]
         check(f"{name}: no job or step overrides a switch", not overrides, str(overrides))
+
+
+# ===================================================================================== [D]
+RUNBOOK = _REPO / "docs" / "runbooks" / "forum-source-off-switch.md"
+
+
+def test_runbook() -> None:
+    section("[D] the runbook tells the owner what the switch changes and which rows prove it")
+    from patch_collectors import base
+    text = RUNBOOK.read_text(encoding="utf-8")
+    for src in S.SOURCES:
+        check(f"{src}: the on and off commands are given",
+              f"gh variable set {S.SWITCH_ENV[src]} --body true -R auxchan/auxsays.github.io" in text
+              and f"gh variable delete {S.SWITCH_ENV[src]} -R auxchan/auxsays.github.io" in text)
+    # Every switched method that has stored rows is a row the owner may find disabled: the
+    # "Check that it worked" table must name it, or a disabled row reads as an unexplained outage.
+    stored = {str(r.get("method_id")) for r in base.load_method_health(base.METHOD_HEALTH_PATH) if S.row_source(r)}
+    missing = sorted(m for m in stored if f"`{m}`" not in text)
+    check("every switched method with stored rows is named in the runbook", not missing, str(missing))
+    # Switching Learn Q&A or Tech Community off ends the live consensus of the Windows records that
+    # count them (monitoring requires every contributing family to be healthy), and Adobe off turns
+    # every Adobe page to OFFICIAL SOURCE ONLY. The owner must read that before pressing the switch.
+    check("the runbook says a live consensus verdict is lost while Learn Q&A or Tech Community is off",
+          "loses it at the next run" in text and "live consensus" in text)
+    check("the runbook says Adobe pages read OFFICIAL SOURCE ONLY while Adobe Community is off",
+          "OFFICIAL SOURCE ONLY" in text)
+    check("the runbook no longer says stored reports simply 'stay as they are'",
+          "stay as they are" not in text)
 
 
 # ===================================================================================== [L]
@@ -602,7 +767,8 @@ def test_logged_out() -> None:
 
 
 TESTS = (test_parse, test_hosts, test_unset_is_unchanged, test_guard_alone, test_structural_windows_teams,
-         test_runner_products, test_orchestrator, test_write_mode_rows, test_workflow_wiring, test_logged_out)
+         test_runner_products, test_orchestrator, test_graph, test_write_mode_rows, test_workflow_wiring, test_runbook,
+         test_logged_out)
 
 
 def main(argv: list[str] | None = None) -> int:
