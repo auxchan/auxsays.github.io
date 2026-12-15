@@ -190,6 +190,7 @@
     "auxsays/scripts/tests/test_runtime_budget.py": 81.8,
     "auxsays/scripts/tests/test_since_last_visit.py": 75.1,
     "auxsays/scripts/tests/test_source_health_generated_snapshot.py": 0.3,
+    "auxsays/scripts/tests/test_source_off_switch.py": 430.0,
     "auxsays/scripts/tests/test_structured_evidence_facts.py": 51.9,
     "auxsays/scripts/tests/test_systems_monitor_third_party_notices.py": 2.5,
     "auxsays/scripts/tests/test_target_outcome_residuals.py": 0.1,

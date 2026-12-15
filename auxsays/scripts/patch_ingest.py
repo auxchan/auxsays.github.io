@@ -35,6 +35,7 @@ from lib.http import fetch_text
 from lib.normalize import split_front_matter, strip_tags, utc_now
 from lib.state import load_state, save_state, is_seen, mark_seen, update_source_success, update_source_error, source_state, SEEN_RETENTION, record_provenance
 from lib import ingest_health
+from lib import source_off_switch as source_switch
 from lib.write_update_record import publication_date_problem, refresh_existing_record, write_record
 from lib.version_landing import ensure_for_record
 
@@ -547,6 +548,13 @@ def main() -> int:
     results = []
     errors = []
     attempted: list[dict[str, Any]] = []
+    # Owner's per-source forum switch (lib/source_off_switch.py). Official pages are not forum
+    # sources, but one configured fallback (a vendor announcement) lives on community.adobe.com, so a
+    # switched-off forum host is refused here too. Nothing is patched when no source is off.
+    switched_off = source_switch.off_sources()
+    for line in source_switch.notice_lines(switched_off):
+        print(line, flush=True)
+    source_switch.install_transport_guard(switched_off)
     for source in sources:
         if not should_run(source, args):
             continue

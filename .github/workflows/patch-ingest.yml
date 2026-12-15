@@ -47,8 +47,12 @@ on:
   # This alone is NOT the whole repair: two runs of the SAME workflow can still evict each other
   # (runs 34311698674 and 34311764894 did). `writer-queue-reaper.yml` closes that half.
 
+# Owner's per-source forum switches (docs/runbooks/forum-source-off-switch.md); unset = unchanged.
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA: ${{ vars.AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA }}
+  AUXSAYS_SOURCE_OFF_ADOBE_COMMUNITY: ${{ vars.AUXSAYS_SOURCE_OFF_ADOBE_COMMUNITY }}
+  AUXSAYS_SOURCE_OFF_TECH_COMMUNITY: ${{ vars.AUXSAYS_SOURCE_OFF_TECH_COMMUNITY }}
 
 permissions:
   contents: write
