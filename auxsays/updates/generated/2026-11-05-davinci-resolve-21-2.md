@@ -17,8 +17,8 @@ update_version: '21.2'
 update_logo_text: DAV
 update_published_at: '2026-11-05T00:00:00Z'
 update_last_checked: '2026-11-05T09:02:46Z'
-source_last_checked: '2026-12-10T18:29:56Z'
-official_body_last_checked: '2026-12-10T18:29:56Z'
+source_last_checked: '2026-12-15T02:49:26Z'
+official_body_last_checked: '2026-12-15T02:49:26Z'
 record_last_updated: '2026-11-05T09:02:46Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
@@ -84,27 +84,27 @@ official_sources:
   trust_level: official
   extraction_status: version_metadata_captured
 official_source_attempts:
-- at: '2026-12-09T11:12:11Z'
+- at: '2026-12-13T17:00:22Z'
   url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
   status: captured-from-official-blackmagic-support-api
   body_captured: true
   checksums_captured: false
-- at: '2026-12-09T21:06:31Z'
+- at: '2026-12-13T23:56:36Z'
   url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
   status: captured-from-official-blackmagic-support-api
   body_captured: true
   checksums_captured: false
-- at: '2026-12-10T01:39:50Z'
+- at: '2026-12-14T11:24:02Z'
   url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
   status: captured-from-official-blackmagic-support-api
   body_captured: true
   checksums_captured: false
-- at: '2026-12-10T10:07:19Z'
+- at: '2026-12-14T18:52:15Z'
   url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
   status: captured-from-official-blackmagic-support-api
   body_captured: true
   checksums_captured: false
-- at: '2026-12-10T18:29:56Z'
+- at: '2026-12-15T02:49:26Z'
   url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
   status: captured-from-official-blackmagic-support-api
   body_captured: true

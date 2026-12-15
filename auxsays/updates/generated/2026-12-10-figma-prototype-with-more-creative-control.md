@@ -17,8 +17,8 @@ update_version: Prototype with more creative control
 update_logo_text: FIG
 update_published_at: '2026-12-10T00:00:00.000Z'
 update_last_checked: '2026-12-10T18:29:39Z'
-source_last_checked: '2026-12-10T18:29:39Z'
-official_body_last_checked: '2026-12-10T18:29:39Z'
+source_last_checked: '2026-12-15T02:49:09Z'
+official_body_last_checked: '2026-12-15T02:49:09Z'
 record_last_updated: '2026-12-10T18:29:39Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -70,7 +70,27 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-10T18:29:39Z'
+- at: '2026-12-13T17:00:20Z'
+  url: https://www.figma.com/release-notes/?title=prototype-with-more-creative-controlprototype-with-more-creative-control
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-13T23:56:27Z'
+  url: https://www.figma.com/release-notes/?title=prototype-with-more-creative-controlprototype-with-more-creative-control
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-14T11:24:00Z'
+  url: https://www.figma.com/release-notes/?title=prototype-with-more-creative-controlprototype-with-more-creative-control
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-14T18:52:13Z'
+  url: https://www.figma.com/release-notes/?title=prototype-with-more-creative-controlprototype-with-more-creative-control
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-15T02:49:09Z'
   url: https://www.figma.com/release-notes/?title=prototype-with-more-creative-controlprototype-with-more-creative-control
   status: captured-from-rss-feed
   body_captured: true

@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-08T17:12:26Z'
+  captured_at: '2026-12-15T04:07:22Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -20,10 +20,11 @@ reports:
   source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 26.003.22182
+  window_end: '2026-12-08'
   window_start: '2026-12-01'
   window_version: 26.003.22182
 - attribution_state: not_established
-  captured_at: '2026-12-10T06:55:31Z'
+  captured_at: '2026-12-13T13:22:28Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -45,7 +46,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-10T06:55:31Z'
+  captured_at: '2026-12-14T23:27:41Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -65,7 +66,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-11-18T07:22:36Z'
+  captured_at: '2026-12-14T23:27:41Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -81,6 +82,7 @@ reports:
   source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 26.003.22075
+  window_end: '2026-11-16'
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
@@ -1025,7 +1027,7 @@ reports:
   window_start: '2020-05-12'
   window_version: 20.009.20063
 - attribution_state: not_established
-  captured_at: '2026-09-09T03:32:08Z'
+  captured_at: '2026-12-13T20:22:53Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1163,7 +1165,7 @@ reports:
   window_start: '2018-10-22'
   window_version: 19.008.20080
 - attribution_state: not_established
-  captured_at: '2026-09-09T01:17:22Z'
+  captured_at: '2026-12-11T04:42:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1183,7 +1185,7 @@ reports:
   window_start: '2018-10-02'
   window_version: 19.008.20071
 - attribution_state: not_established
-  captured_at: '2026-09-09T01:17:22Z'
+  captured_at: '2026-12-11T04:42:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1322,7 +1324,7 @@ reports:
   window_start: '2017-08-29'
   window_version: 17.012.20098
 - attribution_state: not_established
-  captured_at: '2026-09-09T01:17:22Z'
+  captured_at: '2026-12-11T21:31:19Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1342,7 +1344,7 @@ reports:
   window_start: '2017-04-11'
   window_version: 17.009.20044
 - attribution_state: not_established
-  captured_at: '2026-12-08T01:51:40Z'
+  captured_at: '2026-12-11T21:31:19Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2102,6 +2104,26 @@ reports:
   window_start: '2023-10-17'
   window_version: 23.006.20360
 - attribution_state: not_established
+  captured_at: '2026-12-13T20:48:11Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.003.20244|23.003.20244
+  report_date: '2023-08-07'
+  report_excerpt: Adobe Acrobat Reader printing jibberish Okay, I have been waiting for someone to post
+    the problem, I am sure that I am not the only one. Recently (2-3 weeks) I have been getting clients
+    reporting that their PDF prints are jibberish, they display fine, but when printing to ANY...
+  report_id: adobe-acrobat-reader:0676d135397a47bd
+  report_title: Adobe Acrobat Reader printing jibberish
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-printing-jibberish-1284402
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.003.20244
+  window_end: '2023-08-08'
+  window_start: '2023-07-11'
+  window_version: 23.003.20244
+- attribution_state: not_established
   captured_at: '2026-12-04T01:41:07Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -2183,7 +2205,7 @@ reports:
   window_start: '2022-08-09'
   window_version: 22.002.20191
 - attribution_state: not_established
-  captured_at: '2026-09-09T06:55:24Z'
+  captured_at: '2026-12-13T03:42:09Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2323,7 +2345,7 @@ reports:
   window_start: '2021-05-11'
   window_version: 21.001.20155
 - attribution_state: not_established
-  captured_at: '2026-09-09T06:55:24Z'
+  captured_at: '2026-12-12T11:51:29Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2483,6 +2505,27 @@ reports:
   window_start: '2018-10-08'
   window_version: 19.008.20074
 - attribution_state: not_established
+  captured_at: '2026-12-12T06:13:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.011.20055|18.011.20055
+  report_date: '2018-07-27'
+  report_excerpt: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2
+    years later. Hi, There are already posts on this forum on this subject that date back few good months
+    and they all end with no resolution - I will not link to them. I'm just looking to make a...
+  report_id: adobe-acrobat-reader:deebce8752907df0
+  report_title: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2 years
+    later.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/latest-adobe-reader-dc-citrix-xenapp-6-5-server-2008-r2-sp1-sluggish-mouse-2-years-later-675262
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20055
+  window_end: '2018-08-14'
+  window_start: '2018-07-10'
+  window_version: 18.011.20055
+- attribution_state: not_established
   captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -2523,7 +2566,7 @@ reports:
   window_start: '2018-02-23'
   window_version: 18.011.20038
 - attribution_state: not_established
-  captured_at: '2026-09-09T02:25:01Z'
+  captured_at: '2026-12-10T19:32:39Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2563,7 +2606,7 @@ reports:
   window_start: '2017-11-29'
   window_version: 18.009.20050
 - attribution_state: not_established
-  captured_at: '2026-09-09T04:36:20Z'
+  captured_at: '2026-12-12T06:13:22Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2723,7 +2766,7 @@ reports:
   window_start: '2016-06-02'
   window_version: 15.016.20045
 - attribution_state: not_established
-  captured_at: '2026-09-09T02:25:01Z'
+  captured_at: '2026-12-10T19:32:39Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

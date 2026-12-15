@@ -2,7 +2,337 @@ schema_version: 1
 note: Update-linked user reports. These are REAL community reports about a PowerPoint update whose exact
   build was never stated. They are shown to readers and are deliberately NOT counted toward consensus.
 reports:
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-15'
+  report_excerpt: power point error power point error power point cannot open. it always shows error when
+    trying to open. I can download power point files but not open. an error always shows
+  report_id: microsoft-powerpoint:ef7e28e8a9a89212
+  report_title: power point error
+  source_family: Microsoft Q&A
+  source_report_id: '6103177'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103177/power-point-error
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-15'
+  report_excerpt: Power point not working Power point not working As i am opening power point its showing
+    some error as i clicked into repair now it will automatically closing pls help to repair it
+  report_id: microsoft-powerpoint:a8b91166840a82c2
+  report_title: Power point not working
+  source_family: Microsoft Q&A
+  source_report_id: '6103332'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103332/power-point-not-working
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-14'
+  report_excerpt: My "Designer" feature in PowerPoint is not working and I've done everything necessary
+    to fix it My "Designer" feature in PowerPoint is not working and I've done everything necessary to
+    fix it Hello all, My "Designer" feature fails on Mac desktop and PowerPoint...
+  report_id: microsoft-powerpoint:edbbbf0e7a0d0f0d
+  report_title: My "Designer" feature in PowerPoint is not working and I've done everything necessary
+    to fix it
+  source_family: Microsoft Q&A
+  source_report_id: '6102932'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102932/my-designer-feature-in-powerpoint-is-not-working-a
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-14'
+  report_excerpt: PowerPoint design suggestions not working MAC PowerPoint design suggestions not working
+    MAC My design suggestion in PowerPoint no longer works. I am using a MacBook Air. I started having
+    this problem last week and contacted your support. After more than an hour trying to solve...
+  report_id: microsoft-powerpoint:95680e59890e5565
+  report_title: PowerPoint design suggestions not working MAC
+  source_family: Microsoft Q&A
+  source_report_id: '6102386'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102386/powerpoint-design-suggestions-not-working-mac
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-14'
+  report_excerpt: 'PowerPoint Design Suggestions not working anymore PowerPoint Design Suggestions not
+    working anymore Issue: PowerPoint Designer / Design Suggestions will not load or generate layouts
+    on my active Microsoft 365 Family account across either PowerPoint Desktop (Windows 11) or...'
+  report_id: microsoft-powerpoint:56bfb8e34d2250fc
+  report_title: PowerPoint Design Suggestions not working anymore
+  source_family: Microsoft Q&A
+  source_report_id: '6101718'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101718/powerpoint-design-suggestions-not-working-anymore
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-14'
+  report_excerpt: Export Powerpoint slides at 300 DPI- not working Export Powerpoint slides at 300 DPI-
+    not working I want to export PowerPoint slides in Microsoft Office Professional Plus 2021 as JPEGs
+    at 300 dpi. I have changed the registry in Windows 11 to 300 DPI, but Save as JPEG still...
+  report_id: microsoft-powerpoint:2be9501a3d392d6c
+  report_title: Export Powerpoint slides at 300 DPI- not working
+  source_family: Microsoft Q&A
+  source_report_id: '5995795'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/5995795/export-powerpoint-slides-at-300-dpi-not-working
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-14'
+  report_excerpt: Powerpoint problem(emergency) Powerpoint problem(emergency) When I click on the powerpoint
+    app to open a file, then it stops working. It does not open, and showed a thinks like 3 options exist
+    there (repair now, help , and cancel).What is the problem going on here in...
+  report_id: microsoft-powerpoint:1c428a3f0f2de6cc
+  report_title: Powerpoint problem(emergency)
+  source_family: Microsoft Q&A
+  source_report_id: '6102161'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102161/powerpoint-problem-emergency
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-13'
+  report_excerpt: I"m trying to save Power Point as a PDF I"m trying to save Power Point as a PDF I"m
+    trying to save Power Point as a PDF but I get a message that says Error exporting file as PDF. The
+    online serve is not available
+  report_id: microsoft-powerpoint:e35d8563da6cfb24
+  report_title: I"m trying to save Power Point as a PDF
+  source_family: Microsoft Q&A
+  source_report_id: '6101569'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101569/im-trying-to-save-power-point-as-a-pdf
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-13'
+  report_excerpt: My Powerpoint has a problem My Powerpoint has a problem I can't open microsoft powerpoint,it's
+    always said repair now
+  report_id: microsoft-powerpoint:d6cfac7603ce6fd9
+  report_title: My Powerpoint has a problem
+  source_family: Microsoft Q&A
+  source_report_id: '6101277'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101277/my-powerpoint-has-a-problem
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-13'
+  report_excerpt: Powerpoint design suggestions suddenly stopped working Powerpoint design suggestions
+    suddenly stopped working Hello, I have been using Powerpoint design ideas for years and it has suddenly
+    stopped providing any ideas. The tab has been renamed to Design Suggestions (I believe...
+  report_id: microsoft-powerpoint:b81c709597797f50
+  report_title: Powerpoint design suggestions suddenly stopped working
+  source_family: Microsoft Q&A
+  source_report_id: '6101176'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101176/powerpoint-design-suggestions-suddenly-stopped-wor
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-13'
+  report_excerpt: 'microsoft is not responding - Microsoft Q&A If only cloud-saved files freeze-particularly
+    during Save or AutoSave-the problem may involve syncing rather than the Office applications themselves.
+    ^5^ PowerPoint shows activity in its bottom status bar: Let that operation finish...'
+  report_id: microsoft-powerpoint:a3ee0e6436e1a967
+  report_title: microsoft is not responding - Microsoft Q&A
+  source_family: Microsoft Q&A
+  source_report_id: '6101178'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101178/microsoft-is-not-responding
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-13T16:40:04Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-13'
+  report_excerpt: powerpoint problems in MS 365 - Microsoft Q&A yesterday, several functions in my powerpoint
+    program stopped working (e.g., the erase and brush features used to edit pictures). Activating the
+    function either stalls or gives an error message to try again later. I want to know if...
+  report_id: microsoft-powerpoint:8301170936deb14b
+  report_title: powerpoint problems in MS 365 - Microsoft Q&A
+  source_family: Microsoft Q&A
+  source_report_id: '6100809'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100809/powerpoint-problems-in-ms-365
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-13'
+  report_excerpt: 'Design suggestions either not appearing or not working Design suggestions either not
+    appearing or not working Problem: On the web Powerpoint version design suggestions are missing outright,
+    when the page is still loading the button is there but once it''s finished it...'
+  report_id: microsoft-powerpoint:22e5e61cce3ddbf6
+  report_title: Design suggestions either not appearing or not working
+  source_family: Microsoft Q&A
+  source_report_id: '6101292'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6101292/design-suggestions-either-not-appearing-or-not-wor
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-12'
+  report_excerpt: error in opening the microsoft powerpoint error in opening the microsoft powerpoint
+    microsoft powerpoint is not at all opening the error message is displayed as "We're sorry,but powerpoint
+    has run into an error that is preventing it from working correctly.Powerpoint will need...
+  report_id: microsoft-powerpoint:fd39143575a1ceb6
+  report_title: error in opening the microsoft powerpoint
+  source_family: Microsoft Q&A
+  source_report_id: '6099707'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099707/error-in-opening-the-microsoft-powerpoint
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-12'
+  report_excerpt: my Power point is not working my Power point is not working showing this
+  report_id: microsoft-powerpoint:31e37a86fe3cff37
+  report_title: my Power point is not working
+  source_family: Microsoft Q&A
+  source_report_id: '6100149'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100149/my-power-point-is-not-working
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-13T16:40:04Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-12'
+  report_excerpt: why cant I open PowerPoint - Microsoft Q&A i cant open the ppt now and it says it needs
+    repair why?
+  report_id: microsoft-powerpoint:14a48062167a0b02
+  report_title: why cant I open PowerPoint - Microsoft Q&A
+  source_family: Microsoft Q&A
+  source_report_id: '6100049'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100049/why-cant-i-open-powerpoint
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-12'
+  report_excerpt: Powerpoint showing an error message when I try to sign-in. Can sign in on browser but
+    not on my laptop Powerpoint showing an error message when I try to sign-in. Can sign in on browser
+    but not on my laptop I tried signing in to my MS Office business professional Powerpoint...
+  report_id: microsoft-powerpoint:1409f85af23bd0a2
+  report_title: Powerpoint showing an error message when I try to sign-in. Can sign in on browser but
+    not on my laptop
+  source_family: Microsoft Q&A
+  source_report_id: '6100330'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100330/powerpoint-showing-an-error-message-when-i-try-to
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-13T16:40:04Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-12'
+  report_excerpt: Why i cannot opened my microsoft power point - Microsoft Q&A i cannot opened my microsoft
+    power point as popup repair messages, please help me on that
+  report_id: microsoft-powerpoint:079408024395ce60
+  report_title: Why i cannot opened my microsoft power point - Microsoft Q&A
+  source_family: Microsoft Q&A
+  source_report_id: '6098940'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098940/why-i-cannot-opened-my-microsoft-power-point
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-12'
+  report_excerpt: powerpoint are not open powerpoint are not open when i open powerpoint it cannot work
+    ,it show me repair now .but i cannot open it
+  report_id: microsoft-powerpoint:048ba6395d1b180b
+  report_title: powerpoint are not open
+  source_family: Microsoft Q&A
+  source_report_id: '6100239'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100239/powerpoint-are-not-open
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-11'
+  report_excerpt: how to repair power point its not working after clicking on repair it now how to repair
+    power point its not working after clicking on repair it now I couldn't repair my power point what
+    is the procedure to repair it I did many times repair now but no use of it
+  report_id: microsoft-powerpoint:6f0f1c65b7ad83e3
+  report_title: how to repair power point its not working after clicking on repair it now
+  source_family: Microsoft Q&A
+  source_report_id: '6099472'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099472/how-to-repair-power-point-its-not-working-after-cl
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-12-11'
+  report_excerpt: Microsoft PowerPoint is not opening and repair option does not proceed Microsoft PowerPoint
+    is not opening and repair option does not proceed Hello Microsoft Community, I am facing an issue
+    with Microsoft PowerPoint. When I try to open PowerPoint, the following error message...
+  report_id: microsoft-powerpoint:67cd270dd580c186
+  report_title: Microsoft PowerPoint is not opening and repair option does not proceed
+  source_family: Microsoft Q&A
+  source_report_id: '6098887'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6098887/microsoft-powerpoint-is-not-opening-and-repair-opt
+  strict_exclusion_reason: missing_powerpoint_version
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -18,7 +348,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/80022379/oxyplot-png-saved-to-powerpoint-has-black-background-obscuring-axes
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-14T18:30:20Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -53,7 +383,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6091629/powerpoint-waterfall-chart-displays-leading-zeros
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-14T11:01:03Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -99,7 +429,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6088855/my-power-point-isnt-opening
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-13T23:35:07Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -114,32 +444,33 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6090582/microsoft-powerpoint-shows-error-message
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
   promotion_eligible: true
   report_date: '2026-12-03'
-  report_excerpt: Power point and Microsoft Applications not responding Power point and Microsoft Applications
-    not responding Microsoft Powerpoint application not responding. kindly assist to fix
+  report_excerpt: Power point and Microsoft Applications not responding - Microsoft Q&A Microsoft Powerpoint
+    application not responding. kindly assist to fix| Hi, Have you already tried the Online Repair suggested
+    by the AI instead of clicking the Repair Now button shown in the pop-up. ...,...
   report_id: microsoft-powerpoint:6ac900fcd55f3ab8
-  report_title: Power point and Microsoft Applications not responding
+  report_title: Power point and Microsoft Applications not responding - Microsoft Q&A
   source_family: Microsoft Q&A
   source_report_id: '6090684'
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6090684/power-point-and-microsoft-applications-not-respond
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
   promotion_eligible: true
   report_date: '2026-12-03'
-  report_excerpt: 'PowerPoint crashes on startup with "stopped working properly" error PowerPoint crashes
-    on startup with "stopped working properly" error Microsoft PowerPoint crashes immediately on startup
-    with the error message: "We''re sorry, but PowerPoint has run into an error that...'
+  report_excerpt: 'PowerPoint crashes on startup with "stopped working properly" error - Microsoft Q&A
+    Microsoft PowerPoint crashes immediately on startup with the error message: "We''re sorry, but PowerPoint
+    has run into an error that is preventing it from working correctly. PowerPoint will need...'
   report_id: microsoft-powerpoint:35020abe45a869cc
-  report_title: PowerPoint crashes on startup with "stopped working properly" error
+  report_title: PowerPoint crashes on startup with "stopped working properly" error - Microsoft Q&A
   source_family: Microsoft Q&A
   source_report_id: '6090976'
   source_type: microsoft_learn_qna
@@ -172,7 +503,7 @@ reports:
     I
   update_link_reason: Reporter says the problem began after an Office or PowerPoint update.
   update_link_signal: explicit_update_attribution
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-13T16:40:04Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -189,7 +520,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6089236/powerpoint-has-run-into-an-error-that-is-preventin
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-13T16:40:04Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -204,7 +535,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6089075/power-point-is-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -220,7 +551,7 @@ reports:
   source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/microsoft-365/powerpoint-captions-disappear-during-slideshow-playback-on-imac/4577935
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -237,7 +568,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6085918/powerpoint-reads-older-slides-aloud-from-speaker-n
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-13T06:32:18Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -252,7 +583,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086479/i-am-unable-to-open-any-ppt-in-power-point
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -268,7 +599,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086616/power-point-asking-for-repair
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -284,7 +615,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6086166/microsoft-powerpoint-keeps-crashing-on-ipad
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-13T06:32:18Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -299,7 +630,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6085273/my-ppt-is-not-opening-iam-unable-to-open-any-ppt-i
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-09T20:46:15Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -315,7 +646,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6082698/power-point-2019
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-12T08:44:37Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -331,7 +662,24 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6084877/microsoft-powerpoint-online-text-skip-glitch
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T09:45:41Z'
+- captured_at: '2026-12-15T07:43:01Z'
+  classification: unresolved
+  confirmation_state: not_confirmed
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  report_date: '2026-11-26'
+  report_excerpt: 'PowerPoint slide export stuck at 150 DPI despite ExportBitmapResolution = 600; Slide.Export
+    works - Microsoft Q&A I have successfully used the ExportBitmapResolution registry setting to export
+    PowerPoint slides at 600 DPI for several years. My current version is: Microsoft...'
+  report_id: microsoft-powerpoint:f998f908c8f4a86b
+  report_title: PowerPoint slide export stuck at 150 DPI despite ExportBitmapResolution = 600; Slide.Export
+    works - Microsoft Q&A
+  source_family: Microsoft Q&A
+  source_report_id: '6032384'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6032384/powerpoint-slide-export-stuck-at-150-dpi-despite-e
+  strict_exclusion_reason: missing_exact_build
+- captured_at: '2026-12-14T11:01:03Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -348,7 +696,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6083646/a-repair-option-is-appearing-in-powerpoint-how-can
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-11T12:02:02Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -364,7 +712,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6081448/error-will-open-the-power-point
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-11T12:02:02Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -381,7 +729,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6080659/i-cannot-open-microsoft-office-powerpoint-and-word
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -398,7 +746,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6077993/need-to-close-an-empty-power-point-presentation-th
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -429,7 +777,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6077146/i-cant-open-my-powerpoint-application
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -461,7 +809,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6076075/powerpoint-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -478,7 +826,7 @@ reports:
   source_type: github_officedev_issue
   source_url: https://github.com/OfficeDev/office-js/issues/7072
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -509,7 +857,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6075009/powerpoint-error
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -524,7 +872,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6074357/power-point-is-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T02:25:52Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -635,7 +983,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6070877/i-cannot-open-the-powerpoint-file-an-error-occurre
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -717,7 +1065,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6064785/i-have-a-corrupt-powerpoint-that-i-need-urgently-f
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -764,7 +1112,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6057918/error-on-my-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -780,7 +1128,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/1410588/can-t-export-pptx-to-pdf
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-14T18:30:20Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -796,23 +1144,6 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6055765/powerpoint-needs-to-playback-music
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-11-26T10:45:30Z'
-  classification: unresolved
-  confirmation_state: not_confirmed
-  product_id: microsoft-powerpoint
-  promotion_eligible: true
-  report_date: '2026-10-29'
-  report_excerpt: 'PowerPoint slide export stuck at 150 DPI despite ExportBitmapResolution = 600; Slide.Export
-    works - Microsoft Q&A I have successfully used the ExportBitmapResolution registry setting to export
-    PowerPoint slides at 600 DPI for several years. My current version is: Microsoft...'
-  report_id: microsoft-powerpoint:f998f908c8f4a86b
-  report_title: PowerPoint slide export stuck at 150 DPI despite ExportBitmapResolution = 600; Slide.Export
-    works - Microsoft Q&A
-  source_family: Microsoft Q&A
-  source_report_id: '6032384'
-  source_type: microsoft_learn_qna
-  source_url: https://learn.microsoft.com/en-us/answers/questions/6032384/powerpoint-slide-export-stuck-at-150-dpi-despite-e
-  strict_exclusion_reason: missing_exact_build
 - captured_at: '2026-10-30T08:41:59Z'
   classification: unresolved
   confirmation_state: not_confirmed
@@ -881,7 +1212,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6049633/powerpoint-for-mac-presenter-view-layout-changed-a
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-10T22:16:39Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1370,22 +1701,6 @@ reports:
   source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/microsoft365insider/narrated-powerpoint-exporting-to-mp4---no-sound/1667056
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-10-23T00:08:10Z'
-  classification: unresolved
-  confirmation_state: not_confirmed
-  product_id: microsoft-powerpoint
-  promotion_eligible: true
-  report_date: '2026-09-07'
-  report_excerpt: Export Powerpoint slides at 300 DPI- not working - Microsoft Q&A I want to export PowerPoint
-    slides in Microsoft Office Professional Plus 2021 as JPEGs at 300 dpi. I have changed the registry
-    in Windows 11 to 300 DPI, but Save as JPEG still results in an image of the slide at...
-  report_id: microsoft-powerpoint:2be9501a3d392d6c
-  report_title: Export Powerpoint slides at 300 DPI- not working - Microsoft Q&A
-  source_family: Microsoft Q&A
-  source_report_id: '5995795'
-  source_type: microsoft_learn_qna
-  source_url: https://learn.microsoft.com/en-us/answers/questions/5995795/export-powerpoint-slides-at-300-dpi-not-working
-  strict_exclusion_reason: missing_powerpoint_version
 - captured_at: '2026-09-03T18:11:38Z'
   classification: unresolved
   confirmation_state: not_confirmed
@@ -1821,7 +2136,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5947549/powerpoint-copilot-not-able-to-connect-to-image-se
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1836,7 +2151,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5915246/power-point-and-microsoft-office-not-working
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1868,7 +2183,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5910460/i-cant-open-my-power-point-presentation
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -1983,7 +2298,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5778776/video-lagging-in-power-point
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2000,7 +2315,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79867745/powerpoint-vsto-add-in-is-very-slow-when-creating-multiple-textboxes-after-openi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2017,7 +2332,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5706825/powerpoint-vsto-add-in-is-very-slow-when-creating
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2034,7 +2349,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1933442/powerpoint-reset-reapplying-layout-moves-certain-text-boxes-horizontally-to
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2050,7 +2365,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79802566/vba-powerpoint-sendkeys-fails-to-take-a-screenshot
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2066,7 +2381,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5566725/about-the-microsoft-power-point-app
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2082,7 +2397,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79759151/powerpoint-vba-display-the-icons-task-pane-on-macos
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2099,7 +2414,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79746502/is-there-any-way-or-method-to-convert-pdf-file-in-powerpoint-file-using-core-not
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2115,7 +2430,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79740832/last-save-time-property-is-not-updated-when-powerpoint-file-is-saved-in-sharepoi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2131,7 +2446,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79678508/set-shapes-language-in-powerpoint-365-for-macos
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2147,7 +2462,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79606751/apache-poi-4-1-2-powerpoint-file-corrupt-on-open-worked-with-apache-poi-3-17
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2163,7 +2478,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1888803/how-can-i-quickly-convert-a-large-pdf-file-with-many-pages-into-a-powerpoint-pp
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2180,7 +2495,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/79421749/powerpoint-vba-code-is-inconsistent-when-running-in-attempt-to-export-ole-object
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2196,7 +2511,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1873586/changing-the-navigating-tabbing-order-of-objects-in-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2244,7 +2559,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5424377/power-point-crashes-when-i-try-to-present-a-presen
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2260,7 +2575,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1863734/hanging-indents-not-working-in-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2276,7 +2591,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5356962/office-for-mac-and-my-ppt-files-are-damaged
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2292,7 +2607,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1862205/finding-ghost-fonts-in-powerpoint-to-replace-them
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2309,7 +2624,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5373559/error-message-were-sorry-something-went-wrong-that
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2325,7 +2640,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5366687/powerpoint-crashing-on-windows-11-when-starting-an
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2341,7 +2656,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1861349/powerpoint-not-using-embedded-fonts-from-pptx-file
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2361,7 +2676,7 @@ reports:
   associated_target_build: '18025.20096'
   associated_update_version: '2409'
   association_basis: report_date_inside_release_window
-  captured_at: '2026-12-10T18:04:27Z'
+  captured_at: '2026-12-15T07:43:01Z'
   classification: update_linked
   confirmation_state: not_confirmed
   issue_summary: export failure
@@ -2399,7 +2714,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5343336/powerpoint-2013-is-not-working-key
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2415,7 +2730,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1855985/powerpoint-on-macos-equation-substitutions-dont-work
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2432,7 +2747,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5351747/in-a-specific-ppt-folder-it-is-impossible-to-open
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2448,7 +2763,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5359638/compare-feature-in-powerpoint-not-working-as-inten
   strict_exclusion_reason: bare_version_no_context
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2465,7 +2780,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://stackoverflow.com/questions/78811272/powerpoint-emits-an-error-when-trying-to-save-a-file-that-opens-without-problems
   strict_exclusion_reason: missing_exact_build
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2481,7 +2796,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1842885/cant-write-in-a-textbox-i-have-designed-in-powerpoint-slidemaster
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2497,7 +2812,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1841749/powerpoint-crashes-tried-everything-i-know
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2513,7 +2828,7 @@ reports:
   source_type: stack_exchange_question
   source_url: https://superuser.com/questions/1841269/what-is-the-fastest-way-to-apply-all-default-table-properties-to-a-pasted-table
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2571,7 +2886,7 @@ reports:
     look
   update_link_reason: Reporter says the problem began after an Office or PowerPoint update.
   update_link_signal: explicit_update_attribution
-- captured_at: '2026-12-09T20:46:15Z'
+- captured_at: '2026-12-13T16:40:04Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2588,7 +2903,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5276706/power-point-embedded-with-power-bi-doesnt-go-to-sl
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2636,7 +2951,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5252446/cannot-open-power-point-file-it-is-not-blocked
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2702,7 +3017,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5222159/i-cannot-save-a-power-point-presentation-because-i
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2800,7 +3115,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5202760/powerpoint-for-mac-exporting-presentation-to-an-mp
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2816,7 +3131,7 @@ reports:
   source_type: github_officedev_issue
   source_url: https://github.com/OfficeDev/office-js/issues/2756
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2881,7 +3196,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5148885/power-point-freezes-and-causes-alt-tab-to-slow-dow
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2929,7 +3244,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5093593/power-point-performance-on-mac-os
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2945,7 +3260,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5094442/365-power-point-worksheet-object-edit-vs-open-not
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -2977,7 +3292,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5105450/power-point-start-inking-is-enabled-but-does-not-w
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3058,7 +3373,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5054077/embedding-video-after-latest-power-point-update
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3107,7 +3422,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5032799/how-to-remove-error-message-powerpoint-found-a-pro
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3156,7 +3471,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5030713/problem-with-font-rendering-on-word-and-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3172,7 +3487,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5017197/ppt-files-not-opening-using-double-click-on-the-fi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3236,7 +3551,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/5003017/powerpoint-365-problem-with-copy-a-slide-with-vba
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3252,7 +3567,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4988904/power-point-wont-save-or-save-as
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3332,7 +3647,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4957650/power-point-presentation-keeps-shutting-down
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3445,7 +3760,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4870485/combining-diacritics-positioned-incorrectly-in-pow
   strict_exclusion_reason: vague_latest_update
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3461,7 +3776,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4885196/problem-adding-comments-to-power-point-2013
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3478,7 +3793,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4875657/power-point-with-audio-plays-fine-in-ppt-but-gets
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-09T10:54:28Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3510,7 +3825,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4860475/ms-office-365-powerpoint-failed-to-open-a-pptx-fil
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3526,7 +3841,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4861605/cant-copy-pdf-file-then-paste-to-power-point-docum
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3542,7 +3857,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4849167/unable-to-save-power-point-presentation-as-pdf
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-07T06:56:27Z'
+- captured_at: '2026-12-15T02:25:52Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3622,7 +3937,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4801893/no-text-converter-is-installed-for-this-type-of-fi
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3671,7 +3986,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4766879/want-to-retreive-a-power-point-file-lost-after-err
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint
@@ -3687,7 +4002,7 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/4765297/power-point-presentations-statistics-in-office-200
   strict_exclusion_reason: missing_powerpoint_version
-- captured_at: '2026-12-10T18:04:27Z'
+- captured_at: '2026-12-15T07:43:01Z'
   classification: unresolved
   confirmation_state: not_confirmed
   product_id: microsoft-powerpoint

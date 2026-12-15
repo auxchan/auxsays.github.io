@@ -58,8 +58,8 @@ intelligence_stage: official_live
 official_source_captured: true
 confirmed_patch_specific_report_count: 0
 known_issues_present: null
-source_last_checked: '2026-10-27T15:04:16Z'
-official_body_last_checked: '2026-10-27T15:04:16Z'
+source_last_checked: '2026-12-11T12:21:37Z'
+official_body_last_checked: '2026-12-11T12:21:37Z'
 primary_official_source: https://www.figma.com/release-notes/
 fallback_official_sources:
 - https://forum.figma.com/product-updates-3
@@ -75,6 +75,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-10-27T15:04:16Z'
+  url: https://www.figma.com/release-notes/?title=developer-logging-available-for-governance-customers
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-11T12:21:37Z'
   url: https://www.figma.com/release-notes/?title=developer-logging-available-for-governance-customers
   status: captured-from-rss-feed
   body_captured: true
