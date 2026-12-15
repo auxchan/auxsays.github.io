@@ -18,9 +18,9 @@ update_version: GPT-6.3 Astra now available in AI Gateway and Agent Runners
 update_logo_text: NET
 update_published_at: '2026-12-11T00:00:00Z'
 update_last_checked: '2026-12-12T00:44:34Z'
-source_last_checked: '2026-12-14T18:53:00Z'
-official_body_last_checked: '2026-12-14T18:53:00Z'
-record_last_updated: '2026-12-12T00:44:34Z'
+source_last_checked: '2026-12-15T02:50:02Z'
+official_body_last_checked: '2026-12-15T02:50:02Z'
+record_last_updated: '2026-12-15T02:50:02Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -72,11 +72,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-13T06:59:47Z'
-  url: https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-13T17:00:27Z'
   url: https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/
   status: captured-from-official-html
@@ -97,6 +92,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-15T02:50:02Z'
+  url: https://www.netlify.com/changelog/gpt-6-3-astra-ai-gateway-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 11, 2026 GPT-6.3 Astra now available in AI Gateway and Agent\
   \ Runners ai gateway agent runners OpenAI’s GPT-6.3 Astra model is now available through Netlify’s AI Gateway and Agent\
   \ Runners with zero configuration required.\n\n\n Use the OpenAI SDK directly in your Netlify Functions without managing\
@@ -108,8 +108,9 @@ official_patch_notes_body: "← All changelog entries December 11, 2026 GPT-6.3 
   \ });\x7F\x7F return Response.json(response);\x7F};\">\n GPT-6.3 Astra is also available across Scheduled Functions, Background\
   \ Functions, and Edge Functions. You get automatic access to Netlify’s caching, rate limiting, and authentication infrastructure.\n\
   \n\n Learn more in the AI Gateway documentation and Agent Runners documentation .\n\n\n Previous: December 10, 2026 Remix\
-  \ and reference projects in your Agent Runners prompts Changelog\n\n Every Netlify release, in your inbox One short email\
-  \ when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ and reference projects in your Agent Runners prompts Next: December 14, 2026 DeepSeek V4.1 Flash 1214 now available in\
+  \ AI Gateway and Agent Runners Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\
+  \n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
