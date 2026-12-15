@@ -8,7 +8,7 @@ of a problem with it (audit/acrobat_non_report_withdrawal.json, withdraw_acrobat
   B  the committed store holds that row exactly once, kept, counted false with the reason, its block at the
      pinned after-hash and the before-hash reconstructible from it; the pin recognises it, and recognises
      neither the same row under another reason nor unpinned rows carrying this reason
-  C  the tool, a BARE script run as a subprocess, on a temporary copy of the committed store with the row put
+  T  the tool, a BARE script run as a subprocess, on a temporary copy of the committed store with the row put
      back as it stood: a dry run writes nothing; --write changes exactly the two withdrawal lines of that one
      block, keeps every row, moves the canonical count of Reader 24.004.20272 down by one and no other key; a
      second run changes nothing; a block at neither pin is refused with nothing written
@@ -177,27 +177,27 @@ def part_b(entry: dict) -> None:
           "row that carries the reason", len(recognised) == 1 and other == [] and len(unpinned) == 20 and stray == [])
 
 
-def part_c(entry: dict) -> None:
-    print("\n-- C. the tool on a temporary copy --")
+def part_t(entry: dict) -> None:
+    print("\n-- T. the tool on a temporary copy --")
     committed = STORE.read_text(encoding="utf-8")
     try:
         start = before_text(committed)
     except (SystemExit, AssertionError) as exc:
-        check("C0 the row can be put back as it stood", False, str(exc)[:200])
+        check("T0 the row can be put back as it stood", False, str(exc)[:200])
         return
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "consensus_evidence.yml"
         path.write_text(start, encoding="utf-8", newline="")
         base_counts = counts(path)
         code, out = run_tool(["--path", str(path)])
-        check("C1 a dry run plans the one row and writes nothing",
+        check("T1 a dry run plans the one row and writes nothing",
               code == 0 and "rows moved to audited withdrawal: 1" in out and "dry run" in out
               and path.read_text(encoding="utf-8") == start, out[-400:])
         code, out = run_tool(["--path", str(path), "--write"])
         after = path.read_text(encoding="utf-8")
         old_lines, new_lines = start.split(EOL), after.split(EOL)
         changed = [(a, b) for a, b in zip(old_lines, new_lines) if a != b]
-        check("C2 --write changes exactly the two withdrawal lines, keeps every row, and reproduces the committed "
+        check("T2 --write changes exactly the two withdrawal lines, keeps every row, and reproduces the committed "
               "store byte for byte",
               code == 0 and len(old_lines) == len(new_lines)
               and changed == [("  counted: true", "  counted: false"),
@@ -207,23 +207,23 @@ def part_c(entry: dict) -> None:
         new_counts = counts(path)
         key = ("adobe-acrobat-reader", "24.004.20272", "")
         moved = {k for k in set(base_counts) | set(new_counts) if base_counts.get(k) != new_counts.get(k)}
-        check("C3 the canonical count of Reader 24.004.20272 falls by exactly one and no other key moves",
+        check("T3 the canonical count of Reader 24.004.20272 falls by exactly one and no other key moves",
               moved == {key} and base_counts.get(key, 0) - new_counts.get(key, 0) == 1,
               str({k: (base_counts.get(k), new_counts.get(k)) for k in moved}))
         code, out = run_tool(["--path", str(path), "--write"])
-        check("C4 a second run changes nothing", code == 0 and "rows moved to audited withdrawal: 0" in out
+        check("T4 a second run changes nothing", code == 0 and "rows moved to audited withdrawal: 0" in out
               and path.read_text(encoding="utf-8") == committed, out[-300:])
         lo, hi = wrong_edition._find_block(start, entry_dict())
         drifted = start[:lo] + start[lo:hi].replace("  severity: medium", "  severity: high", 1) + start[hi:]
         path.write_text(drifted, encoding="utf-8", newline="")
         code, out = run_tool(["--path", str(path), "--write"])
-        check("C5 a block at neither pinned hash is refused and nothing is written",
-              drifted != start and code != 0 and "refusing" in out and path.read_text(encoding="utf-8") == drifted,
-              out[-300:])
+        check("T5 a block at neither pinned hash is refused when the run is planned, and nothing is written",
+              drifted != start and code != 0 and "block moved from both pins" in out
+              and path.read_text(encoding="utf-8") == drifted, out[-300:])
         other_id = start[:lo] + start[lo:hi].replace("- id: " + ROW[2], "- id: " + ROW[2] + "-other", 1) + start[hi:]
         path.write_text(other_id, encoding="utf-8", newline="")
         code, out = run_tool(["--path", str(path), "--write"])
-        check("C6 the block found by product, version and URL must also carry the pinned id",
+        check("T6 the block found by product, version and URL must also carry the pinned id",
               other_id != start and code != 0 and "another id" in out
               and path.read_text(encoding="utf-8") == other_id, out[-300:])
 
@@ -288,7 +288,7 @@ def run() -> int:
     print("=" * 60)
     entry = part_a()
     part_b(entry)
-    part_c(entry)
+    part_t(entry)
     part_s()
     print()
     print(f"Results: {_PASS}/{_PASS + _FAIL} passed, {_FAIL} failed")
