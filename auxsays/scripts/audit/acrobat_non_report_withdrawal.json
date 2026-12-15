@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "purpose": "Pinned audited withdrawal of one stored Acrobat Reader row counted against 24.004.20272 although the post asks what that version is and reports no problem with it. The row is kept; only counted and exclusion_reason change; nothing is re-attributed.",
+  "reason": "not_a_real_issue_report",
+  "tool": "auxsays/scripts/withdraw_acrobat_non_report_rows.py",
+  "rule": "none: the selection is the blind adjudication, pinned per row; no acceptance rule is re-decided",
+  "acceptance": "A row counts as withdrawn by this audit when its (product_id, update_version, id, source_url) is an entry here and the row stores this entry's exclusion_reason. A later collect run that finds the same post again is refused by the append authority, which dedups against every stored row.",
+  "selector": [
+    "product_id",
+    "update_version",
+    "id",
+    "source_url"
+  ],
+  "products": [
+    "adobe-acrobat-reader",
+    "adobe-acrobat-pro"
+  ],
+  "edit": {
+    "counted": false,
+    "exclusion_reason": "not_a_real_issue_report",
+    "row_retained": true
+  },
+  "parent_commit": "89e3cc8fba18c4c51f86adbe6a927405fa5569eb",
+  "store_path": "auxsays/_data/consensus_evidence.yml",
+  "store_sha256_at_pin": "a5286192c292f86967367707da794f193b56cb1ae2a940d3f62a58a1a32e8192",
+  "adjudication_packet": {
+    "blind_packet_sha256": "8901440794d3c70bae810fab2fa7ec2b2f7f7b419ba576497f66c9e2d0126d27",
+    "labels_first_sha256": "69e11996c196748beb00f48e1b9f45bf5e73657ea4858f597707245dae1675b1",
+    "labels_second_sha256": "08f173c0f3286a213d0e3a9e4a90d99c40110de739e04a769b6c187b612233cf",
+    "blind_key_sha256": "cb3c34c537a5697b09ad09b4342ad381f17d2e3a1803d285ba63ee1622e389cb",
+    "packet_entries": 14,
+    "how": "Two labellers saw the packet only (no key, no other label) and answered YES, NO or CANNOT TELL for each row; both answered NO for the entry here."
+  },
+  "entries": [
+    {
+      "role": "withdraw",
+      "product_id": "adobe-acrobat-reader",
+      "update_version": "24.004.20272",
+      "id": "acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-version-2024-004-20272-1506254",
+      "source_url": "https://community.adobe.com/questions-12/adobe-acrobat-reader-version-2024-004-20272-1506254",
+      "record_file": "auxsays/updates/generated/2024-11-14-adobe-acrobat-reader-24-004-20272.md",
+      "block_sha256_before": "322ce376e6418129c7b2b067d72ea8d36f681bec280320d0fbe219aa948515a5",
+      "exclusion_reason": "not_a_real_issue_report",
+      "block_sha256_after": "e68132fc49da3ddbca9c990e7b6a40aca22feb1f802fbae6d333622cd4487b6b",
+      "basis": "The post asks what version 24.004.20272 is because a sender required a newer version to open a PDF; it reports no failure, crash or misbehaviour of that build. Both blind labels answered NO, for that reason.",
+      "adjudication": {
+        "first_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Does someone know what kind of version 2024.004.20272 this is?",
+          "reason": "A question about the version number; no failure of this build is reported."
+        },
+        "second_blind": {
+          "label": "NO",
+          "counted": false,
+          "quote": "Does someone know what kind of version 2024.004.20272 this is?",
+          "reason": "a question about the version, not a problem report"
+        }
+      }
+    }
+  ]
+}
