@@ -43,6 +43,13 @@ on:
     # due -- no overlap and no accumulating queue (reinforced by the concurrency group below).
     - cron: '17 */6 * * *'
 
+# Owner's per-source forum switches (docs/runbooks/forum-source-off-switch.md). A repository variable set
+# to "true" stops that one source at the next run, before any request to it; unset = unchanged.
+env:
+  AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA: ${{ vars.AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA }}
+  AUXSAYS_SOURCE_OFF_ADOBE_COMMUNITY: ${{ vars.AUXSAYS_SOURCE_OFF_ADOBE_COMMUNITY }}
+  AUXSAYS_SOURCE_OFF_TECH_COMMUNITY: ${{ vars.AUXSAYS_SOURCE_OFF_TECH_COMMUNITY }}
+
 permissions:
   contents: write
   actions: write

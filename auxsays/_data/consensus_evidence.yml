@@ -155206,3 +155206,124 @@ evidence:
   title_dedup_sha256: a9b15d1c830909f8753039f33fd93cd2b5c209e361526a5aec89a4b808de0a48
   issue_bucket: unspecified acrobat issue
   facts_rule_version: v1
+- id: acrobat-19-012-20035-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-2019-012-20035-cant-open-two-pdf-s-at-the
+  product_id: adobe-acrobat-reader
+  update_version: 19.012.20035
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-2019-012-20035-cant-open-two-pdf-s-at-the-same-time-from-a-network-share-1517982
+  parent_title: Adobe Reader DC 2019.012.20035 Cant open two pdf's at the same time from a network share
+  report_title: Adobe Reader DC 2019.012.20035 Cant open two pdf's at the same time from a network share
+  report_text_excerpt: Adobe Reader DC 2019.012.20035 Cant open two pdf's at the same time from a network share Hello I work in the IT Support team and we are experiencing an issue where since we have updated to Adobe Reader DC 2019.012.20035, users have reported that they can not open two pdf's at...
+  captured_at: '2026-12-15T08:59:56Z'
+  source_date: '2019-07-09'
+  target_release_date: '2019-06-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20035
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d7d3a03fd39a2a5db2961c883b5c0528a6ef4bd82f6406ea1c90e32d2e3cad79
+  title_dedup_sha256: 0e70e542687554bbf831d9c3585a156791b57bc9c51af8999a8fe505314be448
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-21-005-20060-adobe-community-bug-report-https-community-adobe-com-questions-12-unable-to-open-file-path-too-long-1524212
+  product_id: adobe-acrobat-reader
+  update_version: 21.005.20060
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/unable-to-open-file-path-too-long-1524212
+  parent_title: Unable to open file - path too long
+  report_title: Unable to open file - path too long
+  report_text_excerpt: '...mit kürzerem Pfad." Das Öffnen der Datei unter genau diesem Dateipfad ging in der Vergangenheit fehlerfrei. Die Datei lässt sich in anderen Programmen anzeigen und ist somit nicht defekt. Ich gehe von einem Fehler in Adobe Reader Version 2021.005.20060 aus. Ich bitte...'
+  captured_at: '2026-12-15T08:59:56Z'
+  source_date: '2021-08-22'
+  target_release_date: '2021-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.005.20060
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cdc69764598ece538887bc41dcadef0883c511d9815bf1e388d35e00ed713442
+  title_dedup_sha256: 50868fce3f85b5cb0cd6c802b784e279d938322fd908438080c009cd7154f075
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18470
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18470
+  parent_title: '[Bug] Qwen-Image 2.1 MXFP8 decodes to flat gray above ~250k latent tokens/step with async offload (batch 4 at 1728x2304+)'
+  report_title: '[Bug] Qwen-Image 2.1 MXFP8 decodes to flat gray above ~250k latent tokens/step with async offload (batch 4 at 1728x2304+)'
+  report_text_excerpt: '[Bug] Qwen-Image 2.1 MXFP8 decodes to flat gray above ~250k latent tokens/step with async offload (batch 4 at 1728x2304+) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-15T09:32:05Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.48.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...indows 11, Ryzen 7 5800X, 32 GB RAM, RTX 5070 Ti 16 GB, driver 621.47 - ComfyUI 0.48.0 portable, Python 3.13.17, torch 2.15.0+cu132, comfy-aimdo 0.6.2, comfy-kitchen...'
+  excerpt_norm_sha256: 864c86d334b15195d9a3f6d8ce42230038b863b40fc724f51674679325df6b9f
+  title_dedup_sha256: cb5211323f281f99a4433f2dfd86a9e1a9c3ee8348c0e188a9432ab396ecd20c
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14340
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14340
+  parent_title: Strange blank square appears at the top left over the buttons
+  report_title: Strange blank square appears at the top left over the buttons
+  report_text_excerpt: '10 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/0q0BBUcT3Pd09ZEN ### OBS Studio Crash Log URL _No response_ ### Expected Behavior The buttons are not supposed to be covered by a bl'
+  captured_at: '2026-12-15T10:15:31Z'
+  source_date: '2026-12-15'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 3c42ce1920ba9edcb695990931ce1bc53d2511b2e2b94457ae0513fd4984b5b8
+  title_dedup_sha256: 1d946fd020c8203e994df4829ca1804a4720dfe4515476068ca64ce6e812a429
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

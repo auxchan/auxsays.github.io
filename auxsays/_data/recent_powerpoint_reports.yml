@@ -4,11 +4,11 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
-  release_window_key: microsoft-powerpoint|2611|20625.20206
+  release_window_key: microsoft-powerpoint|2611|20625.20232
   report_date: '2026-12-15'
   report_excerpt: power point error power point error power point cannot open. it always shows error when
     trying to open. I can download power point files but not open. an error always shows
@@ -19,15 +19,15 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6103177/power-point-error
   strict_exclusion_reason: missing_powerpoint_version
-  window_build: '20625.20206'
-  window_start: '2026-12-08'
+  window_build: '20625.20232'
+  window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
-  release_window_key: microsoft-powerpoint|2611|20625.20206
+  release_window_key: microsoft-powerpoint|2611|20625.20232
   report_date: '2026-12-15'
   report_excerpt: Power point not working Power point not working As i am opening power point its showing
     some error as i clicked into repair now it will automatically closing pls help to repair it
@@ -38,11 +38,30 @@ reports:
   source_type: microsoft_learn_qna
   source_url: https://learn.microsoft.com/en-us/answers/questions/6103332/power-point-not-working
   strict_exclusion_reason: missing_powerpoint_version
-  window_build: '20625.20206'
-  window_start: '2026-12-08'
+  window_build: '20625.20232'
+  window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
+  classification: recent_report
+  product_id: microsoft-powerpoint
+  promotion_eligible: true
+  release_window_key: microsoft-powerpoint|2611|20625.20232
+  report_date: '2026-12-15'
+  report_excerpt: My powerpoint wont open My powerpoint wont open Hi, my power point qont open, and it
+    just says there is an issue but when i click fix it wont do anything
+  report_id: microsoft-powerpoint:0e4649cdc2cb8923
+  report_title: My powerpoint wont open
+  source_family: Microsoft Q&A
+  source_report_id: '6103603'
+  source_type: microsoft_learn_qna
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103603/my-powerpoint-wont-open
+  strict_exclusion_reason: missing_powerpoint_version
+  window_build: '20625.20232'
+  window_start: '2026-12-15'
+  window_version: '2611'
+- attribution_state: not_established
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -59,10 +78,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6102161/powerpoint-problem-emergency
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -78,10 +98,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6101277/my-powerpoint-has-a-problem
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -98,10 +119,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6101176/powerpoint-design-suggestions-suddenly-stopped-wor
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -118,10 +140,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6101292/design-suggestions-either-not-appearing-or-not-wor
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -136,10 +159,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6100149/my-power-point-is-not-working
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -157,10 +181,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6100330/powerpoint-showing-an-error-message-when-i-try-to
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -176,10 +201,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6100239/powerpoint-are-not-open
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -196,10 +222,11 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6099707/error-in-opening-the-microsoft-powerpoint
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -216,6 +243,7 @@ reports:
   source_url: https://learn.microsoft.com/en-us/answers/questions/6099472/how-to-repair-power-point-its-not-working-after-cl
   strict_exclusion_reason: missing_powerpoint_version
   window_build: '20625.20206'
+  window_end: '2026-12-15'
   window_start: '2026-12-08'
   window_version: '2611'
 - attribution_state: not_established
@@ -448,7 +476,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -941,7 +969,7 @@ reports:
   window_start: '2026-09-08'
   window_version: '2608'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1383,7 +1411,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1426,7 +1454,7 @@ reports:
   window_start: '2025-01-30'
   window_version: '2501'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1447,7 +1475,7 @@ reports:
   window_start: '2024-12-05'
   window_version: '2411'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1511,7 +1539,7 @@ reports:
   window_start: '2024-11-12'
   window_version: '2410'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1532,7 +1560,7 @@ reports:
   window_start: '2024-05-14'
   window_version: '2404'
 - attribution_state: not_established
-  captured_at: '2026-12-15T07:43:01Z'
+  captured_at: '2026-12-15T11:40:43Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true

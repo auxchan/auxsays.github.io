@@ -33,6 +33,7 @@ from lib.collector_txn import CollectorTransaction, UnexpectedMutation, GitUnava
 from lib.acquisition_methods import RUNNER_HEALTH_METHODS  # noqa: E402
 from lib import rejection_ledger  # noqa: E402
 from lib import collector_ownership as ownership  # noqa: E402
+from lib import source_off_switch as source_switch  # noqa: E402
 from lib.log_redaction import log_safe  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
 
@@ -522,6 +523,32 @@ def _failure_result(product_id: str, write: bool, failure_reason: str) -> dict[s
     }
 
 
+def _switched_off_result(product_id: str, write: bool, switched_off: frozenset[str],
+                         target_versions: set[str] | None = None) -> dict[str, Any]:
+    """The result of a product whose every source is switched off: no candidates, and one fresh
+    `disabled` health row per stored (patch, method) of a switched-off source -- limited, like a
+    collector, to --update-version when given. A row the ownership check would refuse (a method the
+    product may not report, or a patch no record has any more) is left out rather than allowed to fail
+    the product; the patch set is read once, not once per row."""
+    stored = collector_base.load_method_health(collector_base.METHOD_HEALTH_PATH)
+    permitted = ownership.allowed_methods(product_id)
+    existing = ownership._existing_patch_keys(product_id)  # noqa: SLF001 -- the check's own patch set
+    rows = [row for row in source_switch.stored_off_rows(product_id, switched_off, stored)
+            if row["method_id"] in permitted
+            and (not target_versions or row["update_version"] in target_versions)
+            and ownership._patch_resolves(product_id, row["update_version"],  # noqa: SLF001
+                                          row.get("target_build") or "", existing)]
+    return {
+        "product_id": product_id,
+        "mode": "write" if write else "dry-run",
+        "switched_off": sorted(switched_off & source_switch.PRODUCT_SOURCES.get(product_id, frozenset())),
+        "candidates_reviewed": 0,
+        "accepted_count": 0,
+        "rejected_count": 0,
+        "method_health": rows,
+    }
+
+
 def _under(path, base) -> bool:
     from pathlib import Path as _P
     try:
@@ -672,6 +699,12 @@ def main(argv: list[str] | None = None) -> int:
         print("[auxsays] nothing to collect in this runner (all requested products are "
               "orchestrated).", flush=True)
         return 0
+    # PER-SOURCE OFF SWITCH (lib/source_off_switch.py). Read once, before any collector exists. With no
+    # source switched off this is an empty set, the guard is None and nothing below changes behaviour.
+    switched_off = source_switch.off_sources()
+    for line in source_switch.notice_lines(switched_off):
+        print(line, flush=True)
+    transport_guard = source_switch.install_transport_guard(switched_off)
     budget = rb.RuntimeBudget()
     rb.set_run_budget(budget)  # cleared after the collector loop; lets DaVinci/OBS/Windows/Premiere total-bound their body reads via bounded_read
     context = CollectorContext(
@@ -740,8 +773,16 @@ def main(argv: list[str] | None = None) -> int:
             if txn is not None:
                 txn.begin()  # raises GitUnavailable (fail closed) if git is missing / not a work tree
             _lockbox_preflight(product_id)
-            collector = collectors[product_id]()
-            results = collector.collect(context)
+            if source_switch.product_fully_off(product_id, switched_off):
+                # Every source this product reads is switched off: its collector is never imported
+                # or built, so it cannot send a request. It still owes a fresh `disabled` row per
+                # stored (patch, method); its stored evidence and records are not touched.
+                results = [_switched_off_result(product_id, context.write, switched_off,
+                                                context.target_versions)]
+            else:
+                collector = collectors[product_id]()
+                results = collector.collect(context)
+                source_switch.mark_switched_off_rows(results, switched_off)
             _lockbox_recheck(lockbox_mark)
             if txn is not None:
                 undeclared = txn.undeclared_mutations()
@@ -812,6 +853,7 @@ def main(argv: list[str] | None = None) -> int:
             "results": results,
         })
 
+    source_switch.uninstall_transport_guard(transport_guard)
     rb.set_run_budget(None)  # clear the module-global active budget (test isolation; next run sets its own)
     total_runtime_s = round(time.monotonic() - run_started, 1)
     attempted = len(per_collector)

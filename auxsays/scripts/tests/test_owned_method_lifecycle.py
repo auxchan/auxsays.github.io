@@ -202,7 +202,15 @@ LOCKBOX = frozenset({
     "AUXSAYS_LOCKBOX_KEY", "AUXSAYS_LOCKBOX_KEY_NEXT", "AUXSAYS_LOCKBOX_PLAINTEXT_DIR",
     "AUXSAYS_LOCKBOX_SHADOW_FORCE", "AUXSAYS_LOCKBOX_CI_SENTINEL", "AUXSAYS_LOCKBOX_SIDECAR",
 })
-CLASSIFIED = REGISTRATION_FLAGS | frozenset(MODE_FLAGS) | TUNING | LOCKBOX
+# The owner's per-source off switches (lib/source_off_switch.py). Each stops one forum source -- every
+# method that reads it, in every product -- when its repository variable is exactly "true"; unset or
+# any other value changes nothing. The workflows pass them from vars.*, never a literal, so no
+# workflow switches a source off by itself; test_source_off_switch.py governs what "off" does.
+SOURCE_SWITCHES = frozenset({
+    "AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA", "AUXSAYS_SOURCE_OFF_ADOBE_COMMUNITY",
+    "AUXSAYS_SOURCE_OFF_TECH_COMMUNITY",
+})
+CLASSIFIED = REGISTRATION_FLAGS | frozenset(MODE_FLAGS) | TUNING | LOCKBOX | SOURCE_SWITCHES
 GATE_PREFIXES = ("AUXSAYS_", "BRAVE_SEARCH_API_KEY", "REDDIT_BEARER_TOKEN", "GITHUB_TOKEN", "GH_TOKEN")
 NAME_RE = re.compile(r"AUXSAYS_[A-Z0-9_]+")
 

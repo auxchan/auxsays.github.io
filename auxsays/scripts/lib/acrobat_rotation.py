@@ -66,6 +66,24 @@ NEVER = float("-inf")
 # A failed primary search older than this is retried ahead of the least-recently-checked fill.
 RETRY_FAILED_AFTER_DAYS = 7
 FAILED_STATUSES = frozenset({"broken", "blocked"})
+# A row the per-source off switch wrote (lib/source_off_switch.py: status `disabled`, this reason) is
+# NOT A CHECK. While Adobe Community is switched off, every stored record gets one such row per run,
+# all with that run's `last_run`; read as checks they collapsed the cursor (measured on Acrobat Pro:
+# 60 distinct check times became 1), so on switching back on every record tied and the walk fell back
+# to release order -- the stranded tail this module exists to prevent -- and the run's summary
+# claimed ~200 records attempted when none was. Such a row speaks for its record by the last time the
+# source ANSWERED it, `last_good_at`, which upsert_method_health carries through a disabled row
+# unchanged; a record whose last real attempt failed therefore reads older, and is visited sooner.
+SWITCHED_OFF_REASON = "switched_off_by_owner"
+
+
+def is_switched_off_row(row: Mapping[str, Any]) -> bool:
+    return (str(row.get("status") or "").strip().lower() == "disabled"
+            and str(row.get("blocked_reason") or "").strip() == SWITCHED_OFF_REASON)
+
+
+def _check_stamp(row: Mapping[str, Any], now: datetime) -> float:
+    return _epoch(row.get("last_good_at") if is_switched_off_row(row) else row.get("last_run"), now)
 
 
 def max_records_per_run(env: Mapping[str, str] | None = None) -> int:
@@ -100,7 +118,7 @@ def last_checked(product_id: str, rows: Iterable[Mapping[str, Any]], now: dateti
         if str(row.get("product_id") or "") != product_id or row.get("method_id") != PRIMARY_METHOD:
             continue
         key = patch_key(product_id, row.get("update_version"), row.get("target_build"))
-        stamp = _epoch(row.get("last_run"), now)
+        stamp = _check_stamp(row, now)
         if stamp > out.get(key, NEVER):
             out[key] = stamp
     return out
@@ -260,8 +278,9 @@ def coverage_summary(product_id: str, rows: Iterable[Mapping[str, Any]]) -> dict
     """The latest run's telemetry for one edition, recomputed from the PERSISTED primary-method rows
     (those carrying the newest `last_run`). This is what makes the stored rows the telemetry: a run
     summary can be rebuilt from the committed store without the run's log."""
+    # A switched-off row is not an attempt, so it is not part of any run's telemetry.
     primary = [r for r in rows if str(r.get("product_id") or "") == product_id
-               and r.get("method_id") == PRIMARY_METHOD]
+               and r.get("method_id") == PRIMARY_METHOD and not is_switched_off_row(r)]
     if not primary:
         return {"product_id": product_id, "last_run": "", "records_attempted": 0}
     latest = max(str(r.get("last_run") or "") for r in primary)

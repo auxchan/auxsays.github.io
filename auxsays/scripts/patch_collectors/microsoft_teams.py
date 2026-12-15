@@ -42,6 +42,7 @@ from patch_collectors import base
 from patch_collectors import runtime_budget as rb
 from patch_collectors import microsoft_learn_qna_source as qna_source
 from patch_collectors import techcommunity_source
+from lib import source_off_switch as source_switch
 
 # Module-level, so the governed write-authority suite can repoint it at a temp tree and drive this
 # collector's REAL writeback -- the seam that catches a collector overwriting editorial prose. Same
@@ -740,7 +741,11 @@ class TeamsCommunityCollector(base.ProductCollector):
         # Tech Community is walked ONCE per run, not once per record: the board sitemap is the same
         # corpus for every patch, and re-walking it per record would multiply requests for nothing.
         tc_errors: list[dict[str, Any]] = []
-        tc_candidates = discover_tech_community(context, tc_errors)
+        # Owner's per-source switch (lib/source_off_switch.py): a switched-off source is not asked;
+        # the runner turns its rows into `disabled` ones.
+        tc_off = source_switch.source_off(source_switch.TECH_COMMUNITY)
+        qna_off = source_switch.source_off(source_switch.LEARN_QNA)
+        tc_candidates = [] if tc_off else discover_tech_community(context, tc_errors)
 
         for record in records:
             if budget_expired():
@@ -748,7 +753,7 @@ class TeamsCommunityCollector(base.ProductCollector):
                         reason="collector_finalize")
                 break
             qna_errors: list[dict[str, Any]] = []
-            qna_candidates = discover_learn_qna(record, context, qna_errors)
+            qna_candidates = [] if qna_off else discover_learn_qna(record, context, qna_errors)
             merged, provenance = dedupe_candidates(qna_candidates + tc_candidates)
 
             accepted: list[dict[str, Any]] = []
