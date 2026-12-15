@@ -71,6 +71,7 @@ from .base import (
 from lib.patch_identity import patch_key
 from lib.source_segments import learn_report_key
 from lib.rejection_ledger import attach_rejections
+from lib import source_off_switch as source_switch
 from . import elevenforum_source as elevenforum
 from . import microsoft_learn_qna_source as learn_qna
 from . import runtime_budget as rb
@@ -1507,7 +1508,9 @@ def collect_for_record(record: PatchRecord, context: CollectorContext,
     query_terms = search_query_terms(target)
     errors: list[dict[str, Any]] = []
     candidates: list[dict[str, Any]] = []
-    if query_terms:
+    # Owner's per-source switch: a switched-off Learn Q&A is not searched (the runner turns this
+    # method's row into a `disabled` one).
+    if query_terms and not source_switch.source_off(source_switch.LEARN_QNA):
         candidates = learn_qna.collect_learn_qna_candidates(
             queries=query_terms,
             context=context,
@@ -1582,7 +1585,13 @@ class WindowsLearnQnaCollector(ProductCollector):
         # by record, so walking them inside the loop would cost 71x the fetches for the identical
         # thread set -- and it would spend that out of the collector's wall-clock budget, i.e. in
         # records never searched. Built before the loop so every record sees the same pool.
-        techcommunity_pool = build_techcommunity_pool(context)
+        # Owner's per-source switch: a switched-off Tech Community is not enumerated at all (the
+        # runner turns this method's rows into `disabled` ones).
+        if source_switch.source_off(source_switch.TECH_COMMUNITY):
+            techcommunity_pool = TechCommunityPool(candidates=[], telemetry={"switched_off": True},
+                                                   errors=[])
+        else:
+            techcommunity_pool = build_techcommunity_pool(context)
         rb.emit("windows_techcommunity_pool", product_id=PRODUCT_ID, **techcommunity_pool.telemetry)
         # DISABLED BY DEFAULT: no flag, no pool, no request, no health row, no code-path change.
         elevenforum_pool: ElevenForumPool | None = None

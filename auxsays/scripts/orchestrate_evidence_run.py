@@ -63,6 +63,7 @@ from lib.report_counts import (  # noqa: E402
     format_maturity_transition, load_evidence_store, reconcile_record_counts,
 )
 from lib.collector_ownership import require_owned_methods  # noqa: E402
+from lib import source_off_switch as source_switch  # noqa: E402
 from lib.source_segments import report_url_key  # noqa: E402
 from patch_collectors.base import (  # noqa: E402
     CollectorContext, append_evidence_rows, finalize_method_health_delta, generated_records,
@@ -118,6 +119,17 @@ PRODUCTION_VALIDATE = [
 # a deployment. G91 enabled it on every writer lane that pushes.
 PAGES_CONFIRM_ATTEMPTS = 40
 PAGES_CONFIRM_INTERVAL = 30
+
+
+def _switched_off_method(source: str, product_id: str, method_id: str) -> Callable[..., Any]:
+    """Stands in for a method whose forum source the owner switched off: it sends nothing and returns
+    no candidates and a fresh `disabled` health row (lib/source_off_switch.py)."""
+    def run(record, t, context, seen, run_urls, captured_at, attempted=True):  # noqa: ARG001
+        return [], [], source_switch.disabled_row(
+            product_id=product_id, update_version=str(t.get("update_version") or ""),
+            target_build=str(t.get("target_build") or ""), method_id=method_id, source=source,
+            last_run=captured_at)
+    return run
 
 
 def default_writeback(repo_root: Path, allow: list[str], *, message: str,
@@ -595,6 +607,9 @@ class Pipeline:
                     state.receipt(node, f"{identity}:{method_id}:no_binding",
                                   {"method_id": method_id, "skipped": "no_binding"})
                     continue
+                off_source = source_switch.method_source(method_id)
+                if off_source and source_switch.source_off(off_source):
+                    fn = _switched_off_method(off_source, target["product_id"], method_id)
                 t = {"update_version": target["update_version"], "target_build": target["target_build"],
                      "target_release_date": getattr(record, "update_published_at", ""),
                      "version_ambiguous": False}
@@ -909,10 +924,31 @@ class Pipeline:
                                                     "fetches": budget.fetched})
         return state
 
+    def _switched_off_context_rows(self, state: OrchestrationState,
+                                   health: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        """With Learn Q&A switched off, context resolution is not bound (see main) and writes no row
+        of its own, so each target gets its fresh `disabled` segment-context row here."""
+        if not source_switch.source_off(source_switch.LEARN_QNA):
+            return []
+        have = {(str(h.get("update_version")), str(h.get("target_build") or ""))
+                for h in health if h.get("method_id") == cr.METHOD_ID}
+        now = utc_now()
+        rows = []
+        for target in state.patch_targets:
+            ident = (str(target["update_version"]), str(target.get("target_build") or ""))
+            if ident in have:
+                continue
+            have.add(ident)
+            rows.append(source_switch.disabled_row(
+                product_id=target["product_id"], update_version=ident[0], target_build=ident[1],
+                method_id=cr.METHOD_ID, source=source_switch.LEARN_QNA, last_run=now))
+        return rows
+
     def finalize_evidence(self, state: OrchestrationState) -> OrchestrationState:
         counted = [r for res in state.method_results for r in res["accepted_rows"]
                    if r.get("counted") is not False]
         health = [res["health_row"] for res in state.method_results]
+        health += self._switched_off_context_rows(state, health)
         identity = inputs_identity({"rows": sorted(str(r.get("id")) for r in counted),
                                     "health": sorted(str(h.get("method_id")) + str(h.get("update_version"))
                                                      + str(h.get("target_build")) for h in health)})
@@ -1285,15 +1321,25 @@ def main(argv: list[str] | None = None) -> int:
         github_output=True,
     ) if (args.write and allow) else None
 
+    # PER-SOURCE OFF SWITCH (lib/source_off_switch.py): announced, and guarded at the transport, before
+    # the graph runs. Nothing is patched when no source is off.
+    switched_off = source_switch.off_sources()
+    for line in source_switch.notice_lines(switched_off):
+        print(line, flush=True)
+    learn_off = source_switch.LEARN_QNA in switched_off
     since = (datetime.now(timezone.utc) - timedelta(days=max(0, args.since_days))).date().isoformat()
     pipeline = Pipeline(repo_root, product_ids,
                         write=args.write, checkpoint_dir=Path(args.checkpoint_dir),
                         allow_patterns=allow, writeback=writeback,
                         context=CollectorContext(write=args.write, since=since,
                                                  max_pages=args.max_pages),
-                        context_fetch=None if args.no_context_resolution
+                        context_fetch=None if (args.no_context_resolution or learn_off)
                         else default_context_fetch())
-    state = pipeline.run(resume_run_id=args.resume)
+    guard = source_switch.install_transport_guard(switched_off)
+    try:
+        state = pipeline.run(resume_run_id=args.resume)
+    finally:
+        source_switch.uninstall_transport_guard(guard)
     print(json.dumps(run_summary(state), indent=1, sort_keys=True, default=str))
     return 0 if state.terminal == DONE else 1
 
