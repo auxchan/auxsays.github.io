@@ -1660,6 +1660,12 @@ def release_health_line_status(record: dict[str, Any] | None,
     }
 
 
+def _issue_source_field(issue: Mapping[str, Any]) -> str:
+    """The stored field a roll-up row was read from: the identifiers kept beside the body for a row the display cap
+    cut, else the body itself."""
+    return RH_ROWS_BEYOND_FIELD if issue.get("identifiers_only") else "official_patch_notes_body"
+
+
 def rows_beyond_display(record: Mapping[str, Any] | None, expected: int) -> list[dict[str, Any]] | None:
     """The roll-up rows beyond the display cap, read from the identifiers the adapter stored beside the body, or None
     (fails closed: the roll-up then stays cut short). None unless the record states its list is complete
@@ -2359,7 +2365,8 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
             lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS,
                                EXPLAIN_LINE_SPAN.format(vendor=vendor, build=issue["build"], kb=issue["kb"],
                                                         relation=span["began"], by=by),
-                               links=status_link, cites=dict(base, issues=[_issue_fields(issue)])))
+                               links=status_link, cites=dict(base, field=_issue_source_field(issue),
+                                                             issues=[_issue_fields(issue)])))
         unknown = len(applies["undetermined"]) + applies["unlisted"]
         if unknown:
             lines.append(_line(EXPLAIN_SLOTS[0], BASIS_LINE_STATUS,
@@ -2446,7 +2453,7 @@ def explanation(record: dict[str, Any] | None, *, printed: dict[str, Any] | None
                                EXPLAIN_LINE_RESOLVED_DO.format(vendor=vendor, build=issue["build"],
                                                                relation=span["began"], kb=kb) + caution,
                                links=status_link,
-                               cites=dict({"record": applies["record"], "field": "official_patch_notes_body",
+                               cites=dict({"record": applies["record"], "field": _issue_source_field(issue),
                                            "checked": applies["checked"], "issues": [_issue_fields(issue)]},
                                           **_remedy_cites(own_status, target, issue["resolved_by"], vendor))))
 

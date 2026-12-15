@@ -778,7 +778,7 @@ auxsays/scripts/tests/test_known_issue_applicability.py = 30
 # completeness flag the parser reads instead of the display marker; the remedy lines they unblock; two active issues
 # that began in one build named once; the update type a KB-less source row states; and the missing-release detector
 # (telemetry only, keyed on the line's own branch). Adapter, writer and page explanation, offline.
-auxsays/scripts/tests/test_release_health_rows_beyond_cap.py = 36
+auxsays/scripts/tests/test_release_health_rows_beyond_cap.py = 45
 # The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
 # status authority (never "checked" for a refused source); in-suite mutants. Needs ruby + liquid.
 auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9

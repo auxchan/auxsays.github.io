@@ -168,12 +168,29 @@ def run() -> int:
         check("a refresh whose roll-up cuts nothing removes both fields",
               "official_issue_rows_beyond_display" not in front2 and "official_issue_list_complete" not in front2)
         wur.write_record(out, dict(rec))
-        no_rollup = mrh._record(source(), URL, "24H2", "26100.10251", "KB5140000", "2026-12-09T00:00:00Z",
-                                update_type="2026-12 D")
-        wur.write_record(out, dict(no_rollup))
+        same_body = {k: v for k, v in rec.items() if k not in (mrh.ROWS_BEYOND_FIELD, mrh.LIST_COMPLETE_FIELD)}
+        wur.write_record(out, same_body)
         front3 = read_front(path)
-        check("a refresh with no roll-up at all (status page missed) leaves the stored rows untouched",
-              front3.get("official_issue_rows_beyond_display") == rec[mrh.ROWS_BEYOND_FIELD], front3.keys())
+        check("a refresh that supplies no rows while the stored body still carries the roll-up leaves the rows "
+              "untouched",
+              front3.get("official_issue_rows_beyond_display") == rec[mrh.ROWS_BEYOND_FIELD]
+              and front3.get("official_issue_list_complete") is True, front3.keys())
+        superseded = mrh._record(source(), URL, "24H2", "26100.10251", "KB5140000", "2026-12-09T00:00:00Z",
+                                 update_type="2026-12 D")
+        wur.write_record(out, dict(superseded))
+        front4 = read_front(path)
+        check("a record refreshed without its roll-up (no longer the line's newest) drops the rows and the flag with "
+              "the body that cut them",
+              "more known issue" not in str(front4.get("official_patch_notes_body"))
+              and "official_issue_rows_beyond_display" not in front4
+              and "official_issue_list_complete" not in front4
+              and front4.get("official_active_issue_count") == rec["official_active_issue_count"], front4.keys())
+        check("the stored rows are kept only beside a body whose marker counts exactly those rows",
+              wur._body_cuts_rows(rec["body"], rec[mrh.ROWS_BEYOND_FIELD])
+              and not wur._body_cuts_rows(rec["body"], rec[mrh.ROWS_BEYOND_FIELD] * 2)
+              and not wur._body_cuts_rows(rec["body"].replace("Microsoft Release Health status (official) for ",
+                                                              "Status for "), rec[mrh.ROWS_BEYOND_FIELD])
+              and not wur._body_cuts_rows(superseded.get("body"), rec[mrh.ROWS_BEYOND_FIELD]))
         with tempfile.TemporaryDirectory() as tmp2:
             fresh = Path(tmp2)
             p6, _ = wur.write_record(fresh, dict(six))
@@ -237,6 +254,15 @@ def run() -> int:
         st_bad = pd.release_health_line_status(dict(bad), kb_builds)
         check(f"fails closed (cut short, 6 rows) when {label}",
               st_bad and len(st_bad["issues"]) == 6 and not st_bad["origins_complete"], st_bad and st_bad["issues"][-1:])
+    good_row = rec[mrh.ROWS_BEYOND_FIELD][0]
+    for label, row in (("a resolving KB is malformed", dict(good_row, resolving_kb="KB51")),
+                       ("an active row names a resolving KB", dict(good_row, state="active")),
+                       ("a row names a build without its KB", dict(good_row, originating_kb=""))):
+        check(f"the stored rows are refused when {label}",
+              pd.rows_beyond_display(dict(stored, **{mrh.ROWS_BEYOND_FIELD: [row]}), 1) is None,
+              pd.rows_beyond_display(dict(stored, **{mrh.ROWS_BEYOND_FIELD: [row]}), 1))
+    check("the well-formed stored row is read",
+          pd.rows_beyond_display(dict(stored), 1) is not None)
     ap_new = pd.known_issue_applicability(st_new, stored)
     ap_old = pd.known_issue_applicability(st_old, old)
     check("no issue is left 'unlisted' once the cut row is stored (1 before)",
@@ -266,6 +292,15 @@ def run() -> int:
           any("began in Build 26100.9457 (this build) as resolved by KB5132061 (Build 26100.9974)" in t
               for t in do_lines(p9457, st_new)) and not do_lines(p9457, st_old), do_lines(p9457, st_new))
 
+    def cited_fields(record: dict, status: dict) -> set[str]:
+        expl = pd.explanation(dict(record), line_status=status)
+        return {line.get("cites", {}).get("field") for slot in expl["slots"] for line in slot["lines"]
+                if line.get("basis") == pd.BASIS_LINE_STATUS and "began in" in line["text"]}
+    check("a line built from a cut row cites the stored identifiers, a displayed row cites the body",
+          cited_fields(p9457, st_new) == {mrh.ROWS_BEYOND_FIELD}
+          and cited_fields(p9974, st_new) == {"official_patch_notes_body"},
+          (cited_fields(p9457, st_new), cited_fields(p9974, st_new)))
+
     print("Missing-release detector (telemetry only)")
     newest = dict(stored)
     records = LINE + [newest]
@@ -280,9 +315,20 @@ def run() -> int:
     found_sib = gaps.missing_resolving_releases(no_fix + [sibling])
     check("a sibling line's record does not answer for this line (keyed on the line's own branch)",
           [f["kb"] for f in found_sib] == ["KB5132061"], found_sib)
-    only_origin = [r for r in records if r["target_kb"] != "KB5124008"]
+    # 26100.9711's row began at/after the line's oldest record (26100.9445) and its fix (KB5135566) is held, so only a
+    # check of ORIGINATING KBs could flag the missing KB5127648.
+    only_origin = [r for r in records if r["target_kb"] != "KB5127648"]
     check("an originating KB with no record is never flagged (only resolving KBs are checked)",
-          gaps.missing_resolving_releases(only_origin) == [])
+          gaps.missing_resolving_releases(only_origin) == [], gaps.missing_resolving_releases(only_origin))
+    # Without 26100.9445, 26100.9457 and 26100.9974 the line's oldest record is 26100.9711: the rows that began at 9445
+    # (fixed by KB5129195) and 9457 (fixed by KB5132061) predate it, and neither fix is held.
+    late = [r for r in records if r["target_build"] not in ("26100.9445", "26100.9457", "26100.9974")]
+    check("a fix for a row that began before the line's oldest record is an older gap: not flagged",
+          gaps.missing_resolving_releases(late) == [], gaps.missing_resolving_releases(late))
+    early = late + [LINE[0]]
+    check("the same rows are flagged once the line's oldest record is older than where they began",
+          sorted(f["kb"] for f in gaps.missing_resolving_releases(early)) == ["KB5129195", "KB5132061"],
+          gaps.missing_resolving_releases(early))
     check("an older gap is not a finding: the row with no originating build (resolved by KB5095093, no record) and "
           "rows that began before the line's oldest record are never flagged",
           "KB5095093" not in repr(gaps.missing_resolving_releases(records))
