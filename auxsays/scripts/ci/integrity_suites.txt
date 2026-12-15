@@ -1194,7 +1194,7 @@ auxsays/scripts/tests/test_acrobat_installer_listing.py = 32
 # installed over had those base builds counted against them. They now take the reference role; a build
 # the title names keeps its normal role, and an untitled post is unchanged. Inverse phrasings pinned.
 # The four stored rows this misattributed are withdrawn by audit (never re-attributed, never deleted).
-auxsays/scripts/tests/test_acrobat_install_matrix_role.py = 30
+auxsays/scripts/tests/test_acrobat_install_matrix_role.py = 31
 
 # --- one broken collector costs only its own product its cycle ---------------------------
 # Every collector registry entry is lazy: importing the runner, building the registry and declaring

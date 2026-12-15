@@ -92,6 +92,10 @@ def part_m() -> None:
                               "24.005.20400")
     check("M3 'Base version:' and 'Updated from:' lists are base lists too", not counted
           and reason == "version_named_but_reference_only", reason)
+    counted, reason = verdict(TITLE, "Base version: 24.004.20272 Updated from: 24.005.20400 Both fail.",
+                              "24.004.20272")
+    check("M3b a build listed only under 'Base version:' is not counted either", not counted
+          and reason == "version_named_but_reference_only", reason)
     counted, reason = verdict(TITLE, "Working: 25.001.20438, Failed updates - 24.005.20400; 24.005.20320",
                               "24.005.20320")
     check("M4 comma, semicolon and ' - ' separated items are list items", not counted
