@@ -786,16 +786,23 @@ jobs:
         # A product whose encrypted code could not be loaded was skipped by the collect step (its
         # evidence untouched, a not-collected health row written) while the others wrote back; the
         # collect step names those products in `lockbox_unavailable`, and this turns them red too,
-        # naming only the product ids.
+        # naming only the product ids. A product whose output was held back because it may hold
+        # readable locked code (`disclosure_hold`, written only when a disclosure check blocks) is
+        # failed the same way.
         if: >-
           ${{ always() && (steps.second_tier_promotion_reader.outputs.status == 'failed' ||
               steps.second_tier_promotion_pro.outputs.status == 'failed' ||
+              steps.collect.outputs.disclosure_hold != '' ||
               steps.collect.outputs.lockbox_unavailable != '') }}
         env:
           READER: ${{ steps.second_tier_promotion_reader.outputs.status }}
           PRO: ${{ steps.second_tier_promotion_pro.outputs.status }}
           LOCKED: ${{ steps.collect.outputs.lockbox_unavailable }}
+          HELD: ${{ steps.collect.outputs.disclosure_hold }}
         run: |
+          if [ -n "${HELD:-}" ]; then
+            echo "::error::Products held back because their output may contain readable locked code: ${HELD}. Their prior evidence is unchanged."
+          fi
           if [ -n "${LOCKED:-}" ]; then
             echo "::error::Products not collected because their code could not be loaded: ${LOCKED}. Their prior evidence is unchanged; the writeback step above shows what the other products wrote."
           fi

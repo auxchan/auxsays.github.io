@@ -287,6 +287,8 @@ def normalize_failure_reason(exc: Exception) -> str:
         # vocabulary; anything else (never expected) is reported as unspecified, never as text.
         code = getattr(exc, "code", None)
         return f"{LOCKBOX_UNAVAILABLE}:{code if code in _lockbox_codes() else 'unspecified'}"
+    if kind == "DisclosureHold":
+        return DISCLOSURE_HOLD
     if kind == "UnexpectedMutation":
         category = "unexpected_mutation"
     elif kind == "OwnershipViolation":
@@ -367,6 +369,112 @@ def _lockbox_recheck(mark: int) -> None:
         raise lockbox.LockboxError(code)
 
 
+# --- Readable locked code in a product's output ------------------------------------
+# Once a module is locked, nothing a collector writes or prints may carry it in readable form. Before a
+# product's transaction commits, what it added to its write surface, and the method-health rows, the
+# rejection-ledger rows and the payload part it returned (written or printed after the loop), are
+# scanned against fingerprints of the locked modules, built in memory from their decrypted source
+# (lib/lockbox_disclosure.py). A hit is reported as where only (a path, or the run log) and counted;
+# never which fingerprints or how many. It is report-only unless the trust file lists the
+# module in `disclosure_blocking`: then the product is rolled back as `disclosure_hold`, exactly like a
+# product whose code could not load (records byte-identical, a not-collected health row), named in the
+# `disclosure_hold` step output, and the workflow's last step fails the run. With nothing locked no
+# finder is installed, the scanner is never imported and none of this does anything.
+DISCLOSURE_HOLD = "disclosure_hold"
+DISCLOSURE_NOTE = ("Not collected: this run's output for this product was held back because it may contain "
+                   "readable locked code, so its evidence is unchanged.")
+_DISCLOSURE: list[Any] = []  # [fingerprints or None], built once per process
+
+
+class DisclosureHold(Exception):
+    """A product's output matched locked code whose disclosure hits hold output. Carries no text."""
+
+
+def _disclosure_fingerprints() -> Any:
+    lockbox = _lockbox()
+    finder = lockbox.active_finder() if lockbox is not None else None
+    if finder is None:
+        return None
+    if not _DISCLOSURE:
+        from lib import lockbox_disclosure as disclosure
+        modules, _unreadable = disclosure.finder_modules(finder, SCRIPT_DIR)
+        fp = None
+        if modules:
+            # Baseline: the checked-out commit, public already, so a module's fixed labels and lines that
+            # earlier runs wrote into records are not reported again; only what this run adds is new.
+            own = {"auxsays/scripts/" + m[1] for m in modules}
+            fp = disclosure.Fingerprints(modules, disclosure.checkout_baseline(REPO_ROOT.resolve().parent, own),
+                                         finder.disclosure_blocking(), shadow=finder.shadow - finder.locked)
+        _DISCLOSURE.append(fp)
+    return _DISCLOSURE[0]
+
+
+def _check_disclosure(product_id: str, txn, results: list[dict[str, Any]], hits: list[str]) -> None:
+    """Scan what this product added to its write surface and what it returned (health rows, the ledger
+    rows built from them, the payload part printed to the log); append each hit's log line to ``hits``.
+    Raises DisclosureHold when any hit belongs to a module whose hits hold output, and when the check
+    itself fails while any module's hits hold output (fail closed); report-only, a failure is a warning."""
+    try:
+        _scan_surface(product_id, txn, results, hits)
+    except DisclosureHold:
+        raise
+    except Exception as exc:  # noqa: BLE001 -- the type name only, never the message
+        finder = _lockbox().active_finder() if _lockbox() is not None else None
+        blocking = bool(finder is not None and finder.disclosure_blocking())
+        print(f"::warning title=Disclosure check could not run::{product_id}: {type(exc).__name__}", flush=True)
+        if blocking:
+            raise DisclosureHold() from None
+
+
+def _repo_rel(path: Path) -> str:
+    """Repository-relative (REPO_ROOT is the site directory, one below the repository root); the file
+    name alone for a path outside it."""
+    try:
+        return Path(path).resolve().relative_to(REPO_ROOT.resolve().parent).as_posix()
+    except ValueError:
+        return Path(path).name
+
+
+def _scan_surface(product_id: str, txn, results: list[dict[str, Any]], hits: list[str]) -> None:
+    fp = _disclosure_fingerprints()
+    if fp is None:
+        return
+    from lib import lockbox_disclosure as disclosure
+    found_at: list[tuple[str, Any]] = []
+    for path in sorted(txn.declared_mutations()):
+        rel = _repo_rel(path)
+        if fp.excluded(rel) or not Path(path).is_file():
+            continue
+        after = disclosure.text_of(Path(path).read_bytes())
+        if after is None:  # too large to read: the check cannot say it is clean (fails closed when blocking)
+            raise RuntimeError("unreadable")
+        before_bytes = txn.baseline_bytes(path)
+        before = disclosure.text_of(before_bytes) if before_bytes is not None else None
+        found_at.append((rel, fp.scan_file_change(rel, before, after)))
+    # What the product returned reaches public files and the log after the loop: its method-health rows
+    # (evidence_method_health.yml), the rejection-ledger rows built from them, and the payload part
+    # printed to the run log. The checked-out commit is the baseline, as for the files above.
+    rows = [row for item in results or () if isinstance(item, dict)
+            for row in (item.get("method_health") or []) if isinstance(row, dict)]
+    ledger_rows = rejection_ledger.rows_from_health(rows, run_id=rejection_ledger.run_id_from_env(),
+                                                    run_date=rejection_ledger.today_utc())
+    for where, doc in ((_repo_rel(collector_base.METHOD_HEALTH_PATH), rows),
+                       (_repo_rel(rejection_ledger.LEDGER_PATH), ledger_rows),
+                       ("run log", log_safe(results))):
+        found_at.append((where, fp.scan_lines(disclosure.value_lines(doc))))
+    hold = False
+    for where, found in found_at:
+        if found:
+            hit = fp.hit(where, "", found)
+            hold = hold or hit.blocking
+            line = disclosure.report_line(hit)
+            hits.append(f"{product_id}: {line}")
+            print(f"::warning title=Readable locked code in collected output "
+                  f"({'held back' if hit.blocking else 'report-only'})::{product_id}: {line}", flush=True)
+    if hold:
+        raise DisclosureHold()
+
+
 def _locked_code_rows(product_id: str, reason: str, existing: list[dict[str, Any]], now: str) -> list[dict[str, Any]]:
     """One fresh `broken` row per patch this product has active method health for, in file order."""
     patches: list[tuple[str, str]] = []
@@ -380,7 +488,8 @@ def _locked_code_rows(product_id: str, reason: str, existing: list[dict[str, Any
     return [collector_base.method_health_row(
         product_id=product_id, update_version=version, target_build=build, method_id=LOCKED_CODE_METHOD,
         source_type="collection_runner", status="broken", candidates_found=0, accepted_reports=0,
-        rejected_reports=0, blocked_reason=reason, last_run=now, notes=LOCKED_CODE_NOTE)
+        rejected_reports=0, blocked_reason=reason, last_run=now,
+        notes=DISCLOSURE_NOTE if reason == DISCLOSURE_HOLD else LOCKED_CODE_NOTE)
         for version, build in patches]
 
 
@@ -435,6 +544,10 @@ def _validate_ownership(product_id: str, txn, results: list[dict[str, Any]]) -> 
 
 
 def _emit_github_annotation(product_id: str, reason: str) -> None:
+    if reason == DISCLOSURE_HOLD:
+        print(f"::error title=Product output held back (not collected; evidence unchanged)::{product_id}: {reason}",
+              flush=True)
+        return
     if reason.startswith(LOCKBOX_UNAVAILABLE + ":"):
         # An error, not a warning: this product was not collected at all, and the run will be failed
         # once the healthy products are written back. Only the product id and the code are printed.
@@ -450,7 +563,8 @@ def _lockbox_unavailable_ids(per_collector: list[dict[str, Any]]) -> list[str]:
             if not c["ok"] and str(c["failure_reason"] or "").startswith(LOCKBOX_UNAVAILABLE + ":")]
 
 
-def _write_github_outputs(outcome: str, writeback_eligible: bool, lockbox_unavailable: list[str] | None = None) -> None:
+def _write_github_outputs(outcome: str, writeback_eligible: bool, lockbox_unavailable: list[str] | None = None,
+                          disclosure_held: list[str] | None = None) -> None:
     out_path = os.environ.get("GITHUB_OUTPUT")
     if out_path:
         try:
@@ -459,12 +573,14 @@ def _write_github_outputs(outcome: str, writeback_eligible: bool, lockbox_unavai
                 handle.write(f"writeback_eligible={'true' if writeback_eligible else 'false'}\n")
                 # Product ids only (the workflow's last step fails the run when this is not empty).
                 handle.write(f"lockbox_unavailable={','.join(lockbox_unavailable or [])}\n")
+                if disclosure_held:  # written only when a product was held back
+                    handle.write(f"disclosure_hold={','.join(disclosure_held)}\n")
         except OSError:
             pass
 
 
 def _write_github_summary(outcome: str, writeback_eligible: bool, per_collector: list[dict[str, Any]],
-                          runtime: dict[str, Any] | None = None) -> None:
+                          runtime: dict[str, Any] | None = None, disclosure_hits: list[str] | None = None) -> None:
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not summary_path:
         return
@@ -488,6 +604,10 @@ def _write_github_summary(outcome: str, writeback_eligible: bool, per_collector:
             if locked:
                 h.write(f"- Product code could not be loaded, so these were NOT collected (their method health "
                         f"says so; the run is marked failed after writeback): **{', '.join(locked)}**\n")
+            if disclosure_hits:  # where only: product and path, never what matched or how much
+                h.write(f"- Readable locked code found in collected output: **{len(disclosure_hits)}** file(s)\n")
+                for line in disclosure_hits:
+                    h.write(f"  - {line}\n")
             h.write("\n| Collector | Result | Runtime (s) | Methods | Accepted | Rejected | Health rows | Reason |\n")
             h.write("|---|---|---|---|---|---|---|---|\n")
             for c in per_collector:
@@ -570,8 +690,16 @@ def main(argv: list[str] | None = None) -> int:
     product_results: list[dict[str, Any]] = []
     per_collector: list[dict[str, Any]] = []
     method_health: list[dict[str, Any]] = []
+    disclosure_hits: list[str] = []  # where readable locked code was found (product and path only)
     succeeded_any = False
     hard_abort = False  # a rollback failure leaves the tree in an unknown state -> refuse writeback
+    if context.write:
+        # Fingerprint the locked modules before any product runs, so a module that cannot be read here
+        # is never charged to a product (each product's own check reports a failure to build them).
+        try:
+            _disclosure_fingerprints()
+        except Exception:  # noqa: BLE001
+            pass
     run_started = time.monotonic()
     for product_id in product_ids:
         # Run-level reserve: once the run collection deadline is spent, stop STARTING new collectors so
@@ -622,6 +750,7 @@ def main(argv: list[str] | None = None) -> int:
                 # SEMANTIC OWNERSHIP (Part D): a collector may only own its product's records,
                 # evidence, and method-health; a violation rolls back the whole transaction.
                 _validate_ownership(product_id, txn, results)
+                _check_disclosure(product_id, txn, results, disclosure_hits)
         except GitUnavailable as exc:
             ok = False
             hard_abort = True  # git-detection unavailable -> unsafe -> refuse writeback for the run
@@ -703,8 +832,10 @@ def main(argv: list[str] | None = None) -> int:
     ledger_rows_total = 0
     ledger_error = ""
     lockbox_unavailable = _lockbox_unavailable_ids(per_collector)
+    disclosure_held = [c["product_id"] for c in per_collector
+                       if not c["ok"] and c["failure_reason"] == DISCLOSURE_HOLD]
     unavailable_reasons = {c["product_id"]: c["failure_reason"] for c in per_collector
-                           if c["product_id"] in lockbox_unavailable}
+                           if c["product_id"] in lockbox_unavailable or c["product_id"] in disclosure_held}
     if context.write and method_health:
         method_health_changed, method_health_total, _rows = upsert_method_health(method_health)
         # One bounded ledger row per rejected candidate, derived from the SAME health rows
@@ -736,8 +867,8 @@ def main(argv: list[str] | None = None) -> int:
 
     runtime = {"total_runtime_s": total_runtime_s, "attempted": attempted,
                "completed": completed, "failed": len(failed)}
-    _write_github_outputs(outcome, writeback_eligible, lockbox_unavailable)
-    _write_github_summary(outcome, writeback_eligible, per_collector, runtime)
+    _write_github_outputs(outcome, writeback_eligible, lockbox_unavailable, disclosure_held)
+    _write_github_summary(outcome, writeback_eligible, per_collector, runtime, disclosure_hits)
 
     payload = {
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
@@ -766,6 +897,9 @@ def main(argv: list[str] | None = None) -> int:
         "rejection_ledger_rows_total": ledger_rows_total,
         "rejection_ledger_error": ledger_error,
     }
+    if _DISCLOSURE and _DISCLOSURE[0] is not None:  # only when something locked was fingerprinted
+        payload["disclosure_hits"] = len(disclosure_hits)
+        payload["disclosure_hold"] = disclosure_held
     # Printed into the public run log. Each collector returns its own free-form result dicts, so a
     # stored report title or excerpt riding along in one is removed here, at the one place they are
     # all printed (G66, lib.log_redaction). None carries one today; this keeps it that way.
