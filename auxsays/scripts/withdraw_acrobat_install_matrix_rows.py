@@ -65,19 +65,35 @@ def refused_rows(rows: list[dict], tracked_for=None) -> list[tuple[dict, str, st
     cache: dict[str, list[str]] = {}
     out: list[tuple[dict, str, str]] = []
     for row in rows:
-        pid = str(row.get("product_id") or "")
-        if pid not in ACROBAT or row.get("counted") is not True:
+        if row.get("counted") is not True:
             continue
-        version = str(row.get("update_version") or "").strip()
-        if not version:
-            continue
-        text, title = stored_post(row)
-        if pid not in cache:
-            cache[pid] = list(tracked_for(pid))
-        role = collector._target_role(text, pid, version, cache[pid], title=title)
-        if role.vetoes and role.basis == MATRIX_BASIS:
-            out.append((row, REASON, role.excerpt))
+        excerpt = _rule_excerpt(row, cache, tracked_for)
+        if excerpt is not None:
+            out.append((row, REASON, excerpt))
     return out
+
+
+def _rule_excerpt(row: dict, cache: dict[str, list[str]], tracked_for) -> str | None:
+    pid = str(row.get("product_id") or "")
+    version = str(row.get("update_version") or "").strip()
+    if pid not in ACROBAT or not version:
+        return None
+    text, title = stored_post(row)
+    if pid not in cache:
+        cache[pid] = list(tracked_for(pid))
+    role = collector._target_role(text, pid, version, cache[pid], title=title)
+    return role.excerpt if role.vetoes and role.basis == MATRIX_BASIS else None
+
+
+def withdrawn_by_this_audit(rows: list[dict], tracked_for=None) -> list[dict]:
+    """Stored rows that stopped counting through THIS audited withdrawal: the row carries this tool's reason
+    AND the rule, re-decided now on the stored row, still gives its credited build the base role. Another
+    audit's evidence-loss check uses this to tell this withdrawal from an unaudited loss."""
+    tracked_for = tracked_for or collector._tracked_versions
+    cache: dict[str, list[str]] = {}
+    return [row for row in rows
+            if row.get("counted") is not True and str(row.get("exclusion_reason") or "") == REASON
+            and _rule_excerpt(row, cache, tracked_for) is not None]
 
 
 def main(argv: list[str] | None = None) -> int:

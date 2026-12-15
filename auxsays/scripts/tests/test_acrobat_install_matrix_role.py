@@ -233,6 +233,13 @@ def part_w() -> None:
           and all(r.get("counted") is False and r.get("exclusion_reason") == tool.REASON for r in fixed))
     check("W6 no counted Acrobat row in the committed store is left for the rule to withdraw",
           tool.refused_rows(live) == [])
+    other = [dict(r, exclusion_reason="not_a_real_issue_report") for r in fixed]
+    undecided = [dict(r, counted=False, exclusion_reason=tool.REASON) for r in live
+                 if str(r.get("product_id") or "").startswith("adobe-acrobat") and r.get("counted") is True][:20]
+    check("W7 the four are recognised as this audit's withdrawals; the same rows under another reason, or rows "
+          "the rule does not decide carrying this reason, are not",
+          len(tool.withdrawn_by_this_audit(fixed)) == 4 and tool.withdrawn_by_this_audit(other) == []
+          and len(undecided) == 20 and tool.withdrawn_by_this_audit(undecided) == [])
 
 
 def run() -> int:
