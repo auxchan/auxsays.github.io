@@ -3823,6 +3823,156 @@ rejections:
   first_seen: '2026-12-11'
   last_seen: '2026-12-11'
 - product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-2019-012-20034-will-not-launch-in-windows-10-1709-or-1809-1517690
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-19-012-20034-cpu-hang-1517665
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-19-012-20034-cannot-open-pdfs-in-ie-11-1517848
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-19-012-20034-intermittant-freezing-with-save-as-1517648
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-2019-012-20034-very-slow-on-start-1518085
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/attach-pdf-to-email-broken-in-reader-dc-2019-012-20034-1517740
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/cannot-send-email-through-outlook-version-2019-012-20034-1517960
+  reason: missing_product_attribution
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/disabling-e-mail-pop-up-window-in-acrobat-reader-version-19-012-20034-1517974
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/error-while-using-reader-dc-version-19-012-20034-1518323
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/request-looking-for-acrobatdcupd1901220034-incr-msp-19-012-20034-1629157
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/how-to-customise-acrobat-pro-dc-19-when-using-named-user-licensing-675979
+  reason: missing_exact_patch_version_match
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/update-19-012-20034-already-installed-676084
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acobat-dc-2019-012-20034-slow-opening-simple-screenshot-1237145
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-2019-loses-detection-method-in-sccm-after-check-for-update-is-run-1241829
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
+  update_version: 19.012.20034
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/build-19-012-20034-windows-10-error-0-521-a-work-around-1238218
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-pro
   update_version: 19.012.20035
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -6661,7 +6811,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -6791,7 +6941,7 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -12233,6 +12383,146 @@ rejections:
   first_seen: '2026-12-06'
   last_seen: '2026-12-06'
 - product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/523-523-error-since-update-to-2019-021-20047-1518477
+  reason: missing_product_attribution
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-text-properties-not-showing-1518648
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-update-19-021-20047-failures-error-2762-1518486
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/bug-adobe-reader-home-recent-tab-bug-1518872
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/funktion-zum-anhaengen-an-e-mail-funktioniert-nicht-acrobat-19-021-20047-1518476
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/ipm-disabled-but-still-being-shown-ipm-in-19-021-20047-1518482
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/request-for-exe-file-for-adobe-acrobat-reader-2019-021-20047-1518788
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/unable-to-disable-welcome-to-adobe-acrobat-screen-and-get-app-with-new-version-19-021-20047-1518676
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/unable-to-disable-welcome-to-adobe-reader-dc-since-upgrade-to-19-021-20047-1518737
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-reader-dc-19-021-20047-sporadic-display-issue-on-dual-screen-citrix-session-1242282
+  reason: version_named_but_rollback_target
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-rendering-an-image-1264903
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/random-grey-pages-in-dc-2019-021-20047-1242928
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/send-file-icon-not-displaying-on-file-tools-toolbar-acrobat-pro-2019-021-20047-since-10-15-2019-1240581
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/sticky-notes-outside-page-since-acrobat-dc-19-021-20047-48-49-1240916
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -12342,6 +12632,166 @@ rejections:
   run_id: 47460734542-1
   first_seen: '2026-12-05'
   last_seen: '2026-12-05'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-stealing-focus-from-full-screen-applications-games-for-no-apparent-reason-1518667
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/fond-bleu-apres-conversion-de-word-en-pdf-1518721
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/problem-with-sticky-note-tooltip-text-1518691
+  reason: missing_exact_patch_version_match
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/reader-dc-cannot-suppress-make-reader-my-default-pdf-application-1518600
+  reason: missing_exact_patch_version_match
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/screen-turns-to-black-and-white-dots-using-adobe-acrobat-reader-dc-19-21-20049-1518782
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/silent-install-of-adobe-reader-dc-2019-021-20049-1518817
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/version-2019-021-20049-issue-with-2-monitors-1518679
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-2019-021-20049-on-mac-os-catalina-10-15-1-combine-files-not-working-1241357
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-attempting-to-create-pdf-using-microsoft-office-365-1241427
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-sharepoint-opendocuments-components-missing-1242105
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-message-redact-sanitize-and-remove-hidden-information-are-not-supported-for-this-file-1249842
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/export-pdf-to-ms-word-work-on-some-and-not-others-1241382
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/firma-digital-ventana-para-seleccionar-certificado-no-abre-1289738
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/licenses-versions-and-support-due-date-1254869
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/not-able-to-install-the-acrobat-dc-19-21-20049-getting-error-new-version-is-already-installed-1242095
+  reason: wrong_product
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-run-the-installer-for-adobe-acrobat-reader-dc-version-2019-021-20049-1240943
+  reason: not_a_real_issue_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -16571,7 +17021,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -16811,7 +17261,7 @@ rejections:
   reason: wrong_product
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-15'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -18187,6 +18637,26 @@ rejections:
   target_build: '22631.6491'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6491'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6491'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -18422,6 +18892,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6494'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6494'
@@ -18672,6 +19152,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6495'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -18927,6 +19417,16 @@ rejections:
   target_build: '22631.6649'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6649'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -19177,6 +19677,16 @@ rejections:
   target_build: '22631.6783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -19427,6 +19937,16 @@ rejections:
   target_build: '22631.6936'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6936'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -19672,6 +20192,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7079'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7079'
@@ -23737,6 +24267,26 @@ rejections:
   target_build: '26100.7623'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7623'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7623'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -23977,6 +24527,16 @@ rejections:
   target_build: '26100.7627'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7627'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -24227,6 +24787,16 @@ rejections:
   target_build: '26100.7628'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7628'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -24477,6 +25047,16 @@ rejections:
   target_build: '26100.7705'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7705'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -24727,6 +25307,16 @@ rejections:
   target_build: '26100.7840'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7840'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -24977,6 +25567,16 @@ rejections:
   target_build: '26100.7922'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7922'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -25227,6 +25827,16 @@ rejections:
   target_build: '26100.8037'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8037'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -25477,6 +26087,16 @@ rejections:
   target_build: '26100.8039'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8039'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -25727,6 +26347,16 @@ rejections:
   target_build: '26100.8116'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8116'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -25972,6 +26602,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8117'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8117'
@@ -26227,6 +26867,16 @@ rejections:
   target_build: '26100.8246'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -26477,6 +27127,16 @@ rejections:
   target_build: '26100.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -26722,6 +27382,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8457'
@@ -32087,6 +32757,26 @@ rejections:
   target_build: '26200.7623'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7623'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7623'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -32327,6 +33017,16 @@ rejections:
   target_build: '26200.7627'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7627'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -32577,6 +33277,16 @@ rejections:
   target_build: '26200.7628'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7628'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -32827,6 +33537,16 @@ rejections:
   target_build: '26200.7705'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7705'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -33077,6 +33797,16 @@ rejections:
   target_build: '26200.7840'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7840'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -33327,6 +34057,16 @@ rejections:
   target_build: '26200.7922'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7922'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -33577,6 +34317,16 @@ rejections:
   target_build: '26200.8037'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8037'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -33827,6 +34577,16 @@ rejections:
   target_build: '26200.8039'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8039'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -34077,6 +34837,16 @@ rejections:
   target_build: '26200.8116'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8116'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -34322,6 +35092,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8117'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8117'
@@ -34577,6 +35357,16 @@ rejections:
   target_build: '26200.8246'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -34827,6 +35617,16 @@ rejections:
   target_build: '26200.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -35072,6 +35872,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8457'
@@ -39187,6 +39997,16 @@ rejections:
   target_build: '28000.1575'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1575'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -39437,6 +40257,16 @@ rejections:
   target_build: '28000.1643'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1643'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -39687,6 +40517,16 @@ rejections:
   target_build: '28000.1719'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1719'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -39932,6 +40772,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1764'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1764'
@@ -40187,6 +41037,16 @@ rejections:
   target_build: '28000.1836'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1836'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -40437,6 +41297,16 @@ rejections:
   target_build: '28000.1896'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1896'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
@@ -40682,6 +41552,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2113'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49419429960-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-15'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2113'

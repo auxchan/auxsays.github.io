@@ -154970,3 +154970,146 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-19-021-20049-adobe-community-bug-report-https-community-adobe-com-questions-624-adobe-reader-dc-2019-021-20049-676311
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20049
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/adobe-reader-dc-2019-021-20049-676311
+  parent_title: Adobe Reader DC 2019.021.20049
+  report_title: Adobe Reader DC 2019.021.20049
+  report_text_excerpt: Adobe Reader DC 2019.021.20049 I have an incident where by my Enterprise users had there Adobe Reader DC automatically update to version 2019.021.20049, after the update all our devices can not open Adobe Acrobat Reader DC at all, once the auto update for v49 happened none of...
+  captured_at: '2026-12-14T23:49:29Z'
+  source_date: '2019-10-28'
+  target_release_date: '2019-10-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20049
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3899db5a8ce1272bb7f8fe83da3f557a889c6b689395e88221bb2b2e22bf8131
+  title_dedup_sha256: 6329107cbc871ce6223c5c8f0a899c67b5451cd70978132b313968a9fd069028
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20047-adobe-community-bug-report-https-community-adobe-com-questions-12-opening-pdfs-via-double-click-on-dfs-shares-on-windows-10
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20047
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/opening-pdfs-via-double-click-on-dfs-shares-on-windows-10-does-not-work-if-reader-is-already-running-1518461
+  parent_title: Opening PDFs via double-click on DFS shares on Windows 10 does not work if Reader is already running
+  report_title: Opening PDFs via double-click on DFS shares on Windows 10 does not work if Reader is already running
+  report_text_excerpt: 'Opening PDFs via double-click on DFS shares on Windows 10 does not work if Reader is already running Adobe Acrobat Reader DC Version: 2019.021.20047 Workstation operating system: Windows 10 Pro 64bit 1903 (Build 18362.388) Fileserver operating system: Windows Server 2019 DC...'
+  captured_at: '2026-12-14T23:49:29Z'
+  source_date: '2019-10-15'
+  target_release_date: '2019-10-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20047
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 14daced27fd6b906d8569e20f8a60a00d5af4ce4bd3ca9480c81306efef11bbd
+  title_dedup_sha256: 838833dcc574bf7514a48d6f1075ee9eb3ef57eeeb230df4e0344ec58c1f46bf
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14336
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14336
+  parent_title: OBS reports one memory leak on shutdown after automatically updating services.json at startup
+  report_title: OBS reports one memory leak on shutdown after automatically updating services.json at startup
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/ScxToDvaLXBrZwCH ### OBS Studio Crash Log URL _No response_ ### Expected Behavior On a fresh installation of OBS Studio, if I let OB'
+  captured_at: '2026-12-15T01:02:42Z'
+  source_date: '2026-12-15'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 608bf8a7b66c019a64affc31ed895ee64f1ad1349ecfab5a57950105fd97e0c9
+  title_dedup_sha256: e94c8c105593db31edc89e0c8b904d9712cb13856b500530f42f34748b9bf325
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14334
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14334
+  parent_title: GIFs that are renamed PNGs make OBS unusable
+  report_title: GIFs that are renamed PNGs make OBS unusable
+  report_text_excerpt: '10 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/3d8Tfwk3vnmkCdSw ### OBS Studio Crash Log URL _No response_ ### Expected Behavior GIF should be successfully added to the scene. ###'
+  captured_at: '2026-12-15T01:02:42Z'
+  source_date: '2026-12-14'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 53178164106d9a56578dc56c5607444da62b3be56bc889d0e872fe21c5e279eb
+  title_dedup_sha256: 0cc10efae3e1a9407cef78e93106b319fbb57d991393945446ce9fe4394ffac9
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
+- id: obs-studio-32-2-2-obs-forum-thread-196156
+  product_id: obs-studio
+  update_version: 32.2.2
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/nvidia-audio-effects-noise-removal-filter-is-broken-after-restarting-obs.196156/
+  parent_title: NVIDIA Audio Effects noise removal filter is broken after restarting OBS
+  report_title: NVIDIA Audio Effects noise removal filter is broken after restarting OBS
+  report_text_excerpt: 'OBS-Version: 32.2.2 Windows Version: Windows 11 Pro, 25H2 Windows Build: 26200.9168 GPU: RTX 4060ti with 8 GB VRAM CPU: AMD Ryzen 5 5500 NVIDIA Audio Effects Version: 1.6.1.2 NVIDIA Video FX Version: 0.7'
+  captured_at: '2026-12-15T01:09:20Z'
+  source_date: '2026-08-20'
+  patch_version_matched: true
+  matched_version: 32.2.2
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 1e3dca0a50f196c8b685dde604d722992d50f60e88fa7fcded96c140803d1ca5
+  title_dedup_sha256: 14d88b9f40a76e8b1fbae608650f3033668a32765919374d941cf8797c9aee53
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
