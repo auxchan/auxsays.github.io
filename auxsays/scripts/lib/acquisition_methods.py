@@ -416,7 +416,7 @@ METHODS: list[dict[str, Any]] = [
         "blind_spots": [
         "test_premiere_source_truth.py exercises this fallback offline (a frozen page of the pinned announcement's shape behind a frozen HelpX 403); before it, no test reached fetch()'s prose path",
         "Because the page is a forum thread, replies below the vendor post are on the same URL; only the end markers keep them out of the body",
-        "Board discovery reads page 1 of the board only (25 topics, ordered by last activity): a release post with no recent reply can fall to page 2 before the first run after it is posted; 26.2.2 (topic 1560755) is already on page 2 and stays reachable only through the pin",
+        "Board discovery reads page 1 of the board only (25 topics, ordered by last activity): a release post with no recent reply can fall to page 2 before the first run after it is posted; 26.2.2 (topic 1560755) is not on page 1 of the 2026-12-16 capture and stays reachable only through the pin",
         "Discovery creates records and never refreshes them: a discovered record's last-checked time does not advance after it is created",
     ],
         "failure_modes": [

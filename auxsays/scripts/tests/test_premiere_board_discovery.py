@@ -120,6 +120,8 @@ PIN_HTML = ("<html><head><title>What&#039;s New in Adobe Premiere 26.2.2 – May
             "</head><body><div class=\"post\">We've just released Premiere 26.2.2. This update fixes a "
             "critical issue that impacted general stability. Like Reply Subscribe</div></body></html>")
 HELPX_OK_HTML = "<html><body><h2>May 2026 (version 26.2.2)</h2><p>Fixed a hang.</p></body></html>"
+# HelpX answering with a release heading the parser cannot date: an extraction break, not a quiet page.
+HELPX_UNDATED_HTML = "<html><body><h2>Premiere version 26.9</h2><p>Fixed a hang.</p></body></html>"
 
 RELEASE_IDS = {"1655028", "1641187", "1552341", "1628369", "1557825"}
 # Board page-1 posts that are NOT release posts: notices, feature tours, tips, beta and plan posts.
@@ -239,6 +241,11 @@ def section_l_listing() -> None:
     check("L9 the 26.2.2 slug is release-shaped (it is reachable through the pin, not page 1)",
           adobe.slug_is_release_shaped("what-s-new-in-adobe-premiere-26-2-2-may-2026")
           and "1560755" not in ids)
+    tails = ["welcome-to-adobe-premiere-27-0-known-issues", "what-s-new-in-adobe-premiere-26-3-june-2026-known-issues"]
+    check("L10 the slug prefilter is anchored at its end: a release slug with a trailing tail is not release-shaped",
+          not any(adobe.slug_is_release_shaped(s) for s in tails)
+          and adobe.slug_is_release_shaped("welcome-to-adobe-premiere-27-0"),
+          str([s for s in tails if adobe.slug_is_release_shaped(s)]))
 
 
 def section_t_gates() -> None:
@@ -264,6 +271,7 @@ def section_t_gates() -> None:
         "Find Effects Faster with the Updated Effects Panel in Adobe Premiere 27.0",
         "What's New in Adobe Premiere 26.3",
         "Welcome to Adobe Premiere 27.0! Known issues",
+        "What's New in Adobe Premiere 26.3 - June 2026 Known Issues",
         "Re: Welcome to Adobe Premiere 27.0!",
     ]
     bad = [t for t in negatives if adobe.release_title_version(t)]
@@ -365,8 +373,12 @@ def section_f_adapter() -> None:
     check("F10 the HelpX refusal is still reported as the primary's error", "HTTP 403" in str(probe.get("primary_source_error")))
     check("F11 26.0 was listed but never captured through getTopics: reported, not invented, not dropped silently",
           "1552341" in str(probe.get("discovery_error")) and "26.0" not in recs, str(probe.get("discovery_error")))
-    leaked = [v for v, r in recs.items() if "members/" in json.dumps(r) or "Kevin" in json.dumps(r)]
-    check("F12 no record carries an author's identity", not leaked, str(leaked))
+    leaked = [v for v, r in recs.items()
+              if any(token in json.dumps(r) for token in ('"author"', "members/", '"userId"', '"firstPost"'))]
+    extra_author_fields = sorted({k for t in TOPICS for k in ((t.get("firstPost") or {}).get("author") or {})}
+                                 - {"userTitle", "rank"})
+    check("F12 no record carries an author's identity, and the fixture keeps only the author's role fields",
+          not leaked and not extra_author_fields, str((leaked, extra_author_fields)))
 
     # 26.0 hydrated (synthetic copy of the 27.0 record with 26.0's identity): created with its own date.
     t26 = copy.deepcopy(TOPICS_BY_ID["1655028"])
@@ -440,6 +452,24 @@ def section_f_adapter() -> None:
           and again_probe["discovery"].get("excluded", {}).get("version_already_produced") == 1,
           str(again_probe.get("discovery")))
 
+    capped_source = premiere_source()
+    capped_source["ingestion"]["board_discovery"]["max_release_topics"] = 2
+    capped = Transport()
+    _capped_records, capped_probe = run_fetch(capped, capped_source)
+    capped_calls = [c["url"] for c in capped.discovery_calls()]
+    capped_ids = capped_calls[1].split("?", 1)[1].split("&") if len(capped_calls) > 1 else []
+    check("F24 max_release_topics caps the getTopics ids; the overflow is counted, not silently dropped",
+          len(capped_ids) == 2 and capped_probe["discovery"].get("release_shaped_beyond_cap") == 3,
+          str((capped_ids, capped_probe.get("discovery"))))
+
+    hidden, hidden_probe = run_fetch(Transport(helpx=HELPX_UNDATED_HTML))
+    check("F25 HelpX answers but its parser matches nothing: discovery's records do not hide it -- the "
+          "mismatch is kept and reported as the primary's error",
+          [r["version"] for r in hidden] == ["27.0", "26.5", "26.3", "26.2"]
+          and hidden_probe.get("extraction_mismatch") is True
+          and "extraction mismatch" in str(hidden_probe.get("primary_source_error")),
+          str((hidden_probe.get("extraction_mismatch"), hidden_probe.get("primary_source_error"))))
+
 
 # ---------------------------------------------------------------------------------------------------
 def _seed(td: Path) -> Path:
@@ -505,8 +535,10 @@ def section_w_end_to_end() -> None:
         front_after = _front(out / RECORD_2622.name)
         check("W5 26.2.2 keeps its file name and its publication date (the pin refreshed it, nothing re-dated it)",
               after.get("26.2.2") == [RECORD_2622.name]
-              and front_after.get("update_published_at") == front_2622.get("update_published_at"),
-              str((after.get("26.2.2"), front_after.get("update_published_at"))))
+              and front_after.get("update_published_at") == front_2622.get("update_published_at")
+              and [(r.get("record_id"), r.get("action")) for r in result.get("refreshed") or []]
+              == [(PRODUCTION_RECORD_ID, "freshness-updated")],
+              str((after.get("26.2.2"), front_after.get("update_published_at"), result.get("refreshed"))))
         f27 = _front(out / "2026-11-10-premiere-pro-27-0.md")
         check("W6 the 27.0 record: version 27.0, published 2026-11-10, sourced to its own announcement",
               str(f27.get("update_version")) == "27.0" and str(f27.get("update_published_at")).startswith("2026-11-10")
@@ -570,6 +602,24 @@ def section_w_end_to_end() -> None:
         label = shs.status_for(premiere_source(), bad_state["sources"]["adobe-premiere-pro"], "")
         check("W16 the source-health snapshot names the discovery failure, not a primary failure",
               label == ("Partial", "Release discovery failed; newer releases may be missing"), str(label))
+
+        hid_state: dict = {}
+        hid = _run(out, hid_state, Transport(topics=TOPICS + [t26], helpx=HELPX_UNDATED_HTML))
+        hid_bucket = hid_state["sources"]["adobe-premiere-pro"]
+        hid_rows = H.source_rows(hid_state, [premiere_source()], [hid], [], already_persisted=True)
+        check("W17 HelpX answers with nothing the parser can date and the board answers: partial (parser_error), "
+              "never success / healthy / 'Fetch succeeded.'",
+              hid.get("status") == "partial" and hid_bucket.get("status") == "partial"
+              and hid_bucket.get("primary_source_error_type") == "parser_error"
+              and "Fetch succeeded" not in str(hid_bucket.get("last_health_note"))
+              and hid_rows[0]["status"] == "partial",
+              str((hid.get("status"), hid_bucket.get("status"), hid_bucket.get("primary_source_error_type"),
+                   hid_bucket.get("last_health_note"))))
+        gone_state: dict = {}
+        _run(out, gone_state, Transport(helpx=HELPX_UNDATED_HTML, board=None))
+        check("W18 the same HelpX page with the board down: broken, as before discovery existed",
+              gone_state["sources"]["adobe-premiere-pro"].get("status") == "broken",
+              str(gone_state["sources"]["adobe-premiere-pro"].get("status")))
 
 
 def section_r_registry() -> None:

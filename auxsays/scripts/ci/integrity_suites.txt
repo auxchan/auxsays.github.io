@@ -881,7 +881,7 @@ auxsays/scripts/tests/test_premiere_source_truth.py = 49
 # getTopics request), replayed offline from trimmed captures. Pins the anchored title and vendor gates,
 # the UTC creation day, create-only writes (no duplicate, refresh or re-date of 26.2 / 26.2.2), fail-soft
 # discovery reported as partial, the owner's off switch, and `partial` (not `success`) beside a 403.
-auxsays/scripts/tests/test_premiere_board_discovery.py = 67
+auxsays/scripts/tests/test_premiere_board_discovery.py = 72
 auxsays/scripts/tests/test_version_outcome_attribution.py = 64
 # The shared classifier counted a version the author does not report failing in three phrasings:
 # "rolled back to X and the newer one still fails", "is it safe to update to X, or will it fail too?"

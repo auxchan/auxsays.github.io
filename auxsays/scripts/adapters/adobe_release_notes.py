@@ -792,8 +792,16 @@ def fetch(source: dict[str, Any], limit: int = 3, probe: dict[str, Any] | None =
     combined = records + discovered
     if chain_error is not None and not combined:
         raise chain_error
-    if probe is not None and discovered and probe.get("extraction_mismatch"):
-        probe["extraction_mismatch"] = False
+    if probe is not None and discovered and dropped and not records:
+        # The official page that answered (HelpX, or the pin) listed release entries and its parser
+        # matched none of them. Discovery's records must not turn that green: run_source ignores
+        # `extraction_mismatch` once any record came back, so the break is reported as the PRIMARY's
+        # error instead, and the source reads `partial` rather than "healthy / Fetch succeeded.".
+        # `extraction_mismatch` itself stays as the chain measured it.
+        mismatch = (f"official page extraction mismatch: the parser matched none of the {len(dropped)} "
+                    "release entries the answering page listed")
+        prior = str(probe.get("primary_source_error") or "")
+        probe["primary_source_error"] = f"{prior}; {mismatch}" if prior else mismatch
     return combined
 
 
