@@ -137,7 +137,7 @@ def _record_from_download(
     download_url = ingestion.get("download_url") or DEFAULT_DOWNLOAD_URL
     title = str(item.get("name") or item.get("releaseNotesTitle") or f"DaVinci Resolve {version}").strip()
     body = _official_body(item, version, normalized, support_url, api_url)
-    published_at = _published_at(item)
+    published_at, published_at_basis = _published_at_with_basis(item)
     channel = "Public beta" if normalized.get("is_beta") else "Stable"
 
     return {
@@ -150,6 +150,8 @@ def _record_from_download(
         "version": version,
         "title": title,
         "published_at": published_at,
+        # Read by the record writer's refresh: only a date the vendor LISTS may correct a stored one.
+        "published_at_basis": published_at_basis,
         "source_url": support_url,
         "official_url": support_url,
         "official_patch_notes_source_url": support_url,
@@ -215,26 +217,49 @@ def _official_body(item: dict[str, Any], version: str, normalized: dict[str, Any
     return "\n".join(lines).strip()
 
 
-def _published_at(item: dict[str, Any]) -> str:
+# The vendor's own listed day ("04 Nov 2026") is the release date. `numericDate` is a timestamp in
+# the vendor's local time: 21.2.1 (listed "02 Dec 2026") carries 1796198410000, 2026-12-02 08:00:10 UTC,
+# which is midnight Pacific. Read in UTC, a release published in the vendor's evening lands on the
+# NEXT day: 8 of 122 versions were stored one day late that way (21.2 listed 04 Nov 2026, stored
+# 2026-11-05). So the listed day decides, and the timestamp is read only when no day is listed.
+PUBLISHED_AT_BASIS_LISTED = "vendor_listed_date"
+PUBLISHED_AT_BASIS_TIMESTAMP = "vendor_timestamp_utc"
+_MONTHS = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+    "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+}
+
+
+def _listed_date(item: dict[str, Any]) -> str:
+    text = str(item.get("date") or "").strip()
+    match = re.fullmatch(r"(\d{1,2})\s+([A-Za-z]{3})\s+(20\d{2})", text)
+    if not match:
+        return ""
+    month = _MONTHS.get(match.group(2).lower())
+    if not month:
+        return ""
+    try:
+        return datetime(int(match.group(3)), month, int(match.group(1)), tzinfo=timezone.utc).date().isoformat()
+    except ValueError:
+        return ""
+
+
+def _published_at_with_basis(item: dict[str, Any]) -> tuple[str, str]:
+    listed = _listed_date(item)
+    if listed:
+        return listed + "T00:00:00Z", PUBLISHED_AT_BASIS_LISTED
     numeric = item.get("numericDate")
     try:
         if numeric:
             parsed = datetime.fromtimestamp(int(numeric) / 1000, tz=timezone.utc)
-            return parsed.date().isoformat() + "T00:00:00Z"
+            return parsed.date().isoformat() + "T00:00:00Z", PUBLISHED_AT_BASIS_TIMESTAMP
     except (TypeError, ValueError, OSError, OverflowError):
         pass
+    return "", ""
 
-    text = str(item.get("date") or "").strip()
-    match = re.fullmatch(r"(\d{1,2})\s+([A-Za-z]{3})\s+(20\d{2})", text)
-    if match:
-        months = {
-            "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
-            "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
-        }
-        month = months.get(match.group(2).lower())
-        if month:
-            return datetime(int(match.group(3)), month, int(match.group(1)), tzinfo=timezone.utc).date().isoformat() + "T00:00:00Z"
-    return ""
+
+def _published_at(item: dict[str, Any]) -> str:
+    return _published_at_with_basis(item)[0]
 
 
 def _date_label(item: dict[str, Any]) -> str:

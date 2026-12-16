@@ -15,7 +15,7 @@ update_source_url: https://www.blackmagicdesign.com/support/family/davinci-resol
 update_download_url: https://www.blackmagicdesign.com/event/davinciresolvedownload
 update_version: 20.3.3
 update_logo_text: DAV
-update_published_at: '2026-05-14T00:00:00Z'
+update_published_at: '2026-05-13T00:00:00Z'
 update_last_checked: '2026-05-21T04:48:22Z'
 source_last_checked: '2026-06-23T10:05:47Z'
 official_body_last_checked: '2026-06-23T10:05:47Z'
@@ -52,7 +52,7 @@ consensus_report_weighting: equal_per_confirmed_report
 consensus_low_context_policy: excluded
 complaint_themes: []
 status_events:
-- at: '2026-05-14T00:00:00Z'
+- at: '2026-05-13T00:00:00Z'
   label: Published
   note: Official source entry detected.
 - at: '2026-05-21T04:48:23Z'
@@ -134,7 +134,7 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
 
   Channel: Stable
 
-  Release date: 2026-05-14
+  Release date: 2026-05-13
 
   Platforms listed: Mac OS X, Windows, Linux, Windows ARM
 

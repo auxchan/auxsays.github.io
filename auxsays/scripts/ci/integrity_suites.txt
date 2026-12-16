@@ -191,6 +191,10 @@ auxsays/scripts/tests/test_collector_transaction.py = 23
 auxsays/scripts/tests/test_collector_txn_nested_root.py = 26
 auxsays/scripts/tests/test_collector_write_authority.py = 128
 auxsays/scripts/tests/test_davinci_bare_version_identity.py = 58
+# DaVinci release days: the vendor's LISTED day is the release date (a UTC reading of its local timestamp
+# stored 8 releases a day late), the writer's correction path, the zero-network migration of stored records,
+# and the "21.0" first-release label beside the 21 line page. Temporary trees plus a read-only corpus check.
+auxsays/scripts/tests/test_davinci_release_dates.py = 39
 # AUX-108 follow-up: wrong-version attribution was found only by people. The corpus guard re-reads each
 # counted row's OWN stored text and flags a version named as the rollback target or the fix, another
 # tracked version named with the row's own absent, and a release-line row that names a point release;
@@ -1348,7 +1352,7 @@ auxsays/scripts/tests/test_adobe_acrobat_adapter.py = 48
 auxsays/scripts/tests/test_adobe_acrobat_community_collector.py = 146
 auxsays/scripts/tests/test_adobe_photoshop_adapter.py = 63
 auxsays/scripts/tests/test_adobe_release_notes_adapter.py = 8
-auxsays/scripts/tests/test_blackmagic_support_downloads.py = 10
+auxsays/scripts/tests/test_blackmagic_support_downloads.py = 19
 auxsays/scripts/tests/test_css_design_tokens.py = 21
 auxsays/scripts/tests/test_davinci_creative_cow_source.py = 23
 auxsays/scripts/tests/test_davinci_reddit_source.py = 27
