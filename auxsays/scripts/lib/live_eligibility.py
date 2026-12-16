@@ -125,6 +125,34 @@ def evaluate(record: Mapping[str, Any], counted_groups: Mapping[Key, Iterable[Ma
     return maturity.LiveDecision(live=not reasons, reasons=tuple(reasons))
 
 
+def forum_only_urls(records: Iterable[tuple[Any, Mapping[str, Any]]],
+                    counted_groups: Mapping[Key, Iterable[Mapping[str, Any]]]) -> list[str]:
+    """Permalinks of the records whose COUNTED reports are all forum posts: the pages whose evidence
+    maturity reads "Forum reports" instead of "Verified reports" (owner decision of 2026-12-16).
+
+    The population is the one `evaluate` judges -- `counted_groups` for the record's own identity -- and
+    the predicate is `forum_policy.forum_only`, the one condition (f) applies, so the list is exactly the
+    identities `evaluate` refuses with `forum_only_reports` (tests/test_forum_reports_label.py). A record with
+    no counted rows is not forum-only (the predicate needs at least one row), and a record whose identity
+    cannot be keyed or that has no permalink is never listed: both keep the "Verified reports" words.
+    Which pages are at the pilot rung at all is the include's decision (`_includes/maturity-state.html`),
+    so listing a page here changes nothing on an official-only, insufficient or certified-live page."""
+    urls: set[str] = set()
+    for _path, data in records:
+        if not isinstance(data, Mapping):
+            continue
+        permalink = str(data.get("permalink") or "").strip()
+        if not permalink:
+            continue
+        try:
+            rows = list(counted_groups.get(key_from(data), ()))
+        except Exception:  # noqa: BLE001 - an unkeyable record is not listed, so it keeps its words
+            continue
+        if forum_policy.forum_only(rows):
+            urls.add(permalink)
+    return sorted(urls)
+
+
 def _projectable(row: Mapping[str, Any]) -> bool:
     """Condition (e) for one row. The one copy lives in lib.patch_decision.publishable_row, because the
     volume-based precaution (G87) requires the same publishable population and must not hold a second rule."""

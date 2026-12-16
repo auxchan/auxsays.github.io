@@ -8,12 +8,22 @@
            maturity_label        the reader-facing maturity words
            maturity_stage_label  the homepage stage words, or ''
            maturity_live         true only for a CERTIFIED live claim
+           maturity_forum_only   true only at the pilot rung, for a page the projection lists as
+                                 resting on forum posts alone
 
   A stored live claim is not trusted on its own. It renders as live only when the deploy-time
   projection (_data/live_eligibility.yml, written by build_live_eligibility_projection.py) lists
   the record's url, which it does only while the evidence and the monitoring behind the claim
   still certify. An unlisted claim renders as Verified reports -- true of any record that has one
   -- and so does every claim when the projection is absent. Missing data is never live.
+
+  FORUM REPORTS (owner decision of 2026-12-16). At the pilot rung, a page whose counted reports
+  are all forum posts -- listed under forum_only_urls by the same projection, decided by
+  lib/forum_policy.forum_only over the population live eligibility judges -- reads Forum reports
+  instead of Verified reports. The class stays pilot, so nothing keyed on the class moves. An
+  unlisted page, or every page when the projection or its list is absent, keeps Verified reports:
+  the words it carried before the forum rule, never a forum claim that could be false for a page
+  backed by a GitHub report or the vendor.
 
   Emits no output: every tag trims its whitespace, so it is safe inside a JSON capture.
 {%- endcomment -%}
@@ -28,6 +38,7 @@
 {%- if maturity_claims_live -%}
   {%- if site.data.live_eligibility.urls contains maturity_record.url -%}{%- assign maturity_live = true -%}{%- endif -%}
 {%- endif -%}
+{%- assign maturity_forum_only = false -%}
 {%- assign maturity_pilot_word = false -%}
 {%- if maturity_state == 'pilot_sample' or maturity_state == 'static_sample' or maturity_state == 'pilot_initial_sample' or maturity_state == 'static_initial_sample' or maturity_status == 'pilot_initial_sample' or maturity_status == 'static_initial_sample' -%}
   {%- assign maturity_pilot_word = true -%}
@@ -38,6 +49,10 @@
 {%- elsif maturity_claims_live or maturity_pilot_word -%}
   {%- assign maturity_class = 'pilot' -%}
   {%- assign maturity_label = 'Verified reports' -%}
+  {%- if site.data.live_eligibility.forum_only_urls contains maturity_record.url -%}
+    {%- assign maturity_forum_only = true -%}
+    {%- assign maturity_label = 'Forum reports' -%}
+  {%- endif -%}
 {%- elsif maturity_state == 'official_only' -%}
   {%- assign maturity_class = 'official' -%}
   {%- assign maturity_label = 'Official source only' -%}

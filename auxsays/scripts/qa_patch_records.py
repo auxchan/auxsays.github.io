@@ -1044,6 +1044,13 @@ def scan_update_layout_public_copy() -> tuple[list[dict[str, str]], list[dict[st
         add(errors, UPDATE_LAYOUT_PATH, "layout_pilot_sample_label_stale", "pilot_sample must render as Verified reports, not User reports found.")
     if "{% assign evidence_state = 'Verified reports' %}" not in text:
         add(errors, UPDATE_LAYOUT_PATH, "layout_pilot_sample_label_missing", "Patch layout must normalize pilot_sample to Verified reports.")
+    if "{% if maturity_forum_only %}{% assign evidence_state = 'Forum reports' %}{% endif %}" not in text:
+        add(errors, UPDATE_LAYOUT_PATH, "layout_forum_reports_label_missing",
+            "Patch layout must render a page whose counted reports are all forum posts as Forum reports.")
+    if ("{% if page_forum_reports %}This is a forum report sample, not live consensus telemetry."
+            "{% else %}This is a verified report sample") not in text:
+        add(errors, UPDATE_LAYOUT_PATH, "layout_forum_sample_note_missing",
+            "Patch layout must call the report sample of a page backed only by forum posts a forum report sample.")
 
     required_public_labels = [
         "Official Patch Notes",
