@@ -62,6 +62,7 @@ import test_live_render_projection as lr  # noqa: E402 - the shared liquid bridg
 from lib import forum_policy  # noqa: E402
 from lib import live_eligibility as le  # noqa: E402
 from lib import maturity  # noqa: E402
+from lib import production_sources  # noqa: E402
 from patch_collectors.base import write_front_matter_and_body  # noqa: E402
 
 _PASS = 0
@@ -188,7 +189,7 @@ def section_f() -> None:
         forum_policy.forum_only = real
     check("F12 the decision IS forum_policy.forum_only: substituting the predicate moves the list",
           WITH_GITHUB["permalink"] in swapped and NO_ROWS["permalink"] not in swapped, str(swapped))
-    source = (_SCRIPTS / "lib" / "live_eligibility.py").read_text(encoding="utf-8")
+    source = production_sources.source_of("lib/live_eligibility.py")
     body = source[source.index("def forum_only_urls"):source.index("def _projectable")]
     check("F13 forum_only_urls keeps no private copy of the forum source types or hosts",
           "forum_policy.forum_only(" in body and not re.search(
