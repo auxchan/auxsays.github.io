@@ -157946,3 +157946,65 @@ evidence:
   title_dedup_sha256: e2301d25dd87507796437435914d3ef5f0715cb9600a97f9a9f8dd449d2c1c8c
   issue_bucket: printing regression
   facts_rule_version: v1
+- id: acrobat-25-001-20432-adobe-community-bug-report-https-community-adobe-com-questions-624-the-unified-package-adobe-acrobat-pro-x64-2025-001-20432
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20432
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/the-unified-package-adobe-acrobat-pro-x64-2025-001-20432-with-named-user-licensing-fails-683251
+  parent_title: The Unified Package Adobe Acrobat Pro X64 2025.001.20432 with Named User Licensing fails
+  report_title: The Unified Package Adobe Acrobat Pro X64 2025.001.20432 with Named User Licensing fails
+  report_text_excerpt: The Unified Package Adobe Acrobat Pro X64 2025.001.20432 with Named User Licensing fails Hello, The Unified Package Adobe Acrobat Pro X64 2025.001.20432 with Named User Licensing fails to function in offline or network-disconnected scenarios. Acrobat features are not availble...
+  captured_at: '2026-12-16T20:20:12Z'
+  source_date: '2025-06-26'
+  target_release_date: '2025-03-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20432
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 01ae154329703260ca5d0315c09c36e7dce50ca6d0b0ef96255bcfb62aaa9129
+  title_dedup_sha256: 630337a047c0b483c2c06bf3f2d4ee0bf577acd8412c1becc7367284e7ae8fb7
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-24-002-20759-adobe-community-bug-report-https-community-adobe-com-questions-9-app-is-crashing-when-i-try-to-view-attachments-to-a-form-p
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20759
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/app-is-crashing-when-i-try-to-view-attachments-to-a-form-pdf-1293538
+  parent_title: App is crashing when I try to view attachments to a form PDF
+  report_title: App is crashing when I try to view attachments to a form PDF
+  report_text_excerpt: '...6.2.0.554 - Home: 6.2.0.554 - Apps: 6.2.0.554 - Files: 6.2.0.554 - Discover: 6.2.0.554 - Plugins: 6.2.0.533 - Library Synchronizer: 4.5.0.36 - Installer: 6.2.0.554 - Stock & Marketplace: 3.2.0.12 - Content Synchronizer: 7.1.2.2 Adobe Acrobat Pro Version: 2024.002.20759...'
+  captured_at: '2026-12-16T20:20:12Z'
+  source_date: '2024-05-29'
+  target_release_date: '2024-05-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20759
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 72dd55814367c2b8a266cf64a93666d45a04bfdfd8813c97da18fdfba9876407
+  title_dedup_sha256: 205573b08c260e80ba132e27234c14b7911058de6ee13ec84092e67d3c912b5e
+  issue_bucket: form behavior regression
+  facts_rule_version: v1

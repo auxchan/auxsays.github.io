@@ -4,1446 +4,6 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-16T10:28:40Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.003.22182|26.003.22182
-  report_date: '2026-12-02'
-  report_excerpt: 'My adobe acrobat program reports a crash when I attempt to open a file? Is there a
-    fix? Acrobat Helper crashes on file open (macOS 27.2.1), traced to the Spelling plug-in; workaround:
-    turn off "Check spelling while typing"'
-  report_id: adobe-acrobat-pro:501d28edb2845305
-  report_title: My adobe acrobat program reports a crash when I attempt to open a file? Is there a fix?
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22182
-  window_end: '2026-12-08'
-  window_start: '2026-12-01'
-  window_version: 26.003.22182
-- attribution_state: not_established
-  captured_at: '2026-12-13T13:22:28Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.003.22110|26.003.22110
-  report_date: '2026-11-18'
-  report_excerpt: I generate reviews through the acrobat review system, and I started experiencing an
-    issue out of the blue where it is telling me to save the file to a different location before I can
-    initiate the review. Up until Monday, everything worked normally with the acrobat review...
-  report_id: adobe-acrobat-pro:eb98e5617ab2b782
-  report_title: I generate reviews through the acrobat review system, and I started experiencing an issue
-    out of the blue where it is telling me to save the file to a different location before I can initiate
-    the review.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/i-generate-reviews-through-the-acrobat-review-system-and-i-started-experiencing-an-issue-out-of-the-blue-where-it-is-telling-me-to-save-the-file-to-a-different-location-before-i-can-initiate-the-review-1656814
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22110
-  window_end: '2026-12-01'
-  window_start: '2026-11-16'
-  window_version: 26.003.22110
-- attribution_state: not_established
-  captured_at: '2026-12-16T03:57:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.003.22075|26.003.22075
-  report_date: '2026-11-10'
-  report_excerpt: Adobe Acrobat Keeps Crashing Adobe Acrobat will crash when I am working on tagging a
-    pdf, especially when I am working on the accessibility tagging part of the software. It will freeze
-    and I will have to force quit on my mac through the activity monitor and fully reopen the...
-  report_id: adobe-acrobat-pro:5b5589067e004c97
-  report_title: Adobe Acrobat Keeps Crashing
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-1655184
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22075
-  window_end: '2026-11-16'
-  window_start: '2026-11-02'
-  window_version: 26.003.22075
-- attribution_state: not_established
-  captured_at: '2026-12-16T03:57:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.003.22075|26.003.22075
-  report_date: '2026-11-04'
-  report_excerpt: Output Preview not showing overprinting on white object accurately When reviewing white
-    objects that have been mistakenly set to overprint, the output preview is not showing them accurately,
-    whether "Simulate Overprinting" is on or off if they are set to overprint. This seems...
-  report_id: adobe-acrobat-pro:a3112b6ec9d2a4bd
-  report_title: Output Preview not showing overprinting on white object accurately
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22075
-  window_end: '2026-11-16'
-  window_start: '2026-11-02'
-  window_version: 26.003.22075
-- attribution_state: not_established
-  captured_at: '2026-11-26T21:27:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
-  report_date: '2026-09-15'
-  report_excerpt: Compare files tool For some reason the tool Compare files causes Acrobat to freeze and
-    I then have to terminate the program. I use it a lot but now it doesn't work. Anyone who knows why?
-  report_id: adobe-acrobat-pro:f111e4dbb9533c67
-  report_title: Compare files tool
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/compare-files-tool-1641985
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21901
-  window_end: '2026-09-17'
-  window_start: '2026-09-08'
-  window_version: 26.002.21901
-- attribution_state: not_established
-  captured_at: '2026-11-26T21:27:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
-  report_date: '2026-09-14'
-  report_excerpt: Acrobat certificate in Keychain keeps reappearing Acrobat certificate keeps reappearing
-    in Keychain. This is causing a problem with who the PDF's are being sent too as they are not able
-    to open them on their system. The certificate as been deleted from Acrobat but is still in...
-  report_id: adobe-acrobat-pro:8f0c668a1ddf0253
-  report_title: Acrobat certificate in Keychain keeps reappearing
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-certificate-in-keychain-keeps-reappearing-1641826
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21901
-  window_end: '2026-09-17'
-  window_start: '2026-09-08'
-  window_version: 26.002.21901
-- attribution_state: not_established
-  captured_at: '2026-11-26T21:27:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
-  report_date: '2026-09-12'
-  report_excerpt: Adobe Acrobat installed app doesn't open My Adobe Acrobat installed app suddenly stopped
-    working. I am using a MacBook M1 (Ventura 13.1) and have the latest version of the app. Everything
-    was working fine for all the months I've been using it. One day, I was working normally...
-  report_id: adobe-acrobat-pro:4b250017f9fab0e1
-  report_title: Adobe Acrobat installed app doesn't open
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-installed-app-doesn-t-open-1641557
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21901
-  window_end: '2026-09-17'
-  window_start: '2026-09-08'
-  window_version: 26.002.21901
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:32:30Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
-  report_date: '2026-09-09'
-  report_excerpt: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
-    process makes it run again (win11) Hello, we have multiple people with Adobe Acrobat that get random
-    freezes upon opening some .pdf files. It doesn't happen everytime and apparently killing...
-  report_id: adobe-acrobat-pro:635a0df77ea10b38
-  report_title: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
-    process makes it run again (win11)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-freezes-after-opening-a-document-killing-acrobat-licensing-service-background-process-makes-it-run-again-win11-1641080
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21901
-  window_end: '2026-09-17'
-  window_start: '2026-09-08'
-  window_version: 26.002.21901
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:32:30Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.002.21869|26.002.21869
-  report_date: '2026-09-03'
-  report_excerpt: Adobe Acrobat Error 43 I have a PDF located on a dropbox server accessible to about
-    4-5 people. 3 people were on the document leaving comments as a way to proof. When one of them went
-    to save, the entire document got corrupted. The file was NOT a read only file. This issue...
-  report_id: adobe-acrobat-pro:73a1b8dd447a43ca
-  report_title: Adobe Acrobat Error 43
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-error-43-1640295
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21869
-  window_end: '2026-09-07'
-  window_start: '2026-08-31'
-  window_version: 26.002.21869
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:32:30Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.002.21869|26.002.21869
-  report_date: '2026-09-03'
-  report_excerpt: 'Acrobat crashes trying to print I am running Acrobat desktop version 26.1 on a Windows
-    11 enterprise Dell laptop. I created a PDF report from an outside source and when I open the file
-    in Acrobat I get this message: This appears to be a scanned document. Use Scan & OCR to make...'
-  report_id: adobe-acrobat-pro:39596b99cdab47ba
-  report_title: Acrobat crashes trying to print
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-crashes-trying-to-print-1640329
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21869
-  window_end: '2026-09-07'
-  window_start: '2026-08-31'
-  window_version: 26.002.21869
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:32:30Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21789|26.001.21789
-  report_date: '2026-08-21'
-  report_excerpt: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall Hi Folks,
-    sorry, I posted this concern before but without any results. That's why I'm trying again since I need
-    Acrobat and diminishes my workflow and, after all, paying for it. This happens for...
-  report_id: adobe-acrobat-pro:69932f4d997b1d8c
-  report_title: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-randomly-stalls-grays-out-not-responding-recurs-after-reinstall-1638120
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21789
-  window_end: '2026-08-31'
-  window_start: '2026-08-11'
-  window_version: 26.001.21789
-- attribution_state: not_established
-  captured_at: '2026-11-06T19:21:22Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21789|26.001.21789
-  report_date: '2026-08-11'
-  report_excerpt: 2d measuring tools 'snap to point' options not working (Aug 2026) Acrobat 2d measuring
-    tools 'snap to point' options not working. This has recently stopped working (Aug 2026). It's not
-    just my version either, it's also stopped working for everyone else I have spoken to who...
-  report_id: adobe-acrobat-pro:c96e2934a76f36bd
-  report_title: 2d measuring tools 'snap to point' options not working (Aug 2026)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/2d-measuring-tools-snap-to-point-options-not-working-aug-2026-1636461
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21789
-  window_end: '2026-08-31'
-  window_start: '2026-08-11'
-  window_version: 26.001.21789
-- attribution_state: not_established
-  captured_at: '2026-12-04T20:46:28Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21691|26.001.21691
-  report_date: '2026-07-16'
-  report_excerpt: A running instance of Acrobat has caused an error I try to open an PDf doc...system
-    then hangs and then I get a pop-up window " a running instance of abobe has caused an error" Adobe
-    themselves worked on it yesterday. I am seriously thinking of canceling my subscription
-  report_id: adobe-acrobat-pro:1a62e66a65bd6a80
-  report_title: A running instance of Acrobat has caused an error
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/a-running-instance-of-acrobat-has-caused-an-error-1632340
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21691
-  window_end: '2026-07-23'
-  window_start: '2026-06-25'
-  window_version: 26.001.21691
-- attribution_state: not_established
-  captured_at: '2026-10-21T17:09:20Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21662|26.001.21662
-  report_date: '2026-06-15'
-  report_excerpt: No save the content adobe Acrobat When I tried to edit a PDF with underlines and the
-    automatic save function failed to save correctly, I lost all my progress. Honestly, this is the worst
-    Adobe software. I much prefer software that isn't up-to-date but still works perfectly for...
-  report_id: adobe-acrobat-pro:53a94fe29e117c82
-  report_title: No save the content adobe Acrobat
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/no-save-the-content-adobe-acrobat-1627960
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21662
-  window_end: '2026-06-17'
-  window_start: '2026-06-09'
-  window_version: 26.001.21662
-- attribution_state: not_established
-  captured_at: '2026-11-18T07:22:36Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21662|26.001.21662
-  report_date: '2026-06-09'
-  report_excerpt: Unable to save to mapped drive during certain times of the day. I have two users who
-    are using acrobat to open pdfs from outlook and save them to a mapped drive on a file server. During
-    around 6am-11am when they try to save to the drive adobe acrobat will hang indefinitely....
-  report_id: adobe-acrobat-pro:95cd2a7be99bb319
-  report_title: Unable to save to mapped drive during certain times of the day.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/unable-to-save-to-mapped-drive-during-certain-times-of-the-day-1627157
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21662
-  window_end: '2026-06-17'
-  window_start: '2026-06-09'
-  window_version: 26.001.21662
-- attribution_state: not_established
-  captured_at: '2026-10-15T11:24:36Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21563|26.001.21563
-  report_date: '2026-05-27'
-  report_excerpt: Acrobat DC Pro super slow / stalls For a while now Acrobat DC Pro is sluggish / stops
-    / not responding / need to close ("not responding") I repaired ... re-installed ... updated ... turned
-    off Protection Mode in preferences ... sometimes can't even scroll down to security in...
-  report_id: adobe-acrobat-pro:d359c779b947e00d
-  report_title: Acrobat DC Pro super slow / stalls
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-super-slow-stalls-1625320
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21563
-  window_end: '2026-06-05'
-  window_start: '2026-05-18'
-  window_version: 26.001.21563
-- attribution_state: not_established
-  captured_at: '2026-11-26T21:27:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|26.001.21563|26.001.21563
-  report_date: '2026-05-26'
-  report_excerpt: Adobe keeps crashing with an error. I have DMP files for support Hi, I have tried using
-    the assistant but it wasn't very helpful in this instance. We have multiple RDS hosts and user will
-    report that Adobe has crashed. It produces an error "Something went wrong - A running...
-  report_id: adobe-acrobat-pro:d45c25c0044529b5
-  report_title: Adobe keeps crashing with an error. I have DMP files for support
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-keeps-crashing-with-an-error-i-have-dmp-files-for-support-1625157
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21563
-  window_end: '2026-06-05'
-  window_start: '2026-05-18'
-  window_version: 26.001.21563
-- attribution_state: not_established
-  captured_at: '2026-12-16T08:44:22Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|25.001.21111|25.001.21111
-  report_date: '2026-01-20'
-  report_excerpt: 'Acrobat issue I have an active Creative Cloud All Apps subscription including Acrobat
-    Pro. Adobe Acrobat Classic crashes immediately after launch on Windows 11. The app opens, shows the
-    Home screen, and then closes. I have: - disabled GPU acceleration - disabled New Acrobat...'
-  report_id: adobe-acrobat-pro:06300781d57f58b8
-  report_title: Acrobat issue
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-issue-1621017
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.21111
-  window_end: '2026-02-02'
-  window_start: '2026-01-20'
-  window_version: 25.001.21111
-- attribution_state: not_established
-  captured_at: '2026-12-04T06:53:56Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|25.001.20918|25.001.20918
-  report_date: '2025-11-18'
-  report_excerpt: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1 I recently updated to
-    Tahoe 26.1 on my Macbook pro and now everytime I double click an editable field to update it crashs
-    (quits). Tried multiple files and also reinstalling Acrobat etc... but no luck. It ppears to...
-  report_id: adobe-acrobat-pro:62f72baaf9c666e8
-  report_title: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20918
-  window_end: '2025-11-20'
-  window_start: '2025-11-13'
-  window_version: 25.001.20918
-- attribution_state: not_established
-  captured_at: '2026-12-16T08:44:22Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|25.001.20813|25.001.20813
-  report_date: '2025-10-30'
-  report_excerpt: after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
-    stamp feature after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
-    stamp feature in Adobe Acrobat Pro no longer works
-  report_id: adobe-acrobat-pro:d439b8955f238879
-  report_title: after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
-    stamp feature
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/after-microsoft-windows-11-update-version-24h2-has-been-applied-on-our-computers-the-stamp-feature-1305442
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20813
-  window_end: '2025-11-03'
-  window_start: '2025-10-17'
-  window_version: 25.001.20813
-- attribution_state: not_established
-  captured_at: '2026-12-05T20:26:25Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
-  report_date: '2025-05-08'
-  report_excerpt: Adobe 2020 not responding after trying to merge files I am having trouble combining
-    files in Acrobat. When attempting to combine files, Acrobat freezes up and says not responding. I
-    have tried the steps found when using a google search such as checking for updates and...
-  report_id: adobe-acrobat-pro:b70e36e681dc1d91
-  report_title: Adobe 2020 not responding after trying to merge files
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-2020-not-responding-after-trying-to-merge-files-1302262
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20458
-  window_end: '2025-06-02'
-  window_start: '2025-04-15'
-  window_version: 25.001.20458
-- attribution_state: not_established
-  captured_at: '2026-12-05T07:29:47Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
-  report_date: '2025-04-19'
-  report_excerpt: 'Acrobat: unable to activate Despite my having a monthly subscription for Acrobat, I
-    am constantly prompted to activate/subscribe, spend yet more money for any type of operation I perform
-    within Acrobat (organise, combine, etc.). Please fix this - I am obviously paying for a...'
-  report_id: adobe-acrobat-pro:9692b9df4a92a30a
-  report_title: 'Acrobat: unable to activate'
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-unable-to-activate-1301815
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20458
-  window_end: '2025-06-02'
-  window_start: '2025-04-15'
-  window_version: 25.001.20458
-- attribution_state: not_established
-  captured_at: '2026-12-06T07:27:37Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|24.005.20320|24.005.20320
-  report_date: '2025-02-09'
-  report_excerpt: acrobat pro crashing within ~5 seconsds of opening a downloaded document with other
-    pdf, i have no problems. now, here's what's baffling me, on win 10 version 22H2 (build 19045.5440)
-    1. i've restarted my computer (several times today after trying the various "fixes") 2. i was...
-  report_id: adobe-acrobat-pro:e0baa7c05af683f0
-  report_title: acrobat pro crashing within ~5 seconsds of opening a downloaded document
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-crashing-within-5-seconsds-of-opening-a-downloaded-document-1300155
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.005.20320
-  window_end: '2025-02-18'
-  window_start: '2024-12-10'
-  window_version: 24.005.20320
-- attribution_state: not_established
-  captured_at: '2026-12-06T13:50:32Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|24.004.20243|24.004.20243
-  report_date: '2024-11-06'
-  report_excerpt: Acrobat Reader/Acrobat Pro unable to install premium features I have recently been unable
-    to access my Adobe Acrobat Pro software on Windows 11. Following some suggestions online I installed
-    an older version of Adobe Acrobat, but now I am unable to install the premium features...
-  report_id: adobe-acrobat-pro:ed49a5c0312e4b31
-  report_title: Acrobat Reader/Acrobat Pro unable to install premium features
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/acrobat-reader-acrobat-pro-unable-to-install-premium-features-1506191
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.004.20243
-  window_end: '2024-11-14'
-  window_start: '2024-11-06'
-  window_version: 24.004.20243
-- attribution_state: not_established
-  captured_at: '2026-12-06T13:50:32Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.005.30730|20.005.30730
-  report_date: '2024-10-29'
-  report_excerpt: 'Acrobat 2020: Activation error (Script error) Hi there, I get an error when trying
-    to activate Acrobat 2020. The browser opens and I can log in, it tells me everything is done, but
-    after closing the window, the activation dialog is still there and it starts again from the...'
-  report_id: adobe-acrobat-pro:8c8b70e2c1df7931
-  report_title: 'Acrobat 2020: Activation error (Script error)'
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-2020-activation-error-script-error-1297951
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.005.30730
-  window_end: '2024-11-06'
-  window_start: '2024-10-08'
-  window_version: 20.005.30730
-- attribution_state: not_established
-  captured_at: '2026-10-28T12:49:03Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|24.003.20121|24.003.20121
-  report_date: '2024-09-16'
-  report_excerpt: New Acrobat freezing constantly. WHenever asked to do a memory intensive task, Acrobat
-    DC Pro crashes/freezes. This time it was listing comments in a pdf (their number was over 3K marks/comments).
-    I like the interface but Acrobat has become dangerously unstable. The classic...
-  report_id: adobe-acrobat-pro:6b2a83b0aa074139
-  report_title: New Acrobat freezing constantly.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/new-acrobat-freezing-constantly-1296757
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.003.20121
-  window_end: '2024-10-03'
-  window_start: '2024-09-16'
-  window_version: 24.003.20121
-- attribution_state: not_established
-  captured_at: '2026-10-28T12:49:03Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|24.002.21005|24.002.21005
-  report_date: '2024-08-19'
-  report_excerpt: Adobe Acrobat going into not responding state on several computers after latest updates
-    from August Adobe Acrobat Pro going into not responding state on several computers after latest updates
-    from August 2024 optional and planned updates. Uninstalled, and re-installed, reset...
-  report_id: adobe-acrobat-pro:a949a41f994ac9d0
-  report_title: Adobe Acrobat going into not responding state on several computers after latest updates
-    from August
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-going-into-not-responding-state-on-several-computers-after-latest-updates-from-august-1295842
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.002.21005
-  window_end: '2024-08-26'
-  window_start: '2024-08-13'
-  window_version: 24.002.21005
-- attribution_state: not_established
-  captured_at: '2026-11-27T08:22:55Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|24.002.20687|24.002.20687
-  report_date: '2024-04-19'
-  report_excerpt: Acrobat won't update with ai features When I relaunch Acrobat I should be able to have
-    "AI features". I have this prompt in the top of Acrobat, but relaunching makes no difference. I still
-    get the prompt. I have checke for Updates, but Acrobat is up-to-date. What to do? ....
-  report_id: adobe-acrobat-pro:5c9de972bd398d88
-  report_title: Acrobat won't update with ai features
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-won-t-update-with-ai-features-1292389
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.002.20687
-  window_end: '2024-05-05'
-  window_start: '2024-04-12'
-  window_version: 24.002.20687
-- attribution_state: not_established
-  captured_at: '2026-11-28T07:43:05Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|23.006.20380|23.006.20380
-  report_date: '2023-12-19'
-  report_excerpt: Adobe Acrobat Freezing constantly. Over the last few days, everytime I and a few other
-    Adobe Acrobat users just open the app, it hangs and we need to wait for it to respond. Sometimes it
-    works, but it is unpredictable. This was not an issue last week. I have updated to the...
-  report_id: adobe-acrobat-pro:66bb2f2d8dee16b3
-  report_title: Adobe Acrobat Freezing constantly.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-freezing-constantly-1288604
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.006.20380
-  window_end: '2024-01-04'
-  window_start: '2023-11-14'
-  window_version: 23.006.20380
-- attribution_state: not_established
-  captured_at: '2026-11-28T07:43:05Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|23.006.20380|23.006.20380
-  report_date: '2023-11-28'
-  report_excerpt: Adobe Acrobat Pro UNUSABLE!!! Since the last updates Adobe Acrobat Pro is UNUSABLE!!!
-    Even small pdfs with a size of DIN-A5 let Acrobat crash when zooming or the "zoom process" takes many
-    minutes! Frequent crashes even when scrolling! Unfortunately you can't install Adobe...
-  report_id: adobe-acrobat-pro:5c2a34e2d2924c5f
-  report_title: Adobe Acrobat Pro UNUSABLE!!!
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-unusable-1288058
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.006.20380
-  window_end: '2024-01-04'
-  window_start: '2023-11-14'
-  window_version: 23.006.20380
-- attribution_state: not_established
-  captured_at: '2026-11-28T14:23:41Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|23.003.20215|23.003.20215
-  report_date: '2023-07-01'
-  report_excerpt: Acrobat PRO install fail Windows 11 When I purchased Acrobat PRO 8 days ago, it appeared
-    was successfully installed but unable to open app. Thinking must need step to authenicate licence,
-    confirmed My Account shows "up to date" tried to first access via Creative Cloud but...
-  report_id: adobe-acrobat-pro:cf4430263fb5098b
-  report_title: Acrobat PRO install fail Windows 11
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-install-fail-windows-11-1283301
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.003.20215
-  window_end: '2023-07-11'
-  window_start: '2023-06-21'
-  window_version: 23.003.20215
-- attribution_state: not_established
-  captured_at: '2026-12-08T23:46:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.003.20322|22.003.20322
-  report_date: '2023-02-20'
-  report_excerpt: File Will Not Open. Invalid Color Space Error Good Morning, I have been supplied a pdf
-    file by a client for a print job. When I attempt to open the file in Acrobat Pro I get an "Invalid
-    Color Space" error. I can open and view the file in Firefox. I have tried saving the file...
-  report_id: adobe-acrobat-pro:69d6f40d8179cfb3
-  report_title: File Will Not Open. Invalid Color Space Error
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/file-will-not-open-invalid-color-space-error-1279177
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.003.20322
-  window_end: '2023-03-22'
-  window_start: '2023-02-16'
-  window_version: 22.003.20322
-- attribution_state: not_established
-  captured_at: '2026-11-30T08:12:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.003.20314|22.003.20314
-  report_date: '2023-01-27'
-  report_excerpt: Compare PDF's not responding and taking long time - Adobe Acrobat pro DC(32-bit) Hello,
-    While comparing two design PDF's Adobe not responding or taking too long time to work, some times
-    its getting hang.
-  report_id: adobe-acrobat-pro:bcf7676a4780a7d8
-  report_title: Compare PDF's not responding and taking long time - Adobe Acrobat pro DC(32-bit)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/compare-pdf-s-not-responding-and-taking-long-time-adobe-acrobat-pro-dc-32-bit-1278407
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.003.20314
-  window_end: '2023-01-31'
-  window_start: '2023-01-24'
-  window_version: 22.003.20314
-- attribution_state: not_established
-  captured_at: '2026-11-29T02:42:45Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.003.20310|22.003.20310
-  report_date: '2023-01-16'
-  report_excerpt: Adobe Acrobat PRO 2020 not responding on Windows 10. Hello, We are currently experiencing
-    a problem with Adobe Acrobat PRO 2020. Problem starts from time to time when we try to start the app.
-    The app freezes and program stops responding, when user try to close the app, the...
-  report_id: adobe-acrobat-pro:c4140db5cd60ea73
-  report_title: Adobe Acrobat PRO 2020 not responding on Windows 10.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-not-responding-on-windows-10-1277955
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.003.20310
-  window_end: '2023-01-24'
-  window_start: '2023-01-10'
-  window_version: 22.003.20310
-- attribution_state: not_established
-  captured_at: '2026-11-29T02:42:45Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
-  report_date: '2022-09-03'
-  report_excerpt: Using Adobe Acrobat Pro with most recent update installed and it crashes & errors out
-    Can't make a pdf from a file, can't go into acrobat pro and go into tools to organize, and can't click
-    on the File button in the top left hand corner without an error message coming up. "An...
-  report_id: adobe-acrobat-pro:f1191a366fe1d96d
-  report_title: Using Adobe Acrobat Pro with most recent update installed and it crashes & errors out
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/using-adobe-acrobat-pro-with-most-recent-update-installed-and-it-crashes-errors-out-1274152
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.002.20191
-  window_end: '2022-09-09'
-  window_start: '2022-08-09'
-  window_version: 22.002.20191
-- attribution_state: not_established
-  captured_at: '2026-11-29T02:42:45Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
-  report_date: '2022-08-24'
-  report_excerpt: Adobe Acrobat Pro keep crashing on Mac Whenever I have Adobe open for a while viewing
-    a pdf, it crashes after about 30 minutes, so I have to close it down completely and reopen. I have
-    a large document to compile in pdf in a few weeks, and could do without this happening while...
-  report_id: adobe-acrobat-pro:2a7b9ed07c69eee7
-  report_title: Adobe Acrobat Pro keep crashing on Mac
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-keep-crashing-on-mac-1273830
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.002.20191
-  window_end: '2022-09-09'
-  window_start: '2022-08-09'
-  window_version: 22.002.20191
-- attribution_state: not_established
-  captured_at: '2026-11-29T07:20:36Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
-  report_date: '2022-08-17'
-  report_excerpt: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010 We have a user
-    at our workplace who is using Adobe Acrobat 2020 and Office 2010 on a computer running Windows 10
-    Pro 21H2. Whenever she right-clicks a PDF attachment in an email in her Outlook 2010 and...
-  report_id: adobe-acrobat-pro:92f4fffa8825ea6a
-  report_title: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-crashes-when-quick-printing-pdfs-from-outlook-2010-1273631
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.002.20191
-  window_end: '2022-09-09'
-  window_start: '2022-08-09'
-  window_version: 22.002.20191
-- attribution_state: not_established
-  captured_at: '2026-11-29T07:20:36Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.001.20142|22.001.20142
-  report_date: '2022-07-06'
-  report_excerpt: Adobe Acrobat Pro DC crashes immediately when opening electronically signed documents
-    I have encountered an issue with adobe documents I have created and then signed. I can open them initially
-    thereafter I cannot and the program crashes, they appear to open 100% in web...
-  report_id: adobe-acrobat-pro:f819a519b573a0f5
-  report_title: Adobe Acrobat Pro DC crashes immediately when opening electronically signed documents
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-immediately-when-opening-electronically-signed-documents-1272324
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.001.20142
-  window_end: '2022-07-12'
-  window_start: '2022-06-14'
-  window_version: 22.001.20142
-- attribution_state: not_established
-  captured_at: '2026-11-29T07:20:36Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.001.20142|22.001.20142
-  report_date: '2022-06-14'
-  report_excerpt: Acrobat DC Pro 32 Bit Random Freezes with Request Esignatures Acrobat DC 32 bit (continuous)
-    randomly freezes when requesting esignatures (when selecting "request esignatures" on the tools, it
-    freezes before loading the email address prompt). I've removed all custom plugins...
-  report_id: adobe-acrobat-pro:736aeb474e57bd53
-  report_title: Acrobat DC Pro 32 Bit Random Freezes with Request Esignatures
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-32-bit-random-freezes-with-request-esignatures-1271679
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.001.20142
-  window_end: '2022-07-12'
-  window_start: '2022-06-14'
-  window_version: 22.001.20142
-- attribution_state: not_established
-  captured_at: '2026-11-29T20:28:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.001.20117|22.001.20117
-  report_date: '2022-04-28'
-  report_excerpt: Issues comparing documents within Acrobat DC Hi All, Having an issue with Acrobat DC
-    whereby the compare feature is causing the application to completely crash. Any help would be appreciated..
-  report_id: adobe-acrobat-pro:1eff596f1764a8ea
-  report_title: Issues comparing documents within Acrobat DC
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/issues-comparing-documents-within-acrobat-dc-1270452
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.001.20117
-  window_end: '2022-06-14'
-  window_start: '2022-04-12'
-  window_version: 22.001.20117
-- attribution_state: not_established
-  captured_at: '2026-11-30T08:12:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|22.001.20117|22.001.20117
-  report_date: '2022-04-28'
-  report_excerpt: Kodak Prinergy plugin/ Windows 10 / Acrobat Pro DC version 22.00... Hi - I'm running
-    the latest version of Acrobat Pro and the Kodak Prinergy plugin is having problems. Specifically,
-    the geometry editor window will not open. I've tried uninstalling the app and reinstalling it....
-  report_id: adobe-acrobat-pro:0c5160111fedf1cb
-  report_title: Kodak Prinergy plugin/ Windows 10 / Acrobat Pro DC version 22.00...
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/kodak-prinergy-plugin-windows-10-acrobat-pro-dc-version-22-00-1270451
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.001.20117
-  window_end: '2022-06-14'
-  window_start: '2022-04-12'
-  window_version: 22.001.20117
-- attribution_state: not_established
-  captured_at: '2026-11-29T20:28:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.005.30314|20.005.30314
-  report_date: '2022-03-18'
-  report_excerpt: Unable to print to PDF --------------------------- Create Adobe PDF ---------------------------
-    Your request could not be completed. Adobe Acrobat license has either expired or not been activated.
-    Try launching Adobe Acrobat. ---------------------------...
-  report_id: adobe-acrobat-pro:57c49180c41be4b9
-  report_title: Unable to print to PDF
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/unable-to-print-to-pdf-1269186
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.005.30314
-  window_end: '2022-04-12'
-  window_start: '2022-03-09'
-  window_version: 20.005.30314
-- attribution_state: not_established
-  captured_at: '2026-12-01T02:46:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|21.005.20060|21.005.20060
-  report_date: '2021-08-11'
-  report_excerpt: Where has the 'Precision' option gone for the measuring tool? Adobe Acrobat Pro DC I
-    have had to rebuild my computer after a catastrophic crash. Having reinstalled Adobe Acrobat Pro DC
-    the 'Precision' element of the 'Scale Ratio and Precision' options for the measuring tool...
-  report_id: adobe-acrobat-pro:404f8cb84d3f1ff9
-  report_title: Where has the 'Precision' option gone for the measuring tool? Adobe Acrobat Pro DC
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/where-has-the-precision-option-gone-for-the-measuring-tool-adobe-acrobat-pro-dc-1262416
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.005.20060
-  window_end: '2021-09-14'
-  window_start: '2021-07-28'
-  window_version: 21.005.20060
-- attribution_state: not_established
-  captured_at: '2026-11-30T15:59:29Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|21.001.20138|21.001.20138
-  report_date: '2021-02-18'
-  report_excerpt: Measuring tool stopped working in Feb 2021 Hi, Acrobat Pro DC has changed the icon from
-    black to red and now displays a (32-bit) bracket in the top application bar. Following this change,
-    the measuring tool has stopped working for me. I can't finish a measurement, be it a line...
-  report_id: adobe-acrobat-pro:a481079e5053f6f4
-  report_title: Measuring tool stopped working in Feb 2021
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/measuring-tool-stopped-working-in-feb-2021-1256376
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.001.20138
-  window_end: '2021-02-22'
-  window_start: '2021-02-15'
-  window_version: 21.001.20138
-- attribution_state: not_established
-  captured_at: '2026-11-30T08:12:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|21.001.20138|21.001.20138
-  report_date: '2021-02-17'
-  report_excerpt: Acrobat DC Pro freezes when creating a pdf from the clipboard, and gives an error message
-    when creat PDFMaker crashing with Office 2016 and Office 365 on Windows Acrobat DC Pro freezes when
-    creating a pdf from the clipboard, and gives an error message when creating a pdf from...
-  report_id: adobe-acrobat-pro:2fb4c2ce115a1aea
-  report_title: Acrobat DC Pro freezes when creating a pdf from the clipboard, and gives an error message
-    when creat
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-freezes-when-creating-a-pdf-from-the-clipboard-and-gives-an-error-message-when-creat-1256308
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.001.20138
-  window_end: '2021-02-22'
-  window_start: '2021-02-15'
-  window_version: 21.001.20138
-- attribution_state: not_established
-  captured_at: '2026-09-09T14:09:12Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.012.20041|20.012.20041
-  report_date: '2020-08-11'
-  report_excerpt: Adobe Acrobat Pro DC crashes while trying to embed video files I didn´t find any useful
-    workaround. It always crashes when trying to embed video files to a pdf. I tried with mov, mp4 and
-    even gif files and it always shuts down. I am on a Macbook Air 2018. All softwares are up...
-  report_id: adobe-acrobat-pro:030eecad8c16c5ae
-  report_title: Adobe Acrobat Pro DC crashes while trying to embed video files
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-while-trying-to-embed-video-files-1250223
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.012.20041
-  window_end: '2020-08-19'
-  window_start: '2020-08-11'
-  window_version: 20.012.20041
-- attribution_state: not_established
-  captured_at: '2026-12-01T02:46:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
-  report_date: '2020-06-19'
-  report_excerpt: Acrobat Pro 11 and Adobe Reader DC crashes on startup Hi All, It seems that we have
-    a few users that their adobe is crashing on opening a PDF or multiple PDF's. This just started on
-    Windows 10 Machines. Adobe acrobat pro, but this happens when I open a file from my computer,...
-  report_id: adobe-acrobat-pro:bff2c5c3d922b262
-  report_title: Acrobat Pro 11 and Adobe Reader DC crashes on startup
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-11-and-adobe-reader-dc-crashes-on-startup-1248665
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.009.20067
-  window_end: '2020-07-06'
-  window_start: '2020-06-02'
-  window_version: 20.009.20067
-- attribution_state: not_established
-  captured_at: '2026-12-01T02:46:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
-  report_date: '2020-06-11'
-  report_excerpt: Adobe Acrobat Pro DC Freezes when Saving As Power Point I've been using this function
-    with no issue for years untill the last update. Now every time I need to export a PDF (any amount,
-    I've tried from 1 page to 50 pages, varying in sizes and content) the program freezes after...
-  report_id: adobe-acrobat-pro:5160b1b318864865
-  report_title: Adobe Acrobat Pro DC Freezes when Saving As Power Point
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-freezes-when-saving-as-power-point-1248386
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.009.20067
-  window_end: '2020-07-06'
-  window_start: '2020-06-02'
-  window_version: 20.009.20067
-- attribution_state: not_established
-  captured_at: '2026-12-01T02:46:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
-  report_date: '2020-06-08'
-  report_excerpt: Acrobat Pro DC crashes when trying to convert file to a form... I have created a form
-    in InDesign and saved out as a PDF. When I try to convert this PDF to a form with interactive/fillable
-    fields via 'Prepare Form' Tool, Acrobat Pro DC crashes immediately. Even when I try and...
-  report_id: adobe-acrobat-pro:b13f5d8507f3de6f
-  report_title: Acrobat Pro DC crashes when trying to convert file to a form...
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-trying-to-convert-file-to-a-form-1248254
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.009.20067
-  window_end: '2020-07-06'
-  window_start: '2020-06-02'
-  window_version: 20.009.20067
-- attribution_state: not_established
-  captured_at: '2026-12-01T02:46:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
-  report_date: '2020-06-02'
-  report_excerpt: Adobe Acrobat Pro DC Crashing on Mac w/Mojave My Acrobat keeps quiting, under various
-    operations. Help!
-  report_id: adobe-acrobat-pro:0e06d458bd6448c4
-  report_title: Adobe Acrobat Pro DC Crashing on Mac w/Mojave
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashing-on-mac-w-mojave-1248077
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.009.20067
-  window_end: '2020-07-06'
-  window_start: '2020-06-02'
-  window_version: 20.009.20067
-- attribution_state: not_established
-  captured_at: '2026-09-09T14:09:12Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.009.20063|20.009.20063
-  report_date: '2020-05-19'
-  report_excerpt: Acrobat Pro DC crashes while trying to start a multimedia file Hello, I have a problem
-    with Acrobat Pro DC. Everytime I export an interactive InDesign file to PDF and I open it with Acrobat,
-    it closes by the time I try to start the multimedia files in it. There are no error's...
-  report_id: adobe-acrobat-pro:637bfbbc803e0854
-  report_title: Acrobat Pro DC crashes while trying to start a multimedia file
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-while-trying-to-start-a-multimedia-file-1247548
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.009.20063
-  window_end: '2020-05-21'
-  window_start: '2020-05-12'
-  window_version: 20.009.20063
-- attribution_state: not_established
-  captured_at: '2026-12-13T20:22:53Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.006.20034|20.006.20034
-  report_date: '2020-02-24'
-  report_excerpt: Adobe Acrobat Pro DC - Right click "Combine files in acrobat..." not functioning as
-    intended Hello, I recently had all my outdated programs updated by my wonderful IT department who
-    like to make us use the latest and greatest software even though older versions work perfectly....
-  report_id: adobe-acrobat-pro:512d8bf44ea596c5
-  report_title: Adobe Acrobat Pro DC - Right click "Combine files in acrobat..." not functioning as intended
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-right-click-combine-files-in-acrobat-not-functioning-as-intended-1244321
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.006.20034
-  window_end: '2020-03-17'
-  window_start: '2020-02-11'
-  window_version: 20.006.20034
-- attribution_state: not_established
-  captured_at: '2026-12-08T23:46:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.006.20034|20.006.20034
-  report_date: '2020-02-18'
-  report_excerpt: Acrobat Pro Dc crashes when zooming on a Mac I have been having difficulty zooming in
-    and out using option+Scroll to zoom in PDFs on my Mac with macOS High Sierra. When this happens, the
-    program will display the pinwheel and freeze until I force quit. I have tried uninstalling...
-  report_id: adobe-acrobat-pro:b1fd2a66a3e48026
-  report_title: Acrobat Pro Dc crashes when zooming on a Mac
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-zooming-on-a-mac-1244103
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.006.20034
-  window_end: '2020-03-17'
-  window_start: '2020-02-11'
-  window_version: 20.006.20034
-- attribution_state: not_established
-  captured_at: '2026-12-02T11:01:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.021.20056|19.021.20056
-  report_date: '2019-11-14'
-  report_excerpt: Acrobat Pro DC keeps crashing with the most recent update It crashed when PDF was created
-    (from INDD) - not responding
-  report_id: adobe-acrobat-pro:942999442a85f5db
-  report_title: Acrobat Pro DC keeps crashing with the most recent update
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-keeps-crashing-with-the-most-recent-update-1241682
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.021.20056
-  window_end: '2019-12-10'
-  window_start: '2019-11-13'
-  window_version: 19.021.20056
-- attribution_state: not_established
-  captured_at: '2026-12-02T11:01:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.021.20049|19.021.20049
-  report_date: '2019-10-25'
-  report_excerpt: Acrobat pro DC freeze at startup Windows 7 professional Happens everytime now. Screenshot
-    from when I´m shutting down. Help?
-  report_id: adobe-acrobat-pro:8e23b06ace069e6c
-  report_title: Acrobat pro DC freeze at startup Windows 7 professional
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-freeze-at-startup-windows-7-professional-1240970
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.021.20049
-  window_end: '2019-11-13'
-  window_start: '2019-10-24'
-  window_version: 19.021.20049
-- attribution_state: not_established
-  captured_at: '2026-12-02T11:01:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.021.20048|19.021.20048
-  report_date: '2019-10-22'
-  report_excerpt: Acrobat Pro DC running very slowly All of a sudden this week, my Acrobat Pro DC started
-    running very slowly. It hangs up and I have to wait forever for the program to become responsive again.
-    Didnt have this issue until just very recently. Any suggestions? I tried "Repair...
-  report_id: adobe-acrobat-pro:cc3723a1783892f4
-  report_title: Acrobat Pro DC running very slowly
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-running-very-slowly-1240839
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.021.20048
-  window_end: '2019-10-24'
-  window_start: '2019-10-17'
-  window_version: 19.021.20048
-- attribution_state: not_established
-  captured_at: '2026-12-15T08:36:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.010.20098|19.010.20098
-  report_date: '2019-02-22'
-  report_excerpt: Adobe Acrobat Pro DC freezes for several seconds after opening a PDF - Windows 10 Hi
-    Adobe Community, Anyone have an issue with Adobe Acrobat Pro DC freezing for several seconds after
-    opening a PDF on Windows 10. I tried uninstalling and installing as well and changing a few...
-  report_id: adobe-acrobat-pro:47edc5117ace276d
-  report_title: Adobe Acrobat Pro DC freezes for several seconds after opening a PDF - Windows 10
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-freezes-for-several-seconds-after-opening-a-pdf-windows-10-1235423
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.010.20098
-  window_end: '2019-04-09'
-  window_start: '2019-02-21'
-  window_version: 19.010.20098
-- attribution_state: not_established
-  captured_at: '2026-12-02T14:59:54Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.008.20080|19.008.20080
-  report_date: '2018-11-08'
-  report_excerpt: Sharing and email option not working in Acrobat Pro DC with Macintosh, Mac Mail. I'm
-    using MacOS Mojave, Version 10.14.1. I also use MacMail. When I open a Adobe Acrobat Pro DC PDF file,
-    it shows the blue share button and the email envelope button, but when I go to click one...
-  report_id: adobe-acrobat-pro:c1b203fd828dfa87
-  report_title: Sharing and email option not working in Acrobat Pro DC with Macintosh, Mac Mail.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/sharing-and-email-option-not-working-in-acrobat-pro-dc-with-macintosh-mac-mail-1233150
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.008.20080
-  window_end: '2018-11-13'
-  window_start: '2018-10-22'
-  window_version: 19.008.20080
-- attribution_state: not_established
-  captured_at: '2026-12-11T04:42:45Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.008.20071|19.008.20071
-  report_date: '2018-10-04'
-  report_excerpt: Spinning beachball - Acrobat Pro DC (not responding) A few seconds after opening Acrobat
-    Pro DC on my Mac running Mojave, I get the spinning beach ball and force quit applications box shows
-    that the app is not responding and I have to force quit. I tried. - rebooting my mac -...
-  report_id: adobe-acrobat-pro:57a1c1b616a9f777
-  report_title: Spinning beachball - Acrobat Pro DC (not responding)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/spinning-beachball-acrobat-pro-dc-not-responding-1231909
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.008.20071
-  window_end: '2018-10-08'
-  window_start: '2018-10-02'
-  window_version: 19.008.20071
-- attribution_state: not_established
-  captured_at: '2026-12-11T04:42:45Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|19.008.20071|19.008.20071
-  report_date: '2018-10-03'
-  report_excerpt: Emailing File from Within Acrobat DC Pro I am having issues with sending a file from
-    within Acrobat DC Pro. As of yesterday all I had to do was click on the envelope icon and it would
-    launch Microsoft Outlook and automatically attache the pdf. Now when I click on the envelope...
-  report_id: adobe-acrobat-pro:f8f2a47a880a9385
-  report_title: Emailing File from Within Acrobat DC Pro
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/emailing-file-from-within-acrobat-dc-pro-1231508
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.008.20071
-  window_end: '2018-10-08'
-  window_start: '2018-10-02'
-  window_version: 19.008.20071
-- attribution_state: not_established
-  captured_at: '2026-12-07T08:01:28Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|18.011.20058|18.011.20058
-  report_date: '2018-08-22'
-  report_excerpt: 'Adobe Acrobat DC crashes (almost) always after 2 files are opened. Hallo, ich habe
-    dieses Problem bisher so noch nirgends gefunden... vielleicht kann man mir hier weiterhelfen. Das
-    Problem tritt bei allen Versionen des neuesten Adobe Acrobat DC auf: Wenn ich 2 PDF Dateien...'
-  report_id: adobe-acrobat-pro:814bec2b3b2bab53
-  report_title: Adobe Acrobat DC crashes (almost) always after 2 files are opened.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-almost-always-after-2-files-are-opened-1229575
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20058
-  window_end: '2018-09-19'
-  window_start: '2018-08-14'
-  window_version: 18.011.20058
-- attribution_state: not_established
-  captured_at: '2026-12-09T21:42:08Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|18.011.20040|18.011.20040
-  report_date: '2018-06-18'
-  report_excerpt: Acrobat 2017 crashes immediately after opening Hi, I've installed Acrobat and it closes
-    immediately after opening. I've completely uninstalled the program , ran the acrobat cleanup wizard,
-    downloaded from the website and re-installed with the same issue. I've also tried to...
-  report_id: adobe-acrobat-pro:14889e55e3ce5d1d
-  report_title: Acrobat 2017 crashes immediately after opening
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-2017-crashes-immediately-after-opening-1228617
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20040
-  window_end: '2018-07-10'
-  window_start: '2018-05-14'
-  window_version: 18.011.20040
-- attribution_state: not_established
-  captured_at: '2026-12-09T21:42:08Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|18.011.20040|18.011.20040
-  report_date: '2018-06-06'
-  report_excerpt: Acrobat Pro DC lag issues and freeze [2018] We have an individual who needs to do a
-    lot of work on subdivision engineering plans (editing them/viewing). The PDF's he gets constantly
-    lag and freeze up. If you're scrolling through them they freeze before you get 5 or 6 pages...
-  report_id: adobe-acrobat-pro:6bad99642b30777e
-  report_title: Acrobat Pro DC lag issues and freeze [2018]
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-lag-issues-and-freeze-2018-1229166
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20040
-  window_end: '2018-07-10'
-  window_start: '2018-05-14'
-  window_version: 18.011.20040
-- attribution_state: not_established
-  captured_at: '2026-09-08T22:33:25Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|18.009.20044|18.009.20044
-  report_date: '2017-11-20'
-  report_excerpt: Acrobat PDF Form document with digital signature fields does not launch Hello, Since
-    Friday, November 17th, 2017, we cannot open adobe acrobat form documents that contains digital signature
-    fields. When we try to open the document, Adobe Acrobat application is not responding....
-  report_id: adobe-acrobat-pro:d678801b38e9e2be
-  report_title: Acrobat PDF Form document with digital signature fields does not launch
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pdf-form-document-with-digital-signature-fields-does-not-launch-1312463
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.009.20044
-  window_end: '2017-11-29'
-  window_start: '2017-11-14'
-  window_version: 18.009.20044
-- attribution_state: not_established
-  captured_at: '2026-12-10T14:25:15Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|17.012.20098|17.012.20098
-  report_date: '2017-10-26'
-  report_excerpt: Adobe Acrobat Pro DC crashes constantly Please download the attached file to view this
-    post
-  report_id: adobe-acrobat-pro:f8f720eac469eef0
-  report_title: Adobe Acrobat Pro DC crashes constantly
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-constantly-1311410
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 17.012.20098
-  window_end: '2017-11-14'
-  window_start: '2017-08-29'
-  window_version: 17.012.20098
-- attribution_state: not_established
-  captured_at: '2026-12-10T14:25:15Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|17.012.20098|17.012.20098
-  report_date: '2017-10-09'
-  report_excerpt: Acrobat Pro DC Crashing Acrobat is constantly crashing on Mac OS Sierra. Originally
-    it was when I tried to save something to Document Cloud, but now I can't even keep it open. I've been
-    struggling with this for over a week. Deleted preferences, uninstalled/reinstalled, logged...
-  report_id: adobe-acrobat-pro:aed4a80cbd8df5e4
-  report_title: Acrobat Pro DC Crashing
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashing-1311280
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 17.012.20098
-  window_end: '2017-11-14'
-  window_start: '2017-08-29'
-  window_version: 17.012.20098
-- attribution_state: not_established
-  captured_at: '2026-12-11T21:31:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|17.009.20044|17.009.20044
-  report_date: '2017-05-24'
-  report_excerpt: Can't print from Acrobat Pro I have not been able to print to a paper printer for many,
-    many months now but finally, the last straw came today when I discovered I can no longer re-print
-    PDF pages in Acrobat, from one page size to another. There no longer appears to be chat...
-  report_id: adobe-acrobat-pro:94cd83497ba7c6cc
-  report_title: Can't print from Acrobat Pro
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/can-t-print-from-acrobat-pro-1306504
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 17.009.20044
-  window_end: '2017-07-12'
-  window_start: '2017-04-11'
-  window_version: 17.009.20044
-- attribution_state: not_established
-  captured_at: '2026-12-11T21:31:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|15.023.20070|15.023.20070
-  report_date: '2017-03-14'
-  report_excerpt: What is the latest version of Adobe Acrobat Pro DC ? Hello, What is the latest version
-    of Acrobat Pro DC and can somebody give de dll's and their versions and time-stamp and size ? We are
-    facing a lot of internet explorer 11 crashes on Windows 7 in combination with Acrobat Pro...
-  report_id: adobe-acrobat-pro:78ced2debd5c7ded
-  report_title: What is the latest version of Adobe Acrobat Pro DC ?
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/what-is-the-latest-version-of-adobe-acrobat-pro-dc-1289085
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.023.20070
-  window_end: '2017-04-11'
-  window_start: '2017-02-21'
-  window_version: 15.023.20070
-- attribution_state: not_established
-  captured_at: '2026-12-08T17:12:26Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|15.023.20056|15.023.20056
-  report_date: '2017-02-17'
-  report_excerpt: 'Cannot print Comments in place - KB Article does not work This Adobe KB article does
-    not work for me: https://helpx.adobe.com/acrobat/kb/print-comments-acrobat-reader.html#main_Print_pop_up_comments_in_place
-    Print comments | Adobe Acrobat, Reader This KB is tagged for Acrobat...'
-  report_id: adobe-acrobat-pro:97f0bc8886ddfe1b
-  report_title: Cannot print Comments in place - KB Article does not work
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/cannot-print-comments-in-place-kb-article-does-not-work-1283712
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.023.20056
-  window_end: '2017-02-21'
-  window_start: '2017-01-19'
-  window_version: 15.023.20056
-- attribution_state: not_established
-  captured_at: '2026-12-08T17:12:26Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|15.020.20042|15.020.20042
-  report_date: '2016-12-21'
-  report_excerpt: Adobe Acrobat Pro DC crashes when running OCR on pages with tables Hi all, Very annoying
-    error that has hit us recently. Bit of background - I work for a printing company that carries out
-    a lot of scanning for a large utilities company on a regular basis. The scanning is...
-  report_id: adobe-acrobat-pro:6f8d441071456d8e
-  report_title: Adobe Acrobat Pro DC crashes when running OCR on pages with tables
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-when-running-ocr-on-pages-with-tables-1254125
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.020.20042
-  window_end: '2017-01-10'
-  window_start: '2016-11-03'
-  window_version: 15.020.20042
-- attribution_state: not_established
-  captured_at: '2026-12-08T23:46:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|15.016.20045|15.016.20045
-  report_date: '2016-07-05'
-  report_excerpt: Unable to print PDFs. when i click on the print button, nothing happens. i don't even
-    get to the print set-up box. any ideas? i've run through all the general printing troubleshooting
-    pages. have even uninstalled and reinstalled acrobat.
-  report_id: adobe-acrobat-pro:7d27abe0f6b8d64c
-  report_title: Unable to print PDFs.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-18/unable-to-print-pdfs-608216
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.016.20045
-  window_end: '2016-07-12'
-  window_start: '2016-06-02'
-  window_version: 15.016.20045
-- attribution_state: not_established
-  captured_at: '2026-12-08T23:46:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-pro
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|15.016.20041|15.016.20041
-  report_date: '2016-05-24'
-  report_excerpt: 'app.addToolButton() no longer works in second open document (Acrobat DC 15.01620041)
-    Maybe I am doing something wrong, but here is my code that is put in a document-level JavaScript:
-    function MakeButtons() { app.addToolButton({ cName : "ResetButton", cExec : "ResetAll()",...'
-  report_id: adobe-acrobat-pro:7abbab92884cbd7f
-  report_title: app.addToolButton() no longer works in second open document (Acrobat DC 15.01620041)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-18/app-addtoolbutton-no-longer-works-in-second-open-document-acrobat-dc-15-01620041-601152
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.016.20041
-  window_end: '2016-06-02'
-  window_start: '2016-05-19'
-  window_version: 15.016.20041
-- attribution_state: not_established
   captured_at: '2026-12-08T17:33:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -2805,3 +1365,1463 @@ reports:
   window_end: '2016-01-12'
   window_start: '2015-11-25'
   window_version: 15.009.20079
+- attribution_state: not_established
+  captured_at: '2026-12-16T10:28:40Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22182|26.003.22182
+  report_date: '2026-12-02'
+  report_excerpt: 'My adobe acrobat program reports a crash when I attempt to open a file? Is there a
+    fix? Acrobat Helper crashes on file open (macOS 27.2.1), traced to the Spelling plug-in; workaround:
+    turn off "Check spelling while typing"'
+  report_id: adobe-acrobat-pro:501d28edb2845305
+  report_title: My adobe acrobat program reports a crash when I attempt to open a file? Is there a fix?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22182
+  window_end: '2026-12-08'
+  window_start: '2026-12-01'
+  window_version: 26.003.22182
+- attribution_state: not_established
+  captured_at: '2026-12-13T13:22:28Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22110|26.003.22110
+  report_date: '2026-11-18'
+  report_excerpt: I generate reviews through the acrobat review system, and I started experiencing an
+    issue out of the blue where it is telling me to save the file to a different location before I can
+    initiate the review. Up until Monday, everything worked normally with the acrobat review...
+  report_id: adobe-acrobat-pro:eb98e5617ab2b782
+  report_title: I generate reviews through the acrobat review system, and I started experiencing an issue
+    out of the blue where it is telling me to save the file to a different location before I can initiate
+    the review.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-generate-reviews-through-the-acrobat-review-system-and-i-started-experiencing-an-issue-out-of-the-blue-where-it-is-telling-me-to-save-the-file-to-a-different-location-before-i-can-initiate-the-review-1656814
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22110
+  window_end: '2026-12-01'
+  window_start: '2026-11-16'
+  window_version: 26.003.22110
+- attribution_state: not_established
+  captured_at: '2026-12-16T03:57:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22075|26.003.22075
+  report_date: '2026-11-10'
+  report_excerpt: Adobe Acrobat Keeps Crashing Adobe Acrobat will crash when I am working on tagging a
+    pdf, especially when I am working on the accessibility tagging part of the software. It will freeze
+    and I will have to force quit on my mac through the activity monitor and fully reopen the...
+  report_id: adobe-acrobat-pro:5b5589067e004c97
+  report_title: Adobe Acrobat Keeps Crashing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-1655184
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22075
+  window_end: '2026-11-16'
+  window_start: '2026-11-02'
+  window_version: 26.003.22075
+- attribution_state: not_established
+  captured_at: '2026-12-16T03:57:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22075|26.003.22075
+  report_date: '2026-11-04'
+  report_excerpt: Output Preview not showing overprinting on white object accurately When reviewing white
+    objects that have been mistakenly set to overprint, the output preview is not showing them accurately,
+    whether "Simulate Overprinting" is on or off if they are set to overprint. This seems...
+  report_id: adobe-acrobat-pro:a3112b6ec9d2a4bd
+  report_title: Output Preview not showing overprinting on white object accurately
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22075
+  window_end: '2026-11-16'
+  window_start: '2026-11-02'
+  window_version: 26.003.22075
+- attribution_state: not_established
+  captured_at: '2026-11-26T21:27:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
+  report_date: '2026-09-15'
+  report_excerpt: Compare files tool For some reason the tool Compare files causes Acrobat to freeze and
+    I then have to terminate the program. I use it a lot but now it doesn't work. Anyone who knows why?
+  report_id: adobe-acrobat-pro:f111e4dbb9533c67
+  report_title: Compare files tool
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/compare-files-tool-1641985
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21901
+  window_end: '2026-09-17'
+  window_start: '2026-09-08'
+  window_version: 26.002.21901
+- attribution_state: not_established
+  captured_at: '2026-11-26T21:27:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
+  report_date: '2026-09-14'
+  report_excerpt: Acrobat certificate in Keychain keeps reappearing Acrobat certificate keeps reappearing
+    in Keychain. This is causing a problem with who the PDF's are being sent too as they are not able
+    to open them on their system. The certificate as been deleted from Acrobat but is still in...
+  report_id: adobe-acrobat-pro:8f0c668a1ddf0253
+  report_title: Acrobat certificate in Keychain keeps reappearing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-certificate-in-keychain-keeps-reappearing-1641826
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21901
+  window_end: '2026-09-17'
+  window_start: '2026-09-08'
+  window_version: 26.002.21901
+- attribution_state: not_established
+  captured_at: '2026-11-26T21:27:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
+  report_date: '2026-09-12'
+  report_excerpt: Adobe Acrobat installed app doesn't open My Adobe Acrobat installed app suddenly stopped
+    working. I am using a MacBook M1 (Ventura 13.1) and have the latest version of the app. Everything
+    was working fine for all the months I've been using it. One day, I was working normally...
+  report_id: adobe-acrobat-pro:4b250017f9fab0e1
+  report_title: Adobe Acrobat installed app doesn't open
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-installed-app-doesn-t-open-1641557
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21901
+  window_end: '2026-09-17'
+  window_start: '2026-09-08'
+  window_version: 26.002.21901
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:32:30Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.002.21901|26.002.21901
+  report_date: '2026-09-09'
+  report_excerpt: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
+    process makes it run again (win11) Hello, we have multiple people with Adobe Acrobat that get random
+    freezes upon opening some .pdf files. It doesn't happen everytime and apparently killing...
+  report_id: adobe-acrobat-pro:635a0df77ea10b38
+  report_title: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
+    process makes it run again (win11)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-freezes-after-opening-a-document-killing-acrobat-licensing-service-background-process-makes-it-run-again-win11-1641080
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21901
+  window_end: '2026-09-17'
+  window_start: '2026-09-08'
+  window_version: 26.002.21901
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:32:30Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.002.21869|26.002.21869
+  report_date: '2026-09-03'
+  report_excerpt: Adobe Acrobat Error 43 I have a PDF located on a dropbox server accessible to about
+    4-5 people. 3 people were on the document leaving comments as a way to proof. When one of them went
+    to save, the entire document got corrupted. The file was NOT a read only file. This issue...
+  report_id: adobe-acrobat-pro:73a1b8dd447a43ca
+  report_title: Adobe Acrobat Error 43
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-error-43-1640295
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21869
+  window_end: '2026-09-07'
+  window_start: '2026-08-31'
+  window_version: 26.002.21869
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:32:30Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.002.21869|26.002.21869
+  report_date: '2026-09-03'
+  report_excerpt: 'Acrobat crashes trying to print I am running Acrobat desktop version 26.1 on a Windows
+    11 enterprise Dell laptop. I created a PDF report from an outside source and when I open the file
+    in Acrobat I get this message: This appears to be a scanned document. Use Scan & OCR to make...'
+  report_id: adobe-acrobat-pro:39596b99cdab47ba
+  report_title: Acrobat crashes trying to print
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-trying-to-print-1640329
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21869
+  window_end: '2026-09-07'
+  window_start: '2026-08-31'
+  window_version: 26.002.21869
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:32:30Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21789|26.001.21789
+  report_date: '2026-08-21'
+  report_excerpt: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall Hi Folks,
+    sorry, I posted this concern before but without any results. That's why I'm trying again since I need
+    Acrobat and diminishes my workflow and, after all, paying for it. This happens for...
+  report_id: adobe-acrobat-pro:69932f4d997b1d8c
+  report_title: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-randomly-stalls-grays-out-not-responding-recurs-after-reinstall-1638120
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21789
+  window_end: '2026-08-31'
+  window_start: '2026-08-11'
+  window_version: 26.001.21789
+- attribution_state: not_established
+  captured_at: '2026-11-06T19:21:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21789|26.001.21789
+  report_date: '2026-08-11'
+  report_excerpt: 2d measuring tools 'snap to point' options not working (Aug 2026) Acrobat 2d measuring
+    tools 'snap to point' options not working. This has recently stopped working (Aug 2026). It's not
+    just my version either, it's also stopped working for everyone else I have spoken to who...
+  report_id: adobe-acrobat-pro:c96e2934a76f36bd
+  report_title: 2d measuring tools 'snap to point' options not working (Aug 2026)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/2d-measuring-tools-snap-to-point-options-not-working-aug-2026-1636461
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21789
+  window_end: '2026-08-31'
+  window_start: '2026-08-11'
+  window_version: 26.001.21789
+- attribution_state: not_established
+  captured_at: '2026-12-04T20:46:28Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21691|26.001.21691
+  report_date: '2026-07-16'
+  report_excerpt: A running instance of Acrobat has caused an error I try to open an PDf doc...system
+    then hangs and then I get a pop-up window " a running instance of abobe has caused an error" Adobe
+    themselves worked on it yesterday. I am seriously thinking of canceling my subscription
+  report_id: adobe-acrobat-pro:1a62e66a65bd6a80
+  report_title: A running instance of Acrobat has caused an error
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/a-running-instance-of-acrobat-has-caused-an-error-1632340
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21691
+  window_end: '2026-07-23'
+  window_start: '2026-06-25'
+  window_version: 26.001.21691
+- attribution_state: not_established
+  captured_at: '2026-10-21T17:09:20Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21662|26.001.21662
+  report_date: '2026-06-15'
+  report_excerpt: No save the content adobe Acrobat When I tried to edit a PDF with underlines and the
+    automatic save function failed to save correctly, I lost all my progress. Honestly, this is the worst
+    Adobe software. I much prefer software that isn't up-to-date but still works perfectly for...
+  report_id: adobe-acrobat-pro:53a94fe29e117c82
+  report_title: No save the content adobe Acrobat
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-save-the-content-adobe-acrobat-1627960
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21662
+  window_end: '2026-06-17'
+  window_start: '2026-06-09'
+  window_version: 26.001.21662
+- attribution_state: not_established
+  captured_at: '2026-11-18T07:22:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21662|26.001.21662
+  report_date: '2026-06-09'
+  report_excerpt: Unable to save to mapped drive during certain times of the day. I have two users who
+    are using acrobat to open pdfs from outlook and save them to a mapped drive on a file server. During
+    around 6am-11am when they try to save to the drive adobe acrobat will hang indefinitely....
+  report_id: adobe-acrobat-pro:95cd2a7be99bb319
+  report_title: Unable to save to mapped drive during certain times of the day.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-save-to-mapped-drive-during-certain-times-of-the-day-1627157
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21662
+  window_end: '2026-06-17'
+  window_start: '2026-06-09'
+  window_version: 26.001.21662
+- attribution_state: not_established
+  captured_at: '2026-10-15T11:24:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21563|26.001.21563
+  report_date: '2026-05-27'
+  report_excerpt: Acrobat DC Pro super slow / stalls For a while now Acrobat DC Pro is sluggish / stops
+    / not responding / need to close ("not responding") I repaired ... re-installed ... updated ... turned
+    off Protection Mode in preferences ... sometimes can't even scroll down to security in...
+  report_id: adobe-acrobat-pro:d359c779b947e00d
+  report_title: Acrobat DC Pro super slow / stalls
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-super-slow-stalls-1625320
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21563
+  window_end: '2026-06-05'
+  window_start: '2026-05-18'
+  window_version: 26.001.21563
+- attribution_state: not_established
+  captured_at: '2026-11-26T21:27:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.001.21563|26.001.21563
+  report_date: '2026-05-26'
+  report_excerpt: Adobe keeps crashing with an error. I have DMP files for support Hi, I have tried using
+    the assistant but it wasn't very helpful in this instance. We have multiple RDS hosts and user will
+    report that Adobe has crashed. It produces an error "Something went wrong - A running...
+  report_id: adobe-acrobat-pro:d45c25c0044529b5
+  report_title: Adobe keeps crashing with an error. I have DMP files for support
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-keeps-crashing-with-an-error-i-have-dmp-files-for-support-1625157
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21563
+  window_end: '2026-06-05'
+  window_start: '2026-05-18'
+  window_version: 26.001.21563
+- attribution_state: not_established
+  captured_at: '2026-12-16T08:44:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.21111|25.001.21111
+  report_date: '2026-01-20'
+  report_excerpt: 'Acrobat issue I have an active Creative Cloud All Apps subscription including Acrobat
+    Pro. Adobe Acrobat Classic crashes immediately after launch on Windows 11. The app opens, shows the
+    Home screen, and then closes. I have: - disabled GPU acceleration - disabled New Acrobat...'
+  report_id: adobe-acrobat-pro:06300781d57f58b8
+  report_title: Acrobat issue
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-issue-1621017
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.21111
+  window_end: '2026-02-02'
+  window_start: '2026-01-20'
+  window_version: 25.001.21111
+- attribution_state: not_established
+  captured_at: '2026-12-04T06:53:56Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20918|25.001.20918
+  report_date: '2025-11-18'
+  report_excerpt: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1 I recently updated to
+    Tahoe 26.1 on my Macbook pro and now everytime I double click an editable field to update it crashs
+    (quits). Tried multiple files and also reinstalling Acrobat etc... but no luck. It ppears to...
+  report_id: adobe-acrobat-pro:62f72baaf9c666e8
+  report_title: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20918
+  window_end: '2025-11-20'
+  window_start: '2025-11-13'
+  window_version: 25.001.20918
+- attribution_state: not_established
+  captured_at: '2026-12-16T20:20:12Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20844|25.001.20844
+  report_date: '2025-11-06'
+  report_excerpt: 'Acrobat will not Open Illustrator or Photoshop for Editing Ever since I upgraded to
+    the 2026 versions, Acrobat will not hand off vector objects to Illustrator or bitmap objects to Photoshop
+    for editing. I get the following message: Adobe Acrobat cannot start the object editing...'
+  report_id: adobe-acrobat-pro:98f26430d57f273b
+  report_title: Acrobat will not Open Illustrator or Photoshop for Editing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-will-not-open-illustrator-or-photoshop-for-editing-1305548
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20844
+  window_end: '2025-11-13'
+  window_start: '2025-11-03'
+  window_version: 25.001.20844
+- attribution_state: not_established
+  captured_at: '2026-12-16T08:44:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20813|25.001.20813
+  report_date: '2025-10-30'
+  report_excerpt: after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
+    stamp feature after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
+    stamp feature in Adobe Acrobat Pro no longer works
+  report_id: adobe-acrobat-pro:d439b8955f238879
+  report_title: after Microsoft Windows 11 update version 24H2 has been applied on our computers, the
+    stamp feature
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/after-microsoft-windows-11-update-version-24h2-has-been-applied-on-our-computers-the-stamp-feature-1305442
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20813
+  window_end: '2025-11-03'
+  window_start: '2025-10-17'
+  window_version: 25.001.20813
+- attribution_state: not_established
+  captured_at: '2026-12-05T20:26:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
+  report_date: '2025-05-08'
+  report_excerpt: Adobe 2020 not responding after trying to merge files I am having trouble combining
+    files in Acrobat. When attempting to combine files, Acrobat freezes up and says not responding. I
+    have tried the steps found when using a google search such as checking for updates and...
+  report_id: adobe-acrobat-pro:b70e36e681dc1d91
+  report_title: Adobe 2020 not responding after trying to merge files
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-2020-not-responding-after-trying-to-merge-files-1302262
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20458
+  window_end: '2025-06-02'
+  window_start: '2025-04-15'
+  window_version: 25.001.20458
+- attribution_state: not_established
+  captured_at: '2026-12-05T07:29:47Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
+  report_date: '2025-04-19'
+  report_excerpt: 'Acrobat: unable to activate Despite my having a monthly subscription for Acrobat, I
+    am constantly prompted to activate/subscribe, spend yet more money for any type of operation I perform
+    within Acrobat (organise, combine, etc.). Please fix this - I am obviously paying for a...'
+  report_id: adobe-acrobat-pro:9692b9df4a92a30a
+  report_title: 'Acrobat: unable to activate'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-unable-to-activate-1301815
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20458
+  window_end: '2025-06-02'
+  window_start: '2025-04-15'
+  window_version: 25.001.20458
+- attribution_state: not_established
+  captured_at: '2026-12-06T07:27:37Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.005.20320|24.005.20320
+  report_date: '2025-02-09'
+  report_excerpt: acrobat pro crashing within ~5 seconsds of opening a downloaded document with other
+    pdf, i have no problems. now, here's what's baffling me, on win 10 version 22H2 (build 19045.5440)
+    1. i've restarted my computer (several times today after trying the various "fixes") 2. i was...
+  report_id: adobe-acrobat-pro:e0baa7c05af683f0
+  report_title: acrobat pro crashing within ~5 seconsds of opening a downloaded document
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-crashing-within-5-seconsds-of-opening-a-downloaded-document-1300155
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.005.20320
+  window_end: '2025-02-18'
+  window_start: '2024-12-10'
+  window_version: 24.005.20320
+- attribution_state: not_established
+  captured_at: '2026-12-16T20:20:12Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.004.20243|24.004.20243
+  report_date: '2024-11-06'
+  report_excerpt: Acrobat Reader/Acrobat Pro unable to install premium features I have recently been unable
+    to access my Adobe Acrobat Pro software on Windows 11. Following some suggestions online I installed
+    an older version of Adobe Acrobat, but now I am unable to install the premium features...
+  report_id: adobe-acrobat-pro:ed49a5c0312e4b31
+  report_title: Acrobat Reader/Acrobat Pro unable to install premium features
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-acrobat-pro-unable-to-install-premium-features-1506191
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.004.20243
+  window_end: '2024-11-14'
+  window_start: '2024-11-06'
+  window_version: 24.004.20243
+- attribution_state: not_established
+  captured_at: '2026-12-06T13:50:32Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.005.30730|20.005.30730
+  report_date: '2024-10-29'
+  report_excerpt: 'Acrobat 2020: Activation error (Script error) Hi there, I get an error when trying
+    to activate Acrobat 2020. The browser opens and I can log in, it tells me everything is done, but
+    after closing the window, the activation dialog is still there and it starts again from the...'
+  report_id: adobe-acrobat-pro:8c8b70e2c1df7931
+  report_title: 'Acrobat 2020: Activation error (Script error)'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2020-activation-error-script-error-1297951
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.005.30730
+  window_end: '2024-11-06'
+  window_start: '2024-10-08'
+  window_version: 20.005.30730
+- attribution_state: not_established
+  captured_at: '2026-10-28T12:49:03Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.003.20121|24.003.20121
+  report_date: '2024-09-16'
+  report_excerpt: New Acrobat freezing constantly. WHenever asked to do a memory intensive task, Acrobat
+    DC Pro crashes/freezes. This time it was listing comments in a pdf (their number was over 3K marks/comments).
+    I like the interface but Acrobat has become dangerously unstable. The classic...
+  report_id: adobe-acrobat-pro:6b2a83b0aa074139
+  report_title: New Acrobat freezing constantly.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/new-acrobat-freezing-constantly-1296757
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.003.20121
+  window_end: '2024-10-03'
+  window_start: '2024-09-16'
+  window_version: 24.003.20121
+- attribution_state: not_established
+  captured_at: '2026-10-28T12:49:03Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.002.21005|24.002.21005
+  report_date: '2024-08-19'
+  report_excerpt: Adobe Acrobat going into not responding state on several computers after latest updates
+    from August Adobe Acrobat Pro going into not responding state on several computers after latest updates
+    from August 2024 optional and planned updates. Uninstalled, and re-installed, reset...
+  report_id: adobe-acrobat-pro:a949a41f994ac9d0
+  report_title: Adobe Acrobat going into not responding state on several computers after latest updates
+    from August
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-going-into-not-responding-state-on-several-computers-after-latest-updates-from-august-1295842
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.21005
+  window_end: '2024-08-26'
+  window_start: '2024-08-13'
+  window_version: 24.002.21005
+- attribution_state: not_established
+  captured_at: '2026-11-27T08:22:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.002.20687|24.002.20687
+  report_date: '2024-04-19'
+  report_excerpt: Acrobat won't update with ai features When I relaunch Acrobat I should be able to have
+    "AI features". I have this prompt in the top of Acrobat, but relaunching makes no difference. I still
+    get the prompt. I have checke for Updates, but Acrobat is up-to-date. What to do? ....
+  report_id: adobe-acrobat-pro:5c9de972bd398d88
+  report_title: Acrobat won't update with ai features
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-won-t-update-with-ai-features-1292389
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.20687
+  window_end: '2024-05-05'
+  window_start: '2024-04-12'
+  window_version: 24.002.20687
+- attribution_state: not_established
+  captured_at: '2026-11-28T07:43:05Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|23.006.20380|23.006.20380
+  report_date: '2023-12-19'
+  report_excerpt: Adobe Acrobat Freezing constantly. Over the last few days, everytime I and a few other
+    Adobe Acrobat users just open the app, it hangs and we need to wait for it to respond. Sometimes it
+    works, but it is unpredictable. This was not an issue last week. I have updated to the...
+  report_id: adobe-acrobat-pro:66bb2f2d8dee16b3
+  report_title: Adobe Acrobat Freezing constantly.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-freezing-constantly-1288604
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.006.20380
+  window_end: '2024-01-04'
+  window_start: '2023-11-14'
+  window_version: 23.006.20380
+- attribution_state: not_established
+  captured_at: '2026-11-28T07:43:05Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|23.006.20380|23.006.20380
+  report_date: '2023-11-28'
+  report_excerpt: Adobe Acrobat Pro UNUSABLE!!! Since the last updates Adobe Acrobat Pro is UNUSABLE!!!
+    Even small pdfs with a size of DIN-A5 let Acrobat crash when zooming or the "zoom process" takes many
+    minutes! Frequent crashes even when scrolling! Unfortunately you can't install Adobe...
+  report_id: adobe-acrobat-pro:5c2a34e2d2924c5f
+  report_title: Adobe Acrobat Pro UNUSABLE!!!
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-unusable-1288058
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.006.20380
+  window_end: '2024-01-04'
+  window_start: '2023-11-14'
+  window_version: 23.006.20380
+- attribution_state: not_established
+  captured_at: '2026-11-28T14:23:41Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|23.003.20215|23.003.20215
+  report_date: '2023-07-01'
+  report_excerpt: Acrobat PRO install fail Windows 11 When I purchased Acrobat PRO 8 days ago, it appeared
+    was successfully installed but unable to open app. Thinking must need step to authenicate licence,
+    confirmed My Account shows "up to date" tried to first access via Creative Cloud but...
+  report_id: adobe-acrobat-pro:cf4430263fb5098b
+  report_title: Acrobat PRO install fail Windows 11
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-install-fail-windows-11-1283301
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.003.20215
+  window_end: '2023-07-11'
+  window_start: '2023-06-21'
+  window_version: 23.003.20215
+- attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20322|22.003.20322
+  report_date: '2023-02-20'
+  report_excerpt: File Will Not Open. Invalid Color Space Error Good Morning, I have been supplied a pdf
+    file by a client for a print job. When I attempt to open the file in Acrobat Pro I get an "Invalid
+    Color Space" error. I can open and view the file in Firefox. I have tried saving the file...
+  report_id: adobe-acrobat-pro:69d6f40d8179cfb3
+  report_title: File Will Not Open. Invalid Color Space Error
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/file-will-not-open-invalid-color-space-error-1279177
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20322
+  window_end: '2023-03-22'
+  window_start: '2023-02-16'
+  window_version: 22.003.20322
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20314|22.003.20314
+  report_date: '2023-01-27'
+  report_excerpt: Compare PDF's not responding and taking long time - Adobe Acrobat pro DC(32-bit) Hello,
+    While comparing two design PDF's Adobe not responding or taking too long time to work, some times
+    its getting hang.
+  report_id: adobe-acrobat-pro:bcf7676a4780a7d8
+  report_title: Compare PDF's not responding and taking long time - Adobe Acrobat pro DC(32-bit)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/compare-pdf-s-not-responding-and-taking-long-time-adobe-acrobat-pro-dc-32-bit-1278407
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20314
+  window_end: '2023-01-31'
+  window_start: '2023-01-24'
+  window_version: 22.003.20314
+- attribution_state: not_established
+  captured_at: '2026-11-29T02:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20310|22.003.20310
+  report_date: '2023-01-16'
+  report_excerpt: Adobe Acrobat PRO 2020 not responding on Windows 10. Hello, We are currently experiencing
+    a problem with Adobe Acrobat PRO 2020. Problem starts from time to time when we try to start the app.
+    The app freezes and program stops responding, when user try to close the app, the...
+  report_id: adobe-acrobat-pro:c4140db5cd60ea73
+  report_title: Adobe Acrobat PRO 2020 not responding on Windows 10.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-not-responding-on-windows-10-1277955
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20310
+  window_end: '2023-01-24'
+  window_start: '2023-01-10'
+  window_version: 22.003.20310
+- attribution_state: not_established
+  captured_at: '2026-11-29T02:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
+  report_date: '2022-09-03'
+  report_excerpt: Using Adobe Acrobat Pro with most recent update installed and it crashes & errors out
+    Can't make a pdf from a file, can't go into acrobat pro and go into tools to organize, and can't click
+    on the File button in the top left hand corner without an error message coming up. "An...
+  report_id: adobe-acrobat-pro:f1191a366fe1d96d
+  report_title: Using Adobe Acrobat Pro with most recent update installed and it crashes & errors out
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/using-adobe-acrobat-pro-with-most-recent-update-installed-and-it-crashes-errors-out-1274152
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
+  captured_at: '2026-11-29T02:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
+  report_date: '2022-08-24'
+  report_excerpt: Adobe Acrobat Pro keep crashing on Mac Whenever I have Adobe open for a while viewing
+    a pdf, it crashes after about 30 minutes, so I have to close it down completely and reopen. I have
+    a large document to compile in pdf in a few weeks, and could do without this happening while...
+  report_id: adobe-acrobat-pro:2a7b9ed07c69eee7
+  report_title: Adobe Acrobat Pro keep crashing on Mac
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-keep-crashing-on-mac-1273830
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:20:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.002.20191|22.002.20191
+  report_date: '2022-08-17'
+  report_excerpt: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010 We have a user
+    at our workplace who is using Adobe Acrobat 2020 and Office 2010 on a computer running Windows 10
+    Pro 21H2. Whenever she right-clicks a PDF attachment in an email in her Outlook 2010 and...
+  report_id: adobe-acrobat-pro:92f4fffa8825ea6a
+  report_title: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-crashes-when-quick-printing-pdfs-from-outlook-2010-1273631
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:20:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20142|22.001.20142
+  report_date: '2022-07-06'
+  report_excerpt: Adobe Acrobat Pro DC crashes immediately when opening electronically signed documents
+    I have encountered an issue with adobe documents I have created and then signed. I can open them initially
+    thereafter I cannot and the program crashes, they appear to open 100% in web...
+  report_id: adobe-acrobat-pro:f819a519b573a0f5
+  report_title: Adobe Acrobat Pro DC crashes immediately when opening electronically signed documents
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-immediately-when-opening-electronically-signed-documents-1272324
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20142
+  window_end: '2022-07-12'
+  window_start: '2022-06-14'
+  window_version: 22.001.20142
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:20:36Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20142|22.001.20142
+  report_date: '2022-06-14'
+  report_excerpt: Acrobat DC Pro 32 Bit Random Freezes with Request Esignatures Acrobat DC 32 bit (continuous)
+    randomly freezes when requesting esignatures (when selecting "request esignatures" on the tools, it
+    freezes before loading the email address prompt). I've removed all custom plugins...
+  report_id: adobe-acrobat-pro:736aeb474e57bd53
+  report_title: Acrobat DC Pro 32 Bit Random Freezes with Request Esignatures
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-32-bit-random-freezes-with-request-esignatures-1271679
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20142
+  window_end: '2022-07-12'
+  window_start: '2022-06-14'
+  window_version: 22.001.20142
+- attribution_state: not_established
+  captured_at: '2026-11-29T20:28:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20117|22.001.20117
+  report_date: '2022-04-28'
+  report_excerpt: Issues comparing documents within Acrobat DC Hi All, Having an issue with Acrobat DC
+    whereby the compare feature is causing the application to completely crash. Any help would be appreciated..
+  report_id: adobe-acrobat-pro:1eff596f1764a8ea
+  report_title: Issues comparing documents within Acrobat DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issues-comparing-documents-within-acrobat-dc-1270452
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20117
+  window_end: '2022-06-14'
+  window_start: '2022-04-12'
+  window_version: 22.001.20117
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.001.20117|22.001.20117
+  report_date: '2022-04-28'
+  report_excerpt: Kodak Prinergy plugin/ Windows 10 / Acrobat Pro DC version 22.00... Hi - I'm running
+    the latest version of Acrobat Pro and the Kodak Prinergy plugin is having problems. Specifically,
+    the geometry editor window will not open. I've tried uninstalling the app and reinstalling it....
+  report_id: adobe-acrobat-pro:0c5160111fedf1cb
+  report_title: Kodak Prinergy plugin/ Windows 10 / Acrobat Pro DC version 22.00...
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/kodak-prinergy-plugin-windows-10-acrobat-pro-dc-version-22-00-1270451
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20117
+  window_end: '2022-06-14'
+  window_start: '2022-04-12'
+  window_version: 22.001.20117
+- attribution_state: not_established
+  captured_at: '2026-11-29T20:28:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.005.30314|20.005.30314
+  report_date: '2022-03-18'
+  report_excerpt: Unable to print to PDF --------------------------- Create Adobe PDF ---------------------------
+    Your request could not be completed. Adobe Acrobat license has either expired or not been activated.
+    Try launching Adobe Acrobat. ---------------------------...
+  report_id: adobe-acrobat-pro:57c49180c41be4b9
+  report_title: Unable to print to PDF
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-print-to-pdf-1269186
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.005.30314
+  window_end: '2022-04-12'
+  window_start: '2022-03-09'
+  window_version: 20.005.30314
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.005.20060|21.005.20060
+  report_date: '2021-08-11'
+  report_excerpt: Where has the 'Precision' option gone for the measuring tool? Adobe Acrobat Pro DC I
+    have had to rebuild my computer after a catastrophic crash. Having reinstalled Adobe Acrobat Pro DC
+    the 'Precision' element of the 'Scale Ratio and Precision' options for the measuring tool...
+  report_id: adobe-acrobat-pro:404f8cb84d3f1ff9
+  report_title: Where has the 'Precision' option gone for the measuring tool? Adobe Acrobat Pro DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/where-has-the-precision-option-gone-for-the-measuring-tool-adobe-acrobat-pro-dc-1262416
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.005.20060
+  window_end: '2021-09-14'
+  window_start: '2021-07-28'
+  window_version: 21.005.20060
+- attribution_state: not_established
+  captured_at: '2026-11-30T15:59:29Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.001.20138|21.001.20138
+  report_date: '2021-02-18'
+  report_excerpt: Measuring tool stopped working in Feb 2021 Hi, Acrobat Pro DC has changed the icon from
+    black to red and now displays a (32-bit) bracket in the top application bar. Following this change,
+    the measuring tool has stopped working for me. I can't finish a measurement, be it a line...
+  report_id: adobe-acrobat-pro:a481079e5053f6f4
+  report_title: Measuring tool stopped working in Feb 2021
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/measuring-tool-stopped-working-in-feb-2021-1256376
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.001.20138
+  window_end: '2021-02-22'
+  window_start: '2021-02-15'
+  window_version: 21.001.20138
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:12:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.001.20138|21.001.20138
+  report_date: '2021-02-17'
+  report_excerpt: Acrobat DC Pro freezes when creating a pdf from the clipboard, and gives an error message
+    when creat PDFMaker crashing with Office 2016 and Office 365 on Windows Acrobat DC Pro freezes when
+    creating a pdf from the clipboard, and gives an error message when creating a pdf from...
+  report_id: adobe-acrobat-pro:2fb4c2ce115a1aea
+  report_title: Acrobat DC Pro freezes when creating a pdf from the clipboard, and gives an error message
+    when creat
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-pro-freezes-when-creating-a-pdf-from-the-clipboard-and-gives-an-error-message-when-creat-1256308
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.001.20138
+  window_end: '2021-02-22'
+  window_start: '2021-02-15'
+  window_version: 21.001.20138
+- attribution_state: not_established
+  captured_at: '2026-09-09T14:09:12Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.012.20041|20.012.20041
+  report_date: '2020-08-11'
+  report_excerpt: Adobe Acrobat Pro DC crashes while trying to embed video files I didn´t find any useful
+    workaround. It always crashes when trying to embed video files to a pdf. I tried with mov, mp4 and
+    even gif files and it always shuts down. I am on a Macbook Air 2018. All softwares are up...
+  report_id: adobe-acrobat-pro:030eecad8c16c5ae
+  report_title: Adobe Acrobat Pro DC crashes while trying to embed video files
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-while-trying-to-embed-video-files-1250223
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.012.20041
+  window_end: '2020-08-19'
+  window_start: '2020-08-11'
+  window_version: 20.012.20041
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-19'
+  report_excerpt: Acrobat Pro 11 and Adobe Reader DC crashes on startup Hi All, It seems that we have
+    a few users that their adobe is crashing on opening a PDF or multiple PDF's. This just started on
+    Windows 10 Machines. Adobe acrobat pro, but this happens when I open a file from my computer,...
+  report_id: adobe-acrobat-pro:bff2c5c3d922b262
+  report_title: Acrobat Pro 11 and Adobe Reader DC crashes on startup
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-11-and-adobe-reader-dc-crashes-on-startup-1248665
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-11'
+  report_excerpt: Adobe Acrobat Pro DC Freezes when Saving As Power Point I've been using this function
+    with no issue for years untill the last update. Now every time I need to export a PDF (any amount,
+    I've tried from 1 page to 50 pages, varying in sizes and content) the program freezes after...
+  report_id: adobe-acrobat-pro:5160b1b318864865
+  report_title: Adobe Acrobat Pro DC Freezes when Saving As Power Point
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-freezes-when-saving-as-power-point-1248386
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-08'
+  report_excerpt: Acrobat Pro DC crashes when trying to convert file to a form... I have created a form
+    in InDesign and saved out as a PDF. When I try to convert this PDF to a form with interactive/fillable
+    fields via 'Prepare Form' Tool, Acrobat Pro DC crashes immediately. Even when I try and...
+  report_id: adobe-acrobat-pro:b13f5d8507f3de6f
+  report_title: Acrobat Pro DC crashes when trying to convert file to a form...
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-trying-to-convert-file-to-a-form-1248254
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-12-01T02:46:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20067|20.009.20067
+  report_date: '2020-06-02'
+  report_excerpt: Adobe Acrobat Pro DC Crashing on Mac w/Mojave My Acrobat keeps quiting, under various
+    operations. Help!
+  report_id: adobe-acrobat-pro:0e06d458bd6448c4
+  report_title: Adobe Acrobat Pro DC Crashing on Mac w/Mojave
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashing-on-mac-w-mojave-1248077
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20067
+  window_end: '2020-07-06'
+  window_start: '2020-06-02'
+  window_version: 20.009.20067
+- attribution_state: not_established
+  captured_at: '2026-09-09T14:09:12Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20063|20.009.20063
+  report_date: '2020-05-19'
+  report_excerpt: Acrobat Pro DC crashes while trying to start a multimedia file Hello, I have a problem
+    with Acrobat Pro DC. Everytime I export an interactive InDesign file to PDF and I open it with Acrobat,
+    it closes by the time I try to start the multimedia files in it. There are no error's...
+  report_id: adobe-acrobat-pro:637bfbbc803e0854
+  report_title: Acrobat Pro DC crashes while trying to start a multimedia file
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-while-trying-to-start-a-multimedia-file-1247548
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20063
+  window_end: '2020-05-21'
+  window_start: '2020-05-12'
+  window_version: 20.009.20063
+- attribution_state: not_established
+  captured_at: '2026-12-13T20:22:53Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.006.20034|20.006.20034
+  report_date: '2020-02-24'
+  report_excerpt: Adobe Acrobat Pro DC - Right click "Combine files in acrobat..." not functioning as
+    intended Hello, I recently had all my outdated programs updated by my wonderful IT department who
+    like to make us use the latest and greatest software even though older versions work perfectly....
+  report_id: adobe-acrobat-pro:512d8bf44ea596c5
+  report_title: Adobe Acrobat Pro DC - Right click "Combine files in acrobat..." not functioning as intended
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-right-click-combine-files-in-acrobat-not-functioning-as-intended-1244321
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.006.20034
+  window_end: '2020-03-17'
+  window_start: '2020-02-11'
+  window_version: 20.006.20034
+- attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.006.20034|20.006.20034
+  report_date: '2020-02-18'
+  report_excerpt: Acrobat Pro Dc crashes when zooming on a Mac I have been having difficulty zooming in
+    and out using option+Scroll to zoom in PDFs on my Mac with macOS High Sierra. When this happens, the
+    program will display the pinwheel and freeze until I force quit. I have tried uninstalling...
+  report_id: adobe-acrobat-pro:b1fd2a66a3e48026
+  report_title: Acrobat Pro Dc crashes when zooming on a Mac
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-zooming-on-a-mac-1244103
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.006.20034
+  window_end: '2020-03-17'
+  window_start: '2020-02-11'
+  window_version: 20.006.20034
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:01:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.021.20056|19.021.20056
+  report_date: '2019-11-14'
+  report_excerpt: Acrobat Pro DC keeps crashing with the most recent update It crashed when PDF was created
+    (from INDD) - not responding
+  report_id: adobe-acrobat-pro:942999442a85f5db
+  report_title: Acrobat Pro DC keeps crashing with the most recent update
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-keeps-crashing-with-the-most-recent-update-1241682
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20056
+  window_end: '2019-12-10'
+  window_start: '2019-11-13'
+  window_version: 19.021.20056
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:01:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.021.20049|19.021.20049
+  report_date: '2019-10-25'
+  report_excerpt: Acrobat pro DC freeze at startup Windows 7 professional Happens everytime now. Screenshot
+    from when I´m shutting down. Help?
+  report_id: adobe-acrobat-pro:8e23b06ace069e6c
+  report_title: Acrobat pro DC freeze at startup Windows 7 professional
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-freeze-at-startup-windows-7-professional-1240970
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20049
+  window_end: '2019-11-13'
+  window_start: '2019-10-24'
+  window_version: 19.021.20049
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:01:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.021.20048|19.021.20048
+  report_date: '2019-10-22'
+  report_excerpt: Acrobat Pro DC running very slowly All of a sudden this week, my Acrobat Pro DC started
+    running very slowly. It hangs up and I have to wait forever for the program to become responsive again.
+    Didnt have this issue until just very recently. Any suggestions? I tried "Repair...
+  report_id: adobe-acrobat-pro:cc3723a1783892f4
+  report_title: Acrobat Pro DC running very slowly
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-running-very-slowly-1240839
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20048
+  window_end: '2019-10-24'
+  window_start: '2019-10-17'
+  window_version: 19.021.20048
+- attribution_state: not_established
+  captured_at: '2026-12-15T08:36:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.010.20098|19.010.20098
+  report_date: '2019-02-22'
+  report_excerpt: Adobe Acrobat Pro DC freezes for several seconds after opening a PDF - Windows 10 Hi
+    Adobe Community, Anyone have an issue with Adobe Acrobat Pro DC freezing for several seconds after
+    opening a PDF on Windows 10. I tried uninstalling and installing as well and changing a few...
+  report_id: adobe-acrobat-pro:47edc5117ace276d
+  report_title: Adobe Acrobat Pro DC freezes for several seconds after opening a PDF - Windows 10
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-freezes-for-several-seconds-after-opening-a-pdf-windows-10-1235423
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20098
+  window_end: '2019-04-09'
+  window_start: '2019-02-21'
+  window_version: 19.010.20098
+- attribution_state: not_established
+  captured_at: '2026-12-02T14:59:54Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.008.20080|19.008.20080
+  report_date: '2018-11-08'
+  report_excerpt: Sharing and email option not working in Acrobat Pro DC with Macintosh, Mac Mail. I'm
+    using MacOS Mojave, Version 10.14.1. I also use MacMail. When I open a Adobe Acrobat Pro DC PDF file,
+    it shows the blue share button and the email envelope button, but when I go to click one...
+  report_id: adobe-acrobat-pro:c1b203fd828dfa87
+  report_title: Sharing and email option not working in Acrobat Pro DC with Macintosh, Mac Mail.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/sharing-and-email-option-not-working-in-acrobat-pro-dc-with-macintosh-mac-mail-1233150
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.008.20080
+  window_end: '2018-11-13'
+  window_start: '2018-10-22'
+  window_version: 19.008.20080
+- attribution_state: not_established
+  captured_at: '2026-12-11T04:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.008.20071|19.008.20071
+  report_date: '2018-10-04'
+  report_excerpt: Spinning beachball - Acrobat Pro DC (not responding) A few seconds after opening Acrobat
+    Pro DC on my Mac running Mojave, I get the spinning beach ball and force quit applications box shows
+    that the app is not responding and I have to force quit. I tried. - rebooting my mac -...
+  report_id: adobe-acrobat-pro:57a1c1b616a9f777
+  report_title: Spinning beachball - Acrobat Pro DC (not responding)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/spinning-beachball-acrobat-pro-dc-not-responding-1231909
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.008.20071
+  window_end: '2018-10-08'
+  window_start: '2018-10-02'
+  window_version: 19.008.20071
+- attribution_state: not_established
+  captured_at: '2026-12-11T04:42:45Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|19.008.20071|19.008.20071
+  report_date: '2018-10-03'
+  report_excerpt: Emailing File from Within Acrobat DC Pro I am having issues with sending a file from
+    within Acrobat DC Pro. As of yesterday all I had to do was click on the envelope icon and it would
+    launch Microsoft Outlook and automatically attache the pdf. Now when I click on the envelope...
+  report_id: adobe-acrobat-pro:f8f2a47a880a9385
+  report_title: Emailing File from Within Acrobat DC Pro
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/emailing-file-from-within-acrobat-dc-pro-1231508
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.008.20071
+  window_end: '2018-10-08'
+  window_start: '2018-10-02'
+  window_version: 19.008.20071
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:01:28Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|18.011.20058|18.011.20058
+  report_date: '2018-08-22'
+  report_excerpt: 'Adobe Acrobat DC crashes (almost) always after 2 files are opened. Hallo, ich habe
+    dieses Problem bisher so noch nirgends gefunden... vielleicht kann man mir hier weiterhelfen. Das
+    Problem tritt bei allen Versionen des neuesten Adobe Acrobat DC auf: Wenn ich 2 PDF Dateien...'
+  report_id: adobe-acrobat-pro:814bec2b3b2bab53
+  report_title: Adobe Acrobat DC crashes (almost) always after 2 files are opened.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-crashes-almost-always-after-2-files-are-opened-1229575
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20058
+  window_end: '2018-09-19'
+  window_start: '2018-08-14'
+  window_version: 18.011.20058
+- attribution_state: not_established
+  captured_at: '2026-12-09T21:42:08Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|18.011.20040|18.011.20040
+  report_date: '2018-06-18'
+  report_excerpt: Acrobat 2017 crashes immediately after opening Hi, I've installed Acrobat and it closes
+    immediately after opening. I've completely uninstalled the program , ran the acrobat cleanup wizard,
+    downloaded from the website and re-installed with the same issue. I've also tried to...
+  report_id: adobe-acrobat-pro:14889e55e3ce5d1d
+  report_title: Acrobat 2017 crashes immediately after opening
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2017-crashes-immediately-after-opening-1228617
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20040
+  window_end: '2018-07-10'
+  window_start: '2018-05-14'
+  window_version: 18.011.20040
+- attribution_state: not_established
+  captured_at: '2026-12-09T21:42:08Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|18.011.20040|18.011.20040
+  report_date: '2018-06-06'
+  report_excerpt: Acrobat Pro DC lag issues and freeze [2018] We have an individual who needs to do a
+    lot of work on subdivision engineering plans (editing them/viewing). The PDF's he gets constantly
+    lag and freeze up. If you're scrolling through them they freeze before you get 5 or 6 pages...
+  report_id: adobe-acrobat-pro:6bad99642b30777e
+  report_title: Acrobat Pro DC lag issues and freeze [2018]
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-lag-issues-and-freeze-2018-1229166
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20040
+  window_end: '2018-07-10'
+  window_start: '2018-05-14'
+  window_version: 18.011.20040
+- attribution_state: not_established
+  captured_at: '2026-09-08T22:33:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|18.009.20044|18.009.20044
+  report_date: '2017-11-20'
+  report_excerpt: Acrobat PDF Form document with digital signature fields does not launch Hello, Since
+    Friday, November 17th, 2017, we cannot open adobe acrobat form documents that contains digital signature
+    fields. When we try to open the document, Adobe Acrobat application is not responding....
+  report_id: adobe-acrobat-pro:d678801b38e9e2be
+  report_title: Acrobat PDF Form document with digital signature fields does not launch
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pdf-form-document-with-digital-signature-fields-does-not-launch-1312463
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.009.20044
+  window_end: '2017-11-29'
+  window_start: '2017-11-14'
+  window_version: 18.009.20044
+- attribution_state: not_established
+  captured_at: '2026-12-10T14:25:15Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|17.012.20098|17.012.20098
+  report_date: '2017-10-26'
+  report_excerpt: Adobe Acrobat Pro DC crashes constantly Please download the attached file to view this
+    post
+  report_id: adobe-acrobat-pro:f8f720eac469eef0
+  report_title: Adobe Acrobat Pro DC crashes constantly
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-constantly-1311410
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.012.20098
+  window_end: '2017-11-14'
+  window_start: '2017-08-29'
+  window_version: 17.012.20098
+- attribution_state: not_established
+  captured_at: '2026-12-10T14:25:15Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|17.012.20098|17.012.20098
+  report_date: '2017-10-09'
+  report_excerpt: Acrobat Pro DC Crashing Acrobat is constantly crashing on Mac OS Sierra. Originally
+    it was when I tried to save something to Document Cloud, but now I can't even keep it open. I've been
+    struggling with this for over a week. Deleted preferences, uninstalled/reinstalled, logged...
+  report_id: adobe-acrobat-pro:aed4a80cbd8df5e4
+  report_title: Acrobat Pro DC Crashing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashing-1311280
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.012.20098
+  window_end: '2017-11-14'
+  window_start: '2017-08-29'
+  window_version: 17.012.20098
+- attribution_state: not_established
+  captured_at: '2026-12-11T21:31:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|17.009.20044|17.009.20044
+  report_date: '2017-05-24'
+  report_excerpt: Can't print from Acrobat Pro I have not been able to print to a paper printer for many,
+    many months now but finally, the last straw came today when I discovered I can no longer re-print
+    PDF pages in Acrobat, from one page size to another. There no longer appears to be chat...
+  report_id: adobe-acrobat-pro:94cd83497ba7c6cc
+  report_title: Can't print from Acrobat Pro
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-print-from-acrobat-pro-1306504
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.009.20044
+  window_end: '2017-07-12'
+  window_start: '2017-04-11'
+  window_version: 17.009.20044
+- attribution_state: not_established
+  captured_at: '2026-12-11T21:31:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.023.20070|15.023.20070
+  report_date: '2017-03-14'
+  report_excerpt: What is the latest version of Adobe Acrobat Pro DC ? Hello, What is the latest version
+    of Acrobat Pro DC and can somebody give de dll's and their versions and time-stamp and size ? We are
+    facing a lot of internet explorer 11 crashes on Windows 7 in combination with Acrobat Pro...
+  report_id: adobe-acrobat-pro:78ced2debd5c7ded
+  report_title: What is the latest version of Adobe Acrobat Pro DC ?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/what-is-the-latest-version-of-adobe-acrobat-pro-dc-1289085
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.023.20070
+  window_end: '2017-04-11'
+  window_start: '2017-02-21'
+  window_version: 15.023.20070
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:12:26Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.023.20056|15.023.20056
+  report_date: '2017-02-17'
+  report_excerpt: 'Cannot print Comments in place - KB Article does not work This Adobe KB article does
+    not work for me: https://helpx.adobe.com/acrobat/kb/print-comments-acrobat-reader.html#main_Print_pop_up_comments_in_place
+    Print comments | Adobe Acrobat, Reader This KB is tagged for Acrobat...'
+  report_id: adobe-acrobat-pro:97f0bc8886ddfe1b
+  report_title: Cannot print Comments in place - KB Article does not work
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-print-comments-in-place-kb-article-does-not-work-1283712
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.023.20056
+  window_end: '2017-02-21'
+  window_start: '2017-01-19'
+  window_version: 15.023.20056
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:12:26Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.020.20042|15.020.20042
+  report_date: '2016-12-21'
+  report_excerpt: Adobe Acrobat Pro DC crashes when running OCR on pages with tables Hi all, Very annoying
+    error that has hit us recently. Bit of background - I work for a printing company that carries out
+    a lot of scanning for a large utilities company on a regular basis. The scanning is...
+  report_id: adobe-acrobat-pro:6f8d441071456d8e
+  report_title: Adobe Acrobat Pro DC crashes when running OCR on pages with tables
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-crashes-when-running-ocr-on-pages-with-tables-1254125
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.020.20042
+  window_end: '2017-01-10'
+  window_start: '2016-11-03'
+  window_version: 15.020.20042
+- attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.016.20045|15.016.20045
+  report_date: '2016-07-05'
+  report_excerpt: Unable to print PDFs. when i click on the print button, nothing happens. i don't even
+    get to the print set-up box. any ideas? i've run through all the general printing troubleshooting
+    pages. have even uninstalled and reinstalled acrobat.
+  report_id: adobe-acrobat-pro:7d27abe0f6b8d64c
+  report_title: Unable to print PDFs.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-print-pdfs-608216
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20045
+  window_end: '2016-07-12'
+  window_start: '2016-06-02'
+  window_version: 15.016.20045
+- attribution_state: not_established
+  captured_at: '2026-12-08T23:46:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|15.016.20041|15.016.20041
+  report_date: '2016-05-24'
+  report_excerpt: 'app.addToolButton() no longer works in second open document (Acrobat DC 15.01620041)
+    Maybe I am doing something wrong, but here is my code that is put in a document-level JavaScript:
+    function MakeButtons() { app.addToolButton({ cName : "ResetButton", cExec : "ResetAll()",...'
+  report_id: adobe-acrobat-pro:7abbab92884cbd7f
+  report_title: app.addToolButton() no longer works in second open document (Acrobat DC 15.01620041)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/app-addtoolbutton-no-longer-works-in-second-open-document-acrobat-dc-15-01620041-601152
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20041
+  window_end: '2016-06-02'
+  window_start: '2016-05-19'
+  window_version: 15.016.20041

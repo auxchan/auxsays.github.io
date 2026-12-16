@@ -1696,26 +1696,26 @@ methods:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
-  status: no_results
-  candidates_found: 11
-  accepted_candidates: 0
+  status: success
+  candidates_found: 19
+  accepted_candidates: 1
   duplicate_existing_evidence: 0
-  evidence_rows_added: 0
-  public_counted_reports: 0
-  accepted_reports: 0
-  rejected_reports: 11
+  evidence_rows_added: 1
+  public_counted_reports: 1
+  accepted_reports: 1
+  rejected_reports: 18
   blocked_reason: ''
-  last_run: '2026-11-30T23:39:36Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 52314
+  attempts: 3
+  duration_ms: 193733
   requests: 5
-  last_good_at: '2026-11-30T23:39:36Z'
+  last_good_at: '2026-12-16T20:20:12Z'
+  last_accepted_at: '2026-12-16T20:20:12Z'
   rejection_reasons:
     missing_exact_patch_version_match: 1
-    not_a_real_issue_report: 5
-    wrong_product: 5
+    not_a_real_issue_report: 11
+    wrong_product: 6
 - product_id: adobe-acrobat-pro
   update_version: 24.002.20759
   target_build: ''
@@ -1730,7 +1730,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-11-30T23:39:36Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 24.002.20759
@@ -33387,23 +33387,23 @@ methods:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   status: no_results
-  candidates_found: 1
+  candidates_found: 2
   accepted_candidates: 0
   duplicate_existing_evidence: 0
   evidence_rows_added: 0
   public_counted_reports: 0
   accepted_reports: 0
-  rejected_reports: 1
+  rejected_reports: 2
   blocked_reason: ''
-  last_run: '2026-12-05T01:21:27Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 10092
+  attempts: 3
+  consecutive_zero_accept_runs: 3
+  duration_ms: 33354
   requests: 5
-  last_good_at: '2026-12-05T01:21:27Z'
+  last_good_at: '2026-12-16T20:20:12Z'
   rejection_reasons:
-    not_a_real_issue_report: 1
+    not_a_real_issue_report: 2
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20521
   target_build: ''
@@ -33418,7 +33418,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-05T01:21:27Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20521
@@ -33498,27 +33498,27 @@ methods:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
-  status: no_results
-  candidates_found: 10
-  accepted_candidates: 0
+  status: success
+  candidates_found: 16
+  accepted_candidates: 1
   duplicate_existing_evidence: 0
-  evidence_rows_added: 0
-  public_counted_reports: 0
-  accepted_reports: 0
-  rejected_reports: 10
+  evidence_rows_added: 1
+  public_counted_reports: 1
+  accepted_reports: 1
+  rejected_reports: 15
   blocked_reason: ''
-  last_run: '2026-12-05T20:26:25Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 46681
+  attempts: 3
+  duration_ms: 113301
   requests: 5
-  last_good_at: '2026-12-05T20:26:25Z'
+  last_good_at: '2026-12-16T20:20:12Z'
+  last_accepted_at: '2026-12-16T20:20:12Z'
   rejection_reasons:
     missing_exact_patch_version_match: 2
     missing_product_attribution: 1
-    not_a_real_issue_report: 3
-    wrong_product: 4
+    not_a_real_issue_report: 6
+    wrong_product: 6
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20432
   target_build: ''
@@ -33533,7 +33533,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-05T20:26:25Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20432
@@ -34009,25 +34009,26 @@ methods:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   status: no_results
-  candidates_found: 5
+  candidates_found: 10
   accepted_candidates: 0
   duplicate_existing_evidence: 0
   evidence_rows_added: 0
   public_counted_reports: 0
   accepted_reports: 0
-  rejected_reports: 5
+  rejected_reports: 10
   blocked_reason: ''
-  last_run: '2026-12-06T13:50:32Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 985
+  attempts: 3
+  consecutive_zero_accept_runs: 3
+  duration_ms: 65381
   requests: 5
-  last_good_at: '2026-12-06T13:50:32Z'
+  last_good_at: '2026-12-16T20:20:12Z'
   rejection_reasons:
     missing_exact_patch_version_match: 1
     missing_product_attribution: 1
-    wrong_product: 3
+    not_a_real_issue_report: 4
+    wrong_product: 4
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20243
   target_build: ''
@@ -34042,7 +34043,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-06T13:50:32Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20243
@@ -47949,23 +47950,26 @@ methods:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   status: no_results
-  candidates_found: 2
+  candidates_found: 5
   accepted_candidates: 0
   duplicate_existing_evidence: 0
   evidence_rows_added: 0
   public_counted_reports: 0
   accepted_reports: 0
-  rejected_reports: 2
+  rejected_reports: 5
   blocked_reason: ''
-  last_run: '2026-12-07T03:44:46Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 1
-  consecutive_zero_accept_runs: 1
-  duration_ms: 24012
+  attempts: 2
+  consecutive_zero_accept_runs: 2
+  duration_ms: 49172
   requests: 5
-  last_good_at: '2026-12-07T03:44:46Z'
+  last_good_at: '2026-12-16T20:20:12Z'
   rejection_reasons:
+    missing_exact_patch_version_match: 1
     not_a_real_issue_report: 2
+    version_named_but_working: 1
+    wrong_product: 1
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20841
   target_build: ''
@@ -47980,7 +47984,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-07T03:44:46Z'
+  last_run: '2026-12-16T20:20:12Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20841
