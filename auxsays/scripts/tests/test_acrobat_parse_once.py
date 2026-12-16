@@ -13,12 +13,13 @@ proves that nothing a reader sees changes and that the reads stay single.
   A  method health: run_dry_run's results JSON is byte-identical, at a frozen clock, to the per-group
      evaluation it replaced, for Acrobat Pro and Reader over real records and evidence with a fixture
      method-health file; the file is loaded once per dry run; a write between two dry runs is seen by the
-     second; a caller outside a dry run still reads the file fresh.
+     second; a caller outside a dry run still reads the file fresh; over the whole real store, every product
+     included, the table returns exactly what the old per-group filter returned for every identity.
   T  tracked builds: evaluate_candidates gives identical rows with and without the shared list, across the
      accept, rollback, multi-build, edition and version outcomes; a collector run reads the list once, and
      the next run reads it again; a writeback cannot change anything the list depends on.
   M  mutants: restoring the per-group load, dropping the table at either hand-off, sharing one table across
-     dry runs, and dropping, re-creating per record or sharing the tracked list across runs each fail
+     dry runs, filing rows without their build, and dropping, re-creating per record or sharing the tracked list across runs each fail
      the check that guards against it.
 
 Offline and read-only: the records and evidence are READ from the checkout; every write goes to a
@@ -128,7 +129,8 @@ class _HealthFixture:
             self.keys[pid] = mine[:GROUPS_PER_PRODUCT]
         chosen = {k for keys in self.keys.values() for k in keys}
         self.rows = [row for key, rows in grouped.items() if key in chosen for row in rows]
-        real = [row for row in acr._load_method_health_rows() if acr.key_from(row) in chosen]
+        self.store = acr._load_method_health_rows()
+        real = [row for row in self.store if acr.key_from(row) in chosen]
         self.planted: dict[str, dict[str, tuple[str, str, str]]] = {}
         planted_rows = []
         for pid in (P, R):
@@ -184,13 +186,41 @@ def _dry_run(module, fx: _HealthFixture, pid: str) -> list[dict]:
                               records_index=fx.index, write_requested=True, rows=list(fx.rows))
 
 
+class _LegacyHealth:
+    """The lookup as it was before the table existed, verbatim: every call reads the file and filters it
+    with the old expression. Handed to the groups in place of a table, so the comparison is old code
+    against new code, not the table against itself."""
+
+    @staticmethod
+    def rows_for(target: tuple[str, str, str]) -> list[dict]:
+        return [row for row in acr.source_health_rows(acr._load_method_health_rows()) if acr.key_from(row) == target]
+
+
 def _legacy_dry_run(fx: _HealthFixture, pid: str) -> list[dict]:
     """run_dry_run as it was: the same groups, the same order, each group reading the file itself."""
     groups = {k: v for k, v in acr._group_rows(fx.rows, is_candidate_mode=False).items() if k[0] == pid}
     overlaps = davinci_release_line.line_overlaps(fx.rows)
     return [acr._result_for_group(gp, ver, rows, is_candidate_mode=False, records_index=fx.index,
-                                  write_requested=True, build=build, live_context=None, line_overlaps=overlaps)
+                                  write_requested=True, build=build, live_context=None, line_overlaps=overlaps,
+                                  method_health=_LegacyHealth())
             for (gp, ver, build), rows in sorted(groups.items())]
+
+
+def _keying_mismatches(module, store: list[dict]) -> tuple[list, int, int]:
+    """(keys where the table and the old filter disagree, keys probed, probed keys with a build) over the
+    whole real method-health store: every identity in it, each build key also with its build dropped,
+    and the runner-only identities the source filter removes."""
+    keyed = [(acr.key_from(row), row) for row in acr.source_health_rows(store)]
+    probes = {acr.key_from(row) for row in store}
+    probes |= {key[:2] + ("",) for key in probes if key[2]}
+    saved = module._load_method_health_rows
+    module._load_method_health_rows = lambda: list(store)
+    try:
+        table = module.MethodHealthTable()
+        bad = [key for key in sorted(probes) if table.rows_for(key) != [row for k, row in keyed if k == key]]
+    finally:
+        module._load_method_health_rows = saved
+    return bad, len(probes), sum(1 for key in probes if key[2])
 
 
 def _loads_per_dry_run(module, fx: _HealthFixture, pid: str) -> tuple[int, int]:
@@ -261,6 +291,10 @@ def part_a(fx: _HealthFixture) -> None:
           not any(SENTENCE in s for s in before) and any(SENTENCE in s for s in after), f"{before} {after}")
     check("A8 the build stays a REQUIRED keyword on both writers' signatures",
           _required_kw(acr._public_source_limitations, "build") and _required_kw(acr._proposed_record_fields, "build"))
+    bad, probed, with_build = _keying_mismatches(acr, fx.store)
+    check("A9 over the whole real method-health store, every product, the table returns exactly the rows the "
+          "old per-group filter returned, for every identity with and without its build",
+          not bad and probed > 100 and with_build > 0, f"bad={bad[:5]} probed={probed} with_build={with_build}")
 
 
 def _required_kw(fn, name: str) -> bool:
@@ -305,6 +339,17 @@ def part_ma(fx: _HealthFixture) -> None:
             quiet_before, says_after = _sees_a_write(module, fx, P, silent[0])
             check(f"M{n} {label}: caught by A5", quiet_before and not says_after,
                   f"{quiet_before} {says_after}")
+    # The table files rows under the wrong identity: the build slot dropped. Acrobat has no build slot, so
+    # no Acrobat dry run can see this; the whole-store keying check (A9) must.
+    label = "the table files rows without their build (a build-aware product reads its sibling's rows)"
+    mutated = _mutate(pinned, "                by_key[key_from(row)].append(row)",
+                      "                by_key[key_from(row)[:2] + ('',)].append(row)")
+    if mutated is None:
+        check(f"M8 mutant applies: {label}", False, "mutation site not found exactly once")
+    else:
+        module = _load_variant("_parse_once_acr_mutant_8", mutated, _SCRIPTS / "apply_consensus_to_records.py")
+        bad, _probed, _with_build = _keying_mismatches(module, fx.store)
+        check(f"M8 {label}: caught by A9 ({len(bad)} identities differ)", bool(bad))
 
 
 # ============================================================================ T. tracked builds

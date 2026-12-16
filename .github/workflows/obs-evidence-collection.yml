@@ -108,8 +108,9 @@ jobs:
     # AUX-137: +4 min for the maintainer-records refresh step, which is capped at exactly 4, so the job keeps the
     # headroom test_deploy_verification_and_lost_race D4 measures (10.7 min, as before the step); 56 min remain
     # before the next slot.
-    # +10 min for the offline replay step, which is capped at exactly 10 and skips itself once the job has
-    # used 270 minutes, so the D4 headroom is unchanged; 46 min remain before the next slot.
+    # +10 min for the offline replay step, which skips itself once the job has used 270 minutes. Its cap is
+    # now 35 (the replay budget plus five), and 270 + 35 = 305 stays at least 5 below this 314, so the
+    # replay step can never be what reaches the job's cap; 46 min remain before the next slot.
     timeout-minutes: 314
     outputs:
       # G91: chain-ingest's `Cycle reached main` step reads these. This lane's cycle reached main

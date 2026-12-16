@@ -1192,7 +1192,7 @@ auxsays/scripts/tests/test_acrobat_health_truth.py = 45
 # seen; callers outside a dry run read fresh; candidate rows identical with and without the shared
 # tracked list; one tracked read per collector run, a fresh one the next run; a collector writeback
 # cannot touch the fields the list depends on. Seven source mutants each fail their guard.
-auxsays/scripts/tests/test_acrobat_parse_once.py = 30
+auxsays/scripts/tests/test_acrobat_parse_once.py = 32
 
 # --- Acrobat build roles, multi-build attribution, collection-gate misses ----------------
 # A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a

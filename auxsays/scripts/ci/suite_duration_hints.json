@@ -19,7 +19,7 @@
     "auxsays/scripts/tests/test_acrobat_health_truth.py": 69.5,
     "auxsays/scripts/tests/test_acrobat_install_matrix_role.py": 110.0,
     "auxsays/scripts/tests/test_acrobat_installer_listing.py": 1.0,
-    "auxsays/scripts/tests/test_acrobat_parse_once.py": 40.0,
+    "auxsays/scripts/tests/test_acrobat_parse_once.py": 55.0,
     "auxsays/scripts/tests/test_acrobat_retired_method_health.py": 238.3,
     "auxsays/scripts/tests/test_acrobat_rotation_coverage.py": 396.0,
     "auxsays/scripts/tests/test_acrobat_stored_attribution_apply.py": 92.9,

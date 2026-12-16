@@ -21,9 +21,10 @@ The network is refused at the socket in every child.
      ordinary failure) and gives INVALID; every connect, send and name-lookup entry point is covered.
   H  a replay child that crashes is a harness error, never a difference between A1 and A2; env-scoped
      git config never reaches the child half-filtered; a failure to locate the checkout still ends with
-     the summary line and the recording deleted; the clone's git calls stay inside the time budget; A1
-     and A2 overlap against one deadline, A2 starting more than a minute after A1 (N1 and R7 run with that
-     production stagger; the other replays, whose verdicts do not depend on it, run without one).
+     the summary line and the recording deleted; the clone's git calls stay inside the time budget; both
+     clones are made first, then A1 and A2 overlap against one deadline, A2's run starting well over a
+     minute after A1's (N1 and R7 run with that production stagger; the other replays, whose verdicts do
+     not depend on it, run without one).
   J  the step skips itself once the job has used 270 minutes, or without a job start time or a
      complete recording, and prints only the allowed lines; one summary line per run.
   L  the workflow: the collect job's cap is 314; the replay step is report-only (continue-on-error),
@@ -741,27 +742,33 @@ def harness_checks(work: Path, root: Path, capture: Path, replays: dict) -> None
           bool(timeouts) and all(t is not None and 0 < t <= 30 for t in timeouts)
           and fields["reason"] == "time_budget" and allowed(lines), f"{timeouts} {lines}")
     spans: dict = {}
-    saved_run_one = lr.run_one
+    clones: dict = {}
+    saved_harness, saved_clone = lr.run_harness, lr.make_clone
 
-    def _timed_run_one(workspace, recording, meta, dest, timeout, harness_cmd=None):
+    def _timed_clone(workspace, recording, meta, dest, timeout):
+        saved_clone(workspace, recording, meta, dest, timeout)
+        clones[dest.name] = time.monotonic()
+
+    def _timed_harness(recording, meta, dest, timeout, harness_cmd=None):
         began = time.monotonic()
         time.sleep(1.5)
-        spans[dest.name] = (began, time.monotonic(), timeout)
+        spans[dest.name] = (began, time.monotonic(), timeout, dest.is_dir())
         return {"bundle": {}, "surface": {}, "status": {"missing": 1}, "seconds": 1.5, "stdout": b"", "stderr": b""}
-    lr.run_one = _timed_run_one
+    lr.run_harness, lr.make_clone = _timed_harness, _timed_clone
     try:
         fields, lines, _ = do_replay(work, root, capture, stagger=1.0)
     finally:
-        lr.run_one = saved_run_one
+        lr.run_harness, lr.make_clone = saved_harness, saved_clone
     a1, a2 = spans.get("a1"), spans.get("a2")
     offset = (a2[0] - a1[0]) if a1 and a2 else -1.0
-    check("H7 A1 and A2 overlap against one deadline, A2 starting the stagger after A1 (more than a minute by "
-          "default), and report in order",
-          bool(a1 and a2) and max(a1[0], a2[0]) < min(a1[1], a2[1]) and 1.0 <= offset < 1.4
+    check("H7 both clones are made before either run starts, then A1 and A2 overlap against one deadline, A2's "
+          "run starting the stagger after A1's (well over a minute by default), and report in order",
+          bool(a1 and a2) and sorted(clones) == ["a1", "a2"] and a1[3] and a2[3]
+          and max(clones.values()) <= a1[0] and max(a1[0], a2[0]) < min(a1[1], a2[1]) and 1.0 <= offset < 1.4
           and abs((a1[2] - a2[2]) - offset) < 0.1 and a1[2] <= lr.DEFAULT_BUDGET_SECONDS
-          and lr.DEFAULT_STAGGER_SECONDS > 60
+          and lr.DEFAULT_STAGGER_SECONDS >= 90
           and [line for line in lines if line.startswith("A")] == ["A1 seconds: 1.5", "A2 seconds: 1.5"]
-          and allowed(lines), f"offset={offset} {spans} {lines}")
+          and allowed(lines), f"offset={offset} {spans} {clones} {lines}")
 
 
 W2_CALLS = (
