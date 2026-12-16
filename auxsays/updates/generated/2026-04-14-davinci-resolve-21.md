@@ -10,7 +10,7 @@ update_product: DaVinci Resolve
 update_category: creator-software
 update_type: video-editing
 update_source_name: Blackmagic Design
-update_source_url: https://www.blackmagicdesign.com/media/release/20260414-01
+update_source_url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 update_download_url: https://www.blackmagicdesign.com/event/davinciresolvedownload
 update_version: '21'
 update_logo_text: BMD
@@ -31,10 +31,13 @@ notification_message: ''
 update_brand_id: blackmagic-davinci
 company_id: blackmagic-design
 product_id: blackmagic-davinci
-official_patch_notes_source_type: vendor-release-page
+official_patch_notes_source_type: download_portal
 official_patch_notes_capture_status: captured-from-official-blackmagic-support-api
-official_source_classification_note: Blackmagic's source is a vendor release page for the DaVinci Resolve 21 announcement.
-  AUXSAYS links it as the official source, but has not captured a full structured patch-note body from that page.
+official_source_classification_note: 'Blackmagic''s support downloads page is the official source here: the notes
+  on this page are Blackmagic''s support-download entry for DaVinci Resolve Studio 21, the first stable release
+  of the 21 line. That entry confirms version availability and summary text; it is not full release notes. Each
+  later release of the line has its own page and official source. The public beta announcement is the official source
+  of the beta''s own page, not of this one.'
 patch_file_size_status: not_provided_by_source
 update_channel_label: 'Release line: 21 to 21.2.2'
 quick_verdict: 'INSUFFICIENT DATA: DaVinci Resolve 21 has 49 user reports found.'
@@ -230,7 +233,7 @@ status_events:
   note: User report count updated to 49.
 legacy_consensus_score: 0
 legacy_consensus_score_percent: 50
-official_patch_notes_source_url: https://www.blackmagicdesign.com/media/release/20260414-01
+official_patch_notes_source_url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci Resolve Studio 21
 
   Channel: Stable
@@ -269,7 +272,7 @@ known_issues_present: null
 official_checksums_body: ''
 source_last_checked: '2026-07-01T15:14:39Z'
 official_body_last_checked: '2026-07-01T15:14:39Z'
-primary_official_source: https://www.blackmagicdesign.com/media/release/20260414-01
+primary_official_source: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 fallback_official_sources: []
 official_source_attempts:
 - at: '2026-06-30T04:36:36Z'
@@ -298,7 +301,7 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 evidence_last_checked: '2026-10-31T22:24:20Z'
-record_last_updated: '2026-12-16T07:56:22.743685Z'
+record_last_updated: '2026-12-16T17:58:45Z'
 intelligence_stage: pilot
 evidence_samples:
 - source_name: r/davinciresolve

@@ -1,0 +1,31 @@
+{
+ "base_commit": "32fac334ed850fe0f4161cfd887ff92c340a1f27",
+ "records_match_base_commit": true,
+ "generated_tree_sha256_before": "27a8ec7f6725b045b365db977ba6efb64412b9d3de3fb5dcbb1cedfa927157b0",
+ "generated_tree_sha256_after": "c886262a6875614df645ffccd03771621842dfa51b99a95218228822c2b59c30",
+ "generated_records": 1755,
+ "corrected": [
+  {
+   "file": "2026-04-14-davinci-resolve-21.md",
+   "version": "21",
+   "beta_fields": [
+    "official_patch_notes_source_url",
+    "primary_official_source",
+    "update_source_url"
+   ],
+   "before": {
+    "update_source_url": "https://www.blackmagicdesign.com/media/release/20260414-01",
+    "official_patch_notes_source_url": "https://www.blackmagicdesign.com/media/release/20260414-01",
+    "primary_official_source": "https://www.blackmagicdesign.com/media/release/20260414-01"
+   },
+   "action": "correct",
+   "basis": "own_notes_support_page",
+   "after": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion",
+   "source_type_before": "vendor-release-page",
+   "sha256_before": "a80d569694f2f02632275d3e4cda19053664ace547c1d892c3639123ec367672",
+   "sha256_after": "0bdb97536ee226a8bae6ba7b0f53a57ddd9924f30529cf96dc255880bc2cf61f"
+  }
+ ],
+ "refused": [],
+ "other_records_changed": []
+}

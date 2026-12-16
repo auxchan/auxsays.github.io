@@ -195,6 +195,11 @@ auxsays/scripts/tests/test_davinci_bare_version_identity.py = 58
 # stored 8 releases a day late), the writer's correction path, the zero-network migration of stored records,
 # and the "21.0" first-release label beside the 21 line page. Temporary trees plus a read-only corpus check.
 auxsays/scripts/tests/test_davinci_release_dates.py = 45
+# A DaVinci release page never cites a beta announcement as its official source: the 21 line page cited the
+# Public Beta 1 press release beside the stable release's notes. Producer rules fail (adapter, create, refresh
+# keeps a stored source, consensus writer cannot write it, no hard-coded press-release URL); the zero-network
+# migration runs on a temporary tree; the tracked corpus only WARNS.
+auxsays/scripts/tests/test_davinci_line_official_source.py = 34
 # AUX-108 follow-up: wrong-version attribution was found only by people. The corpus guard re-reads each
 # counted row's OWN stored text and flags a version named as the rollback target or the fix, another
 # tracked version named with the row's own absent, and a release-line row that names a point release;
