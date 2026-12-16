@@ -196,6 +196,14 @@ _INSTALL_FAILURE = re.compile(
 #   * it applies only when the title names a build or a placeholder token (the update being installed);
 #   * only to a build every occurrence of which sits inside such a list, as a list item;
 #   * never to a build equal to, or fitting, a build the title names -- that one keeps its normal role;
+#   * never to a build NEWER than every build the title names: a base is a build the update was
+#     installed over, so it is older than the update. A title can name the base the admin is on
+#     ("Cannot update Acrobat 24.005.20400") with "Failed updates: 25.001.20474" naming the update that
+#     failed; that update is what the report is about, so it keeps its normal role;
+#   * a title number whose first part is below 15 is an operating-system build ("Windows 10.0.19045",
+#     "macOS 14.5.x"), not an Acrobat build: Acrobat builds of this shape start at 15 (Acrobat DC 2015),
+#     so such a number never turns the rule on;
+#   * a list ends at a blank line: an item on the next paragraph is prose, not a list item;
 #   * it gives the base role (reference), never a failing role.
 _MATRIX_LABEL = re.compile(
     r"(?<![A-Za-z])(?:"
@@ -213,20 +221,44 @@ _MATRIX_ITEM = re.compile(
     r"[\[(]?(?P<build>(?<![\d.])\d{2,4}\.\d{1,3}\.(?:\d{4,6}|\d{0,5}[xX]{1,6})(?![\dxX])(?!\.\d))"
     r"[\])]?(?:\s*\([A-Za-z0-9 \-]{0,20}\))?")
 _MATRIX_SEP = re.compile(r"(?:[\s,;/&|•*\-]|\band\b|\bor\b)*", re.I)
+_PARAGRAPH_BREAK = re.compile(r"\n[^\S\n]*\n")
 # A build or a placeholder token as a title writes it: "25.001.2047x", "2025.001.20474", "25.1.20474".
 _TITLE_BUILD = re.compile(r"(?<![\d.])(?:20)?(\d{2})\.(\d{1,3})\.(\d{4,6}|\d{0,5}[xX]{1,6})(?![\dxX])(?!\.\d)")
+# The lowest first part of an Acrobat build of the shape above (Acrobat DC 2015: 15.006.x, 15.007.x).
+_FIRST_ACROBAT_MAJOR = 15
 MATRIX_BASIS = "install_matrix_base_build"
 
 
 def title_builds(title: str) -> set[str]:
-    """Every build or placeholder token the title names, written canonically (``25.001.2047x``)."""
+    """Every Acrobat build or placeholder token the title names, written canonically (``25.001.2047x``).
+    An operating-system build ("Windows 10.0.19045") is not one."""
     return {f"{m.group(1)}.{int(m.group(2)):03d}.{m.group(3).lower()}"
-            for m in _TITLE_BUILD.finditer(str(title or ""))}
+            for m in _TITLE_BUILD.finditer(str(title or ""))
+            if int(m.group(1)) >= _FIRST_ACROBAT_MAJOR}
 
 
 def _fits(build: str, named: str) -> bool:
     """``build`` is ``named``, or fits it digit for digit when ``named`` is a placeholder token."""
     return bool(re.fullmatch(re.sub(r"x", r"\\d", re.escape(named.lower())), build.lower()))
+
+
+def _newer(build: str, named: str) -> bool:
+    """``build`` is a later build than every build ``named`` can stand for. A placeholder's last part
+    is compared at its highest fit, and only against a last part of the same length; otherwise the
+    answer is no (the rule keeps deciding)."""
+    shape = re.compile(r"(\d+)\.(\d+)\.(\d+|\d*x+)")
+    b, n = shape.fullmatch(build.lower()), shape.fullmatch(named.lower())
+    if not b or not n:
+        return False
+    b_major, b_minor, b_last = b.groups()
+    n_major, n_minor, n_last = n.groups()
+    if (int(b_major), int(b_minor)) != (int(n_major), int(n_minor)):
+        return (int(b_major), int(b_minor)) > (int(n_major), int(n_minor))
+    if not b_last.isdigit():
+        return False
+    if "x" in n_last:
+        return len(b_last) == len(n_last) and int(b_last) > int(n_last.replace("x", "9"))
+    return int(b_last) > int(n_last)
 
 
 def matrix_item_spans(text: str) -> list[tuple[int, int]]:
@@ -237,6 +269,8 @@ def matrix_item_spans(text: str) -> list[tuple[int, int]]:
         pos = label.end()
         while True:
             gap = _MATRIX_SEP.match(body, pos)
+            if gap and _PARAGRAPH_BREAK.search(gap.group(0)):
+                break
             item = _MATRIX_ITEM.match(body, gap.end() if gap else pos)
             if not item:
                 break
@@ -249,6 +283,8 @@ def install_matrix_role(text: str, target: str, title: str) -> tuple[str, str]:
     """(REFERENCE, excerpt) when ``target`` is named only as an install-matrix base, else (NONE, "")."""
     named = title_builds(title)
     if not named or any(_fits(target, n) for n in named):
+        return NONE, ""
+    if all(_newer(target, n) for n in named):
         return NONE, ""
     occurrences = [m.span() for m in re.finditer(
         r"(?<![0-9])" + re.escape(target) + r"(?![0-9])(?!\.\d)", text)]

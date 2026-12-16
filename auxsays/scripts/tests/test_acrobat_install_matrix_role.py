@@ -18,6 +18,9 @@ store. Nothing is fetched.
      rule does not decide is never withdrawn; the committed store holds the four rows withdrawn; what was
      withdrawn is read from the pinned manifest (hashes, two blind labels), never by re-deciding the rule
   T  the title spellings the rule reads, and the item boundary
+  L  where the rule stops: an operating-system build in the title is not an Acrobat build, a blank line
+     ends a list, and a listed build newer than every build the title names (the update that failed,
+     under a title naming the base) is not a base; the vetoes the rule is for still hold
 
 Run with: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_acrobat_install_matrix_role.py
 """
@@ -173,6 +176,63 @@ def part_t() -> None:
           roles.matrix_item_spans("the failed update 24.005.20400 broke it") == [])
 
 
+def part_l() -> None:
+    print("\n-- L. where the rule stops --")
+    check("L1 an operating-system build in the title is not an Acrobat build; the lowest Acrobat line still is",
+          roles.title_builds("Acrobat fails on Windows 10.0.19045") == set()
+          and roles.title_builds("Reader will not open on macOS 14.5.x") == set()
+          and roles.title_builds("Acrobat 2015 15.006.30033 update fails") == {"15.006.30033"},
+          str(roles.title_builds("Acrobat fails on Windows 10.0.19045")))
+    os_title = "Acrobat update fails to install on Windows 10.0.19045"
+    os_text = "Failed updates: 24.005.20400 The installer exits with an error."
+    counted, reason = verdict(os_title, os_text, "24.005.20400")
+    check("L2 a title naming only an operating-system build never turns the rule on: the listed build counts",
+          roles.install_matrix_role(os_title + " " + os_text, "24.005.20400", os_title)[0] == shared.NONE
+          and counted, reason)
+    both = "Installing 25.001.2047x fails on Windows 10.0.19045"
+    check("L3 a title naming the update AND an operating-system build still makes the listed bases bases",
+          roles.install_matrix_role(MATRIX, "24.004.20272", both)[0] == shared.REFERENCE)
+
+    split = "Failed updates: 24.005.20400\n\n24.004.20272 crashes on print"
+    check("L4 a blank line ends a list: the build that opens the next paragraph is not a list item and keeps "
+          "its normal role; the item above the break is still a base",
+          len(roles.matrix_item_spans(split)) == 1
+          and roles.install_matrix_role(split, "24.004.20272", TITLE)[0] == shared.NONE
+          and outcome(split, "24.004.20272", TITLE) == outcome(split, "24.004.20272")
+          and roles.install_matrix_role(split, "24.005.20400", TITLE)[0] == shared.REFERENCE
+          and roles.matrix_item_spans("Failed updates:\n\n24.004.20272 crashes on print") == [],
+          str(roles.matrix_item_spans(split)))
+    lines = "Failed updates:\n24.005.20400\n24.004.20272\nThe installer exits with an error."
+    check("L5 a list written one item per line is still a list",
+          all(roles.install_matrix_role(lines, t, TITLE)[0] == shared.REFERENCE
+              for t in ("24.005.20400", "24.004.20272")))
+
+    base_title = "Cannot update Acrobat 24.005.20400"
+    failed = "Failed updates: 25.001.20474 fails with error 1603 on every Mac we tried."
+    counted, reason = verdict(base_title, failed, "25.001.20474")
+    check("L6 a title naming the base the admin is on, with the update that failed listed under 'Failed "
+          "updates': the failed update is not a base and counts",
+          roles.install_matrix_role(base_title + " " + failed, "25.001.20474", base_title)[0] == shared.NONE
+          and counted, reason)
+    newer = "Failed updates: 26.001.21745 24.005.20400"
+    check("L7 under a placeholder title, a listed build newer than every build the placeholder fits is not a "
+          "base; an older one still is",
+          roles.install_matrix_role(newer, "26.001.21745", TITLE)[0] == shared.NONE
+          and roles.install_matrix_role(newer, "24.005.20400", TITLE)[0] == shared.REFERENCE)
+    span = "Updating Acrobat 24.005.20400 to 25.001.20474 fails"
+    counted, reason = verdict(span, "Failed updates: 24.004.20272 The installer exits with an error.",
+                              "24.004.20272")
+    check("L8 a base older than the update stays a base when the title names both the base and the update, "
+          "and an older build of the title's own line is a base too",
+          not counted and reason == "version_named_but_reference_only"
+          and roles.install_matrix_role(MATRIX, "25.001.20438", TITLE)[0] == shared.REFERENCE, reason)
+    check("L9 'newer' compares the release lines first and a placeholder's last part only at the same length",
+          roles._newer("25.001.20480", "25.001.2047x") and not roles._newer("25.001.20470", "25.001.2047x")
+          and not roles._newer("25.001.204800", "25.001.2047x") and roles._newer("26.001.21745", "25.001.2047x")
+          and not roles._newer("24.005.20400", "25.001.20474") and not roles._newer("25.001.20474", "25.001.20474")
+          and roles._newer("25.001.20474", "24.005.20400"))
+
+
 ROW_TEMPLATE = """- id: {id}
   product_id: {pid}
   update_version: '{ver}'
@@ -265,6 +325,10 @@ def part_w() -> None:
     refreshed = [dict(r, report_text_excerpt="An unrelated refreshed excerpt.", report_text="") for r in fixed]
     check("W8 the four stay this audit's withdrawals when the rule no longer decides them or their stored text "
           "is refreshed", len(narrowed) == 4 and len(tool.withdrawn_by_this_audit(refreshed)) == 4)
+    cache: dict[str, list[str]] = {}
+    still = [tool._rule_excerpt(r, cache, ac._tracked_versions) for r in fixed]
+    check("W12 the rule as it stands still gives each of the four stored rows the base role: where the rule "
+          "stops does not reach what the audit withdrew", len(still) == 4 and all(still), str(still))
 
     doc = tool.json.loads(tool.MANIFEST.read_text(encoding="utf-8"))
     entries = tool.pinned_entries(doc)
@@ -317,6 +381,7 @@ def run() -> int:
         part_m()
         part_i()
         part_t()
+        part_l()
     finally:
         ac.generated_records, ac.record_applicability = saved
     saved_tracked = ac._tracked_versions

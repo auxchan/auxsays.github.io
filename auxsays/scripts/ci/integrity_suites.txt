@@ -1204,7 +1204,9 @@ auxsays/scripts/tests/test_acrobat_installer_listing.py = 34
 # installed over had those base builds counted against them. They now take the reference role; a build
 # the title names keeps its normal role, and an untitled post is unchanged. Inverse phrasings pinned.
 # The four stored rows this misattributed are withdrawn by audit (never re-attributed, never deleted).
-auxsays/scripts/tests/test_acrobat_install_matrix_role.py = 37
+# Where the rule stops: an operating-system build in the title is not an Acrobat build, a blank line ends
+# a list, and a listed build newer than every build the title names is not a base (10 checks added).
+auxsays/scripts/tests/test_acrobat_install_matrix_role.py = 47
 
 # --- Acrobat: audited withdrawal of one stored Reader row that asks about a version ----------------
 # A post asking what a version is reported no problem with it, yet counted against that build. The row
