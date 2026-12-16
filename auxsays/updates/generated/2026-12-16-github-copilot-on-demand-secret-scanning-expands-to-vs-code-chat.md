@@ -18,8 +18,8 @@ update_version: On-demand secret scanning expands to VS Code Chat
 update_logo_text: GIT
 update_published_at: '2026-12-16T02:12:13Z'
 update_last_checked: '2026-12-16T02:59:08Z'
-source_last_checked: '2026-12-16T02:59:08Z'
-official_body_last_checked: '2026-12-16T02:59:08Z'
+source_last_checked: '2026-12-16T07:24:10Z'
+official_body_last_checked: '2026-12-16T07:24:10Z'
 record_last_updated: '2026-12-16T02:59:08Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -93,6 +93,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-16T02:59:08Z'
+  url: https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-16T07:24:10Z'
   url: https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/
   status: captured-from-rss-feed
   body_captured: true
