@@ -403,7 +403,8 @@ def volume_problems(record: dict[str, Any] | None, counted_rows: Any = ()) -> li
         problems.append("officially_identified_security_update")
     # FORUM REPORTS ALONE NEVER RAISE A VERDICT (owner decision of 2026-12-12, point 3): the count and the
     # stored weighing of a page whose every counted report is a forum post support no recommendation. Not a
-    # scope-only limit, so it also keeps a provisional R3P/R4P result off the page.
+    # scope-only limit, so it also keeps a provisional R3P/R4P result off the page. A vendor-documented known
+    # issue IS the vendor's confirmation, so `assess` lifts this limit where one is declared (forum_limit).
     if forum_policy.forum_only(rows):
         problems.append(FORUM_ONLY_LIMIT)
     return problems
@@ -802,6 +803,13 @@ def stored_takes_page(weighing: Any, reviewed_verdict: str, reviewed_scope: str)
     return stored < reviewed or (stored == reviewed and _text(weighing.scope) != _text(reviewed_scope))
 
 
+def forum_limit(limits: tuple, known_issue: bool) -> tuple:
+    """The page's limits with the forum-only limit lifted where the vendor documents a known issue for this
+    release: point 3 of the owner decision of 2026-12-12 counts the vendor's confirmation, and a declared known
+    issue is that confirmation (ASSESS_LIMIT[FORUM_ONLY_LIMIT] says so in public)."""
+    return tuple(code for code in limits if not (known_issue and code == FORUM_ONLY_LIMIT))
+
+
 def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_rows: Any = (), *,
            withdrawn: bool = False, security: bool = False, source_facts: Any = None,
            line_status: Mapping[str, Any] | None = None) -> Assessment | None:
@@ -815,10 +823,10 @@ def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_ro
     if len(rows) < ASSESSMENT_MIN_REPORTS:
         return None
     reasons = [e for e in (reviewed_reasons or ()) if isinstance(e, dict)]
-    limits = tuple(volume_problems(rec, rows))
+    known_issue = vendor_known_issue(rec, line_status)
+    limits = forum_limit(tuple(volume_problems(rec, rows)), known_issue)
     confirmed = sum(1 for e in reasons if _text(e.get("verdict")) == WAIT)
     corroborated = sum(1 for e in reasons if _text(e.get("verdict")) == TEST_FIRST)
-    known_issue = vendor_known_issue(rec, line_status)
     # The facts the vendor line states, from the same authority as `known_issue` (vendor_issue_scope).
     vendor_scope = vendor_issue_scope(rec, line_status)
     reviewed_verdict = _text(reasons[0].get("verdict")) if reasons else INSUFFICIENT_DATA
@@ -1159,11 +1167,12 @@ class Decision:
     it stands above, still shown."""
 
     __slots__ = ("verdict", "rule", "scope", "reasons", "lifecycle", "security", "reason_code", "label",
-                 "reports", "assessment")
+                 "reports", "assessment", "withheld")
 
     def __init__(self, verdict: str, rule: str, *, scope: str = "", reasons: tuple = (),
                  lifecycle: dict[str, Any] | None = None, security: bool = False, reason_code: str = "",
-                 label: str = "", reports: int = 0, assessment: "Assessment | None" = None) -> None:
+                 label: str = "", reports: int = 0, assessment: "Assessment | None" = None,
+                 withheld: str = "") -> None:
         self.verdict = verdict
         self.rule = rule
         self.scope = scope
@@ -1176,6 +1185,9 @@ class Decision:
         # AUX-134: the provisional contextual risk assessment the page's counted reports triggered, or None
         # below the trigger. `assessment.result` is ALWAYS this decision's verdict: `decide` builds both.
         self.assessment = assessment
+        # FORUM_ONLY_LIMIT on an INSUFFICIENT DATA decision whose reviewed entries were set aside because every
+        # report they cite is a forum post (lib.forum_policy); "" otherwise. Its line says so (public_body).
+        self.withheld = withheld
 
     def __repr__(self) -> str:
         return f"Decision({self.verdict!r}, {self.rule!r}, scope={self.scope!r})"
@@ -1254,11 +1266,26 @@ def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle:
         verdict = _text(head.get("verdict"))
         return Decision(verdict, "R3" if verdict == WAIT else "R4", scope=_text(head.get("scope")),
                         reasons=upgradable, assessment=assessment)
-    return Decision(INSUFFICIENT_DATA, "R5", assessment=assessment)
+    # Reviewed entries existed and every one was set aside as forum-only: the page's line names that reason.
+    return Decision(INSUFFICIENT_DATA, "R5", assessment=assessment,
+                    withheld=FORUM_ONLY_LIMIT if ordered else "")
 
 
 def _reports_phrase(count: int) -> str:
     return "one user report is" if count == 1 else f"{count} user reports are"
+
+
+# The line of a page whose reviewed problem was set aside because every report it rests on is a forum post
+# (Decision.withheld). _includes/patch-verdict-gate.html prints it from the verdict projection's `withheld` map.
+FORUM_WITHHELD_BODY = (
+    "No verdict yet: {reports} matched to {matched_to}. A problem in {them} was reviewed, but every report it rests "
+    "on is a public forum post, and AUXSAYS raises a recommendation only when its own users' reports, a GitHub "
+    "report or the vendor confirm a problem, never on forum posts alone. {tail}")
+
+
+def _matched_to(rec: Mapping[str, Any]) -> str:
+    return ("this release line" if _text(rec.get("update_identity_scope")) == "release_line"
+            else "this exact update")
 
 
 def public_body(decision: Decision, record: dict[str, Any] | None, report_count: int, *,
@@ -1331,6 +1358,11 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
         return " ".join(parts)
     if n == 0:
         return ""
+    if decision.withheld == FORUM_ONLY_LIMIT:
+        return FORUM_WITHHELD_BODY.format(
+            reports=_reports_phrase(n), matched_to=_matched_to(rec), them="it" if n == 1 else "them",
+            tail=(INSUFFICIENT_TAIL_ONE_HISTORICAL if superseded else INSUFFICIENT_TAIL_ONE) if n == 1
+            else (INSUFFICIENT_TAIL_MANY_HISTORICAL if superseded else INSUFFICIENT_TAIL_MANY))
     # A release-line page (a bare version that collects every report naming the line) is not one
     # exact update, and its reports are matched to the line (lib.davinci_release_line).
     matched_to = ("this release line" if _text(rec.get("update_identity_scope")) == "release_line"

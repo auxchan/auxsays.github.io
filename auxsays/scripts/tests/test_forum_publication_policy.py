@@ -49,6 +49,8 @@ from lib import live_eligibility  # noqa: E402
 from lib import monitoring_health as mh  # noqa: E402
 from lib import patch_decision as pd  # noqa: E402
 from lib import source_off_switch  # noqa: E402
+from lib import verdict_projection  # noqa: E402
+from lib import verdict_reasons  # noqa: E402
 from lib.production_sources import source_of  # noqa: E402
 from lib.report_counts import load_evidence_store  # noqa: E402
 from patch_collectors.base import load_front_matter_and_body  # noqa: E402
@@ -78,7 +80,7 @@ ADOBE = {"source_type": "adobe_community_bug_report", "source_url": "https://com
 LEARN = {"source_type": "microsoft_learn_qna",
          "source_url": "https://learn.microsoft.com/en-us/answers/questions/1/kb-fails",
          "parent_title": "KB fails to install - Microsoft Q&A", "source_date": "2026-08-20"}
-TC = {"source_type": "microsoft_tech_community",
+TC = {"source_type": "microsoft_tech_community", "product_id": "microsoft-teams",
       "source_url": "https://techcommunity.microsoft.com/discussions/windows11/kb-issue/1",
       "parent_title": "KB issue", "source_date": "2026-09-11"}
 GITHUB = {"source_type": "github_issue", "source_url": "https://github.com/o/r/issues/1", "parent_title": "Crash"}
@@ -103,8 +105,20 @@ def section_p() -> None:
           fp.row_citation(LEARN) == ("Microsoft Q&A. (n.d.). KB fails to install [Online forum post]. "
                                      "https://learn.microsoft.com/en-us/answers/questions/1/kb-fails"),
           fp.row_citation(LEARN))
-    check("FP6 a Tech Community thread is cited with the page's own creation date",
+    check("FP6 a Tech Community thread is cited with the page's own creation date where its lane stores that or "
+          "nothing (Teams, evidence store)",
           fp.row_citation(TC).startswith("Microsoft Tech Community. (2026, September 11). KB issue [Online forum post]."))
+    win_tc = {**TC, "product_id": "microsoft-windows-11"}
+    check("FP6b a Tech Community date from a lane that can fall back to the last-activity date is never printed: the "
+          "Windows lane, the update-linked file (the PowerPoint lane's last-activity stamp) and the recent-reports file",
+          fp.original_date(win_tc) == ""
+          and fp.original_date({**TC, "report_date": "2026-09-11"}, date_field="report_date",
+                               lane=fp.LANE_TIER2) == ""
+          and fp.original_date({**TC, "report_date": "2026-09-11"}, date_field="report_date",
+                               lane=fp.LANE_LEVEL3) == ""
+          and fp.original_date({**ADOBE, "report_date": "2025-12-03"}, date_field="report_date",
+                               lane=fp.LANE_TIER2) == "2025-12-03",
+          [fp.original_date(win_tc), fp.row_citation(win_tc)])
     check("FP7 site suffixes and entities are removed from the thread title",
           fp.clean_title("A &amp; B - Microsoft Q&amp;A") == "A & B"
           and fp.clean_title("Crash on open - Adobe Community - 1234567") == "Crash on open"
@@ -114,8 +128,9 @@ def section_p() -> None:
     m = fp.citation_map([LEARN, ADOBE, {**ADOBE, "source_date": "2025-12-01"}],
                         [{**LEARN, "report_title": "KB fails", "report_date": "2026-08-20"}],
                         [{**LEARN, "report_title": "KB fails", "report_date": "2025-11-21"}])
-    check("FP9 the map takes a Level 3 original date for a Q&A link and never its feed date",
-          m[LEARN["source_url"]] == {"site": "Microsoft Q&A", "day": "2025-11-21", "date": "2025, November 21",
+    check("FP9 a Q&A link is cited n.d. from every file: the store and update-linked dates are the feed's, and the "
+          "recent-reports date falls back to it when a page serves no creation date",
+          m[LEARN["source_url"]] == {"site": "Microsoft Q&A", "day": "", "date": "n.d.",
                                      "title": "KB fails to install"}, m.get(LEARN["source_url"]))
     check("FP10 two original dates for one thread: the earlier stands; GitHub links are not in the map",
           m[ADOBE["source_url"]]["day"] == "2025-12-01" and GITHUB["source_url"] not in
@@ -131,6 +146,18 @@ def section_p() -> None:
                                       source_off_switch.ADOBE_COMMUNITY}
           and fp.forum_type({"source_url": "https://techcommunity.microsoft.com/discussions/x/y/1"})
           == "microsoft_tech_community", sorted(fp._TYPE_BY_SOURCE))
+    spaced = {"source_type": "adobe community bug report", "source_url": ADOBE["source_url"],
+              "source_title": "Install fails", "source_date": "2025-12-03"}
+    check("FP13 a record's listed row spells its type with spaces: it is still a forum row and is cited",
+          fp.forum_type(spaced) == fp.ADOBE_BUG_TYPE
+          and fp.forum_type({**spaced, "source_type": "microsoft tech community"}) == fp.TECH_COMMUNITY_TYPE
+          and fp.forum_type({**spaced, "source_type": "github issue"}) == ""
+          and ADOBE["source_url"] in fp.citation_map([{**spaced, "parent_title": "Install fails"}]),
+          fp.forum_type(spaced))
+    check("FP14 a contact address a poster typed into a title is dropped, masked or not",
+          fp.clean_title("merci ******@gmail.com - Microsoft Q&A") == "merci"
+          and fp.clean_title("Mail from a.b@example.co.uk bounces") == "Mail from bounces",
+          fp.clean_title("merci ******@gmail.com - Microsoft Q&A"))
 
 
 # --------------------------------------------------------------------------------------------------- [VD]
@@ -172,6 +199,36 @@ def section_d() -> None:
           pd.FORUM_ONLY_LIMIT not in pd.SCOPE_ONLY_LIMITS)
     check("VD8 the limit has its own public sentence naming the three kinds of confirmation",
           all(w in pd.ASSESS_LIMIT.get(pd.FORUM_ONLY_LIMIT, "") for w in ("own users", "GitHub", "vendor")))
+    win = {"product_id": "microsoft-windows-11", "update_version": "25H2", "target_build": "26200.1"}
+    plain = pd.assess(win, (), thirty)
+    vendor = pd.assess({**win, "official_notes_known_issue": "declared"}, (), thirty)
+    check("VD9 a vendor-documented known issue is the vendor's confirmation: it lifts the forum-only limit, which "
+          "stays where none is declared",
+          pd.FORUM_ONLY_LIMIT in plain.limits and pd.FORUM_ONLY_LIMIT not in vendor.limits and vendor.vendor_known_issue,
+          [plain.limits, vendor.limits])
+    d = pd.decide(rec, valid_reasons=[_entry(forum_rows)], counted_rows=forum_rows)
+    body = pd.public_body(d, rec, 2)
+    plain_r5 = pd.decide(rec, valid_reasons=[], counted_rows=forum_rows)
+    check("VD10 a page whose reviewed problem rests on forum posts alone says so in its line, not that nothing was "
+          "reviewed; a page with no reviewed problem keeps its own line",
+          d.withheld == pd.FORUM_ONLY_LIMIT and "A problem in them was reviewed" in body
+          and "every report it rests on is a public forum post" in body
+          and "no problem in them has been reviewed" not in body
+          and plain_r5.withheld == "" and "no problem in them has been reviewed" in pd.public_body(plain_r5, rec, 2),
+          body)
+    # The projection writes that line for the gate. Support is the reason module's own question (its tests pin
+    # it); here the entry is handed over as supported, to pin what project() does with the decision.
+    page = {**rec, "target_build": "", "permalink": "/x/", "update_report_count": 2}
+    ident = verdict_reasons.record_identity(page)
+    real = verdict_projection.supported_reasons
+    verdict_projection.supported_reasons = lambda records, groups, reasons: ({ident: list(reasons)}, {})
+    try:
+        proj, _ = verdict_projection.project([page], {ident: forum_rows}, [_entry(forum_rows)], [])
+    finally:
+        verdict_projection.supported_reasons = real
+    key = verdict_projection.page_key(page)
+    check("VD11 the verdict projection carries that line for the page under `withheld`, and no verdict row",
+          proj.get(verdict_projection.WITHHELD_KEY) == {key: body} and key not in proj["pages"], proj)
 
 
 # --------------------------------------------------------------------------------------------------- [LE]
@@ -232,6 +289,9 @@ def section_m(render) -> None:
             "evidence that this update is free of problems.")
     check("MZ7 rendered: the forum zero says it is not evidence the update is free of problems; the other card does "
           "not", note in f and note not in m, f[-600:])
+    check("MZ9 rendered: the card without the note keeps its closing markup unbroken (no whitespace added before the "
+          "standing monitoring note)", '>\n  <p class="update-monitoring-note">' not in m
+          and '<p class="update-monitoring-note">' in m, m[-400:])
     css = (_AUX / "assets" / "css" / "auxsays-custom.css").read_text(encoding="utf-8")
     neutral = re.search(r"((?:\.patch-monitoring--[a-z-]+,?\s*)+)\{ background: rgba\(126,138,152,\.16\)", css)
     check("MZ8 the INSUFFICIENT DATA badge shares the neutral grey rule, never the calm-blue checked-zero one",
@@ -283,6 +343,31 @@ def section_c(render) -> None:
           lt.startswith("Adobe Community. (n.d.). [Adobe Community discussion listing] [Online forum post]."), lt)
     check("CT6 rendered: a link outside the map prints nothing and leaves the caller its own line",
           out.get("github", "").strip() == "|false", out.get("github"))
+    gh2 = "https://github.com/o/r/issues/2"
+    expl = {"slots": [{"label": "What breaks", "lines": [
+        {"text": "2 of the 3 counted reports say X.", "links": [{"url": ADOBE["source_url"], "text": "1"},
+                                                                 {"url": GITHUB["source_url"], "text": "2"}]},
+        {"text": "1 says Y.", "links": [{"url": GITHUB["source_url"], "text": "3"}, {"url": gh2, "text": "4"}]}]},
+        {"label": "Who is affected", "lines": [{"text": "Not established."}]},
+        {"label": "What you can do", "lines": [{"text": "Not established."}]}]}
+    key = "p|1.0|"
+    esite = {"data": {"evidence_overview_projection": {"forum_citations": cmap, "pages": {key: {"explanation": expl}}}}}
+    eout = render({"explain": {"template": "{% include patch-evidence-overview.html part='explain' record=page %}",
+                               "site": esite, "page": {"product_id": "p", "update_version": "1.0"}}})
+    ex = " ".join(re.sub(r"<[^>]+>", " ", (eout or {}).get("explain", "")).split())
+    check("CT7 rendered: the What-breaks links cite a forum thread in APA style (semicolon-separated); other links keep "
+          "their numbers",
+          "(counted reports: Adobe Community. (2025, December 3). Install fails with Exit Code 7 [Online forum post]. "
+          "https://community.adobe.com/questions-9/x-1 ; 2 )" in ex and "(counted reports: 3 , 4 )" in ex, ex)
+    vsite = {"data": {"verdict_projection": {"schema_version": 1, "pages": {},
+                                             "withheld": {key: "No verdict yet: FORUM LINE."}}}}
+    gtpl = "{% include patch-verdict-gate.html record=page count=2 %}[{{ gate_label }}|{{ gate_body }}]"
+    gout = render({"withheld": {"template": gtpl, "site": vsite, "page": {"product_id": "p", "update_version": "1.0"}},
+                   "other": {"template": gtpl, "site": vsite, "page": {"product_id": "p", "update_version": "2.0"}}})
+    check("CT8 rendered: the verdict gate prints the projected forum-only line for its page, INSUFFICIENT DATA, and "
+          "its own line elsewhere",
+          "[INSUFFICIENT DATA|No verdict yet: FORUM LINE.]" in (gout or {}).get("withheld", "")
+          and "no problem in them has been reviewed" in (gout or {}).get("other", ""), gout)
 
 
 # --------------------------------------------------------------------------------------------------- [NA]
@@ -310,18 +395,29 @@ def section_a() -> None:
     check("NA1 no stored forum row in the five files the site lists threads from carries an author-like field",
           forum_rows > 0 and not found, f"{forum_rows} rows; fields {sorted(found)}")
     fm_found: set[str] = set()
-    fm_rows = 0
+    fm_rows = listed_rows = 0
+    fm_urls: set[str] = set()
+    fronts = []
     for path in sorted((_AUX / "updates" / "generated").glob("*.md")):
         front, _body = load_front_matter_and_body(path)
         if not isinstance(front, dict):
             continue
+        fronts.append(front)
         for field in ("accepted_report_sources", "evidence_samples"):
             for row in front.get(field) or ():
                 if isinstance(row, dict) and fp.is_forum_row(row):
                     fm_rows += 1
+                    listed_rows += field == "accepted_report_sources"
                     fm_found |= {k for k in row if AUTHOR_RE.search(k)}
-    check("NA2 no forum source row in any patch record's published front matter carries an author-like field",
-          fm_rows > 0 and not fm_found, f"{fm_rows} rows; fields {sorted(fm_found)}")
+                    if str(row.get("source_url") or "").strip():
+                        fm_urls.add(str(row.get("source_url")).strip())
+    check("NA2 no forum source row in any patch record's published front matter carries an author-like field, "
+          "the listed sources included",
+          fm_rows > 0 and listed_rows > 0 and not fm_found, f"{fm_rows} rows ({listed_rows} listed); fields {sorted(fm_found)}")
+    cmap = evidence_overview.forum_citations(_AUX, fronts)
+    missing = sorted(u for u in fm_urls if u not in cmap)
+    check("NA5 every forum link a patch record lists has its citation in the map the pages print from",
+          len(fm_urls) > 0 and not missing, f"{len(fm_urls)} links; missing {missing[:5]}")
     m = fp.citation_map([{**ADOBE, "author": "Jane", "author_url": "https://x/u/jane", "avatar": "a.png"}])
     check("NA3 the citation map carries only site, day, date and title, whatever a row holds",
           all(set(v) == {"site", "day", "date", "title"} for v in m.values()), m)

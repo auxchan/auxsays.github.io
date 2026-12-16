@@ -76,6 +76,8 @@
 {%- assign pvg_row_reason_code = pvg_row.reason_code | default: '' | strip -%}
 {%- assign pvg_row_label = pvg_row.label | default: '' | strip -%}
 {%- assign pvg_printed = false -%}
+{%- comment -%} A page whose reviewed problem rests on forum posts alone: Python's line for it (verdict_projection withheld). {%- endcomment -%}
+{%- assign pvg_withheld = site.data.verdict_projection.withheld[pvg_key] | default: '' | strip -%}
 {%- assign pvg_volume = false -%}
 {%- if pvg_row_body != '' -%}
   {%- if pvg_row_verdict == 'SECURITY UPDATE' -%}
@@ -113,6 +115,8 @@
       {%- assign gate_source_checked = pvg_row.source_checked | default: '' | strip -%}
     {%- endif -%}
   {%- endif -%}
+{%- elsif pvg_withheld != '' and pvg_count > 0 -%}
+  {%- assign gate_body = pvg_withheld -%}
 {%- elsif pvg_count == 1 -%}
   {%- capture gate_body -%}No verdict yet: one user report is matched to {% if pvg_record.update_identity_scope == 'release_line' %}this release line{% else %}this exact update{% endif %}, and one report does not show a pattern. {{ pvg_tail_one }}{%- endcapture -%}
 {%- elsif pvg_count > 1 -%}

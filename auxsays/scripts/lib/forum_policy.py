@@ -17,16 +17,21 @@ the same host and path rules the off switch uses. GitHub issues, the vendor's ow
 source are not forum rows here, and they do count as confirmation.
 
 WHICH STORED DATE IS AN ORIGINAL POST DATE. A feed's date moves whenever somebody replies (lib.post_dates),
-so a date is printed only where the lane that stored it is known to store the day the thread was
-written:
-  * Adobe Community bug reports: the first post's creationDate (adobe_acrobat_community).
-  * Microsoft Tech Community: the thread page's own dateCreated (lib.post_dates), in both lanes that
-    store Tech Community rows.
-  * Level 3 recent reports: `report_date` is the original post date by construction (lib.recent_reports
-    refuses a row without one).
-  * Microsoft Q&A rows in the evidence store and in the update-linked file store the search feed's date,
-    which a reply moves; Adobe Community listing cards store the listing's own date text. Neither is
-    printed: those citations read "(n.d.)".
+so a date is printed only where EVERY lane that stores the row stores the day the thread was written, or
+nothing. A lane that falls back to a listing or feed date when a page serves no creation date stores a
+date whose provenance is not recorded on the row, so none of its dates is printed:
+  * Adobe Community bug reports, in every file: the opening post's creationDate (or the topic's own
+    creation stamp) in adobe_acrobat_community and adobe_premiere. Printed.
+  * Microsoft Tech Community rows in the evidence store for Microsoft Teams: microsoft_teams.py derives
+    the date from the page with no fallback (no establishable post date means no date). Printed.
+  * Microsoft Tech Community rows of every other lane: the Windows lane and techcommunity_source's
+    thread_candidate fall back to the sitemap <lastmod> (last activity) when a page serves no
+    dateCreated, and the update-linked file stores the PowerPoint lane's `source_date`, which IS the
+    last-activity stamp. Not printed.
+  * Microsoft Q&A rows in every file (the evidence store and the update-linked file hold the search
+    feed's date; the recent-reports file holds an original_post_date that falls back to it), and Adobe
+    Community listing cards (the listing's own date text). Not printed.
+A citation whose date is not printed reads "(n.d.)".
 """
 from __future__ import annotations
 
@@ -56,8 +61,15 @@ SITE = {
 _TYPE_BY_SOURCE = {"microsoft_learn_qna": LEARN_QNA_TYPE, "tech_community": TECH_COMMUNITY_TYPE,
                    "adobe_community": ADOBE_BUG_TYPE}
 
-# The source types whose stored date is the day the thread was written (module docstring).
-ORIGINAL_DATE_TYPES = frozenset({ADOBE_BUG_TYPE, TECH_COMMUNITY_TYPE})
+# The source types whose stored date is the day the thread was written in every file (module docstring).
+ORIGINAL_DATE_TYPES = frozenset({ADOBE_BUG_TYPE})
+# Source types whose EVIDENCE STORE rows carry an original date only for these products' lanes (module docstring).
+ORIGINAL_DATE_STORE_PRODUCTS = {TECH_COMMUNITY_TYPE: frozenset({"microsoft-teams"})}
+# Which file a row was read from: the counted evidence store (and the rows records list from it), the
+# update-linked file, or the recent-reports file.
+LANE_STORE = "store"
+LANE_TIER2 = "update_linked"
+LANE_LEVEL3 = "recent_reports"
 
 POST_TYPE = "Online forum post"
 NO_DATE = "n.d."
@@ -65,6 +77,7 @@ NO_DATE = "n.d."
 # Site suffixes the forums append to a page title; a citation prints the thread title alone.
 _TITLE_SUFFIX_RE = re.compile(r"\s+[-|–—]\s+(?:Microsoft Q&A|Microsoft Community Hub|Microsoft Tech Community"
                               r"|Adobe (?:Support )?Community(?:\s*-\s*\d+)?)\s*$", re.I)
+_MASKED_EMAIL_RE = re.compile(r"\S*@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
 _DAY_RE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})")
 _MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September",
            "October", "November", "December")
@@ -75,9 +88,11 @@ def _text(value: Any) -> str:
 
 
 def forum_type(row: Mapping[str, Any] | None) -> str:
-    """The forum source type of this row, or "" when it is not a forum row."""
+    """The forum source type of this row, or "" when it is not a forum row. The type is read in either
+    spelling the site stores: the evidence store's "adobe_community_bug_report" and a record's listed
+    "adobe community bug report"."""
     r = row or {}
-    stype = _text(r.get("source_type")).lower()
+    stype = re.sub(r"[\s-]+", "_", _text(r.get("source_type")).lower())
     if stype:
         return stype if stype in FORUM_SOURCE_TYPES else ""
     from .source_off_switch import source_for_url  # noqa: PLC0415 - see _TYPE_BY_SOURCE
@@ -120,9 +135,12 @@ def entry_forum_only(entry: Mapping[str, Any] | None, counted_rows: Iterable[Map
 
 
 def clean_title(title: Any) -> str:
-    """The thread title as the forum wrote it, without the site name the page title appends."""
+    """The thread title as the forum wrote it, without the site name the page title appends, and without a
+    contact address a poster typed into it (the forum masks it as "******@gmail.com"; even masked, it is a
+    fragment of a user's contact detail, so a citation drops it)."""
     text = html.unescape(_text(title))
-    text = re.sub(r"\s+", " ", text)
+    text = _MASKED_EMAIL_RE.sub(" ", text)
+    text = re.sub(r"\s+", " ", text).strip()
     previous = None
     while previous != text:
         previous = text
@@ -130,14 +148,19 @@ def clean_title(title: Any) -> str:
     return text
 
 
-def original_date(row: Mapping[str, Any] | None, *, date_field: str = "source_date",
-                  date_is_original: bool | None = None) -> str:
-    """The stored ORIGINAL post date of this forum row as YYYY-MM-DD, or "" when none is stored.
-    `date_is_original` overrides the per-type rule for a file whose date field is original by
-    construction (Level 3)."""
+def date_is_original(row: Mapping[str, Any] | None, lane: str = LANE_STORE) -> bool:
+    """Is the date this forum row stores, read from `lane`, the day the thread was written (module docstring)?"""
     r = row or {}
-    trusted = (forum_type(r) in ORIGINAL_DATE_TYPES) if date_is_original is None else date_is_original
-    if not trusted:
+    ftype = forum_type(r)
+    if ftype in ORIGINAL_DATE_TYPES:
+        return True
+    return lane == LANE_STORE and _text(r.get("product_id")) in ORIGINAL_DATE_STORE_PRODUCTS.get(ftype, ())
+
+
+def original_date(row: Mapping[str, Any] | None, *, date_field: str = "source_date", lane: str = LANE_STORE) -> str:
+    """The stored ORIGINAL post date of this forum row as YYYY-MM-DD, or "" when none is stored."""
+    r = row or {}
+    if not date_is_original(r, lane):
         return ""
     match = _DAY_RE.match(_text(r.get(date_field)))
     return f"{match.group(1)}-{match.group(2)}-{match.group(3)}" if match else ""
@@ -164,10 +187,10 @@ def citation(site: str, day: str, title: str, url: str) -> str:
 
 
 def row_citation(row: Mapping[str, Any], *, title_field: str = "parent_title", date_field: str = "source_date",
-                 date_is_original: bool | None = None) -> str:
+                 lane: str = LANE_STORE) -> str:
     r = row or {}
     title = r.get(title_field) or r.get("report_title") or r.get("source_title") or ""
-    return citation(site_for(r), original_date(r, date_field=date_field, date_is_original=date_is_original),
+    return citation(site_for(r), original_date(r, date_field=date_field, lane=lane),
                     title, _text(r.get("source_url")))
 
 
@@ -203,10 +226,10 @@ def citation_map(evidence_rows: Iterable[Mapping[str, Any]] = (), tier2_rows: It
             add(row, row.get("parent_title") or row.get("report_title"), original_date(row))
     for row in tier2_rows or ():
         if isinstance(row, Mapping):
-            add(row, row.get("report_title"), original_date(row, date_field="report_date"))
+            add(row, row.get("report_title"), original_date(row, date_field="report_date", lane=LANE_TIER2))
     for row in level3_rows or ():
         if isinstance(row, Mapping):
-            add(row, row.get("report_title"), original_date(row, date_field="report_date", date_is_original=True))
+            add(row, row.get("report_title"), original_date(row, date_field="report_date", lane=LANE_LEVEL3))
     for entry in out.values():
         entry.pop("listing", None)
         entry["date"] = apa_date(entry["day"])

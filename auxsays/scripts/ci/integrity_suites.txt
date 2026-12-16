@@ -661,7 +661,7 @@ auxsays/scripts/tests/test_publication_title_minimisation.py = 36
 # cited in APA style (site, original post date or n.d., thread title, link) and never with author data; forum
 # posts alone never raise a verdict or certify live-consensus maturity; a forum-only zero reads INSUFFICIENT
 # DATA with its not-evidence note. Policy, decision, eligibility, ladder, rendered citation and author scans.
-auxsays/scripts/tests/test_forum_publication_policy.py = 40
+auxsays/scripts/tests/test_forum_publication_policy.py = 50
 # AUX-123 (G82-A): the evidence overview and newer-release note, from a deploy-time projection. Pins
 # the count stated as a count (no strength word), the universal clause on pages that print no
 # verdict, the reviewed OBS 33.0.1 finding ONLY while its counted population is the assessed one, the
