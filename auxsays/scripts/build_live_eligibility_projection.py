@@ -12,11 +12,21 @@ runs `live_eligibility.evaluate` and lists the permalink of each one that passes
 record that does not claim live -- the projection can withdraw a claim, never make one -- and it
 never writes a generated record.
 
+FORUM REPORTS (owner decision of 2026-12-16). The same file lists, under `forum_only_urls`, the
+permalink of every record whose counted reports are all forum posts (`live_eligibility.forum_only_urls`,
+which applies `forum_policy.forum_only` to the population `evaluate` judges). The include renders such
+a page's "Verified reports" as "Forum reports"; every other maturity is untouched. The list changes
+those words only, never a count, a verdict or a live certificate.
+
 FAIL CLOSED, NEVER BLOCK THE DEPLOY. A missing or malformed evidence store, a counted row with no
 build, unreadable telemetry or config -- or any failure while evaluating -- writes an EMPTY
 projection and exits 0 with a ::warning:: naming it: every live claim then renders as "Verified
 reports", which is true of any record that has one. Failing the step instead would freeze the whole
-site's HTML, monitoring cards included, at its last build.
+site's HTML, monitoring cards included, at its last build. The forum list is computed separately and
+fails the same way (an empty list and a ::warning::), so a defect in one list never empties the other.
+An empty or absent forum list leaves every page with the words it carried before the forum rule,
+"Verified reports", rather than a "Forum reports" claim that would be false for a page backed by a
+GitHub report or the vendor.
 
 GENERATED AT DEPLOY, NEVER COMMITTED. Like the monitoring projection, the answer is a function of
 the current time, so a committed copy would be stale by the next build. Absent (a local render, a
@@ -49,6 +59,8 @@ HEADER = (
     "#\n"
     "# The pages that may render their stored live-consensus claim as live, decided at deploy time.\n"
     "# A claim whose page is not listed renders as Verified reports. Never committed.\n"
+    "# forum_only_urls: the pages whose counted reports are all forum posts; at the Verified reports\n"
+    "# rung they read Forum reports instead.\n"
 )
 # What a refusal to READ the inputs looks like -- named in the warning so an unreadable store is
 # told apart from a defect. Both fail closed (see main).
@@ -85,9 +97,9 @@ def certified_urls(inputs: live_eligibility.Inputs, now: datetime) -> list[str]:
     return sorted(urls)
 
 
-def render(urls: list[str], now: datetime) -> str:
+def render(urls: list[str], now: datetime, forum_only: list[str] | None = None) -> str:
     payload = {"generated_at": now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-               "urls": urls}
+               "urls": urls, "forum_only_urls": list(forum_only or [])}
     return HEADER + yaml.safe_dump(payload, sort_keys=False, allow_unicode=True, width=100)
 
 
@@ -106,6 +118,7 @@ def main(argv: list[str] | None = None) -> int:
     # reads as Verified reports); a raise here would fail the deploy and freeze the whole site's
     # HTML -- including every monitoring card -- at its last build. So any failure is a warning
     # and an empty list, never a stopped deploy.
+    inputs = None
     try:
         inputs = live_eligibility.load_inputs(args.root)
         urls = certified_urls(inputs, now)
@@ -115,9 +128,19 @@ def main(argv: list[str] | None = None) -> int:
         print(f"::warning::live eligibility projection is EMPTY ({kind}), so every live claim "
               f"renders as Verified reports: {type(exc).__name__}: {exc}")
         urls, claims = [], 0
+    # Its own guard: an empty forum list keeps the words every page carried before the forum rule.
+    try:
+        if inputs is None:
+            raise RuntimeError("the inputs could not be read")
+        forum_only = live_eligibility.forum_only_urls(inputs.records, inputs.counted_groups)
+    except Exception as exc:  # noqa: BLE001 - deliberately broad; see FAIL CLOSED above
+        print(f"::warning::forum-only list is EMPTY, so no page reads Forum reports: "
+              f"{type(exc).__name__}: {exc}")
+        forum_only = []
 
-    atomic_write_text(output, render(urls, now))
-    print(f"Wrote {output}: {len(urls)} of {claims} live claim(s) certified")
+    atomic_write_text(output, render(urls, now, forum_only))
+    print(f"Wrote {output}: {len(urls)} of {claims} live claim(s) certified; "
+          f"{len(forum_only)} page(s) rest on forum reports alone")
     return 0
 
 

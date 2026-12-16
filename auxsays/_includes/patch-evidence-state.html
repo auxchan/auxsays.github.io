@@ -7,11 +7,13 @@
   fields: a stored live claim is live only while the deploy-time eligibility projection certifies
   it, and otherwise reads as Verified reports, as it does on every other surface. Below the pilot
   rung the patch page keeps its own rule: official only when an official source was captured, that
-  is a vendor source URL, a release-notes URL or a captured release-notes body.
+  is a vendor source URL, a release-notes URL or a captured release-notes body. At the pilot rung a
+  page the contract marks maturity_forum_only (its counted reports are all forum posts) reads Forum
+  reports, exactly as maturity_label does on every other surface; the class stays pilot.
 
   Input:   include.record, a patch page (page) or a site.pages item.
-  Outputs: evidence_state        'Live consensus' | 'Verified reports' | 'Official source only' |
-                                 'Insufficient data'
+  Outputs: evidence_state        'Live consensus' | 'Verified reports' | 'Forum reports' |
+                                 'Official source only' | 'Insufficient data'
            evidence_state_class  live | pilot | official | insufficient
            official_captured     true when one of the three official fields is non-blank
            and every output of maturity-state.html for the same record.
@@ -30,7 +32,7 @@
   {% assign evidence_state = 'Live consensus' %}
   {% assign evidence_state_class = 'live' %}
 {% elsif maturity_class == 'pilot' %}
-  {% assign evidence_state = 'Verified reports' %}
+  {% assign evidence_state = 'Verified reports' %}{% if maturity_forum_only %}{% assign evidence_state = 'Forum reports' %}{% endif %}
   {% assign evidence_state_class = 'pilot' %}
 {% elsif official_captured %}
   {% assign evidence_state = 'Official source only' %}

@@ -314,8 +314,11 @@ def section_p() -> None:
         check("P4 a record that does not claim live is never listed, even with certifying evidence",
               pilot["permalink"] not in (payload.get("urls") or [])
               and "c-pilot.md" not in proc.stdout)
-        check("P5 the projection carries exactly generated_at (the judged instant) and urls",
-              set(payload) == {"generated_at", "urls"} and payload.get("generated_at") == NOW_ISO,
+        # The forum list rides in the same file (tests/test_forum_reports_label.py pins its contents);
+        # none of these synthetic records rests on forum posts, so it is empty here.
+        check("P5 the projection carries exactly generated_at (the judged instant), urls and forum_only_urls",
+              set(payload) == {"generated_at", "urls", "forum_only_urls"}
+              and payload.get("generated_at") == NOW_ISO and payload.get("forum_only_urls") == [],
               str(payload))
         check("P6 nothing but the projection was written: every generated record hashes the same",
               _tree_hashes(root, out_path) == before)
