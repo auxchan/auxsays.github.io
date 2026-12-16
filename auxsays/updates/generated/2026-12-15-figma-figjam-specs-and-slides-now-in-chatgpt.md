@@ -17,8 +17,8 @@ update_version: FigJam, Specs, and Slides, now in ChatGPT
 update_logo_text: FIG
 update_published_at: '2026-12-15T00:00:00.000Z'
 update_last_checked: '2026-12-15T20:17:33Z'
-source_last_checked: '2026-12-16T07:24:05Z'
-official_body_last_checked: '2026-12-16T07:24:05Z'
+source_last_checked: '2026-12-16T14:14:51Z'
+official_body_last_checked: '2026-12-16T14:14:51Z'
 record_last_updated: '2026-12-15T20:17:33Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -80,6 +80,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-16T07:24:05Z'
+  url: https://www.figma.com/release-notes/?title=figjam-specs-and-slides-now-in-chatgpt
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-16T14:14:51Z'
   url: https://www.figma.com/release-notes/?title=figjam-specs-and-slides-now-in-chatgpt
   status: captured-from-rss-feed
   body_captured: true
