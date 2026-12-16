@@ -500,6 +500,8 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
             f"the verdict projection builder could not decide ({disk.get('error')}); pages render "
             "INSUFFICIENT DATA where the authority gives a verdict.")
     rows = want_rows if disk is None else dict(disk.get("pages") or {})
+    withheld = (dict(expected.get(verdict_projection.WITHHELD_KEY) or {}) if disk is None
+                else dict(disk.get(verdict_projection.WITHHELD_KEY) or {}))
     source = "the deploy's verdict projection" if disk is not None else "this tree's verdict projection"
 
     record_keys = set()
@@ -601,7 +603,8 @@ def scan_verdict_policy(files: list[Path]) -> tuple[list[dict[str, str]], list[d
         # opens with the verdict and ends with the page's line, so either way the card must do both.
         stored = data.get("update_consensus_summary") or data.get("community_summary") or ""
         line = verdict_projection.feed_line(data, rows, stored,
-                                            superseded=verdict_projection.page_key(data) in superseded)
+                                            superseded=verdict_projection.page_key(data) in superseded,
+                                            withheld=withheld)
         if not line.startswith(f"{lead}: ") or not line.endswith(tail):
             add(warnings, path, "feed_official_verdict_unprinted",
                 f"the page renders {lead!r} from {source}, but its /updates/ feed card would print "

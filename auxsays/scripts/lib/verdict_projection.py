@@ -411,7 +411,7 @@ def _liquid_default(value: Any, fallback: str) -> str:
 
 
 def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any = "", *,
-              superseded: bool = False) -> str:
+              superseded: bool = False, withheld: Mapping[str, Any] | None = None) -> str:
     """The line the /updates/ feed card prints for this record (_includes/patch-feed-summary.html),
     given the projection rows the gate reads and the card's stored summary as the layout passes it
     ('' when the record stores none); "" means the card prints no line.
@@ -423,14 +423,17 @@ def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any =
     has one AND the card has a stored summary or the verdict is OFFICIAL: an AVOID or SECURITY UPDATE
     prints at any report count, with or without a stored summary. A zero-report page with no verdict
     has no line; a summary beside no gate line is kept as stored. test_growth3_verdict_policy renders
-    the real include against this over every page, so the contract and the template cannot part."""
+    the real include against this over every page, so the contract and the template cannot part.
+    `withheld` is the projection's WITHHELD_KEY map: a page with no printed row whose reviewed problem rests on
+    forum posts alone takes its line from there, exactly as the gate does."""
     stored = _clean(summary)
     count = max(int(record.get("update_report_count") or 0), 0)
     row = printed_row(record, rows)
     if row is None:
         verdict, scope = patch_decision.INSUFFICIENT_DATA, ""
-        body = patch_decision.public_body(patch_decision.Decision(patch_decision.INSUFFICIENT_DATA, "R5"),
-                                          dict(record), count, superseded=superseded)
+        held = _clean((withheld or {}).get(page_key(record))) if count > 0 else ""
+        body = held or patch_decision.public_body(patch_decision.Decision(patch_decision.INSUFFICIENT_DATA, "R5"),
+                                                  dict(record), count, superseded=superseded)
     else:
         # The qualifier, as the gate prints it (gate_scope): the scope, or the volume precaution's label.
         verdict, scope, body = _clean(row.get("verdict")), printed_qualifier(row), _clean(row.get("body"))
