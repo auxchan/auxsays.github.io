@@ -25,7 +25,7 @@ The network is refused at the socket in every child.
   J  the step skips itself once the job has used 270 minutes, or without a job start time or a
      complete recording, and prints only the allowed lines; one summary line per run.
   L  the workflow: the collect job's cap is 314; the replay step is report-only (continue-on-error),
-     capped at 10 minutes, skipped past 270 job minutes, scheduled-only and not on a cancelled run,
+     capped at 10 minutes, skipped past 270 job minutes, routine cycles only and not on a cancelled run,
      after writeback and before the
      final gate, holds no secret; recordings stay under the runner's temp area and are never cached or
      uploaded; no scheduled workflow names the lockbox environment or a lockbox secret.
@@ -77,6 +77,11 @@ KEEP_RECORDS = 12
 # Heavy jobs (a collection run, or a replay of two) running at once. Capped low: each is a full runner.
 WORKERS = max(1, min(3, os.cpu_count() or 1))
 COLLECT_WF = "obs-evidence-collection.yml"
+# A routine cycle: scheduled, or a dispatch with no inputs (missed-run recovery dispatches most cycles).
+# Targeted and dry-run dispatches are not routine and never record.
+ROUTINE = ("(github.event_name == 'schedule' || (github.event.inputs.product_id == '' && "
+           "github.event.inputs.update_version == '' && github.event.inputs.since == '' && "
+           "github.event.inputs.dry_run != 'true'))")
 ALLOWED = [re.compile(p) for p in (
     r"^A[12] seconds: \d+\.\d$", r"^Gate D: (identical|DIFFERS \S+ \d+)$", r"^INVALID( [a-z ]+)?$",
     r"^TRUNCATED replay_miss$", r"^Fidelity: (identical|DIFFERS \S+ \d+|not run)$",
@@ -825,16 +830,16 @@ def workflow_checks() -> None:
           "--max-job-minutes 270" in run_text and steps[0].get("run", "").strip()
           == 'echo "REPLAY_JOB_STARTED_EPOCH=$(date +%s)" >> "$GITHUB_ENV"', run_text)
     cond = str(step.get("if") or "")
-    check("L7 it runs only on scheduled runs whose collect step succeeded, and never on a cancelled run",
-          "github.event_name == 'schedule'" in cond and "steps.collect.outcome == 'success'" in cond
+    check("L7 it runs only on routine cycles whose collect step succeeded, and never on a cancelled run",
+          ROUTINE in cond and "steps.collect.outcome == 'success'" in cond
           and "!cancelled()" in cond and "always()" not in cond, cond)
     check("L8 its environment is the recording directory under the runner's temp area and nothing else",
           step.get("env") == {lc.CAPTURE_ENV: "${{ runner.temp }}/lockbox-capture"}
           and "secrets." not in json.dumps(step), str(step.get("env")))
     collect = next(s for s in steps if s.get("id") == "collect")
-    check("L9 the collect step records only on scheduled runs, under the runner's temp area",
+    check("L9 the collect step records only on routine cycles, under the runner's temp area",
           (collect.get("env") or {}).get(lc.CAPTURE_ENV)
-          == "${{ github.event_name == 'schedule' && format('{0}/lockbox-capture', runner.temp) || '' }}",
+          == "${{ " + ROUTINE + " && format('{0}/lockbox-capture', runner.temp) || '' }}",
           str((collect.get("env") or {}).get(lc.CAPTURE_ENV)))
     text = (_WORKFLOWS / COLLECT_WF).read_text(encoding="utf-8")
     check("L10 the recording directory is named only by those two steps",
