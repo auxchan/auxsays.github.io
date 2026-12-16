@@ -156698,3 +156698,1158 @@ evidence:
   title_dedup_sha256: 6ea42d3d486338164b3e957f22d06a503c27acd6d9d0be91a013d468672a3b1f
   issue_bucket: crash or launch failure
   facts_rule_version: v1
+- id: acrobat-25-001-21078-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-hangs-up-shortly-after-launching-1623778
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.21078
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-hangs-up-shortly-after-launching-1623778
+  parent_title: Acrobat reader hangs up shortly after launching.
+  report_title: Acrobat reader hangs up shortly after launching.
+  report_text_excerpt: Acrobat reader hangs up shortly after launching. I'm currently using Acrobat Reader (64 bit) version 2025.001.21078. Recently, after launching, it goes into a weird state where it is non responsive. When I place the mouse cursor on the Adobe taskbar icon, it shows the...
+  captured_at: '2026-12-16T10:54:13Z'
+  source_date: '2026-01-22'
+  target_release_date: '2026-01-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.21078
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3854ced680821b17f79c4adde2bde78329a9eea5b624dab1ae1ebec16466863f
+  title_dedup_sha256: 3e775807866c642565b1df46c747ef5bb0749f6b89731b4bc2654efcb4fecf1d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18491
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18491
+  parent_title: 'Trellis2ShapeStage raises ValueError: Trellis2 coords can''t be empty on AMD ROCm (PyTorch 2.15.0+rocm10.2.0, gfx1200)'
+  report_title: 'Trellis2ShapeStage raises ValueError: Trellis2 coords can''t be empty on AMD ROCm (PyTorch 2.15.0+rocm10.2.0, gfx1200)'
+  report_text_excerpt: 'Trellis2ShapeStage raises ValueError: Trellis2 coords can''t be empty on AMD ROCm (PyTorch 2.15.0+rocm10.2.0, gfx1200) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-16T11:28:36Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: core_version_untagged_build
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...ning PyTorch 2.15.0+rocm10.2.0 on Linux. ### Steps to Reproduce Run ComfyUI (v0.47.0-12-g89f6f3d5e) on Linux with an AMD Radeon RX 9060 XT (gfx1200) using Python 3....'
+  excerpt_norm_sha256: 23acc65ed85ac4100da1e51ff1737a0a63487a9c39971032d7224aef0158aad7
+  title_dedup_sha256: 0ac0f1d626746841e0d19ed536c486d2afa5c5d989203c8963d4c811bfa38d79
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6103712-communicating-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103712/communicating-on-microsoft-teams
+  parent_title: Communicating on Microsoft Teams - Microsoft Q&A
+  report_title: Communicating on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Communicating on Microsoft Teams Can you communicate on Microsoft Teams without a phone?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 2a1514ad211624951fa45d83a6b92b27e9e41df5491c467acc7a907c3af71bcf
+  title_dedup_sha256: c72133f2acda6ce78a1c6690f882376a28c864df4434e41de0fbb7f48659d72e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6103712-communicating-on-microsoft-teams-answe
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103712/communicating-on-microsoft-teams#answer-13095189
+  parent_title: Communicating on Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Yes, you can use Teams on the computer. [https://www.microsoft.com/microsoft-teams/download-app]( https://www.microsoft.com/microsoft-teams/download-app ) Download from the link above and install it on the computer.
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15T13:21:47.1433333+00:00'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8b4f0c4af83d28c26ae8996f84c10fd037d78de4f54048ab4fed3831c55684f6
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6103712-communicating-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103712/communicating-on-microsoft-teams
+  parent_title: Communicating on Microsoft Teams - Microsoft Q&A
+  report_title: Communicating on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Communicating on Microsoft Teams Can you communicate on Microsoft Teams without a phone?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a1514ad211624951fa45d83a6b92b27e9e41df5491c467acc7a907c3af71bcf
+  title_dedup_sha256: c72133f2acda6ce78a1c6690f882376a28c864df4434e41de0fbb7f48659d72e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6103712-communicating-on-microsoft-teams-answe
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103712/communicating-on-microsoft-teams#answer-13095189
+  parent_title: Communicating on Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Yes, you can use Teams on the computer. [https://www.microsoft.com/microsoft-teams/download-app]( https://www.microsoft.com/microsoft-teams/download-app ) Download from the link above and install it on the computer.
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15T13:21:47.1433333+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8b4f0c4af83d28c26ae8996f84c10fd037d78de4f54048ab4fed3831c55684f6
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-16T11:30:04Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104400-question-6104400
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104400/install-error-code-0x800f0993-for-2026-12-kb514389
+  parent_title: Install Error code 0X800f0993 for 2026-12 KB5143899 26300.10253 Update - Microsoft Q&A
+  report_title: Install Error code 0X800f0993 for 2026-12 KB5143899 26300.10253 Update - Microsoft Q&A
+  report_text_excerpt: Install Error code 0X800f0993 for 2026-12 KB5143899 26300.10253 Update - Microsoft Q&A It gets to around 16% install and fails. Have update all optional driver updates and no other updates.
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f6ce8a25b28932e2929ea98fa361cd89d63336f7e33e822bce26e5bc402ce413
+  title_dedup_sha256: e09a1b4d551f6bc0b2d9a968cddabe0d9423a204e51fa1e8fd8bd55b45a27640
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103043-question-6103043
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103043/this-update-will-not-install
+  parent_title: this update will not install - Microsoft Q&A
+  report_title: this update will not install - Microsoft Q&A
+  report_text_excerpt: this update will not install - Microsoft Q&A This will not install the 2026-12 Update (KB5143899) (26300.10253), and Windows is very slow
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0418db4d495fd5e18c8922077a19653b964403b4a9bdd15b61f08ac8767ea3f7
+  title_dedup_sha256: a3225759cbd13e7cacb5c8d25831fcd6d00467bbbe366b1d607226825ad1be9d
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104332-question-6104332
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104332/2026-12-p-ivitys-kb5143899-26300-10253-asennusvirh
+  parent_title: 2026-12 Päivitys (KB5143899) (26300.10253) Asennusvirhe - 0x800f0984 / Asennus epäonnistui 0x80240069 - Microsoft Q&A
+  report_title: 2026-12 Päivitys (KB5143899) (26300.10253) Asennusvirhe - 0x800f0984 / Asennus epäonnistui 0x80240069 - Microsoft Q&A
+  report_text_excerpt: 2026-12 Päivitys (KB5143899) (26300.10253) Asennusvirhe - 0x800f0984 / Asennus epäonnistui 0x80240069 - Microsoft Q&A Olen yrittänyt useasti ajaa päivityksen KB5143899, mutta saan virhesanoman Asennusvirhe - 0x800f0984 / Asennus epäonnistui 0x80240069. Mitä pitäisi tehdä? Alla...
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ab91bd6378a8e85a5bdda76678eb9b6bd24768ccc43c97f49703727e950c51e4
+  title_dedup_sha256: 18652bac87a68c7ba2286915c20e64d735a126a461b263d81990559f17f93fab
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104170-question-6104170
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104170/windows-11-2026-12-update-kb5143899-26300-10253-in
+  parent_title: Windows 11 2026-12 Update (KB5143899) (26300.10253) Install error - 0x80070005 - Microsoft Q&A
+  report_title: Windows 11 2026-12 Update (KB5143899) (26300.10253) Install error - 0x80070005 - Microsoft Q&A
+  report_text_excerpt: Windows 11 2026-12 Update (KB5143899) (26300.10253) Install error - 0x80070005 - Microsoft Q&A How to fix Windows 11 2026-12 Update (KB5143899) (26300.10253) Install error - 0x80070005
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: c76d2e1d5f09b21ee214d839828f12f59ba94a5e80d53c5fdca04837f9fc2d56
+  title_dedup_sha256: c1b508744fafc081d5e92f1aa9b24668c0efcf3b638c72d0a809f4c60672a358
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103980-question-6103980
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103980/windows-11-26h2-26300-10253-dism-error-0x800f0915
+  parent_title: Windows 11 26H2 (26300.10253) – DISM Error 0x800F0915 – Missing SmbDirect Reverse Differential - Microsoft Q&A
+  report_title: Windows 11 26H2 (26300.10253) – DISM Error 0x800F0915 – Missing SmbDirect Reverse Differential - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 26H2 (26300.10253) – DISM Error 0x800F0915 – Missing SmbDirect Reverse Differential - Microsoft Q&A Hello, I am experiencing a persistent component store corruption issue on Windows 11 26H2. System information Edition: Windows 11 Home Single Language Architecture:...'
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9871c6ad7ee69cac8f1980a3ab211a1f8915ac285b4a75a0738d26526c9ad1ad
+  title_dedup_sha256: ddbde1c140268497879b1f93411b1a5a9a20c883d876510266e27478cf285ed8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103110-question-6103110
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103110/latest-windows-update-causes-memory-leaks-in-dts-f
+  parent_title: Latest Windows Update Causes Memory Leaks In DTS files. - Microsoft Q&A
+  report_title: Latest Windows Update Causes Memory Leaks In DTS files. - Microsoft Q&A
+  report_text_excerpt: Latest Windows Update Causes Memory Leaks In DTS files. - Microsoft Q&A After completing the update to (KB5143899) (26300.10253), the DTS service registers a constant memory leak on my system of 3GB in continous Ram usage. Spoke with a tech that decided to deflect to drivers....
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: dc0127dd60679dc554e475da78bd6b874848ac6008c8a58197a257f501cb10b9
+  title_dedup_sha256: c18ccda6af4ec4ee050e57e819c01fde79fbf61a6c7b3de2b6f15aecf1a05183
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103206-question-6103206
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103206/cannot-install-any-apps-from-the-microsoft-store
+  parent_title: Cannot install any apps from the microsoft store - Microsoft Q&A
+  report_title: Cannot install any apps from the microsoft store - Microsoft Q&A
+  report_text_excerpt: Cannot install any apps from the microsoft store - Microsoft Q&A I am not able to install anything to my pc. I have been troubleshooting with an AI agent for over 4 hours. Here is the summary of what we have been over. Technical summary for Microsoft Support Windows 11, OS...
+  captured_at: '2026-12-16T11:42:00Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ed690a3ba1a0b4d77cd0adac772df06b35c1575ac0abfd0c9bf1fdd46b232723
+  title_dedup_sha256: 4ccdd0bc6b25fcea011cbd0aa9b32f3fdad15eb5e896c8e8fa8593a5979337c8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103065-question-6103065
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103065/cannot-activate-windows-11-enterprise-after-window
+  parent_title: Cannot activate Windows 11 Enterprise after Windows reinstall (Error code 0xC004C003) - Microsoft Q&A
+  report_title: Cannot activate Windows 11 Enterprise after Windows reinstall (Error code 0xC004C003) - Microsoft Q&A
+  report_text_excerpt: Cannot activate Windows 11 Enterprise after Windows reinstall (Error code 0xC004C003) - Microsoft Q&A I've been having system/Powershell issues that were proving hard to pin down and ultimately decided to reinstall Windows on my device (specs below). After the reinstall,...
+  captured_at: '2026-12-16T11:42:43Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 052045178f16ae27feeaa07613315e88a82f473f39e9982b808433902ac69227
+  title_dedup_sha256: 88ccc7222e7dece862ef3f29a87556f8b1fbb55459e160362bc3af588dc91566
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6104307-question-6104307
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104307/cant-install-2026-12-security-update-kb5143579-262
+  parent_title: Cant install 2026-12 Security Update (KB5143579) (26200.10251) - Microsoft Q&A
+  report_title: Cant install 2026-12 Security Update (KB5143579) (26200.10251) - Microsoft Q&A
+  report_text_excerpt: 'Cant install 2026-12 Security Update (KB5143579) (26200.10251) - Microsoft Q&A Ive tried everything DISM and stuff and everyhting else has downloaded except for this update i need help #2026-12 Security Update (KB5143579) (26200.10251) #help'
+  captured_at: '2026-12-16T11:43:06Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26200.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 6e0ae8bcb5da715ff84c921b79aeffda387a1b5f1642425e070bd2596a89c9d1
+  title_dedup_sha256: e52f612ca826ca66947e707360c36fa461a0a54d685998514c22f599a638066b
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103881-question-6103881
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103881/windows-11-unexpected-restart-while-gaming-missing
+  parent_title: Windows 11 — Unexpected restart while gaming, missing PIN, authentication failure, component store corruption, and failed factory resets - Microsoft Q&A
+  report_title: Windows 11 — Unexpected restart while gaming, missing PIN, authentication failure, component store corruption, and failed factory resets - Microsoft Q&A
+  report_text_excerpt: Windows 11 — Unexpected restart while gaming, missing PIN, authentication failure, component store corruption, and failed factory resets - Microsoft Q&A Hello, I am experiencing a significant issue with a relatively new Windows 11 gaming desktop. I am hoping someone can help...
+  captured_at: '2026-12-16T11:43:27Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f3471dd12c7b443fa1270a58b5ad70d4996364d688265e881fac7b80850f97b5
+  title_dedup_sha256: 2c734393324e6b12bc8ba41201219b2390a9b52a09c2ec8df3c29e93ae26acce
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103611-question-6103611
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103611/kb5135566-causes-hard-hang-when-leaving-modern-sta
+  parent_title: KB5135566 causes hard hang when leaving Modern Standby - Microsoft Q&A
+  report_title: KB5135566 causes hard hang when leaving Modern Standby - Microsoft Q&A
+  report_text_excerpt: KB5135566 causes hard hang when leaving Modern Standby - Microsoft Q&A KB5135566 (build 26300.10248) causes hard hangs when leaving Modern Standby and 0% hardware deep sleep Uninstalling the KB seems to fix it. Switching the power management from sleep to hybernate does NOT...
+  captured_at: '2026-12-16T11:43:27Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 0f1e77cd2fba336b76464c48a4ef1121760d1cd7cfac8488733afaafc6052a86
+  title_dedup_sha256: 4f1961997bf82efbfa1a04a821dc80d84b967fde1ab5097bd7216a08d22fe5c3
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103703-question-6103703
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103703/windows-11-repair-fails-due-to-insufficient-efi-pa
+  parent_title: Windows 11 repair fails due to insufficient EFI partition space, with unresolved component store corruption - Microsoft Q&A
+  report_title: Windows 11 repair fails due to insufficient EFI partition space, with unresolved component store corruption - Microsoft Q&A
+  report_text_excerpt: Windows 11 repair fails due to insufficient EFI partition space, with unresolved component store corruption - Microsoft Q&A Hello, I'm experiencing Windows servicing and component store corruption issues on my HP ProBook 450 G8, running Windows 11 Pro, version 26H2 (OS Build...
+  captured_at: '2026-12-16T11:46:01Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-10-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9818'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9818'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9818'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 6d250b5811831dd9fada743f3fc74ab66f3d8d501734ee4f52226487d3107e4d
+  title_dedup_sha256: 8c24f22924997f81567756da0cbb792184076eacfc3a16c738bafab971b1cc35
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103442-question-6103442
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6103442/windows-11-enterprise-evaluation-supported-recover
+  parent_title: Windows 11 Enterprise Evaluation — supported recovery from activation error 0xC004F009 - Microsoft Q&A
+  report_title: Windows 11 Enterprise Evaluation — supported recovery from activation error 0xC004F009 - Microsoft Q&A
+  report_text_excerpt: Windows 11 Enterprise Evaluation — supported recovery from activation error 0xC004F009 - Microsoft Q&A I have installed Windows 11 Enterprise Evaluation in an isolated, non-production Hyper-V virtual machine for software verification purposes. The ISO was downloaded from the...
+  captured_at: '2026-12-16T11:48:37Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9457'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9457'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9457'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: c121ce1a00972b7678334cff2aee22110a5a0d744de16b76421433c187fa33a8
+  title_dedup_sha256: b636170bba7ce1517e3fa66e5989a9d37fb197021701da86bb8148139ca08a1e
+  issue_bucket: update/install failure
+  facts_rule_version: v1

@@ -4,1369 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-08T17:33:53Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.003.22182|26.003.22182
-  report_date: '2026-12-02'
-  report_excerpt: 'My adobe acrobat program reports a crash when I attempt to open a file? Is there a
-    fix? Acrobat Helper crashes on file open (macOS 27.2.1), traced to the Spelling plug-in; workaround:
-    turn off "Check spelling while typing"'
-  report_id: adobe-acrobat-reader:dded2742cedaa215
-  report_title: My adobe acrobat program reports a crash when I attempt to open a file? Is there a fix?
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22182
-  window_start: '2026-12-01'
-  window_version: 26.003.22182
-- attribution_state: not_established
-  captured_at: '2026-11-29T20:50:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.003.22110|26.003.22110
-  report_date: '2026-11-19'
-  report_excerpt: Unable to open .pdf attachments in Outlook emails Hi all, Two users today have reported
-    that they're unable to open a .pdf attachment within an Outlook email. For starters, these are on
-    Windows 11 machines, and they're using Classic Outlook. They are able to open the file in...
-  report_id: adobe-acrobat-reader:1aa8ea20d1ef5484
-  report_title: Unable to open .pdf attachments in Outlook emails
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/unable-to-open-pdf-attachments-in-outlook-emails-1657062
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22110
-  window_start: '2026-11-16'
-  window_version: 26.003.22110
-- attribution_state: not_established
-  captured_at: '2026-12-04T17:34:37Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.003.22110|26.003.22110
-  report_date: '2026-11-18'
-  report_excerpt: I generate reviews through the acrobat review system, and I started experiencing an
-    issue out of the blue where it is telling me to save the file to a different location before I can
-    initiate the review. Up until Monday, everything worked normally with the acrobat review...
-  report_id: adobe-acrobat-reader:ff69877747a6ae97
-  report_title: I generate reviews through the acrobat review system, and I started experiencing an issue
-    out of the blue where it is telling me to save the file to a different location before I can initiate
-    the review.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/i-generate-reviews-through-the-acrobat-review-system-and-i-started-experiencing-an-issue-out-of-the-blue-where-it-is-telling-me-to-save-the-file-to-a-different-location-before-i-can-initiate-the-review-1656814
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22110
-  window_end: '2026-12-01'
-  window_start: '2026-11-16'
-  window_version: 26.003.22110
-- attribution_state: not_established
-  captured_at: '2026-11-18T07:45:09Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.003.22075|26.003.22075
-  report_date: '2026-11-04'
-  report_excerpt: Output Preview not showing overprinting on white object accurately When reviewing white
-    objects that have been mistakenly set to overprint, the output preview is not showing them accurately,
-    whether "Simulate Overprinting" is on or off if they are set to overprint. This seems...
-  report_id: adobe-acrobat-reader:3a29224efefc488d
-  report_title: Output Preview not showing overprinting on white object accurately
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.003.22075
-  window_start: '2026-11-02'
-  window_version: 26.003.22075
-- attribution_state: not_established
-  captured_at: '2026-12-08T17:33:53Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.002.22031|26.002.22031
-  report_date: '2026-10-15'
-  report_excerpt: Incorrect Swedish terminology when validating electronic signatures in Adobe Acrobat
-    Reader? Hello, We would like to ask a question regarding the wording currently used in the Swedish
-    version of Adobe Acrobat Reader when validating electronic signatures in PDF documents. We...
-  report_id: adobe-acrobat-reader:c5da6f94af2bfd28
-  report_title: Incorrect Swedish terminology when validating electronic signatures in Adobe Acrobat Reader?
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/incorrect-swedish-terminology-when-validating-electronic-signatures-in-adobe-acrobat-reader-1651437
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.22031
-  window_end: '2026-11-02'
-  window_start: '2026-10-14'
-  window_version: 26.002.22031
-- attribution_state: not_established
-  captured_at: '2026-11-26T21:48:04Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.002.21901|26.002.21901
-  report_date: '2026-09-12'
-  report_excerpt: Adobe Acrobat installed app doesn't open My Adobe Acrobat installed app suddenly stopped
-    working. I am using a MacBook M1 (Ventura 13.1) and have the latest version of the app. Everything
-    was working fine for all the months I've been using it. One day, I was working normally...
-  report_id: adobe-acrobat-reader:e5821d53f74f651e
-  report_title: Adobe Acrobat installed app doesn't open
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-installed-app-doesn-t-open-1641557
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21901
-  window_end: '2026-09-17'
-  window_start: '2026-09-08'
-  window_version: 26.002.21901
-- attribution_state: not_established
-  captured_at: '2026-09-23T05:02:30Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.002.21901|26.002.21901
-  report_date: '2026-09-09'
-  report_excerpt: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
-    process makes it run again (win11) Hello, we have multiple people with Adobe Acrobat that get random
-    freezes upon opening some .pdf files. It doesn't happen everytime and apparently killing...
-  report_id: adobe-acrobat-reader:cf85cc7c366fdd0f
-  report_title: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
-    process makes it run again (win11)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-freezes-after-opening-a-document-killing-acrobat-licensing-service-background-process-makes-it-run-again-win11-1641080
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21901
-  window_end: '2026-09-17'
-  window_start: '2026-09-08'
-  window_version: 26.002.21901
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:54:25Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.002.21869|26.002.21869
-  report_date: '2026-09-03'
-  report_excerpt: Adobe Acrobat Error 43 I have a PDF located on a dropbox server accessible to about
-    4-5 people. 3 people were on the document leaving comments as a way to proof. When one of them went
-    to save, the entire document got corrupted. The file was NOT a read only file. This issue...
-  report_id: adobe-acrobat-reader:4699fa76e20af4fa
-  report_title: Adobe Acrobat Error 43
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-error-43-1640295
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21869
-  window_end: '2026-09-07'
-  window_start: '2026-08-31'
-  window_version: 26.002.21869
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:54:25Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.002.21869|26.002.21869
-  report_date: '2026-09-03'
-  report_excerpt: 'Acrobat crashes trying to print I am running Acrobat desktop version 26.1 on a Windows
-    11 enterprise Dell laptop. I created a PDF report from an outside source and when I open the file
-    in Acrobat I get this message: This appears to be a scanned document. Use Scan & OCR to make...'
-  report_id: adobe-acrobat-reader:2c9e108cf1ba6450
-  report_title: Acrobat crashes trying to print
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-crashes-trying-to-print-1640329
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.002.21869
-  window_end: '2026-09-07'
-  window_start: '2026-08-31'
-  window_version: 26.002.21869
-- attribution_state: not_established
-  captured_at: '2026-10-24T04:54:25Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.001.21789|26.001.21789
-  report_date: '2026-08-21'
-  report_excerpt: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall Hi Folks,
-    sorry, I posted this concern before but without any results. That's why I'm trying again since I need
-    Acrobat and diminishes my workflow and, after all, paying for it. This happens for...
-  report_id: adobe-acrobat-reader:fb3c34fe8afa966f
-  report_title: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-randomly-stalls-grays-out-not-responding-recurs-after-reinstall-1638120
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21789
-  window_end: '2026-08-31'
-  window_start: '2026-08-11'
-  window_version: 26.001.21789
-- attribution_state: not_established
-  captured_at: '2026-11-06T19:44:16Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.001.21789|26.001.21789
-  report_date: '2026-08-11'
-  report_excerpt: 2d measuring tools 'snap to point' options not working (Aug 2026) Acrobat 2d measuring
-    tools 'snap to point' options not working. This has recently stopped working (Aug 2026). It's not
-    just my version either, it's also stopped working for everyone else I have spoken to who...
-  report_id: adobe-acrobat-reader:ba1822eab6a36511
-  report_title: 2d measuring tools 'snap to point' options not working (Aug 2026)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/2d-measuring-tools-snap-to-point-options-not-working-aug-2026-1636461
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21789
-  window_end: '2026-08-31'
-  window_start: '2026-08-11'
-  window_version: 26.001.21789
-- attribution_state: not_established
-  captured_at: '2026-09-09T08:06:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.001.21691|26.001.21691
-  report_date: '2026-07-16'
-  report_excerpt: A running instance of Acrobat has caused an error I try to open an PDf doc...system
-    then hangs and then I get a pop-up window " a running instance of abobe has caused an error" Adobe
-    themselves worked on it yesterday. I am seriously thinking of canceling my subscription
-  report_id: adobe-acrobat-reader:936e9098cc1e2e47
-  report_title: A running instance of Acrobat has caused an error
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/a-running-instance-of-acrobat-has-caused-an-error-1632340
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21691
-  window_end: '2026-07-23'
-  window_start: '2026-06-25'
-  window_version: 26.001.21691
-- attribution_state: not_established
-  captured_at: '2026-10-15T11:44:30Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.001.21662|26.001.21662
-  report_date: '2026-06-15'
-  report_excerpt: No save the content adobe Acrobat When I tried to edit a PDF with underlines and the
-    automatic save function failed to save correctly, I lost all my progress. Honestly, this is the worst
-    Adobe software. I much prefer software that isn't up-to-date but still works perfectly for...
-  report_id: adobe-acrobat-reader:79ad8d6f436754cf
-  report_title: No save the content adobe Acrobat
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/no-save-the-content-adobe-acrobat-1627960
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21662
-  window_end: '2026-06-17'
-  window_start: '2026-06-09'
-  window_version: 26.001.21662
-- attribution_state: not_established
-  captured_at: '2026-11-17T21:13:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.001.21662|26.001.21662
-  report_date: '2026-06-09'
-  report_excerpt: Unable to save to mapped drive during certain times of the day. I have two users who
-    are using acrobat to open pdfs from outlook and save them to a mapped drive on a file server. During
-    around 6am-11am when they try to save to the drive adobe acrobat will hang indefinitely....
-  report_id: adobe-acrobat-reader:6bc031e59444ec52
-  report_title: Unable to save to mapped drive during certain times of the day.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/unable-to-save-to-mapped-drive-during-certain-times-of-the-day-1627157
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21662
-  window_end: '2026-06-17'
-  window_start: '2026-06-09'
-  window_version: 26.001.21662
-- attribution_state: not_established
-  captured_at: '2026-11-18T20:48:28Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|26.001.21563|26.001.21563
-  report_date: '2026-05-26'
-  report_excerpt: Adobe keeps crashing with an error. I have DMP files for support Hi, I have tried using
-    the assistant but it wasn't very helpful in this instance. We have multiple RDS hosts and user will
-    report that Adobe has crashed. It produces an error "Something went wrong - A running...
-  report_id: adobe-acrobat-reader:db258186b4f17028
-  report_title: Adobe keeps crashing with an error. I have DMP files for support
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-keeps-crashing-with-an-error-i-have-dmp-files-for-support-1625157
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 26.001.21563
-  window_end: '2026-06-05'
-  window_start: '2026-05-18'
-  window_version: 26.001.21563
-- attribution_state: not_established
-  captured_at: '2026-09-27T21:40:08Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.21208|25.001.21208
-  report_date: '2026-02-12'
-  report_excerpt: Adobe crashing after trying to print a document So when i start my adobe acrobat reader
-    all of the tabs load up from previous session and i have no idea when it is done so when i click print
-    to a certain document it says it cannot open a document. it says that several times...
-  report_id: adobe-acrobat-reader:7a44245dcfacee71
-  report_title: Adobe crashing after trying to print a document
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-crashing-after-trying-to-print-a-document-1549754
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.21208
-  window_end: '2026-02-17'
-  window_start: '2026-02-12'
-  window_version: 25.001.21208
-- attribution_state: not_established
-  captured_at: '2026-09-19T16:11:09Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.21111|25.001.21111
-  report_date: '2026-01-29'
-  report_excerpt: I cannot install Acrobate reader on my PC (Win 11) I have uninstalled Acrobat reader
-    from my PC due to an error message that I was receiving. Ever since, I am trying to install it again
-    from the download page of Adobe, but I have no luck. I start the installation, the...
-  report_id: adobe-acrobat-reader:9077a504f8be61d7
-  report_title: I cannot install Acrobate reader on my PC (Win 11)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/i-cannot-install-acrobate-reader-on-my-pc-win-11-1547623
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.21111
-  window_end: '2026-02-06'
-  window_start: '2026-01-20'
-  window_version: 25.001.21111
-- attribution_state: not_established
-  captured_at: '2026-12-07T16:22:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20918|25.001.20918
-  report_date: '2025-11-18'
-  report_excerpt: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1 I recently updated to
-    Tahoe 26.1 on my Macbook pro and now everytime I double click an editable field to update it crashs
-    (quits). Tried multiple files and also reinstalling Acrobat etc... but no luck. It ppears to...
-  report_id: adobe-acrobat-reader:7a53ca84831ba0cd
-  report_title: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20918
-  window_end: '2025-11-20'
-  window_start: '2025-11-13'
-  window_version: 25.001.20918
-- attribution_state: not_established
-  captured_at: '2026-12-07T08:24:55Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20643|25.001.20643
-  report_date: '2025-08-26'
-  report_excerpt: Distiller crashes when using watched folders I use watched folders to create PDFs from
-    .ps files, everything worked fine until last week, but this week Distiller crashes immediately. I
-    haven't changed any of the system settings, .joboptions preset settings, I haven't updated...
-  report_id: adobe-acrobat-reader:85ac94f07e17e53c
-  report_title: Distiller crashes when using watched folders
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/distiller-crashes-when-using-watched-folders-1304160
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20643
-  window_end: '2025-09-09'
-  window_start: '2025-08-25'
-  window_version: 25.001.20643
-- attribution_state: not_established
-  captured_at: '2026-12-07T08:24:55Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20643|25.001.20643
-  report_date: '2025-08-26'
-  report_excerpt: Adobe Acrobat suddenly crashing I opened up a PDF this morning to organize some pages
-    and the AI pop-up windows started to come up, and the file crashed and closed. I have tried 10 different
-    PDFs, and the program crashes as soon as I start scrolling through the file. Any ideas...
-  report_id: adobe-acrobat-reader:646b85acf5b8f772
-  report_title: Adobe Acrobat suddenly crashing
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-suddenly-crashing-1304170
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20643
-  window_end: '2025-09-09'
-  window_start: '2025-08-25'
-  window_version: 25.001.20643
-- attribution_state: not_established
-  captured_at: '2026-11-27T08:45:06Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20577|25.001.20577
-  report_date: '2025-07-19'
-  report_excerpt: 'New Instalation - Error 100700 when trying to update I have a complete new instalation
-    of Acrobat Reader When I click on the Help -> Check for Updates menu item I get the following error:
-    Update Failed Updates have been disabled by your system policy. Error 100700 As I had a...'
-  report_id: adobe-acrobat-reader:8f1f247d10944d94
-  report_title: New Instalation - Error 100700 when trying to update
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/new-instalation-error-100700-when-trying-to-update-1506788
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20577
-  window_end: '2025-08-11'
-  window_start: '2025-07-17'
-  window_version: 25.001.20577
-- attribution_state: not_established
-  captured_at: '2026-11-27T08:45:06Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20458|25.001.20458
-  report_date: '2025-05-08'
-  report_excerpt: Adobe 2020 not responding after trying to merge files I am having trouble combining
-    files in Acrobat. When attempting to combine files, Acrobat freezes up and says not responding. I
-    have tried the steps found when using a google search such as checking for updates and...
-  report_id: adobe-acrobat-reader:156dac6a73a5c252
-  report_title: Adobe 2020 not responding after trying to merge files
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-2020-not-responding-after-trying-to-merge-files-1302262
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20458
-  window_end: '2025-06-02'
-  window_start: '2025-04-15'
-  window_version: 25.001.20458
-- attribution_state: not_established
-  captured_at: '2026-11-27T08:45:06Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20458|25.001.20458
-  report_date: '2025-04-19'
-  report_excerpt: 'Acrobat: unable to activate Despite my having a monthly subscription for Acrobat, I
-    am constantly prompted to activate/subscribe, spend yet more money for any type of operation I perform
-    within Acrobat (organise, combine, etc.). Please fix this - I am obviously paying for a...'
-  report_id: adobe-acrobat-reader:6650ab38cbf6b334
-  report_title: 'Acrobat: unable to activate'
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-unable-to-activate-1301815
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20458
-  window_end: '2025-06-02'
-  window_start: '2025-04-15'
-  window_version: 25.001.20458
-- attribution_state: not_established
-  captured_at: '2026-11-27T08:45:06Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20432|25.001.20432
-  report_date: '2025-03-18'
-  report_excerpt: Adobe reader won't load data I am using my Macbook Air, running OS Sequoia 15.3.2..
-    All of a sudden, My Adobe Reader will not load the data, only the forms. I can see the data in the
-    preview thumbnail. It loads fine in a browser. It is from multiple companies (utility bills...
-  report_id: adobe-acrobat-reader:e17127c2f15b0ae4
-  report_title: Adobe reader won't load data
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-reader-won-t-load-data-1506549
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20432
-  window_end: '2025-04-15'
-  window_start: '2025-03-11'
-  window_version: 25.001.20432
-- attribution_state: not_established
-  captured_at: '2026-11-27T21:35:31Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|25.001.20428|25.001.20428
-  report_date: '2025-03-05'
-  report_excerpt: 'Acrobat Reader error 0:521 Hello, I''m experiencing a recurring Error 0:521 with specific
-    and reproducible symptoms, hoping someone can provide insights or potential solutions. Error Specifics:
-    Error Code: 0:521 Affected Software: Adobe Reader Operating System: Windows 10 or...'
-  report_id: adobe-acrobat-reader:262410ecdfedb3f4
-  report_title: Acrobat Reader error 0:521
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/acrobat-reader-error-0-521-1506517
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20428
-  window_end: '2025-03-11'
-  window_start: '2025-03-04'
-  window_version: 25.001.20428
-- attribution_state: not_established
-  captured_at: '2026-11-28T08:05:21Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|24.005.20307|24.005.20307
-  report_date: '2024-12-09'
-  report_excerpt: Adobe Acrobat Reader shuts down after dragging a tab / an open file off the ruler Why
-    does Adobe Acrobat Reader shut down when I drag a tab / an open file off the ruler? I used to be able
-    to do that, and upon doing so Acrobat Reader would open that file in another Acrobat...
-  report_id: adobe-acrobat-reader:baf5a202ec4619b8
-  report_title: Adobe Acrobat Reader shuts down after dragging a tab / an open file off the ruler
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-shuts-down-after-dragging-a-tab-an-open-file-off-the-ruler-1506298
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.005.20307
-  window_end: '2024-12-10'
-  window_start: '2024-12-03'
-  window_version: 24.005.20307
-- attribution_state: not_established
-  captured_at: '2026-11-28T14:48:02Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|24.004.20243|24.004.20243
-  report_date: '2024-11-06'
-  report_excerpt: Acrobat Reader/Acrobat Pro unable to install premium features I have recently been unable
-    to access my Adobe Acrobat Pro software on Windows 11. Following some suggestions online I installed
-    an older version of Adobe Acrobat, but now I am unable to install the premium features...
-  report_id: adobe-acrobat-reader:d5d37e74e18e0cf8
-  report_title: Acrobat Reader/Acrobat Pro unable to install premium features
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/acrobat-reader-acrobat-pro-unable-to-install-premium-features-1506191
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.004.20243
-  window_end: '2024-11-14'
-  window_start: '2024-11-06'
-  window_version: 24.004.20243
-- attribution_state: not_established
-  captured_at: '2026-11-28T14:48:02Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|20.005.30730|20.005.30730
-  report_date: '2024-10-29'
-  report_excerpt: 'Acrobat 2020: Activation error (Script error) Hi there, I get an error when trying
-    to activate Acrobat 2020. The browser opens and I can log in, it tells me everything is done, but
-    after closing the window, the activation dialog is still there and it starts again from the...'
-  report_id: adobe-acrobat-reader:fd46f8157f75f944
-  report_title: 'Acrobat 2020: Activation error (Script error)'
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-2020-activation-error-script-error-1297951
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.005.30730
-  window_end: '2024-11-06'
-  window_start: '2024-10-08'
-  window_version: 20.005.30730
-- attribution_state: not_established
-  captured_at: '2026-11-28T14:48:02Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|20.005.30730|20.005.30730
-  report_date: '2024-10-22'
-  report_excerpt: 'Acrobat Reader Keeps Crashing For Many Users Hi Adobe team, Our users have been reporting
-    that Adobe Reader constantly crashes when they open PDF files as shown below: Is there a way to identify
-    why this issue keeps occuring for our users? Thank you!'
-  report_id: adobe-acrobat-reader:5baeeacbebf1dc95
-  report_title: Acrobat Reader Keeps Crashing For Many Users
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/acrobat-reader-keeps-crashing-for-many-users-1506140
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.005.30730
-  window_end: '2024-11-06'
-  window_start: '2024-10-08'
-  window_version: 20.005.30730
-- attribution_state: not_established
-  captured_at: '2026-12-05T07:51:21Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|24.002.20933|24.002.20933
-  report_date: '2024-07-17'
-  report_excerpt: The "Fill and sign" tool is crashing Adobe Acrobat reader Opening any PDF > Click "Fill
-    and sign" tool from the menu > The app crashes. I've read all possible solutions in this site and
-    none of them worked, including reseting my preferences and creating a new Windows user.
-  report_id: adobe-acrobat-reader:f7f0df74933d39f6
-  report_title: The "Fill and sign" tool is crashing Adobe Acrobat reader
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/the-fill-and-sign-tool-is-crashing-adobe-acrobat-reader-1505794
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.002.20933
-  window_end: '2024-08-05'
-  window_start: '2024-07-15'
-  window_version: 24.002.20933
-- attribution_state: not_established
-  captured_at: '2026-12-06T03:48:05Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|23.008.20470|23.008.20470
-  report_date: '2024-01-16'
-  report_excerpt: 'Adobe RdrCEF has stopped working We''ve noticed error message ''Adobe RdrCEF has stopped
-    working'' on our company''s older Windows 10 desktop computers. It is popping up upon opening .pdf
-    files. Fixes we have tried, but did not help: 1. Delete or rename RdrCEF.exe and...'
-  report_id: adobe-acrobat-reader:52a672bac9893e24
-  report_title: Adobe RdrCEF has stopped working
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-rdrcef-has-stopped-working-1504976
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.008.20470
-  window_end: '2024-02-13'
-  window_start: '2024-01-16'
-  window_version: 23.008.20470
-- attribution_state: not_established
-  captured_at: '2026-11-29T07:45:31Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|23.006.20380|23.006.20380
-  report_date: '2023-12-19'
-  report_excerpt: Adobe Acrobat Freezing constantly. Over the last few days, everytime I and a few other
-    Adobe Acrobat users just open the app, it hangs and we need to wait for it to respond. Sometimes it
-    works, but it is unpredictable. This was not an issue last week. I have updated to the...
-  report_id: adobe-acrobat-reader:fd6463d94fb73692
-  report_title: Adobe Acrobat Freezing constantly.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-freezing-constantly-1288604
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.006.20380
-  window_end: '2024-01-04'
-  window_start: '2023-11-14'
-  window_version: 23.006.20380
-- attribution_state: not_established
-  captured_at: '2026-11-29T07:45:31Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|23.006.20360|23.006.20360
-  report_date: '2023-11-11'
-  report_excerpt: Unable to open pdfs with Acrobat Reader without signing in I've always been able to
-    open pdfs to read but now am being asked to sign in every time I try to open one with the free adobe
-    reader. I uninstalled and re-installed - same issue. Any ideas?
-  report_id: adobe-acrobat-reader:e98a0ebe72d09e90
-  report_title: Unable to open pdfs with Acrobat Reader without signing in
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/unable-to-open-pdfs-with-acrobat-reader-without-signing-in-1504728
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.006.20360
-  window_end: '2023-11-14'
-  window_start: '2023-10-17'
-  window_version: 23.006.20360
-- attribution_state: not_established
-  captured_at: '2026-12-13T20:48:11Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|23.003.20244|23.003.20244
-  report_date: '2023-08-07'
-  report_excerpt: Adobe Acrobat Reader printing jibberish Okay, I have been waiting for someone to post
-    the problem, I am sure that I am not the only one. Recently (2-3 weeks) I have been getting clients
-    reporting that their PDF prints are jibberish, they display fine, but when printing to ANY...
-  report_id: adobe-acrobat-reader:0676d135397a47bd
-  report_title: Adobe Acrobat Reader printing jibberish
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-printing-jibberish-1284402
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 23.003.20244
-  window_end: '2023-08-08'
-  window_start: '2023-07-11'
-  window_version: 23.003.20244
-- attribution_state: not_established
-  captured_at: '2026-12-04T01:41:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|22.003.20322|22.003.20322
-  report_date: '2023-02-28'
-  report_excerpt: 'Interactive PDF Acrobat Reader error: You cannot save a completed copy of this form
-    on your computer Hi guys I have created an interactive form in Adobe InDesign 2023. The form opens
-    to full screen and is designed to get the viewer to enter details in four steps/pages....'
-  report_id: adobe-acrobat-reader:44230c97baa737e7
-  report_title: 'Interactive PDF Acrobat Reader error: You cannot save a completed copy of this form on
-    your computer'
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/interactive-pdf-acrobat-reader-error-you-cannot-save-a-completed-copy-of-this-form-on-your-computer-1279457
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.003.20322
-  window_end: '2023-03-22'
-  window_start: '2023-02-16'
-  window_version: 22.003.20322
-- attribution_state: not_established
-  captured_at: '2026-11-30T04:03:18Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|20.005.30441|20.005.30441
-  report_date: '2023-02-01'
-  report_excerpt: Update Problem Terminl Servers! Unfortunately, there are major problems with Adobe Reader
-    on terminal servers. The Adobe update service and the task start when you want it! It is not possible
-    for us to permanently deactivate the update service via GPO or script and to switch...
-  report_id: adobe-acrobat-reader:00214b8422242e4c
-  report_title: Update Problem Terminl Servers!
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/update-problem-terminl-servers-1278558
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.005.30441
-  window_end: '2023-02-16'
-  window_start: '2023-01-31'
-  window_version: 20.005.30441
-- attribution_state: not_established
-  captured_at: '2026-11-30T08:32:18Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|22.003.20282|22.003.20282
-  report_date: '2022-11-25'
-  report_excerpt: Can't print pdf:s I don't know why, but all of a sudden I can't print pdf:s from Acrobat.
-    Apple's Preview is working fine. The error message I get is "The document could not be printed" followed
-    by another window saying "No pages to print selected". I enclose the error...
-  report_id: adobe-acrobat-reader:3d32783558f8d794
-  report_title: Can't print pdf:s
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/can-t-print-pdf-s-1276651
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.003.20282
-  window_end: '2023-01-10'
-  window_start: '2022-11-17'
-  window_version: 22.003.20282
-- attribution_state: not_established
-  captured_at: '2026-12-01T00:00:00Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|22.002.20191|22.002.20191
-  report_date: '2022-08-17'
-  report_excerpt: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010 We have a user
-    at our workplace who is using Adobe Acrobat 2020 and Office 2010 on a computer running Windows 10
-    Pro 21H2. Whenever she right-clicks a PDF attachment in an email in her Outlook 2010 and...
-  report_id: adobe-acrobat-reader:cc06d37fb9eb4eca
-  report_title: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-crashes-when-quick-printing-pdfs-from-outlook-2010-1273631
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.002.20191
-  window_end: '2022-09-09'
-  window_start: '2022-08-09'
-  window_version: 22.002.20191
-- attribution_state: not_established
-  captured_at: '2026-12-13T03:42:09Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|22.001.20117|22.001.20117
-  report_date: '2022-04-24'
-  report_excerpt: File corrupted on Laptop Windows 11 Latest Version of Acrobat Reader Please see attached,
-    when I download from a Govt. Website to fill in and complete, this is how the file appears. I cannot
-    edit or sign.
-  report_id: adobe-acrobat-reader:d4e071d182419a0a
-  report_title: File corrupted on Laptop Windows 11 Latest Version of Acrobat Reader
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/file-corrupted-on-laptop-windows-11-latest-version-of-acrobat-reader-1525786
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 22.001.20117
-  window_end: '2022-06-14'
-  window_start: '2022-04-12'
-  window_version: 22.001.20117
-- attribution_state: not_established
-  captured_at: '2026-12-01T03:02:29Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|21.011.20039|21.011.20039
-  report_date: '2022-01-13'
-  report_excerpt: Adobe Acrobat Reader DC 64bit cannot print after Jan update After installing Jan update,
-    the Acrobat Reader 64-bit cannot print any document. However, when I de-install and then install 32-bit
-    version. It has no problem. A lot of people in my group are using 64bit version....
-  report_id: adobe-acrobat-reader:1811f6a089fbc960
-  report_title: Adobe Acrobat Reader DC 64bit cannot print after Jan update
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-64bit-cannot-print-after-jan-update-1525190
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.011.20039
-  window_end: '2022-03-07'
-  window_start: '2022-01-11'
-  window_version: 21.011.20039
-- attribution_state: not_established
-  captured_at: '2026-12-02T02:42:04Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|21.011.20039|21.011.20039
-  report_date: '2022-01-13'
-  report_excerpt: Adobe Acrobat 2020 Opening Old Files If I go to open a new file and Adobe is not already
-    open, Adobe will freeze and open files that I have not opened in months. It is specifcally two files
-    that open every single time I do this. Is there a way to prevent this from happening...
-  report_id: adobe-acrobat-reader:03dd2c191d61bedf
-  report_title: Adobe Acrobat 2020 Opening Old Files
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-2020-opening-old-files-1525188
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.011.20039
-  window_end: '2022-03-07'
-  window_start: '2022-01-11'
-  window_version: 21.011.20039
-- attribution_state: not_established
-  captured_at: '2026-12-02T11:24:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|21.007.20091|21.007.20091
-  report_date: '2021-09-22'
-  report_excerpt: 'RdrServicesUpdater.exe error 0xc0000142 when Reader exits It seems that there are lots
-    of problems lately with Reader and updater, but no clear patterns emerging. We are seeing this for
-    a single Server 2012R2 RDS server, and the process appears to be as follows: Open Adobe...'
-  report_id: adobe-acrobat-reader:94b29c4e94c2c89e
-  report_title: RdrServicesUpdater.exe error 0xc0000142 when Reader exits
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/rdrservicesupdater-exe-error-0xc0000142-when-reader-exits-1524397
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.007.20091
-  window_end: '2021-09-29'
-  window_start: '2021-09-14'
-  window_version: 21.007.20091
-- attribution_state: not_established
-  captured_at: '2026-12-02T11:24:19Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|21.005.20054|21.005.20054
-  report_date: '2021-06-24'
-  report_excerpt: 'Adobe Reader 2020 classic track crashes when printing multiple documents via Windows
-    Explorer Hi all, I am wondering if anyone has experienced the following issue: When I select multiple
-    documents in windows explorer (max 15), rightclick them and then choose Print, Adobe...'
-  report_id: adobe-acrobat-reader:7c602bb1912eb475
-  report_title: Adobe Reader 2020 classic track crashes when printing multiple documents via Windows Explorer
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-reader-2020-classic-track-crashes-when-printing-multiple-documents-via-windows-explorer-1523933
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.005.20054
-  window_end: '2021-07-13'
-  window_start: '2021-06-23'
-  window_version: 21.005.20054
-- attribution_state: not_established
-  captured_at: '2026-12-16T04:21:41Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|21.005.20048|21.005.20048
-  report_date: '2021-06-10'
-  report_excerpt: 'Adobe Reader Error 10:10 (IE 11) Hello. I have about 250 machines on our domain and
-    starting a few days ago, my users cannot open a PDF within Internet Explorer. Trying to do so gives
-    the following: "There is a problem with Adobe Reader. If it is running, please exit and try...'
-  report_id: adobe-acrobat-reader:cd6777a4164774aa
-  report_title: Adobe Reader Error 10:10 (IE 11)
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-reader-error-10-10-ie-11-1523872
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.005.20048
-  window_end: '2021-06-23'
-  window_start: '2021-06-08'
-  window_version: 21.005.20048
-- attribution_state: not_established
-  captured_at: '2026-09-09T10:35:29Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|21.001.20155|21.001.20155
-  report_date: '2021-05-18'
-  report_excerpt: 'Acrobat Reader DC crashes on startup Hi, today I opened Reader DC but after opening
-    it, it immediately freezes with a white screen. If I try to close it it says: ''''Adobe Acrobat Reader
-    DC has stopped working'''' with two alternatives: Close program or wait for the program to...'
-  report_id: adobe-acrobat-reader:8abe9f89ea8dba74
-  report_title: Acrobat Reader DC crashes on startup
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-crashes-on-startup-1523712
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 21.001.20155
-  window_end: '2021-06-08'
-  window_start: '2021-05-11'
-  window_version: 21.001.20155
-- attribution_state: not_established
-  captured_at: '2026-12-12T11:51:29Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|20.009.20065|20.009.20065
-  report_date: '2020-05-21'
-  report_excerpt: acrobat reader does not respond I have the problem on my MacBook 15" whenopening a PDF
-    file it most of the time does not open and than I have to go the forced stop and end Acrobat.If its
-    forced to stop I can open the PDF file after that and sometimes a second one but than if I...
-  report_id: adobe-acrobat-reader:cdbd455229862aaa
-  report_title: acrobat reader does not respond
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/acrobat-reader-does-not-respond-1247656
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.009.20065
-  window_end: '2020-06-02'
-  window_start: '2020-05-21'
-  window_version: 20.009.20065
-- attribution_state: not_established
-  captured_at: '2026-12-05T01:44:14Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.021.20058|19.021.20058
-  report_date: '2019-12-11'
-  report_excerpt: Acrobat crashing on launch - Invalid plugin detected In our enterprise, few users (60+)
-    are facing an issue while launching the shortcut Adobe acrobat reader DC, "Invalid Plugin detected.
-    Adobe Acrobat Reader DC will quit". As mentioned in the Adobe technical forum, downloaded...
-  report_id: adobe-acrobat-reader:da354e1846d359c8
-  report_title: Acrobat crashing on launch - Invalid plugin detected
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/acrobat-crashing-on-launch-invalid-plugin-detected-1522679
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.021.20058
-  window_end: '2019-12-19'
-  window_start: '2019-12-10'
-  window_version: 19.021.20058
-- attribution_state: not_established
-  captured_at: '2026-12-06T07:50:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.010.20100|19.010.20100
-  report_date: '2019-05-01'
-  report_excerpt: Adobe Reader DC Freezes / Slow Hello, We are experiencing slow/freezes Adobe Reader
-    DC performances with several customers. All the deployments are on Remote Desktop Servers. The complaints
-    are that Adobe Reader freezes when scrolling through the document. It looks like all...
-  report_id: adobe-acrobat-reader:800f93f12f45ddd6
-  report_title: Adobe Reader DC Freezes / Slow
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-freezes-slow-1517358
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.010.20100
-  window_end: '2019-05-14'
-  window_start: '2019-04-16'
-  window_version: 19.010.20100
-- attribution_state: not_established
-  captured_at: '2026-12-06T07:50:44Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.010.20091|19.010.20091
-  report_date: '2019-02-12'
-  report_excerpt: Adobe Acrobat Reader DC - Letters on top of each other Hi am having trouble opening
-    any pdf document in my Adobe Acrobat reader. Whenever I open a file the letters seem to be on top
-    of each other. Making little heaps of letters randomly spaced out on the screen. Please see...
-  report_id: adobe-acrobat-reader:a657b701bc0bd75e
-  report_title: Adobe Acrobat Reader DC - Letters on top of each other
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-letters-on-top-of-each-other-1516938
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.010.20091
-  window_end: '2019-02-21'
-  window_start: '2019-02-12'
-  window_version: 19.010.20091
-- attribution_state: not_established
-  captured_at: '2026-12-06T14:14:31Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.010.20069|19.010.20069
-  report_date: '2019-01-30'
-  report_excerpt: Help! Acrobat Reader DC has completely stopped working I'm running Windows 7 64 bit,
-    and Acrobat Reader DC recently stopped working completely. If I try opening PDF documents or if I
-    try running the program, I momentarily get a rotating busy indicator, which seems to suggest...
-  report_id: adobe-acrobat-reader:d312347e98e131d6
-  report_title: Help! Acrobat Reader DC has completely stopped working
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/help-acrobat-reader-dc-has-completely-stopped-working-1516731
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.010.20069
-  window_end: '2019-02-12'
-  window_start: '2019-01-03'
-  window_version: 19.010.20069
-- attribution_state: not_established
-  captured_at: '2026-12-06T14:14:31Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.010.20069|19.010.20069
-  report_date: '2019-01-04'
-  report_excerpt: Trouble launching Adobe Acrobat Reader DC I have a PC running Windows 10 which has Adobe
-    Acrobat Reader DC (latest ver) installed on it. Suddenly, the program won't launch, either by opening
-    a PDF file or by trying to start the program directly. No error message or other...
-  report_id: adobe-acrobat-reader:97560f44179d8f80
-  report_title: Trouble launching Adobe Acrobat Reader DC
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/trouble-launching-adobe-acrobat-reader-dc-1516541
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.010.20069
-  window_end: '2019-02-12'
-  window_start: '2019-01-03'
-  window_version: 19.010.20069
-- attribution_state: not_established
-  captured_at: '2026-09-09T04:36:20Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.008.20080|19.008.20080
-  report_date: '2018-10-29'
-  report_excerpt: Printing problem Hello, Im trying to print graphic PDF in A3 format. PDF has got 2 pages
-    and i need to print on both sides. I select print but i get only second page of PDF. First page is
-    blank. Our Printer is TOSHIBA e-STUDIO2505AC. When i try to print it with old Adobe...
-  report_id: adobe-acrobat-reader:31ceb5efb837121c
-  report_title: Printing problem
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/printing-problem-1232556
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.008.20080
-  window_end: '2018-11-13'
-  window_start: '2018-10-22'
-  window_version: 19.008.20080
-- attribution_state: not_established
-  captured_at: '2026-12-10T07:17:09Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|19.008.20074|19.008.20074
-  report_date: '2018-10-10'
-  report_excerpt: Can't open PDF file in adobe acrobat reader DC I am trying to open a file in adobe acrobat
-    reader DC but i keep getting an error message that says that there was an error opening this document.
-    the file is damaged and could not be repaired. does anyone know how to go about...
-  report_id: adobe-acrobat-reader:11d01d70390014d3
-  report_title: Can't open PDF file in adobe acrobat reader DC
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/can-t-open-pdf-file-in-adobe-acrobat-reader-dc-1514999
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 19.008.20074
-  window_end: '2018-10-22'
-  window_start: '2018-10-08'
-  window_version: 19.008.20074
-- attribution_state: not_established
-  captured_at: '2026-12-12T06:13:22Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|18.011.20055|18.011.20055
-  report_date: '2018-07-27'
-  report_excerpt: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2
-    years later. Hi, There are already posts on this forum on this subject that date back few good months
-    and they all end with no resolution - I will not link to them. I'm just looking to make a...
-  report_id: adobe-acrobat-reader:deebce8752907df0
-  report_title: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2 years
-    later.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-624/latest-adobe-reader-dc-citrix-xenapp-6-5-server-2008-r2-sp1-sluggish-mouse-2-years-later-675262
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20055
-  window_end: '2018-08-14'
-  window_start: '2018-07-10'
-  window_version: 18.011.20055
-- attribution_state: not_established
-  captured_at: '2026-12-08T17:33:53Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|18.011.20055|18.011.20055
-  report_date: '2018-07-12'
-  report_excerpt: Can't Update Acrobat Reader DC Hi. My first question so please be gentle! There is much
-    publicity today about Windows Updates and others. Two leading experts have said how important it is
-    to update Adobe Acrobat Reader but I can't find any mention of ReaderDC. I've just...
-  report_id: adobe-acrobat-reader:bf5c459b8f1d0ef9
-  report_title: Can't Update Acrobat Reader DC
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/can-t-update-acrobat-reader-dc-1514431
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20055
-  window_end: '2018-08-14'
-  window_start: '2018-07-10'
-  window_version: 18.011.20055
-- attribution_state: not_established
-  captured_at: '2026-12-09T00:12:37Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|18.011.20038|18.011.20038
-  report_date: '2018-04-08'
-  report_excerpt: Can't open any PDF file. Get error report, says problem with software PLS HELP! I just
-    tried to open PDF files and I cant get one to open, or any of the old ones I have stored on my computer.
-    I have MacOS Sierra 10.12. I don't know what happned but I tried to reinstall Acrobat...
-  report_id: adobe-acrobat-reader:93f139cd890d9789
-  report_title: Can't open any PDF file. Get error report, says problem with software PLS HELP!
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/can-t-open-any-pdf-file-get-error-report-says-problem-with-software-pls-help-1317326
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20038
-  window_end: '2018-05-14'
-  window_start: '2018-02-23'
-  window_version: 18.011.20038
-- attribution_state: not_established
-  captured_at: '2026-12-10T19:32:39Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|18.011.20038|18.011.20038
-  report_date: '2018-02-28'
-  report_excerpt: Acrobat Reader DC and Adobe Acrobat DC Cleaner Tool has stopped working... I am in the
-    process configuring an uninstaller for Adobe Reader in case we have failed installation within our
-    company. I found your cleaner tool, which is exactly what I needed! However, after the tool...
-  report_id: adobe-acrobat-reader:2c12800d8091dae1
-  report_title: Acrobat Reader DC and Adobe Acrobat DC Cleaner Tool has stopped working...
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-624/acrobat-reader-dc-and-adobe-acrobat-dc-cleaner-tool-has-stopped-working-674915
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.011.20038
-  window_end: '2018-05-14'
-  window_start: '2018-02-23'
-  window_version: 18.011.20038
-- attribution_state: not_established
-  captured_at: '2026-12-06T20:49:46Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|18.009.20050|18.009.20050
-  report_date: '2017-12-02'
-  report_excerpt: adobe reader print problem recently reader formats some documents as 8.5x 14 sheets
-    and cannot find way to change. this is new in last few weeks. Documents formally foramted and printed
-    as 8.5x11 now changed ot 8.5x14. And suggestions
-  report_id: adobe-acrobat-reader:d38000f3aefa3aeb
-  report_title: adobe reader print problem
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-9/adobe-reader-print-problem-1312611
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 18.009.20050
-  window_end: '2018-02-23'
-  window_start: '2017-11-29'
-  window_version: 18.009.20050
-- attribution_state: not_established
-  captured_at: '2026-12-12T06:13:22Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|17.012.20098|17.012.20098
-  report_date: '2017-10-30'
-  report_excerpt: Printing In Adobe Reader I have used the printer to print plenty and yes it works BUT
-    as soon as i try to print the whole document it wont work. I can print single pages etc but soon as
-    i try to print the whole document it puts it in Que and does NOTHING i cant print 346 pages...
-  report_id: adobe-acrobat-reader:616c9c68f977f53d
-  report_title: Printing In Adobe Reader
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/printing-in-adobe-reader-1511739
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 17.012.20098
-  window_end: '2017-11-14'
-  window_start: '2017-08-29'
-  window_version: 17.012.20098
-- attribution_state: not_established
-  captured_at: '2026-12-06T20:49:46Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|17.009.20058|17.009.20058
-  report_date: '2017-07-23'
-  report_excerpt: Can't open adobe acrobat reader DC Seems like I tried many things (including uninstalling
-    and re-installing) but something doesn't seem right.... When I double click on the adobe icon, nothing
-    happens, Looking in the process explorer, I can see 2 AcroRd32.exe process but can't...
-  report_id: adobe-acrobat-reader:88024be5d85e1d7c
-  report_title: Can't open adobe acrobat reader DC
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/can-t-open-adobe-acrobat-reader-dc-1510640
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 17.009.20058
-  window_end: '2017-08-08'
-  window_start: '2017-07-12'
-  window_version: 17.009.20058
-- attribution_state: not_established
-  captured_at: '2026-09-09T02:25:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|17.009.20044|17.009.20044
-  report_date: '2017-05-29'
-  report_excerpt: Update Adobe Acrobat Reader Can't update. My anti virus program warns me to update AAR.
-    However, when I try to update it, I only see a 'Failed for Unknown Reasons' error message. When I
-    open AAR and check for updates, and try and install them, I only receive a message saying I...
-  report_id: adobe-acrobat-reader:49eb801c118318ad
-  report_title: Update Adobe Acrobat Reader
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/update-adobe-acrobat-reader-1510259
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 17.009.20044
-  window_end: '2017-07-12'
-  window_start: '2017-04-11'
-  window_version: 17.009.20044
-- attribution_state: not_established
-  captured_at: '2026-09-09T02:25:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.023.20056|15.023.20056
-  report_date: '2017-01-24'
-  report_excerpt: 'Re: Adobe Acrobat Reader DC has stopped working I still get the problem after installing
-    the patch. It seems to often (but not always) happen when I am trying to highlight, insert a text
-    box, or draw with the pencil tool. I do this frequently for articles. Very frustrating as...'
-  report_id: adobe-acrobat-reader:b3b5ebadb34fdf53
-  report_title: 'Re: Adobe Acrobat Reader DC has stopped working'
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/re-adobe-acrobat-reader-dc-has-stopped-working-1508345
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.023.20056
-  window_end: '2017-02-21'
-  window_start: '2017-01-19'
-  window_version: 15.023.20056
-- attribution_state: not_established
-  captured_at: '2026-09-09T02:25:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.023.20056|15.023.20056
-  report_date: '2017-01-19'
-  report_excerpt: Adobe Acrobat Reader DC crashes when trying to save pdf Hi , We have Windows Server
-    2008 R2 on which Adobe Acrobat Reader DC is installed.And when users are trying to save their invoice
-    from SAP as a PDF using DC, it crashes and we are getting a message "Adobe Acrobat Reader...
-  report_id: adobe-acrobat-reader:3f3218de6a6ad984
-  report_title: Adobe Acrobat Reader DC crashes when trying to save pdf
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-crashes-when-trying-to-save-pdf-1508340
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.023.20056
-  window_end: '2017-02-21'
-  window_start: '2017-01-19'
-  window_version: 15.023.20056
-- attribution_state: not_established
-  captured_at: '2026-09-09T02:25:01Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.023.20053|15.023.20053
-  report_date: '2017-01-12'
-  report_excerpt: 'Adobe Acrobat Reader DC has stopped working Shortly after I launch acrobat reader dc
-    or open a pdf file with acrobat reader dc the program halts and I get a message saying: "Adobe Acrobat
-    Reader DC has stopped working A problem caused the program to stop working correctly....'
-  report_id: adobe-acrobat-reader:929ca16d813cbc32
-  report_title: Adobe Acrobat Reader DC has stopped working
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-has-stopped-working-1508439
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.023.20053
-  window_end: '2017-01-19'
-  window_start: '2017-01-10'
-  window_version: 15.023.20053
-- attribution_state: not_established
-  captured_at: '2026-12-09T22:07:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.016.20045|15.016.20045
-  report_date: '2016-07-05'
-  report_excerpt: Unable to print PDFs. when i click on the print button, nothing happens. i don't even
-    get to the print set-up box. any ideas? i've run through all the general printing troubleshooting
-    pages. have even uninstalled and reinstalled acrobat.
-  report_id: adobe-acrobat-reader:60b33e74900ca24e
-  report_title: Unable to print PDFs.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-18/unable-to-print-pdfs-608216
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.016.20045
-  window_end: '2016-07-12'
-  window_start: '2016-06-02'
-  window_version: 15.016.20045
-- attribution_state: not_established
-  captured_at: '2026-12-09T22:07:07Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.016.20045|15.016.20045
-  report_date: '2016-06-29'
-  report_excerpt: Unable to start correctly Adobe Reader DC is getting an error message when opening pdf
-    files. "The Application was unable to start correctly (0xc00000a5). Click OK to close the application"
-    Clicking OK allows the file to be opened normally, but I am still unable to save the...
-  report_id: adobe-acrobat-reader:443454a04eff139f
-  report_title: Unable to start correctly
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-18/unable-to-start-correctly-592682
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.016.20045
-  window_end: '2016-07-12'
-  window_start: '2016-06-02'
-  window_version: 15.016.20045
-- attribution_state: not_established
-  captured_at: '2026-12-10T19:32:39Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.016.20039|15.016.20039
-  report_date: '2016-05-11'
-  report_excerpt: Adobe Acrobat Reader DC has stopped working. After an automatic WIndows 10 update last
-    night, now I can't look at pdfs. The file will open but ta message window opens saying it has stopped
-    working and will close the program.
-  report_id: adobe-acrobat-reader:c03599d924b6a4ee
-  report_title: Adobe Acrobat Reader DC has stopped working.
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-has-stopped-working-1507220
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.016.20039
-  window_end: '2016-05-19'
-  window_start: '2016-05-10'
-  window_version: 15.016.20039
-- attribution_state: not_established
-  captured_at: '2026-12-07T08:24:55Z'
-  classification: recent_report
-  product_id: adobe-acrobat-reader
-  promotion_eligible: true
-  release_window_key: adobe-acrobat-reader|15.009.20079|15.009.20079
-  report_date: '2015-12-15'
-  report_excerpt: RdrCEF high cpu usage Good Morning. First of all, sorry for my low level of English.
-    A few days ago I installed Adobe Reader DC on all servers in my farm Citrix XenDesktop 7.6. Everything
-    started well but now I have problems with high CPU usage. I have seen that for each user...
-  report_id: adobe-acrobat-reader:d1694c9a515315ce
-  report_title: RdrCEF high cpu usage
-  source_family: adobe community bug report
-  source_type: adobe_community_bug_report
-  source_url: https://community.adobe.com/questions-12/rdrcef-high-cpu-usage-1507155
-  strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 15.009.20079
-  window_end: '2016-01-12'
-  window_start: '2015-11-25'
-  window_version: 15.009.20079
-- attribution_state: not_established
-  captured_at: '2026-12-15T16:11:03Z'
+  captured_at: '2026-12-16T10:28:40Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2805,3 +1443,1365 @@ reports:
   window_end: '2016-06-02'
   window_start: '2016-05-19'
   window_version: 15.016.20041
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:33:53Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.003.22182|26.003.22182
+  report_date: '2026-12-02'
+  report_excerpt: 'My adobe acrobat program reports a crash when I attempt to open a file? Is there a
+    fix? Acrobat Helper crashes on file open (macOS 27.2.1), traced to the Spelling plug-in; workaround:
+    turn off "Check spelling while typing"'
+  report_id: adobe-acrobat-reader:dded2742cedaa215
+  report_title: My adobe acrobat program reports a crash when I attempt to open a file? Is there a fix?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22182
+  window_start: '2026-12-01'
+  window_version: 26.003.22182
+- attribution_state: not_established
+  captured_at: '2026-11-29T20:50:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.003.22110|26.003.22110
+  report_date: '2026-11-19'
+  report_excerpt: Unable to open .pdf attachments in Outlook emails Hi all, Two users today have reported
+    that they're unable to open a .pdf attachment within an Outlook email. For starters, these are on
+    Windows 11 machines, and they're using Classic Outlook. They are able to open the file in...
+  report_id: adobe-acrobat-reader:1aa8ea20d1ef5484
+  report_title: Unable to open .pdf attachments in Outlook emails
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-open-pdf-attachments-in-outlook-emails-1657062
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22110
+  window_start: '2026-11-16'
+  window_version: 26.003.22110
+- attribution_state: not_established
+  captured_at: '2026-12-04T17:34:37Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.003.22110|26.003.22110
+  report_date: '2026-11-18'
+  report_excerpt: I generate reviews through the acrobat review system, and I started experiencing an
+    issue out of the blue where it is telling me to save the file to a different location before I can
+    initiate the review. Up until Monday, everything worked normally with the acrobat review...
+  report_id: adobe-acrobat-reader:ff69877747a6ae97
+  report_title: I generate reviews through the acrobat review system, and I started experiencing an issue
+    out of the blue where it is telling me to save the file to a different location before I can initiate
+    the review.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-generate-reviews-through-the-acrobat-review-system-and-i-started-experiencing-an-issue-out-of-the-blue-where-it-is-telling-me-to-save-the-file-to-a-different-location-before-i-can-initiate-the-review-1656814
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22110
+  window_end: '2026-12-01'
+  window_start: '2026-11-16'
+  window_version: 26.003.22110
+- attribution_state: not_established
+  captured_at: '2026-11-18T07:45:09Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.003.22075|26.003.22075
+  report_date: '2026-11-04'
+  report_excerpt: Output Preview not showing overprinting on white object accurately When reviewing white
+    objects that have been mistakenly set to overprint, the output preview is not showing them accurately,
+    whether "Simulate Overprinting" is on or off if they are set to overprint. This seems...
+  report_id: adobe-acrobat-reader:3a29224efefc488d
+  report_title: Output Preview not showing overprinting on white object accurately
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/output-preview-not-showing-overprinting-on-white-object-accurately-1654371
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22075
+  window_start: '2026-11-02'
+  window_version: 26.003.22075
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:33:53Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.002.22031|26.002.22031
+  report_date: '2026-10-15'
+  report_excerpt: Incorrect Swedish terminology when validating electronic signatures in Adobe Acrobat
+    Reader? Hello, We would like to ask a question regarding the wording currently used in the Swedish
+    version of Adobe Acrobat Reader when validating electronic signatures in PDF documents. We...
+  report_id: adobe-acrobat-reader:c5da6f94af2bfd28
+  report_title: Incorrect Swedish terminology when validating electronic signatures in Adobe Acrobat Reader?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/incorrect-swedish-terminology-when-validating-electronic-signatures-in-adobe-acrobat-reader-1651437
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.22031
+  window_end: '2026-11-02'
+  window_start: '2026-10-14'
+  window_version: 26.002.22031
+- attribution_state: not_established
+  captured_at: '2026-11-26T21:48:04Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.002.21901|26.002.21901
+  report_date: '2026-09-12'
+  report_excerpt: Adobe Acrobat installed app doesn't open My Adobe Acrobat installed app suddenly stopped
+    working. I am using a MacBook M1 (Ventura 13.1) and have the latest version of the app. Everything
+    was working fine for all the months I've been using it. One day, I was working normally...
+  report_id: adobe-acrobat-reader:e5821d53f74f651e
+  report_title: Adobe Acrobat installed app doesn't open
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-installed-app-doesn-t-open-1641557
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21901
+  window_end: '2026-09-17'
+  window_start: '2026-09-08'
+  window_version: 26.002.21901
+- attribution_state: not_established
+  captured_at: '2026-09-23T05:02:30Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.002.21901|26.002.21901
+  report_date: '2026-09-09'
+  report_excerpt: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
+    process makes it run again (win11) Hello, we have multiple people with Adobe Acrobat that get random
+    freezes upon opening some .pdf files. It doesn't happen everytime and apparently killing...
+  report_id: adobe-acrobat-reader:cf85cc7c366fdd0f
+  report_title: Acrobat freezes after opening a document, killing Acrobat Licensing Service background
+    process makes it run again (win11)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-freezes-after-opening-a-document-killing-acrobat-licensing-service-background-process-makes-it-run-again-win11-1641080
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21901
+  window_end: '2026-09-17'
+  window_start: '2026-09-08'
+  window_version: 26.002.21901
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:54:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.002.21869|26.002.21869
+  report_date: '2026-09-03'
+  report_excerpt: Adobe Acrobat Error 43 I have a PDF located on a dropbox server accessible to about
+    4-5 people. 3 people were on the document leaving comments as a way to proof. When one of them went
+    to save, the entire document got corrupted. The file was NOT a read only file. This issue...
+  report_id: adobe-acrobat-reader:4699fa76e20af4fa
+  report_title: Adobe Acrobat Error 43
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-error-43-1640295
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21869
+  window_end: '2026-09-07'
+  window_start: '2026-08-31'
+  window_version: 26.002.21869
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:54:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.002.21869|26.002.21869
+  report_date: '2026-09-03'
+  report_excerpt: 'Acrobat crashes trying to print I am running Acrobat desktop version 26.1 on a Windows
+    11 enterprise Dell laptop. I created a PDF report from an outside source and when I open the file
+    in Acrobat I get this message: This appears to be a scanned document. Use Scan & OCR to make...'
+  report_id: adobe-acrobat-reader:2c9e108cf1ba6450
+  report_title: Acrobat crashes trying to print
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-trying-to-print-1640329
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.002.21869
+  window_end: '2026-09-07'
+  window_start: '2026-08-31'
+  window_version: 26.002.21869
+- attribution_state: not_established
+  captured_at: '2026-10-24T04:54:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.001.21789|26.001.21789
+  report_date: '2026-08-21'
+  report_excerpt: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall Hi Folks,
+    sorry, I posted this concern before but without any results. That's why I'm trying again since I need
+    Acrobat and diminishes my workflow and, after all, paying for it. This happens for...
+  report_id: adobe-acrobat-reader:fb3c34fe8afa966f
+  report_title: Acrobat randomly stalls, grays out, "not responding" - recurs after reinstall
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-randomly-stalls-grays-out-not-responding-recurs-after-reinstall-1638120
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21789
+  window_end: '2026-08-31'
+  window_start: '2026-08-11'
+  window_version: 26.001.21789
+- attribution_state: not_established
+  captured_at: '2026-11-06T19:44:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.001.21789|26.001.21789
+  report_date: '2026-08-11'
+  report_excerpt: 2d measuring tools 'snap to point' options not working (Aug 2026) Acrobat 2d measuring
+    tools 'snap to point' options not working. This has recently stopped working (Aug 2026). It's not
+    just my version either, it's also stopped working for everyone else I have spoken to who...
+  report_id: adobe-acrobat-reader:ba1822eab6a36511
+  report_title: 2d measuring tools 'snap to point' options not working (Aug 2026)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/2d-measuring-tools-snap-to-point-options-not-working-aug-2026-1636461
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21789
+  window_end: '2026-08-31'
+  window_start: '2026-08-11'
+  window_version: 26.001.21789
+- attribution_state: not_established
+  captured_at: '2026-09-09T08:06:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.001.21691|26.001.21691
+  report_date: '2026-07-16'
+  report_excerpt: A running instance of Acrobat has caused an error I try to open an PDf doc...system
+    then hangs and then I get a pop-up window " a running instance of abobe has caused an error" Adobe
+    themselves worked on it yesterday. I am seriously thinking of canceling my subscription
+  report_id: adobe-acrobat-reader:936e9098cc1e2e47
+  report_title: A running instance of Acrobat has caused an error
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/a-running-instance-of-acrobat-has-caused-an-error-1632340
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21691
+  window_end: '2026-07-23'
+  window_start: '2026-06-25'
+  window_version: 26.001.21691
+- attribution_state: not_established
+  captured_at: '2026-10-15T11:44:30Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.001.21662|26.001.21662
+  report_date: '2026-06-15'
+  report_excerpt: No save the content adobe Acrobat When I tried to edit a PDF with underlines and the
+    automatic save function failed to save correctly, I lost all my progress. Honestly, this is the worst
+    Adobe software. I much prefer software that isn't up-to-date but still works perfectly for...
+  report_id: adobe-acrobat-reader:79ad8d6f436754cf
+  report_title: No save the content adobe Acrobat
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-save-the-content-adobe-acrobat-1627960
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21662
+  window_end: '2026-06-17'
+  window_start: '2026-06-09'
+  window_version: 26.001.21662
+- attribution_state: not_established
+  captured_at: '2026-11-17T21:13:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.001.21662|26.001.21662
+  report_date: '2026-06-09'
+  report_excerpt: Unable to save to mapped drive during certain times of the day. I have two users who
+    are using acrobat to open pdfs from outlook and save them to a mapped drive on a file server. During
+    around 6am-11am when they try to save to the drive adobe acrobat will hang indefinitely....
+  report_id: adobe-acrobat-reader:6bc031e59444ec52
+  report_title: Unable to save to mapped drive during certain times of the day.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-save-to-mapped-drive-during-certain-times-of-the-day-1627157
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21662
+  window_end: '2026-06-17'
+  window_start: '2026-06-09'
+  window_version: 26.001.21662
+- attribution_state: not_established
+  captured_at: '2026-11-18T20:48:28Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|26.001.21563|26.001.21563
+  report_date: '2026-05-26'
+  report_excerpt: Adobe keeps crashing with an error. I have DMP files for support Hi, I have tried using
+    the assistant but it wasn't very helpful in this instance. We have multiple RDS hosts and user will
+    report that Adobe has crashed. It produces an error "Something went wrong - A running...
+  report_id: adobe-acrobat-reader:db258186b4f17028
+  report_title: Adobe keeps crashing with an error. I have DMP files for support
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-keeps-crashing-with-an-error-i-have-dmp-files-for-support-1625157
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.001.21563
+  window_end: '2026-06-05'
+  window_start: '2026-05-18'
+  window_version: 26.001.21563
+- attribution_state: not_established
+  captured_at: '2026-09-27T21:40:08Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.21208|25.001.21208
+  report_date: '2026-02-12'
+  report_excerpt: Adobe crashing after trying to print a document So when i start my adobe acrobat reader
+    all of the tabs load up from previous session and i have no idea when it is done so when i click print
+    to a certain document it says it cannot open a document. it says that several times...
+  report_id: adobe-acrobat-reader:7a44245dcfacee71
+  report_title: Adobe crashing after trying to print a document
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-crashing-after-trying-to-print-a-document-1549754
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.21208
+  window_end: '2026-02-17'
+  window_start: '2026-02-12'
+  window_version: 25.001.21208
+- attribution_state: not_established
+  captured_at: '2026-12-16T10:54:13Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.21111|25.001.21111
+  report_date: '2026-01-29'
+  report_excerpt: I cannot install Acrobate reader on my PC (Win 11) I have uninstalled Acrobat reader
+    from my PC due to an error message that I was receiving. Ever since, I am trying to install it again
+    from the download page of Adobe, but I have no luck. I start the installation, the...
+  report_id: adobe-acrobat-reader:9077a504f8be61d7
+  report_title: I cannot install Acrobate reader on my PC (Win 11)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-cannot-install-acrobate-reader-on-my-pc-win-11-1547623
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.21111
+  window_end: '2026-02-02'
+  window_start: '2026-01-20'
+  window_version: 25.001.21111
+- attribution_state: not_established
+  captured_at: '2026-12-07T16:22:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20918|25.001.20918
+  report_date: '2025-11-18'
+  report_excerpt: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1 I recently updated to
+    Tahoe 26.1 on my Macbook pro and now everytime I double click an editable field to update it crashs
+    (quits). Tried multiple files and also reinstalling Acrobat etc... but no luck. It ppears to...
+  report_id: adobe-acrobat-reader:7a53ca84831ba0cd
+  report_title: Adobe Acrobat crashes when trying to edit forms in Tahoe 26.1
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20918
+  window_end: '2025-11-20'
+  window_start: '2025-11-13'
+  window_version: 25.001.20918
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:24:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20643|25.001.20643
+  report_date: '2025-08-26'
+  report_excerpt: Distiller crashes when using watched folders I use watched folders to create PDFs from
+    .ps files, everything worked fine until last week, but this week Distiller crashes immediately. I
+    haven't changed any of the system settings, .joboptions preset settings, I haven't updated...
+  report_id: adobe-acrobat-reader:85ac94f07e17e53c
+  report_title: Distiller crashes when using watched folders
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/distiller-crashes-when-using-watched-folders-1304160
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20643
+  window_end: '2025-09-09'
+  window_start: '2025-08-25'
+  window_version: 25.001.20643
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:24:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20643|25.001.20643
+  report_date: '2025-08-26'
+  report_excerpt: Adobe Acrobat suddenly crashing I opened up a PDF this morning to organize some pages
+    and the AI pop-up windows started to come up, and the file crashed and closed. I have tried 10 different
+    PDFs, and the program crashes as soon as I start scrolling through the file. Any ideas...
+  report_id: adobe-acrobat-reader:646b85acf5b8f772
+  report_title: Adobe Acrobat suddenly crashing
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-suddenly-crashing-1304170
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20643
+  window_end: '2025-09-09'
+  window_start: '2025-08-25'
+  window_version: 25.001.20643
+- attribution_state: not_established
+  captured_at: '2026-11-27T08:45:06Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20577|25.001.20577
+  report_date: '2025-07-19'
+  report_excerpt: 'New Instalation - Error 100700 when trying to update I have a complete new instalation
+    of Acrobat Reader When I click on the Help -> Check for Updates menu item I get the following error:
+    Update Failed Updates have been disabled by your system policy. Error 100700 As I had a...'
+  report_id: adobe-acrobat-reader:8f1f247d10944d94
+  report_title: New Instalation - Error 100700 when trying to update
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/new-instalation-error-100700-when-trying-to-update-1506788
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20577
+  window_end: '2025-08-11'
+  window_start: '2025-07-17'
+  window_version: 25.001.20577
+- attribution_state: not_established
+  captured_at: '2026-11-27T08:45:06Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20458|25.001.20458
+  report_date: '2025-05-08'
+  report_excerpt: Adobe 2020 not responding after trying to merge files I am having trouble combining
+    files in Acrobat. When attempting to combine files, Acrobat freezes up and says not responding. I
+    have tried the steps found when using a google search such as checking for updates and...
+  report_id: adobe-acrobat-reader:156dac6a73a5c252
+  report_title: Adobe 2020 not responding after trying to merge files
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-2020-not-responding-after-trying-to-merge-files-1302262
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20458
+  window_end: '2025-06-02'
+  window_start: '2025-04-15'
+  window_version: 25.001.20458
+- attribution_state: not_established
+  captured_at: '2026-11-27T08:45:06Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20458|25.001.20458
+  report_date: '2025-04-19'
+  report_excerpt: 'Acrobat: unable to activate Despite my having a monthly subscription for Acrobat, I
+    am constantly prompted to activate/subscribe, spend yet more money for any type of operation I perform
+    within Acrobat (organise, combine, etc.). Please fix this - I am obviously paying for a...'
+  report_id: adobe-acrobat-reader:6650ab38cbf6b334
+  report_title: 'Acrobat: unable to activate'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-unable-to-activate-1301815
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20458
+  window_end: '2025-06-02'
+  window_start: '2025-04-15'
+  window_version: 25.001.20458
+- attribution_state: not_established
+  captured_at: '2026-11-27T08:45:06Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20432|25.001.20432
+  report_date: '2025-03-18'
+  report_excerpt: Adobe reader won't load data I am using my Macbook Air, running OS Sequoia 15.3.2..
+    All of a sudden, My Adobe Reader will not load the data, only the forms. I can see the data in the
+    preview thumbnail. It loads fine in a browser. It is from multiple companies (utility bills...
+  report_id: adobe-acrobat-reader:e17127c2f15b0ae4
+  report_title: Adobe reader won't load data
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-won-t-load-data-1506549
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20432
+  window_end: '2025-04-15'
+  window_start: '2025-03-11'
+  window_version: 25.001.20432
+- attribution_state: not_established
+  captured_at: '2026-11-27T21:35:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20428|25.001.20428
+  report_date: '2025-03-05'
+  report_excerpt: 'Acrobat Reader error 0:521 Hello, I''m experiencing a recurring Error 0:521 with specific
+    and reproducible symptoms, hoping someone can provide insights or potential solutions. Error Specifics:
+    Error Code: 0:521 Affected Software: Adobe Reader Operating System: Windows 10 or...'
+  report_id: adobe-acrobat-reader:262410ecdfedb3f4
+  report_title: Acrobat Reader error 0:521
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-error-0-521-1506517
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20428
+  window_end: '2025-03-11'
+  window_start: '2025-03-04'
+  window_version: 25.001.20428
+- attribution_state: not_established
+  captured_at: '2026-11-28T08:05:21Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|24.005.20307|24.005.20307
+  report_date: '2024-12-09'
+  report_excerpt: Adobe Acrobat Reader shuts down after dragging a tab / an open file off the ruler Why
+    does Adobe Acrobat Reader shut down when I drag a tab / an open file off the ruler? I used to be able
+    to do that, and upon doing so Acrobat Reader would open that file in another Acrobat...
+  report_id: adobe-acrobat-reader:baf5a202ec4619b8
+  report_title: Adobe Acrobat Reader shuts down after dragging a tab / an open file off the ruler
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-shuts-down-after-dragging-a-tab-an-open-file-off-the-ruler-1506298
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.005.20307
+  window_end: '2024-12-10'
+  window_start: '2024-12-03'
+  window_version: 24.005.20307
+- attribution_state: not_established
+  captured_at: '2026-11-28T14:48:02Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|24.004.20243|24.004.20243
+  report_date: '2024-11-06'
+  report_excerpt: Acrobat Reader/Acrobat Pro unable to install premium features I have recently been unable
+    to access my Adobe Acrobat Pro software on Windows 11. Following some suggestions online I installed
+    an older version of Adobe Acrobat, but now I am unable to install the premium features...
+  report_id: adobe-acrobat-reader:d5d37e74e18e0cf8
+  report_title: Acrobat Reader/Acrobat Pro unable to install premium features
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-acrobat-pro-unable-to-install-premium-features-1506191
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.004.20243
+  window_end: '2024-11-14'
+  window_start: '2024-11-06'
+  window_version: 24.004.20243
+- attribution_state: not_established
+  captured_at: '2026-11-28T14:48:02Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|20.005.30730|20.005.30730
+  report_date: '2024-10-29'
+  report_excerpt: 'Acrobat 2020: Activation error (Script error) Hi there, I get an error when trying
+    to activate Acrobat 2020. The browser opens and I can log in, it tells me everything is done, but
+    after closing the window, the activation dialog is still there and it starts again from the...'
+  report_id: adobe-acrobat-reader:fd46f8157f75f944
+  report_title: 'Acrobat 2020: Activation error (Script error)'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2020-activation-error-script-error-1297951
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.005.30730
+  window_end: '2024-11-06'
+  window_start: '2024-10-08'
+  window_version: 20.005.30730
+- attribution_state: not_established
+  captured_at: '2026-11-28T14:48:02Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|20.005.30730|20.005.30730
+  report_date: '2024-10-22'
+  report_excerpt: 'Acrobat Reader Keeps Crashing For Many Users Hi Adobe team, Our users have been reporting
+    that Adobe Reader constantly crashes when they open PDF files as shown below: Is there a way to identify
+    why this issue keeps occuring for our users? Thank you!'
+  report_id: adobe-acrobat-reader:5baeeacbebf1dc95
+  report_title: Acrobat Reader Keeps Crashing For Many Users
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-keeps-crashing-for-many-users-1506140
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.005.30730
+  window_end: '2024-11-06'
+  window_start: '2024-10-08'
+  window_version: 20.005.30730
+- attribution_state: not_established
+  captured_at: '2026-12-05T07:51:21Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|24.002.20933|24.002.20933
+  report_date: '2024-07-17'
+  report_excerpt: The "Fill and sign" tool is crashing Adobe Acrobat reader Opening any PDF > Click "Fill
+    and sign" tool from the menu > The app crashes. I've read all possible solutions in this site and
+    none of them worked, including reseting my preferences and creating a new Windows user.
+  report_id: adobe-acrobat-reader:f7f0df74933d39f6
+  report_title: The "Fill and sign" tool is crashing Adobe Acrobat reader
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/the-fill-and-sign-tool-is-crashing-adobe-acrobat-reader-1505794
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.20933
+  window_end: '2024-08-05'
+  window_start: '2024-07-15'
+  window_version: 24.002.20933
+- attribution_state: not_established
+  captured_at: '2026-12-06T03:48:05Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.008.20470|23.008.20470
+  report_date: '2024-01-16'
+  report_excerpt: 'Adobe RdrCEF has stopped working We''ve noticed error message ''Adobe RdrCEF has stopped
+    working'' on our company''s older Windows 10 desktop computers. It is popping up upon opening .pdf
+    files. Fixes we have tried, but did not help: 1. Delete or rename RdrCEF.exe and...'
+  report_id: adobe-acrobat-reader:52a672bac9893e24
+  report_title: Adobe RdrCEF has stopped working
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-rdrcef-has-stopped-working-1504976
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.008.20470
+  window_end: '2024-02-13'
+  window_start: '2024-01-16'
+  window_version: 23.008.20470
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:45:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.006.20380|23.006.20380
+  report_date: '2023-12-19'
+  report_excerpt: Adobe Acrobat Freezing constantly. Over the last few days, everytime I and a few other
+    Adobe Acrobat users just open the app, it hangs and we need to wait for it to respond. Sometimes it
+    works, but it is unpredictable. This was not an issue last week. I have updated to the...
+  report_id: adobe-acrobat-reader:fd6463d94fb73692
+  report_title: Adobe Acrobat Freezing constantly.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-freezing-constantly-1288604
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.006.20380
+  window_end: '2024-01-04'
+  window_start: '2023-11-14'
+  window_version: 23.006.20380
+- attribution_state: not_established
+  captured_at: '2026-11-29T07:45:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.006.20360|23.006.20360
+  report_date: '2023-11-11'
+  report_excerpt: Unable to open pdfs with Acrobat Reader without signing in I've always been able to
+    open pdfs to read but now am being asked to sign in every time I try to open one with the free adobe
+    reader. I uninstalled and re-installed - same issue. Any ideas?
+  report_id: adobe-acrobat-reader:e98a0ebe72d09e90
+  report_title: Unable to open pdfs with Acrobat Reader without signing in
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/unable-to-open-pdfs-with-acrobat-reader-without-signing-in-1504728
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.006.20360
+  window_end: '2023-11-14'
+  window_start: '2023-10-17'
+  window_version: 23.006.20360
+- attribution_state: not_established
+  captured_at: '2026-12-13T20:48:11Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.003.20244|23.003.20244
+  report_date: '2023-08-07'
+  report_excerpt: Adobe Acrobat Reader printing jibberish Okay, I have been waiting for someone to post
+    the problem, I am sure that I am not the only one. Recently (2-3 weeks) I have been getting clients
+    reporting that their PDF prints are jibberish, they display fine, but when printing to ANY...
+  report_id: adobe-acrobat-reader:0676d135397a47bd
+  report_title: Adobe Acrobat Reader printing jibberish
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-printing-jibberish-1284402
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.003.20244
+  window_end: '2023-08-08'
+  window_start: '2023-07-11'
+  window_version: 23.003.20244
+- attribution_state: not_established
+  captured_at: '2026-12-04T01:41:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.003.20322|22.003.20322
+  report_date: '2023-02-28'
+  report_excerpt: 'Interactive PDF Acrobat Reader error: You cannot save a completed copy of this form
+    on your computer Hi guys I have created an interactive form in Adobe InDesign 2023. The form opens
+    to full screen and is designed to get the viewer to enter details in four steps/pages....'
+  report_id: adobe-acrobat-reader:44230c97baa737e7
+  report_title: 'Interactive PDF Acrobat Reader error: You cannot save a completed copy of this form on
+    your computer'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/interactive-pdf-acrobat-reader-error-you-cannot-save-a-completed-copy-of-this-form-on-your-computer-1279457
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20322
+  window_end: '2023-03-22'
+  window_start: '2023-02-16'
+  window_version: 22.003.20322
+- attribution_state: not_established
+  captured_at: '2026-11-30T04:03:18Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|20.005.30441|20.005.30441
+  report_date: '2023-02-01'
+  report_excerpt: Update Problem Terminl Servers! Unfortunately, there are major problems with Adobe Reader
+    on terminal servers. The Adobe update service and the task start when you want it! It is not possible
+    for us to permanently deactivate the update service via GPO or script and to switch...
+  report_id: adobe-acrobat-reader:00214b8422242e4c
+  report_title: Update Problem Terminl Servers!
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/update-problem-terminl-servers-1278558
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.005.30441
+  window_end: '2023-02-16'
+  window_start: '2023-01-31'
+  window_version: 20.005.30441
+- attribution_state: not_established
+  captured_at: '2026-11-30T08:32:18Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.003.20282|22.003.20282
+  report_date: '2022-11-25'
+  report_excerpt: Can't print pdf:s I don't know why, but all of a sudden I can't print pdf:s from Acrobat.
+    Apple's Preview is working fine. The error message I get is "The document could not be printed" followed
+    by another window saying "No pages to print selected". I enclose the error...
+  report_id: adobe-acrobat-reader:3d32783558f8d794
+  report_title: Can't print pdf:s
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-print-pdf-s-1276651
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20282
+  window_end: '2023-01-10'
+  window_start: '2022-11-17'
+  window_version: 22.003.20282
+- attribution_state: not_established
+  captured_at: '2026-12-01T00:00:00Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.002.20191|22.002.20191
+  report_date: '2022-08-17'
+  report_excerpt: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010 We have a user
+    at our workplace who is using Adobe Acrobat 2020 and Office 2010 on a computer running Windows 10
+    Pro 21H2. Whenever she right-clicks a PDF attachment in an email in her Outlook 2010 and...
+  report_id: adobe-acrobat-reader:cc06d37fb9eb4eca
+  report_title: Adobe Acrobat 2020 crashes when quick printing PDFs from Outlook 2010
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2020-crashes-when-quick-printing-pdfs-from-outlook-2010-1273631
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.002.20191
+  window_end: '2022-09-09'
+  window_start: '2022-08-09'
+  window_version: 22.002.20191
+- attribution_state: not_established
+  captured_at: '2026-12-13T03:42:09Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|22.001.20117|22.001.20117
+  report_date: '2022-04-24'
+  report_excerpt: File corrupted on Laptop Windows 11 Latest Version of Acrobat Reader Please see attached,
+    when I download from a Govt. Website to fill in and complete, this is how the file appears. I cannot
+    edit or sign.
+  report_id: adobe-acrobat-reader:d4e071d182419a0a
+  report_title: File corrupted on Laptop Windows 11 Latest Version of Acrobat Reader
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/file-corrupted-on-laptop-windows-11-latest-version-of-acrobat-reader-1525786
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.001.20117
+  window_end: '2022-06-14'
+  window_start: '2022-04-12'
+  window_version: 22.001.20117
+- attribution_state: not_established
+  captured_at: '2026-12-01T03:02:29Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.011.20039|21.011.20039
+  report_date: '2022-01-13'
+  report_excerpt: Adobe Acrobat Reader DC 64bit cannot print after Jan update After installing Jan update,
+    the Acrobat Reader 64-bit cannot print any document. However, when I de-install and then install 32-bit
+    version. It has no problem. A lot of people in my group are using 64bit version....
+  report_id: adobe-acrobat-reader:1811f6a089fbc960
+  report_title: Adobe Acrobat Reader DC 64bit cannot print after Jan update
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-64bit-cannot-print-after-jan-update-1525190
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.011.20039
+  window_end: '2022-03-07'
+  window_start: '2022-01-11'
+  window_version: 21.011.20039
+- attribution_state: not_established
+  captured_at: '2026-12-02T02:42:04Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.011.20039|21.011.20039
+  report_date: '2022-01-13'
+  report_excerpt: Adobe Acrobat 2020 Opening Old Files If I go to open a new file and Adobe is not already
+    open, Adobe will freeze and open files that I have not opened in months. It is specifcally two files
+    that open every single time I do this. Is there a way to prevent this from happening...
+  report_id: adobe-acrobat-reader:03dd2c191d61bedf
+  report_title: Adobe Acrobat 2020 Opening Old Files
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-2020-opening-old-files-1525188
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.011.20039
+  window_end: '2022-03-07'
+  window_start: '2022-01-11'
+  window_version: 21.011.20039
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:24:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.007.20091|21.007.20091
+  report_date: '2021-09-22'
+  report_excerpt: 'RdrServicesUpdater.exe error 0xc0000142 when Reader exits It seems that there are lots
+    of problems lately with Reader and updater, but no clear patterns emerging. We are seeing this for
+    a single Server 2012R2 RDS server, and the process appears to be as follows: Open Adobe...'
+  report_id: adobe-acrobat-reader:94b29c4e94c2c89e
+  report_title: RdrServicesUpdater.exe error 0xc0000142 when Reader exits
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/rdrservicesupdater-exe-error-0xc0000142-when-reader-exits-1524397
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.007.20091
+  window_end: '2021-09-29'
+  window_start: '2021-09-14'
+  window_version: 21.007.20091
+- attribution_state: not_established
+  captured_at: '2026-12-02T11:24:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.005.20054|21.005.20054
+  report_date: '2021-06-24'
+  report_excerpt: 'Adobe Reader 2020 classic track crashes when printing multiple documents via Windows
+    Explorer Hi all, I am wondering if anyone has experienced the following issue: When I select multiple
+    documents in windows explorer (max 15), rightclick them and then choose Print, Adobe...'
+  report_id: adobe-acrobat-reader:7c602bb1912eb475
+  report_title: Adobe Reader 2020 classic track crashes when printing multiple documents via Windows Explorer
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-2020-classic-track-crashes-when-printing-multiple-documents-via-windows-explorer-1523933
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.005.20054
+  window_end: '2021-07-13'
+  window_start: '2021-06-23'
+  window_version: 21.005.20054
+- attribution_state: not_established
+  captured_at: '2026-12-16T04:21:41Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.005.20048|21.005.20048
+  report_date: '2021-06-10'
+  report_excerpt: 'Adobe Reader Error 10:10 (IE 11) Hello. I have about 250 machines on our domain and
+    starting a few days ago, my users cannot open a PDF within Internet Explorer. Trying to do so gives
+    the following: "There is a problem with Adobe Reader. If it is running, please exit and try...'
+  report_id: adobe-acrobat-reader:cd6777a4164774aa
+  report_title: Adobe Reader Error 10:10 (IE 11)
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-error-10-10-ie-11-1523872
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.005.20048
+  window_end: '2021-06-23'
+  window_start: '2021-06-08'
+  window_version: 21.005.20048
+- attribution_state: not_established
+  captured_at: '2026-12-16T10:54:13Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|21.001.20155|21.001.20155
+  report_date: '2021-05-18'
+  report_excerpt: 'Acrobat Reader DC crashes on startup Hi, today I opened Reader DC but after opening
+    it, it immediately freezes with a white screen. If I try to close it it says: ''''Adobe Acrobat Reader
+    DC has stopped working'''' with two alternatives: Close program or wait for the program to...'
+  report_id: adobe-acrobat-reader:8abe9f89ea8dba74
+  report_title: Acrobat Reader DC crashes on startup
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-crashes-on-startup-1523712
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.001.20155
+  window_end: '2021-06-08'
+  window_start: '2021-05-11'
+  window_version: 21.001.20155
+- attribution_state: not_established
+  captured_at: '2026-12-12T11:51:29Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|20.009.20065|20.009.20065
+  report_date: '2020-05-21'
+  report_excerpt: acrobat reader does not respond I have the problem on my MacBook 15" whenopening a PDF
+    file it most of the time does not open and than I have to go the forced stop and end Acrobat.If its
+    forced to stop I can open the PDF file after that and sometimes a second one but than if I...
+  report_id: adobe-acrobat-reader:cdbd455229862aaa
+  report_title: acrobat reader does not respond
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-does-not-respond-1247656
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20065
+  window_end: '2020-06-02'
+  window_start: '2020-05-21'
+  window_version: 20.009.20065
+- attribution_state: not_established
+  captured_at: '2026-12-05T01:44:14Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.021.20058|19.021.20058
+  report_date: '2019-12-11'
+  report_excerpt: Acrobat crashing on launch - Invalid plugin detected In our enterprise, few users (60+)
+    are facing an issue while launching the shortcut Adobe acrobat reader DC, "Invalid Plugin detected.
+    Adobe Acrobat Reader DC will quit". As mentioned in the Adobe technical forum, downloaded...
+  report_id: adobe-acrobat-reader:da354e1846d359c8
+  report_title: Acrobat crashing on launch - Invalid plugin detected
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-crashing-on-launch-invalid-plugin-detected-1522679
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.021.20058
+  window_end: '2019-12-19'
+  window_start: '2019-12-10'
+  window_version: 19.021.20058
+- attribution_state: not_established
+  captured_at: '2026-12-06T07:50:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20100|19.010.20100
+  report_date: '2019-05-01'
+  report_excerpt: Adobe Reader DC Freezes / Slow Hello, We are experiencing slow/freezes Adobe Reader
+    DC performances with several customers. All the deployments are on Remote Desktop Servers. The complaints
+    are that Adobe Reader freezes when scrolling through the document. It looks like all...
+  report_id: adobe-acrobat-reader:800f93f12f45ddd6
+  report_title: Adobe Reader DC Freezes / Slow
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-freezes-slow-1517358
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20100
+  window_end: '2019-05-14'
+  window_start: '2019-04-16'
+  window_version: 19.010.20100
+- attribution_state: not_established
+  captured_at: '2026-12-06T07:50:44Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20091|19.010.20091
+  report_date: '2019-02-12'
+  report_excerpt: Adobe Acrobat Reader DC - Letters on top of each other Hi am having trouble opening
+    any pdf document in my Adobe Acrobat reader. Whenever I open a file the letters seem to be on top
+    of each other. Making little heaps of letters randomly spaced out on the screen. Please see...
+  report_id: adobe-acrobat-reader:a657b701bc0bd75e
+  report_title: Adobe Acrobat Reader DC - Letters on top of each other
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-letters-on-top-of-each-other-1516938
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20091
+  window_end: '2019-02-21'
+  window_start: '2019-02-12'
+  window_version: 19.010.20091
+- attribution_state: not_established
+  captured_at: '2026-12-06T14:14:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20069|19.010.20069
+  report_date: '2019-01-30'
+  report_excerpt: Help! Acrobat Reader DC has completely stopped working I'm running Windows 7 64 bit,
+    and Acrobat Reader DC recently stopped working completely. If I try opening PDF documents or if I
+    try running the program, I momentarily get a rotating busy indicator, which seems to suggest...
+  report_id: adobe-acrobat-reader:d312347e98e131d6
+  report_title: Help! Acrobat Reader DC has completely stopped working
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/help-acrobat-reader-dc-has-completely-stopped-working-1516731
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20069
+  window_end: '2019-02-12'
+  window_start: '2019-01-03'
+  window_version: 19.010.20069
+- attribution_state: not_established
+  captured_at: '2026-12-06T14:14:31Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.010.20069|19.010.20069
+  report_date: '2019-01-04'
+  report_excerpt: Trouble launching Adobe Acrobat Reader DC I have a PC running Windows 10 which has Adobe
+    Acrobat Reader DC (latest ver) installed on it. Suddenly, the program won't launch, either by opening
+    a PDF file or by trying to start the program directly. No error message or other...
+  report_id: adobe-acrobat-reader:97560f44179d8f80
+  report_title: Trouble launching Adobe Acrobat Reader DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/trouble-launching-adobe-acrobat-reader-dc-1516541
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.010.20069
+  window_end: '2019-02-12'
+  window_start: '2019-01-03'
+  window_version: 19.010.20069
+- attribution_state: not_established
+  captured_at: '2026-09-09T04:36:20Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.008.20080|19.008.20080
+  report_date: '2018-10-29'
+  report_excerpt: Printing problem Hello, Im trying to print graphic PDF in A3 format. PDF has got 2 pages
+    and i need to print on both sides. I select print but i get only second page of PDF. First page is
+    blank. Our Printer is TOSHIBA e-STUDIO2505AC. When i try to print it with old Adobe...
+  report_id: adobe-acrobat-reader:31ceb5efb837121c
+  report_title: Printing problem
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/printing-problem-1232556
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.008.20080
+  window_end: '2018-11-13'
+  window_start: '2018-10-22'
+  window_version: 19.008.20080
+- attribution_state: not_established
+  captured_at: '2026-12-10T07:17:09Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|19.008.20074|19.008.20074
+  report_date: '2018-10-10'
+  report_excerpt: Can't open PDF file in adobe acrobat reader DC I am trying to open a file in adobe acrobat
+    reader DC but i keep getting an error message that says that there was an error opening this document.
+    the file is damaged and could not be repaired. does anyone know how to go about...
+  report_id: adobe-acrobat-reader:11d01d70390014d3
+  report_title: Can't open PDF file in adobe acrobat reader DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/can-t-open-pdf-file-in-adobe-acrobat-reader-dc-1514999
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 19.008.20074
+  window_end: '2018-10-22'
+  window_start: '2018-10-08'
+  window_version: 19.008.20074
+- attribution_state: not_established
+  captured_at: '2026-12-12T06:13:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.011.20055|18.011.20055
+  report_date: '2018-07-27'
+  report_excerpt: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2
+    years later. Hi, There are already posts on this forum on this subject that date back few good months
+    and they all end with no resolution - I will not link to them. I'm just looking to make a...
+  report_id: adobe-acrobat-reader:deebce8752907df0
+  report_title: Latest Adobe Reader DC & Citrix XenApp 6.5 / Server 2008 R2 SP1 - Sluggish mouse, 2 years
+    later.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/latest-adobe-reader-dc-citrix-xenapp-6-5-server-2008-r2-sp1-sluggish-mouse-2-years-later-675262
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20055
+  window_end: '2018-08-14'
+  window_start: '2018-07-10'
+  window_version: 18.011.20055
+- attribution_state: not_established
+  captured_at: '2026-12-08T17:33:53Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.011.20055|18.011.20055
+  report_date: '2018-07-12'
+  report_excerpt: Can't Update Acrobat Reader DC Hi. My first question so please be gentle! There is much
+    publicity today about Windows Updates and others. Two leading experts have said how important it is
+    to update Adobe Acrobat Reader but I can't find any mention of ReaderDC. I've just...
+  report_id: adobe-acrobat-reader:bf5c459b8f1d0ef9
+  report_title: Can't Update Acrobat Reader DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/can-t-update-acrobat-reader-dc-1514431
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20055
+  window_end: '2018-08-14'
+  window_start: '2018-07-10'
+  window_version: 18.011.20055
+- attribution_state: not_established
+  captured_at: '2026-12-09T00:12:37Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.011.20038|18.011.20038
+  report_date: '2018-04-08'
+  report_excerpt: Can't open any PDF file. Get error report, says problem with software PLS HELP! I just
+    tried to open PDF files and I cant get one to open, or any of the old ones I have stored on my computer.
+    I have MacOS Sierra 10.12. I don't know what happned but I tried to reinstall Acrobat...
+  report_id: adobe-acrobat-reader:93f139cd890d9789
+  report_title: Can't open any PDF file. Get error report, says problem with software PLS HELP!
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-open-any-pdf-file-get-error-report-says-problem-with-software-pls-help-1317326
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20038
+  window_end: '2018-05-14'
+  window_start: '2018-02-23'
+  window_version: 18.011.20038
+- attribution_state: not_established
+  captured_at: '2026-12-10T19:32:39Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.011.20038|18.011.20038
+  report_date: '2018-02-28'
+  report_excerpt: Acrobat Reader DC and Adobe Acrobat DC Cleaner Tool has stopped working... I am in the
+    process configuring an uninstaller for Adobe Reader in case we have failed installation within our
+    company. I found your cleaner tool, which is exactly what I needed! However, after the tool...
+  report_id: adobe-acrobat-reader:2c12800d8091dae1
+  report_title: Acrobat Reader DC and Adobe Acrobat DC Cleaner Tool has stopped working...
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/acrobat-reader-dc-and-adobe-acrobat-dc-cleaner-tool-has-stopped-working-674915
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.011.20038
+  window_end: '2018-05-14'
+  window_start: '2018-02-23'
+  window_version: 18.011.20038
+- attribution_state: not_established
+  captured_at: '2026-12-06T20:49:46Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|18.009.20050|18.009.20050
+  report_date: '2017-12-02'
+  report_excerpt: adobe reader print problem recently reader formats some documents as 8.5x 14 sheets
+    and cannot find way to change. this is new in last few weeks. Documents formally foramted and printed
+    as 8.5x11 now changed ot 8.5x14. And suggestions
+  report_id: adobe-acrobat-reader:d38000f3aefa3aeb
+  report_title: adobe reader print problem
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-reader-print-problem-1312611
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 18.009.20050
+  window_end: '2018-02-23'
+  window_start: '2017-11-29'
+  window_version: 18.009.20050
+- attribution_state: not_established
+  captured_at: '2026-12-12T06:13:22Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|17.012.20098|17.012.20098
+  report_date: '2017-10-30'
+  report_excerpt: Printing In Adobe Reader I have used the printer to print plenty and yes it works BUT
+    as soon as i try to print the whole document it wont work. I can print single pages etc but soon as
+    i try to print the whole document it puts it in Que and does NOTHING i cant print 346 pages...
+  report_id: adobe-acrobat-reader:616c9c68f977f53d
+  report_title: Printing In Adobe Reader
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/printing-in-adobe-reader-1511739
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.012.20098
+  window_end: '2017-11-14'
+  window_start: '2017-08-29'
+  window_version: 17.012.20098
+- attribution_state: not_established
+  captured_at: '2026-12-06T20:49:46Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|17.009.20058|17.009.20058
+  report_date: '2017-07-23'
+  report_excerpt: Can't open adobe acrobat reader DC Seems like I tried many things (including uninstalling
+    and re-installing) but something doesn't seem right.... When I double click on the adobe icon, nothing
+    happens, Looking in the process explorer, I can see 2 AcroRd32.exe process but can't...
+  report_id: adobe-acrobat-reader:88024be5d85e1d7c
+  report_title: Can't open adobe acrobat reader DC
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/can-t-open-adobe-acrobat-reader-dc-1510640
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.009.20058
+  window_end: '2017-08-08'
+  window_start: '2017-07-12'
+  window_version: 17.009.20058
+- attribution_state: not_established
+  captured_at: '2026-09-09T02:25:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|17.009.20044|17.009.20044
+  report_date: '2017-05-29'
+  report_excerpt: Update Adobe Acrobat Reader Can't update. My anti virus program warns me to update AAR.
+    However, when I try to update it, I only see a 'Failed for Unknown Reasons' error message. When I
+    open AAR and check for updates, and try and install them, I only receive a message saying I...
+  report_id: adobe-acrobat-reader:49eb801c118318ad
+  report_title: Update Adobe Acrobat Reader
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/update-adobe-acrobat-reader-1510259
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 17.009.20044
+  window_end: '2017-07-12'
+  window_start: '2017-04-11'
+  window_version: 17.009.20044
+- attribution_state: not_established
+  captured_at: '2026-09-09T02:25:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.023.20056|15.023.20056
+  report_date: '2017-01-24'
+  report_excerpt: 'Re: Adobe Acrobat Reader DC has stopped working I still get the problem after installing
+    the patch. It seems to often (but not always) happen when I am trying to highlight, insert a text
+    box, or draw with the pencil tool. I do this frequently for articles. Very frustrating as...'
+  report_id: adobe-acrobat-reader:b3b5ebadb34fdf53
+  report_title: 'Re: Adobe Acrobat Reader DC has stopped working'
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/re-adobe-acrobat-reader-dc-has-stopped-working-1508345
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.023.20056
+  window_end: '2017-02-21'
+  window_start: '2017-01-19'
+  window_version: 15.023.20056
+- attribution_state: not_established
+  captured_at: '2026-09-09T02:25:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.023.20056|15.023.20056
+  report_date: '2017-01-19'
+  report_excerpt: Adobe Acrobat Reader DC crashes when trying to save pdf Hi , We have Windows Server
+    2008 R2 on which Adobe Acrobat Reader DC is installed.And when users are trying to save their invoice
+    from SAP as a PDF using DC, it crashes and we are getting a message "Adobe Acrobat Reader...
+  report_id: adobe-acrobat-reader:3f3218de6a6ad984
+  report_title: Adobe Acrobat Reader DC crashes when trying to save pdf
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-crashes-when-trying-to-save-pdf-1508340
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.023.20056
+  window_end: '2017-02-21'
+  window_start: '2017-01-19'
+  window_version: 15.023.20056
+- attribution_state: not_established
+  captured_at: '2026-09-09T02:25:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.023.20053|15.023.20053
+  report_date: '2017-01-12'
+  report_excerpt: 'Adobe Acrobat Reader DC has stopped working Shortly after I launch acrobat reader dc
+    or open a pdf file with acrobat reader dc the program halts and I get a message saying: "Adobe Acrobat
+    Reader DC has stopped working A problem caused the program to stop working correctly....'
+  report_id: adobe-acrobat-reader:929ca16d813cbc32
+  report_title: Adobe Acrobat Reader DC has stopped working
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-has-stopped-working-1508439
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.023.20053
+  window_end: '2017-01-19'
+  window_start: '2017-01-10'
+  window_version: 15.023.20053
+- attribution_state: not_established
+  captured_at: '2026-12-09T22:07:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.016.20045|15.016.20045
+  report_date: '2016-07-05'
+  report_excerpt: Unable to print PDFs. when i click on the print button, nothing happens. i don't even
+    get to the print set-up box. any ideas? i've run through all the general printing troubleshooting
+    pages. have even uninstalled and reinstalled acrobat.
+  report_id: adobe-acrobat-reader:60b33e74900ca24e
+  report_title: Unable to print PDFs.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-print-pdfs-608216
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20045
+  window_end: '2016-07-12'
+  window_start: '2016-06-02'
+  window_version: 15.016.20045
+- attribution_state: not_established
+  captured_at: '2026-12-09T22:07:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.016.20045|15.016.20045
+  report_date: '2016-06-29'
+  report_excerpt: Unable to start correctly Adobe Reader DC is getting an error message when opening pdf
+    files. "The Application was unable to start correctly (0xc00000a5). Click OK to close the application"
+    Clicking OK allows the file to be opened normally, but I am still unable to save the...
+  report_id: adobe-acrobat-reader:443454a04eff139f
+  report_title: Unable to start correctly
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/unable-to-start-correctly-592682
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20045
+  window_end: '2016-07-12'
+  window_start: '2016-06-02'
+  window_version: 15.016.20045
+- attribution_state: not_established
+  captured_at: '2026-12-10T19:32:39Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.016.20039|15.016.20039
+  report_date: '2016-05-11'
+  report_excerpt: Adobe Acrobat Reader DC has stopped working. After an automatic WIndows 10 update last
+    night, now I can't look at pdfs. The file will open but ta message window opens saying it has stopped
+    working and will close the program.
+  report_id: adobe-acrobat-reader:c03599d924b6a4ee
+  report_title: Adobe Acrobat Reader DC has stopped working.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-has-stopped-working-1507220
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.016.20039
+  window_end: '2016-05-19'
+  window_start: '2016-05-10'
+  window_version: 15.016.20039
+- attribution_state: not_established
+  captured_at: '2026-12-07T08:24:55Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|15.009.20079|15.009.20079
+  report_date: '2015-12-15'
+  report_excerpt: RdrCEF high cpu usage Good Morning. First of all, sorry for my low level of English.
+    A few days ago I installed Adobe Reader DC on all servers in my farm Citrix XenDesktop 7.6. Everything
+    started well but now I have problems with high CPU usage. I have seen that for each user...
+  report_id: adobe-acrobat-reader:d1694c9a515315ce
+  report_title: RdrCEF high cpu usage
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/rdrcef-high-cpu-usage-1507155
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 15.009.20079
+  window_end: '2016-01-12'
+  window_start: '2015-11-25'
+  window_version: 15.009.20079
