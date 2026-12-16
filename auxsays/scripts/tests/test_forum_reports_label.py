@@ -32,8 +32,12 @@ WHAT IS PINNED HERE.
       data untouched even when listed; absent projection, absent list or unlisted page -> Verified reports;
       the class stays pilot; the patch-page words equal the contract's words; nothing leaks from one
       include call to the next; the include still emits nothing.
-  [W] every surface takes the words from the two includes (both feed lists, My Patch Stack, the homepage)
-      and no template spells either label for itself; the QA pin for the patch-page words bites.
+  [S] the patch page's evidence card: a listed page calls its sample a forum report sample, an unlisted or
+      unprojected page keeps the verified report sample sentence, a certified live page prints neither, and
+      the page keeps its own copy of the flag, so a later include call for another record cannot change it.
+  [W] every surface takes the words from the two includes (both feed lists, My Patch Stack, the homepage,
+      the patch page's sample note); no template anywhere in the site spells either label for itself except
+      the methodology glossary, which defines both; the QA pins for the patch-page words bite.
 
 Needs ruby + the liquid gem for [R]; without them those checks FAIL rather than skip.
 
@@ -337,10 +341,78 @@ SURFACES = {
     "_layouts/aux-updates.html": ("maturity-state.html", 2, "{% assign feed_evidence_label = maturity_label %}"),
     "updates/my-stack.md": ("maturity-state.html", 2, "maturity_label -%}"),
     "_layouts/aux-home.html": ("patch-evidence-state.html", 1, "<span data-home-evidence-state>{{ evidence_state }}</span>"),
-    "_layouts/aux-update.html": ("patch-evidence-state.html", 1, "{% include patch-evidence-state.html record=page %}"),
+    "_layouts/aux-update.html": ("patch-evidence-state.html", 1,
+                                 "{% if page_forum_reports %}This is a forum report sample"),
 }
 LABEL_RE = re.compile(r"Verified reports|Forum reports")
-TEMPLATE_GLOBS = ("_layouts/*.html", "_includes/*.html", "updates/*.md", "updates/*.html", "*.html", "*.md")
+# Every published template in the site, front matter stripped (a generated record STORES the pilot word in a
+# field; that is data the contract reads, not a template spelling it). scripts/ and _data/ are not templates.
+TEMPLATE_SUFFIXES = (".html", ".md", ".liquid", ".xml", ".json", ".js")
+NOT_TEMPLATES = ("scripts/", "_data/", "_site/", "node_modules/", ".jekyll-cache/", "vendor/")
+CONTRACT_FILES = ("_includes/maturity-state.html", "_includes/patch-evidence-state.html")
+GLOSSARY = "updates/methodology/index.md"
+FRONT_MATTER_RE = re.compile(r"\A---\r?\n.*?\r?\n---[ \t]*(?:\r?\n|\Z)", re.S)
+
+
+def _template_text(path: Path) -> str:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    return lr.COMMENT_RE.sub("", FRONT_MATTER_RE.sub("", text, count=1))
+
+
+# ------------------------------------------------------------------------------- [S] the patch page's sample note
+LAYOUT = _AUX / "_layouts" / "aux-update.html"
+INCLUDE_LINE = "{% include patch-evidence-state.html record=page %}{% assign page_forum_reports = maturity_forum_only %}\n"
+ESTABLISHED_RE = re.compile(r"\{% assign consensus_established = false %\}\n\{% if evidence_state_class == 'live' %\}"
+                            r"\{% assign consensus_established = true %\}\{% endif %\}")
+NOTE_RE = re.compile(r"\{% if consensus_established == false and report_count > 0 %\}\s*"
+                     r"<p class=\"consensus-chart-meta consensus-sample-note\">Community consensus not established &mdash;"
+                     r".*?</p>\s*\{% endif %\}", re.S)
+FORUM_NOTE = "This is a forum report sample, not live consensus telemetry."
+VERIFIED_NOTE = "This is a verified report sample, not live consensus telemetry."
+
+
+def _note_probe() -> str | None:
+    """The layout's own lines, in the layout's order, with a second include call for ANOTHER record in
+    between (the base layout's search meta renders one after the page body). None if a piece is missing."""
+    layout = LAYOUT.read_text(encoding="utf-8")
+    established, note = ESTABLISHED_RE.search(layout), NOTE_RE.search(layout)
+    if INCLUDE_LINE not in layout or not established or not note:
+        return None
+    return (INCLUDE_LINE + "{% include maturity-state.html record=page.next %}"
+            + established.group(0) + "{% assign report_count = page.update_report_count %}" + note.group(0))
+
+
+def section_s() -> None:
+    print("\n[S] the patch page's evidence card names the sample by its sources")
+    probe = _note_probe()
+    check("S1 the layout copies the contract's flag on the include's own line (no byte added) and keeps "
+          "the consensus gate and the sample note", probe is not None)
+    if probe is None:
+        return
+    other = dict(lr.page(**PILOT), url="/updates/other-page/")
+    pilot = dict(lr.page(**PILOT), update_report_count=3, next=other)
+    live = dict(lr.page(**LIVE), update_report_count=30, next=other)
+    cases = {
+        "listed": {"page": pilot, "site": LISTED},
+        "unlisted": {"page": pilot, "site": UNLISTED},
+        "absent": {"page": pilot, "site": ABSENT},
+        "live": {"page": live, "site": LISTED_AND_LIVE},
+        "one": {"page": dict(pilot, update_report_count=1), "site": LISTED},
+    }
+    out = lr.render(probe, cases)
+    got = {k: " ".join(v.split()) for k, v in out.items()}
+    check("S2 a listed page calls its sample a forum report sample, never a verified one",
+          FORUM_NOTE in got["listed"] and "verified report sample" not in got["listed"].lower(), got["listed"][:300])
+    check("S3 ...even after a later include call for an unlisted record reset the contract's flag",
+          "3 user reports. " + FORUM_NOTE in got["listed"], got["listed"][:300])
+    check("S4 an unlisted page keeps the verified report sample sentence",
+          VERIFIED_NOTE in got["unlisted"] and "forum report" not in got["unlisted"], got["unlisted"][:300])
+    check("S5 with the projection absent the page keeps the verified report sample sentence",
+          VERIFIED_NOTE in got["absent"] and "forum report" not in got["absent"], got["absent"][:300])
+    check("S6 a certified live page prints no sample note at all",
+          "report sample" not in got["live"] and "<<ERR" not in got["live"], got["live"][:300])
+    check("S7 the count wording is unchanged: one report reads 'report', then the forum note",
+          "1 user report. " + FORUM_NOTE in got["one"], got["one"][:300])
 
 
 def section_w() -> None:
@@ -350,14 +422,23 @@ def section_w() -> None:
         calls = len(re.findall(r"\{%-?\s*include\s+" + re.escape(include) + r"\s+record=\w+", text))
         check(f"W1 {rel} renders {include} {n}x and prints its words", calls == n and printed in text,
               f"calls={calls}")
-    spelled = []
-    for pattern in TEMPLATE_GLOBS:
-        for path in sorted(_AUX.glob(pattern)):
-            if path.name in ("maturity-state.html", "patch-evidence-state.html"):
-                continue
-            if LABEL_RE.search(lr.COMMENT_RE.sub("", path.read_text(encoding="utf-8", errors="replace"))):
-                spelled.append(str(path.relative_to(_AUX)))
-    check("W2 no other template spells either label for itself", not spelled, str(spelled))
+    spelled, scanned = [], 0
+    for path in sorted(_AUX.rglob("*")):
+        rel = path.relative_to(_AUX).as_posix()
+        if path.suffix not in TEMPLATE_SUFFIXES or rel.startswith(NOT_TEMPLATES) or not path.is_file():
+            continue
+        scanned += 1
+        if rel in CONTRACT_FILES or rel == GLOSSARY:
+            continue
+        if LABEL_RE.search(_template_text(path)):
+            spelled.append(rel)
+    check("W2 no other template anywhere in the site spells either label for itself (nested pages included)",
+          not spelled and scanned > 100, f"scanned={scanned} spelled={spelled}")
+    glossary = _template_text(_AUX / GLOSSARY)
+    check("W6 the methodology glossary defines both labels as evidence states",
+          "<dt>Verified reports</dt>" in glossary and "<dt>Forum reports</dt>" in glossary
+          and glossary.index("<dt>Verified reports</dt>") < glossary.index("<dt>Forum reports</dt>")
+          < glossary.index("<dt>Live consensus</dt>"))
     contract = lr.COMMENT_RE.sub("", (_AUX / "_includes" / "maturity-state.html").read_text(encoding="utf-8"))
     check("W3 the contract keys the words on the projection's forum list, inside the pilot rung only",
           re.search(r"assign maturity_label = 'Verified reports' -%\}\s*\{%- if site\.data\.live_eligibility\."
@@ -387,10 +468,28 @@ def section_w() -> None:
             qa.UPDATE_LAYOUT_INCLUDES = real
     check("W5 ...and the pin bites: a rung without the forum words is a QA error",
           "layout_forum_reports_label_missing" in {str(e.get("code", "")) for e in mutant})
+    check("W7 the shipped patch layout passes the QA pin for the forum sample note",
+          "layout_forum_sample_note_missing" not in codes, str(sorted(codes)))
+    real_layout = qa.UPDATE_LAYOUT_PATH
+    with tempfile.TemporaryDirectory(prefix="auxsays-forum-qa-") as td:
+        copy = Path(td) / real_layout.name
+        copy.write_text(real_layout.read_text(encoding="utf-8").replace(
+            "{% if page_forum_reports %}This is a forum report sample, not live consensus telemetry.{% else %}", "")
+            .replace("not live consensus telemetry.{% endif %}</p>", "not live consensus telemetry.</p>"),
+            encoding="utf-8")
+        try:
+            qa.UPDATE_LAYOUT_PATH = copy
+            mutant, _ = qa.scan_update_layout_public_copy()
+        finally:
+            qa.UPDATE_LAYOUT_PATH = real_layout
+    mutant_codes = {str(e.get("code", "")) for e in mutant}
+    check("W8 ...and that pin bites: a layout whose sample note always says verified is a QA error",
+          "layout_forum_sample_note_missing" in mutant_codes and "layout_required_label_missing" not in mutant_codes,
+          str(sorted(mutant_codes)))
 
 
 def main() -> int:
-    for section in (section_f, section_p, section_r, section_w):
+    for section in (section_f, section_p, section_r, section_s, section_w):
         try:
             section()
         except Exception:  # noqa: BLE001 - a crashed section is a failure, never a silent pass

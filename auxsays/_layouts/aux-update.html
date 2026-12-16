@@ -134,8 +134,11 @@ layout: aux-base
   The verdict box's maturity rung is decided in _includes/patch-evidence-state.html, which the
   homepage renders too, so both surfaces show the same maturity for the same record. It computes
   official_captured from the record itself; that flag feeds nothing but the rung.
+  page_forum_reports copies the contract's maturity_forum_only for THIS page at once, on the same
+  line so no byte is added: a later include call for another record (the search meta in the base
+  layout) resets maturity_forum_only, and the sample note in the evidence card reads this copy.
 {%- endcomment -%}
-{% include patch-evidence-state.html record=page %}
+{% include patch-evidence-state.html record=page %}{% assign page_forum_reports = maturity_forum_only %}
 {%- comment -%}
   Community evidence strength for THIS patch, derived from the confirmed report count with the
   SAME ladder patch-table-row.html uses and test_evidence_strength_thresholds locks:
@@ -926,7 +929,7 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
           <p class="consensus-chart-meta consensus-sample-note">Community consensus not established.</p>
           {% endif %}
           {% if consensus_established == false and report_count > 0 %}
-          <p class="consensus-chart-meta consensus-sample-note">Community consensus not established &mdash; {{ report_count }} user report{% unless report_count == 1 %}s{% endunless %}. This is a verified report sample, not live consensus telemetry.</p>
+          <p class="consensus-chart-meta consensus-sample-note">Community consensus not established &mdash; {{ report_count }} user report{% unless report_count == 1 %}s{% endunless %}. {% if page_forum_reports %}This is a forum report sample, not live consensus telemetry.{% else %}This is a verified report sample, not live consensus telemetry.{% endif %}</p>
           {% endif %}
           {% if consensus_established and report_count > 0 %}
           <p class="consensus-chart-meta consensus-live-scope-note">Based on {{ report_count }} publicly posted user report{% unless report_count == 1 %}s{% endunless %}. This is not a measure of how many installations are affected.</p>
