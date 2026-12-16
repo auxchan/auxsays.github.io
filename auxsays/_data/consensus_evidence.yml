@@ -156510,3 +156510,67 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: flicker or wrong colors
   facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18482
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18482
+  parent_title: 'LTX-2.3 i2v: CUDA device-side assert (scatter/gather index out of bounds) in Gemma 3 text encoder on the 2nd prompt of a session with --lowvram'
+  report_title: 'LTX-2.3 i2v: CUDA device-side assert (scatter/gather index out of bounds) in Gemma 3 text encoder on the 2nd prompt of a session with --lowvram'
+  report_text_excerpt: 'LTX-2.3 i2v: CUDA device-side assert (scatter/gather index out of bounds) in Gemma 3 text encoder on the 2nd prompt of a session with --lowvram ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-16T04:52:46Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...ed (no new nodes). Environment: - ComfyUI commit 08915ee (2026-12-15), version 0.49.0, frontend 1.61.21 - Windows 11 Pro 10.0.26300, Python 3.12.10 - PyTorch 2.11.0+...'
+  excerpt_norm_sha256: ece63b04b32533541937741980d5f767ebc43467e21b8b1cd3bfaddabe50e05f
+  title_dedup_sha256: 6277bb59d18a2f1a174f7d741a7ec37a4771cc7d3d3bb266fd2285ccc5d443ac
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18488
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18488
+  parent_title: 'Feature request: Hexagon HTP (v69) NPU acceleration on Android / PRoot'
+  report_title: 'Feature request: Hexagon HTP (v69) NPU acceleration on Android / PRoot'
+  report_text_excerpt: 'Feature request: Hexagon HTP (v69) NPU acceleration on Android / PRoot Hi ComfyUI team, I run ComfyUI on an Android 13 phone (arm64, Qualcomm Hexagon HTP v69, 14 GB RAM) inside a PRoot Debian sandbox. ComfyUI 0.49.0 works, but CPU-only inference is slow: SD1.5 at 512x512, 20...'
+  captured_at: '2026-12-16T04:52:46Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_text
+  counted: false
+  exclusion_reason: version_role_working
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: linux
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...64, Qualcomm Hexagon HTP v69, 14 GB RAM) inside a PRoot Debian sandbox. ComfyUI 0.49.0 works, but CPU-only inference is slow: SD1.5 at 512x512, 20 steps takes about 7...'
+  excerpt_norm_sha256: 718737df2d9dda1d4bdb70fdb6b385826ef8f2e2a163bea26f34d3a0b7e62c13
+  title_dedup_sha256: 4d58b4ab410480205e035543337cc55d136342759c51d9e0344ea59c4ecef795
+  issue_bucket: performance regression
+  facts_rule_version: v1
