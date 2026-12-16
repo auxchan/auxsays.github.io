@@ -1183,6 +1183,17 @@ auxsays/scripts/tests/test_acrobat_rotation_coverage.py = 61
 # the bucket, a dry run and the public snapshot. Old code: 3/27. One mutant per guarantee (listed in the PR).
 auxsays/scripts/tests/test_acrobat_health_truth.py = 45
 
+# --- Acrobat collection reads each shared file once --------------------------------------
+# A whole-product dry run re-parsed the 2 MB method-health file once per evidence group (138 times for
+# Pro, ~220 s a writeback), and every gate-3 candidate re-parsed the whole generated corpus for the
+# tracked-build list. Pins: run_dry_run's results JSON is byte-identical at a frozen clock to the
+# per-group evaluation it replaced (Pro and Reader, real records and evidence, a fixture health file
+# with a failed source and a runner-only row); one load per dry run; a write between two dry runs is
+# seen; callers outside a dry run read fresh; candidate rows identical with and without the shared
+# tracked list; one tracked read per collector run, a fresh one the next run; a collector writeback
+# cannot touch the fields the list depends on. Seven source mutants each fail their guard.
+auxsays/scripts/tests/test_acrobat_parse_once.py = 30
+
 # --- Acrobat build roles, multi-build attribution, collection-gate misses ----------------
 # A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a
 # report that blamed two builds under "Affected versions:" counted on neither; "the last update I was able

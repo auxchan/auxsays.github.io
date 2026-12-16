@@ -1048,6 +1048,30 @@ def _tracked_versions(product_id: str) -> list[str]:
     return [str(record.update_version or "").strip() for record in generated_records(product_id)]
 
 
+class TrackedVersionsForRun:
+    """`_tracked_versions`, read at most once per product for ONE collector run.
+
+    Every candidate that passes the edition and version gates needs this list, and each read parses
+    the front matter of the whole generated corpus (about 1,750 files). Read per candidate, that was
+    most of a record's time. The collector creates one of these per run and every candidate shares it.
+
+    It cannot go stale within a run. The list depends only on which generated records exist and on
+    their `update_entry`, `product_id`, `update_status` and `update_version`. Nothing in a collector
+    run creates, renames or deletes a generated record, and the only record write a run makes is the
+    in-collector writeback, which apply_consensus_to_records.COLLECTOR_WRITABLE_FIELDS restricts to
+    `evidence_last_checked` and `record_last_updated`. A test pins that the two sets stay disjoint, so
+    widening the writeback to an identity field fails there first. A new run gets a fresh instance."""
+
+    def __init__(self) -> None:
+        self._lists: dict[str, list[str]] = {}
+
+    def __call__(self, product_id: str) -> list[str]:
+        if product_id not in self._lists:
+            # Looked up at call time, so a test that swaps `_tracked_versions` still governs the run.
+            self._lists[product_id] = _tracked_versions(product_id)
+        return list(self._lists[product_id])
+
+
 def _target_role(report_text: str, product_id: str, target: str, tracked: list[str] | None = None,
                  title: str = ""):
     """The role the report gives ``target`` (lib/acrobat_build_roles.py), read over every spelling
@@ -1071,7 +1095,10 @@ def _post_title(candidate: dict[str, Any]) -> str:
     return " | ".join(parts)
 
 
-def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str, Any], captured_at: str) -> dict[str, Any]:
+def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str, Any], captured_at: str,
+                       *, tracked_versions: Any = None) -> dict[str, Any]:
+    # `tracked_versions`: a TrackedVersionsForRun shared by one collector run, or None to read the
+    # corpus here (every other caller). Only WHEN the list is read changes, never what it holds.
     # De-duplicate the parts before joining. Every Adobe candidate sets parent_title and
     # report_title to the SAME thread title, so the naive join repeated it, and repetition is not
     # harmless for any rule that reads word order: "…rolled back to 26.001.21745" followed by a
@@ -1184,7 +1211,7 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     # fixed for OBS and DaVinci; the shared-build relaxation above widens acceptance, so the veto
     # has to be in place with it, not after it. Silence and any affirmative statement pass through.
     elif (role := _target_role(report_text, product_id, record.update_version,
-                               tracked := _tracked_versions(product_id),
+                               tracked := (tracked_versions if tracked_versions is not None else _tracked_versions)(product_id),
                                title=_post_title(candidate))).vetoes:
         reason = f"version_named_but_{role.outcome}"
     # MULTIPLE BUILDS NAMED. A person comparing versions names several: the one that broke, the one
@@ -1214,7 +1241,8 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     return row
 
 
-def evaluate_candidates(product_id: str, record: PatchRecord, candidates: list[dict[str, Any]], captured_at: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def evaluate_candidates(product_id: str, record: PatchRecord, candidates: list[dict[str, Any]], captured_at: str,
+                        *, tracked_versions: Any = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     accepted: list[dict[str, Any]] = []
     rejected: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -1223,7 +1251,8 @@ def evaluate_candidates(product_id: str, record: PatchRecord, candidates: list[d
         if not url or url.lower() in seen:
             continue
         seen.add(url.lower())
-        row = row_from_candidate(product_id, record, {**candidate, "source_url": url}, captured_at)
+        row = row_from_candidate(product_id, record, {**candidate, "source_url": url}, captured_at,
+                                 tracked_versions=tracked_versions)
         if row.get("counted") is True:
             accepted.append(row)
             continue
@@ -1405,6 +1434,8 @@ class AdobeAcrobatCollector(ProductCollector):
 
     def _collect_records(self, records: Any, context: CollectorContext, captured_at: str, budget: Any,
                          results: list[dict[str, Any]], *, cap: int | None = None) -> list[dict[str, Any]]:
+        # One tracked-build list for the whole run, read when the first candidate needs it.
+        tracked_versions = TrackedVersionsForRun()
         for record in records:
             # Record cap (rotation only): the per-run allowance that keeps Adobe Community requests
             # at or below the newest-first walk's measured volume. A normal outcome, like the stop below.
@@ -1421,7 +1452,8 @@ class AdobeAcrobatCollector(ProductCollector):
                 rb.emit("collector_budget_stop", product_id=self.product_id,
                         remaining_records=len(records) - len(results), reason="collector_finalize")
                 break
-            accepted, rejected, method_health = self.collect_for_record(record, context, captured_at)
+            accepted, rejected, method_health = self.collect_for_record(
+                record, context, captured_at, tracked_versions=tracked_versions)
             result: dict[str, Any] = {
                 "product_id": self.product_id,
                 "version": record.update_version,
@@ -1552,7 +1584,8 @@ class AdobeAcrobatCollector(ProductCollector):
                 payload = others + own_rows
                 replace_via(path, lambda tmp, f=writer_fn, rows=payload: f(rows, tmp))
 
-    def collect_for_record(self, record: PatchRecord, context: CollectorContext, captured_at: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    def collect_for_record(self, record: PatchRecord, context: CollectorContext, captured_at: str,
+                           *, tracked_versions: Any = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
         methods = (
             # Primary, CI-reachable: keyless inSided/Algolia JSON discovery + getTopics content.
             ("adobe_community_algolia_search", ADOBE_COMMUNITY_SOURCE_TYPE, adobe_community_algolia_search_candidates),
@@ -1596,7 +1629,8 @@ class AdobeAcrobatCollector(ProductCollector):
             sent_before, started = sum(_REQUEST_COUNTS.values()), time.monotonic()
             candidates = fn(self.edition, record, context, errors)
             requests_sent = sum(_REQUEST_COUNTS.values()) - sent_before
-            accepted, rejected = evaluate_candidates(self.product_id, record, candidates, captured_at)
+            accepted, rejected = evaluate_candidates(self.product_id, record, candidates, captured_at,
+                                                     tracked_versions=tracked_versions)
             duration_ms = int((time.monotonic() - started) * 1000)
             for row in accepted:
                 url = str(row.get("source_url") or "").lower()

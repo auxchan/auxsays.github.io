@@ -7,7 +7,7 @@
     "Refresh from a recent ci-integrity log ('[ i/N] PASS <path> ... (S.Ss)'); stale values only",
     "unbalance the shards, they cannot change any outcome."
   ],
-  "source": "max observed per suite over ci-integrity runs 48272165552, 48291943108, 48299773612, 48313352151, 48324534480 (both attempts), 48347671799 (attempt 1); a suite still running when a shard was cancelled counts its elapsed time; test_acrobat_install_matrix_role and test_acrobat_installer_listing are estimates (about twice a local run) until a CI run measures them",
+  "source": "max observed per suite over ci-integrity runs 48272165552, 48291943108, 48299773612, 48313352151, 48324534480 (both attempts), 48347671799 (attempt 1); a suite still running when a shard was cancelled counts its elapsed time; test_acrobat_install_matrix_role, test_acrobat_installer_listing and test_acrobat_parse_once are estimates (about twice a local run) until a CI run measures them",
   "default_seconds": 15.0,
   "seconds": {
     "auxsays/scripts/tests/test_acquisition_holds.py": 3.7,
@@ -19,6 +19,7 @@
     "auxsays/scripts/tests/test_acrobat_health_truth.py": 69.5,
     "auxsays/scripts/tests/test_acrobat_install_matrix_role.py": 110.0,
     "auxsays/scripts/tests/test_acrobat_installer_listing.py": 1.0,
+    "auxsays/scripts/tests/test_acrobat_parse_once.py": 40.0,
     "auxsays/scripts/tests/test_acrobat_retired_method_health.py": 238.3,
     "auxsays/scripts/tests/test_acrobat_rotation_coverage.py": 396.0,
     "auxsays/scripts/tests/test_acrobat_stored_attribution_apply.py": 92.9,
