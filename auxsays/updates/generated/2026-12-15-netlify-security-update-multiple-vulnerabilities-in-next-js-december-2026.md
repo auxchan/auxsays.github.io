@@ -18,8 +18,8 @@ update_version: 'Security Update: Multiple vulnerabilities in Next.js (December 
 update_logo_text: NET
 update_published_at: '2026-12-15T00:00:00Z'
 update_last_checked: '2026-12-16T02:59:40Z'
-source_last_checked: '2026-12-16T14:15:55Z'
-official_body_last_checked: '2026-12-16T14:15:55Z'
+source_last_checked: '2026-12-16T19:53:35Z'
+official_body_last_checked: '2026-12-16T19:53:35Z'
 record_last_updated: '2026-12-16T02:59:40Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -83,6 +83,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-16T14:15:55Z'
+  url: https://www.netlify.com/changelog/2026-12-15-nextjs-security-vulnerabilities/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-16T19:53:35Z'
   url: https://www.netlify.com/changelog/2026-12-15-nextjs-security-vulnerabilities/
   status: captured-from-official-html
   body_captured: true

@@ -17,8 +17,8 @@ update_version: Weekly scheduled AI scans for repositories
 update_logo_text: GIT
 update_published_at: '2026-12-16T11:50:25Z'
 update_last_checked: '2026-12-16T14:15:39Z'
-source_last_checked: '2026-12-16T14:15:39Z'
-official_body_last_checked: '2026-12-16T14:15:39Z'
+source_last_checked: '2026-12-16T19:53:18Z'
+official_body_last_checked: '2026-12-16T19:53:18Z'
 record_last_updated: '2026-12-16T14:15:39Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -85,6 +85,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-16T14:15:39Z'
+  url: https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-16T19:53:18Z'
   url: https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/
   status: captured-from-rss-feed
   body_captured: true

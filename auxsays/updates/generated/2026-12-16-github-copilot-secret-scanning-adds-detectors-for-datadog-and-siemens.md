@@ -18,8 +18,8 @@ update_version: Secret scanning adds detectors for Datadog and Siemens
 update_logo_text: GIT
 update_published_at: '2026-12-16T02:20:04Z'
 update_last_checked: '2026-12-16T02:59:08Z'
-source_last_checked: '2026-12-16T14:15:39Z'
-official_body_last_checked: '2026-12-16T14:15:39Z'
+source_last_checked: '2026-12-16T19:53:18Z'
+official_body_last_checked: '2026-12-16T19:53:18Z'
 record_last_updated: '2026-12-16T02:59:08Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -87,6 +87,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-16T14:15:39Z'
+  url: https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-16T19:53:18Z'
   url: https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/
   status: captured-from-rss-feed
   body_captured: true
