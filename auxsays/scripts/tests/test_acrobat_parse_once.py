@@ -45,6 +45,7 @@ if str(_SCRIPTS) not in sys.path:
 
 import apply_consensus_to_records as acr  # noqa: E402
 from lib import davinci_release_line  # noqa: E402
+from lib.production_sources import source_of  # noqa: E402
 from patch_collectors import adobe_acrobat_community as ac  # noqa: E402
 from patch_collectors import base  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
@@ -270,7 +271,7 @@ def _required_kw(fn, name: str) -> bool:
 
 def part_ma(fx: _HealthFixture) -> None:
     print("\n-- M. method-health mutants each fail their guard --")
-    source = (_SCRIPTS / "apply_consensus_to_records.py").read_text(encoding="utf-8")
+    source = source_of("apply_consensus_to_records.py")
     root_line = "ROOT = Path(__file__).resolve().parents[1]"
     pinned = _mutate(source, root_line, f"ROOT = Path({str(_REPO / 'auxsays')!r})")
     check("M0 the variant loader can pin the module's root", pinned is not None)
@@ -479,7 +480,7 @@ def part_t(tmp: Path) -> None:
 
 def part_mt(tmp: Path) -> None:
     print("\n-- M. tracked-build mutants each fail their guard --")
-    source = (_SCRIPTS / "patch_collectors" / "adobe_acrobat_community.py").read_text(encoding="utf-8")
+    source = source_of("patch_collectors/adobe_acrobat_community.py")
     mutants = {
         "the run does not hand its list to the record": (
             "                record, context, captured_at, tracked_versions=tracked_versions)",
