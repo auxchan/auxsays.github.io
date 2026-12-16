@@ -114387,8 +114387,8 @@ evidence:
   match_basis: exact_version_alias
   matched_product_alias: acrobat reader
   applicability: adobe-acrobat-reader
-  counted: true
-  exclusion_reason: null
+  counted: false
+  exclusion_reason: not_a_real_issue_report
   issue_theme: unspecified Acrobat issue
   workflow_area: Acrobat workflow
   platform: unknown
