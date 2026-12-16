@@ -19,7 +19,7 @@ update_published_at: '2026-06-03T00:00:00Z'
 update_last_checked: '2026-06-03T05:20:18Z'
 source_last_checked: '2026-06-08T20:36:21Z'
 official_body_last_checked: '2026-06-08T20:36:21Z'
-record_last_updated: '2026-12-16T06:17:19.941079Z'
+record_last_updated: '2026-12-16T07:56:26.078820Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -230,4 +230,8 @@ practical_recommendations:
 - Test on copied projects before moving client work to this version.
 - Keep a known-good Resolve version available.
 source_freshness_note: ''
+update_channel_label: First stable release of the 21 line
+record_note: 'This page is the first stable release of the 21 line, which Blackmagic names "DaVinci Resolve 21".
+  It is spelled 21.0 here because the DaVinci Resolve 21 page covers the whole 21 line: reports that name the line
+  without an exact release. Reports counted here name this exact release.'
 ---

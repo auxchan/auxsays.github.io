@@ -138,6 +138,36 @@ def run() -> int:
     finally:
         adapter._fetch_json = original_fetch_json
 
+    # THE RELEASE DAY IS THE ONE THE VENDOR LISTS. `numericDate` is in the vendor's local time; read in
+    # UTC, an evening release landed on the next day (21.2: listed "04 Nov 2026", stored 2026-11-05).
+    evening = {"date": "04 Nov 2026", "numericDate": 1793840400000}  # 2026-11-05 01:00 UTC
+    check("an evening release keeps the day the vendor lists",
+          adapter._published_at(evening) == "2026-11-04T00:00:00Z", adapter._published_at(evening))
+    check("the listed day is declared as the date's basis",
+          adapter._published_at_with_basis(evening)[1] == adapter.PUBLISHED_AT_BASIS_LISTED,
+          repr(adapter._published_at_with_basis(evening)))
+    check("the official notes print the listed day too",
+          adapter._date_label(evening) == "2026-11-04", adapter._date_label(evening))
+    # The pair the vendor published for 21.2.1: listed "02 Dec 2026", 2026-12-02 08:00:10 UTC.
+    morning = {"date": "02 Dec 2026", "numericDate": "1796198410000"}
+    check("a release the timestamp already put on the listed day is unchanged",
+          adapter._published_at(morning) == "2026-12-02T00:00:00Z", adapter._published_at(morning))
+    unlisted = {"date": "", "numericDate": 1793840400000}
+    check("with no listed day the timestamp is read, and its basis says so",
+          adapter._published_at_with_basis(unlisted) == ("2026-11-05T00:00:00Z", adapter.PUBLISHED_AT_BASIS_TIMESTAMP),
+          repr(adapter._published_at_with_basis(unlisted)))
+    check("an unreadable listed day falls back to the timestamp",
+          adapter._published_at({"date": "31 Feb 2026", "numericDate": 1793840400000}) == "2026-11-05T00:00:00Z")
+    check("no day at all gives no date",
+          adapter._published_at_with_basis({"date": "", "numericDate": None}) == ("", ""))
+    record = adapter._record_from_download(source(False), {
+        "id": "evening", "name": "DaVinci Resolve Studio 21.2 Update", "platforms": ["Windows"],
+        "desc": "Update.", **evening}, "21.2", {"is_beta": False}, "https://example.invalid/downloads.json")
+    check("the record carries the listed day and its basis",
+          (record["published_at"], record["published_at_basis"]) == ("2026-11-04T00:00:00Z", "vendor_listed_date"),
+          repr((record["published_at"], record["published_at_basis"])))
+    check("the record's notes state the listed day", "Release date: 2026-11-04" in record["body"], record["body"])
+
     print()
     print("=" * 60)
     total = _PASS + _FAIL

@@ -15,11 +15,11 @@ update_source_url: https://www.blackmagicdesign.com/support/family/davinci-resol
 update_download_url: https://www.blackmagicdesign.com/event/davinciresolvedownload
 update_version: '21.2'
 update_logo_text: DAV
-update_published_at: '2026-11-05T00:00:00Z'
+update_published_at: '2026-11-04T00:00:00Z'
 update_last_checked: '2026-11-05T09:02:46Z'
 source_last_checked: '2026-12-15T02:49:26Z'
 official_body_last_checked: '2026-12-15T02:49:26Z'
-record_last_updated: '2026-11-05T09:02:46Z'
+record_last_updated: '2026-12-16T07:52:27Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source
@@ -55,7 +55,7 @@ consensus_report_weighting: equal_per_confirmed_report
 consensus_low_context_policy: excluded
 complaint_themes: []
 status_events:
-- at: '2026-11-05T00:00:00Z'
+- at: '2026-11-04T00:00:00Z'
   label: Published
   note: Official source entry detected.
 - at: '2026-11-05T09:02:58Z'
@@ -113,7 +113,7 @@ official_patch_notes_body: 'Official Blackmagic support-download entry: DaVinci 
 
   Channel: Stable
 
-  Release date: 2026-11-05
+  Release date: 2026-11-04
 
   Platforms listed: Mac OS X, Windows, Linux, Windows ARM
 

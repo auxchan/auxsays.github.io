@@ -1146,10 +1146,14 @@ def _record_coherence_fields(pid: str, ver: str, count: int, record: dict[str, A
         # This runs only at count > 0: with no reports the record is the vendor's first release.
         # `line_overlaps` is derived from the whole store in this same run (run_dry_run), so the
         # note's statement about reports also counted on an exact release is never a stale claim.
+        tracked = davinci_release_line.versions_on_disk(GENERATED_DIR)
         line_identity = davinci_release_line.identity_fields(
-            product_label, ver, davinci_release_line.versions_on_disk(GENERATED_DIR),
+            product_label, ver, tracked,
             shared=(line_overlaps or {}).get(str(ver).strip(), 0))
         fields.update(line_identity)
+        # "21.0" is the vendor's "DaVinci Resolve 21" stored under its full spelling beside the 21
+        # line page: the page says which release it is, and no report moves.
+        fields.update(davinci_release_line.first_release_fields(product_label, ver, tracked))
         if str(ver).strip() == "21":
             # "21" used to call itself "the stable DaVinci Resolve 21 release, published Apr 14,
             # 2026". Its 73 reports were posted between 2026-04-14 and 2026-10-30 and name no point
@@ -1169,8 +1173,10 @@ def _record_coherence_fields(pid: str, ver: str, count: int, record: dict[str, A
             if not line_identity:
                 # "21" with no point release under it is one exact update: the first release.
                 fields["update_channel_label"] = "Stable / Studio release"
+                # The day comes from the record: "Apr 14, 2026" was written here as a literal, and
+                # that was the public beta's date, not the release's (2026-06-03).
                 fields["description"] = (
-                    f"Published Apr 14, 2026. This page covers the stable {product_label} {ver} release. "
+                    f"{_published_phrase(record)}This page covers the stable {product_label} {ver} release. "
                     f"Public beta reports are excluded."
                 )
             # ARCHIVAL IS NOT OWNED HERE (AUX-065). This projection used to write
@@ -1268,6 +1274,16 @@ def _record_coherence_fields(pid: str, ver: str, count: int, record: dict[str, A
         }
 
     return {}
+
+
+def _published_phrase(record: dict[str, Any] | None) -> str:
+    """"Published Jun 3, 2026. " from the record's own `update_published_at`, or "" without one."""
+    day = str((record or {}).get("update_published_at") or "").strip()[:10]
+    try:
+        parsed = datetime.strptime(day, "%Y-%m-%d")
+    except ValueError:
+        return ""
+    return f"Published {parsed.strftime('%b')} {parsed.day}, {parsed.year}. "
 
 
 def _davinci_version_is_beta(version: str) -> bool:

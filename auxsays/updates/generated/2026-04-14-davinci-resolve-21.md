@@ -14,7 +14,7 @@ update_source_url: https://www.blackmagicdesign.com/media/release/20260414-01
 update_download_url: https://www.blackmagicdesign.com/event/davinciresolvedownload
 update_version: '21'
 update_logo_text: BMD
-update_published_at: '2026-04-14T00:00:00Z'
+update_published_at: '2026-06-03T00:00:00Z'
 update_last_checked: '2026-04-23T00:00:00Z'
 update_status: current
 update_feed_title: DaVinci Resolve 21
@@ -45,16 +45,16 @@ update_decision_body: 'No verdict yet: 49 user reports are matched to this relea
   relying on this update.'
 source_freshness_note: ''
 record_note: This page is the 21 release line, not one exact update. Its user reports were matched to "DaVinci Resolve
-  21" by the name of the line, so they can be about any release from 21 to 21.2.2. No report counted here is also
-  counted on an exact release's page, and a report known to name an exact release is not counted here. Beta reports
-  are excluded.
+  21" by the name of the line, so they can be about any release from 21 to 21.2.2. Its first stable release, which
+  Blackmagic also names "DaVinci Resolve 21", has its own page as 21.0. No report counted here is also counted on
+  an exact release's page, and a report known to name an exact release is not counted here. Beta reports are excluded.
 official_summary: 'DaVinci Resolve 21 is tracked here as the stable/Studio release line: user reports that name
   21 without a point release. Public beta reports are excluded.'
 consensus_report: '49 user reports found for DaVinci Resolve 21. Current reports mention render/export failures,
   startup or application crashes, and performance slowdowns. Current reports are Reddit-heavy, so production users
   should test before updating. Sources represented: r/davinciresolve.'
 status_events:
-- at: '2026-04-14T00:00:00Z'
+- at: '2026-06-03T00:00:00Z'
   label: Update released
   note: Official release became available.
 - at: '2026-04-23T00:00:00Z'
@@ -298,7 +298,7 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 evidence_last_checked: '2026-10-31T22:24:20Z'
-record_last_updated: '2026-12-16T06:17:14.791699Z'
+record_last_updated: '2026-12-16T07:56:22.743685Z'
 intelligence_stage: pilot
 evidence_samples:
 - source_name: r/davinciresolve

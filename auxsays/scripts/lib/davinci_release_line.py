@@ -209,6 +209,9 @@ def identity_fields(product_label: str, line: Any, versions: Iterable[Any],
     else:
         overlap = ("No report counted here is also counted on an exact release's page, and a report "
                    "known to name an exact release is not counted here.")
+    first = f"{line}.0"
+    first_page = (f" Its first stable release, which Blackmagic also names \"{name}\", has its own page "
+                  f"as {first}." if first in members else "")
     return {
         SCOPE_FIELD: SCOPE_RELEASE_LINE,
         "update_channel_label": f"Release line: {line} to {last}",
@@ -224,5 +227,45 @@ def identity_fields(product_label: str, line: Any, versions: Iterable[Any],
         "record_note": (
             f"This page is the {line} release line, not one exact update. Its user reports were "
             f"matched to \"{name}\" by the name of the line, so they can be about any release from "
-            f"{line} to {last}. {overlap} Beta reports are excluded."),
+            f"{line} to {last}.{first_page} {overlap} Beta reports are excluded."),
+    }
+
+
+def first_release_line(version: Any, versions: Iterable[Any]) -> str:
+    """The line whose FIRST release this record is, written in full ("21.0" -> "21"), or "".
+
+    Blackmagic names a line's first release with the bare number ("DaVinci Resolve 21", 2026-06-03).
+    For line 20 one record is both that release and the line page. For line 21 the first release
+    was stored under the spelling "21.0", beside a "21" record that became the release-line page, so
+    the same vendor release has two names here. Only an "N.0" record whose bare "N" record is a
+    release line (it has point releases) is that case; nothing is folded and no row moves.
+    """
+    match = re.fullmatch(r"(\d{1,3})\.0", str(version or "").strip())
+    if not match:
+        return ""
+    line = match.group(1)
+    tracked = {str(v or "").strip() for v in versions}
+    if line not in tracked or not is_release_line(line, tracked):
+        return ""
+    return line
+
+
+def first_release_fields(product_label: str, version: Any, versions: Iterable[Any]) -> dict[str, Any]:
+    """The record fields that label an "N.0" record as the first stable release of line N, or {}.
+
+    The labelling resolves the two names without moving a report: this page keeps the reports that
+    name the release exactly, and says which vendor release it is and where the line's page is."""
+    versions = list(versions)
+    line = first_release_line(version, versions)
+    if not line:
+        return {}
+    version = str(version).strip()
+    name = f"{product_label} {line}"
+    return {
+        "update_channel_label": f"First stable release of the {line} line",
+        "record_note": (
+            f"This page is the first stable release of the {line} line, which Blackmagic names "
+            f"\"{name}\". It is spelled {version} here because the {name} page covers the whole "
+            f"{line} line: reports that name the line without an exact release. Reports counted "
+            f"here name this exact release."),
     }

@@ -283,6 +283,53 @@ def _require_published(record: dict[str, Any]) -> str:
     return published
 
 
+# An adapter that reads its date from the vendor's own LISTED day says so in `published_at_basis`.
+# Only such a date may correct a stored one on refresh: a date read from a timestamp, a feed or a
+# page heading is not stated by the vendor as the release day, so it never moves a published record.
+LISTED_DATE_BASIS = "vendor_listed_date"
+RELEASE_EVENT_LABELS = frozenset({"Published", "Update released"})
+_RELEASE_DATE_LINE = "Release date: "
+
+
+def correct_publication_date(front: dict[str, Any], published: Any) -> dict[str, str] | None:
+    """Move a record's publication date to ``published`` in every place the writer put it.
+
+    Returns ``{"from": old_day, "to": new_day}`` when ``front`` changed, None when it already held
+    that day. Three places carry the day, and they must not disagree:
+      * ``update_published_at``;
+      * the release event in ``status_events`` (label Published or Update released, at the old day);
+      * the official notes' own "Release date: <day>" line, ONLY when it states the old day.
+    Neither the filename nor the permalink moves: the permalink is explicit, the filename is quoted
+    by audit receipts, and ``_matching_existing_path`` finds the record by identity, not by name.
+    """
+    new = str(published or "").strip()
+    problem = publication_date_problem({"published_at": new})
+    if problem:
+        raise InvalidPublicationDate(f"refusing to correct a publication date to {new!r}: {problem}")
+    new_day = new[:10]
+    old = str(front.get("update_published_at") or "").strip()
+    old_day = old[:10]
+    if old_day == new_day:
+        return None
+    front["update_published_at"] = f"{new_day}T00:00:00Z"
+    events = front.get("status_events")
+    if isinstance(events, list) and old_day:
+        for event in events:
+            if (isinstance(event, dict) and str(event.get("label") or "") in RELEASE_EVENT_LABELS
+                    and str(event.get("at") or "")[:10] == old_day):
+                event["at"] = f"{new_day}T00:00:00Z"
+                break
+    body = front.get("official_patch_notes_body")
+    if isinstance(body, str) and old_day:
+        lines = body.split("\n")
+        for index, line in enumerate(lines):
+            if line.strip() == _RELEASE_DATE_LINE + old_day:
+                lines[index] = line.replace(old_day, new_day)
+                front["official_patch_notes_body"] = "\n".join(lines)
+                break
+    return {"from": old_day, "to": new_day}
+
+
 def output_path(output_dir: Path, record: dict[str, Any]) -> Path:
     published = _require_published(record)
     date_slug = published[:10]
@@ -638,6 +685,12 @@ def refresh_existing_record(path: Path, record: dict[str, Any]) -> tuple[Path, s
     if incoming_download_url and not existing.get("update_download_url"):
         existing["update_download_url"] = incoming_download_url
         material_changed = True
+
+    # A date the vendor LISTS corrects the stored one (Blackmagic stored 8 releases one day late by
+    # reading its timestamp in UTC). Any other basis, or none, never moves a published date.
+    if str(record.get("published_at_basis") or "") == LISTED_DATE_BASIS and record.get("published_at"):
+        if correct_publication_date(existing, record.get("published_at")):
+            material_changed = True
 
     if incoming_body:
         if str(existing.get("official_patch_notes_body") or "").strip() != incoming_body:

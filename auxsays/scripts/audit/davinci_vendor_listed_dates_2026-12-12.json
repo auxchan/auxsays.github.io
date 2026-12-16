@@ -1,0 +1,1632 @@
+{
+ "description": "The day Blackmagic LISTS for each DaVinci Resolve release in its public support-downloads JSON (the `date` field, e.g. \"04 Nov 2026\"), as read on 2026-12-12 from the endpoint the official lane polls. Facts only: release name, entry id, listed day. Input to migrate_davinci_release_dates.py; no vendor prose.",
+ "endpoint": "https://www.blackmagicdesign.com/api/support/us/downloads.json",
+ "read_on": "2026-12-12",
+ "versions": {
+  "10.1.5": {
+   "listed": "2014-05-09",
+   "entries": [
+    {
+     "id": "69c2e474f9994d7cbac255b3e20aabb9",
+     "name": "DaVinci Resolve 10.1.5",
+     "listed": "09 May 2014"
+    }
+   ]
+  },
+  "11": {
+   "listed": "2014-08-05",
+   "entries": [
+    {
+     "id": "bbbe837a0e804a139d32c66cb0e8ef15",
+     "name": "DaVinci Resolve 11",
+     "listed": "05 Aug 2014"
+    }
+   ]
+  },
+  "11.1": {
+   "listed": "2014-10-02",
+   "entries": [
+    {
+     "id": "a3270e16f79344238dcb0b234e390340",
+     "name": "DaVinci Resolve 11.1",
+     "listed": "02 Oct 2014"
+    }
+   ]
+  },
+  "11.1.1": {
+   "listed": "2014-10-31",
+   "entries": [
+    {
+     "id": "89764227ded74953a1da7aae95d38fa1",
+     "name": "DaVinci Resolve 11.1.1",
+     "listed": "31 Oct 2014"
+    }
+   ]
+  },
+  "11.1.2": {
+   "listed": "2014-12-04",
+   "entries": [
+    {
+     "id": "027c9883634941809b01f95c305d7eb3",
+     "name": "DaVinci Resolve 11.1.2",
+     "listed": "04 Dec 2014"
+    }
+   ]
+  },
+  "11.1.3": {
+   "listed": "2014-12-10",
+   "entries": [
+    {
+     "id": "02d335762390456fb15bf968df608dd6",
+     "name": "DaVinci Resolve 11.1.3",
+     "listed": "10 Dec 2014"
+    }
+   ]
+  },
+  "11.2": {
+   "listed": "2015-02-04",
+   "entries": [
+    {
+     "id": "2f234fd893c14f44bfdbf16032d02b07",
+     "name": "DaVinci Resolve 11.2",
+     "listed": "04 Feb 2015"
+    }
+   ]
+  },
+  "11.2.1": {
+   "listed": "2015-02-12",
+   "entries": [
+    {
+     "id": "ac2c6e7981394d13b810de516ef5a0f4",
+     "name": "DaVinci Resolve 11.2.1",
+     "listed": "12 Feb 2015"
+    }
+   ]
+  },
+  "11.3": {
+   "listed": "2015-03-30",
+   "entries": [
+    {
+     "id": "20c6693acb2b4cd598cf64c69057106f",
+     "name": "DaVinci Resolve 11.3",
+     "listed": "30 Mar 2015"
+    }
+   ]
+  },
+  "11.3.1": {
+   "listed": "2015-05-15",
+   "entries": [
+    {
+     "id": "f0f3dc19484a474982cc6f8aab7cc923",
+     "name": "DaVinci Resolve 11.3.1",
+     "listed": "15 May 2015"
+    }
+   ]
+  },
+  "12.0": {
+   "listed": "2015-09-11",
+   "entries": [
+    {
+     "id": "5e3b5057ee464cfdaf2f50011245aa3a",
+     "name": "DaVinci Resolve 12.0",
+     "listed": "11 Sep 2015"
+    }
+   ]
+  },
+  "12.0.1": {
+   "listed": "2015-09-24",
+   "entries": [
+    {
+     "id": "46b1cde2f8354268a90a352218ab8d8b",
+     "name": "DaVinci Resolve 12.0.1",
+     "listed": "24 Sep 2015"
+    }
+   ]
+  },
+  "12.1": {
+   "listed": "2015-11-12",
+   "entries": [
+    {
+     "id": "6c8eb04e8aa14e32b9d534c249f9ddde",
+     "name": "DaVinci Resolve 12.1 Update",
+     "listed": "12 Nov 2015"
+    }
+   ]
+  },
+  "12.2": {
+   "listed": "2015-12-23",
+   "entries": [
+    {
+     "id": "fd1414205ab74cf2a762c19cda75f220",
+     "name": "DaVinci Resolve 12.2 Update",
+     "listed": "23 Dec 2015"
+    }
+   ]
+  },
+  "12.3.1": {
+   "listed": "2016-02-10",
+   "entries": [
+    {
+     "id": "7be39a1e1bff4e2ab04e7e33c3c40e0d",
+     "name": "DaVinci Resolve 12.3.1 Update",
+     "listed": "10 Feb 2016"
+    }
+   ]
+  },
+  "12.3.2": {
+   "listed": "2016-03-18",
+   "entries": [
+    {
+     "id": "4665e0475c3647ca9a212ba2dac6f5d6",
+     "name": "DaVinci Resolve 12.3.2 Update",
+     "listed": "18 Mar 2016"
+    }
+   ]
+  },
+  "12.5": {
+   "listed": "2016-06-08",
+   "entries": [
+    {
+     "id": "73ce205e829c47ad86bd2be43cd3d7fd",
+     "name": "DaVinci Resolve 12.5",
+     "listed": "08 Jun 2016"
+    }
+   ]
+  },
+  "12.5.1": {
+   "listed": "2016-08-11",
+   "entries": [
+    {
+     "id": "951f064fdf2544f686f82d4fab96c86d",
+     "name": "DaVinci Resolve 12.5.1",
+     "listed": "11 Aug 2016"
+    }
+   ]
+  },
+  "12.5.2": {
+   "listed": "2016-09-09",
+   "entries": [
+    {
+     "id": "d68f650fbd0d4123a88e389517f440df",
+     "name": "DaVinci Resolve 12.5.2 Update",
+     "listed": "09 Sep 2016"
+    }
+   ]
+  },
+  "12.5.3": {
+   "listed": "2016-10-28",
+   "entries": [
+    {
+     "id": "16aba80b65694ef48ff970ecff25e53c",
+     "name": "DaVinci Resolve 12.5.3 Update",
+     "listed": "28 Oct 2016"
+    }
+   ]
+  },
+  "12.5.4": {
+   "listed": "2016-12-14",
+   "entries": [
+    {
+     "id": "d81f69b472944e79bd5c692b83ff62f6",
+     "name": "DaVinci Resolve 12.5.4 Update",
+     "listed": "14 Dec 2016"
+    }
+   ]
+  },
+  "12.5.5": {
+   "listed": "2017-03-02",
+   "entries": [
+    {
+     "id": "197ab30bbd95468c984e7ededfca0342",
+     "name": "DaVinci Resolve 12.5.5 Update",
+     "listed": "02 Mar 2017"
+    }
+   ]
+  },
+  "12.5.6": {
+   "listed": "2017-06-16",
+   "entries": [
+    {
+     "id": "f29ac9e712ca40c08b4a273dd92c3288",
+     "name": "DaVinci Resolve 12.5.6 Update",
+     "listed": "16 Jun 2017"
+    }
+   ]
+  },
+  "14": {
+   "listed": "2017-09-08",
+   "entries": [
+    {
+     "id": "b52ec56608da472e8ba74772333a7f30",
+     "name": "DaVinci Resolve 14",
+     "listed": "08 Sep 2017"
+    }
+   ]
+  },
+  "14.0.1": {
+   "listed": "2017-10-06",
+   "entries": [
+    {
+     "id": "d8e08f30e6d340aaac37fedde2c2e93a",
+     "name": "DaVinci Resolve 14.0.1",
+     "listed": "06 Oct 2017"
+    }
+   ]
+  },
+  "14.1": {
+   "listed": "2017-11-13",
+   "entries": [
+    {
+     "id": "702f18bf874d480d8dc79e626b7ba9bf",
+     "name": "DaVinci Resolve 14.1",
+     "listed": "13 Nov 2017"
+    }
+   ]
+  },
+  "14.1.1": {
+   "listed": "2017-11-23",
+   "entries": [
+    {
+     "id": "1d629fdc2958483fbfde564e8f046175",
+     "name": "DaVinci Resolve 14.1.1",
+     "listed": "23 Nov 2017"
+    }
+   ]
+  },
+  "14.2": {
+   "listed": "2017-12-15",
+   "entries": [
+    {
+     "id": "f1fca132cca74aaebc4e588a52b5a755",
+     "name": "DaVinci Resolve 14.2",
+     "listed": "15 Dec 2017"
+    }
+   ]
+  },
+  "14.2.1": {
+   "listed": "2018-01-23",
+   "entries": [
+    {
+     "id": "b25ce87a99b54cf9ae275c18e3308ae3",
+     "name": "DaVinci Resolve 14.2.1",
+     "listed": "23 Jan 2018"
+    }
+   ]
+  },
+  "14.3": {
+   "listed": "2018-02-02",
+   "entries": [
+    {
+     "id": "fcfd3157e46444cbb3ed228d314167d2",
+     "name": "DaVinci Resolve 14.3",
+     "listed": "02 Feb 2018"
+    }
+   ]
+  },
+  "14.3.1": {
+   "listed": "2018-07-06",
+   "entries": [
+    {
+     "id": "773db712738f48c3a893e96d6c77253f",
+     "name": "DaVinci Resolve 14.3.1",
+     "listed": "06 Jul 2018"
+    }
+   ]
+  },
+  "15": {
+   "listed": "2018-08-13",
+   "entries": [
+    {
+     "id": "35b880b441b54e0cba6669dca7e93779",
+     "name": "DaVinci Resolve 15",
+     "listed": "13 Aug 2018"
+    }
+   ]
+  },
+  "15.0.1": {
+   "listed": "2018-09-03",
+   "entries": [
+    {
+     "id": "c1bef0ae9882495ebc1a87eb845d3249",
+     "name": "DaVinci Resolve 15.0.1",
+     "listed": "03 Sep 2018"
+    }
+   ]
+  },
+  "15.1": {
+   "listed": "2018-09-18",
+   "entries": [
+    {
+     "id": "3fdf6df340d4452888328ae46ad17e3e",
+     "name": "DaVinci Resolve 15.1",
+     "listed": "18 Sep 2018"
+    }
+   ]
+  },
+  "15.1.1": {
+   "listed": "2018-09-27",
+   "entries": [
+    {
+     "id": "ae1a13678d4443a8b4c72b56e787afe8",
+     "name": "DaVinci Resolve 15.1.1",
+     "listed": "27 Sep 2018"
+    }
+   ]
+  },
+  "15.1.2": {
+   "listed": "2018-10-16",
+   "entries": [
+    {
+     "id": "cc533de875ed48219f3095a72a0b75b6",
+     "name": "DaVinci Resolve 15.1.2",
+     "listed": "16 Oct 2018"
+    }
+   ]
+  },
+  "15.2": {
+   "listed": "2018-11-14",
+   "entries": [
+    {
+     "id": "cbb06ad3149f470ca07b943485c7ccc4",
+     "name": "DaVinci Resolve 15.2",
+     "listed": "14 Nov 2018"
+    }
+   ]
+  },
+  "15.2.1": {
+   "listed": "2018-11-29",
+   "entries": [
+    {
+     "id": "ce1aad63c1d54244b81dd2c892f6b18c",
+     "name": "DaVinci Resolve 15.2.1",
+     "listed": "29 Nov 2018"
+    }
+   ]
+  },
+  "15.2.2": {
+   "listed": "2018-12-13",
+   "entries": [
+    {
+     "id": "09b6a86402cd4892b29b33da6eb8075e",
+     "name": "DaVinci Resolve 15.2.2",
+     "listed": "13 Dec 2018"
+    }
+   ]
+  },
+  "15.2.3": {
+   "listed": "2019-01-24",
+   "entries": [
+    {
+     "id": "b9f352753ebe4cc5a74005e2d053263c",
+     "name": "DaVinci Resolve 15.2.3",
+     "listed": "24 Jan 2019"
+    }
+   ]
+  },
+  "15.2.4": {
+   "listed": "2019-02-12",
+   "entries": [
+    {
+     "id": "360e097c9f9346f2a632825811653354",
+     "name": "DaVinci Resolve 15.2.4",
+     "listed": "12 Feb 2019"
+    }
+   ]
+  },
+  "15.3": {
+   "listed": "2019-03-07",
+   "entries": [
+    {
+     "id": "a045e94a7e20491da82c329c073db8ad",
+     "name": "DaVinci Resolve 15.3",
+     "listed": "07 Mar 2019"
+    }
+   ]
+  },
+  "15.3.1": {
+   "listed": "2019-04-05",
+   "entries": [
+    {
+     "id": "d0f9756f05c54b85b78ed05f914d519f",
+     "name": "DaVinci Resolve 15.3.1",
+     "listed": "05 Apr 2019"
+    },
+    {
+     "id": "ad0d8a39dedf419e8beef4a500d83d66",
+     "name": "DaVinci Resolve Studio 15.3.1",
+     "listed": "05 Apr 2019"
+    }
+   ]
+  },
+  "16": {
+   "listed": "2019-08-09",
+   "entries": [
+    {
+     "id": "e1bbdde6da4544869c27b6f43c4f189b",
+     "name": "DaVinci Resolve 16",
+     "listed": "09 Aug 2019"
+    },
+    {
+     "id": "33c81e3bd69a417c848f1324b7ffab32",
+     "name": "DaVinci Resolve Studio 16",
+     "listed": "09 Aug 2019"
+    }
+   ]
+  },
+  "16.1": {
+   "listed": "2019-10-18",
+   "entries": [
+    {
+     "id": "986538a6700f47c18b74e5aeef3cbe22",
+     "name": "DaVinci Resolve 16.1",
+     "listed": "18 Oct 2019"
+    },
+    {
+     "id": "1649a7027eed41a1a7633e0dd348195c",
+     "name": "DaVinci Resolve Studio 16.1",
+     "listed": "18 Oct 2019"
+    }
+   ]
+  },
+  "16.1.1": {
+   "listed": "2019-10-31",
+   "entries": [
+    {
+     "id": "8913c99dcbc54385be36869097625f59",
+     "name": "DaVinci Resolve 16.1.1",
+     "listed": "31 Oct 2019"
+    },
+    {
+     "id": "2d8aac8091894fba96588e0ca3769ae3",
+     "name": "DaVinci Resolve Studio 16.1.1",
+     "listed": "31 Oct 2019"
+    }
+   ]
+  },
+  "16.1.2": {
+   "listed": "2019-12-17",
+   "entries": [
+    {
+     "id": "b1a3003d5de043f0b55a2643122a04cd",
+     "name": "DaVinci Resolve 16.1.2 Update",
+     "listed": "17 Dec 2019"
+    },
+    {
+     "id": "664b754e19f04eb5afee5cbe034d0594",
+     "name": "DaVinci Resolve Studio 16.1.2",
+     "listed": "17 Dec 2019"
+    }
+   ]
+  },
+  "16.2": {
+   "listed": "2020-03-06",
+   "entries": [
+    {
+     "id": "541dcc07043142f5a206e824793ddcfb",
+     "name": "DaVinci Resolve 16.2 Update",
+     "listed": "06 Mar 2020"
+    },
+    {
+     "id": "00e0eb2c5ab94938a1e7088e17b35725",
+     "name": "DaVinci Resolve Studio 16.2",
+     "listed": "06 Mar 2020"
+    }
+   ]
+  },
+  "16.2.1": {
+   "listed": "2020-04-21",
+   "entries": [
+    {
+     "id": "9c33712d470a410eb10f8aec7563349c",
+     "name": "DaVinci Resolve 16.2.1 Update",
+     "listed": "21 Apr 2020"
+    },
+    {
+     "id": "d1150f02c49746d3b9ab51c918db6ebd",
+     "name": "DaVinci Resolve Studio 16.2.1 Update",
+     "listed": "21 Apr 2020"
+    }
+   ]
+  },
+  "16.2.2": {
+   "listed": "2020-05-19",
+   "entries": [
+    {
+     "id": "e08ed2afbb814210ab684bad75ed7161",
+     "name": "DaVinci Resolve 16.2.2 Update",
+     "listed": "19 May 2020"
+    },
+    {
+     "id": "0e4dea31c5114b13a5f0d362c6902ed7",
+     "name": "DaVinci Resolve Studio 16.2.2 Update",
+     "listed": "19 May 2020"
+    }
+   ]
+  },
+  "16.2.3": {
+   "listed": "2020-06-18",
+   "entries": [
+    {
+     "id": "cc08f931caa04c1ebf015a93435b7047",
+     "name": "DaVinci Resolve 16.2.3 Update",
+     "listed": "18 Jun 2020"
+    },
+    {
+     "id": "ca91eb636f944eb2b7ff65ee56db41e5",
+     "name": "DaVinci Resolve Studio 16.2.3 Update",
+     "listed": "18 Jun 2020"
+    }
+   ]
+  },
+  "16.2.4": {
+   "listed": "2020-07-15",
+   "entries": [
+    {
+     "id": "502b3df4daa24191ae2c2cb9c65cfaf3",
+     "name": "DaVinci Resolve 16.2.4 Update",
+     "listed": "15 Jul 2020"
+    },
+    {
+     "id": "7841ff08dfbd43d4af5e30e3b39eae10",
+     "name": "DaVinci Resolve Studio 16.2.4 Update",
+     "listed": "15 Jul 2020"
+    }
+   ]
+  },
+  "16.2.5": {
+   "listed": "2020-07-31",
+   "entries": [
+    {
+     "id": "8575c2788fd1418fb00a0de3a4dfae45",
+     "name": "DaVinci Resolve 16.2.5 Update",
+     "listed": "31 Jul 2020"
+    },
+    {
+     "id": "39703bbbf19e45be99798a2006e1eb24",
+     "name": "DaVinci Resolve Studio 16.2.5 Update",
+     "listed": "31 Jul 2020"
+    }
+   ]
+  },
+  "16.2.6": {
+   "listed": "2020-08-27",
+   "entries": [
+    {
+     "id": "b1101ea04e3e48c896268cbee0a0d1f4",
+     "name": "DaVinci Resolve 16.2.6 Update",
+     "listed": "27 Aug 2020"
+    },
+    {
+     "id": "fae1e2e2814349c4a85e7b479db0c22c",
+     "name": "DaVinci Resolve Studio 16.2.6 Update",
+     "listed": "27 Aug 2020"
+    }
+   ]
+  },
+  "16.2.7": {
+   "listed": "2020-09-17",
+   "entries": [
+    {
+     "id": "b86a2a4c7a3b4ebfafcc6765f7e3d3a5",
+     "name": "DaVinci Resolve 16.2.7 Update",
+     "listed": "17 Sep 2020"
+    },
+    {
+     "id": "38c28b76d99b4906ae0e5d51e4952ebc",
+     "name": "DaVinci Resolve Studio 16.2.7 Update",
+     "listed": "17 Sep 2020"
+    }
+   ]
+  },
+  "16.2.8": {
+   "listed": "2020-11-25",
+   "entries": [
+    {
+     "id": "0221c32a73844413bc0b1ec35686a4d3",
+     "name": "DaVinci Resolve 16.2.8 Update",
+     "listed": "25 Nov 2020"
+    },
+    {
+     "id": "7e8656e2d76240ef8923609655d70fb6",
+     "name": "DaVinci Resolve Studio 16.2.8 Update",
+     "listed": "25 Nov 2020"
+    }
+   ]
+  },
+  "17": {
+   "listed": "2021-02-25",
+   "entries": [
+    {
+     "id": "0f1ff6f1e22b49b4af7e7807a5270d2a",
+     "name": "DaVinci Resolve 17",
+     "listed": "25 Feb 2021"
+    },
+    {
+     "id": "a479b83a85f54a8eba4c26acaa878235",
+     "name": "DaVinci Resolve Studio 17",
+     "listed": "25 Feb 2021"
+    }
+   ]
+  },
+  "17.1": {
+   "listed": "2021-03-10",
+   "entries": [
+    {
+     "id": "ab039752f18e48fd8240d00059bfab51",
+     "name": "DaVinci Resolve 17.1 Update",
+     "listed": "10 Mar 2021"
+    },
+    {
+     "id": "568b91dde8e94375834d7fd65f4f8046",
+     "name": "DaVinci Resolve Studio 17.1 Update",
+     "listed": "10 Mar 2021"
+    }
+   ]
+  },
+  "17.1.1": {
+   "listed": "2021-03-31",
+   "entries": [
+    {
+     "id": "900d8178f70548e995aecec2a239722d",
+     "name": "DaVinci Resolve 17.1.1 Update",
+     "listed": "31 Mar 2021"
+    },
+    {
+     "id": "697bfa693faa49fbb785b2aedb584a8b",
+     "name": "DaVinci Resolve Studio 17.1.1 Update",
+     "listed": "31 Mar 2021"
+    }
+   ]
+  },
+  "17.2": {
+   "listed": "2021-05-12",
+   "entries": [
+    {
+     "id": "0431af121c6242c3b3a08f8846d16eac",
+     "name": "DaVinci Resolve 17.2 Update",
+     "listed": "12 May 2021"
+    },
+    {
+     "id": "2e107aba152744e0aa77ad3fb9d25986",
+     "name": "DaVinci Resolve Studio 17.2 Update",
+     "listed": "12 May 2021"
+    }
+   ]
+  },
+  "17.2.1": {
+   "listed": "2021-06-02",
+   "entries": [
+    {
+     "id": "7bdd5d639e6b408ea98ac17504ff94f7",
+     "name": "DaVinci Resolve 17.2.1 Update",
+     "listed": "02 Jun 2021"
+    },
+    {
+     "id": "11f9b23f14824fd781ab56411706df8a",
+     "name": "DaVinci Resolve Studio 17.2.1 Update",
+     "listed": "02 Jun 2021"
+    }
+   ]
+  },
+  "17.2.2": {
+   "listed": "2021-07-01",
+   "entries": [
+    {
+     "id": "2a90e4eb5701488b918bd3dd86d9e4e8",
+     "name": "DaVinci Resolve 17.2.2 Update",
+     "listed": "01 Jul 2021"
+    },
+    {
+     "id": "2ce2120562af480988763bc202675380",
+     "name": "DaVinci Resolve Studio 17.2.2 Update",
+     "listed": "01 Jul 2021"
+    }
+   ]
+  },
+  "17.3": {
+   "listed": "2021-08-20",
+   "entries": [
+    {
+     "id": "8f1bf6e1fc9641718a32d2ba1e2cf161",
+     "name": "DaVinci Resolve 17.3 Update",
+     "listed": "20 Aug 2021"
+    },
+    {
+     "id": "a1684f702b364371a199e6a57cef3341",
+     "name": "DaVinci Resolve Studio 17.3 Update",
+     "listed": "20 Aug 2021"
+    }
+   ]
+  },
+  "17.3.1": {
+   "listed": "2021-09-02",
+   "entries": [
+    {
+     "id": "9b741d4378b44ec0adb0cecc81c4bf50",
+     "name": "DaVinci Resolve 17.3.1 Update",
+     "listed": "02 Sep 2021"
+    },
+    {
+     "id": "2ddeb7100f9a4de2a61e929f6c8a1cad",
+     "name": "DaVinci Resolve Studio 17.3.1 Update",
+     "listed": "02 Sep 2021"
+    }
+   ]
+  },
+  "17.3.2": {
+   "listed": "2021-10-08",
+   "entries": [
+    {
+     "id": "c1361dfd464245e6a8a20fb263e2a505",
+     "name": "DaVinci Resolve 17.3.2 Update",
+     "listed": "08 Oct 2021"
+    },
+    {
+     "id": "e8b376651a8d4f1fb7bb18167325fb7f",
+     "name": "DaVinci Resolve Studio 17.3.2 Update",
+     "listed": "08 Oct 2021"
+    }
+   ]
+  },
+  "17.4": {
+   "listed": "2021-10-22",
+   "entries": [
+    {
+     "id": "ed81e8020bc547d2ba0e494e70351fd9",
+     "name": "DaVinci Resolve 17.4 Update",
+     "listed": "22 Oct 2021"
+    },
+    {
+     "id": "7298eb09969748e59c8a2cb64062fe72",
+     "name": "DaVinci Resolve Studio 17.4 Update",
+     "listed": "22 Oct 2021"
+    }
+   ]
+  },
+  "17.4.1": {
+   "listed": "2021-10-29",
+   "entries": [
+    {
+     "id": "7421f21592e34ea3ab84b448ab51a666",
+     "name": "DaVinci Resolve 17.4.1 Update",
+     "listed": "29 Oct 2021"
+    },
+    {
+     "id": "7075d0fb12d6433ea88a0ab56c2b2a3d",
+     "name": "DaVinci Resolve Studio 17.4.1 Update",
+     "listed": "29 Oct 2021"
+    }
+   ]
+  },
+  "17.4.2": {
+   "listed": "2021-11-17",
+   "entries": [
+    {
+     "id": "8117e283c9434517ab20fe8cb4c9e224",
+     "name": "DaVinci Resolve 17.4.2 Update",
+     "listed": "17 Nov 2021"
+    },
+    {
+     "id": "26a943b801de46b8b330d6cd939d8f1f",
+     "name": "DaVinci Resolve Studio 17.4.2 Update",
+     "listed": "17 Nov 2021"
+    }
+   ]
+  },
+  "17.4.3": {
+   "listed": "2021-12-21",
+   "entries": [
+    {
+     "id": "263d62f31cbb49e0868005059abcb0c9",
+     "name": "DaVinci Resolve 17.4.3 Update",
+     "listed": "21 Dec 2021"
+    },
+    {
+     "id": "a29cf086ee72457e96b8c2ae586a3e00",
+     "name": "DaVinci Resolve Studio 17.4.3 Update",
+     "listed": "21 Dec 2021"
+    }
+   ]
+  },
+  "17.4.4": {
+   "listed": "2022-02-16",
+   "entries": [
+    {
+     "id": "4d6659a04e9d417a88a7494de5933fb3",
+     "name": "DaVinci Resolve 17.4.4 Update",
+     "listed": "16 Feb 2022"
+    },
+    {
+     "id": "ab07279b0b07494e808668038145c494",
+     "name": "DaVinci Resolve Studio 17.4.4 Update",
+     "listed": "16 Feb 2022"
+    }
+   ]
+  },
+  "17.4.5": {
+   "listed": "2022-03-07",
+   "entries": [
+    {
+     "id": "140b83a93ad44db09b0ac79693316ce2",
+     "name": "DaVinci Resolve 17.4.5 Update",
+     "listed": "07 Mar 2022"
+    },
+    {
+     "id": "2b00b01bcac44d73b4b20616e0800417",
+     "name": "DaVinci Resolve Studio 17.4.5 Update",
+     "listed": "07 Mar 2022"
+    }
+   ]
+  },
+  "17.4.6": {
+   "listed": "2022-03-29",
+   "entries": [
+    {
+     "id": "95925530c5fd4572a47debdcdc2e3f23",
+     "name": "DaVinci Resolve 17.4.6 Update",
+     "listed": "29 Mar 2022"
+    },
+    {
+     "id": "acf4e4c3c28040cca505e69a365d42a0",
+     "name": "DaVinci Resolve Studio 17.4.6 Update",
+     "listed": "29 Mar 2022"
+    }
+   ]
+  },
+  "18": {
+   "listed": "2022-07-20",
+   "entries": [
+    {
+     "id": "42fbd7d69ded40109a21d738cf99f648",
+     "name": "DaVinci Resolve 18",
+     "listed": "20 Jul 2022"
+    },
+    {
+     "id": "feb2e2ace23b48ccbd1b7f1b73f24760",
+     "name": "DaVinci Resolve Studio 18",
+     "listed": "20 Jul 2022"
+    }
+   ]
+  },
+  "18.0.1": {
+   "listed": "2022-07-26",
+   "entries": [
+    {
+     "id": "8656a557554d47a0a6d90ff47e65f009",
+     "name": "DaVinci Resolve 18.0.1 Update",
+     "listed": "26 Jul 2022"
+    },
+    {
+     "id": "6fe65a9e3ccb48e6be7e4db7d1d9866f",
+     "name": "DaVinci Resolve Studio 18.0.1 Update",
+     "listed": "26 Jul 2022"
+    }
+   ]
+  },
+  "18.0.2": {
+   "listed": "2022-09-07",
+   "entries": [
+    {
+     "id": "f2f8d081973346149eeb203b4d6b9137",
+     "name": "DaVinci Resolve 18.0.2 Update",
+     "listed": "07 Sep 2022"
+    },
+    {
+     "id": "5a1d26b868fe40f9b638ae97ee664a56",
+     "name": "DaVinci Resolve Studio 18.0.2 Update",
+     "listed": "07 Sep 2022"
+    }
+   ]
+  },
+  "18.0.3": {
+   "listed": "2022-09-15",
+   "entries": [
+    {
+     "id": "92653fd9942e442695463be9674da459",
+     "name": "DaVinci Resolve 18.0.3 Update",
+     "listed": "15 Sep 2022"
+    },
+    {
+     "id": "ea3baefaf9af4dc69a8635b85736048d",
+     "name": "DaVinci Resolve Studio 18.0.3 Update",
+     "listed": "15 Sep 2022"
+    }
+   ]
+  },
+  "18.0.4": {
+   "listed": "2022-09-30",
+   "entries": [
+    {
+     "id": "7928abd40a20409b80c48d3d9617a37d",
+     "name": "DaVinci Resolve 18.0.4 Update",
+     "listed": "30 Sep 2022"
+    },
+    {
+     "id": "f230917b91a74d17b1e4ece25c284dbe",
+     "name": "DaVinci Resolve Studio 18.0.4 Update",
+     "listed": "30 Sep 2022"
+    }
+   ]
+  },
+  "18.1": {
+   "listed": "2022-11-11",
+   "entries": [
+    {
+     "id": "ce671c375b4d48e2bf9dc5fb422aa9c9",
+     "name": "DaVinci Resolve 18.1 Update",
+     "listed": "11 Nov 2022"
+    },
+    {
+     "id": "2ff9be8a1a9c4082b1fe977133816b6a",
+     "name": "DaVinci Resolve Studio 18.1 Update",
+     "listed": "11 Nov 2022"
+    }
+   ]
+  },
+  "18.1.1": {
+   "listed": "2022-11-23",
+   "entries": [
+    {
+     "id": "e96d9d4b09a44023af2a64d578784e86",
+     "name": "DaVinci Resolve 18.1.1 Update",
+     "listed": "23 Nov 2022"
+    },
+    {
+     "id": "b7130ebf043448368dbd1ea1be93888d",
+     "name": "DaVinci Resolve Studio 18.1.1 Update",
+     "listed": "23 Nov 2022"
+    }
+   ]
+  },
+  "18.1.2": {
+   "listed": "2022-12-22",
+   "entries": [
+    {
+     "id": "61d147a8c84d457f983a0d1b3411e3ce",
+     "name": "DaVinci Resolve 18.1.2 Update",
+     "listed": "22 Dec 2022"
+    },
+    {
+     "id": "7a1a0b5ffaf34f9588fd46683d40da75",
+     "name": "DaVinci Resolve Studio 18.1.2 Update",
+     "listed": "22 Dec 2022"
+    }
+   ]
+  },
+  "18.1.3": {
+   "listed": "2023-02-06",
+   "entries": [
+    {
+     "id": "77ef91f67a9e411bbbe299e595b4cfcc",
+     "name": "DaVinci Resolve 18.1.3 Update",
+     "listed": "06 Feb 2023"
+    },
+    {
+     "id": "cbfe7c09b9a44ed08ab0e14f29bc262d",
+     "name": "DaVinci Resolve Studio 18.1.3 Update",
+     "listed": "06 Feb 2023"
+    }
+   ]
+  },
+  "18.1.4": {
+   "listed": "2023-03-06",
+   "entries": [
+    {
+     "id": "3d7a9703a5614d16834816641a447f7f",
+     "name": "DaVinci Resolve 18.1.4 Update",
+     "listed": "06 Mar 2023"
+    },
+    {
+     "id": "69a3995a376441d0ae23711c44370662",
+     "name": "DaVinci Resolve Studio 18.1.4 Update",
+     "listed": "06 Mar 2023"
+    }
+   ]
+  },
+  "18.5": {
+   "listed": "2023-07-21",
+   "entries": [
+    {
+     "id": "8db01a76589747f58c95cc1886086dbd",
+     "name": "DaVinci Resolve 18.5 Update",
+     "listed": "21 Jul 2023"
+    },
+    {
+     "id": "adb27a01dffb471f911c8eed3e6afc15",
+     "name": "DaVinci Resolve 18.5 Update",
+     "listed": "21 Jul 2023"
+    },
+    {
+     "id": "9576186159cb49dfa8543673859d312d",
+     "name": "DaVinci Resolve Studio 18.5 Update",
+     "listed": "21 Jul 2023"
+    }
+   ]
+  },
+  "18.5.1": {
+   "listed": "2023-08-14",
+   "entries": [
+    {
+     "id": "407464b9a0e6435ab99b85693cbf24ab",
+     "name": "DaVinci Resolve 18.5.1 Update",
+     "listed": "14 Aug 2023"
+    },
+    {
+     "id": "eab0e394e81b48bdb66e30ffd0be9e72",
+     "name": "DaVinci Resolve Studio 18.5.1 Update",
+     "listed": "14 Aug 2023"
+    }
+   ]
+  },
+  "18.6": {
+   "listed": "2023-09-15",
+   "entries": [
+    {
+     "id": "d58fbf1e253f4b1285c8fde17387440e",
+     "name": "DaVinci Resolve 18.6 Update",
+     "listed": "15 Sep 2023"
+    },
+    {
+     "id": "a2156d38f70b4fbba004094c647945db",
+     "name": "DaVinci Resolve Studio 18.6 Update",
+     "listed": "15 Sep 2023"
+    }
+   ]
+  },
+  "18.6.1": {
+   "listed": "2023-10-06",
+   "entries": [
+    {
+     "id": "84b5d5416bb74bceaa74bca990dcfe52",
+     "name": "DaVinci Resolve 18.6.1 Update",
+     "listed": "06 Oct 2023"
+    },
+    {
+     "id": "cdd8d8c6ed1b4a8a818e6934a885e3fd",
+     "name": "DaVinci Resolve Studio 18.6.1 Update",
+     "listed": "06 Oct 2023"
+    }
+   ]
+  },
+  "18.6.2": {
+   "listed": "2023-10-10",
+   "entries": [
+    {
+     "id": "97287af3349a41a6a9010e4931d20845",
+     "name": "DaVinci Resolve 18.6.2 Update",
+     "listed": "10 Oct 2023"
+    },
+    {
+     "id": "4c5141025d9a4b479b508f109b2138de",
+     "name": "DaVinci Resolve Studio 18.6.2 Update",
+     "listed": "10 Oct 2023"
+    }
+   ]
+  },
+  "18.6.3": {
+   "listed": "2023-11-14",
+   "entries": [
+    {
+     "id": "b06cdf01be8d4cacbfe90a098dd3b97a",
+     "name": "DaVinci Resolve 18.6.3 Update",
+     "listed": "14 Nov 2023"
+    },
+    {
+     "id": "037cad2298034c08a164625a5c15495a",
+     "name": "DaVinci Resolve Studio 18.6.3 Update",
+     "listed": "14 Nov 2023"
+    }
+   ]
+  },
+  "18.6.4": {
+   "listed": "2023-12-05",
+   "entries": [
+    {
+     "id": "f8446f16ba784318bfbf092a3094106d",
+     "name": "DaVinci Resolve 18.6.4 Update",
+     "listed": "05 Dec 2023"
+    },
+    {
+     "id": "479f37a4180c4e14b4ab67553d1683c0",
+     "name": "DaVinci Resolve Studio 18.6.4 Update",
+     "listed": "05 Dec 2023"
+    }
+   ]
+  },
+  "18.6.5": {
+   "listed": "2024-02-07",
+   "entries": [
+    {
+     "id": "b79b6e4757ee4121a6920fe221fbbd45",
+     "name": "DaVinci Resolve 18.6.5 Update",
+     "listed": "07 Feb 2024"
+    },
+    {
+     "id": "3a4601d35e7b4acbb4dfa474f6c38b80",
+     "name": "DaVinci Resolve Studio 18.6.5 Update",
+     "listed": "07 Feb 2024"
+    }
+   ]
+  },
+  "18.6.6": {
+   "listed": "2024-03-20",
+   "entries": [
+    {
+     "id": "24a47c15f4224f6ba5197b2e8f7b7b53",
+     "name": "DaVinci Resolve 18.6.6 Update",
+     "listed": "20 Mar 2024"
+    },
+    {
+     "id": "160cea7e8da846f280fd30518c91ca57",
+     "name": "DaVinci Resolve Studio 18.6.6 Update",
+     "listed": "20 Mar 2024"
+    }
+   ]
+  },
+  "19": {
+   "listed": "2024-08-22",
+   "entries": [
+    {
+     "id": "3546da9727ff4c1f92c2914422901314",
+     "name": "DaVinci Resolve 19",
+     "listed": "22 Aug 2024"
+    },
+    {
+     "id": "cb45c8e75fcc459497f21ecbba3b0174",
+     "name": "DaVinci Resolve Studio 19",
+     "listed": "22 Aug 2024"
+    }
+   ]
+  },
+  "19.0.1": {
+   "listed": "2024-09-04",
+   "entries": [
+    {
+     "id": "cdc2a8536bc647f3a9502565d53d8869",
+     "name": "DaVinci Resolve 19.0.1",
+     "listed": "04 Sep 2024"
+    },
+    {
+     "id": "aa8e03be15e04df3bd2ee8685f67dfcb",
+     "name": "DaVinci Resolve Studio 19.0.1",
+     "listed": "04 Sep 2024"
+    }
+   ]
+  },
+  "19.0.2": {
+   "listed": "2024-10-02",
+   "entries": [
+    {
+     "id": "378086594bf74c509c6a59e67c6afd43",
+     "name": "DaVinci Resolve 19.0.2",
+     "listed": "02 Oct 2024"
+    },
+    {
+     "id": "2af2c12e21404370922862ab09c05224",
+     "name": "DaVinci Resolve Studio 19.0.2",
+     "listed": "02 Oct 2024"
+    }
+   ]
+  },
+  "19.0.3": {
+   "listed": "2024-10-17",
+   "entries": [
+    {
+     "id": "e56886f93ad14c09b5bf61152591b5cb",
+     "name": "DaVinci Resolve 19.0.3",
+     "listed": "17 Oct 2024"
+    },
+    {
+     "id": "bebc956b8ece4405bb44768fc07501bc",
+     "name": "DaVinci Resolve Studio 19.0.3",
+     "listed": "17 Oct 2024"
+    }
+   ]
+  },
+  "19.1": {
+   "listed": "2024-11-12",
+   "entries": [
+    {
+     "id": "18efd850233543c49be844570f204852",
+     "name": "DaVinci Resolve 19.1",
+     "listed": "12 Nov 2024"
+    },
+    {
+     "id": "f4f5326b638f4417a7abc6b499bea21d",
+     "name": "DaVinci Resolve Studio 19.1",
+     "listed": "12 Nov 2024"
+    }
+   ]
+  },
+  "19.1.1": {
+   "listed": "2024-12-02",
+   "entries": [
+    {
+     "id": "d9ff14c92db1442083b716f09bc98158",
+     "name": "DaVinci Resolve 19.1.1",
+     "listed": "02 Dec 2024"
+    },
+    {
+     "id": "5c21e2259634414d8fb88c214f41c917",
+     "name": "DaVinci Resolve Studio 19.1.1",
+     "listed": "02 Dec 2024"
+    }
+   ]
+  },
+  "19.1.2": {
+   "listed": "2024-12-18",
+   "entries": [
+    {
+     "id": "dc266500948b4cd1a990cf17a9e85771",
+     "name": "DaVinci Resolve 19.1.2",
+     "listed": "18 Dec 2024"
+    },
+    {
+     "id": "edd40117dc3a424296792d423003eeb1",
+     "name": "DaVinci Resolve Studio 19.1.2",
+     "listed": "18 Dec 2024"
+    }
+   ]
+  },
+  "19.1.3": {
+   "listed": "2025-01-20",
+   "entries": [
+    {
+     "id": "382284a785ce42d697b067484699ba02",
+     "name": "DaVinci Resolve 19.1.3",
+     "listed": "20 Jan 2025"
+    },
+    {
+     "id": "9e7d67956ee34e71ad901d9ce1d77b18",
+     "name": "DaVinci Resolve Studio 19.1.3",
+     "listed": "20 Jan 2025"
+    }
+   ]
+  },
+  "19.1.4": {
+   "listed": "2025-03-21",
+   "entries": [
+    {
+     "id": "ff207d38e9494218a3aefd8d94024f76",
+     "name": "DaVinci Resolve 19.1.4",
+     "listed": "21 Mar 2025"
+    },
+    {
+     "id": "0dc287e90d53499dbeb74c1e9ce09fcd",
+     "name": "DaVinci Resolve Studio 19.1.4",
+     "listed": "21 Mar 2025"
+    }
+   ]
+  },
+  "20": {
+   "listed": "2025-05-28",
+   "entries": [
+    {
+     "id": "b2ed24d7ddaf4ed9a639be3a63e7f484",
+     "name": "DaVinci Resolve 20",
+     "listed": "28 May 2025"
+    },
+    {
+     "id": "a6e2bbb59c294d728d131fa21d18676b",
+     "name": "DaVinci Resolve Studio 20",
+     "listed": "28 May 2025"
+    }
+   ]
+  },
+  "20.0.1": {
+   "listed": "2025-06-30",
+   "entries": [
+    {
+     "id": "4cda8043eecf4c00a40a781dffed2bc9",
+     "name": "DaVinci Resolve 20.0.1",
+     "listed": "30 Jun 2025"
+    },
+    {
+     "id": "5065f0e3b4804bb1b3b34301e9a69e01",
+     "name": "DaVinci Resolve Studio 20.0.1",
+     "listed": "30 Jun 2025"
+    }
+   ]
+  },
+  "20.1": {
+   "listed": "2025-08-07",
+   "entries": [
+    {
+     "id": "36b3d032892b4396baa614417fa76ee8",
+     "name": "DaVinci Resolve 20.1",
+     "listed": "07 Aug 2025"
+    },
+    {
+     "id": "ff03b781b64d4c3cadd5a16fd3ef8a83",
+     "name": "DaVinci Resolve Studio 20.1",
+     "listed": "07 Aug 2025"
+    }
+   ]
+  },
+  "20.1.1": {
+   "listed": "2025-08-26",
+   "entries": [
+    {
+     "id": "d795e9de219a438daa14f6ebbdf693cb",
+     "name": "DaVinci Resolve 20.1.1",
+     "listed": "26 Aug 2025"
+    },
+    {
+     "id": "a43f22f783a145d59d942086b18ea312",
+     "name": "DaVinci Resolve Studio 20.1.1",
+     "listed": "26 Aug 2025"
+    }
+   ]
+  },
+  "20.2": {
+   "listed": "2025-09-10",
+   "entries": [
+    {
+     "id": "4b4b74f9f137491e84f4195b5aa50268",
+     "name": "DaVinci Resolve 20.2",
+     "listed": "10 Sep 2025"
+    },
+    {
+     "id": "4593ec0ea9cf4e9899668c0601166220",
+     "name": "DaVinci Resolve Studio 20.2",
+     "listed": "10 Sep 2025"
+    }
+   ]
+  },
+  "20.2.1": {
+   "listed": "2025-09-23",
+   "entries": [
+    {
+     "id": "911d2ad3b87346b0b2e643ee7b69455c",
+     "name": "DaVinci Resolve 20.2.1",
+     "listed": "23 Sep 2025"
+    },
+    {
+     "id": "9d8f7a472beb48d3bccb578777d660a2",
+     "name": "DaVinci Resolve Studio 20.2.1",
+     "listed": "23 Sep 2025"
+    }
+   ]
+  },
+  "20.2.2": {
+   "listed": "2025-10-15",
+   "entries": [
+    {
+     "id": "f4ba055b94004a80bb71fb32137d7179",
+     "name": "DaVinci Resolve 20.2.2",
+     "listed": "15 Oct 2025"
+    },
+    {
+     "id": "8cbfe01ecd89473d86a1ecc3c1f90f6e",
+     "name": "DaVinci Resolve Studio 20.2.2",
+     "listed": "15 Oct 2025"
+    }
+   ]
+  },
+  "20.2.3": {
+   "listed": "2025-11-04",
+   "entries": [
+    {
+     "id": "857bc3ef1cae4412bccc1c52d21002ea",
+     "name": "DaVinci Resolve 20.2.3",
+     "listed": "04 Nov 2025"
+    },
+    {
+     "id": "9d5f7fb13cfd446aa384cc26b587061b",
+     "name": "DaVinci Resolve Studio 20.2.3",
+     "listed": "04 Nov 2025"
+    }
+   ]
+  },
+  "20.3": {
+   "listed": "2025-11-30",
+   "entries": [
+    {
+     "id": "d8c4a8297ebb4d94b14a045ba7eda2eb",
+     "name": "DaVinci Resolve 20.3",
+     "listed": "30 Nov 2025"
+    },
+    {
+     "id": "03b73b4e07884309948b326912184f86",
+     "name": "DaVinci Resolve Studio 20.3",
+     "listed": "30 Nov 2025"
+    }
+   ]
+  },
+  "20.3.1": {
+   "listed": "2025-12-17",
+   "entries": [
+    {
+     "id": "4bce814edaf646fc9c829190b1ee09a4",
+     "name": "DaVinci Resolve 20.3.1",
+     "listed": "17 Dec 2025"
+    },
+    {
+     "id": "ea408484da59422794a6764f0cb7f11f",
+     "name": "DaVinci Resolve Studio 20.3.1",
+     "listed": "17 Dec 2025"
+    }
+   ]
+  },
+  "20.3.2": {
+   "listed": "2026-02-12",
+   "entries": [
+    {
+     "id": "872e312fc365492dbb9af19c469e6102",
+     "name": "DaVinci Resolve 20.3.2",
+     "listed": "12 Feb 2026"
+    },
+    {
+     "id": "f963b9ccf156459db4ed9c32c39b195e",
+     "name": "DaVinci Resolve Studio 20.3.2",
+     "listed": "12 Feb 2026"
+    }
+   ]
+  },
+  "20.3.3": {
+   "listed": "2026-05-13",
+   "entries": [
+    {
+     "id": "ecc878f9c6aa45399296e75a464ac586",
+     "name": "DaVinci Resolve 20.3.3",
+     "listed": "13 May 2026"
+    },
+    {
+     "id": "44720c1f672d4dce9e0fab7df33f928e",
+     "name": "DaVinci Resolve Studio 20.3.3",
+     "listed": "13 May 2026"
+    }
+   ]
+  },
+  "21": {
+   "listed": "2026-06-03",
+   "entries": [
+    {
+     "id": "6aefbffe870f4ba686e61ecb83b19ec0",
+     "name": "DaVinci Resolve 21",
+     "listed": "03 Jun 2026"
+    },
+    {
+     "id": "2cda7ec076ea4b25aaa007fc68a5cbfc",
+     "name": "DaVinci Resolve Studio 21",
+     "listed": "03 Jun 2026"
+    }
+   ]
+  },
+  "21.0.1": {
+   "listed": "2026-06-24",
+   "entries": [
+    {
+     "id": "556428253a0c4b3291aa553137d9c5f2",
+     "name": "DaVinci Resolve 21.0.1 Update",
+     "listed": "24 Jun 2026"
+    },
+    {
+     "id": "a7be1e5732fd4edfb804af3d1f29cf61",
+     "name": "DaVinci Resolve Studio 21.0.1 Update",
+     "listed": "24 Jun 2026"
+    }
+   ]
+  },
+  "21.0.2": {
+   "listed": "2026-07-02",
+   "entries": [
+    {
+     "id": "a18f0f2a933a4f7889c90d1a5431eddf",
+     "name": "DaVinci Resolve 21.0.2 Update",
+     "listed": "02 Jul 2026"
+    },
+    {
+     "id": "76871642674641dcbac137eb5cb46301",
+     "name": "DaVinci Resolve Studio 21.0.2 Update",
+     "listed": "02 Jul 2026"
+    }
+   ]
+  },
+  "21.0.3": {
+   "listed": "2026-07-22",
+   "entries": [
+    {
+     "id": "f549d6da20df4cc98f57d4777d8c8a03",
+     "name": "DaVinci Resolve 21.0.3 Update",
+     "listed": "22 Jul 2026"
+    },
+    {
+     "id": "257ac6878ddf40dc8c8b72c3b65c0de3",
+     "name": "DaVinci Resolve Studio 21.0.3 Update",
+     "listed": "22 Jul 2026"
+    }
+   ]
+  },
+  "21.0.4": {
+   "listed": "2026-08-05",
+   "entries": [
+    {
+     "id": "f1b3986a11634684b538ff3d1d4b55d6",
+     "name": "DaVinci Resolve 21.0.4 Update",
+     "listed": "05 Aug 2026"
+    },
+    {
+     "id": "5e8ed1f827564634984496004809d558",
+     "name": "DaVinci Resolve Studio 21.0.4 Update",
+     "listed": "05 Aug 2026"
+    }
+   ]
+  },
+  "21.1": {
+   "listed": "2026-09-08",
+   "entries": [
+    {
+     "id": "59dd4eef1f4941c29fb8dc48b33f5c87",
+     "name": "DaVinci Resolve 21.1 Update",
+     "listed": "08 Sep 2026"
+    },
+    {
+     "id": "baf7c071c0524fbf8ccc961925c9f443",
+     "name": "DaVinci Resolve Studio 21.1 Update",
+     "listed": "08 Sep 2026"
+    }
+   ]
+  },
+  "21.1.1": {
+   "listed": "2026-10-02",
+   "entries": [
+    {
+     "id": "62817b75bdf744718e93909ca6d58f0d",
+     "name": "DaVinci Resolve 21.1.1 Update",
+     "listed": "02 Oct 2026"
+    },
+    {
+     "id": "dfbb6e4233c144d1b328c109c7ebc11e",
+     "name": "DaVinci Resolve Studio 21.1.1 Update",
+     "listed": "02 Oct 2026"
+    }
+   ]
+  },
+  "21.1.2": {
+   "listed": "2026-10-27",
+   "entries": [
+    {
+     "id": "be08842994c94d999da4ab052d0a2b2a",
+     "name": "DaVinci Resolve 21.1.2 Update",
+     "listed": "27 Oct 2026"
+    },
+    {
+     "id": "1dcfa6f38ebc4031a3a8561eea3aeee3",
+     "name": "DaVinci Resolve Studio 21.1.2 Update",
+     "listed": "27 Oct 2026"
+    }
+   ]
+  },
+  "21.2": {
+   "listed": "2026-11-04",
+   "entries": [
+    {
+     "id": "801a108506a54a908ffcd497f13b60de",
+     "name": "DaVinci Resolve 21.2 Update",
+     "listed": "04 Nov 2026"
+    },
+    {
+     "id": "630fd2cb208a46df9493de661a76628a",
+     "name": "DaVinci Resolve Studio 21.2 Update",
+     "listed": "04 Nov 2026"
+    }
+   ]
+  },
+  "21.2.1": {
+   "listed": "2026-12-02",
+   "entries": [
+    {
+     "id": "41b257c64a734eef8e37cddfcde55377",
+     "name": "DaVinci Resolve 21.2.1 Update",
+     "listed": "02 Dec 2026"
+    },
+    {
+     "id": "26c0f3fee6c042a09b025c5d14accb01",
+     "name": "DaVinci Resolve Studio 21.2.1 Update",
+     "listed": "02 Dec 2026"
+    }
+   ]
+  }
+ }
+}
