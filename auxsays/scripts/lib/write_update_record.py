@@ -386,6 +386,24 @@ def _matching_existing_path(output_dir: Path, record: dict[str, Any]) -> Path | 
     return None
 
 
+def existing_record_versions(output_dir: Path, product_id: str) -> set[str]:
+    """Every `update_version` already recorded for ``product_id`` in ``output_dir`` (one scan).
+
+    Used by create-only candidates (board discovery): the same product+version identity
+    `_matching_existing_path` refreshes on, read once per run instead of once per candidate."""
+    product_id = str(product_id or "").strip()
+    found: set[str] = set()
+    if not product_id or not output_dir.is_dir():
+        return found
+    for path in sorted(output_dir.glob("*.md")):
+        front, _ = _front_matter(path)
+        if str(front.get("product_id") or "").strip() == product_id:
+            version = str(front.get("update_version") or "").strip()
+            if version:
+                found.add(version)
+    return found
+
+
 def _useful_body(value: Any) -> str:
     body = normalize_release_notes_body(value or "").strip()
     lowered = body.lower()

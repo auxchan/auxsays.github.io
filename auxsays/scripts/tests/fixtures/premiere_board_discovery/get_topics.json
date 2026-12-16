@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1557825,
+  "type": "post",
+  "forum": {
+   "id": 727,
+   "url": "https://community.adobe.com/announcements-727",
+   "title": "Announcements"
+  },
+  "url": "https://community.adobe.com/announcements-727/welcome-to-premiere-26-2-1557825",
+  "title": "Welcome to Premiere 26.2!",
+  "lastPost": {
+   "id": 7487269,
+   "creationDate": "2026-08-28T12:15:45+0200",
+   "author": {
+    "userTitle": "Inspiring",
+    "rank": {
+     "name": "Inspiring"
+    }
+   }
+  },
+  "contentType": "productUpdate",
+  "category": {
+   "categoryId": 726,
+   "url": "https://community.adobe.com/adobe-premiere-726",
+   "title": "Adobe Premiere"
+  },
+  "lastPostId": "7487269",
+  "firstPost": {
+   "id": 1557825,
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   },
+   "content": "<h2> </h2><h2>🎬 What’s new in Premiere Pro (April 2026 release)</h2><p>Hi everyone 👋<br />We’ve just released the latest Premiere Pro update (v26.2), bringing a range of improvements to help you <strong>work faster, stay organized, and refine your edits with more control</strong>. See a summary of the new features <a href=\"https://helpx.adobe.com/premiere/desktop/whats-new/whats-new.html\" rel=\"noreferrer noopener\" target=\"_blank\">here</a>.</p><p><br />Here’s a quick look at what’s new:<br /> </p><hr /><h3>🎨 New effects &amp; transitions<br /> </h3><figure><img alt=\"\" src=\"https://uploads-us-west-2.insided.com/adobedme-en/attachment/ff3537e0-012b-4351-9da4-875de3527f05.jpg\" /><figcaption>New ",
+   "url": "https://community.adobe.com/announcements-727/welcome-to-premiere-26-2-1557825",
+   "creationDate": "2026-04-16T03:29:16+0200"
+  }
+ },
+ {
+  "id": 1560755,
+  "type": "post",
+  "forum": {
+   "id": 727,
+   "url": "https://community.adobe.com/announcements-727",
+   "title": "Announcements"
+  },
+  "url": "https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-2-2-may-2026-1560755",
+  "title": "What's New in Adobe Premiere 26.2.2 – May 2026",
+  "lastPost": {
+   "id": 7485691,
+   "creationDate": "2026-06-11T19:53:34+0200",
+   "author": {
+    "userTitle": "Participant",
+    "rank": {
+     "name": "Participant"
+    }
+   }
+  },
+  "contentType": "productUpdate",
+  "category": {
+   "categoryId": 726,
+   "url": "https://community.adobe.com/adobe-premiere-726",
+   "title": "Adobe Premiere"
+  },
+  "lastPostId": "7485691",
+  "firstPost": {
+   "id": 1560755,
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   },
+   "content": "<h2><span style=\"background-color:#ffffff;color:#2e4f4f;\">Version 26.2.2 fixes a critical stability issue that was causing Premiere to hang</span></h2><p><br />If you've been battling freezes and hangs in Premiere 26.2 or 26.2.0, this one's for you.</p><h2>The Fix</h2><p>Adobe has released Premiere 26.2.2, which addresses a critical stability issue that was causing the application to hang. If you updated to 26.2 or 26.2.0 and found yourself staring at a frozen timeline — or worse, reverting to an older version just to get a job out the door — this patch is specifically aimed at that.</p><p>The fix came out of internal engineering diagnostics and was corroborated by a clear pattern in communi",
+   "url": "https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-2-2-may-2026-1560755",
+   "creationDate": "2026-05-08T02:39:10+0200"
+  }
+ },
+ {
+  "id": 1628369,
+  "type": "post",
+  "forum": {
+   "id": 727,
+   "url": "https://community.adobe.com/announcements-727",
+   "title": "Announcements"
+  },
+  "url": "https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-3-june-2026-1628369",
+  "title": "What's New in Adobe Premiere 26.3 - June 2026",
+  "lastPost": {
+   "id": 7489352,
+   "creationDate": "2026-09-30T18:02:13+0200",
+   "author": {
+    "userTitle": "New Member",
+    "rank": {
+     "name": "New Member"
+    }
+   }
+  },
+  "contentType": "productUpdate",
+  "category": {
+   "categoryId": 726,
+   "url": "https://community.adobe.com/adobe-premiere-726",
+   "title": "Adobe Premiere"
+  },
+  "lastPostId": "7489352",
+  "firstPost": {
+   "id": 1628369,
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   },
+   "content": "<h1>What's New in Adobe Premiere 26.3</h1><p>Premiere Pro 26.3 is here, bringing new tools for social video creators, improved Firefly workflows, and new creative effects for editors who want more control over their visuals.</p><h2><br />Single-Word Captions</h2><figure><img alt=\"\" src=\"https://uploads-us-west-2.insided.com/adobedme-en/attachment/a969a0dd-c906-48f9-bebe-2f3b98ce0ea9.jpg\" /></figure><p>If you've been manually splitting captions to create that one-word-at-a-time style popular on Reels, Shorts, and TikTok, you can finally stop.</p><p>Premiere can now generate single-word captions directly from a transcript. Simply choose <strong>Single Word</strong> when creating captions, and ",
+   "url": "https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-3-june-2026-1628369",
+   "creationDate": "2026-06-18T01:39:06+0200"
+  }
+ },
+ {
+  "id": 1639157,
+  "type": "post",
+  "forum": {
+   "id": 727,
+   "url": "https://community.adobe.com/announcements-727",
+   "title": "Announcements"
+  },
+  "url": "https://community.adobe.com/announcements-727/important-notice-upcoming-system-requirement-changes-in-v27-0-1639157",
+  "title": "Important Notice: Upcoming System Requirement Changes in v27.0",
+  "lastPost": {
+   "id": 7488811,
+   "creationDate": "2026-11-04T13:24:23+0100",
+   "author": {
+    "userTitle": "Participant",
+    "rank": {
+     "name": "Participant"
+    }
+   }
+  },
+  "contentType": "productUpdate",
+  "category": {
+   "categoryId": 726,
+   "url": "https://community.adobe.com/adobe-premiere-726",
+   "title": "Adobe Premiere"
+  },
+  "lastPostId": "7488811",
+  "firstPost": {
+   "id": 1639157,
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   },
+   "content": "<p>As we prepare for the upcoming version 27.0 release of Premiere, After Effects, Media Encoder, and Audition, we want to share advance notice regarding hardware and OS compatibility changes across Windows and MacOS. </p><h3><br />Windows OS Requirements </h3><p>The minimum Windows OS requirement remains the same for 27.x: Windows 11, version 24H2 or later. </p><ul><li>\t<p><strong>If you're on Windows 11 v23H2:</strong> You will be blocked from installing v27.0. We recommend upgrading to Windows 11, version 24H2 or later. </p>\t</li></ul><ul><li>\t<p><strong>If you're on Windows 10 (22H2, 21H2 LTSC):</strong> These OS versions are no longer officially supported by our video and audio products",
+   "url": "https://community.adobe.com/announcements-727/important-notice-upcoming-system-requirement-changes-in-v27-0-1639157",
+   "creationDate": "2026-08-28T01:47:34+0200"
+  }
+ },
+ {
+  "id": 1641187,
+  "type": "post",
+  "forum": {
+   "id": 727,
+   "url": "https://community.adobe.com/announcements-727",
+   "title": "Announcements"
+  },
+  "url": "https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-5-september-2026-1641187",
+  "title": "What's New in Adobe Premiere 26.5 - September 2026",
+  "lastPost": {
+   "id": 7488523,
+   "creationDate": "2026-10-21T04:28:01+0000",
+   "author": {
+    "userTitle": "Known Participant",
+    "rank": {
+     "name": "Known Participant"
+    }
+   }
+  },
+  "contentType": "productUpdate",
+  "category": {
+   "categoryId": 726,
+   "url": "https://community.adobe.com/adobe-premiere-726",
+   "title": "Adobe Premiere"
+  },
+  "lastPostId": "7488523",
+  "firstPost": {
+   "id": 1641187,
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   },
+   "content": "<p>Premiere 26.5 launches with a focus on what matters most: getting powerful creative tools into your hands faster, making your workflows more reliable, and keeping you focused on storytelling instead of technical troubleshooting. Whether you're working with AI-generated media, managing complex camera workflows, or pushing the boundaries of what's possible in post, this release brings concrete improvements across the board.<br /> </p><h2>Generate Media Directly in Your Timeline</h2><div style=\"text-align:center;\"><figure style=\"display:inline-block;\"><img alt=\"\" src=\"https://uploads-us-west-2.insided.com/adobedme-en/attachment/d5437b10-a44a-4ef1-ae32-c9d2e793a26b.jpg\" /></figure></div><p>Th",
+   "url": "https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-5-september-2026-1641187",
+   "creationDate": "2026-09-10T00:13:05+0000"
+  }
+ },
+ {
+  "id": 1655028,
+  "type": "post",
+  "forum": {
+   "id": 727,
+   "url": "https://community.adobe.com/announcements-727",
+   "title": "Announcements"
+  },
+  "url": "https://community.adobe.com/announcements-727/welcome-to-adobe-premiere-27-0-1655028",
+  "title": "Welcome to Adobe Premiere 27.0!",
+  "lastPost": {
+   "id": 7489976,
+   "creationDate": "2026-12-11T22:46:07+0000",
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   }
+  },
+  "contentType": "productUpdate",
+  "category": {
+   "categoryId": 726,
+   "url": "https://community.adobe.com/adobe-premiere-726",
+   "title": "Adobe Premiere"
+  },
+  "lastPostId": "7489976",
+  "firstPost": {
+   "id": 1655028,
+   "author": {
+    "userTitle": "Community Manager",
+    "rank": {
+     "name": "Community Manager"
+    }
+   },
+   "content": "<p><br />Premiere 27.0 is here, and it’s loaded. 🎬 New color grading, AI tools, smarter audio, and fresh effects, all built to cut the repetitive stuff so you can spend more time actually creating. Here’s what’s new. <br /> </p><h3>Before you start </h3><ul><li><strong>Version:</strong> Adobe Premiere 27.0.</li>\t<li><strong>System requirements:</strong> On Windows, Premiere 27.0 requires Windows 11 version 24H2 or later. On Mac, it requires an Apple silicon Mac running macOS 15 or later. Intel-based Macs are not supported. On Windows, Premiere also requires a detected, supported GPU to launch.</li>\t<li><strong>Availability:</strong> Availability of generative features, AI models, and partner",
+   "url": "https://community.adobe.com/announcements-727/welcome-to-adobe-premiere-27-0-1655028",
+   "creationDate": "2026-11-10T00:09:39+0000"
+  }
+ }
+]

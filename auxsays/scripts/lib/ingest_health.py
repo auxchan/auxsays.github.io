@@ -115,7 +115,9 @@ def observed_status(result: dict[str, Any] | None, error: dict[str, Any] | None,
         primary_failed=bool(result.get("primary_source_error")),
         # Observed this run too (K4): a listed release that produced no record is not healthy.
         # Only a refusal newer than the newest release produced counts (MUST-1), as in the stored bucket.
-        listing_refused=listing_refusals_block(result.get("listing_refusals")))
+        listing_refused=listing_refusals_block(result.get("listing_refusals")),
+        # Observed this run too: the source's discovery stage failed or was switched off.
+        discovery_failed=bool(result.get("discovery_error")))
 
 
 def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
@@ -133,8 +135,8 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
     since the source last actually produced a record -- which is NOT the same question as when the
     fetch last succeeded, and conflating the two is what let Netlify look current for months.
     """
-    from lib.state import (REFUSALS_LISTED, classify_error, listing_refusal_note, listing_refusals_block,
-                           mismatch_note, partial_note, refusal_note)
+    from lib.state import (REFUSALS_LISTED, classify_error, discovery_note, listing_refusal_note,
+                           listing_refusals_block, mismatch_note, partial_note, refusal_note)
     by_result = {str(r.get("product_id") or ""): r for r in (results or [])}
     by_error = {str(e.get("product_id") or ""): e for e in (errors or [])}
     rows: list[dict[str, Any]] = []
@@ -169,6 +171,12 @@ def source_rows(state: dict[str, Any], attempted: list[dict[str, Any]],
                 note = f"{note} {said}".strip()
             extra["records_refused"] = len(refused)
             extra["refused_records"] = refused[:REFUSALS_LISTED]
+        discovery_error = str((res or {}).get("discovery_error") or "")
+        if discovery_error:
+            said = discovery_note()
+            if said not in note:
+                note = f"{note} {said}".strip()
+            extra["discovery_error"] = discovery_error
         listed = (res or {}).get("listing_refusals") or []
         if listed:
             said = listing_refusal_note(len(listed), listing_refusals_block(listed))

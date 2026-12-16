@@ -116,6 +116,9 @@ def status_for(source: dict[str, Any], source_state: dict[str, Any], last_error:
     if explicit == "partial" and listed_refused and not source_state.get("primary_source_error"):
         # K4: the source answered and listed a release whose build could not be established.
         return "Partial", f"{listed_refused} listed release(s) refused: build not established"
+    if explicit == "partial" and source_state.get("discovery_error") and not source_state.get("primary_source_error"):
+        # The primary answered, but the release-discovery stage (Premiere's announcements board) did not.
+        return "Partial", "Release discovery failed; newer releases may be missing"
     if explicit == "partial":
         return "Partial", "Primary official source failed; fallback source only"
     # The source answered, but a release it listed was refused: what is published may be incomplete.

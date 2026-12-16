@@ -105,14 +105,19 @@ def run() -> int:
     check("config: microsoft-teams has NO record_limit (regression guard)", "record_limit" not in (teams.get("ingestion") or {}), str((teams.get("ingestion") or {}).get("record_limit")))
     check("config: microsoft-teams falls back to global limit (2)", resolve(teams, args(2)) == 2, str(resolve(teams, args(2))))
 
-    # --- only the two intentional sources declare a record_limit ------------
-    # microsoft-windows-11 (release-health page lists several current servicing versions)
-    # and adobe-photoshop (bounded backfill for the dedicated, staged Photoshop adapter).
+    # --- only the three intentional sources declare a record_limit ----------
+    # microsoft-windows-11 (release-health page lists several current servicing versions),
+    # adobe-photoshop (bounded backfill for the dedicated, staged Photoshop adapter) and
+    # adobe-premiere-pro (announcements-board discovery: the four unrecorded release posts on
+    # board page 1 are created in one run beside the refreshed pinned record).
     rows = yaml.safe_load(_CONFIG.read_text(encoding="utf-8"))
     with_override = [r.get("product_id") for r in rows if isinstance(r.get("ingestion"), dict) and "record_limit" in r["ingestion"]]
-    check("only microsoft-windows-11 and adobe-photoshop set a record_limit in the whole config",
-          set(with_override) == {"microsoft-windows-11", "adobe-photoshop"} and len(with_override) == 2,
+    check("only microsoft-windows-11, adobe-photoshop and adobe-premiere-pro set a record_limit in the whole config",
+          set(with_override) == {"microsoft-windows-11", "adobe-photoshop", "adobe-premiere-pro"} and len(with_override) == 3,
           str(with_override))
+    premiere_cfg = load_config_source("adobe-premiere-pro")
+    check("config: adobe-premiere-pro declares a bounded record_limit (6)",
+          resolve(premiere_cfg, args(2)) == 6, str(resolve(premiere_cfg, args(2))))
     ps_cfg = load_config_source("adobe-photoshop")
     check("config: adobe-photoshop declares a bounded record_limit (3)", (ps_cfg.get("ingestion") or {}).get("record_limit") == 3, str((ps_cfg.get("ingestion") or {}).get("record_limit")))
 
