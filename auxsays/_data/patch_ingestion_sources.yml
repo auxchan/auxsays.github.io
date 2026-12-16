@@ -927,6 +927,28 @@
     adapter: adobe_release_notes
     official_url: https://helpx.adobe.com/premiere/desktop/whats-new/release-notes.html
     secondary_official_url: https://community.adobe.com/announcements-727/what-s-new-in-adobe-premiere-26-2-2-may-2026-1560755
+    # Board discovery (adapters/adobe_release_notes.py): page 1 of Adobe's Premiere announcements
+    # board, bare URL (robots.txt disallows sort=, userid, postid, search?q= and member pages, not
+    # the board), plus ONE getTopics request for the release-shaped topics it lists: 2 requests per
+    # run. Vendor release posts at or above version_floor become records dated by the post's
+    # creationDate (UTC day). Create-only: a version already recorded is never refreshed by it.
+    # Off with the Adobe Community switch (AUXSAYS_SOURCE_OFF_ADOBE_COMMUNITY).
+    board_discovery:
+      board_url: https://community.adobe.com/announcements-727
+      get_topics_url: https://community.adobe.com/search/getTopics
+      forum_id: 727
+      category_id: 726
+      content_types:
+      - productUpdate
+      - article
+      version_floor: '26.0'
+      max_release_topics: 20
+      listing_max_bytes: 3000000
+      topics_max_bytes: 1500000
+    # Board page 1 lists 5 vendor release posts at or above 26.0; 4 have no record yet (26.0, 26.3,
+    # 26.5, 27.0). Six lets one run create all of them beside the refreshed 26.2.2 pin, instead of
+    # two per run. Bounded: discovery hydrates at most max_release_topics topics per run.
+    record_limit: 6
     feed_url: null
     api_url: null
     parser_profile: adobe_premiere_release_notes

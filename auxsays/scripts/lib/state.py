@@ -133,6 +133,18 @@ def listing_refusals_block(listing_refusals: list[dict[str, Any]] | None) -> boo
                if isinstance(r, dict))
 
 
+def discovery_note() -> str:
+    """The one sentence for a failed release-discovery stage. Shared by the persisted bucket and the
+    health row, like `partial_note`."""
+    return ("Release discovery failed on this check, so it does not show whether newer releases "
+            "were published.")
+
+
+# Written only when a source's discovery stage failed; absent otherwise, so other buckets stay
+# byte-identical.
+DISCOVERY_FIELDS = ("discovery_error",)
+
+
 # Written only when a check refused a listed release (K4); same retention rule as REFUSAL_FIELDS.
 LISTING_REFUSAL_FIELDS = ("listing_refused_count", "listing_refused")
 
@@ -169,7 +181,8 @@ def classify_success(fetched: int, written: int, skipped: int,
                      ever_extracted: bool = False,
                      extraction_mismatch: bool = False,
                      primary_failed: bool = False,
-                     listing_refused: bool = False) -> str:
+                     listing_refused: bool = False,
+                     discovery_failed: bool = False) -> str:
     """Classify a successful adapter run without pretending every success is equal.
 
     A FETCH that succeeds is not an EXTRACTION that succeeded, and the difference is the whole
@@ -205,8 +218,11 @@ def classify_success(fetched: int, written: int, skipped: int,
     # listing_refused (K4): the source LISTED a release the adapter could not turn into a record (an
     # Acrobat "26.002.2xxxx" placeholder build). The check answered but did not cover the source, so
     # it reads `partial` like a primary failure -- never `healthy` while a listed release is missing.
+    # discovery_failed: the source's release DISCOVERY stage (Premiere's announcements-board listing)
+    # failed or was switched off, so newer releases may exist that this check could not see.
+    impaired = primary_failed or listing_refused or discovery_failed
     if fetched > 0:
-        return "partial" if (primary_failed or listing_refused) else "healthy"
+        return "partial" if impaired else "healthy"
     # STRUCTURAL EVIDENCE BEATS THE CLOCK. `extraction_mismatch` means the adapter looked at the
     # upstream listing, recognised entries that belong to this source, and mapped NONE of them --
     # Netlify's 9 changelog entries against a detail pattern that requires a date path, or an
@@ -229,7 +245,7 @@ def classify_success(fetched: int, written: int, skipped: int,
     if consecutive_empty > max(0, int(tolerance)):
         return "stale" if ever_extracted else "broken"
     # A quiet check is only "quiet" when the source that would show a new release answered.
-    return "partial" if (primary_failed or listing_refused) else "no_results"
+    return "partial" if impaired else "no_results"
 
 
 def update_source_success(
@@ -248,8 +264,12 @@ def update_source_success(
     primary_source_error: str | None = None,
     refused_records: list[dict[str, str]] | None = None,
     listing_refusals: list[dict[str, str]] | None = None,
+    discovery_error: str | None = None,
 ) -> None:
     """Persist a run that did not raise.
+
+    `discovery_error` is None for a source with no discovery stage, "" when discovery ran and
+    established everything it listed, and the reason otherwise. Only the last makes it `partial`.
 
     `listing_refusals` are releases the source listed that the adapter could not establish (K4). Unlike
     the write guard's refusals they DO change the status: the check did not cover the source, so it is
@@ -270,7 +290,8 @@ def update_source_success(
                               ever_extracted=has_ever_extracted(bucket),
                               extraction_mismatch=extraction_mismatch,
                               primary_failed=bool(primary_source_error),
-                              listing_refused=listing_refusals_block(listing_refusals))
+                              listing_refused=listing_refusals_block(listing_refusals),
+                              discovery_failed=bool(discovery_error))
     bucket.update({
         "status": status,
         "last_checked_at": checked_at,
@@ -327,6 +348,12 @@ def update_source_success(
         bucket["last_health_note"] = f"{bucket['last_health_note']} {refusal_note(len(refused))}"
     else:
         for key in REFUSAL_FIELDS:
+            bucket.pop(key, None)
+    if discovery_error:
+        bucket["discovery_error"] = str(discovery_error)
+        bucket["last_health_note"] = f"{bucket['last_health_note']} {discovery_note()}"
+    else:
+        for key in DISCOVERY_FIELDS:
             bucket.pop(key, None)
     listed = list(listing_refusals or [])
     if listed:

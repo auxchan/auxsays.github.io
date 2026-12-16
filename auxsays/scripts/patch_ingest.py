@@ -33,10 +33,10 @@ if str(SCRIPT_DIR) not in sys.path:
 
 from lib.http import fetch_text
 from lib.normalize import split_front_matter, strip_tags, utc_now
-from lib.state import load_state, save_state, is_seen, mark_seen, update_source_success, update_source_error, source_state, SEEN_RETENTION, record_provenance
+from lib.state import load_state, save_state, is_seen, mark_seen, update_source_success, update_source_error, source_state, SEEN_RETENTION, record_provenance, listing_refusals_block
 from lib import ingest_health
 from lib import source_off_switch as source_switch
-from lib.write_update_record import publication_date_problem, refresh_existing_record, write_record
+from lib.write_update_record import existing_record_versions, publication_date_problem, refresh_existing_record, write_record
 from lib.version_landing import ensure_for_record
 
 DEFAULT_CONFIG = Path("auxsays/_data/patch_ingestion_sources.yml")
@@ -332,6 +332,14 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
     primary_source_error = None
     if "primary_source_error" in probe:
         primary_source_error = sanitize_error_message(probe.get("primary_source_error") or "")[:300]
+    # An adapter with a release-DISCOVERY stage (Premiere's announcements board) reports here whether
+    # that stage failed ("" = it ran and established what it listed; absent = no such stage). A failed
+    # or switched-off discovery makes the source `partial`: the check cannot show newer releases.
+    discovery_error = None
+    if "discovery_error" in probe:
+        discovery_error = sanitize_error_message(probe.get("discovery_error") or "")[:300]
+    discovery_stats = probe.get("discovery") if isinstance(probe.get("discovery"), dict) else None
+    existing_versions: set[str] | None = None  # loaded once, only if a create-only record arrives
     written = []
     skipped = []
     refreshed = []
@@ -362,6 +370,18 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
                 refused_source_urls.add(record["source_url"])
             print(f"[WARN] {product_id}: refused record {record_id}: {date_problem}", file=sys.stderr)
             continue
+
+        # CREATE-ONLY records (board discovery). A discovered version that already has a record on
+        # disk is skipped: discovery never refreshes, rewrites or re-dates a published record (26.2's
+        # post was created 2026-04-16 and 26.2.2's 2026-05-08; the stored records say otherwise and
+        # stay as they are). Decided before the selection, so a dry run reports it exactly as a write
+        # run would, and it takes no creation slot.
+        if record.pop("_create_only", False):
+            if existing_versions is None:
+                existing_versions = existing_record_versions(Path(args.output), product_id)
+            if str(record.get("version") or "").strip() in existing_versions:
+                skipped.append({"record_id": record_id, "reason": "discovered-version-already-recorded"})
+                continue
 
         # State/ordering for progressive backfill (records arrive newest-first):
         #   - already-ingested records: refresh only the newest `per_run_limit` (keeps their
@@ -482,6 +502,7 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
             primary_source_error=primary_source_error,
             refused_records=refused_records,
             listing_refusals=listing_refusals,
+            discovery_error=discovery_error,
             **({"tolerance": int(tolerance)} if tolerance is not None else {}),
         )
         # Declared provenance rides on the health bucket (only for a source that declares it).
@@ -500,6 +521,8 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
         # Observed this run, so a dry run grades the source exactly as a write run would. Only
         # present for an adapter that reports a primary/fallback chain.
         **({"primary_source_error": primary_source_error} if primary_source_error is not None else {}),
+        **({"discovery_error": discovery_error} if discovery_error is not None else {}),
+        **({"discovery": discovery_stats} if discovery_stats is not None else {}),
         **({"refused_records": refused_records} if refused_records else {}),
         **({"listing_refusals": listing_refusals} if listing_refusals else {}),
         "created": created_count,
@@ -514,7 +537,10 @@ def run_source(source: dict[str, Any], args: argparse.Namespace, state: dict[str
         # Version landing routes created/repaired this run. Reported because the lane publishes
         # them: an artifact the pipeline writes but never mentions is invisible to the operator.
         "version_landings": landings,
-        "status": "success",
+        # Never "success" beside a primary failure, a failed discovery stage or a blocking listing
+        # refusal: the health row calls the same run `partial`, and the two must not disagree.
+        "status": ("partial" if (primary_source_error or discovery_error
+                                 or listing_refusals_block(listing_refusals)) else "success"),
         "duration_ms": duration_ms,
     }
     if not write:

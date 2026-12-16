@@ -884,6 +884,11 @@ auxsays/scripts/tests/test_ingestion_run_health.py = 128
 # fallback (partial, never healthy, in state, run health, monitoring projection and snapshot), no
 # record without a title identity and a source date, and no inherited announcement URL.
 auxsays/scripts/tests/test_premiere_source_truth.py = 49
+# Premiere official lane: discovery of vendor release posts on the announcements board (page 1 + one
+# getTopics request), replayed offline from trimmed captures. Pins the anchored title and vendor gates,
+# the UTC creation day, create-only writes (no duplicate, refresh or re-date of 26.2 / 26.2.2), fail-soft
+# discovery reported as partial, the owner's off switch, and `partial` (not `success`) beside a 403.
+auxsays/scripts/tests/test_premiere_board_discovery.py = 72
 auxsays/scripts/tests/test_version_outcome_attribution.py = 64
 # The shared classifier counted a version the author does not report failing in three phrasings:
 # "rolled back to X and the newer one still fails", "is it safe to update to X, or will it fail too?"
@@ -1447,7 +1452,7 @@ auxsays/scripts/tests/test_zendesk_help_center_adapter.py = 60
 # localhost, 127.0.0.1, file://, preview or look-alike hosts, and never when navigator.webdriver.
 # [PV] the /privacy/ notice: linked from the footer, factual, no compliance claim, published.
 auxsays/scripts/tests/test_template_presence_guards.py = 66
-auxsays/scripts/tests/test_patch_ingest_record_limit.py = 79
+auxsays/scripts/tests/test_patch_ingest_record_limit.py = 80
 auxsays/scripts/tests/test_powerpoint_production_readiness.py = 75
 auxsays/scripts/tests/test_product_page_layout.py = 54
 # GROWTH-1A: the homepage was 124,107,478 bytes because its Patch Signals loop re-scanned the whole
