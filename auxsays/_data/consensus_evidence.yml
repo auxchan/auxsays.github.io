@@ -157853,3 +157853,34 @@ evidence:
   title_dedup_sha256: b636170bba7ce1517e3fa66e5989a9d37fb197021701da86bb8148139ca08a1e
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: microsoft-powerpoint-2611-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104394-custom-skills-appear-in-powerpoint-but
+  product_id: microsoft-powerpoint
+  update_version: '2611'
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104394/custom-skills-appear-in-powerpoint-but-return-unkn
+  parent_title: Custom Skills appear in PowerPoint but return “unknown skill” or “not available in this session” - Microsoft Q&amp;A
+  report_title: Custom Skills appear in PowerPoint but return “unknown skill” or “not available in this session” - Microsoft Q&amp;A
+  report_text_excerpt: Custom Skills appear in PowerPoint but return “unknown skill” or “not available in this session” - Microsoft Q&amp;A Custom Skills appear in PowerPoint but return “unknown skill” or “not available in this session” I’m experiencing an ongoing issue with custom Skills in...
+  captured_at: '2026-12-16T13:36:47Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '2611'
+  match_basis: exact_version_channel_build
+  applicability: microsoft-powerpoint
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified PowerPoint issue
+  workflow_area: PowerPoint workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  target_build: '20625.20232'
+  discovery_method_id: open_web_discovery
+  excerpt_norm_sha256: 3d2c7daede196c3db514676c1ba9cd96b7a4e78c1ec7f1a96e91f37fadea450f
+  title_dedup_sha256: fe0aa6ceec4052a6caf164fda1d8007113575a4ff04e95716b8e465a8f47cc67
+  issue_bucket: unspecified powerpoint issue
+  facts_rule_version: v1
