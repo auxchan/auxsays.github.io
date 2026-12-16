@@ -247,6 +247,26 @@ class _Budget:
     def start_method(self, _m):
         pass
 
+    def remaining_collector_finalize(self):
+        return 10.0 ** 9
+
+
+class _NoSleepTime:
+    """The collector module's `time`, with the pause between records counted instead of slept."""
+
+    def __init__(self):
+        self.slept: list[float] = []
+
+    def sleep(self, seconds):
+        self.slept.append(seconds)
+
+    def __getattr__(self, name):
+        import time as _time  # noqa: PLC0415
+        return getattr(_time, name)
+
+
+NO_SLEEP = _NoSleepTime()
+
 
 class _Resp:
     def __init__(self, payload):
@@ -283,7 +303,10 @@ class _Patched:
         self.swaps, self.saved = swaps, {}
 
     def __enter__(self):
-        for dotted, value in self.swaps.items():
+        swaps = dict(self.swaps)
+        swaps.setdefault("ac__time", NO_SLEEP)  # the pause between records is never really slept here
+        self.swaps = swaps
+        for dotted, value in swaps.items():
             mod, attr = dotted.split("__", 1)
             target = {"ac": ac, "rb": rb}[mod]
             self.saved[(target, attr)] = getattr(target, attr)
@@ -305,7 +328,9 @@ def part_c() -> None:
     print("\n-- C. collector: cap, request ceiling, targeted runs, telemetry --")
     records = synthetic(P)
     stored = [hrow(P, r.update_version, "2026-11-01T00:00:00Z") for r in records[:20]]
-    expected = versions(rot.rotation_order(records, stored, NOW))
+    ceiling = rot.max_adobe_requests_per_run({})
+    reach = rot.records_per_run_at_ceiling(ceiling)  # 30 // 5 = 6 records of 5 requests each
+    expected = versions(rot.rotation_order(records, stored, NOW, cap=rot.order_cap(10, ceiling)))
     with _Patched(ac__generated_records=lambda pid, tv=None, include_archived=False:
                   [r for r in records if not tv or r.update_version in tv],
                   ac__load_method_health=lambda path=None: list(stored), ac___now=lambda: NOW,
@@ -330,30 +355,33 @@ def part_c() -> None:
         sent = json.loads(probe.getvalue().split("[auxsays:runtime] ", 1)[1])
         check("C15 only flat integer counters are logged: no headers, nested maps or lists",
               sent == {"event": "probe", "counts": {"a": 2}, "empty": {}}, str(sent))
-        check("C1 an untargeted run attempts exactly the cap (10) of 30 records", len(results) == cap == 10)
+        check("C1 an untargeted run of 5-request records stops at the request ceiling: 6 of 30, before the cap (10)",
+              len(results) == reach == 6 and cap == 10 and ceiling == 30 and event["stop_reason"] == "request_ceiling")
         check("C2 ...in rotation order (recent picks, then never-checked fill)", [r["version"] for r in results]
-              == expected[:cap], str([r["version"] for r in results]))
+              == expected[:reach], str([r["version"] for r in results]))
         primary = [row for r in results for row in r["method_health"] if row["method_id"] == rot.PRIMARY_METHOD]
         per_record = [row.get("requests") for row in primary]
         check("C3 each record costs the method's fixed maximum, 1 token + 3 Algolia + 1 getTopics = 5",
-              per_record == [rot.MAX_REQUESTS_PER_RECORD] * cap
+              per_record == [rot.MAX_REQUESTS_PER_RECORD] * reach
               and rot.MAX_REQUESTS_PER_RECORD == 1 + ac.MAX_ALGOLIA_QUERIES + 1, str(per_record))
-        check("C4 requests per run <= cap x 5 = 50, below the newest-first walk's measured ~55 (Pro) a run",
-              event["requests_total"] == sum(per_record) <= cap * rot.MAX_REQUESTS_PER_RECORD < round(11.0 * 5))
+        check("C4 requests per run <= the ceiling (30), the most a run sent before the CPU fix",
+              event["requests_total"] == sum(per_record) == event["adobe_requests_total"] <= ceiling
+              < cap * rot.MAX_REQUESTS_PER_RECORD)
         check("C5 requests are counted per host (community.adobe.com 2/record, Algolia 3/record)",
-              event["requests_by_host"] == {"app-dsn.algolia.net": 3 * cap, "community.adobe.com": 2 * cap},
+              event["requests_by_host"] == {"app-dsn.algolia.net": 3 * reach, "community.adobe.com": 2 * reach},
               str(event["requests_by_host"]))
         check("C6 the cap cannot be raised by configuration (50 -> 10; junk and 0 -> 10; 3 -> 3)",
               [rot.max_records_per_run({rot.MAX_RECORDS_ENV: v}) for v in ("50", "abc", "0", "-4", "3")]
               == [10, 10, 10, 10, 3])
         check("C7 the coverage event reports the run",
-              event["order"] == "rotation" and event["records_attempted"] == cap and event["records_total"] == 30
-              and event["recent_attempted"] == rot.RECENT_SLOTS and event["successful_searches"] == cap
-              and event["revisit_bound_runs"] == rot.revisit_bound_runs(30, cap)
+              event["order"] == "rotation" and event["records_attempted"] == reach and event["records_total"] == 30
+              and event["recent_attempted"] == rot.RECENT_SLOTS and event["successful_searches"] == reach
+              and event["revisit_bound_runs"] == rot.revisit_bound_runs(30, reach)
+              and event["records_per_run_at_ceiling"] == reach and event["request_ceiling"] == ceiling
               and event["revisit_bound_days_at_delivered_cadence"]
-              == rot.revisit_bound_days(rot.revisit_bound_runs(30, cap), rot.DELIVERED_RUNS_PER_DAY) and "warning" not in event, str(event))
+              == rot.revisit_bound_days(rot.revisit_bound_runs(30, reach), rot.DELIVERED_RUNS_PER_DAY) and "warning" not in event, str(event))
         check("C8 never-attempted remaining drops by the records this run reached for the first time",
-              event["never_attempted_remaining"] == 10 - sum(1 for v in expected[:cap]
+              event["never_attempted_remaining"] == 10 - sum(1 for v in expected[:reach]
                                                              if v not in {r["update_version"] for r in stored})
               and "coverage_state_error" not in event, str(event))
         rows_all = [row for r in results for row in r["method_health"]]
@@ -362,16 +390,19 @@ def part_c() -> None:
               and all(isinstance(row.get("rejection_reasons", {}), dict) for row in primary))
         summary = rot.coverage_summary(P, stored + rows_all)
         check("C10 the run summary is rebuilt from the persisted rows alone",
-              summary["records_attempted"] == cap and summary["requests"] == event["requests_total"]
+              summary["records_attempted"] == reach and summary["requests"] == event["requests_total"]
               and summary["accepted_reports"] == event["accepted_reports"], str(summary))
         targeted = {r.update_version for r in records[:12]}
         collector2 = ac.AdobeAcrobatCollector(P)
         res2 = collector2.collect(_Ctx(target_versions=targeted))
-        check("C11 a targeted dispatch is unchanged: newest-first, every named version, no cap",
-              [r["version"] for r in res2] == versions(ac._newest_first([r for r in records if r.update_version in targeted]))
-              and collector2.last_coverage["order"] == "targeted" and collector2.last_coverage["cap"] is None)
+        check("C11 a targeted dispatch keeps its order (newest-first) and has no record cap; the request ceiling "
+              "holds it too (6 of its 12 versions)",
+              [r["version"] for r in res2]
+              == versions(ac._newest_first([r for r in records if r.update_version in targeted]))[:reach]
+              and collector2.last_coverage["order"] == "targeted" and collector2.last_coverage["cap"] is None
+              and collector2.last_coverage["stop_reason"] == "request_ceiling")
         check("C12 the request counter restarts with each invocation (no leak between Reader and Pro)",
-              collector2.last_coverage["requests_total"] == 12 * rot.MAX_REQUESTS_PER_RECORD)
+              collector2.last_coverage["requests_total"] == reach * rot.MAX_REQUESTS_PER_RECORD == ceiling)
         check("C13 a rotation run never starts more records than the cap even with no deadline", len(results) <= cap)
 
 

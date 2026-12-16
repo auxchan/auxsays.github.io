@@ -398,6 +398,20 @@ class _Budget:
     def start_method(self, _method):
         pass
 
+    def remaining_collector_finalize(self):
+        return 10.0 ** 9
+
+
+class _NoSleepTime:
+    """The collector module's `time` with the pause between records skipped (not what this suite reads)."""
+
+    @staticmethod
+    def sleep(_seconds):
+        pass
+
+    def __getattr__(self, name):
+        return getattr(time, name)
+
 
 class _Ctx:
     def __init__(self) -> None:
@@ -452,12 +466,13 @@ def _collector_runs(module, runs: int, tmp: Path, changed_between: list[str] | N
         return real_role(text, product_id, target, tracked, title=title)
     saved = {name: getattr(module, name) for name in ("_tracked_versions", "generated_records", "load_method_health",
                                                        "_now", "utc_now", "EVIDENCE_PATH", "TIER2_PATH",
-                                                       "TIER3_PATH", "_target_role")}
+                                                       "TIER3_PATH", "_target_role", "time")}
     saved_request, saved_emit = rb.bounded_request, rb.emit
     all_results = []
     try:
         module._tracked_versions = counter
         module._target_role = watching_role
+        module.time = _NoSleepTime()
         module.generated_records = lambda pid, tv=None, include_archived=False: list(records)
         module.load_method_health = lambda path=None: []
         module._now = lambda: FIXED

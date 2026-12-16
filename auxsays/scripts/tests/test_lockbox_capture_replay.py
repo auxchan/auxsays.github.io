@@ -144,7 +144,18 @@ from patch_collectors import runtime_budget as rb
 from lib import rejection_ledger
 
 REAL = {"datetime": datetime, "time": time, "clock": time.monotonic}
-SEEN = {"requests": 0, "headers": [], "originals": True, "sessions": 0}
+SEEN = {"requests": 0, "headers": [], "originals": True, "sessions": 0, "sleeps": []}
+_short_sleep = time.sleep
+
+
+def _sleep(seconds):  # the pauses between Acrobat records are counted here, never slept; short waits are real
+    if seconds >= 30:
+        SEEN["sleeps"].append(seconds)
+    else:
+        _short_sleep(seconds)
+
+
+time.sleep = _sleep
 TOPIC_OF = {}
 
 from lib import lockbox_capture as LC
@@ -231,7 +242,7 @@ try:
 finally:
     with open(report, "w", encoding="utf-8") as handle:
         json.dump({"requests": SEEN["requests"], "connects": len(CONNECTS), "headers": SEEN["headers"],
-                   "originals": SEEN["originals"], "sessions": SEEN["sessions"]}, handle)
+                   "originals": SEEN["originals"], "sessions": SEEN["sessions"], "sleeps": SEEN["sleeps"]}, handle)
 sys.exit(rc)
 '''.replace("#<yaml memo>\n", YAML_MEMO)
 
@@ -281,6 +292,15 @@ def start(env, runner):
         import datetime as _d
         from patch_collectors import base
         base.datetime = _d.datetime
+    if fault == "sleeptrap":  # a real wait of a pause's length inside the replay fails the run it is in
+        import time as _t
+        _short = _t.sleep
+
+        def _trap(seconds):
+            if seconds >= 30:
+                raise RuntimeError("a replay waited")
+            _short(seconds)
+        _t.sleep = _trap
     if fault == "network":  # code that reaches for the network and swallows the failure
         try:
             socket.create_connection(("203.0.113.9", 443), timeout=1)
@@ -553,7 +573,8 @@ def start_replays(work: Path, root: Path, capture: Path, pool: concurrent.future
         entries = json.loads(responses.read_text(encoding="utf-8"))
         responses.write_text(json.dumps(entries[:-1]), encoding="utf-8")
     plan = {"R7": (copies["capture-copy"], None, False), "N1": (capture, "unfrozen", True),
-            "N3": (capture, "budgetclock", True), "M1": (copies["capture-miss"], None, False),
+            "N3": (capture, "budgetclock", True), "N4": (capture, "sleeptrap", True),
+            "M1": (copies["capture-miss"], None, False),
             "W1": (capture, "network", True), "H1": (capture, "harnesscrash", True),
             "H2": (capture, "runnercrash", True), "H3": (capture, "harnessexit", True)}
     # N1 (the planted clock) and R7 (the step as CI runs it) keep the production stagger between A1 and A2;
@@ -608,6 +629,10 @@ def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str, s
           and meta.get("head") == head and (capture / lc.BASELINE_DIFF).is_file(),
           f"rc={rec.rc} {len(entries)} {rec.report.get('requests')} {rec.stderr[-400:]!r}")
     tapes = meta.get("clocks") or {}
+    sleeps = rec.report.get("sleeps") or []
+    check("R13 the recorded run paused 60 s between consecutive Acrobat records (5 requests each), Reader's "
+          "first included, and not after the last", sleeps == [60.0] * (rec.report.get("requests", 0) // 5 - 1)
+          and len(sleeps) > 1, f"{sleeps} {rec.report.get('requests')}")
     check("R3 ...with the wall and monotonic clock values the products read, and a non-empty fidelity "
           "reference", all(tapes.get(k, {}).get("window") for k in ("wall", "mono"))
           and (capture / lc.SURFACE_DIFF).stat().st_size > 0 if meta else False, str({k: {p: len(v) for p, v in t.items()}
@@ -655,6 +680,10 @@ def fault_checks(replays: dict) -> None:
     check("N3 the budget's own clock is served from the recording: a random clock under it changes nothing",
           "Gate D: identical" in lines and "Fidelity: identical" in lines and fields["gate_d"] == "identical",
           str(lines))
+    fields, lines, _ = replays["N4"].result()  # fault "sleeptrap"
+    check("N4 the pauses between Acrobat records are not waited out in a replay: with a real wait made to fail "
+          "the run, Gate D and fidelity are still identical", "Gate D: identical" in lines
+          and "Fidelity: identical" in lines and fields["gate_d"] == "identical", str(lines))
     fields, lines, _ = replays["M1"].result()  # the recording without its last response (start_replays)
     check("M1 a request the recording does not hold: replay_miss, TRUNCATED, no Gate D verdict",
           "TRUNCATED replay_miss" in lines and fields["gate_d"] == "truncated"

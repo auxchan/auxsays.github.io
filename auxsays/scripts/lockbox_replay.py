@@ -60,6 +60,10 @@ DEFAULT_MAX_JOB_MINUTES = 270
 # would need about 2,130 s, which cannot fit between the 270-minute skip and the job's 314-minute cap.
 # The workflow step's timeout-minutes (35) is this budget plus five minutes for the clones, the
 # comparison and the clean-up, so a step that starts at the 270-minute skip ends by minute 305.
+# Since the Adobe request ceiling, a run reaches about 6 records per product, not 10: the same offline
+# run took 409 s (6 + 6 records), about 740 s on CI, so the step needs about 900 s and 1,800 s is about
+# 2x headroom. The 60 s pauses between records cost a replay nothing: it answers them at once and
+# serves the recorded clock values after them.
 DEFAULT_BUDGET_SECONDS = 1800
 # How long after A1's run starts A2's run starts (both clones are already made): well over a minute, so a
 # clock read the recording does not serve differs between A1 and A2 at any granularity down to the minute
