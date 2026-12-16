@@ -76,7 +76,9 @@ MAX_REQUESTS_PER_RECORD = 5
 DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN = 30
 MAX_ADOBE_REQUESTS_ENV = "AUXSAYS_ACROBAT_MAX_REQUESTS_PER_RUN"
 # THE PAUSE. Consecutive Acrobat records are at least this far apart, so the requests the faster run
-# keeps are not sent closer together than one record's own searches.
+# keeps are not sent closer together than one record's own searches. Without the CPU gaps a run's
+# average spacing is still denser than before (about 24 s per request on CI instead of 64-77 s); the
+# owner approved that increase in rate, with the per-run volume above held at 30.
 MIN_RECORD_PAUSE_SECONDS = 60.0
 NEVER = float("-inf")
 # A failed primary search older than this is retried ahead of the least-recently-checked fill.
@@ -115,13 +117,18 @@ def max_records_per_run(env: Mapping[str, str] | None = None) -> int:
 
 def max_adobe_requests_per_run(env: Mapping[str, str] | None = None) -> int:
     """The per-edition, per-run ceiling on Adobe Community + Algolia requests. As with the record cap,
-    an invalid, non-positive or higher value falls back to the default: configuration can only lower it."""
+    an invalid, non-positive or higher value falls back to the default: configuration can only lower it.
+    A value below one record's cost is raised to MAX_REQUESTS_PER_RECORD: a ceiling no record fits under
+    would stop every walk before its first record, silently switching collection off with no `disabled`
+    row, and a budget setting must never do that (switching off is the per-source off switch's job)."""
     raw = str((os.environ if env is None else env).get(MAX_ADOBE_REQUESTS_ENV) or "").strip()
     try:
         value = int(raw)
     except ValueError:
         return DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN
-    return value if 0 < value <= DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN else DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN
+    if not 0 < value <= DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN:
+        return DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN
+    return max(value, MAX_REQUESTS_PER_RECORD)
 
 
 def records_per_run_at_ceiling(ceiling: int) -> int:

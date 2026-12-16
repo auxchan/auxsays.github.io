@@ -667,8 +667,9 @@ def _count_request(url: str) -> None:
 
 
 def _is_adobe_host(host: str) -> bool:
-    """Adobe Community (its pages, searchToken, getTopics) and the Algolia index it searches through."""
-    host = host.lower()
+    """Adobe Community (its pages, searchToken, getTopics) and the Algolia index it searches through.
+    Takes a URL's netloc; an explicit port (`community.adobe.com:443`) is still that host."""
+    host = host.lower().rpartition("@")[2].partition(":")[0]
     return host == "adobe.com" or host.endswith(".adobe.com") or host.endswith(".algolia.net")
 
 
@@ -1457,7 +1458,10 @@ class AdobeAcrobatCollector(ProductCollector):
             "adobe_requests_total": _adobe_requests_sent(),
             "stop_reason": getattr(self, "_stop_reason", None),
             "record_pauses": getattr(self, "_pauses", 0),
+            # The configured pause, and the seconds actually slept over the run (a budget-capped pause
+            # would be shorter; today the walk ends instead of taking one).
             "record_pause_seconds": int(rot.MIN_RECORD_PAUSE_SECONDS),
+            "record_pause_seconds_total": round(getattr(self, "_paused_seconds", 0.0), 3),
             # Stated over the walk the ceiling allows, not the cap: that is the throughput a run delivers.
             "revisit_bound_runs": rot.revisit_bound_runs(len(records), rot.order_cap(cap, ceiling)) if cap else None,
         }
@@ -1495,7 +1499,7 @@ class AdobeAcrobatCollector(ProductCollector):
                          ceiling: int | None = None) -> list[dict[str, Any]]:
         global _PAUSE_DUE
         from lib import acrobat_rotation as rot  # noqa: PLC0415
-        self._stop_reason, self._pauses = "complete", 0
+        self._stop_reason, self._pauses, self._paused_seconds = "complete", 0, 0.0
         # One tracked-build list for the whole run, read when the first candidate needs it.
         tracked_versions = TrackedVersionsForRun()
         for record in records:
@@ -1535,7 +1539,7 @@ class AdobeAcrobatCollector(ProductCollector):
                             remaining_records=len(records) - len(results), reason="collector_finalize")
                     self._stop_reason = "collector_finalize"
                     break
-                _pause_between_records(pause, budget)
+                self._paused_seconds += _pause_between_records(pause, budget)
                 self._pauses += 1
                 _PAUSE_DUE = False
             try:

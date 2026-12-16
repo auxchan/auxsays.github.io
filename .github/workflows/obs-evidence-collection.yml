@@ -21,7 +21,9 @@ on:
         description: "Optional exact update_version(s), comma separated. Narrows the record walk to
           those patches. The runner has always supported --update-version; this input forwards it,
           so a specific record can be revisited without waiting for the time-bounded newest-first
-          traversal to come back round to it."
+          traversal to come back round to it. Acrobat runs are still held to 30 Adobe requests per
+          product (at least 6 versions): name more and the newest are visited first; the rest are
+          not visited in this run (its acrobat_coverage stop_reason says request_ceiling)."
         required: false
         type: string
       since:

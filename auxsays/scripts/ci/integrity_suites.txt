@@ -1205,8 +1205,10 @@ auxsays/scripts/tests/test_acrobat_parse_once.py = 32
 # a request past it is refused unsent (retired methods); the records left wait exactly as after a
 # deadline stop; the order is planned for the shorter walk; a 60 s pause sits between records (Pro to
 # Reader too), never after the last or a record that sent nothing, never past the budget; a recording
-# sleeps for real and a replay does not. Ten source mutants each fail their guard.
-auxsays/scripts/tests/test_acrobat_request_ceiling.py = 28
+# sleeps for real and a replay does not; other hosts' requests are not counted as Adobe's; a ceiling set
+# below one record's cost still lets one record through; the ceiling is cleared after every collect.
+# Fourteen source mutants each fail their guard.
+auxsays/scripts/tests/test_acrobat_request_ceiling.py = 35
 
 # --- Acrobat build roles, multi-build attribution, collection-gate misses ----------------
 # A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a
