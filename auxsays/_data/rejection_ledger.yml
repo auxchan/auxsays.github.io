@@ -15058,10 +15058,10 @@ rejections:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-perpetual-sofware-1659269
-  reason: not_a_real_issue_report
-  run_id: 47776535488-1
+  reason: wrong_product
+  run_id: 49925035236-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30838
   target_build: ''
@@ -15071,7 +15071,7 @@ rejections:
   reason: wrong_product
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 20.006.20034
   target_build: ''
@@ -19041,7 +19041,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20813
   target_build: ''
@@ -19051,7 +19051,27 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/re-for-the-second-time-files-from-icloud-drive-are-not-showing-in-recent-files-in-adobe-acrobat-re-1506985
+  reason: not_a_real_issue_report
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-is-unusable-1305389
+  reason: wrong_product
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20813
   target_build: ''
@@ -19061,47 +19081,97 @@ rejections:
   reason: missing_product_attribution
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/blank-every-ten-files-1305354
+  reason: wrong_product
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20813
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/flickering-issue-in-adobe-acrobat-when-scrolling-last-version-1305380
-  reason: not_a_real_issue_report
-  run_id: 47776535488-1
+  reason: wrong_product
+  run_id: 49925035236-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20813
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/inhaltsbearbeitung-bildbearbeitunsprogramm-bild-aenderungen-werden-nicht-gespeichert-1305496
-  reason: not_a_real_issue_report
-  run_id: 47776535488-1
+  reason: wrong_product
+  run_id: 49925035236-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/raise-without-a-handler-error-when-zooming-1305326
+  reason: missing_product_attribution
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20841
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/i-d-like-to-confirm-is-this-link-an-official-adobe-reader-download-page-1506969
+  reason: not_a_real_issue_report
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20841
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/pdf-x-4-2010-preflight-warning-colour-separation-for-special-colour-are-inconsistence-898388
+  reason: version_named_but_working
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20841
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-will-not-open-illustrator-or-photoshop-for-editing-1305548
+  reason: wrong_product
+  run_id: 49925035236-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20841
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/ocr-not-working-in-acrobat-1305635
-  reason: not_a_real_issue_report
-  run_id: 47384040491-1
+  reason: wrong_product
+  run_id: 49925035236-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20841
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/tabloid-duplex-short-edge-flip-not-working-1305684
-  reason: not_a_real_issue_report
-  run_id: 47384040491-1
+  reason: wrong_product
+  run_id: 49925035236-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20844
   target_build: ''

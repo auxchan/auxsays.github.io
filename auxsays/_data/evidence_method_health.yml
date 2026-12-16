@@ -24225,26 +24225,27 @@ methods:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   status: no_results
-  candidates_found: 5
+  candidates_found: 9
   accepted_candidates: 0
   duplicate_existing_evidence: 0
   evidence_rows_added: 0
   public_counted_reports: 0
   accepted_reports: 0
-  rejected_reports: 5
+  rejected_reports: 9
   blocked_reason: ''
-  last_run: '2026-12-07T08:24:55Z'
+  last_run: '2026-12-16T22:50:38Z'
   notes: acrobat community collector; edition=adobe-acrobat-reader
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 47050
+  attempts: 3
+  consecutive_zero_accept_runs: 3
+  duration_ms: 1222
   requests: 5
-  last_good_at: '2026-12-07T08:24:55Z'
+  last_good_at: '2026-12-16T22:50:38Z'
   rejection_reasons:
     acrobat_standard_edition_not_tracked: 1
-    missing_product_attribution: 1
+    missing_product_attribution: 2
     multiple_builds_named_target_not_blamed: 1
-    not_a_real_issue_report: 2
+    not_a_real_issue_report: 1
+    wrong_product: 4
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20756
   target_build: ''
@@ -24621,16 +24622,15 @@ methods:
   accepted_reports: 0
   rejected_reports: 2
   blocked_reason: ''
-  last_run: '2026-12-07T08:24:55Z'
+  last_run: '2026-12-16T22:50:38Z'
   notes: acrobat community collector; edition=adobe-acrobat-reader
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 16693
+  attempts: 3
+  consecutive_zero_accept_runs: 3
+  duration_ms: 1278
   requests: 5
-  last_good_at: '2026-12-07T08:24:55Z'
+  last_good_at: '2026-12-16T22:50:38Z'
   rejection_reasons:
-    not_a_real_issue_report: 1
-    wrong_product: 1
+    wrong_product: 2
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2804'
@@ -47291,23 +47291,25 @@ methods:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   status: no_results
-  candidates_found: 2
+  candidates_found: 5
   accepted_candidates: 0
   duplicate_existing_evidence: 0
   evidence_rows_added: 0
   public_counted_reports: 0
   accepted_reports: 0
-  rejected_reports: 2
+  rejected_reports: 5
   blocked_reason: ''
-  last_run: '2026-12-04T17:34:37Z'
+  last_run: '2026-12-16T22:50:38Z'
   notes: acrobat community collector; edition=adobe-acrobat-reader
-  attempts: 1
-  consecutive_zero_accept_runs: 1
-  duration_ms: 17275
+  attempts: 2
+  consecutive_zero_accept_runs: 2
+  duration_ms: 9348
   requests: 5
-  last_good_at: '2026-12-04T17:34:37Z'
+  last_good_at: '2026-12-16T22:50:38Z'
   rejection_reasons:
-    not_a_real_issue_report: 2
+    not_a_real_issue_report: 1
+    version_named_but_working: 1
+    wrong_product: 3
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20841
   target_build: ''
@@ -47322,7 +47324,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-04T17:34:37Z'
+  last_run: '2026-12-16T22:50:38Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-reader)
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20841
@@ -48019,7 +48021,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-07T08:24:55Z'
+  last_run: '2026-12-16T22:50:38Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-reader)
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20813
@@ -48083,7 +48085,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-07T08:24:55Z'
+  last_run: '2026-12-16T22:50:38Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-reader)
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30838

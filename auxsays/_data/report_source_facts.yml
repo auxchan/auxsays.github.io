@@ -4180,7 +4180,7 @@ facts:
   crash_log: false
   form_version: ''
   closed_by_reporter: unknown
-  checked_at: '2026-12-15'
+  checked_at: '2026-12-16'
   rule: source-facts-3
 - key: https://github.com/obsproject/obs-studio/issues/14327
   source: github.com/obsproject/obs-studio
@@ -4191,7 +4191,7 @@ facts:
   crash_log: false
   form_version: ''
   closed_by_reporter: unknown
-  checked_at: '2026-12-15'
+  checked_at: '2026-12-16'
   rule: source-facts-3
 - key: https://github.com/obsproject/obs-studio/issues/14328
   source: github.com/obsproject/obs-studio
@@ -4224,7 +4224,7 @@ facts:
   crash_log: false
   form_version: ''
   closed_by_reporter: unknown
-  checked_at: '2026-12-15'
+  checked_at: '2026-12-16'
   rule: source-facts-3
 - key: https://github.com/obsproject/obs-studio/issues/14336
   source: github.com/obsproject/obs-studio
@@ -4235,7 +4235,7 @@ facts:
   crash_log: false
   form_version: ''
   closed_by_reporter: unknown
-  checked_at: '2026-12-15'
+  checked_at: '2026-12-16'
   rule: source-facts-3
 - key: https://github.com/obsproject/obs-studio/issues/14340
   source: github.com/obsproject/obs-studio
