@@ -21,11 +21,14 @@ The network is refused at the socket in every child.
      ordinary failure) and gives INVALID; every connect, send and name-lookup entry point is covered.
   H  a replay child that crashes is a harness error, never a difference between A1 and A2; env-scoped
      git config never reaches the child half-filtered; a failure to locate the checkout still ends with
-     the summary line and the recording deleted; the clone's git calls stay inside the time budget.
+     the summary line and the recording deleted; the clone's git calls stay inside the time budget; A1
+     and A2 overlap against one deadline, A2 starting more than a minute after A1 (N1 and R7 run with that
+     production stagger; the other replays, whose verdicts do not depend on it, run without one).
   J  the step skips itself once the job has used 270 minutes, or without a job start time or a
      complete recording, and prints only the allowed lines; one summary line per run.
   L  the workflow: the collect job's cap is 314; the replay step is report-only (continue-on-error),
-     capped at 10 minutes, skipped past 270 job minutes, routine cycles only and not on a cancelled run,
+     capped at 35 minutes (the replay budget plus five, ending inside the job's cap even when it starts at
+     the skip), skipped past 270 job minutes, routine cycles only and not on a cancelled run,
      after writeback and before the
      final gate, holds no secret; recordings stay under the runner's temp area and are never cached or
      uploaded; no scheduled workflow names the lockbox environment or a lockbox secret.
@@ -304,7 +307,8 @@ import lockbox_replay as lr
 spec = json.loads(Path(spec_path).read_text(encoding="utf-8"))
 lines = []
 fields = lr.replay(Path(spec["recording"]), Path(spec["scratch"]), Path(spec["root"]), harness_cmd=spec["harness"],
-                   keep=spec["keep"], out=lines.append, budget_seconds=spec["budget"])
+                   keep=spec["keep"], out=lines.append, budget_seconds=spec["budget"],
+                   stagger_seconds=spec["stagger"])
 Path(spec["result"]).write_text(json.dumps({"fields": fields, "lines": lines}), encoding="utf-8")
 '''
 
@@ -452,8 +456,8 @@ def run(work: Path, root: Path, mode: str, capture: str | None = None) -> Run:
 
 
 def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = None, keep: bool = True,
-              started: str | None = "now", budget: float = lr.DEFAULT_BUDGET_SECONDS
-              ) -> tuple[dict, list[str], str]:
+              started: str | None = "now", budget: float = lr.DEFAULT_BUDGET_SECONDS,
+              stagger: float = lr.DEFAULT_STAGGER_SECONDS) -> tuple[dict, list[str], str]:
     lines: list[str] = []
     summary = work / "summary.md"
     summary.write_text("", encoding="utf-8")
@@ -471,7 +475,7 @@ def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = No
     scratch = work / "replay-scratch"
     try:
         fields = lr.replay(recording, scratch, root, harness_cmd=harness, keep=keep, out=lines.append,
-                           budget_seconds=budget)
+                           budget_seconds=budget, stagger_seconds=stagger)
     finally:
         for k, v in old.items():
             if v is None:
@@ -482,8 +486,8 @@ def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = No
     return fields, lines, summary.read_text(encoding="utf-8")
 
 
-def replay_child(work: Path, root: Path, recording: Path, *, fault: str | None = None, keep: bool = True
-                 ) -> tuple[dict, list[str], str]:
+def replay_child(work: Path, root: Path, recording: Path, *, fault: str | None = None, keep: bool = True,
+                 stagger: float = lr.DEFAULT_STAGGER_SECONDS) -> tuple[dict, list[str], str]:
     """do_replay (job started now, default budget) in a child process of its own, in its own directory."""
     work.mkdir(parents=True)
     summary = work / "summary.md"
@@ -497,7 +501,7 @@ def replay_child(work: Path, root: Path, recording: Path, *, fault: str | None =
     scratch, result = work / "replay-scratch", work / "result.json"
     spec = {"recording": str(recording), "scratch": str(scratch), "root": str(root), "keep": keep,
             "harness": [sys.executable, str(work / "wrapper.py"), fault] if fault else None,
-            "budget": lr.DEFAULT_BUDGET_SECONDS, "result": str(result)}
+            "budget": lr.DEFAULT_BUDGET_SECONDS, "stagger": stagger, "result": str(result)}
     (work / "spec.json").write_text(json.dumps(spec), encoding="utf-8")
     (work / "replayer.py").write_text(REPLAYER, encoding="utf-8")
     proc = subprocess.run([sys.executable, str(work / "replayer.py"), str(_SCRIPTS), str(work / "spec.json")],
@@ -551,7 +555,10 @@ def start_replays(work: Path, root: Path, capture: Path, pool: concurrent.future
             "N3": (capture, "budgetclock", True), "M1": (copies["capture-miss"], None, False),
             "W1": (capture, "network", True), "H1": (capture, "harnesscrash", True),
             "H2": (capture, "runnercrash", True), "H3": (capture, "harnessexit", True)}
-    return {name: pool.submit(replay_child, work / f"replay-{name}", root, recording, fault=fault, keep=keep_it)
+    # N1 (the planted clock) and R7 (the step as CI runs it) keep the production stagger between A1 and A2;
+    # the other verdicts do not depend on it, so they run without one and the suite stays short.
+    return {name: pool.submit(replay_child, work / f"replay-{name}", root, recording, fault=fault, keep=keep_it,
+                              stagger=lr.DEFAULT_STAGGER_SECONDS if name in ("N1", "R7") else 0.0)
             for name, (recording, fault, keep_it) in plan.items()}
 
 
@@ -733,6 +740,28 @@ def harness_checks(work: Path, root: Path, capture: Path, replays: dict) -> None
     check("H6 the clone's git calls are bounded by what is left of the replay budget (a hung clone is a skip)",
           bool(timeouts) and all(t is not None and 0 < t <= 30 for t in timeouts)
           and fields["reason"] == "time_budget" and allowed(lines), f"{timeouts} {lines}")
+    spans: dict = {}
+    saved_run_one = lr.run_one
+
+    def _timed_run_one(workspace, recording, meta, dest, timeout, harness_cmd=None):
+        began = time.monotonic()
+        time.sleep(1.5)
+        spans[dest.name] = (began, time.monotonic(), timeout)
+        return {"bundle": {}, "surface": {}, "status": {"missing": 1}, "seconds": 1.5, "stdout": b"", "stderr": b""}
+    lr.run_one = _timed_run_one
+    try:
+        fields, lines, _ = do_replay(work, root, capture, stagger=1.0)
+    finally:
+        lr.run_one = saved_run_one
+    a1, a2 = spans.get("a1"), spans.get("a2")
+    offset = (a2[0] - a1[0]) if a1 and a2 else -1.0
+    check("H7 A1 and A2 overlap against one deadline, A2 starting the stagger after A1 (more than a minute by "
+          "default), and report in order",
+          bool(a1 and a2) and max(a1[0], a2[0]) < min(a1[1], a2[1]) and 1.0 <= offset < 1.4
+          and abs((a1[2] - a2[2]) - offset) < 0.1 and a1[2] <= lr.DEFAULT_BUDGET_SECONDS
+          and lr.DEFAULT_STAGGER_SECONDS > 60
+          and [line for line in lines if line.startswith("A")] == ["A1 seconds: 1.5", "A2 seconds: 1.5"]
+          and allowed(lines), f"offset={offset} {spans} {lines}")
 
 
 W2_CALLS = (
@@ -824,7 +853,12 @@ def workflow_checks() -> None:
           ids.index("writeback") < i and names.index("Run summary (pipeline stages)") < i
           < names.index("Fail the run when a fail-soft step failed"), str(i))
     check("L4 it is report-only: continue-on-error, never failing the run", step.get("continue-on-error") is True)
-    check("L5 it is capped at 10 minutes", step.get("timeout-minutes") == 10, str(step.get("timeout-minutes")))
+    cap = step.get("timeout-minutes")
+    check("L5 it is capped at 35 minutes: the replay budget plus five, and a step started at the 270-minute skip "
+          "still ends at least five minutes before the job's cap",
+          cap == 35 and lr.DEFAULT_BUDGET_SECONDS + 300 <= cap * 60
+          and 270 + cap <= float(job.get("timeout-minutes") or 0) - 5,
+          f"cap={cap} budget={lr.DEFAULT_BUDGET_SECONDS} job={job.get('timeout-minutes')}")
     run_text = _run_text(step)
     check("L6 it skips itself past 270 job minutes, timed from the job's first step",
           "--max-job-minutes 270" in run_text and steps[0].get("run", "").strip()

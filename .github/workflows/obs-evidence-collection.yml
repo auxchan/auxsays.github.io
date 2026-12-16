@@ -796,18 +796,21 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Replay the recorded Acrobat inputs offline (report only)
-        # Replays the inputs the collect step recorded, twice, in local `git clone` copies of this
-        # checkout (from a shallow checkout git copies the objects rather than sharing them) with the
-        # network refused, and byte-compares the two runs (and the first with what the collect step
-        # wrote). Report only: it never fails the run, never touches the checkout, prints only
-        # identical / DIFFERS <path> <offset> / INVALID / TRUNCATED / skip reasons and seconds, and adds
-        # one `lockbox_replay ...` line to the job summary. Capped at 10 minutes, and it skips itself
-        # once the job has used 270 minutes so it can never cost the job its deadline. `!cancelled()`
-        # rather than `always()`: a cancelled run does not spend time replaying.
+        # Replays the inputs the collect step recorded, twice, the second starting just over a minute
+        # after the first so the two overlap, in local `git clone` copies of this checkout (from a
+        # shallow checkout git copies the objects rather than sharing them) with the network refused,
+        # and byte-compares the two runs (and the first with what the
+        # collect step wrote). Report only: it never fails the run, never touches the checkout, prints
+        # only identical / DIFFERS <path> <offset> / INVALID / TRUNCATED / skip reasons and seconds, and
+        # adds one `lockbox_replay ...` line to the job summary. Capped at 35 minutes: the replay's own
+        # 1,800 s budget (set from a measured production-size run, see lockbox_replay.py) plus five
+        # minutes for the clones and the comparison. It skips itself once the job has used 270 minutes,
+        # so a step that starts at the last moment still ends by minute 305, inside the job's 314.
+        # `!cancelled()` rather than `always()`: a cancelled run does not spend time replaying.
         id: lockbox_replay
         if: ${{ !cancelled() && (github.event_name == 'schedule' || (github.event.inputs.product_id == '' && github.event.inputs.update_version == '' && github.event.inputs.since == '' && github.event.inputs.dry_run != 'true')) && steps.collect.outcome == 'success' }}
         continue-on-error: true
-        timeout-minutes: 10
+        timeout-minutes: 35
         env:
           AUXSAYS_LOCKBOX_CAPTURE_DIR: ${{ runner.temp }}/lockbox-capture
         run: python auxsays/scripts/lockbox_replay.py --scratch "$RUNNER_TEMP/lockbox-replay" --max-job-minutes 270

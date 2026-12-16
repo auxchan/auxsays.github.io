@@ -2,7 +2,7 @@
 """Replay the recorded Acrobat Reader and Pro inputs twice, offline, and byte-compare the results.
 
 Runs after the collect job's writeback. It reads the recording the collect step left in
-$AUXSAYS_LOCKBOX_CAPTURE_DIR (lib/lockbox_capture.py), and for A1 and A2 in turn:
+$AUXSAYS_LOCKBOX_CAPTURE_DIR (lib/lockbox_capture.py), and for A1 and A2, side by side:
   * makes a local `git clone` copy of this checkout at the recorded HEAD (git shares the objects
     when it can, and copies them from a shallow checkout), with the recorded baseline (binary diff
     and untracked files) applied;
@@ -12,6 +12,12 @@ $AUXSAYS_LOCKBOX_CAPTURE_DIR (lib/lockbox_capture.py), and for A1 and A2 in turn
   * collects everything the run produced: exit code, stdout, stderr, the binary diff and untracked files.
 
 Gate D: A1 and A2 must be byte-identical, with no normalisation; otherwise the recording is INVALID.
+A1 and A2 overlap, each in its own clone and its own process, against one deadline. Nothing they read or
+write is shared, and every clock and response either run sees is served from the recording, so
+overlapping them changes neither result; it roughly halves the step's wall time, which is what lets two
+production-size replays fit inside the step. A2 starts a fixed interval (DEFAULT_STAGGER_SECONDS, more than
+a minute) after A1, so a clock the recording does not serve reads differently in the two runs at any
+granularity down to the minute, and Gate D still catches it as a difference between A1 and A2.
 A replay child that fails before or around the runner (an import error, a git failure) is a harness
 error, reported as such and never as a difference between A1 and A2.
 A request the recording does not hold is a replay_miss and the recording is TRUNCATED. Fidelity: A1's
@@ -27,6 +33,7 @@ Usage (the workflow): python auxsays/scripts/lockbox_replay.py --scratch "$RUNNE
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import os
 import re
@@ -41,7 +48,18 @@ from pathlib import Path
 SCRIPTS = Path(__file__).resolve().parent
 JOB_STARTED_ENV = "REPLAY_JOB_STARTED_EPOCH"
 DEFAULT_MAX_JOB_MINUTES = 270
-DEFAULT_BUDGET_SECONDS = 540
+# Measured, not guessed. One offline run of the real runner for Acrobat Pro and Reader on a production-size
+# tree (every generated record, the full _data), each product reaching the rotation cap of 10 records and
+# every record writing back (the worst case), took 591 s on a developer PC; CI runs about 1.8x slower,
+# so one replay is about 1,065 s there. A1 and A2 overlap, so the step needs that once plus the stagger,
+# about 1,130 s; 1,800 s leaves about 1.6x headroom over that worst case. Run one after the other they
+# would need about 2,130 s, which cannot fit between the 270-minute skip and the job's 314-minute cap.
+# The workflow step's timeout-minutes (35) is this budget plus five minutes for the clones, the
+# comparison and the clean-up, so a step that starts at the 270-minute skip ends by minute 305.
+DEFAULT_BUDGET_SECONDS = 1800
+# How long after A1 starts A2 starts: more than a minute, so a clock read the recording does not serve
+# differs between A1 and A2 at any granularity down to the minute (see Gate D above).
+DEFAULT_STAGGER_SECONDS = 65
 RUNS = ("A1", "A2")
 _DROP_ENV = {"GITHUB_OUTPUT", "GITHUB_STEP_SUMMARY", "GITHUB_ENV", "GITHUB_PATH", "GITHUB_STATE"}
 _SECRET_PARTS = ("KEY", "TOKEN", "SECRET", "PASSWORD", "BEARER", "COOKIE")
@@ -228,7 +246,7 @@ def _summary(fields: dict) -> None:
 
 def replay(recording: Path, scratch: Path, workspace: Path | None, *, max_job_minutes: float = DEFAULT_MAX_JOB_MINUTES,
            budget_seconds: float = DEFAULT_BUDGET_SECONDS, harness_cmd: list[str] | None = None,
-           keep: bool = False, out=print) -> dict:
+           keep: bool = False, out=print, stagger_seconds: float = DEFAULT_STAGGER_SECONDS) -> dict:
     """The whole step. Returns the summary fields; prints only the allowed lines through ``out``.
 
     ``workspace`` None means this checkout, located inside the step's own error handling, so even a
@@ -262,15 +280,26 @@ def replay(recording: Path, scratch: Path, workspace: Path | None, *, max_job_mi
         if meta.get("format") != lc.FORMAT:
             return skip("format", "recording format not supported")
         scratch.mkdir(parents=True, exist_ok=True)
-        results = {}
-        for label in RUNS:
-            left = budget_seconds - (time.monotonic() - began)
-            if left <= 5:
-                return skip("time_budget", "replay time budget spent")
+        left = budget_seconds - (time.monotonic() - began)
+        if left <= 5:
+            return skip("time_budget", "replay time budget spent")
+        # The two runs overlap against one deadline; each is a child process in a clone of its own. A2
+        # starts stagger_seconds after A1 (never sooner, even when A1 has already finished), unless A1 has
+        # already failed, which ends the step without a Gate D verdict either way.
+        deadline = time.monotonic() + left
+        with concurrent.futures.ThreadPoolExecutor(max_workers=len(RUNS)) as pool:
+            launched = time.monotonic()
+            futures = {"A1": pool.submit(run_one, workspace, recording, meta, scratch / "a1", left, harness_cmd)}
+            concurrent.futures.wait([futures["A1"]], timeout=min(stagger_seconds, left))
+            if not (futures["A1"].done() and futures["A1"].exception() is not None):
+                time.sleep(max(0.0, min(launched + stagger_seconds, deadline) - time.monotonic()))
+                futures["A2"] = pool.submit(run_one, workspace, recording, meta, scratch / "a2",
+                                            deadline - time.monotonic(), harness_cmd)
             try:
-                results[label] = run_one(workspace, recording, meta, scratch / label.lower(), left, harness_cmd)
+                results = {label: futures[label].result() for label in RUNS}
             except subprocess.TimeoutExpired:
                 return skip("time_budget", "replay time budget spent")
+        for label in RUNS:
             out(f"{label} seconds: {results[label]['seconds']:.1f}")
         a1, a2 = results["A1"], results["A2"]
         fields.update({k: str(v) for k, v in run_stats(a1).items()})
