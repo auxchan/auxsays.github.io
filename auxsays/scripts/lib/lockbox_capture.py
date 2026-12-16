@@ -16,7 +16,8 @@ one ends (the two run back to back in the runner's order):
   * what the products wrote to their evidence, tier and record files (the fidelity reference).
 
 A replay (``arm_replay``) serves the same responses and clock values to the same runner in a separate
-clone, with the network refused. A request that is not in the recording is a ``replay_miss`` and makes
+clone, with the network refused; a sleep through a served module's `time` (the pause between Acrobat records)
+returns at once. A request that is not in the recording is a ``replay_miss`` and makes
 the replay TRUNCATED. ``compare_bundles`` byte-compares two replays with no normalisation.
 """
 from __future__ import annotations
@@ -203,6 +204,13 @@ class _TimeProxy:
 
     def monotonic(self) -> float:
         return self._clock.mono()
+
+    def sleep(self, seconds: float) -> None:
+        """A recording sleeps for real (the run is the real run). A replay returns at once: every clock
+        value read after the sleep is served from the recording, so waiting would change nothing but the
+        replay's length."""
+        if self._clock.mode == "record":
+            time.sleep(seconds)
 
     def __getattr__(self, name: str) -> Any:
         return getattr(time, name)

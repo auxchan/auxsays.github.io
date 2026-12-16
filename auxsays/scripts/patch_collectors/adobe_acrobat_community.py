@@ -57,6 +57,14 @@ _ACTIVE_BUDGET: Any = None
 # {host: requests sent} for the collector invocation in progress; reset by AdobeAcrobatCollector.collect.
 # Module global for the same reason as _ACTIVE_BUDGET: collectors run strictly serially.
 _REQUEST_COUNTS: dict[str, int] = {}
+# The Adobe Community + Algolia request ceiling of the collector invocation in progress (None outside one);
+# set and reset by AdobeAcrobatCollector.collect, like _ACTIVE_BUDGET. The walk stops before a record that
+# could cross it; this is the backstop for a record that costs more than MAX_REQUESTS_PER_RECORD (only the
+# retired methods, behind their re-test flag, can): a request past the ceiling is refused unsent.
+_REQUEST_CEILING: int | None = None
+# True from the end of a record that sent an Adobe request until the next record starts, which then pauses
+# first. Process-wide on purpose: the first Reader record waits after the last Pro record too.
+_PAUSE_DUE = False
 
 
 def acrobat_version_aliases(version: str) -> tuple[str, ...]:
@@ -658,11 +666,42 @@ def _count_request(url: str) -> None:
     _REQUEST_COUNTS[host] = _REQUEST_COUNTS.get(host, 0) + 1
 
 
+def _is_adobe_host(host: str) -> bool:
+    """Adobe Community (its pages, searchToken, getTopics) and the Algolia index it searches through.
+    Takes a URL's netloc; an explicit port (`community.adobe.com:443`) is still that host."""
+    host = host.lower().rpartition("@")[2].partition(":")[0]
+    return host == "adobe.com" or host.endswith(".adobe.com") or host.endswith(".algolia.net")
+
+
+def _adobe_requests_sent() -> int:
+    """Adobe Community + Algolia requests sent so far by the collector invocation in progress."""
+    return sum(n for host, n in _REQUEST_COUNTS.items() if _is_adobe_host(host))
+
+
+def _refuse_past_ceiling(url: str) -> None:
+    if (_REQUEST_CEILING is not None and _is_adobe_host(urllib.parse.urlsplit(url).netloc)
+            and _adobe_requests_sent() >= _REQUEST_CEILING):
+        raise AcrobatCommunityAccessError("request_ceiling")
+
+
+def _pause_between_records(seconds: float, budget: Any) -> float:
+    """Sleep `seconds` (never past the collector's discovery deadline) and return what was slept.
+
+    The sleep goes through this module's `time` global, looked up at call time. A lock-box replay serves
+    this module's clock from the recording and answers the sleep at once, so a replay never waits, and
+    the clock values after the pause are the recorded ones."""
+    wait = rb.budget_capped_sleep(seconds, budget)
+    if wait > 0:
+        time.sleep(wait)
+    return wait
+
+
 def _bounded_fetch(url: str, *, budget: Any, headers: dict[str, str], data: bytes | None, method: str | None,
                    max_bytes: int, family: str) -> tuple[int, str, str]:
     """Hard-bounded (total wall-clock deadline, byte-capped) Acrobat Community/Algolia fetch. Converts a
     method-budget breach into an AcrobatCommunityAccessError so it flows through the existing degradation
     path (method-health survives)."""
+    _refuse_past_ceiling(url)
     try:
         budget.note_request()
     except rb.MethodBudgetExhausted as exc:
@@ -688,6 +727,7 @@ def _request_text(url: str, timeout: int = 30, max_bytes: int = 800000) -> str:
         if signature != "none":
             raise AcrobatCommunityAccessError(signature, status=status)
         return body
+    _refuse_past_ceiling(url)
     req = urllib.request.Request(url, headers=HEADERS)
     _count_request(url)
     try:
@@ -744,6 +784,7 @@ def _request_json(url: str, *, headers: dict[str, str], data: bytes | None = Non
             return json.loads(body)
         except json.JSONDecodeError as exc:
             raise AcrobatCommunityAccessError("invalid_json") from exc
+    _refuse_past_ceiling(url)
     req = urllib.request.Request(url, headers=headers, data=data, method=method)
     _count_request(url)
     try:
@@ -1048,6 +1089,30 @@ def _tracked_versions(product_id: str) -> list[str]:
     return [str(record.update_version or "").strip() for record in generated_records(product_id)]
 
 
+class TrackedVersionsForRun:
+    """`_tracked_versions`, read at most once per product for ONE collector run.
+
+    Every candidate that passes the edition and version gates needs this list, and each read parses
+    the front matter of the whole generated corpus (about 1,750 files). Read per candidate, that was
+    most of a record's time. The collector creates one of these per run and every candidate shares it.
+
+    It cannot go stale within a run. The list depends only on which generated records exist and on
+    their `update_entry`, `product_id`, `update_status` and `update_version`. Nothing in a collector
+    run creates, renames or deletes a generated record, and the only record write a run makes is the
+    in-collector writeback, which apply_consensus_to_records.COLLECTOR_WRITABLE_FIELDS restricts to
+    `evidence_last_checked` and `record_last_updated`. A test pins that the two sets stay disjoint, so
+    widening the writeback to an identity field fails there first. A new run gets a fresh instance."""
+
+    def __init__(self) -> None:
+        self._lists: dict[str, list[str]] = {}
+
+    def __call__(self, product_id: str) -> list[str]:
+        if product_id not in self._lists:
+            # Looked up at call time, so a test that swaps `_tracked_versions` still governs the run.
+            self._lists[product_id] = _tracked_versions(product_id)
+        return list(self._lists[product_id])
+
+
 def _target_role(report_text: str, product_id: str, target: str, tracked: list[str] | None = None,
                  title: str = ""):
     """The role the report gives ``target`` (lib/acrobat_build_roles.py), read over every spelling
@@ -1071,7 +1136,10 @@ def _post_title(candidate: dict[str, Any]) -> str:
     return " | ".join(parts)
 
 
-def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str, Any], captured_at: str) -> dict[str, Any]:
+def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str, Any], captured_at: str,
+                       *, tracked_versions: Any = None) -> dict[str, Any]:
+    # `tracked_versions`: a TrackedVersionsForRun shared by one collector run, or None to read the
+    # corpus here (every other caller). Only WHEN the list is read changes, never what it holds.
     # De-duplicate the parts before joining. Every Adobe candidate sets parent_title and
     # report_title to the SAME thread title, so the naive join repeated it, and repetition is not
     # harmless for any rule that reads word order: "…rolled back to 26.001.21745" followed by a
@@ -1184,7 +1252,7 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     # fixed for OBS and DaVinci; the shared-build relaxation above widens acceptance, so the veto
     # has to be in place with it, not after it. Silence and any affirmative statement pass through.
     elif (role := _target_role(report_text, product_id, record.update_version,
-                               tracked := _tracked_versions(product_id),
+                               tracked := (tracked_versions if tracked_versions is not None else _tracked_versions)(product_id),
                                title=_post_title(candidate))).vetoes:
         reason = f"version_named_but_{role.outcome}"
     # MULTIPLE BUILDS NAMED. A person comparing versions names several: the one that broke, the one
@@ -1214,7 +1282,8 @@ def row_from_candidate(product_id: str, record: PatchRecord, candidate: dict[str
     return row
 
 
-def evaluate_candidates(product_id: str, record: PatchRecord, candidates: list[dict[str, Any]], captured_at: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def evaluate_candidates(product_id: str, record: PatchRecord, candidates: list[dict[str, Any]], captured_at: str,
+                        *, tracked_versions: Any = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     accepted: list[dict[str, Any]] = []
     rejected: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -1223,7 +1292,8 @@ def evaluate_candidates(product_id: str, record: PatchRecord, candidates: list[d
         if not url or url.lower() in seen:
             continue
         seen.add(url.lower())
-        row = row_from_candidate(product_id, record, {**candidate, "source_url": url}, captured_at)
+        row = row_from_candidate(product_id, record, {**candidate, "source_url": url}, captured_at,
+                                 tracked_versions=tracked_versions)
         if row.get("counted") is True:
             accepted.append(row)
             continue
@@ -1315,6 +1385,8 @@ class AdobeAcrobatCollector(ProductCollector):
         self.edition = EDITION_CONFIG[product_id]
 
     def collect(self, context: CollectorContext) -> list[dict[str, Any]]:
+        global _REQUEST_CEILING
+        from lib import acrobat_rotation as rot  # noqa: PLC0415
         budget = getattr(context, "budget", None)
         _set_active_budget(budget)  # bounds every Acrobat Community/Algolia/Reddit request in this collector
         # The finally resets on EVERY exit -- success, ordinary bounded termination, ownership violation,
@@ -1324,6 +1396,8 @@ class AdobeAcrobatCollector(ProductCollector):
             captured_at = utc_now()
             results: list[dict[str, Any]] = []
             _REQUEST_COUNTS.clear()
+            # Every run, rotation or targeted, is held to the edition's Adobe request ceiling.
+            ceiling = _REQUEST_CEILING = rot.max_adobe_requests_per_run()
             records = generated_records(self.product_id, context.target_versions, include_archived=bool(context.target_versions))
             if context.target_versions:
                 # An operator's explicit version list keeps the old order and no record cap.
@@ -1332,19 +1406,22 @@ class AdobeAcrobatCollector(ProductCollector):
                 # ROTATION (R4-ACR, lib/acrobat_rotation): recent releases first, then the records
                 # checked longest ago, capped so Adobe Community requests per run cannot rise. The
                 # cursor is the stored method-health `last_run`, which this collector already writes.
-                from lib import acrobat_rotation as rot  # noqa: PLC0415
                 now = _now()
                 stored = load_method_health(METHOD_HEALTH_PATH)
                 cap = rot.max_records_per_run()
-                records = rot.rotation_order(records, stored, now, cap=cap)
-            results = self._collect_records(records, context, captured_at, budget, results, cap=cap)
-            self._emit_coverage(records, results, cap=cap, stored=stored, now=now)
+                # Planned for the walk the request ceiling allows, which can be shorter than the cap.
+                records = rot.rotation_order(records, stored, now, cap=rot.order_cap(cap, ceiling))
+            results = self._collect_records(records, context, captured_at, budget, results, cap=cap,
+                                            ceiling=ceiling)
+            self._emit_coverage(records, results, cap=cap, stored=stored, now=now, ceiling=ceiling)
             return results
         finally:
             _set_active_budget(None)
+            _REQUEST_CEILING = None
 
     def _emit_coverage(self, records: list[Any], results: list[dict[str, Any]], *, cap: int | None,
-                       stored: list[dict[str, Any]] | None, now: datetime | None) -> dict[str, Any]:
+                       stored: list[dict[str, Any]] | None, now: datetime | None,
+                       ceiling: int | None = None) -> dict[str, Any]:
         """One `acrobat_coverage` event per run: what the walk reached and what it cost. Every
         number is counted from this run's own results and request counter; stale/never-attempted
         remaining are the monitoring ladder over the stored rows as this run leaves them."""
@@ -1374,8 +1451,22 @@ class AdobeAcrobatCollector(ProductCollector):
             "rejection_reasons": dict(sorted(reasons.items())),
             "requests_by_host": dict(sorted(_REQUEST_COUNTS.items())),
             "requests_total": sum(_REQUEST_COUNTS.values()),
-            "revisit_bound_runs": rot.revisit_bound_runs(len(records), cap) if cap else None,
+            # The owner's no-rate-increase rule, as this run kept it: the ceiling, the Adobe requests sent
+            # under it, why the walk ended (record_cap, request_ceiling, collector_finalize, or complete
+            # when every record was reached) and the pauses taken between records.
+            "request_ceiling": ceiling,
+            "adobe_requests_total": _adobe_requests_sent(),
+            "stop_reason": getattr(self, "_stop_reason", None),
+            "record_pauses": getattr(self, "_pauses", 0),
+            # The configured pause, and the seconds actually slept over the run (a budget-capped pause
+            # would be shorter; today the walk ends instead of taking one).
+            "record_pause_seconds": int(rot.MIN_RECORD_PAUSE_SECONDS),
+            "record_pause_seconds_total": round(getattr(self, "_paused_seconds", 0.0), 3),
+            # Stated over the walk the ceiling allows, not the cap: that is the throughput a run delivers.
+            "revisit_bound_runs": rot.revisit_bound_runs(len(records), rot.order_cap(cap, ceiling)) if cap else None,
         }
+        if cap and ceiling is not None:
+            event["records_per_run_at_ceiling"] = rot.records_per_run_at_ceiling(ceiling)
         if stored is not None and now is not None:
             try:
                 from lib import monitoring_health as mh  # noqa: PLC0415
@@ -1404,13 +1495,29 @@ class AdobeAcrobatCollector(ProductCollector):
         return event
 
     def _collect_records(self, records: Any, context: CollectorContext, captured_at: str, budget: Any,
-                         results: list[dict[str, Any]], *, cap: int | None = None) -> list[dict[str, Any]]:
+                         results: list[dict[str, Any]], *, cap: int | None = None,
+                         ceiling: int | None = None) -> list[dict[str, Any]]:
+        global _PAUSE_DUE
+        from lib import acrobat_rotation as rot  # noqa: PLC0415
+        self._stop_reason, self._pauses, self._paused_seconds = "complete", 0, 0.0
+        # One tracked-build list for the whole run, read when the first candidate needs it.
+        tracked_versions = TrackedVersionsForRun()
         for record in records:
             # Record cap (rotation only): the per-run allowance that keeps Adobe Community requests
             # at or below the newest-first walk's measured volume. A normal outcome, like the stop below.
             if cap is not None and len(results) >= cap:
                 rb.emit("acrobat_record_cap_stop", product_id=self.product_id, cap=cap,
                         remaining_records=len(records) - len(results))
+                self._stop_reason = "record_cap"
+                break
+            # Request ceiling (every run): no record starts that could take this edition's Adobe requests
+            # for the run past the ceiling. A normal outcome: the records not reached wait for a later
+            # run, exactly as they do after the deadline stop below.
+            sent = _adobe_requests_sent()
+            if ceiling is not None and sent + rot.MAX_REQUESTS_PER_RECORD > ceiling:
+                rb.emit("acrobat_request_ceiling_stop", product_id=self.product_id, ceiling=ceiling,
+                        requests_sent=sent, remaining_records=len(records) - len(results))
+                self._stop_reason = "request_ceiling"
                 break
             # Bounded stop: once the collector's discovery budget (deadline minus the reserved
             # finalization tail) is spent, stop processing further records and return what we have. This
@@ -1420,8 +1527,27 @@ class AdobeAcrobatCollector(ProductCollector):
             if budget is not None and budget.collector_finalize_expired():
                 rb.emit("collector_budget_stop", product_id=self.product_id,
                         remaining_records=len(records) - len(results), reason="collector_finalize")
+                self._stop_reason = "collector_finalize"
                 break
-            accepted, rejected, method_health = self.collect_for_record(record, context, captured_at)
+            # The pause between records: only BEFORE a record that is about to start, never after the
+            # last one. When the budget left could not hold the pause, the walk ends here instead (a
+            # record started with nothing left would be stopped by the check above anyway).
+            if _PAUSE_DUE:
+                pause = rot.MIN_RECORD_PAUSE_SECONDS
+                if budget is not None and budget.remaining_collector_finalize() <= pause:
+                    rb.emit("collector_budget_stop", product_id=self.product_id,
+                            remaining_records=len(records) - len(results), reason="collector_finalize")
+                    self._stop_reason = "collector_finalize"
+                    break
+                self._paused_seconds += _pause_between_records(pause, budget)
+                self._pauses += 1
+                _PAUSE_DUE = False
+            try:
+                accepted, rejected, method_health = self.collect_for_record(
+                    record, context, captured_at, tracked_versions=tracked_versions)
+            finally:
+                # A record that reached Adobe makes the next one wait, whichever product it belongs to.
+                _PAUSE_DUE = _adobe_requests_sent() > sent
             result: dict[str, Any] = {
                 "product_id": self.product_id,
                 "version": record.update_version,
@@ -1552,7 +1678,8 @@ class AdobeAcrobatCollector(ProductCollector):
                 payload = others + own_rows
                 replace_via(path, lambda tmp, f=writer_fn, rows=payload: f(rows, tmp))
 
-    def collect_for_record(self, record: PatchRecord, context: CollectorContext, captured_at: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    def collect_for_record(self, record: PatchRecord, context: CollectorContext, captured_at: str,
+                           *, tracked_versions: Any = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
         methods = (
             # Primary, CI-reachable: keyless inSided/Algolia JSON discovery + getTopics content.
             ("adobe_community_algolia_search", ADOBE_COMMUNITY_SOURCE_TYPE, adobe_community_algolia_search_candidates),
@@ -1596,7 +1723,8 @@ class AdobeAcrobatCollector(ProductCollector):
             sent_before, started = sum(_REQUEST_COUNTS.values()), time.monotonic()
             candidates = fn(self.edition, record, context, errors)
             requests_sent = sum(_REQUEST_COUNTS.values()) - sent_before
-            accepted, rejected = evaluate_candidates(self.product_id, record, candidates, captured_at)
+            accepted, rejected = evaluate_candidates(self.product_id, record, candidates, captured_at,
+                                                     tracked_versions=tracked_versions)
             duration_ms = int((time.monotonic() - started) * 1000)
             for row in accepted:
                 url = str(row.get("source_url") or "").lower()

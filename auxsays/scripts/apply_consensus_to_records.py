@@ -459,7 +459,7 @@ def _group_rows(rows: list[dict[str, Any]], *, is_candidate_mode: bool) -> dict[
     return groups
 
 
-def _result_for_group(pid: str, ver: str, rows: list[dict[str, Any]], *, is_candidate_mode: bool, records_index: dict[tuple[str, str, str], dict[str, Any]], write_requested: bool = False, build: str = "", live_context: Any = None, line_overlaps: dict[str, int] | None = None) -> dict[str, Any]:
+def _result_for_group(pid: str, ver: str, rows: list[dict[str, Any]], *, is_candidate_mode: bool, records_index: dict[tuple[str, str, str], dict[str, Any]], write_requested: bool = False, build: str = "", live_context: Any = None, line_overlaps: dict[str, int] | None = None, method_health: MethodHealthTable | None = None) -> dict[str, Any]:
     if not ver:
         return {
             "product_id": pid,
@@ -514,7 +514,7 @@ def _result_for_group(pid: str, ver: str, rows: list[dict[str, Any]], *, is_cand
     if gate_eval["would_write"]:
         proposed_fields = _proposed_record_fields(pid, ver, included, record, evidence_last_checked,
                                                   build=build, record_maturity=group_maturity,
-                                                  line_overlaps=line_overlaps)
+                                                  line_overlaps=line_overlaps, method_health=method_health)
         if front is not None:
             effective_write_plan = _public_write_plan(front, proposed_fields)
 
@@ -716,7 +716,35 @@ def _load_method_health_rows() -> list[dict[str, Any]]:
     return []
 
 
-def _public_source_limitations(pid: str, ver: str, rows: list[dict[str, Any]], confidence: str, *, build: str) -> list[str]:
+class MethodHealthTable:
+    """The method-health table as ONE dry run sees it: read on first use, then reused.
+
+    `_data/evidence_method_health.yml` is about 2 MB and `yaml.safe_load` parses it in pure Python
+    (about 1.5 s). Reading it once per evidence group made a whole-product dry run cost one parse
+    per group -- 138 for Acrobat Pro -- and the Acrobat collector runs such a dry run for every
+    record that gains an accepted report. `run_dry_run` creates one table per call and hands it to
+    every group, so the file is read at most once per dry run.
+
+    Scoped to one call on purpose, never module-wide: the collection runner writes this file
+    (upsert_method_health) between dry runs, and the next dry run must read what was written. The
+    table also reads nothing until a group asks, so a dry run in which no group would write never
+    parses the file at all, exactly as before."""
+
+    def __init__(self) -> None:
+        self._by_key: dict[tuple[str, str, str], list[dict[str, Any]]] | None = None
+
+    def rows_for(self, target: tuple[str, str, str]) -> list[dict[str, Any]]:
+        if self._by_key is None:
+            by_key: dict[tuple[str, str, str], list[dict[str, Any]]] = defaultdict(list)
+            # The loader is looked up at call time, so a test that swaps it still governs the table.
+            for row in source_health_rows(_load_method_health_rows()):
+                by_key[key_from(row)].append(row)
+            self._by_key = dict(by_key)
+        return list(self._by_key.get(target, ()))
+
+
+def _public_source_limitations(pid: str, ver: str, rows: list[dict[str, Any]], confidence: str, *, build: str,
+                               method_health: MethodHealthTable | None = None) -> list[str]:
     limitations: list[str] = []
     limitation = _source_limitation_sentence(rows, confidence)
     if limitation:
@@ -739,7 +767,8 @@ def _public_source_limitations(pid: str, ver: str, rows: list[dict[str, Any]], c
     # no source was checked, so "unavailable during the last check" would describe a check that never
     # ran. The record stays exactly as its last collected run left it; the monitoring card says it was
     # not collected.
-    method_rows = [row for row in source_health_rows(_load_method_health_rows()) if key_from(row) == target]
+    # A caller outside a dry run passes no table and gets a fresh read, as it always did.
+    method_rows = (method_health if method_health is not None else MethodHealthTable()).rows_for(target)
     statuses = {str(row.get("status") or "").strip().lower() for row in method_rows}
     # The monitoring authority's degraded set (stale and manual_review_needed included), not a
     # four-status subset of it: a sentence and the card must not disagree about one patch.
@@ -901,7 +930,7 @@ def _public_source_item(pid: str, ver: str, row: dict[str, Any]) -> dict[str, An
     }
 
 
-def _proposed_record_fields(pid: str, ver: str, rows: list[dict[str, Any]], record: dict[str, Any] | None, evidence_last_checked: str, *, build: str, record_maturity: maturity.Maturity | None = None, line_overlaps: dict[str, int] | None = None) -> dict[str, Any]:
+def _proposed_record_fields(pid: str, ver: str, rows: list[dict[str, Any]], record: dict[str, Any] | None, evidence_last_checked: str, *, build: str, record_maturity: maturity.Maturity | None = None, line_overlaps: dict[str, int] | None = None, method_health: MethodHealthTable | None = None) -> dict[str, Any]:
     count = len(rows)
     if record_maturity is None:
         record_maturity = maturity.record_maturity(record, rows)
@@ -978,7 +1007,8 @@ def _proposed_record_fields(pid: str, ver: str, rows: list[dict[str, Any]], reco
         "evidence_samples": samples,
         "evidence_sample_visible_limit": 5,
         "accepted_report_sources": accepted_report_sources,
-        "evidence_source_limitations": _public_source_limitations(pid, ver, rows, confidence, build=build),
+        "evidence_source_limitations": _public_source_limitations(pid, ver, rows, confidence, build=build,
+                                                                  method_health=method_health),
         "status_events_append": {
             "at": now,
             "label": "User reports found" if count > 0 else "Insufficient data",
@@ -1302,7 +1332,10 @@ def run_dry_run(*, evidence_path: Path, product_id_filter: str | None, is_candid
     # Over the WHOLE store, before the product filter: a DaVinci line page's note states how many of
     # its reports are also counted on a point release, derived here on every run.
     overlaps = {} if is_candidate_mode else davinci_release_line.line_overlaps(all_rows)
-    return [_result_for_group(pid, ver, rows, is_candidate_mode=is_candidate_mode, records_index=records_index, write_requested=write_requested, build=build, live_context=context, line_overlaps=overlaps)
+    # ONE method-health table for every group of this dry run (MethodHealthTable): read once, not once
+    # per group, and never carried over to the next dry run.
+    method_health = MethodHealthTable()
+    return [_result_for_group(pid, ver, rows, is_candidate_mode=is_candidate_mode, records_index=records_index, write_requested=write_requested, build=build, live_context=context, line_overlaps=overlaps, method_health=method_health)
             for (pid, ver, build), rows in sorted(groups.items())]
 
 

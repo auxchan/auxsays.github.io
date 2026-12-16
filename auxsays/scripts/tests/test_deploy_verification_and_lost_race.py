@@ -1170,13 +1170,26 @@ def section_wiring() -> None:
                   f"bound={bound}s interval={args.pages_confirm_interval}")
             check(f"D3 {name} keeps --deploy-recovery", args.deploy_recovery)
             job_timeout = float(job.get("timeout-minutes") or 360)
-            capped = sum(float(s.get("timeout-minutes") or 0) for s in job.get("steps") or []
-                         if isinstance(s, dict) and s is not step)
+            # Steps run in order, so only a capped step BEFORE the writer can spend the writer's time. A
+            # capped step AFTER it cannot, but it can still run the job into its cap after the push; each
+            # such step must bound itself with a start-time skip (`--max-job-minutes N`) so that N plus its
+            # own cap ends at least 5 minutes before the job's.
+            job_steps = [s for s in job.get("steps") or [] if isinstance(s, dict)]
+            at = next((i for i, s in enumerate(job_steps) if s is step), len(job_steps))
+            capped = sum(float(s.get("timeout-minutes") or 0) for s in job_steps[:at])
+            unbounded_after = []
+            for s in job_steps[at + 1:]:
+                cap = float(s.get("timeout-minutes") or 0)
+                skip = re.search(r"--max-job-minutes\s+(\d+)", strip_shell_comments(str(s.get("run") or "")))
+                if cap and not (skip and int(skip.group(1)) + cap <= job_timeout - 5):
+                    unbounded_after.append(str(s.get("name")))
             tail = MEASURED_POST_COLLECT_MIN if (name == EVIDENCE_WF and jname == "collect") else 0.0
             headroom = job_timeout - capped - tail - bound / 60.0
-            check(f"D4 {name}/{jname} keeps at least 10 minutes of its job budget after its capped steps, "
-                  f"the measured uncapped tail and the confirm wait", headroom >= 10,
-                  f"headroom={headroom:.1f} min (timeout {job_timeout}, capped {capped}, tail {tail})")
+            check(f"D4 {name}/{jname} keeps at least 10 minutes of its job budget after the capped steps before "
+                  f"its writer, the measured uncapped tail and the confirm wait, and every capped step after "
+                  f"the writer ends before the job's cap", headroom >= 10 and not unbounded_after,
+                  f"headroom={headroom:.1f} min (timeout {job_timeout}, capped {capped}, tail {tail}) "
+                  f"unbounded after the writer: {unbounded_after}")
 
     ev = load_wf(EVIDENCE_WF)
     jobs = ev["jobs"]

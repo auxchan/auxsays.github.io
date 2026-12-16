@@ -1188,6 +1188,28 @@ auxsays/scripts/tests/test_acrobat_rotation_coverage.py = 61
 # the bucket, a dry run and the public snapshot. Old code: 3/27. One mutant per guarantee (listed in the PR).
 auxsays/scripts/tests/test_acrobat_health_truth.py = 45
 
+# --- Acrobat collection reads each shared file once --------------------------------------
+# A whole-product dry run re-parsed the 2 MB method-health file once per evidence group (138 times for
+# Pro, ~220 s a writeback), and every gate-3 candidate re-parsed the whole generated corpus for the
+# tracked-build list. Pins: run_dry_run's results JSON is byte-identical at a frozen clock to the
+# per-group evaluation it replaced (Pro and Reader, real records and evidence, a fixture health file
+# with a failed source and a runner-only row); one load per dry run; a write between two dry runs is
+# seen; callers outside a dry run read fresh; candidate rows identical with and without the shared
+# tracked list; one tracked read per collector run, a fresh one the next run; a collector writeback
+# cannot touch the fields the list depends on. Seven source mutants each fail their guard.
+auxsays/scripts/tests/test_acrobat_parse_once.py = 32
+# --- Acrobat: no more Adobe requests per run, and never closer together -------------------------------
+# With the repeated parses gone the record cap alone would allow 50 Adobe requests a run per edition,
+# about five times closer together. Pins: every run (rotation or targeted) stops before a record that
+# could take the edition past 30 Adobe Community + Algolia requests, configuration can only lower that;
+# a request past it is refused unsent (retired methods); the records left wait exactly as after a
+# deadline stop; the order is planned for the shorter walk; a 60 s pause sits between records (Pro to
+# Reader too), never after the last or a record that sent nothing, never past the budget; a recording
+# sleeps for real and a replay does not; other hosts' requests are not counted as Adobe's; a ceiling set
+# below one record's cost still lets one record through; the ceiling is cleared after every collect.
+# Fourteen source mutants each fail their guard.
+auxsays/scripts/tests/test_acrobat_request_ceiling.py = 35
+
 # --- Acrobat build roles, multi-build attribution, collection-gate misses ----------------
 # A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a
 # report that blamed two builds under "Affected versions:" counted on neither; "the last update I was able
@@ -1343,11 +1365,13 @@ auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 97
 # Two replays in local clones with the network refused are byte-identical and equal what the run
 # wrote; one unfrozen clock gives DIFFERS and INVALID, a random clock under the run budget changes
 # nothing, a missing response TRUNCATED, a network attempt INVALID, a crashed replay child a harness
-# error (never a difference). The step skips itself past 270 job minutes, prints only status lines and
-# seconds, writes one summary line and deletes the recording even when it fails; the workflow keeps it
-# report-only, capped, scheduled-only, skipped on a cancelled run, uncached, unuploaded, with no
+# error (never a difference); the recorded run pauses 60 s between Acrobat records and a replay never
+# waits them out (a real wait is made to fail the run and the replay stays identical). The two replays run at the same time against one deadline. The step skips
+# itself past 270 job minutes, prints only status lines and seconds, writes one summary line and deletes
+# the recording even when it fails; the workflow keeps it report-only, capped at its budget plus five
+# minutes inside the job's cap, scheduled-only, skipped on a cancelled run, uncached, unuploaded, with no
 # lockbox environment or secret in any scheduled workflow.
-auxsays/scripts/tests/test_lockbox_capture_replay.py = 47
+auxsays/scripts/tests/test_lockbox_capture_replay.py = 50
 # --- one off switch per forum source ----------------------------------------------------------------
 # Setting AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA, _ADOBE_COMMUNITY or _TECH_COMMUNITY to "true" (any
 # case, trimmed; nothing else) stops that source alone at the next run. Under an offline recording

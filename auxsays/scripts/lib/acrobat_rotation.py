@@ -18,6 +18,10 @@ It reallocates the SAME budget. Per edition and per untargeted run:
   2. Fill: every other record, least-recently-checked first.
   3. Cap: the walk stops after `max_records_per_run()` records (default 10, below the measured mean),
      so Adobe Community requests per run cannot rise: the method's per-record request count is fixed.
+  4. Request ceiling and pause: the walk also stops before a record that could take the run's Adobe
+     requests past `max_adobe_requests_per_run()` (30), and consecutive records are at least
+     `MIN_RECORD_PAUSE_SECONDS` apart. The order is planned for the walk the ceiling allows
+     (`order_cap`), so the retry slots never take the fill's share.
 
 The walk state is the `last_run` the collector already writes on each record's
 `adobe_community_algolia_search` row in `_data/evidence_method_health.yml`. No new file and no new
@@ -62,6 +66,20 @@ DELIVERED_RUNS_PER_DAY = 2.0
 # Algolia queries + 1 getTopics batch. Stated here for the ceiling arithmetic; the collector's own
 # constants are what bound it, and the replay test pins that the two agree.
 MAX_REQUESTS_PER_RECORD = 5
+# THE REQUEST CEILING. The owner's rule for the Adobe collectors is "logged out and at a slow, polite
+# rate (no rate increase)". Until the collector stopped re-parsing the same files, CPU time held a run
+# to 3-5 records and at most 30 Adobe Community + Algolia requests per edition (the highest observed
+# in the recorded runs); with the CPU waste gone the record cap of 10 would allow up to 50. So every
+# run, rotation or targeted, also stops starting records once the next one could take the edition's
+# Adobe requests for the run past this ceiling. The unvisited records wait for a later run, exactly as
+# a deadline stop leaves them. Configuration can lower it, never raise it.
+DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN = 30
+MAX_ADOBE_REQUESTS_ENV = "AUXSAYS_ACROBAT_MAX_REQUESTS_PER_RUN"
+# THE PAUSE. Consecutive Acrobat records are at least this far apart, so the requests the faster run
+# keeps are not sent closer together than one record's own searches. Without the CPU gaps a run's
+# average spacing is still denser than before (about 24 s per request on CI instead of 64-77 s); the
+# owner approved that increase in rate, with the per-run volume above held at 30.
+MIN_RECORD_PAUSE_SECONDS = 60.0
 NEVER = float("-inf")
 # A failed primary search older than this is retried ahead of the least-recently-checked fill.
 RETRY_FAILED_AFTER_DAYS = 7
@@ -95,6 +113,37 @@ def max_records_per_run(env: Mapping[str, str] | None = None) -> int:
     except ValueError:
         return DEFAULT_MAX_RECORDS_PER_RUN
     return value if 0 < value <= DEFAULT_MAX_RECORDS_PER_RUN else DEFAULT_MAX_RECORDS_PER_RUN
+
+
+def max_adobe_requests_per_run(env: Mapping[str, str] | None = None) -> int:
+    """The per-edition, per-run ceiling on Adobe Community + Algolia requests. As with the record cap,
+    an invalid, non-positive or higher value falls back to the default: configuration can only lower it.
+    A value below one record's cost is raised to MAX_REQUESTS_PER_RECORD: a ceiling no record fits under
+    would stop every walk before its first record, silently switching collection off with no `disabled`
+    row, and a budget setting must never do that (switching off is the per-source off switch's job)."""
+    raw = str((os.environ if env is None else env).get(MAX_ADOBE_REQUESTS_ENV) or "").strip()
+    try:
+        value = int(raw)
+    except ValueError:
+        return DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN
+    if not 0 < value <= DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN:
+        return DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN
+    return max(value, MAX_REQUESTS_PER_RECORD)
+
+
+def records_per_run_at_ceiling(ceiling: int) -> int:
+    """Records a run is sure to reach under the request ceiling: each record can cost up to
+    MAX_REQUESTS_PER_RECORD, so this many always fit (records that cost less can leave room for one more)."""
+    return max(1, int(ceiling) // MAX_REQUESTS_PER_RECORD)
+
+
+def order_cap(cap: int | None, ceiling: int | None) -> int | None:
+    """The walk length the rotation order is planned for: the record cap, or fewer when the request
+    ceiling stops the walk sooner. Planning for 10 slots when only 6 are reached would let the retry
+    slots (carved as half of what the recent picks leave) take every slot the fill was meant to keep."""
+    if cap is None or ceiling is None:
+        return cap
+    return min(int(cap), records_per_run_at_ceiling(ceiling))
 
 
 def _epoch(value: Any, now: datetime) -> float:
