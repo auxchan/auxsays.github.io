@@ -131,8 +131,8 @@ def forum_only_urls(records: Iterable[tuple[Any, Mapping[str, Any]]],
     maturity reads "Forum reports" instead of "Verified reports" (owner decision of 2026-12-16).
 
     The population is the one `evaluate` judges -- `counted_groups` for the record's own identity -- and
-    the predicate is `forum_policy.forum_only`, the one condition (f) applies, so a page can never read
-    "Forum reports" while its live claim is refused for a different reason, or the reverse. A record with
+    the predicate is `forum_policy.forum_only`, the one condition (f) applies, so the list is exactly the
+    identities `evaluate` refuses with `forum_only_reports` (tests/test_forum_reports_label.py). A record with
     no counted rows is not forum-only (the predicate needs at least one row), and a record whose identity
     cannot be keyed or that has no permalink is never listed: both keep the "Verified reports" words.
     Which pages are at the pilot rung at all is the include's decision (`_includes/maturity-state.html`),
