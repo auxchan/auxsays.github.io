@@ -54,6 +54,31 @@ OFFICIAL_ISSUE_FIELDS = (
     "official_safeguard_hold_count",
 )
 
+# The Release Health roll-up rows the body's 6-bullet display cap cuts, as identifiers only, and the adapter's
+# statement that the stored list is complete (adapters/microsoft_release_health.py). Kept on a record only while
+# something IS cut: an empty incoming list removes both, so a list that shrinks back under the cap never leaves stale
+# rows beside a body that no longer refers to them, and a record whose roll-up fits the cap never gains the keys.
+OFFICIAL_ISSUE_ROW_FIELDS = (
+    "official_issue_rows_beyond_display",
+    "official_issue_list_complete",
+)
+# The adapter's roll-up header and its display marker ("- …and N more known issue(s) ..."): the stored rows are kept
+# only while the stored body carries both, with N equal to the number of rows stored.
+_ROLLUP_HEADER_RE = re.compile(r"^Microsoft Release Health status \(official\) for ", re.M)
+_ROLLUP_MORE_RE = re.compile(r"^- …and (\d+) more known issue", re.M)
+
+
+def _body_cuts_rows(body: Any, rows: Any) -> bool:
+    """True when `body` carries a Release Health roll-up whose display marker says exactly len(rows) rows were cut."""
+    text = str(body or "")
+    header = _ROLLUP_HEADER_RE.search(text)
+    more = _ROLLUP_MORE_RE.search(text, header.end()) if header else None
+    return bool(more) and isinstance(rows, list) and bool(rows) and int(more.group(1)) == len(rows)
+
+
+# The writer's generic default for a record whose adapter supplied no update type.
+DEFAULT_UPDATE_TYPE = "official-source"
+
 # Structured Windows current-patch identity supplied by the release-health adapter.
 # Emitted/refreshed only when the adapter provides them, so non-Windows records never
 # carry these keys. Unlike frozen prose (official_summary/release_summary), these MUST
@@ -469,7 +494,7 @@ def build_front_matter(record: dict[str, Any]) -> dict[str, Any]:
         "update_brand_id": record["product_id"],
         "update_product": software,
         "update_category": record.get("category") or "creator-software",
-        "update_type": record.get("update_type") or "official-source",
+        "update_type": record.get("update_type") or DEFAULT_UPDATE_TYPE,
         "update_source_name": company,
         "update_source_url": source_url,
         "update_download_url": record.get("download_url") or "",
@@ -528,6 +553,9 @@ def build_front_matter(record: dict[str, Any]) -> dict[str, Any]:
     for field in OFFICIAL_ISSUE_FIELDS:
         if record.get(field) is not None:
             front[field] = record[field]
+    if record.get(OFFICIAL_ISSUE_ROW_FIELDS[0]):
+        for field in OFFICIAL_ISSUE_ROW_FIELDS:
+            front[field] = record.get(field)
     # Structured Windows current-patch identity (only present on Windows release-health records).
     for field in WINDOWS_IDENTITY_FIELDS:
         if record.get(field) is not None:
@@ -659,6 +687,38 @@ def refresh_existing_record(path: Path, record: dict[str, Any]) -> tuple[Path, s
         if field in record and record[field] is not None and existing.get(field) != record[field]:
             existing[field] = record[field]
             material_changed = True
+    # The cut rows travel with the roll-up that cut them: replaced when supplied, removed when the incoming roll-up
+    # cuts nothing, untouched when the adapter supplied no roll-up at all and the stored body still carries it.
+    if isinstance(record.get(OFFICIAL_ISSUE_ROW_FIELDS[0]), list):
+        if record[OFFICIAL_ISSUE_ROW_FIELDS[0]]:
+            for field in OFFICIAL_ISSUE_ROW_FIELDS:
+                if existing.get(field) != record.get(field):
+                    existing[field] = record.get(field)
+                    material_changed = True
+        else:
+            for field in OFFICIAL_ISSUE_ROW_FIELDS:
+                if field in existing:
+                    existing.pop(field)
+                    material_changed = True
+    # ...and removed whenever the body this record now stores no longer cuts exactly those rows: a record that stopped
+    # being its line's newest is refreshed without a roll-up, its body is replaced, and rows left beside it would be
+    # stale vendor-derived data that nothing on the page refers to.
+    if any(field in existing for field in OFFICIAL_ISSUE_ROW_FIELDS) and not _body_cuts_rows(
+            existing.get("official_patch_notes_body"), existing.get(OFFICIAL_ISSUE_ROW_FIELDS[0])):
+        for field in OFFICIAL_ISSUE_ROW_FIELDS:
+            if field in existing:
+                existing.pop(field)
+                material_changed = True
+
+    # A record created before its source row's update type was carried holds the writer's generic default. The
+    # release-health adapter now states what the row says (a type, or that the source states none), so that value
+    # replaces the default -- and ONLY the default: a stored type is never rewritten by a later read.
+    incoming_type = str(record.get("update_type") or "").strip()
+    if (str(record.get("official_source_type") or "") == "release_health" and incoming_type
+            and incoming_type != DEFAULT_UPDATE_TYPE
+            and str(existing.get("update_type") or "").strip() == DEFAULT_UPDATE_TYPE):
+        existing["update_type"] = incoming_type
+        material_changed = True
 
     # Windows current-patch identity must track the live KB/build: update on change so a
     # build advance (KB-A/build-A -> KB-B/build-B) never leaves a stale target_* on the
