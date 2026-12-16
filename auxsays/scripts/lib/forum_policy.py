@@ -16,6 +16,13 @@ off switch covers (lib.source_off_switch): Microsoft Q&A, Microsoft Tech Communi
 the same host and path rules the off switch uses. GitHub issues, the vendor's own pages and every other
 source are not forum rows here, and they do count as confirmation.
 
+THE "FORUM REPORTS" WORDS ARE WIDER THAN THE POLICY (owner decision of 2026-12-16). A page whose counted
+reports are all community-forum posts reads "Forum reports" instead of "Verified reports", whichever forum
+they came from: the three above, or Reddit, the OBS forum, NVIDIA's forum, Blackmagic Design's forum,
+Creative COW or Stack Exchange (COMMUNITY_FORUM_TYPES, `label_forum_only`). That is a label only. The
+verdict limit and the live-maturity refusal stay keyed on `forum_only` (the three forums above), so the
+label set is a superset of the forum rows and changes no verdict, count or live certificate.
+
 WHICH STORED DATE IS AN ORIGINAL POST DATE. A feed's date moves whenever somebody replies (lib.post_dates),
 so a date is printed only where EVERY lane that stores the row stores the day the thread was written, or
 nothing. A lane that falls back to a listing or feed date when a page serves no creation date stores a
@@ -48,6 +55,19 @@ ADOBE_LISTING_TYPE = "adobe_community_listing_card"
 # untitled page in square brackets.
 LISTING_TITLE = "[Adobe Community discussion listing]"
 FORUM_SOURCE_TYPES = frozenset({LEARN_QNA_TYPE, TECH_COMMUNITY_TYPE, ADOBE_BUG_TYPE, ADOBE_LISTING_TYPE})
+# Every other community forum the site counts posts from: read by the "Forum reports" LABEL only
+# (`label_forum_only`), never by `forum_only`. A closed set: a new source type is classified on purpose
+# (tests/test_forum_reports_label.py fails on a counted source type that is in neither this set nor its
+# confirmed set).
+COMMUNITY_FORUM_TYPES = frozenset({
+    "reddit_community_report",   # Reddit
+    "obs_forum_thread",          # obsproject.com forum
+    "nvidia_forum_comment",      # NVIDIA GeForce forum
+    "blackmagic_forum",          # Blackmagic Design forum
+    "creator_forum_report",      # Creative COW (DaVinci lane)
+    "creativecow_forum_report",  # Creative COW (Premiere Pro lane)
+    "stack_exchange_question",   # Super User / Stack Overflow
+})
 
 SITE = {
     LEARN_QNA_TYPE: "Microsoft Q&A",
@@ -109,6 +129,25 @@ def forum_only(rows: Iterable[Mapping[str, Any]] | None) -> bool:
     never by itself raise a verdict or an evidence-maturity claim."""
     listed = [r for r in (rows or ()) if isinstance(r, Mapping)]
     return bool(listed) and all(is_forum_row(r) for r in listed)
+
+
+def is_label_forum_row(row: Mapping[str, Any] | None) -> bool:
+    """A row the "Forum reports" label treats as a community-forum post: a forum row (`is_forum_row`), or a
+    row whose source type, in either spelling, is in COMMUNITY_FORUM_TYPES. A row with NO source type is a
+    community row only if it is a forum row by the off switch's host rules; otherwise it is not, so it keeps
+    the page at "Verified reports"."""
+    if is_forum_row(row):
+        return True
+    stype = re.sub(r"[\s-]+", "_", _text((row or {}).get("source_type")).lower())
+    return stype in COMMUNITY_FORUM_TYPES
+
+
+def label_forum_only(rows: Iterable[Mapping[str, Any]] | None) -> bool:
+    """The "Forum reports" LABEL predicate: at least one row, and every row a community-forum post
+    (`is_label_forum_row`). Every row set `forum_only` accepts, this accepts too (a superset). It decides
+    words only; verdict limits and live eligibility read `forum_only`."""
+    listed = [r for r in (rows or ()) if isinstance(r, Mapping)]
+    return bool(listed) and all(is_label_forum_row(r) for r in listed)
 
 
 def entry_forum_only(entry: Mapping[str, Any] | None, counted_rows: Iterable[Mapping[str, Any]] = ()) -> bool:
