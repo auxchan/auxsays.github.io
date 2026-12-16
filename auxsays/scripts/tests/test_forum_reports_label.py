@@ -4,13 +4,15 @@
 WHY IT EXISTS. The forum policy (lib/forum_policy.py) says forum reports alone never raise a verdict or an
 evidence-maturity claim; that takes the site's own users, a GitHub report or the vendor. The verdict and
 the live claim already followed it, but the pilot rung still printed "Verified reports" on pages backed
-by forum posts alone. The owner's decision of 2026-12-16: those pages say "Forum reports"; a page with at
-least one confirmed source keeps "Verified reports".
+by forum posts alone. The owner's decisions of 2026-12-16: those pages say "Forum reports", and so does a
+page backed only by posts on any other community forum (Reddit, the OBS, NVIDIA and Blackmagic Design forums,
+Creative COW, Stack Exchange); a page with at least one confirmed source keeps "Verified reports".
 
 HOW IT IS BUILT. Nothing stored changes. The deploy-time projection that already certifies live claims
 (build_live_eligibility_projection.py -> _data/live_eligibility.yml) also lists `forum_only_urls`, decided
-by `live_eligibility.forum_only_urls`, which applies `forum_policy.forum_only` to the population live
-eligibility judges. `_includes/maturity-state.html` (feeds, homepage, My Patch Stack) swaps the words at
+by `live_eligibility.forum_only_urls`, which applies `forum_policy.label_forum_only` to the population live
+eligibility judges. That predicate is a LABEL only: verdict limits and live eligibility still read
+`forum_policy.forum_only` (the three forums), so the label list is a superset of what they refuse. `_includes/maturity-state.html` (feeds, homepage, My Patch Stack) swaps the words at
 the pilot rung only, and `_includes/patch-evidence-state.html` (patch page, homepage signal rows) follows
 the contract's `maturity_forum_only`.
 
@@ -20,10 +22,17 @@ reports" on pages backed by GitHub reports or the vendor, which is false; the ab
 render or a failed projection step, and the step warns when it writes an empty list.
 
 WHAT IS PINNED HERE.
-  [F] the list: forum-only -> listed; one GitHub, vendor or own-user row -> not listed; no counted rows,
-      no permalink or an unkeyable record -> not listed; a row with no source type is classified by its
-      link; the list is the exact set live eligibility refuses for `forum_only_reports`; and the decision
-      IS forum_policy.forum_only (a substituted predicate moves the list), never a copy.
+  [F] the list: forum-only -> listed; Reddit or another community forum alone, or mixed with the three
+      forums, in either spelling -> listed; one GitHub, vendor or own-user row, or a row of a type the
+      label does not know -> not listed; no counted rows, no permalink or an unkeyable record -> not
+      listed; a row with no source type is classified by its link (a Reddit link with no type is NOT a
+      community row); the list is a superset of the set live eligibility refuses for
+      `forum_only_reports`, larger by exactly the community-forum pages, which live eligibility does NOT
+      refuse; the decision IS forum_policy.label_forum_only (a substituted predicate moves the list), never
+      a copy; forum_only, live eligibility and the verdict limits keep reading forum_only.
+  [C] the corpus guard: every source type in the real counted evidence is classified on purpose, either a
+      community forum (the label reads it) or a source that keeps "Verified reports"; so is every source
+      type a collector may store (lib.collector_ownership), so a new type fails at PR time.
   [P] the projection, run as pages.yml runs it, on a temporary tree: the forum list is written beside the
       live list; a missing store writes an empty forum list, warns and exits 0; a failure computing the
       forum list leaves the live list intact; no generated record is written.
@@ -116,7 +125,35 @@ NO_ROWS = rec(P, "26.1.5")
 NO_PERMALINK = rec(P, "26.1.6", permalink="")
 LEARN_BY_LINK = rec("microsoft-teams", "26.1.7")
 TC_ONLY = rec("microsoft-teams", "26.1.8")
-RECORDS = [FORUM_ONLY, WITH_GITHUB, WITH_VENDOR, WITH_OWN_USER, NO_ROWS, NO_PERMALINK, LEARN_BY_LINK, TC_ONLY]
+D = "blackmagic-davinci"
+REDDIT_ONLY = rec(D, "20.1.1")
+MIXED_COMMUNITY = rec(P, "26.1.9")
+SPELLED = rec("obs-studio", "32.1.1")
+REDDIT_WITH_GITHUB = rec(D, "20.1.2")
+UNKNOWN_TYPE = rec(D, "20.1.3")
+REDDIT_LINK_NO_TYPE = rec(D, "20.1.4")
+RECORDS = [FORUM_ONLY, WITH_GITHUB, WITH_VENDOR, WITH_OWN_USER, NO_ROWS, NO_PERMALINK, LEARN_BY_LINK, TC_ONLY,
+           REDDIT_ONLY, MIXED_COMMUNITY, SPELLED, REDDIT_WITH_GITHUB, UNKNOWN_TYPE, REDDIT_LINK_NO_TYPE]
+
+
+def reddit(product: str, version: str, i: int, source_type: str | None = "reddit_community_report") -> dict:
+    return row(product, version, i, source_type, f"https://www.reddit.com/r/test/comments/{version}x{i}/thread/")
+
+
+# Pages backed by community forums other than the three: listed for the words, never refused by live eligibility.
+COMMUNITY_ROWS = (
+    [reddit(D, "20.1.1", 0), reddit(D, "20.1.1", 1)]
+    + forum(P, "26.1.9", 1) + [reddit(P, "26.1.9", 5),
+                               row(P, "26.1.9", 6, "stack_exchange_question", "https://superuser.com/questions/96")]
+    # The record-listed spelling, with spaces and hyphens, reads the same type.
+    + [row("obs-studio", "32.1.1", 0, "obs forum thread", "https://obsproject.com/forum/threads/t.1/"),
+       row("obs-studio", "32.1.1", 1, "NVIDIA-Forum-Comment", "https://forums.geforce.test/t/1")]
+    + [reddit(D, "20.1.2", 0), row(D, "20.1.2", 9, "github_issue", "https://github.com/example/app/issues/20")]
+    # A type the label does not know is not a community row: the page keeps Verified reports.
+    + [reddit(D, "20.1.3", 0), row(D, "20.1.3", 1, "curated_watchlist", "https://example.test/watch/1")]
+    # No source type and a Reddit link: not a forum row by the off switch's host rules, so not a community row.
+    + [reddit(D, "20.1.4", 0, None)])
+COMMUNITY_LISTED = [REDDIT_ONLY, MIXED_COMMUNITY, SPELLED]
 ROWS = (forum(P, "26.1.1", 3)
         + forum(P, "26.1.2", 4) + [row(P, "26.1.2", 9, "github_issue", "https://github.com/example/app/issues/9")]
         + forum(P, "26.1.3", 2) + [row(P, "26.1.3", 9, "vendor_release_notes", "https://vendor.test/notes/26-1-3")]
@@ -125,7 +162,11 @@ ROWS = (forum(P, "26.1.1", 3)
         # No source type: classified by its link, on the off switch's host rules (Microsoft Q&A).
         + [row("microsoft-teams", "26.1.7", 0, None, "https://learn.microsoft.com/en-us/answers/questions/1234/teams")]
         + [row("microsoft-teams", "26.1.8", 0, forum_policy.TECH_COMMUNITY_TYPE,
-               "https://techcommunity.microsoft.com/discussions/microsoftteams/1")])
+               "https://techcommunity.microsoft.com/discussions/microsoftteams/1")]
+        + COMMUNITY_ROWS)
+# The pages the three-forum policy (forum_only) refuses, and every page the label lists.
+POLICY_LISTED = [FORUM_ONLY, LEARN_BY_LINK, TC_ONLY]
+EXPECTED = sorted(r["permalink"] for r in POLICY_LISTED + COMMUNITY_LISTED)
 
 
 def population() -> dict:
@@ -157,8 +198,20 @@ def section_f() -> None:
           LEARN_BY_LINK["permalink"] in got, str(got))
     check("F8 Tech Community rows are forum posts",
           TC_ONLY["permalink"] in got, str(got))
-    check("F9 the list is exactly these three pages, sorted",
-          got == sorted([FORUM_ONLY["permalink"], LEARN_BY_LINK["permalink"], TC_ONLY["permalink"]]), str(got))
+    check("F9 the list is exactly the three-forum pages and the community-forum pages, sorted",
+          got == EXPECTED, str(got))
+    check("F14 a page backed by Reddit posts alone is listed",
+          REDDIT_ONLY["permalink"] in got, str(got))
+    check("F15 a page mixing the three forums with Reddit and Stack Exchange is listed",
+          MIXED_COMMUNITY["permalink"] in got, str(got))
+    check("F16 community types are read in either spelling (spaces, hyphens, capitals)",
+          SPELLED["permalink"] in got, str(got))
+    check("F17 one GitHub report among Reddit posts keeps the page off the list",
+          REDDIT_WITH_GITHUB["permalink"] not in got, str(got))
+    check("F18 a row of a type the label does not know keeps the page off the list",
+          UNKNOWN_TYPE["permalink"] not in got, str(got))
+    check("F19 a row with no source type and a Reddit link is not a community row: the page keeps its words",
+          REDDIT_LINK_NO_TYPE["permalink"] not in got, str(got))
 
     class Exploding(dict):
         def get(self, key, default=None):  # noqa: ANN001
@@ -174,7 +227,7 @@ def section_f() -> None:
     check("F10 a record whose identity cannot be read is skipped (keeps its words) and the rest still list",
           ok, str(partial))
 
-    # Same population, same predicate as live eligibility's condition (f).
+    # Same population as live eligibility's condition (f); a wider predicate, so a superset.
     refused = []
     for _p, r in records():
         if not r.get("permalink"):
@@ -182,22 +235,101 @@ def section_f() -> None:
         decision = le.evaluate(r, groups, emh_rows=[], now=lr.NOW, thresholds=lr.T)
         if "forum_only_reports" in decision.reasons:
             refused.append(r["permalink"])
-    check("F11 the list is exactly the set live eligibility refuses for forum_only_reports",
-          sorted(refused) == got, f"refused={sorted(refused)} listed={got}")
+    check("F11 the list is a superset of the set live eligibility refuses for forum_only_reports",
+          set(refused) <= set(got) and sorted(refused) == sorted(r["permalink"] for r in POLICY_LISTED),
+          f"refused={sorted(refused)} listed={got}")
+    check("F20 ...larger by exactly the community-forum pages, which live eligibility does not refuse",
+          sorted(set(got) - set(refused)) == sorted(r["permalink"] for r in COMMUNITY_LISTED),
+          f"extra={sorted(set(got) - set(refused))}")
 
-    real = forum_policy.forum_only
+    real = forum_policy.label_forum_only
     try:
-        forum_policy.forum_only = lambda rows: bool(list(rows or ()))  # every page with rows
+        forum_policy.label_forum_only = lambda rows: bool(list(rows or ()))  # every page with rows
         swapped = le.forum_only_urls(records(), groups)
     finally:
-        forum_policy.forum_only = real
-    check("F12 the decision IS forum_policy.forum_only: substituting the predicate moves the list",
+        forum_policy.label_forum_only = real
+    check("F12 the decision IS forum_policy.label_forum_only: substituting the predicate moves the list",
           WITH_GITHUB["permalink"] in swapped and NO_ROWS["permalink"] not in swapped, str(swapped))
     source = production_sources.source_of("lib/live_eligibility.py")
     body = source[source.index("def forum_only_urls"):source.index("def _projectable")]
     check("F13 forum_only_urls keeps no private copy of the forum source types or hosts",
-          "forum_policy.forum_only(" in body and not re.search(
-              r"adobe_community|microsoft_learn_qna|tech_community|learn\.microsoft|techcommunity", body), body[:200])
+          "forum_policy.label_forum_only(" in body and "forum_policy.forum_only(" not in body and not re.search(
+              r"adobe_community|microsoft_learn_qna|tech_community|learn\.microsoft|techcommunity|reddit|obs_forum"
+              r"|nvidia_forum|blackmagic|creator_forum|creativecow|stack_exchange", body), body[:200])
+    section_f_policy_unchanged()
+
+
+def section_f_policy_unchanged() -> None:
+    """The label widened; the policy did not. forum_only, live eligibility (f) and the verdict limits keep
+    reading the three forums, and nothing but the forum list reads the label predicate."""
+    check("F21 the three-forum policy set is unchanged and disjoint from the community-forum set",
+          forum_policy.FORUM_SOURCE_TYPES == {"microsoft_learn_qna", "microsoft_tech_community",
+                                              "adobe_community_bug_report", "adobe_community_listing_card"}
+          and not forum_policy.FORUM_SOURCE_TYPES & forum_policy.COMMUNITY_FORUM_TYPES,
+          str(sorted(forum_policy.COMMUNITY_FORUM_TYPES)))
+    check("F22 Reddit posts alone are not forum-only to the policy (no verdict or live limit), only to the label",
+          not forum_policy.forum_only([reddit(D, "1", 0)]) and forum_policy.label_forum_only([reddit(D, "1", 0)]))
+    samples = [forum(P, "1", 2), [reddit(D, "1", 0)], forum(P, "1", 1) + [reddit(P, "1", 1)],
+               [row("microsoft-teams", "1", 0, None, "https://learn.microsoft.com/en-us/answers/questions/1/x")],
+               [reddit(D, "1", 0, None)], [row(P, "1", 0, "github_issue", "https://github.com/e/a/issues/1")],
+               forum(P, "1", 1) + [row(P, "1", 1, "github_issue", "https://github.com/e/a/issues/1")], []]
+    check("F23 superset: every row set the policy calls forum-only, the label does too",
+          all(forum_policy.label_forum_only(s) for s in samples if forum_policy.forum_only(s))
+          and sum(1 for s in samples if forum_policy.forum_only(s)) >= 2)
+    evaluate = production_sources.source_of("lib/live_eligibility.py")
+    evaluate = evaluate[evaluate.index("def evaluate"):evaluate.index("def forum_only_urls")]
+    decision = production_sources.source_of("lib/patch_decision.py")
+    check("F24 live eligibility (f) and both verdict limits still read forum_policy.forum_only, not the label",
+          "forum_policy.forum_only(rows)" in evaluate and "label_forum_only" not in evaluate
+          and decision.count("forum_policy.forum_only(") == 1 and "forum_policy.entry_forum_only(" in decision
+          and "label_forum_only" not in decision)
+    # Calls, not prose: a docstring may name the predicate; only these two modules may call it.
+    scanned = production_sources.iter_production_sources(
+        "**/*.py", expect=["lib/forum_policy.py", "lib/live_eligibility.py", "build_live_eligibility_projection.py"])
+    readers = sorted(s.rel.split("auxsays/scripts/", 1)[-1] for s in scanned
+                     if re.search(r"\blabel_forum_only\(|\bis_label_forum_row\(|\bCOMMUNITY_FORUM_TYPES\b", s.text))
+    check("F25 only lib/forum_policy.py and lib/live_eligibility.py call the label predicate",
+          readers == ["lib/forum_policy.py", "lib/live_eligibility.py"] and len(scanned) > 100,
+          f"{readers} scanned={len(scanned)}")
+
+
+# ------------------------------------------------------------------------------- [C] corpus guard
+# Source types that keep a page at "Verified reports": confirmed sources (GitHub, the vendor, the site's own
+# users), and types that name no forum (a curated URL list, a collector's generic fallback type), for which
+# the label cannot say which site a report came from and so keeps the words the page carried before.
+KEEPS_VERIFIED_TYPES = frozenset({
+    "github_issue", "github_officedev_issue",   # GitHub
+    "curated_watchlist", "community_report",    # no forum identity
+})
+
+
+def _norm(stype: object) -> str:
+    return re.sub(r"[\s-]+", "_", str(stype or "").strip().lower())
+
+
+def section_c() -> None:
+    print("\n[C] every counted source type is classified on purpose")
+    community = forum_policy.FORUM_SOURCE_TYPES | forum_policy.COMMUNITY_FORUM_TYPES
+    check("C1 the keeps-Verified set and the community set are disjoint",
+          not community & KEEPS_VERIFIED_TYPES, str(sorted(community & KEEPS_VERIFIED_TYPES)))
+    inputs = le.load_inputs(_AUX)
+    counted = {}
+    for rows in inputs.counted_groups.values():
+        for r in rows:
+            counted[_norm(r.get("source_type"))] = counted.get(_norm(r.get("source_type")), 0) + 1
+    untyped = counted.pop("", 0)
+    unclassified = sorted(t for t in counted if t not in community and t not in KEEPS_VERIFIED_TYPES)
+    check("C2 every source type in the counted evidence is a community forum or keeps Verified reports",
+          not unclassified and "reddit_community_report" in counted and "github_issue" in counted
+          and len(counted) >= 6, f"unclassified={unclassified} types={sorted(counted)}")
+    print(f"        counted types: {dict(sorted(counted.items()))}; rows with no type: {untyped}")
+    from lib import collector_ownership  # noqa: PLC0415
+    allowed = {_norm(t) for types in collector_ownership.ALLOWED_SOURCE_TYPES.values() for t in types}
+    unclassified = sorted(t for t in allowed if t not in community and t not in KEEPS_VERIFIED_TYPES)
+    check("C3 every source type a collector may store is classified too, so a new type fails at PR time",
+          not unclassified and set(counted) <= allowed | community, f"unclassified={unclassified}")
+    stale = sorted(t for t in forum_policy.COMMUNITY_FORUM_TYPES | KEEPS_VERIFIED_TYPES if t not in allowed)
+    check("C4 no classified type is a stray spelling no collector stores", not stale, str(stale))
 
 
 # ------------------------------------------------------------------------------- [P] projection
@@ -216,7 +348,7 @@ def _write_tree(root: Path, rows: list[dict]) -> None:
 def section_p() -> None:
     print("\n[P] the deploy-time projection, run as pages.yml runs it")
     repo_before = lr._stat(lr.REPO_PROJECTION)
-    expected = sorted([FORUM_ONLY["permalink"], LEARN_BY_LINK["permalink"], TC_ONLY["permalink"]])
+    expected = EXPECTED
     with tempfile.TemporaryDirectory(prefix="auxsays-forum-label-") as td:
         root = Path(td) / "auxsays"
         _write_tree(root, ROWS)
@@ -228,7 +360,7 @@ def section_p() -> None:
               proc.returncode == 0 and payload.get("forum_only_urls") == expected and payload.get("urls") == [],
               (proc.stdout + proc.stderr)[-400:] + str(payload))
         check("P2 the run log names how many pages rest on forum reports alone",
-              "3 page(s) rest on forum reports alone" in proc.stdout, proc.stdout[-300:])
+              f"{len(EXPECTED)} page(s) rest on forum reports alone" in proc.stdout, proc.stdout[-300:])
         check("P3 nothing but the projection was written: every generated record hashes the same",
               lr._tree_hashes(root, out_path) == before)
 
@@ -489,7 +621,7 @@ def section_w() -> None:
 
 
 def main() -> int:
-    for section in (section_f, section_p, section_r, section_s, section_w):
+    for section in (section_f, section_c, section_p, section_r, section_s, section_w):
         try:
             section()
         except Exception:  # noqa: BLE001 - a crashed section is a failure, never a silent pass

@@ -12,9 +12,10 @@ runs `live_eligibility.evaluate` and lists the permalink of each one that passes
 record that does not claim live -- the projection can withdraw a claim, never make one -- and it
 never writes a generated record.
 
-FORUM REPORTS (owner decision of 2026-12-16). The same file lists, under `forum_only_urls`, the
-permalink of every record whose counted reports are all forum posts (`live_eligibility.forum_only_urls`,
-which applies `forum_policy.forum_only` to the population `evaluate` judges). The include renders such
+FORUM REPORTS (owner decisions of 2026-12-16). The same file lists, under `forum_only_urls`, the
+permalink of every record whose counted reports are all community-forum posts, from any forum the site
+counts (`live_eligibility.forum_only_urls`, which applies `forum_policy.label_forum_only` to the population
+`evaluate` judges; a superset of the identities `evaluate` refuses as forum-only). The include renders such
 a page's "Verified reports" as "Forum reports"; every other maturity is untouched. The list changes
 those words only, never a count, a verdict or a live certificate.
 

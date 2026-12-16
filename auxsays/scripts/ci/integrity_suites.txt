@@ -666,13 +666,16 @@ auxsays/scripts/tests/test_publication_title_minimisation.py = 36
 # posts alone never raise a verdict or certify live-consensus maturity; a forum-only zero reads INSUFFICIENT
 # DATA with its not-evidence note. Policy, decision, eligibility, ladder, rendered citation and author scans.
 auxsays/scripts/tests/test_forum_publication_policy.py = 50
-# Evidence-maturity words for forum-only pages: a page whose counted reports are all forum posts reads
-# "Forum reports" instead of "Verified reports" on every surface; one GitHub, vendor or own-user row keeps
+# Evidence-maturity words for forum-only pages: a page whose counted reports are all community-forum posts
+# (Microsoft Q&A, Tech Community, Adobe Community, Reddit, the OBS, NVIDIA and Blackmagic Design forums,
+# Creative COW, Stack Exchange) reads "Forum reports" instead of "Verified reports" on every surface, a
+# label only (verdict limits and live eligibility keep the three-forum rule); every counted or collectable
+# source type is classified on purpose; one GitHub, vendor or own-user row keeps
 # "Verified reports"; live, official-only and insufficient-data pages are untouched; with the deploy-time
 # list absent every page keeps "Verified reports"; the patch page's evidence card calls the sample a forum
 # report sample on those pages; the methodology glossary defines both. The list, the projection, both
 # includes, the sample note, the surfaces.
-auxsays/scripts/tests/test_forum_reports_label.py = 49
+auxsays/scripts/tests/test_forum_reports_label.py = 65
 # AUX-123 (G82-A): the evidence overview and newer-release note, from a deploy-time projection. Pins
 # the count stated as a count (no strength word), the universal clause on pages that print no
 # verdict, the reviewed OBS 33.0.1 finding ONLY while its counted population is the assessed one, the

@@ -127,12 +127,16 @@ def evaluate(record: Mapping[str, Any], counted_groups: Mapping[Key, Iterable[Ma
 
 def forum_only_urls(records: Iterable[tuple[Any, Mapping[str, Any]]],
                     counted_groups: Mapping[Key, Iterable[Mapping[str, Any]]]) -> list[str]:
-    """Permalinks of the records whose COUNTED reports are all forum posts: the pages whose evidence
-    maturity reads "Forum reports" instead of "Verified reports" (owner decision of 2026-12-16).
+    """Permalinks of the records whose COUNTED reports are all community-forum posts: the pages whose
+    evidence maturity reads "Forum reports" instead of "Verified reports" (owner decisions of 2026-12-16).
 
     The population is the one `evaluate` judges -- `counted_groups` for the record's own identity -- and
-    the predicate is `forum_policy.forum_only`, the one condition (f) applies, so the list is exactly the
-    identities `evaluate` refuses with `forum_only_reports` (tests/test_forum_reports_label.py). A record with
+    the predicate is `forum_policy.label_forum_only`: every forum the site counts posts from (Reddit and the
+    other community forums as well as Microsoft Q&A, Tech Community and Adobe Community). It is a label
+    only, so the list is a SUPERSET of the identities `evaluate` refuses with `forum_only_reports` (condition
+    (f) still reads `forum_policy.forum_only`, the three forums): every refused identity is listed, and a
+    page backed by Reddit or another community forum alone is listed without being refused
+    (tests/test_forum_reports_label.py). A record with
     no counted rows is not forum-only (the predicate needs at least one row), and a record whose identity
     cannot be keyed or that has no permalink is never listed: both keep the "Verified reports" words.
     Which pages are at the pilot rung at all is the include's decision (`_includes/maturity-state.html`),
@@ -148,7 +152,7 @@ def forum_only_urls(records: Iterable[tuple[Any, Mapping[str, Any]]],
             rows = list(counted_groups.get(key_from(data), ()))
         except Exception:  # noqa: BLE001 - an unkeyable record is not listed, so it keeps its words
             continue
-        if forum_policy.forum_only(rows):
+        if forum_policy.label_forum_only(rows):
             urls.add(permalink)
     return sorted(urls)
 
