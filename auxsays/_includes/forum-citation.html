@@ -1,0 +1,22 @@
+{%- comment -%}
+  FORUM CITATION (owner decision of 2026-12-15). A forum thread is cited as a formal reference, in APA style,
+  and never with its author:
+
+      <Site>. (<Year, Month Day>). <Thread title> [Online forum post]. <URL>
+
+  Input: include.url (the stored link, exactly as the list prints it). The site name, the ORIGINAL post date
+  ("n.d." when none is stored; a feed date is never one) and the thread title come from the deploy-time map in
+  _data/evidence_overview_projection.yml (lib/forum_policy.citation_map), so this file decides nothing. Sets fc_cited to true when the link is a forum link and the citation was printed, else
+  false and prints nothing: the caller then prints its own line. No author, username, profile or avatar is
+  ever read here.
+{%- endcomment -%}
+{%- assign fc_cited = false -%}
+{%- assign fc_url = include.url | default: '' | strip -%}
+{%- if fc_url != '' and site.data.evidence_overview_projection.forum_citations -%}
+{%- assign fc_row = site.data.evidence_overview_projection.forum_citations[fc_url] -%}
+{%- if fc_row -%}
+{%- assign fc_cited = true -%}
+{%- assign fc_title = fc_row.title | default: '' | strip -%}
+<cite class="forum-citation">{{ fc_row.site | escape }}. ({{ fc_row.date | default: 'n.d.' | escape }}). {{ fc_title | escape }} [Online forum post]. <a href="{{ fc_url | escape }}" rel="nofollow noopener">{{ fc_url | escape }}</a></cite>
+{%- endif -%}
+{%- endif -%}

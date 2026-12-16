@@ -4906,7 +4906,8 @@ th[aria-sort="descending"] .patch-sort-btn { color: var(--text-0); }
   background: rgba(126,138,152,.16); color: #dee6ef; /* default: neutral */
 }
 .patch-monitoring--official-source-only,
-.patch-monitoring--not-yet-monitored { background: rgba(126,138,152,.16); color: #dee6ef; }        /* neutral */
+.patch-monitoring--not-yet-monitored,
+.patch-monitoring--insufficient-data { background: rgba(126,138,152,.16); color: #dee6ef; }        /* neutral: a forum zero is missing data, never green */
 .patch-monitoring--collection-stale,
 .patch-monitoring--monitoring-degraded,
 .patch-monitoring--insufficient-coverage { background: rgba(199,162,85,.16); color: #f7e5bd; }      /* caution amber */

@@ -70,7 +70,7 @@ from typing import Any, Mapping
 # Three leaves of `lib`, standard library only: the report-URL identity every count and live check uses, the
 # vocabularies a row must carry to be published, and the stored duplicate-group fact of a row (G68). None
 # imports the collector package.
-from . import assessment_output, evidence_facts
+from . import assessment_output, evidence_facts, forum_policy
 from .evidence_classification import VALID_SENTIMENTS, VALID_SEVERITIES
 from .source_segments import report_url_key
 
@@ -330,6 +330,8 @@ VOLUME_MIN_UNIQUE_URLS = 30
 # AUX-134: the same number, read as SEPARATE reports (`independent_reports`): rows that carry one stored
 # excerpt are one reporter posting twice, exactly as the reviewed reasons' distinct-reporter rule reads them.
 VOLUME_MIN_INDEPENDENT = 30
+# The limit code for a page whose counted reports are all forum posts (lib.forum_policy): see volume_problems.
+FORUM_ONLY_LIMIT = "forum_only_reports"
 # report_counts.CONSENSUS_PROMOTION_PRODUCTS, as literals (the module comment above DAVINCI says why);
 # test_volume_precaution pins the two sets equal.
 VOLUME_PRODUCTS = frozenset({"microsoft-powerpoint", "microsoft-windows-11", "obs-studio", "adobe-acrobat-pro",
@@ -399,6 +401,11 @@ def volume_problems(record: dict[str, Any] | None, counted_rows: Any = ()) -> li
         problems.append(f"below_independent_reports:{independent}")
     if security_identified(rec):
         problems.append("officially_identified_security_update")
+    # FORUM REPORTS ALONE NEVER RAISE A VERDICT (owner decision of 2026-12-12, point 3): the count and the
+    # stored weighing of a page whose every counted report is a forum post support no recommendation. Not a
+    # scope-only limit, so it also keeps a provisional R3P/R4P result off the page.
+    if forum_policy.forum_only(rows):
+        problems.append(FORUM_ONLY_LIMIT)
     return problems
 
 
@@ -922,6 +929,9 @@ ASSESS_LIMIT = {
     "officially_identified_security_update": (
         "The vendor identifies this release as a security update, so a number of reports does not set its "
         "recommendation."),
+    FORUM_ONLY_LIMIT: (
+        "All {n} reports are public forum posts. AUXSAYS raises a recommendation only when its own users' "
+        "reports, a GitHub report or the vendor confirm a problem, never on forum posts alone."),
 }
 ASSESS_MATURITY = "{n} accepted patch-specific reports on {u} separate report links."
 ASSESS_EXCLUSIVE_ALL = "Each of those links is counted for this version only."
@@ -1212,12 +1222,17 @@ def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle:
     security = is_monthly_security_update(rec)
     life = lifecycle_for(rec, lifecycle)
     rows = [r for r in (counted_rows or ()) if isinstance(r, dict)]
+    # FORUM REPORTS ALONE NEVER RAISE A VERDICT (owner decision of 2026-12-12, point 3: a verdict is upgraded
+    # once the site's own users, GitHub or the vendor confirm it). A reviewed entry with no official
+    # confirmation whose every cited report is a forum post (lib.forum_policy) supports no WAIT or TEST FIRST.
+    # The official verdicts below are facts, not upgrades: AVOID and SECURITY UPDATE keep every entry they had.
+    upgradable = tuple(e for e in ordered if not forum_policy.entry_forum_only(e, rows))
     # AUX-134: at ASSESSMENT_MIN_REPORTS counted reports `assess` runs for every product and every outcome,
     # and the verdict below is the one it reached, with its basis and its limiting evidence; below the trigger
     # it is None and nothing here reads the count. With no limit its result is still the volume WAIT, on the
     # count alone (see WHAT THIS IS NOT above).
-    assessment = assess(rec, ordered, rows, withdrawn=bool(life), security=security, source_facts=source_facts,
-                        line_status=line_status)
+    assessment = assess(rec, ordered if (life or security) else upgradable, rows, withdrawn=bool(life),
+                        security=security, source_facts=source_facts, line_status=line_status)
     if life:
         # Scoped like every non-default verdict: the withdrawal applies to INSTALLING the update,
         # not to a device that already has it (owner decision 2).
@@ -1226,19 +1241,19 @@ def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle:
     if security:
         return Decision(SECURITY_UPDATE, "R2", reasons=ordered, security=True, assessment=assessment)
     if assessment is not None and assessment.basis in VOLUME_BASES:
-        return Decision(WAIT, VOLUME_RULE, reasons=ordered, reason_code=VOLUME_REASON_CODE,
+        return Decision(WAIT, VOLUME_RULE, reasons=upgradable, reason_code=VOLUME_REASON_CODE,
                         label=VOLUME_LABEL, reports=len(rows), assessment=assessment)
     if assessment is not None and assessment.basis in PROVISIONAL_BASES:
         # AUX-137: the provisional assessment of the page's reports decides. Scoped like every reasoned verdict;
         # the reviewed entries it stands above stay printed beneath it.
         return Decision(assessment.result, PROVISIONAL_RULES[assessment.result], scope=assessment.scope,
-                        reasons=ordered,
+                        reasons=upgradable,
                         reason_code=assessment.basis, reports=len(rows), assessment=assessment)
-    if ordered:
-        head = ordered[0]
+    if upgradable:
+        head = upgradable[0]
         verdict = _text(head.get("verdict"))
         return Decision(verdict, "R3" if verdict == WAIT else "R4", scope=_text(head.get("scope")),
-                        reasons=ordered, assessment=assessment)
+                        reasons=upgradable, assessment=assessment)
     return Decision(INSUFFICIENT_DATA, "R5", assessment=assessment)
 
 

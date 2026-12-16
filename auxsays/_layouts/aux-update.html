@@ -1082,6 +1082,10 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         link, so it always carries a date and an issue: when either is missing it says so ("date not
         recorded", "issue not classified") rather than inventing one. This list also renders the
         evidence-samples fallback above, so the fallback is covered by the same markup.
+        FORUM CITATIONS (owner decision of 2026-12-15) supersede this for the three public forums: a forum
+        thread in any of the three lists is printed as an APA-style reference -- site, original post date
+        or n.d., the thread title, [Online forum post], the link -- and never with its author
+        (_includes/forum-citation.html). Every other source keeps the descriptor.
       {%- endcomment -%}
       <ul class="update-source-list update-source-list--accepted">
         {% for source in accepted_report_sources %}
@@ -1099,7 +1103,10 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
           the source and the date only, and no workflow line is printed. {% endcomment %}
         {%- if labels_withheld %}{% capture source_link_text %}{{ source_noun }}, {% if source_date_clean != '' %}{{ source_date_clean | date: "%B %-d, %Y" }}{% else %}date not recorded{% endif %}{% endcapture %}{% assign source_workflow = '' %}{% endif %}
         <li>
-          <cite>{% if source_url_clean != '' %}<a href="{{ source_url_clean }}">{{ source_link_text | strip | escape }}</a>{% else %}{{ source_link_text | strip | escape }}{% endif %}.</cite>
+          {%- comment %} A forum thread is cited in APA style without its author (_includes/forum-citation.html);
+            every other source keeps the AUXSAYS descriptor. {% endcomment %}
+          {% include forum-citation.html url=source_url_clean %}
+          {% unless fc_cited %}<cite>{% if source_url_clean != '' %}<a href="{{ source_url_clean }}">{{ source_link_text | strip | escape }}</a>{% else %}{{ source_link_text | strip | escape }}{% endif %}.</cite>{% endunless %}
           <span>{{ source_type_label | replace: '_', ' ' }}</span>
           {% if source_workflow != '' %}<small>Workflow: {{ source_workflow }}</small>{% endif %}
         </li>
@@ -1267,8 +1274,11 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
             {%- if r_family_tail == 'report' -%}{%- assign r_noun = r_family -%}{%- else -%}{%- assign r_noun = r_family | append: ' report' -%}{%- endif -%}
             {%- capture r_link_text -%}{{ r_noun }}, {% if r_date != '' %}{{ r_date | date: "%b %-d, %Y" }}{% else %}date not recorded{% endif %}: {% if r_issue != '' %}{{ r_issue }}{% else %}issue not classified{% endif %}{%- endcapture -%}
             <li class="update-linked-item">
-              <a class="update-linked-item__title" href="{{ r.source_url }}" rel="nofollow noopener" target="_blank">{{ r_link_text | strip | escape }}</a>
-              <span class="update-linked-item__meta">{{ r.source_family | escape }} &middot; <time datetime="{{ r.report_date }}">{{ r.report_date | date: "%b %-d, %Y" }}</time></span>
+              {%- comment %} A forum thread: its APA citation, which states the ORIGINAL post date or n.d., replaces
+                the descriptor and the stored date line (a forum feed date moves with every reply). {% endcomment %}
+              {% include forum-citation.html url=r.source_url %}
+              {% unless fc_cited %}<a class="update-linked-item__title" href="{{ r.source_url }}" rel="nofollow noopener" target="_blank">{{ r_link_text | strip | escape }}</a>
+              <span class="update-linked-item__meta">{{ r.source_family | escape }} &middot; <time datetime="{{ r.report_date }}">{{ r.report_date | date: "%b %-d, %Y" }}</time></span>{% endunless %}
               {%- comment -%}
                 `update_link_reason` is MIXED-TYPE across the two Tier-2 data files, so printing it
                 raw produced two different public defects. Measured on the live corpus: 3 of the 102
@@ -1342,8 +1352,9 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
             {%- if r_family_tail == 'report' -%}{%- assign r_noun = r_family -%}{%- else -%}{%- assign r_noun = r_family | append: ' report' -%}{%- endif -%}
             {%- capture r_link_text -%}{{ r_noun }}, {% if r_date != '' %}{{ r_date | date: "%b %-d, %Y" }}{% else %}date not recorded{% endif %}: {% if r_issue != '' %}{{ r_issue }}{% else %}issue not classified{% endif %}{%- endcapture -%}
             <li class="recent-reports-item">
-              <a class="recent-reports-item__title" href="{{ r.source_url }}" rel="nofollow noopener" target="_blank">{{ r_link_text | strip | escape }}</a>
-              <span class="recent-reports-item__meta">{{ r.source_family | escape }} &middot; <time datetime="{{ r.report_date }}">{{ r.report_date | date: "%b %-d, %Y" }}</time></span>
+              {% include forum-citation.html url=r.source_url %}
+              {% unless fc_cited %}<a class="recent-reports-item__title" href="{{ r.source_url }}" rel="nofollow noopener" target="_blank">{{ r_link_text | strip | escape }}</a>
+              <span class="recent-reports-item__meta">{{ r.source_family | escape }} &middot; <time datetime="{{ r.report_date }}">{{ r.report_date | date: "%b %-d, %Y" }}</time></span>{% endunless %}
               {%- assign win_start = r.window_start | default: '' -%}
               {%- assign win_end = r.window_end | default: '' -%}
               {%- comment -%}

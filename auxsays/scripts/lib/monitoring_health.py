@@ -48,6 +48,7 @@ from typing import Any, Iterable, Mapping
 
 import yaml
 
+from . import forum_policy
 from .acquisition_methods import source_health_rows
 from .patch_identity import key_from
 
@@ -65,6 +66,9 @@ MONITORING_DEGRADED = "MONITORING DEGRADED"
 INSUFFICIENT_COVERAGE = "INSUFFICIENT COVERAGE"
 MONITORING_ACTIVE = "MONITORING ACTIVE"
 NO_ACCEPTED_REPORTS = "NO ACCEPTED PATCH-SPECIFIC REPORTS"
+# A forum "0" never reads as a clean signal (owner decision of 2026-12-12, point 4): with no accepted report
+# and no healthy family but forums, the card reads this instead of NO_ACCEPTED_REPORTS.
+INSUFFICIENT_DATA = "INSUFFICIENT DATA"
 
 
 @dataclass(frozen=True)
@@ -136,7 +140,8 @@ def ladder(rows: Iterable[Mapping[str, Any]], *, published_at: Any, report_count
       7  a degraded status or an invalid timestamp   MONITORING DEGRADED
       8  healthy families below the minimum          INSUFFICIENT COVERAGE
       9  accepted reports                            MONITORING ACTIVE
-      10 otherwise                                   NO ACCEPTED PATCH-SPECIFIC REPORTS
+      10 no healthy family other than a forum        INSUFFICIENT DATA
+      11 otherwise                                   NO ACCEPTED PATCH-SPECIFIC REPORTS
     """
     now_s = now.timestamp()
     max_age_s = thresholds.max_age_days * 86400
@@ -183,6 +188,8 @@ def ladder(rows: Iterable[Mapping[str, Any]], *, published_at: Any, report_count
         return INSUFFICIENT_COVERAGE
     if int(report_count or 0) > 0:
         return MONITORING_ACTIVE
+    if all(family in forum_policy.FORUM_SOURCE_TYPES for family in families):
+        return INSUFFICIENT_DATA
     return NO_ACCEPTED_REPORTS
 
 

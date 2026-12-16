@@ -210,7 +210,8 @@ def section_v() -> None:
           {k: (v.get("newer") or {}).get("identity") for k, v in pages.items()})
     reasons = [reason("acrobat:x", "Three reports say that installing this version fails with installer Exit Code 7.",
                       [arow(i, ["DW003"]) for i in (1, 2, 3)])]
-    rows3 = [arow(i, ["DW003"]) for i in (1, 2, 3)]
+    # GitHub-typed: forum posts alone never raise a verdict, and this check is about the superseded body.
+    rows3 = [dict(arow(i, ["DW003"]), source_type="github_issue") for i in (1, 2, 3)]
     for r in records:
         r["update_report_count"] = 3 if r["update_version"] == OLD else 0
     groups = {vr.record_identity(records[0]): rows3}
@@ -389,7 +390,9 @@ def section_p() -> None:
     check("P7 a reason that is not an install finding gets no warning",
           pd.reviewed_reason_warnings(rec, dict(bad, reason_class="corroborated_crash"), rows) == [])
     record = dict(rec, update_report_count=3)
-    proj, _ = vp.project([record], {vr.record_identity(record): rows}, [bad], [])
+    # GitHub-typed: forum posts alone never raise a verdict, and this check is about the reader's support.
+    proj, _ = vp.project([record], {vr.record_identity(record): [dict(r, source_type="github_issue") for r in rows]},
+                         [bad], [])
     check("P8 the verdict still prints with the warned reason (decide never reads the reader's support)",
           (proj["pages"].get(vp.page_key(record)) or {}).get("verdict") == pd.TEST_FIRST, proj["pages"])
     tree = ast.parse(QA.read_text(encoding="utf-8"))

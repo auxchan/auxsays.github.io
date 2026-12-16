@@ -275,7 +275,7 @@ auxsays/scripts/tests/test_maturity_authority.py = 40
 # live certifier will consult, one condition at a time; the frozen 2026-10-27 High-rung snapshot
 # (OBS and Windows certify, both DaVinci identities fail for named reasons); and that every
 # method-health writer outside the collector runner is held to the ownership manifest.
-auxsays/scripts/tests/test_monitoring_health.py = 38
+auxsays/scripts/tests/test_monitoring_health.py = 40
 # Every owned method is emitted by its product's production path, in the state that path runs it
 # (AUX-074). The ownership manifest is also H7's list of EXPECTED methods, and five owned pairs that no
 # collector ever implemented blocked all 398 Acrobat and Premiere identities; every earlier check
@@ -657,6 +657,11 @@ auxsays/scripts/tests/test_public_projection_earned_fields.py = 9
 # control puts the old link text back and must expose the titles on all three lists. The real-record
 # pass at the end is WARN-only and adds no check, so evidence growth cannot change this count.
 auxsays/scripts/tests/test_publication_title_minimisation.py = 36
+# Forum sources on the public site: Microsoft Q&A, Microsoft Tech Community and Adobe Community threads are
+# cited in APA style (site, original post date or n.d., thread title, link) and never with author data; forum
+# posts alone never raise a verdict or certify live-consensus maturity; a forum-only zero reads INSUFFICIENT
+# DATA with its not-evidence note. Policy, decision, eligibility, ladder, rendered citation and author scans.
+auxsays/scripts/tests/test_forum_publication_policy.py = 40
 # AUX-123 (G82-A): the evidence overview and newer-release note, from a deploy-time projection. Pins
 # the count stated as a count (no strength word), the universal clause on pages that print no
 # verdict, the reviewed OBS 33.0.1 finding ONLY while its counted population is the assessed one, the

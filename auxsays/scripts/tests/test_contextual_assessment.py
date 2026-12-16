@@ -245,7 +245,9 @@ def check_not_automatic() -> None:
     produced = set()
     for population, record_ in ((copies, record), (bare, record), (dup, record), (unpub, record), (rows(N), sec),
                                 (rows(N, pid=UNMAINTAINED), rec(pid=UNMAINTAINED)),
-                                ([vrow(i, url="https://reports.test/one") for i in range(1, N + 1)], record)):
+                                ([vrow(i, url="https://reports.test/one") for i in range(1, N + 1)], record),
+                                # every report a public forum post: the forum-only limit
+                                (rows(N, source_type="microsoft_learn_qna"), record)):
         a = decide(record_, population).assessment
         produced |= {limit.partition(":")[0] for limit in a.limits}
         pd.assessment_limit_lines(a, record_)  # raises on a code with no sentence

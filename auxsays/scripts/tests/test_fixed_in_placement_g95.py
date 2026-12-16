@@ -444,11 +444,29 @@ def run() -> int:
 
     # A row that prints TEST FIRST (32.2.2's menu-bar page is not one; use a reviewed TEST FIRST page) given a fixed
     # line by hand, placed after that page's own finding: only the WAIT gate keeps it out of the verdict box.
-    tf_key = next((k for k, row in verdict["pages"].items()
+    # Forum posts alone never raise a verdict, so when the live corpus prints no TEST FIRST the page is projected
+    # from a reviewed TEST FIRST finding whose counted reports are re-typed as GitHub reports.
+    tf_verdict = verdict
+    if not any(row.get("verdict") == "TEST FIRST" for row in verdict["pages"].values()):
+        for entry in reasons:
+            tf_rec = next((r for r in records if entry.get("verdict") == "TEST FIRST"
+                        and str(r.get("product_id")) == str(entry.get("product_id"))
+                        and str(r.get("update_version")) == str(entry.get("update_version"))
+                        and str(r.get("target_build") or "") == str(entry.get("target_build") or "")), None)
+            gkey = next((k for k in groups if tf_rec is not None and "|".join(k) == vp.page_key(tf_rec)), None)
+            if gkey is None:
+                continue
+            regrouped = dict(groups)
+            regrouped[gkey] = [dict(row, source_type="github_issue") for row in groups[gkey]]
+            projected = vp.project(records, regrouped, reasons, lifecycle)[0]
+            if (projected["pages"].get(vp.page_key(tf_rec)) or {}).get("verdict") == "TEST FIRST":
+                tf_verdict = projected
+                break
+    tf_key = next((k for k, row in tf_verdict["pages"].items()
                    if row.get("verdict") == "TEST FIRST" and k in by_key), "")
-    tf_reason = str((by_id.get(str(((verdict["pages"].get(tf_key) or {}).get("reasons") or [""])[0])) or {})
+    tf_reason = str((by_id.get(str(((tf_verdict["pages"].get(tf_key) or {}).get("reasons") or [""])[0])) or {})
                     .get("reason") or "")
-    sites["forged"] = site_for(verdict, forge({tf_key: {"kind": "newest", "lines": [eo.NEWEST_LINE],
+    sites["forged"] = site_for(tf_verdict, forge({tf_key: {"kind": "newest", "lines": [eo.NEWEST_LINE],
                                                         "fixed": [FIX_3212], "fixed_after": [tf_reason]}}))
     sites["only_fixed"] = site_for(verdict, forge({P3211: {"kind": "newer_release", "lines": [], "fixed": [FIX_3212],
                                                            "fixed_after": [tf_reason]}}))
@@ -570,7 +588,7 @@ def run() -> int:
     tf_html = out.get("forged:tf", "")
     check("P7 only under a printed WAIT: a forged overview row on a TEST FIRST page whose fixed line names that page's "
           "own finding prints nothing, byte for byte the page without the G95 block",
-          bool(tf_key) and bool(tf_reason) and tf_reason in str(verdict["pages"][tf_key].get("body"))
+          bool(tf_key) and bool(tf_reason) and tf_reason in str(tf_verdict["pages"][tf_key].get("body"))
           and "TEST FIRST" in text_of(box_of(tf_html)) and "update-decision-fixed" not in tf_html
           and FIX_3212 not in text_of(tf_html) and tf_html == out.get("forged:tf:without"), tf_key)
     two, rev = box_of(out.get(f"two:{P3222}", "")), box_of(out.get(f"reversed:{P3222}", ""))

@@ -260,14 +260,19 @@ def run() -> int:
 
     # D1 (publication minimisation): the citation no longer prints the source's own title. Its link
     # text is a descriptor AUXSAYS composes from source name, date and issue label, so the fragment
-    # now starts at the first field the descriptor reads rather than at the old title ladder.
+    # now starts at the first field the descriptor reads rather than at the old title ladder. A forum thread
+    # is cited through _includes/forum-citation.html instead, so the fragment runs to the `endunless` that
+    # closes the descriptor's fallback.
     cite = extract(
         update_src,
         r"\{% assign source_type_label = source\.source_type.*?"
-        r"<cite>\{% if source_url_clean != '' %\}.*?</cite>",
+        r"<cite>\{% if source_url_clean != '' %\}.*?</cite>\{% endunless %\}",
         "the accepted-source citation")
     # drive the citation without the surrounding for-loop
     cite_probe = cite.replace("source.", "src_fixture.")
+    # This harness has no Jekyll include tag. The fixtures are not forum links, so the forum include prints
+    # nothing and leaves fc_cited false (test_forum_publication_policy renders it); the probe states that.
+    cite_probe = re.sub(r"\{% include forum-citation\.html [^%]*%\}", "{% assign fc_cited = false %}", cite_probe)
 
     HOME_SHAPES = {
         "image only": {"image": "/a/hero.png"},
