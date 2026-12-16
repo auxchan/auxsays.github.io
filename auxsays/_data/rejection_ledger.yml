@@ -6471,7 +6471,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
   target_build: ''
@@ -6481,7 +6481,17 @@ rejections:
   reason: wrong_product
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/re-for-the-second-time-files-from-icloud-drive-are-not-showing-in-recent-files-in-adobe-acrobat-re-1506985
+  reason: wrong_product
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
   target_build: ''
@@ -6491,7 +6501,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
   target_build: ''
@@ -6501,7 +6511,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/blank-every-ten-files-1305354
+  reason: not_a_real_issue_report
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
   target_build: ''
@@ -6511,7 +6531,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
   target_build: ''
@@ -6521,7 +6541,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/raise-without-a-handler-error-when-zooming-1305326
+  reason: missing_product_attribution
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20841
   target_build: ''
@@ -6857,11 +6887,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-hangs-up-shortly-after-launching-1623778
+  reason: wrong_product
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21078
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-624/adobe-enterprise-planned-updates-1615571
   reason: missing_product_attribution
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21078
   target_build: ''
@@ -6871,7 +6911,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21078
   target_build: ''
@@ -6881,7 +6921,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21078
   target_build: ''
@@ -6891,7 +6931,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21078
   target_build: ''
@@ -6901,7 +6941,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/bug-reports-31/free-adobe-reader-asks-me-to-login-and-then-crashes-when-i-don-t-1546813
+  reason: wrong_product
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6911,7 +6961,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6921,7 +6971,27 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/free-adobe-reader-asks-me-to-login-and-then-crashes-when-i-don-t-1546814
+  reason: wrong_product
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-fonts-in-adobe-acrobat-1549704
+  reason: version_named_but_working
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6931,7 +7001,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6941,7 +7011,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/gray-hover-image-descriptions-override-comment-bubbles-1549326
+  reason: wrong_product
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6961,7 +7041,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6971,7 +7051,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6981,7 +7061,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
   target_build: ''
@@ -6991,7 +7071,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21151
   target_build: ''
@@ -7021,27 +7101,27 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/cannot-find-or-create-the-font-arialmt-some-characters-may-not-display-or-print-correctly-1550200
-  reason: not_a_real_issue_report
-  run_id: 47185598235-1
+  reason: wrong_product
+  run_id: 49756168006-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/disable-upsell-advertisements-for-mobile-apps-1549329
-  reason: not_a_real_issue_report
-  run_id: 47185598235-1
+  reason: wrong_product
+  run_id: 49756168006-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
   target_build: ''
@@ -7051,7 +7131,27 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21184
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2025-acces-refuse-aux-disques-externes-malgre-les-autorisations-macos-1551889
+  reason: not_a_real_issue_report
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21184
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-distiller-fails-to-properly-recreate-shading-information-from-postscript-2025-001-21184-1549926
+  reason: not_a_real_issue_report
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
   target_build: ''
@@ -7061,7 +7161,17 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21184
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-find-or-create-the-font-1550190
+  reason: not_a_real_issue_report
+  run_id: 49756168006-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
   target_build: ''
@@ -7071,7 +7181,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21996
   target_build: ''

@@ -156574,3 +156574,127 @@ evidence:
   title_dedup_sha256: 4d58b4ab410480205e035543337cc55d136342759c51d9e0344ea59c4ecef795
   issue_bucket: performance regression
   facts_rule_version: v1
+- id: acrobat-25-001-21184-adobe-community-bug-report-https-community-adobe-com-questions-9-pdf-crashing-when-playing-video-on-windows-1550415
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.21184
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/pdf-crashing-when-playing-video-on-windows-1550415
+  parent_title: PDF Crashing when playing video on Windows
+  report_title: PDF Crashing when playing video on Windows
+  report_text_excerpt: PDF Crashing when playing video on Windows I am using the latest Acrobat version (2025.001.21184 | 64bits) on my PC running Windows 11. I added a video to a PDF (mp4 x264) and then, everytime I tried to play it in Acrobat, it crashed… I found this ancient topic from 5 years...
+  captured_at: '2026-12-16T08:44:22Z'
+  source_date: '2026-02-17'
+  target_release_date: '2026-02-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.21184
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 37d08411bd73b159be7c358c2993f441645487e585b847da163226c0ce801577
+  title_dedup_sha256: cd3d92faa25e5a653f6736631434021245d646ba116654ad14a68a1bc6b89eda
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-hangs-after-opening-1547894
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-hangs-after-opening-1547894
+  parent_title: Acrobat Pro hangs after opening.
+  report_title: Acrobat Pro hangs after opening.
+  report_text_excerpt: Acrobat Pro hangs after opening. Acrobat Pro version 2025.001.21111 hangs for about 3 seconds when it appears to be loading the account icons at the top right near the minimize button. We are having this on multiple computers.
+  captured_at: '2026-12-16T08:44:22Z'
+  source_date: '2026-01-30'
+  target_release_date: '2026-01-20'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.21111
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 669c7f4d7aecf3793358dd14c3d51ed1d885180648edbe9b40e318890d1b982a
+  title_dedup_sha256: c8020d5a93f83764ecd6f2bcd46350a3d5eb66e529adb68054fcba348609ed59
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-software-crashes-1621043
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-software-crashes-1621043
+  parent_title: Adobe Acrobat Pro DC software crashes
+  report_title: Adobe Acrobat Pro DC software crashes
+  report_text_excerpt: '...The specifications of the software and PC are as follows: Adobe Acrobat Pro DC Version: 2025.001.21111 – 64-bit (latest update installed) Device Specification Processor: 12th Gen Intel(R) Core(TM) i5-12500H (2.50 GHz) Installed RAM : 32GB Graphics Card: 4 GB System type:...'
+  captured_at: '2026-12-16T08:44:22Z'
+  source_date: '2026-01-22'
+  target_release_date: '2026-01-20'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.21111
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 59ff9964c83bdcd6e31eb0b30c629a96f57eb46ef6e6013593b4af14d9d49495
+  title_dedup_sha256: fb5f7947c9072889ab409d77e468e039fa0760cce126b1979a1300d76e0a7a73
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20813-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-is-unusable-1305389
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20813
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-is-unusable-1305389
+  parent_title: Acrobat is Unusable
+  report_title: Acrobat is Unusable
+  report_text_excerpt: '...to) use it on a daily basis? A far-fetched idea, I know, but one can dream. It''s version 2025.001.20813* on Windows 10, if anyone has any tips. Same issue happens in both the old and new UI**s, by the way. * And to add insult to injury, I just discovered that the About...'
+  captured_at: '2026-12-16T08:44:22Z'
+  source_date: '2025-10-27'
+  target_release_date: '2025-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20813
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7b6f7a8147b033a3a708c84151cfb00d15dc3235fc572a85732f967e1110ddac
+  title_dedup_sha256: 6ea42d3d486338164b3e957f22d06a503c27acd6d9d0be91a013d468672a3b1f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1

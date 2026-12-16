@@ -23797,6 +23797,58 @@ methods:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  status: success
+  candidates_found: 10
+  accepted_candidates: 1
+  duplicate_existing_evidence: 0
+  evidence_rows_added: 1
+  public_counted_reports: 1
+  accepted_reports: 1
+  rejected_reports: 9
+  blocked_reason: ''
+  last_run: '2026-12-16T08:44:22Z'
+  notes: acrobat community collector; edition=adobe-acrobat-pro
+  attempts: 3
+  duration_ms: 38072
+  requests: 5
+  last_good_at: '2026-12-16T08:44:22Z'
+  last_accepted_at: '2026-12-16T08:44:22Z'
+  rejection_reasons:
+    missing_exact_patch_version_match: 2
+    not_a_real_issue_report: 3
+    wrong_product: 4
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21111
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  status: success
+  candidates_found: 14
+  accepted_candidates: 2
+  duplicate_existing_evidence: 0
+  evidence_rows_added: 2
+  public_counted_reports: 2
+  accepted_reports: 2
+  rejected_reports: 12
+  blocked_reason: ''
+  last_run: '2026-12-16T08:44:22Z'
+  notes: acrobat community collector; edition=adobe-acrobat-pro
+  attempts: 3
+  duration_ms: 47194
+  requests: 5
+  last_good_at: '2026-12-16T08:44:22Z'
+  last_accepted_at: '2026-12-16T08:44:22Z'
+  rejection_reasons:
+    missing_exact_patch_version_match: 2
+    missing_product_attribution: 1
+    not_a_real_issue_report: 2
+    version_named_but_working: 1
+    wrong_product: 6
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21078
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   status: no_results
   candidates_found: 6
   accepted_candidates: 0
@@ -23806,68 +23858,17 @@ methods:
   accepted_reports: 0
   rejected_reports: 6
   blocked_reason: ''
-  last_run: '2026-12-03T19:30:10Z'
+  last_run: '2026-12-16T08:44:22Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 21705
+  attempts: 3
+  consecutive_zero_accept_runs: 3
+  duration_ms: 1431
   requests: 5
-  last_good_at: '2026-12-03T19:30:10Z'
-  rejection_reasons:
-    missing_exact_patch_version_match: 2
-    not_a_real_issue_report: 2
-    wrong_product: 2
-- product_id: adobe-acrobat-pro
-  update_version: 25.001.21111
-  target_build: ''
-  method_id: adobe_community_algolia_search
-  source_type: adobe_community_bug_report
-  status: no_results
-  candidates_found: 9
-  accepted_candidates: 0
-  duplicate_existing_evidence: 0
-  evidence_rows_added: 0
-  public_counted_reports: 0
-  accepted_reports: 0
-  rejected_reports: 9
-  blocked_reason: ''
-  last_run: '2026-12-03T19:30:10Z'
-  notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 21585
-  requests: 5
-  last_good_at: '2026-12-03T19:30:10Z'
-  rejection_reasons:
-    missing_exact_patch_version_match: 2
-    missing_product_attribution: 2
-    not_a_real_issue_report: 2
-    wrong_product: 3
-- product_id: adobe-acrobat-pro
-  update_version: 25.001.21078
-  target_build: ''
-  method_id: adobe_community_algolia_search
-  source_type: adobe_community_bug_report
-  status: no_results
-  candidates_found: 5
-  accepted_candidates: 0
-  duplicate_existing_evidence: 0
-  evidence_rows_added: 0
-  public_counted_reports: 0
-  accepted_reports: 0
-  rejected_reports: 5
-  blocked_reason: ''
-  last_run: '2026-12-03T19:30:10Z'
-  notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 513
-  requests: 5
-  last_good_at: '2026-12-03T19:30:10Z'
+  last_good_at: '2026-12-16T08:44:22Z'
   rejection_reasons:
     missing_exact_patch_version_match: 1
     missing_product_attribution: 3
-    wrong_product: 1
+    wrong_product: 2
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -23973,28 +23974,28 @@ methods:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
-  status: no_results
-  candidates_found: 6
-  accepted_candidates: 0
+  status: success
+  candidates_found: 10
+  accepted_candidates: 1
   duplicate_existing_evidence: 0
-  evidence_rows_added: 0
-  public_counted_reports: 0
-  accepted_reports: 0
-  rejected_reports: 6
+  evidence_rows_added: 1
+  public_counted_reports: 1
+  accepted_reports: 1
+  rejected_reports: 9
   blocked_reason: ''
-  last_run: '2026-12-04T06:53:56Z'
+  last_run: '2026-12-16T08:44:22Z'
   notes: acrobat community collector; edition=adobe-acrobat-pro
-  attempts: 2
-  consecutive_zero_accept_runs: 2
-  duration_ms: 22363
+  attempts: 3
+  duration_ms: 38093
   requests: 5
-  last_good_at: '2026-12-04T06:53:56Z'
+  last_good_at: '2026-12-16T08:44:22Z'
+  last_accepted_at: '2026-12-16T08:44:22Z'
   rejection_reasons:
     acrobat_standard_edition_not_tracked: 1
     missing_exact_patch_version_match: 1
-    missing_product_attribution: 1
-    not_a_real_issue_report: 2
-    wrong_product: 1
+    missing_product_attribution: 2
+    not_a_real_issue_report: 3
+    wrong_product: 2
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -32274,7 +32275,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-03T19:30:10Z'
+  last_run: '2026-12-16T08:44:22Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
@@ -32306,7 +32307,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-03T19:30:10Z'
+  last_run: '2026-12-16T08:44:22Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21111
@@ -32749,7 +32750,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-03T19:30:10Z'
+  last_run: '2026-12-16T08:44:22Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21078
@@ -32941,7 +32942,7 @@ methods:
   accepted_reports: 0
   rejected_reports: 0
   blocked_reason: ''
-  last_run: '2026-12-04T06:53:56Z'
+  last_run: '2026-12-16T08:44:22Z'
   notes: Not run. This source refused every request it was given over a sustained period, so AUXSAYS deliberately stopped calling it rather than spending each cycle timing out against it. The method is retained and can be restored if the source starts answering again. (acrobat community collector; edition=adobe-acrobat-pro)
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
