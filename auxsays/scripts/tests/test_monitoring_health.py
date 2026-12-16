@@ -72,7 +72,7 @@ def section_l() -> None:
     rows = mh.load_method_health_rows(FIXTURE / "_data" / "evidence_method_health.yml")
     thresholds = mh.load_thresholds(FIXTURE / "_config.yml")
     now = datetime(2026, 7, 15, tzinfo=timezone.utc)
-    for n in range(1, 18):
+    for n in range(1, 20):
         name = f"c{n}"
         identity = {"product_id": "c15-absent" if n == 15 else name,
                     "update_version": "2607" if n == 13 else "1.0"}
@@ -84,8 +84,8 @@ def section_l() -> None:
     ported = [mh.NO_ACCEPTED_REPORTS, mh.OFFICIAL_SOURCE_ONLY, mh.OFFICIAL_SOURCE_ONLY,
               mh.COLLECTION_STALE, mh.NOT_YET_MONITORED, mh.COLLECTION_STALE, mh.COLLECTION_BLOCKED,
               mh.MONITORING_DEGRADED, mh.INSUFFICIENT_COVERAGE, mh.MONITORING_ACTIVE,
-              mh.NO_ACCEPTED_REPORTS]
-    check("L18 the include's rung order is the port's (default, then rungs 1-10)", chain == ported,
+              mh.INSUFFICIENT_DATA, mh.NO_ACCEPTED_REPORTS]
+    check("L20 the include's rung order is the port's (default, then rungs 1-11)", chain == ported,
           str(chain))
 
 

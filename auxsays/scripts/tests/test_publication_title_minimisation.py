@@ -9,6 +9,12 @@ report date and the AUXSAYS issue label -- and says "issue not classified" / "da
 rather than inventing either. Links, dates, counts, the counted / not-counted framing and the
 provenance line are unchanged. This is display only: no evidence, record or `_data` file changes.
 
+Forum threads (Microsoft Q&A, Microsoft Tech Community, Adobe Community) are the exception, by the owner's
+decision of 2026-12-15: they are cited as formal APA-style references, thread title included and author
+never, through _includes/forum-citation.html from the deploy-time citation map
+(test_forum_publication_policy pins that). The layout itself still reads no title field, and every other
+source keeps the descriptor this suite pins; its fixtures are not forum links and its site has no map.
+
     S  the shipped layout's emitting markup reads no title field on the three lists
     R  the SHIPPED layout rendered with the liquid gem over FROZEN SYNTHETIC fixtures: every link
        keeps its URL, no stored title of 20+ characters appears anywhere in the page (text or

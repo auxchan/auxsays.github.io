@@ -36,7 +36,8 @@
     7  any degraded telemetry (bad status / invalid|future ts)   -> MONITORING DEGRADED
     8  healthy methods below minimum                             -> INSUFFICIENT COVERAGE
     9  accepted reports > 0                                      -> MONITORING ACTIVE
-    10 otherwise                                                 -> NO ACCEPTED PATCH-SPECIFIC REPORTS
+    10 no healthy family other than a forum                      -> INSUFFICIENT DATA
+    11 otherwise                                                 -> NO ACCEPTED PATCH-SPECIFIC REPORTS
 
   A healthy completed method is: usable (not disabled) AND fresh (0 <= age <= monitoring_max_age_days)
   AND post-release (last_run >= published_at) AND status success or no_results (the validator gives
@@ -69,6 +70,14 @@
 {%- assign mon_has_invalid_ts_usable = false -%}
 {%- assign mon_latest_s = 0 -%}
 {%- assign mon_latest_raw = '' -%}
+{%- comment -%}
+  FORUM ZERO (owner decision of 2026-12-12, point 4): a forum "0" never reads as a clean signal. The four
+  forum families (lib/forum_policy.FORUM_SOURCE_TYPES; a row with no source_type is keyed by a method id,
+  which these names never match, so it counts as a non-forum family exactly as monitoring_health does).
+  When every healthy family is a forum and no report is accepted, rule 10 reads INSUFFICIENT DATA.
+{%- endcomment -%}
+{%- assign mon_forum_types = '|microsoft_learn_qna||microsoft_tech_community||adobe_community_bug_report||adobe_community_listing_card|' -%}
+{%- assign mon_nonforum_healthy = false -%}
 {%- assign mon_rows = '' -%}
 {%- if site.data.evidence_method_health and site.data.evidence_method_health.methods -%}
 {%- assign mon_rows = site.data.evidence_method_health.methods | where: 'product_id', include.product_id -%}
@@ -113,6 +122,7 @@
     {%- assign mon_healthy = mon_healthy | plus: 1 -%}
     {%- assign mon_healthy_seen = mon_healthy_seen | append: m_fam_key -%}
   {%- endunless -%}
+  {%- unless mon_forum_types contains m_fam_key -%}{%- assign mon_nonforum_healthy = true -%}{%- endunless -%}
 {%- endif -%}
 {%- endif -%}
 {%- endif -%}
@@ -135,6 +145,7 @@
 {%- elsif mon_degraded_present -%}{%- assign mon_status = 'MONITORING DEGRADED' -%}
 {%- elsif mon_healthy < mon_min_healthy -%}{%- assign mon_status = 'INSUFFICIENT COVERAGE' -%}
 {%- elsif mon_reports > 0 -%}{%- assign mon_status = 'MONITORING ACTIVE' -%}
+{%- elsif mon_nonforum_healthy == false -%}{%- assign mon_status = 'INSUFFICIENT DATA' -%}
 {%- else -%}{%- assign mon_status = 'NO ACCEPTED PATCH-SPECIFIC REPORTS' -%}
 {%- endif -%}
 {%- assign mon_status_class = mon_status | downcase | replace: ' ', '-' -%}
@@ -195,6 +206,8 @@
   {%- assign m_expl = 'Status recorded' -%}
   {%- if m_status2 == 'success' -%}{%- assign m_expl = 'Completed' -%}
   {%- elsif m_status2 == 'no_results' -%}{%- assign m_expl = 'Checked &mdash; no reports found' -%}
+    {%- capture m_type_key -%}|{{ m.source_type | default: '' }}|{%- endcapture -%}
+    {%- if mon_forum_types contains m_type_key -%}{%- assign m_expl = 'Checked &mdash; no accepted reports yet' -%}{%- endif -%}
   {%- elsif m_status2 == 'partial' -%}{%- assign m_expl = 'Partial collection' -%}
   {%- elsif m_status2 == 'blocked' -%}{%- assign m_expl = 'Source request was blocked' -%}
   {%- elsif m_status2 == 'broken' -%}{%- assign m_expl = 'Source returned an error' -%}
@@ -265,6 +278,9 @@
   {%- endif -%}
   </ul>
   {%- endif -%}
+  {%- endif -%}
+  {%- if mon_status == 'INSUFFICIENT DATA' -%}
+  <p class="update-monitoring-note update-monitoring-note--insufficient-data">No accepted reports yet. Only public forums were checked, and finding no matching posts there is not evidence that this update is free of problems.</p>
   {%- endif -%}
   <p class="update-monitoring-note">Monitoring reflects community-evidence collection health for this exact release &mdash; an absence of reports is not a safety guarantee, and this is separate from the AUXSAYS verdict.</p>
 </div>

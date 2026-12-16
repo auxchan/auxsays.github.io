@@ -1445,6 +1445,7 @@ def reviewed_only_projection(c) -> dict:
     valid, _u = vr.valid_reasons_by_identity(c["reasons"], c["groups"], by_ident)
     superseded = evidence_overview.superseded_map(c["records"])
     pages = {}
+    withheld = {}
     for rec in c["records"]:
         # G87: decide reads the page's counted rows (the volume-based precaution), as the projection does.
         d = pd.decide(dict(rec), valid_reasons=valid.get(vr.record_identity(rec), []), lifecycle=c["lifecycle"],
@@ -1452,7 +1453,14 @@ def reviewed_only_projection(c) -> dict:
         if d.verdict != pd.INSUFFICIENT_DATA:
             # The closing instruction is historical where a later release on the page's own track supersedes it.
             pages[vp.page_key(rec)] = vp.row_for(d, rec, superseded=vp.page_key(rec) in superseded)
-    return {"schema_version": vp.SCHEMA_VERSION, "pages": dict(sorted(pages.items()))}
+        elif d.withheld:
+            # A reviewed problem resting on forum posts alone: no verdict row, its own INSUFFICIENT DATA line.
+            body = pd.public_body(d, dict(rec), int(rec.get("update_report_count") or 0),
+                                  superseded=vp.page_key(rec) in superseded)
+            if body:
+                withheld[vp.page_key(rec)] = body
+    return {"schema_version": vp.SCHEMA_VERSION, "pages": dict(sorted(pages.items())),
+            vp.WITHHELD_KEY: dict(sorted(withheld.items()))}
 
 
 # ------------------------------------------------------------------------ [S] the switch

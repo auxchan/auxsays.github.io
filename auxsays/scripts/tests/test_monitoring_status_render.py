@@ -58,6 +58,8 @@ cases:
   - { name: c15, product_id: c15-absent, version: "1.0",  reports: 0 }
   - { name: c16, product_id: c16,        version: "1.0",  reports: 0 }
   - { name: c17, product_id: c17,        version: "1.0",  reports: 0 }
+  - { name: c18, product_id: c18,        version: "1.0",  reports: 0 }
+  - { name: c19, product_id: c19,        version: "1.0",  reports: 0 }
 ---
 {% for c in page.cases %}CASE|{{ c.name }}|{% include monitoring-status.html mode='cell' product_id=c.product_id version=c.version published_at=page.published_release report_count=c.reports %}|END
 {% endfor %}

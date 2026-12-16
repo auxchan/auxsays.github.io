@@ -123,7 +123,10 @@
           {%- for peo_ex_line in peo_ex_lines %}
           {%- assign peo_ex_text = peo_ex_line.text | default: '' | strip -%}
           {%- assign peo_ex_links = peo_ex_line.links | default: empty -%}
-          {%- if peo_ex_text != '' %} {{ peo_ex_text | escape }}{% if peo_ex_links.size > 1 %} (counted reports:{% for peo_ex_link in peo_ex_links %} <a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}){% elsif peo_ex_links.size == 1 %}{% assign peo_ex_link = peo_ex_links | first %} (<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>){% endif %}{% endif %}
+          {%- comment %} A forum thread is cited in APA style without its author (forum-citation.html); a citation holds commas, so cited links are separated by semicolons. Every other link keeps its number. {% endcomment -%}
+          {%- assign peo_ex_cites = false -%}
+          {%- for peo_ex_link in peo_ex_links -%}{%- if site.data.evidence_overview_projection.forum_citations[peo_ex_link.url] -%}{%- assign peo_ex_cites = true -%}{%- endif -%}{%- endfor -%}
+          {%- if peo_ex_text != '' %} {{ peo_ex_text | escape }}{% if peo_ex_links.size > 1 %} (counted reports:{% for peo_ex_link in peo_ex_links %} {% include forum-citation.html url=peo_ex_link.url %}{% unless fc_cited %}<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% endunless %}{% unless forloop.last %}{% if peo_ex_cites %};{% else %},{% endif %}{% endunless %}{% endfor %}){% elsif peo_ex_links.size == 1 %}{% assign peo_ex_link = peo_ex_links | first %} ({% include forum-citation.html url=peo_ex_link.url %}{% unless fc_cited %}<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% endunless %}){% endif %}{% endif %}
           {%- endfor %}</p>
         {%- endif %}
         {%- endfor %}

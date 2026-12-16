@@ -1790,8 +1790,10 @@ def check_feed_official() -> None:
     def line(key):
         m = re.search(r"@@(.*?)@@", out.get(key, ""), re.S)
         return m.group(1) if m else None
-    apart = [(r.get("permalink"), (line(f"inc:{i}") or "")[:70], vp.feed_line(r, rows, feed_summary_of(r))[:70])
-             for i, r in enumerate(recs) if line(f"inc:{i}") != vp.feed_line(r, rows, feed_summary_of(r))]
+    held = c["projection"].get(vp.WITHHELD_KEY)
+    apart = [(r.get("permalink"), (line(f"inc:{i}") or "")[:70],
+              vp.feed_line(r, rows, feed_summary_of(r), withheld=held)[:70])
+             for i, r in enumerate(recs) if line(f"inc:{i}") != vp.feed_line(r, rows, feed_summary_of(r), withheld=held)]
     check(f"G3-S9 over all {len(recs)} records the feed card's include prints exactly "
           "lib/verdict_projection.feed_line, the contract QA reads",
           "__error__" not in out and len(recs) > 1000 and not apart,

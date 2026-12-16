@@ -70,7 +70,7 @@ from typing import Any, Mapping
 # Three leaves of `lib`, standard library only: the report-URL identity every count and live check uses, the
 # vocabularies a row must carry to be published, and the stored duplicate-group fact of a row (G68). None
 # imports the collector package.
-from . import assessment_output, evidence_facts
+from . import assessment_output, evidence_facts, forum_policy
 from .evidence_classification import VALID_SENTIMENTS, VALID_SEVERITIES
 from .source_segments import report_url_key
 
@@ -330,6 +330,8 @@ VOLUME_MIN_UNIQUE_URLS = 30
 # AUX-134: the same number, read as SEPARATE reports (`independent_reports`): rows that carry one stored
 # excerpt are one reporter posting twice, exactly as the reviewed reasons' distinct-reporter rule reads them.
 VOLUME_MIN_INDEPENDENT = 30
+# The limit code for a page whose counted reports are all forum posts (lib.forum_policy): see volume_problems.
+FORUM_ONLY_LIMIT = "forum_only_reports"
 # report_counts.CONSENSUS_PROMOTION_PRODUCTS, as literals (the module comment above DAVINCI says why);
 # test_volume_precaution pins the two sets equal.
 VOLUME_PRODUCTS = frozenset({"microsoft-powerpoint", "microsoft-windows-11", "obs-studio", "adobe-acrobat-pro",
@@ -399,6 +401,12 @@ def volume_problems(record: dict[str, Any] | None, counted_rows: Any = ()) -> li
         problems.append(f"below_independent_reports:{independent}")
     if security_identified(rec):
         problems.append("officially_identified_security_update")
+    # FORUM REPORTS ALONE NEVER RAISE A VERDICT (owner decision of 2026-12-12, point 3): the count and the
+    # stored weighing of a page whose every counted report is a forum post support no recommendation. Not a
+    # scope-only limit, so it also keeps a provisional R3P/R4P result off the page. A vendor-documented known
+    # issue IS the vendor's confirmation, so `assess` lifts this limit where one is declared (forum_limit).
+    if forum_policy.forum_only(rows):
+        problems.append(FORUM_ONLY_LIMIT)
     return problems
 
 
@@ -795,6 +803,13 @@ def stored_takes_page(weighing: Any, reviewed_verdict: str, reviewed_scope: str)
     return stored < reviewed or (stored == reviewed and _text(weighing.scope) != _text(reviewed_scope))
 
 
+def forum_limit(limits: tuple, known_issue: bool) -> tuple:
+    """The page's limits with the forum-only limit lifted where the vendor documents a known issue for this
+    release: point 3 of the owner decision of 2026-12-12 counts the vendor's confirmation, and a declared known
+    issue is that confirmation (ASSESS_LIMIT[FORUM_ONLY_LIMIT] says so in public)."""
+    return tuple(code for code in limits if not (known_issue and code == FORUM_ONLY_LIMIT))
+
+
 def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_rows: Any = (), *,
            withdrawn: bool = False, security: bool = False, source_facts: Any = None,
            line_status: Mapping[str, Any] | None = None) -> Assessment | None:
@@ -808,10 +823,10 @@ def assess(record: dict[str, Any] | None, reviewed_reasons: Any = (), counted_ro
     if len(rows) < ASSESSMENT_MIN_REPORTS:
         return None
     reasons = [e for e in (reviewed_reasons or ()) if isinstance(e, dict)]
-    limits = tuple(volume_problems(rec, rows))
+    known_issue = vendor_known_issue(rec, line_status)
+    limits = forum_limit(tuple(volume_problems(rec, rows)), known_issue)
     confirmed = sum(1 for e in reasons if _text(e.get("verdict")) == WAIT)
     corroborated = sum(1 for e in reasons if _text(e.get("verdict")) == TEST_FIRST)
-    known_issue = vendor_known_issue(rec, line_status)
     # The facts the vendor line states, from the same authority as `known_issue` (vendor_issue_scope).
     vendor_scope = vendor_issue_scope(rec, line_status)
     reviewed_verdict = _text(reasons[0].get("verdict")) if reasons else INSUFFICIENT_DATA
@@ -922,6 +937,9 @@ ASSESS_LIMIT = {
     "officially_identified_security_update": (
         "The vendor identifies this release as a security update, so a number of reports does not set its "
         "recommendation."),
+    FORUM_ONLY_LIMIT: (
+        "All {n} reports are public forum posts. AUXSAYS raises a recommendation only when its own users' "
+        "reports, a GitHub report or the vendor confirm a problem, never on forum posts alone."),
 }
 ASSESS_MATURITY = "{n} accepted patch-specific reports on {u} separate report links."
 ASSESS_EXCLUSIVE_ALL = "Each of those links is counted for this version only."
@@ -1149,11 +1167,12 @@ class Decision:
     it stands above, still shown."""
 
     __slots__ = ("verdict", "rule", "scope", "reasons", "lifecycle", "security", "reason_code", "label",
-                 "reports", "assessment")
+                 "reports", "assessment", "withheld")
 
     def __init__(self, verdict: str, rule: str, *, scope: str = "", reasons: tuple = (),
                  lifecycle: dict[str, Any] | None = None, security: bool = False, reason_code: str = "",
-                 label: str = "", reports: int = 0, assessment: "Assessment | None" = None) -> None:
+                 label: str = "", reports: int = 0, assessment: "Assessment | None" = None,
+                 withheld: str = "") -> None:
         self.verdict = verdict
         self.rule = rule
         self.scope = scope
@@ -1166,6 +1185,9 @@ class Decision:
         # AUX-134: the provisional contextual risk assessment the page's counted reports triggered, or None
         # below the trigger. `assessment.result` is ALWAYS this decision's verdict: `decide` builds both.
         self.assessment = assessment
+        # FORUM_ONLY_LIMIT on an INSUFFICIENT DATA decision whose reviewed entries were set aside because every
+        # report they cite is a forum post (lib.forum_policy); "" otherwise. Its line says so (public_body).
+        self.withheld = withheld
 
     def __repr__(self) -> str:
         return f"Decision({self.verdict!r}, {self.rule!r}, scope={self.scope!r})"
@@ -1212,12 +1234,17 @@ def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle:
     security = is_monthly_security_update(rec)
     life = lifecycle_for(rec, lifecycle)
     rows = [r for r in (counted_rows or ()) if isinstance(r, dict)]
+    # FORUM REPORTS ALONE NEVER RAISE A VERDICT (owner decision of 2026-12-12, point 3: a verdict is upgraded
+    # once the site's own users, GitHub or the vendor confirm it). A reviewed entry with no official
+    # confirmation whose every cited report is a forum post (lib.forum_policy) supports no WAIT or TEST FIRST.
+    # The official verdicts below are facts, not upgrades: AVOID and SECURITY UPDATE keep every entry they had.
+    upgradable = tuple(e for e in ordered if not forum_policy.entry_forum_only(e, rows))
     # AUX-134: at ASSESSMENT_MIN_REPORTS counted reports `assess` runs for every product and every outcome,
     # and the verdict below is the one it reached, with its basis and its limiting evidence; below the trigger
     # it is None and nothing here reads the count. With no limit its result is still the volume WAIT, on the
     # count alone (see WHAT THIS IS NOT above).
-    assessment = assess(rec, ordered, rows, withdrawn=bool(life), security=security, source_facts=source_facts,
-                        line_status=line_status)
+    assessment = assess(rec, ordered if (life or security) else upgradable, rows, withdrawn=bool(life),
+                        security=security, source_facts=source_facts, line_status=line_status)
     if life:
         # Scoped like every non-default verdict: the withdrawal applies to INSTALLING the update,
         # not to a device that already has it (owner decision 2).
@@ -1226,24 +1253,39 @@ def decide(record: dict[str, Any] | None, *, valid_reasons: Any = (), lifecycle:
     if security:
         return Decision(SECURITY_UPDATE, "R2", reasons=ordered, security=True, assessment=assessment)
     if assessment is not None and assessment.basis in VOLUME_BASES:
-        return Decision(WAIT, VOLUME_RULE, reasons=ordered, reason_code=VOLUME_REASON_CODE,
+        return Decision(WAIT, VOLUME_RULE, reasons=upgradable, reason_code=VOLUME_REASON_CODE,
                         label=VOLUME_LABEL, reports=len(rows), assessment=assessment)
     if assessment is not None and assessment.basis in PROVISIONAL_BASES:
         # AUX-137: the provisional assessment of the page's reports decides. Scoped like every reasoned verdict;
         # the reviewed entries it stands above stay printed beneath it.
         return Decision(assessment.result, PROVISIONAL_RULES[assessment.result], scope=assessment.scope,
-                        reasons=ordered,
+                        reasons=upgradable,
                         reason_code=assessment.basis, reports=len(rows), assessment=assessment)
-    if ordered:
-        head = ordered[0]
+    if upgradable:
+        head = upgradable[0]
         verdict = _text(head.get("verdict"))
         return Decision(verdict, "R3" if verdict == WAIT else "R4", scope=_text(head.get("scope")),
-                        reasons=ordered, assessment=assessment)
-    return Decision(INSUFFICIENT_DATA, "R5", assessment=assessment)
+                        reasons=upgradable, assessment=assessment)
+    # Reviewed entries existed and every one was set aside as forum-only: the page's line names that reason.
+    return Decision(INSUFFICIENT_DATA, "R5", assessment=assessment,
+                    withheld=FORUM_ONLY_LIMIT if ordered else "")
 
 
 def _reports_phrase(count: int) -> str:
     return "one user report is" if count == 1 else f"{count} user reports are"
+
+
+# The line of a page whose reviewed problem was set aside because every report it rests on is a forum post
+# (Decision.withheld). _includes/patch-verdict-gate.html prints it from the verdict projection's `withheld` map.
+FORUM_WITHHELD_BODY = (
+    "No verdict yet: {reports} matched to {matched_to}. A problem in {them} was reviewed, but every report it rests "
+    "on is a public forum post, and AUXSAYS raises a recommendation only when its own users' reports, a GitHub "
+    "report or the vendor confirm a problem, never on forum posts alone. {tail}")
+
+
+def _matched_to(rec: Mapping[str, Any]) -> str:
+    return ("this release line" if _text(rec.get("update_identity_scope")) == "release_line"
+            else "this exact update")
 
 
 def public_body(decision: Decision, record: dict[str, Any] | None, report_count: int, *,
@@ -1316,6 +1358,11 @@ def public_body(decision: Decision, record: dict[str, Any] | None, report_count:
         return " ".join(parts)
     if n == 0:
         return ""
+    if decision.withheld == FORUM_ONLY_LIMIT:
+        return FORUM_WITHHELD_BODY.format(
+            reports=_reports_phrase(n), matched_to=_matched_to(rec), them="it" if n == 1 else "them",
+            tail=(INSUFFICIENT_TAIL_ONE_HISTORICAL if superseded else INSUFFICIENT_TAIL_ONE) if n == 1
+            else (INSUFFICIENT_TAIL_MANY_HISTORICAL if superseded else INSUFFICIENT_TAIL_MANY))
     # A release-line page (a bare version that collects every report naming the line) is not one
     # exact update, and its reports are matched to the line (lib.davinci_release_line).
     matched_to = ("this release line" if _text(rec.get("update_identity_scope")) == "release_line"

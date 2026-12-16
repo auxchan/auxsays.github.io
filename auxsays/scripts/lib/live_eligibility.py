@@ -39,7 +39,7 @@ from typing import Any, Iterable, Mapping
 
 from patch_collectors.base import load_front_matter_and_body
 
-from . import collector_ownership, maturity, monitoring_health, patch_decision
+from . import collector_ownership, forum_policy, maturity, monitoring_health, patch_decision
 from .evidence_classification import VALID_SENTIMENTS, VALID_SEVERITIES  # noqa: F401 - re-exported for callers
 from .patch_identity import key_from
 from .report_counts import (CONSENSUS_PROMOTION_PRODUCTS, counted_evidence_rows,
@@ -117,6 +117,11 @@ def evaluate(record: Mapping[str, Any], counted_groups: Mapping[Key, Iterable[Ma
     urls = [report_url_key(str(row.get("source_url") or "")) for row in rows]
     if len(set(urls)) != len(urls):
         reasons.append("duplicate_citation_urls")
+    # (f) Forum reports alone never certify an evidence-maturity claim (owner decision of 2026-12-12,
+    # point 3): "Live consensus" and "Established reports" need at least one counted report that is not
+    # a forum post (lib.forum_policy). The page keeps its verdict; only the maturity claim is not raised.
+    if forum_policy.forum_only(rows):
+        reasons.append("forum_only_reports")
     return maturity.LiveDecision(live=not reasons, reasons=tuple(reasons))
 
 

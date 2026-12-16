@@ -18,3 +18,5 @@ c14: monitoring-active                   # healthy + accepted reports > 0
 c15: official-source-only                # no matching rows
 c16: collection-stale                    # valid post-release but all stale
 c17: insufficient-coverage                # two healthy methods, ONE family: families, not rows
+c18: insufficient-data                    # two healthy FORUM families, no accepted report (forum zero)
+c19: no-accepted-patch-specific-reports   # a forum family beside a non-forum family

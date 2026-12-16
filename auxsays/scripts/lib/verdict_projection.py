@@ -79,6 +79,8 @@ HEADER = (
 ROW_KEYS = ("url", "verdict", "scope", "rule", "reasons", "body", "panel_heading", "panel_text",
             "recommendations", "source_url", "source_label", "source_checked", "reason_code", "label")
 REASONED = (patch_decision.WAIT, patch_decision.TEST_FIRST)
+# Page key -> the INSUFFICIENT DATA line of a page whose reviewed problem rests on forum posts alone.
+WITHHELD_KEY = "withheld"
 OFFICIAL = (patch_decision.AVOID, patch_decision.SECURITY_UPDATE)
 # What the gate will print from a row, and nothing else (it must carry a line; a scoped verdict a
 # scope; SECURITY UPDATE none). The ONE exception to "a WAIT carries a scope" is the volume-based
@@ -238,15 +240,23 @@ def project(records: Iterable[Mapping[str, Any]],
     lifecycle = list(lifecycle or ())
     valid, unsupported = supported_reasons(records, counted_by_identity, reasons)
     pages: dict[str, dict[str, Any]] = {}
+    # INSUFFICIENT DATA pages whose reviewed problem was set aside as forum-only (Decision.withheld): the
+    # gate prints this line in place of its own INSUFFICIENT DATA line. No verdict row: nothing is printed as one.
+    withheld: dict[str, str] = {}
     for rec in records:
         ident = verdict_reasons.record_identity(rec)
         mine = valid.get(ident, [])
         decision = patch_decision.decide(dict(rec), valid_reasons=mine, lifecycle=lifecycle,
                                          counted_rows=counted_by_identity.get(ident, []))
         if decision.verdict == patch_decision.INSUFFICIENT_DATA:
+            body = patch_decision.public_body(decision, dict(rec), int(rec.get("update_report_count") or 0),
+                                              superseded=page_key(rec) in superseded) if decision.withheld else ""
+            if body:
+                withheld[page_key(rec)] = body
             continue
         pages[page_key(rec)] = row_for(decision, rec, superseded=page_key(rec) in superseded)
-    return {"schema_version": SCHEMA_VERSION, "pages": dict(sorted(pages.items()))}, unsupported
+    return ({"schema_version": SCHEMA_VERSION, "pages": dict(sorted(pages.items())),
+             WITHHELD_KEY: dict(sorted(withheld.items()))}, unsupported)
 
 
 def load_fact_files(aux_root: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str]]:
@@ -401,7 +411,7 @@ def _liquid_default(value: Any, fallback: str) -> str:
 
 
 def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any = "", *,
-              superseded: bool = False) -> str:
+              superseded: bool = False, withheld: Mapping[str, Any] | None = None) -> str:
     """The line the /updates/ feed card prints for this record (_includes/patch-feed-summary.html),
     given the projection rows the gate reads and the card's stored summary as the layout passes it
     ('' when the record stores none); "" means the card prints no line.
@@ -413,14 +423,17 @@ def feed_line(record: Mapping[str, Any], rows: Mapping[str, Any], summary: Any =
     has one AND the card has a stored summary or the verdict is OFFICIAL: an AVOID or SECURITY UPDATE
     prints at any report count, with or without a stored summary. A zero-report page with no verdict
     has no line; a summary beside no gate line is kept as stored. test_growth3_verdict_policy renders
-    the real include against this over every page, so the contract and the template cannot part."""
+    the real include against this over every page, so the contract and the template cannot part.
+    `withheld` is the projection's WITHHELD_KEY map: a page with no printed row whose reviewed problem rests on
+    forum posts alone takes its line from there, exactly as the gate does."""
     stored = _clean(summary)
     count = max(int(record.get("update_report_count") or 0), 0)
     row = printed_row(record, rows)
     if row is None:
         verdict, scope = patch_decision.INSUFFICIENT_DATA, ""
-        body = patch_decision.public_body(patch_decision.Decision(patch_decision.INSUFFICIENT_DATA, "R5"),
-                                          dict(record), count, superseded=superseded)
+        held = _clean((withheld or {}).get(page_key(record))) if count > 0 else ""
+        body = held or patch_decision.public_body(patch_decision.Decision(patch_decision.INSUFFICIENT_DATA, "R5"),
+                                                  dict(record), count, superseded=superseded)
     else:
         # The qualifier, as the gate prints it (gate_scope): the scope, or the volume precaution's label.
         verdict, scope, body = _clean(row.get("verdict")), printed_qualifier(row), _clean(row.get("body"))

@@ -56,3 +56,9 @@ methods:
 # c17 -> INSUFFICIENT COVERAGE: two fresh healthy METHODS in ONE family -- coverage counts families, not rows
 - {product_id: c17, update_version: '1.0', method_id: m1, source_type: s, status: no_results, last_run: '2026-07-10T00:00:00Z'}
 - {product_id: c17, update_version: '1.0', method_id: m2, source_type: s, status: success, last_run: '2026-07-10T00:00:00Z'}
+# c18 -> INSUFFICIENT DATA: two healthy families, both public forums, no accepted report -- a forum zero is not a clean signal
+- {product_id: c18, update_version: '1.0', method_id: learn_qna_search_rss, source_type: microsoft_learn_qna, status: no_results, last_run: '2026-07-10T00:00:00Z'}
+- {product_id: c18, update_version: '1.0', method_id: techcommunity_windows_sitemap, source_type: microsoft_tech_community, status: no_results, last_run: '2026-07-10T00:00:00Z'}
+# c19 -> NO ACCEPTED: a forum family beside a healthy non-forum family keeps the checked-zero reading
+- {product_id: c19, update_version: '1.0', method_id: adobe_community_algolia_search, source_type: adobe_community_bug_report, status: no_results, last_run: '2026-07-10T00:00:00Z'}
+- {product_id: c19, update_version: '1.0', method_id: github_issue_search, source_type: github_issue, status: no_results, last_run: '2026-07-10T00:00:00Z'}
