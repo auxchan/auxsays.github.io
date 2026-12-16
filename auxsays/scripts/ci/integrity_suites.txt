@@ -675,7 +675,7 @@ auxsays/scripts/tests/test_forum_publication_policy.py = 50
 # list absent every page keeps "Verified reports"; the patch page's evidence card calls the sample a forum
 # report sample on those pages; the methodology glossary defines both. The list, the projection, both
 # includes, the sample note, the surfaces.
-auxsays/scripts/tests/test_forum_reports_label.py = 65
+auxsays/scripts/tests/test_forum_reports_label.py = 66
 # AUX-123 (G82-A): the evidence overview and newer-release note, from a deploy-time projection. Pins
 # the count stated as a count (no strength word), the universal clause on pages that print no
 # verdict, the reviewed OBS 33.0.1 finding ONLY while its counted population is the assessed one, the

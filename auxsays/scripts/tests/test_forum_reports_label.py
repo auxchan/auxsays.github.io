@@ -12,8 +12,8 @@ HOW IT IS BUILT. Nothing stored changes. The deploy-time projection that already
 (build_live_eligibility_projection.py -> _data/live_eligibility.yml) also lists `forum_only_urls`, decided
 by `live_eligibility.forum_only_urls`, which applies `forum_policy.label_forum_only` to the population live
 eligibility judges. That predicate is a LABEL only: verdict limits and live eligibility still read
-`forum_policy.forum_only` (the three forums), so the label list is a superset of what they refuse. `_includes/maturity-state.html` (feeds, homepage, My Patch Stack) swaps the words at
-the pilot rung only, and `_includes/patch-evidence-state.html` (patch page, homepage signal rows) follows
+`forum_policy.forum_only` (the three forums), so the label list is a superset of what they refuse.
+`_includes/maturity-state.html` (feeds, homepage, My Patch Stack) swaps the words at the pilot rung only, and `_includes/patch-evidence-state.html` (patch page, homepage signal rows) follows
 the contract's `maturity_forum_only`.
 
 MISSING DATA. With the projection absent, malformed, or carrying no forum list, every page keeps
@@ -29,7 +29,8 @@ WHAT IS PINNED HERE.
       community row); the list is a superset of the set live eligibility refuses for
       `forum_only_reports`, larger by exactly the community-forum pages, which live eligibility does NOT
       refuse; the decision IS forum_policy.label_forum_only (a substituted predicate moves the list), never
-      a copy; forum_only, live eligibility and the verdict limits keep reading forum_only.
+      a copy; forum_only, live eligibility and the verdict limits keep reading forum_only, and the
+      reason-entry limit (entry_forum_only) still lets a reason citing only Reddit posts raise the verdict.
   [C] the corpus guard: every source type in the real counted evidence is classified on purpose, either a
       community forum (the label reads it) or a source that keeps "Verified reports"; so is every source
       type a collector may store (lib.collector_ownership), so a new type fails at PR time.
@@ -283,6 +284,18 @@ def section_f_policy_unchanged() -> None:
           "forum_policy.forum_only(rows)" in evaluate and "label_forum_only" not in evaluate
           and decision.count("forum_policy.forum_only(") == 1 and "forum_policy.entry_forum_only(" in decision
           and "label_forum_only" not in decision)
+    # The second verdict limit decides through entry_forum_only, inside forum_policy itself: pin what it does,
+    # not only that patch_decision calls it. A reason citing only Reddit posts still raises the verdict.
+    reddit_rows = [reddit(D, "1", 0), reddit(D, "1", 1)]
+    adobe_rows = forum(P, "1", 2)
+    by_id = {"evidence": [{"id": r["id"]} for r in reddit_rows]}
+    by_link = {"evidence": [{"source_url": r["source_url"], "source_type": r["source_type"]} for r in reddit_rows]}
+    adobe = {"evidence": [{"id": r["id"]} for r in adobe_rows]}
+    check("F26 a reason citing only Reddit posts is not forum-only to the verdict limit; only Adobe Community is",
+          not forum_policy.entry_forum_only(by_id, reddit_rows) and not forum_policy.entry_forum_only(by_link)
+          and forum_policy.entry_forum_only(adobe, adobe_rows),
+          f"reddit_by_id={forum_policy.entry_forum_only(by_id, reddit_rows)} "
+          f"reddit_by_link={forum_policy.entry_forum_only(by_link)} adobe={forum_policy.entry_forum_only(adobe, adobe_rows)}")
     # Calls, not prose: a docstring may name the predicate; only these two modules may call it.
     scanned = production_sources.iter_production_sources(
         "**/*.py", expect=["lib/forum_policy.py", "lib/live_eligibility.py", "build_live_eligibility_projection.py"])
@@ -295,8 +308,10 @@ def section_f_policy_unchanged() -> None:
 
 # ------------------------------------------------------------------------------- [C] corpus guard
 # Source types that keep a page at "Verified reports": confirmed sources (GitHub, the vendor, the site's own
-# users), and types that name no forum (a curated URL list, a collector's generic fallback type), for which
-# the label cannot say which site a report came from and so keeps the words the page carried before.
+# users), and types that name no forum. Today both of the latter come only from forum lanes (DaVinci's
+# collector falls back to `community_report`; the watchlists are DaVinci's and OBS's retired one), but the
+# type alone does not say WHICH site a row came from, so the label cannot claim "Forum reports" for it and
+# keeps the words the page carried before. That errs toward the old words, never toward a false "Forum".
 KEEPS_VERIFIED_TYPES = frozenset({
     "github_issue", "github_officedev_issue",   # GitHub
     "curated_watchlist", "community_report",    # no forum identity

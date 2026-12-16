@@ -60,7 +60,7 @@ HEADER = (
     "#\n"
     "# The pages that may render their stored live-consensus claim as live, decided at deploy time.\n"
     "# A claim whose page is not listed renders as Verified reports. Never committed.\n"
-    "# forum_only_urls: the pages whose counted reports are all forum posts; at the Verified reports\n"
+    "# forum_only_urls: the pages whose counted reports are all community-forum posts; at the Verified reports\n"
     "# rung they read Forum reports instead.\n"
 )
 # What a refusal to READ the inputs looks like -- named in the warning so an unreadable store is
