@@ -194,7 +194,7 @@ auxsays/scripts/tests/test_davinci_bare_version_identity.py = 58
 # DaVinci release days: the vendor's LISTED day is the release date (a UTC reading of its local timestamp
 # stored 8 releases a day late), the writer's correction path, the zero-network migration of stored records,
 # and the "21.0" first-release label beside the 21 line page. Temporary trees plus a read-only corpus check.
-auxsays/scripts/tests/test_davinci_release_dates.py = 39
+auxsays/scripts/tests/test_davinci_release_dates.py = 45
 # AUX-108 follow-up: wrong-version attribution was found only by people. The corpus guard re-reads each
 # counted row's OWN stored text and flags a version named as the rollback target or the fix, another
 # tracked version named with the row's own absent, and a release-line row that names a point release;

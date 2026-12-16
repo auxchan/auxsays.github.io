@@ -26,10 +26,16 @@ from, in one of two ways:
 Anything else is REFUSED and reported, and nothing is written for it. The notes must be the
 Blackmagic adapter's own ("Official Blackmagic support-download entry: ...").
 
-WHAT CHANGES on a corrected record: `update_published_at`, the release event in `status_events`, and
-the notes' "Release date:" line when it states the old day. Nothing else, and no other file: the
-receipt records the hash of every generated record before and after. Filenames and permalinks stay.
-Idempotent: a second run finds nothing to do.
+WHAT CHANGES on a corrected record: `update_published_at`, the release event in `status_events`, the
+notes' "Release date:" line when it states the old day, and `record_last_updated`, stamped with the
+run's time exactly as the writer's refresh stamps a record whose day it moves (that stamp is the
+page's modification date in the sitemap, the feed and its structured data). Nothing else, and no
+other file. Filenames and permalinks stay. Idempotent: a second run finds nothing to do.
+
+THE RECEIPT is tied to the tree it ran on: `base_commit` (the git commit checked out, and whether the
+records on disk were exactly that commit's), and a digest of every generated record's hash before and
+after the run, beside the per-record hashes. A later writer that restamps a corrected record leaves
+the receipt true of the tree it names.
 """
 from __future__ import annotations
 
@@ -37,8 +43,9 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[0]))
@@ -134,7 +141,39 @@ def plan(generated_dir: Path, listed_versions: dict) -> list[dict]:
     return out
 
 
-def apply(generated_dir: Path, items: list[dict]) -> list[dict]:
+def _now() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _tree_digest(hashes: dict[str, str]) -> str:
+    """One hash over every record's name and hash: names the exact record tree a run saw."""
+    lines = "".join(f"{name} {digest}\n" for name, digest in sorted(hashes.items()))
+    return hashlib.sha256(lines.encode("utf-8")).hexdigest()
+
+
+def _git(cwd: Path, *args: str) -> subprocess.CompletedProcess | None:
+    try:
+        return subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def base_commit(generated_dir: Path) -> dict:
+    """The commit checked out where the records live, and whether the records on disk are exactly
+    that commit's (no tracked record changed, no untracked record). Local git only; None outside a
+    repository."""
+    head = _git(generated_dir, "rev-parse", "HEAD")
+    if head is None or head.returncode != 0:
+        return {"base_commit": None, "records_match_base_commit": False}
+    diff = _git(generated_dir, "diff", "--quiet", "HEAD", "--", ".")
+    untracked = _git(generated_dir, "ls-files", "--others", "--exclude-standard", "--", ".")
+    clean = (diff is not None and diff.returncode == 0
+             and untracked is not None and untracked.returncode == 0 and not untracked.stdout.strip())
+    return {"base_commit": head.stdout.strip(), "records_match_base_commit": clean}
+
+
+def apply(generated_dir: Path, items: list[dict], stamp: str | None = None) -> list[dict]:
+    stamp = stamp or _now()
     done = []
     for item in items:
         if item["action"] != "correct":
@@ -148,6 +187,8 @@ def apply(generated_dir: Path, items: list[dict]) -> list[dict]:
         moved = correct_publication_date(front, item["listed"] + "T00:00:00Z")
         if not moved:
             continue
+        # The page's visible release day changed: say so the way the refresh does.
+        front["record_last_updated"] = stamp
         atomic_write_text(path, _serialize(front, body, original))
         done.append({**item, "sha256_before": before, "sha256_after": _sha(path),
                      "release_event_moved": old_events != json.dumps(front.get("status_events"), default=str),
@@ -173,6 +214,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"report only: {sum(i['action'] == 'correct' for i in items)} to correct, {len(refused)} refused")
         return 0
 
+    base = base_commit(args.generated_dir)
     every = sorted(args.generated_dir.glob("*.md"))
     hashes_before = {p.name: _sha(p) for p in every}
     done = apply(args.generated_dir, items)
@@ -181,6 +223,9 @@ def main(argv: list[str] | None = None) -> int:
     others_changed = sorted(n for n in set(hashes_before) | set(hashes_after)
                             if n not in touched and hashes_before.get(n) != hashes_after.get(n))
     receipt = {
+        **base,
+        "generated_tree_sha256_before": _tree_digest(hashes_before),
+        "generated_tree_sha256_after": _tree_digest(hashes_after),
         "listed_input": args.listed.name,
         "listed_input_sha256": _sha(args.listed),
         "generated_records": len(hashes_before),

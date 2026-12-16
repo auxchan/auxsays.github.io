@@ -8,11 +8,13 @@ Covers, offline:
     correct a stored one (and nothing else does);
   * `migrate_davinci_release_dates.py` on a temporary tree: what it corrects, what it refuses, that it
     is idempotent and touches no other file;
-  * the "N.0" first-release label and the line page's sentence about it;
+  * the "N.0" first-release label and the line page's sentence about it, and that the scoped
+    consensus writer actually writes that label;
   * the tracked corpus: every DaVinci record states one release day, and 21.0 carries its label.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import sys
@@ -28,6 +30,8 @@ import yaml  # noqa: E402
 import adapters.blackmagic_support_downloads as adapter  # noqa: E402
 import migrate_davinci_release_dates as migration  # noqa: E402
 from apply_consensus_to_records import _published_phrase  # noqa: E402
+import apply_consensus_to_records as acr  # noqa: E402
+from collections import Counter  # noqa: E402
 from lib import davinci_release_line as drl  # noqa: E402
 from lib.write_update_record import (  # noqa: E402
     InvalidPublicationDate, _front_matter, correct_publication_date, write_record,
@@ -129,6 +133,7 @@ def _write(tmp: Path, name: str, version: str, published: str, notes_day: str, w
         "official_patch_notes_body": (f"{migration.NOTES_HEAD} DaVinci Resolve Studio {version}\nChannel: Stable\n"
                                       f"Release date: {notes_day}\n\n" + "A long vendor summary line. " * 8),
         "record_note": "A long sentence that a narrow writer wraps differently from a wide one, on purpose " * 2,
+        "record_last_updated": "2026-01-01T00:00:00Z",
     }
     path = tmp / name
     path.write_text("---\n" + yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=width) + "---\n",
@@ -155,6 +160,7 @@ def test_migration() -> None:
             "21.1": {"listed": "2026-09-08"}, "21.1.1": {"listed": "2026-10-02"}}}), encoding="utf-8")
         receipt = tmp / "receipt.json"
         before = {p.name: p.read_bytes() for p in gen.glob("*.md")}
+        started = migration._now()
         plan = {i["version"]: (i["action"], i["basis"]) for i in migration.plan(gen, json.loads(listed.read_text())["versions"])}
         check("a stored day one after the listed day, stated by the notes, is a UTC shift",
               plan.get("21.2") == ("correct", "utc_shift"), repr(plan))
@@ -171,12 +177,27 @@ def test_migration() -> None:
         check("the refused record is listed in the receipt", [r["version"] for r in got["refused"]] == ["21.1"])
         check("21.2 now states the listed day", front(shift)["update_published_at"] == "2026-11-04T00:00:00Z")
         check("21 now states its notes' day", front(line)["update_published_at"] == "2026-06-03T00:00:00Z")
+        stamps = {path.name: str(front(path).get("record_last_updated")) for path in (shift, line)}
+        check("a corrected record is stamped as modified by this run, like a refresh that moves its day",
+              all(stamp >= started and stamp.endswith("Z") for stamp in stamps.values()), repr(stamps))
+        check("the receipt names the commit it ran on (none outside a repository) and whether the records were it",
+              "base_commit" in got and got.get("records_match_base_commit") is (got.get("base_commit") is not None)
+              and got.get("records_match_base_commit") is False, repr({k: got.get(k) for k in ("base_commit", "records_match_base_commit")}))
+        digest = lambda files: hashlib.sha256("".join(  # noqa: E731
+            f"{name} {hashlib.sha256(data).hexdigest()}\n" for name, data in sorted(files.items())).encode()).hexdigest()
+        after = {p.name: p.read_bytes() for p in gen.glob("*.md")}
+        check("the receipt's tree digests are the exact record trees before and after the run",
+              got.get("generated_tree_sha256_before") == digest(before)
+              and got.get("generated_tree_sha256_after") == digest(after) and digest(before) != digest(after),
+              repr({k: got.get(k) for k in ("generated_tree_sha256_before", "generated_tree_sha256_after")}))
         check("the refused, unplanned and other-product files are byte-identical",
               all(p.read_bytes() == before[p.name] for p in (odd, fine, other)))
         changed = [ln for ln in __import__("difflib").unified_diff(
             before[shift.name].decode().splitlines(), shift.read_text(encoding="utf-8").splitlines(), n=0)
             if ln[:1] in "+-" and not ln.startswith(("+++", "---"))]
-        check("only the three day lines change, in the width the file was stored in", len(changed) == 6, "\n".join(changed))
+        check("only the three day lines and the modification stamp change, in the width the file was stored in",
+              len(changed) == 8 and all("record_last_updated" in ln or "2026-11-0" in ln for ln in changed),
+              "\n".join(changed))
         again = migration.plan(gen, json.loads(listed.read_text())["versions"])
         check("a second run finds only the refused record", [(i["version"], i["action"]) for i in again] == [("21.1", "refuse")])
     finally:
@@ -204,6 +225,32 @@ def test_first_release_label() -> None:
     check("the published phrase comes from the record",
           _published_phrase({"update_published_at": "2026-06-03T00:00:00Z"}) == "Published Jun 3, 2026. "
           and _published_phrase({}) == "")
+
+
+def test_scoped_writer_writes_the_label() -> None:
+    print("\n-- the scoped consensus writer writes the first-release label")
+    tmp = Path(tempfile.mkdtemp())
+    saved = acr.GENERATED_DIR
+    try:
+        for name, version in (("2026-04-14-davinci-resolve-21.md", "21"), ("2026-06-03-davinci-resolve-21-0.md", "21.0"),
+                              ("2026-11-04-davinci-resolve-21-2.md", "21.2"), ("2026-05-14-davinci-resolve-20-3-3.md", "20.3.3")):
+            _write(tmp, name, version, "2026-06-03", "2026-06-03")
+        acr.GENERATED_DIR = tmp
+        record = {"product_id": drl.PRODUCT_ID, "update_product": "DaVinci Resolve", "update_version": "21.0",
+                  "update_published_at": "2026-06-03T00:00:00Z"}
+        fields = acr._record_coherence_fields(drl.PRODUCT_ID, "21.0", 4, record, Counter())
+        want = drl.first_release_fields("DaVinci Resolve", "21.0", ["21", "21.0", "21.2", "20.3.3"])
+        check("21.0 beside a 21 line gets its first-release label from the writer's own fields",
+              bool(want) and fields.get("update_channel_label") == want["update_channel_label"],
+              repr(fields.get("update_channel_label")))
+        check("and the note that names the vendor's name for it",
+              bool(want) and fields.get("record_note") == want["record_note"], repr(fields.get("record_note")))
+        point = acr._record_coherence_fields(drl.PRODUCT_ID, "20.3.3", 4, {**record, "update_version": "20.3.3"}, Counter())
+        check("a point release gets no first-release label from the writer",
+              "First stable release" not in str(point.get("update_channel_label") or ""), repr(point.get("update_channel_label")))
+    finally:
+        acr.GENERATED_DIR = saved
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def test_corpus() -> None:
@@ -239,7 +286,7 @@ def run() -> int:
     print("DaVinci Resolve release days and first-release label")
     print("=" * 60)
     for test in (test_correct_publication_date, test_refresh_carries_listed_day, test_migration,
-                 test_first_release_label, test_corpus):
+                 test_first_release_label, test_scoped_writer_writes_the_label, test_corpus):
         try:
             test()
         except Exception as exc:  # a crash is a failure with its own label, never a missing Results line

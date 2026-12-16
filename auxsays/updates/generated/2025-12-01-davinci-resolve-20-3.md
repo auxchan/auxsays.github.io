@@ -19,7 +19,7 @@ update_published_at: '2025-11-30T00:00:00Z'
 update_last_checked: '2026-07-21T08:49:00Z'
 source_last_checked: '2026-07-21T08:49:00Z'
 official_body_last_checked: '2026-07-21T08:49:00Z'
-record_last_updated: '2026-12-16T06:16:44.693196Z'
+record_last_updated: '2026-12-16T07:52:27Z'
 patch_file_size: ''
 patch_file_size_note: Blackmagic support-download metadata does not expose installer file size.
 patch_file_size_status: not_provided_by_source

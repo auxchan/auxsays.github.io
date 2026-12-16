@@ -298,7 +298,7 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 evidence_last_checked: '2026-10-31T22:24:20Z'
-record_last_updated: '2026-12-16T06:22:31.565679Z'
+record_last_updated: '2026-12-16T07:56:22.743685Z'
 intelligence_stage: pilot
 evidence_samples:
 - source_name: r/davinciresolve
