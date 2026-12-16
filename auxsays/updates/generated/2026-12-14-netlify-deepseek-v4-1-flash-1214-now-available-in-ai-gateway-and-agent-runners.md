@@ -18,9 +18,9 @@ update_version: DeepSeek V4.1 Flash 1214 now available in AI Gateway and Agent R
 update_logo_text: NET
 update_published_at: '2026-12-14T00:00:00Z'
 update_last_checked: '2026-12-15T02:50:02Z'
-source_last_checked: '2026-12-15T20:18:36Z'
-official_body_last_checked: '2026-12-15T20:18:36Z'
-record_last_updated: '2026-12-15T02:50:02Z'
+source_last_checked: '2026-12-16T02:59:40Z'
+official_body_last_checked: '2026-12-16T02:59:40Z'
+record_last_updated: '2026-12-16T02:59:40Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -92,6 +92,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-16T02:59:40Z'
+  url: https://www.netlify.com/changelog/deepseek-v4-1-flash-1214-ai-gateway-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 14, 2026 DeepSeek V4.1 Flash 1214 now available in AI Gateway\
   \ and Agent Runners ai gateway agent runners DeepSeek V4.1 Flash 1214 is now available through Netlify’s AI Gateway and\
   \ Agent Runners with zero configuration required.\n\n\n Use the OpenRouter SDK directly in your Netlify Functions without\
@@ -105,8 +110,8 @@ official_patch_notes_body: "← All changelog entries December 14, 2026 DeepSeek
   \ 1214 is available in Netlify Functions, including Scheduled and Background Functions, and in Edge Functions. You get automatic\
   \ access to Netlify’s rate limiting and authentication infrastructure.\n\n\n Learn more in the AI Gateway documentation\
   \ and Agent Runners documentation .\n\n\n Previous: December 11, 2026 GPT-6.3 Astra now available in AI Gateway and Agent\
-  \ Runners Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\n Email address\
-  \ Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ Runners Next: December 15, 2026 Connect and deploy Entire repositories Changelog\n\n Every Netlify release, in your inbox\
+  \ One short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
