@@ -11,7 +11,8 @@ of a problem with it (audit/acrobat_non_report_withdrawal.json, withdraw_acrobat
   T  the tool, a BARE script run as a subprocess, on a temporary copy of the committed store with the row put
      back as it stood: a dry run writes nothing; --write changes exactly the two withdrawal lines of that one
      block, keeps every row, moves the canonical count of Reader 24.004.20272 down by one and no other key; a
-     second run changes nothing; a block at neither pin is refused with nothing written
+     second run changes nothing; a block at neither pin is refused with nothing written; an edit that does
+     not land on the pinned after-hash is refused with nothing written
   S  the withdrawal sticks: a fresh collect of the same post builds a row with the stored identity, and the
      append authority every Acrobat collect writes through refuses it as already held -- as today's gate
      builds it and as a counted row, the decision the first collection made -- leaving the stored row
@@ -226,12 +227,21 @@ def part_t(entry: dict) -> None:
         check("T6 the block found by product, version and URL must also carry the pinned id",
               other_id != start and code != 0 and "another id" in out
               and path.read_text(encoding="utf-8") == other_id, out[-300:])
+        doc = json.loads(tool.MANIFEST.read_text(encoding="utf-8"))
+        doc["entries"] = [dict(e, block_sha256_after="0" * 64) for e in doc.get("entries") or []]
+        manifest = Path(tmp) / "manifest.json"
+        manifest.write_text(json.dumps(doc), encoding="utf-8")
+        path.write_text(start, encoding="utf-8", newline="")
+        code, out = run_tool(["--path", str(path), "--manifest", str(manifest), "--write"])
+        check("T7 an edit that does not land on the pinned after-hash is refused, and nothing is written",
+              bool(entry) and code != 0 and "did not land on the pinned after-hash" in out
+              and "rows moved to audited withdrawal" not in out
+              and path.read_text(encoding="utf-8") == start, out[-300:])
 
 
-def fresh_collect_row() -> dict:
+def fresh_collect_row(stored: dict) -> dict:
     """The row a later collect run would build for the same post, through the collector's real gate, from the
     post's stored title and text."""
-    stored = next(r for r in base.load_evidence(STORE) if tool._key(r) == ROW)
     record = base.PatchRecord(ROW[0], ROW[1], RECORD, "2024-11-14T00:00:00Z", "current", ROW[0])
     candidate = {"source_type": ac.ADOBE_COMMUNITY_SOURCE_TYPE, "source_name": "Adobe Community",
                  "source_url": ROW[3], "parent_title": stored.get("parent_title"),
@@ -246,8 +256,12 @@ def part_s() -> None:
     # What a later run reads is the live post, not the stored excerpt, so its gate decision is not pinned
     # here. The guard must hold whatever that decision is, including the one the first collection made: a
     # counted row. `accepted` is that row, rebuilt from the store as first accepted.
-    fresh = fresh_collect_row()
-    stored = next(r for r in base.load_evidence(STORE) if tool._key(r) == ROW)
+    stored = next((r for r in base.load_evidence(STORE) if tool._key(r) == ROW), None)
+    if stored is None:
+        check("S0 the committed store holds the withdrawn row to re-collect", False,
+              "no stored row carries the pinned identity")
+        return
+    fresh = fresh_collect_row(stored)
     accepted = dict(copy.deepcopy(stored), counted=True, exclusion_reason=None)
     check("S1 a fresh collect of the post builds a row with the stored row's exact identity",
           tool._key(fresh) == ROW, str(tool._key(fresh)))

@@ -1204,9 +1204,9 @@ auxsays/scripts/tests/test_acrobat_install_matrix_role.py = 37
 # --- Acrobat: audited withdrawal of one stored Reader row that asks about a version ----------------
 # A post asking what a version is reported no problem with it, yet counted against that build. The row
 # is withdrawn by a pinned manifest (exact identity, block hashes, two blind labels), kept, never
-# deleted; the tool refuses a moved block. A later collect of the same post is refused as already held,
-# while a deleted row would be stored and counted again.
-auxsays/scripts/tests/test_acrobat_non_report_withdrawal.py = 17
+# deleted; the tool refuses a moved block or an edit off its after-hash. A later collect of the same
+# post is refused as already held, while a deleted row would be stored and counted again.
+auxsays/scripts/tests/test_acrobat_non_report_withdrawal.py = 18
 
 # --- one broken collector costs only its own product its cycle ---------------------------
 # Every collector registry entry is lazy: importing the runner, building the registry and declaring
