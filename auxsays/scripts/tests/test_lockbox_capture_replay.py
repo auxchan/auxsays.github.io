@@ -30,11 +30,13 @@ The network is refused at the socket in every child.
      final gate, holds no secret; recordings stay under the runner's temp area and are never cached or
      uploaded; no scheduled workflow names the lockbox environment or a lockbox secret.
 
-The six collection runs and the nine replays that run the collection are independent of one another, so
-they run side by side, at most WORKERS at a time: each collection run in its own local clone of the
-scratch repository (the replays' own recording run in the repository itself), each replay in a child
-process of its own (the step reads its settings from the process environment, which threads would
-share). The checks then read the results in their usual order.
+Speed (CI allows a suite 900 s). The six collection runs and the eight replays are independent of one
+another, so they run side by side, at most WORKERS at a time: each collection run in its own local clone of
+the scratch repository (the replays' own recording run in the repository itself), each replay in a child
+process of its own (the step reads its settings from the process environment, which threads would share),
+starting as soon as the recording exists. The checks then read the results in their usual order. R7-R12
+read one replay, run with keep=False as on CI. The children this suite writes memoise the YAML parser
+(YAML_MEMO), where the runner spends nearly all of its time.
 
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_lockbox_capture_replay.py
 """
@@ -83,6 +85,29 @@ SUMMARY = re.compile(r"^lockbox_replay gate_d=(identical|invalid|truncated|skipp
                      r"s5=not_run duration_s=\d+\.\d level2_fresh=(\d+|na) level3_fresh=(\d+|na) "
                      r"record_cap_stop=(0|1|na) method_error=(0|1|na) reason=[a-z0-9_]+$")
 
+# The runner parses the same YAML texts over and over (some 2,200 parses a run, nearly all of its time).
+# In the children this suite writes (DRIVER, WRAPPER) the parser is memoised by the exact text: a text seen
+# before gives a deep copy of its first result, so every caller still gets a fresh object of its own, equal
+# to what a parse gives. A replay through the default harness (R7/R12, M1) parses as production does, and
+# its Fidelity check compares it byte for byte with the recording the memoised driver made.
+YAML_MEMO = r'''
+import copy as _memo_copy
+import yaml as _memo_yaml
+_PARSED = {}
+_real_safe_load = _memo_yaml.safe_load
+
+
+def _memo_safe_load(stream):
+    if not isinstance(stream, str):
+        return _real_safe_load(stream)
+    if stream not in _PARSED:
+        _PARSED[stream] = _real_safe_load(stream)
+    return _memo_copy.deepcopy(_PARSED[stream])
+
+
+_memo_yaml.safe_load = _memo_safe_load
+'''
+
 # The child: refuse the network, put the fake transport beneath bounded_request, optionally freeze the
 # clocks at the function level (as the runner-isolation suite does), and run the real main().
 DRIVER = r'''
@@ -103,7 +128,7 @@ def _refuse(*args, **kwargs):
 socket.socket.connect = _refuse
 socket.create_connection = _refuse
 socket.getaddrinfo = _refuse
-
+#<yaml memo>
 import run_patch_evidence_collection as R
 from patch_collectors import base
 from patch_collectors import runtime_budget as rb
@@ -199,7 +224,7 @@ finally:
         json.dump({"requests": SEEN["requests"], "connects": len(CONNECTS), "headers": SEEN["headers"],
                    "originals": SEEN["originals"], "sessions": SEEN["sessions"]}, handle)
 sys.exit(rc)
-'''
+'''.replace("#<yaml memo>\n", YAML_MEMO)
 
 # A replay child with one planted fault, after the real harness arms the replay. Runs from the clone.
 WRAPPER = r'''
@@ -208,6 +233,7 @@ from pathlib import Path
 
 scripts = Path.cwd() / "auxsays" / "scripts"
 sys.path.insert(0, str(scripts))
+#<yaml memo>
 import lockbox_replay as lr
 from lib import lockbox_capture as lc
 
@@ -257,7 +283,7 @@ def start(env, runner):
 lc.start = start
 args = sys.argv[2:]
 sys.exit(lr.harness(Path(args[args.index("--recording") + 1]), Path(args[args.index("--status") + 1])))
-'''
+'''.replace("#<yaml memo>\n", YAML_MEMO)
 
 # The whole replay step (lockbox_replay.replay, as do_replay calls it) in a child process of its own, so
 # several can run at once. Its settings come from its environment, set by replay_child.
@@ -501,18 +527,25 @@ def collection_runs(work: Path, root: Path, pool: concurrent.futures.Executor) -
 
 
 def start_replays(work: Path, root: Path, capture: Path, pool: concurrent.futures.Executor) -> dict:
-    """Start every full replay R, N, M, W and H1-H3 check, side by side. A replay never writes to the
-    recording it reads (only one run with keep=False deletes it), so those share `capture`."""
-    keep = work / "capture-copy"
-    shutil.copytree(capture, keep)
-    missing = work / "capture-miss"
-    shutil.copytree(capture, missing)
-    entries = json.loads((missing / lc.RESPONSES).read_text(encoding="utf-8"))
-    (missing / lc.RESPONSES).write_text(json.dumps(entries[:-1]), encoding="utf-8")
-    plan = {"R7": (capture, None, True), "R12": (keep, None, False), "N1": (capture, "unfrozen", True),
-            "N3": (capture, "budgetclock", True), "M1": (missing, None, False), "W1": (capture, "network", True),
-            "H1": (capture, "harnesscrash", True), "H2": (capture, "runnercrash", True),
-            "H3": (capture, "harnessexit", True)}
+    """Start every full replay the R, N, M, W and H1-H3 checks read, side by side. R7-R12 read one replay,
+    run as the step runs on CI (keep=False) on a copy of the recording: R7-R10 check what it printed, R12
+    that it deleted the copy. A replay never writes to the recording it reads, so the others share
+    `capture` (keep=True); M1's copy lacks the last response."""
+    copies = {}
+    for name in ("capture-copy", "capture-miss"):
+        copies[name] = work / name
+        if capture.is_dir():  # without one, every replay says "no complete recording" and its check fails
+            shutil.copytree(capture, copies[name])
+        else:
+            copies[name].mkdir()
+    responses = copies["capture-miss"] / lc.RESPONSES
+    if responses.is_file():
+        entries = json.loads(responses.read_text(encoding="utf-8"))
+        responses.write_text(json.dumps(entries[:-1]), encoding="utf-8")
+    plan = {"R7": (copies["capture-copy"], None, False), "N1": (capture, "unfrozen", True),
+            "N3": (capture, "budgetclock", True), "M1": (copies["capture-miss"], None, False),
+            "W1": (capture, "network", True), "H1": (capture, "harnesscrash", True),
+            "H2": (capture, "runnercrash", True), "H3": (capture, "harnessexit", True)}
     return {name: pool.submit(replay_child, work / f"replay-{name}", root, recording, fault=fault, keep=keep_it)
             for name, (recording, fault, keep_it) in plan.items()}
 
@@ -545,8 +578,9 @@ def inert_checks(runs: dict) -> Run:
     return control
 
 
-def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str,
-                  pool: concurrent.futures.Executor) -> tuple[Path, dict]:
+def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str, status_before: str,
+                  replays: dict) -> Path:
+    """`status_before` is the checkout's status after the recording run and before any replay started."""
     section("R  record once, replay twice")
     frozen_dir = work / "capture-frozen"
     rec_frozen = runs["rec_frozen"].result()
@@ -577,9 +611,6 @@ def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str,
     check("R6 settings that look like credentials never travel with a recording",
           not any(p in k for k in meta.get("settings", {}) for p in ("KEY", "TOKEN", "SECRET"))
           and meta.get("settings", {}).get("AUXSAYS_ENABLE_ACROBAT_CONSENSUS") == "true", str(meta.get("settings")))
-    status_before = git(root, "status", "--porcelain", "--untracked-files=all")
-    time.sleep(1.1)  # the replays run at a later second than the recording: an unfrozen clock would show
-    replays = start_replays(work, root, capture, pool)
     fields, lines, summary = replays["R7"].result()
     check("R7 replaying twice: Gate D identical, fidelity identical, the locked build not run",
           "Gate D: identical" in lines and "Fidelity: identical" in lines
@@ -594,9 +625,9 @@ def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str,
         future.result()
     check("R11 the checkout is untouched by the replay (HEAD and status)", git(root, "rev-parse", "HEAD").strip()
           == head and git(root, "status", "--porcelain", "--untracked-files=all") == status_before)
-    keep = work / "capture-copy"
+    keep = work / "capture-copy"  # the copy R7's replay ran on, as the step runs: keep=False
     check("R12 the step deletes the recording when it is done", not keep.exists())
-    return capture, replays
+    return capture
 
 
 def fault_checks(replays: dict) -> None:
@@ -850,8 +881,13 @@ def main() -> int:
         pool = concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS)
         try:
             runs, head = collection_runs(work, root, pool)
+            # The replays need only the recording run: they start as soon as it is done.
+            runs["rec"].result()
+            status_before = git(root, "status", "--porcelain", "--untracked-files=all")
+            time.sleep(1.1)  # the replays run at a later second than the recording: an unfrozen clock would show
+            replays = start_replays(work, root, work / "capture", pool)
             control = inert_checks(runs)
-            capture, replays = record_checks(work, root, control, runs, head, pool)
+            capture = record_checks(work, root, control, runs, head, status_before, replays)
             fault_checks(replays)
             harness_checks(work, root, capture, replays)
         finally:  # nothing may still be writing under `work` when it is removed
