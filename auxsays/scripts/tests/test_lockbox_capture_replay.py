@@ -30,10 +30,17 @@ The network is refused at the socket in every child.
      final gate, holds no secret; recordings stay under the runner's temp area and are never cached or
      uploaded; no scheduled workflow names the lockbox environment or a lockbox secret.
 
+The six collection runs and the nine replays that run the collection are independent of one another, so
+they run side by side, at most WORKERS at a time: each collection run in its own local clone of the
+scratch repository (the replays' own recording run in the repository itself), each replay in a child
+process of its own (the step reads its settings from the process environment, which threads would
+share). The checks then read the results in their usual order.
+
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_lockbox_capture_replay.py
 """
 from __future__ import annotations
 
+import concurrent.futures
 import contextlib
 import io
 import json
@@ -65,6 +72,8 @@ _ERRORS: list[str] = []
 
 PRO, READER = "adobe-acrobat-pro", "adobe-acrobat-reader"
 KEEP_RECORDS = 12
+# Heavy jobs (a collection run, or a replay of two) running at once. Capped low: each is a full runner.
+WORKERS = max(1, min(3, os.cpu_count() or 1))
 COLLECT_WF = "obs-evidence-collection.yml"
 ALLOWED = [re.compile(p) for p in (
     r"^A[12] seconds: \d+\.\d$", r"^Gate D: (identical|DIFFERS \S+ \d+)$", r"^INVALID( [a-z ]+)?$",
@@ -250,6 +259,24 @@ args = sys.argv[2:]
 sys.exit(lr.harness(Path(args[args.index("--recording") + 1]), Path(args[args.index("--status") + 1])))
 '''
 
+# The whole replay step (lockbox_replay.replay, as do_replay calls it) in a child process of its own, so
+# several can run at once. Its settings come from its environment, set by replay_child.
+REPLAYER = r'''
+import json, sys
+from pathlib import Path
+
+scripts, spec_path = sys.argv[1:3]
+sys.dont_write_bytecode = True
+sys.path.insert(0, scripts)
+import lockbox_replay as lr
+
+spec = json.loads(Path(spec_path).read_text(encoding="utf-8"))
+lines = []
+fields = lr.replay(Path(spec["recording"]), Path(spec["scratch"]), Path(spec["root"]), harness_cmd=spec["harness"],
+                   keep=spec["keep"], out=lines.append, budget_seconds=spec["budget"])
+Path(spec["result"]).write_text(json.dumps({"fields": fields, "lines": lines}), encoding="utf-8")
+'''
+
 
 def check(label: str, condition: bool, detail: str = "") -> None:
     global _PASS, _FAIL
@@ -362,6 +389,13 @@ def reset(root: Path, branch: str = "main") -> None:
     git(root, "clean", "-qfdx")
 
 
+def clone_tree(root: Path, dest: Path, branch: str) -> Path:
+    """A local clone of the scratch repository with `branch` checked out: the committed tree, as `reset`
+    leaves it, in a checkout of its own."""
+    git(dest.parent, "clone", "-q", "-b", branch, str(root), str(dest))
+    return dest
+
+
 class Run:
     def __init__(self, proc: subprocess.CompletedProcess, report: dict, bundle: list) -> None:
         self.rc, self.report, self.bundle = proc.returncode, report, bundle
@@ -369,6 +403,7 @@ class Run:
 
 
 def run(work: Path, root: Path, mode: str, capture: str | None = None) -> Run:
+    work.mkdir(parents=True, exist_ok=True)  # one directory per run, so runs can go side by side
     driver = work / "driver.py"
     driver.write_text(DRIVER, encoding="utf-8")
     report = work / "report.json"
@@ -416,17 +451,81 @@ def do_replay(work: Path, root: Path, recording: Path, *, fault: str | None = No
     return fields, lines, summary.read_text(encoding="utf-8")
 
 
+def replay_child(work: Path, root: Path, recording: Path, *, fault: str | None = None, keep: bool = True
+                 ) -> tuple[dict, list[str], str]:
+    """do_replay (job started now, default budget) in a child process of its own, in its own directory."""
+    work.mkdir(parents=True)
+    summary = work / "summary.md"
+    summary.write_text("", encoding="utf-8")
+    env = dict(os.environ)
+    env.update(GITHUB_STEP_SUMMARY=str(summary), PYTHONDONTWRITEBYTECODE="1")
+    env[lr.JOB_STARTED_ENV] = str(int(time.time()))
+    if fault:
+        wrapper = work / "wrapper.py"
+        wrapper.write_text(WRAPPER, encoding="utf-8")
+    scratch, result = work / "replay-scratch", work / "result.json"
+    spec = {"recording": str(recording), "scratch": str(scratch), "root": str(root), "keep": keep,
+            "harness": [sys.executable, str(work / "wrapper.py"), fault] if fault else None,
+            "budget": lr.DEFAULT_BUDGET_SECONDS, "result": str(result)}
+    (work / "spec.json").write_text(json.dumps(spec), encoding="utf-8")
+    (work / "replayer.py").write_text(REPLAYER, encoding="utf-8")
+    proc = subprocess.run([sys.executable, str(work / "replayer.py"), str(_SCRIPTS), str(work / "spec.json")],
+                          capture_output=True, text=True, encoding="utf-8", errors="replace", env=env,
+                          cwd=str(work), timeout=900)
+    shutil.rmtree(scratch, ignore_errors=True)
+    if not result.is_file():  # a crash of the step itself, as an exception from do_replay would be
+        raise RuntimeError(f"replay child failed: rc={proc.returncode} {proc.stderr[-600:]}")
+    data = json.loads(result.read_text(encoding="utf-8"))
+    return data["fields"], data["lines"], summary.read_text(encoding="utf-8")
+
+
+def collection_runs(work: Path, root: Path, pool: concurrent.futures.Executor) -> tuple[dict, str]:
+    """Start the six collection runs I and R compare, side by side. Each starts from the committed tree in
+    a checkout of its own -- what `reset` gave each when they ran one after another -- and `rec`, whose
+    recording the replays use, runs in `root` itself. Returns the futures and the HEAD the runs start at."""
+    reset(root, "main")
+    head = git(root, "rev-parse", "HEAD").strip()
+    plan = {  # name: (branch, mode, capture setting); the longest-needed first
+        "rec": ("main", "record", str(work / "capture")),
+        "control": ("nohooks", "inert_frozen", None),
+        "unset": ("main", "inert_frozen", None),
+        "blank": ("main", "inert_frozen", ""),
+        "blank3": ("main", "inert_frozen", "   "),
+        "rec_frozen": ("main", "record_frozen", str(work / "capture-frozen")),
+    }
+    trees = {"rec": root}
+    for i, name in enumerate(n for n in plan if n != "rec"):
+        trees[name] = clone_tree(root, work / f"rep{i + 1}", plan[name][0])
+    return {name: pool.submit(run, work / f"run-{name}", trees[name], mode, capture)
+            for name, (_branch, mode, capture) in plan.items()}, head
+
+
+def start_replays(work: Path, root: Path, capture: Path, pool: concurrent.futures.Executor) -> dict:
+    """Start every full replay R, N, M, W and H1-H3 check, side by side. A replay never writes to the
+    recording it reads (only one run with keep=False deletes it), so those share `capture`."""
+    keep = work / "capture-copy"
+    shutil.copytree(capture, keep)
+    missing = work / "capture-miss"
+    shutil.copytree(capture, missing)
+    entries = json.loads((missing / lc.RESPONSES).read_text(encoding="utf-8"))
+    (missing / lc.RESPONSES).write_text(json.dumps(entries[:-1]), encoding="utf-8")
+    plan = {"R7": (capture, None, True), "R12": (keep, None, False), "N1": (capture, "unfrozen", True),
+            "N3": (capture, "budgetclock", True), "M1": (missing, None, False), "W1": (capture, "network", True),
+            "H1": (capture, "harnesscrash", True), "H2": (capture, "runnercrash", True),
+            "H3": (capture, "harnessexit", True)}
+    return {name: pool.submit(replay_child, work / f"replay-{name}", root, recording, fault=fault, keep=keep_it)
+            for name, (recording, fault, keep_it) in plan.items()}
+
+
 def allowed(lines: list[str]) -> bool:
     return bool(lines) and all(any(p.match(line) for p in ALLOWED) for line in lines)
 
 
 # --------------------------------------------------------------------------------------------- checks
-def inert_checks(work: Path, root: Path) -> None:
+def inert_checks(runs: dict) -> Run:
     section("I  with the capture setting unset, the run is the run without the hooks")
-    reset(root, "nohooks")
-    control = run(work, root, "inert_frozen")
-    reset(root, "main")
-    unset = run(work, root, "inert_frozen")
+    control = runs["control"].result()  # the hook-free runner (branch nohooks)
+    unset = runs["unset"].result()
     check("I1 the hook-free control collects: exit 0, Acrobat requests sent, its files changed",
           control.rc == 0 and control.report.get("requests", 0) > 0 and dict(control.bundle)["diff"] != b"",
           f"rc={control.rc} {control.report} {control.stderr[-300:]!r}")
@@ -436,30 +535,26 @@ def inert_checks(work: Path, root: Path) -> None:
     check("I3 unset: every request went to the original transport, with the original clocks", unset.report.get(
         "originals") is True and unset.report.get("sessions") == 0
         and unset.report.get("requests") == control.report.get("requests"), str(unset.report))
-    for value in ("", "   "):
-        reset(root, "main")
-        blank = run(work, root, "inert_frozen", capture=value)
+    for name, value in (("blank", ""), ("blank3", "   ")):
+        blank = runs[name].result()
         check(f"I4 a blank setting ({value!r}) is off too: byte-identical, originals seen, no session started",
               lc.compare_bundles(control.bundle, blank.bundle) == "identical" and blank.report.get("originals") is True
               and blank.report.get("sessions") == 0,
               f"{lc.compare_bundles(control.bundle, blank.bundle)} {blank.report}")
     check("I5 the network was never reached", control.report.get("connects") == 0 == unset.report.get("connects"))
-    reset(root, "nohooks")
     return control
 
 
-def record_checks(work: Path, root: Path, control: Run) -> Path:
+def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str,
+                  pool: concurrent.futures.Executor) -> tuple[Path, dict]:
     section("R  record once, replay twice")
-    reset(root, "main")
     frozen_dir = work / "capture-frozen"
-    rec_frozen = run(work, root, "record_frozen", capture=str(frozen_dir))
+    rec_frozen = runs["rec_frozen"].result()
     verdict = lc.compare_bundles(control.bundle, rec_frozen.bundle)
     check("R1 recording changes nothing the run writes or prints (byte-identical to the hook-free run)",
           verdict == "identical" and (frozen_dir / lc.COMPLETE_MARKER).is_file(), verdict)
-    reset(root, "main")
-    head = git(root, "rev-parse", "HEAD").strip()
     capture = work / "capture"
-    rec = run(work, root, "record", capture=str(capture))
+    rec = runs["rec"].result()  # ran in `root`, from the committed tree at `head`
     meta, entries = lc.load_recording(capture) if (capture / lc.COMPLETE_MARKER).is_file() else ({}, [])
     check("R2 a recording run exits 0 and completes its recording: responses, both products, the baseline",
           rec.rc == 0 and len(entries) == rec.report.get("requests") > 0 and meta.get("products") == [PRO, READER]
@@ -484,7 +579,8 @@ def record_checks(work: Path, root: Path, control: Run) -> Path:
           and meta.get("settings", {}).get("AUXSAYS_ENABLE_ACROBAT_CONSENSUS") == "true", str(meta.get("settings")))
     status_before = git(root, "status", "--porcelain", "--untracked-files=all")
     time.sleep(1.1)  # the replays run at a later second than the recording: an unfrozen clock would show
-    fields, lines, summary = do_replay(work, root, capture)
+    replays = start_replays(work, root, capture, pool)
+    fields, lines, summary = replays["R7"].result()
     check("R7 replaying twice: Gate D identical, fidelity identical, the locked build not run",
           "Gate D: identical" in lines and "Fidelity: identical" in lines
           and "S5: not run (no locked module)" in lines and fields["gate_d"] == "identical", str(lines))
@@ -494,36 +590,32 @@ def record_checks(work: Path, root: Path, control: Run) -> Path:
     check("R10 the summary carries the window facts from the replayed run (Level-2/3 rows, cap stop, errors)",
           all(fields[k].isdigit() for k in ("level2_fresh", "level3_fresh", "record_cap_stop", "method_error")),
           str(fields))
+    for future in replays.values():  # every replay has run against this checkout before it is looked at
+        future.result()
     check("R11 the checkout is untouched by the replay (HEAD and status)", git(root, "rev-parse", "HEAD").strip()
           == head and git(root, "status", "--porcelain", "--untracked-files=all") == status_before)
     keep = work / "capture-copy"
-    shutil.copytree(capture, keep)
-    do_replay(work, root, keep, keep=False)
     check("R12 the step deletes the recording when it is done", not keep.exists())
-    return capture
+    return capture, replays
 
 
-def fault_checks(work: Path, root: Path, capture: Path) -> None:
+def fault_checks(replays: dict) -> None:
     section("N  a planted nondeterminism / M  a replay miss / W  a network attempt")
-    fields, lines, _ = do_replay(work, root, capture, fault="unfrozen")
+    fields, lines, _ = replays["N1"].result()  # fault "unfrozen"
     differs = [line for line in lines if line.startswith("Gate D: DIFFERS ")]
     check("N1 one clock left unfrozen: `Gate D: DIFFERS <path> <offset>` and INVALID",
           len(differs) == 1 and re.match(r"^Gate D: DIFFERS \S+ \d+$", differs[0]) is not None
           and "INVALID" in lines and fields["gate_d"] == "invalid", str(lines))
     check("N2 ...and every line printed is still an allowed one", allowed(lines), str(lines))
-    fields, lines, _ = do_replay(work, root, capture, fault="budgetclock")
+    fields, lines, _ = replays["N3"].result()  # fault "budgetclock"
     check("N3 the budget's own clock is served from the recording: a random clock under it changes nothing",
           "Gate D: identical" in lines and "Fidelity: identical" in lines and fields["gate_d"] == "identical",
           str(lines))
-    missing = work / "capture-miss"
-    shutil.copytree(capture, missing)
-    entries = json.loads((missing / lc.RESPONSES).read_text(encoding="utf-8"))
-    (missing / lc.RESPONSES).write_text(json.dumps(entries[:-1]), encoding="utf-8")
-    fields, lines, _ = do_replay(work, root, missing, keep=False)
+    fields, lines, _ = replays["M1"].result()  # the recording without its last response (start_replays)
     check("M1 a request the recording does not hold: replay_miss, TRUNCATED, no Gate D verdict",
           "TRUNCATED replay_miss" in lines and fields["gate_d"] == "truncated"
           and not any(line.startswith("Gate D:") for line in lines), str(lines))
-    fields, lines, _ = do_replay(work, root, capture, fault="network")
+    fields, lines, _ = replays["W1"].result()  # fault "network"
     check("W1 a network attempt in a replay, even one the code swallows: INVALID",
           "INVALID network attempt in replay" in lines and fields["gate_d"] == "invalid", str(lines))
     probe = subprocess.run([sys.executable, "-c", W2_PROBE, str(_SCRIPTS)], capture_output=True, text=True,
@@ -533,13 +625,13 @@ def fault_checks(work: Path, root: Path, capture: Path) -> None:
           probe.stdout + probe.stderr[-300:])
 
 
-def harness_checks(work: Path, root: Path, capture: Path) -> None:
+def harness_checks(work: Path, root: Path, capture: Path, replays: dict) -> None:
     section("H  a broken harness, the child's git config, errors around the step")
-    for label, fault, text in (
-            ("H1", "harnesscrash", "a replay child that crashes before the runner"),
-            ("H2", "runnercrash", "a replay child whose runner raises"),
-            ("H3", "harnessexit", "a replay child that exits before its version check, silently")):
-        fields, lines, summary = do_replay(work, root, capture, fault=fault)
+    for label, text in (  # faults harnesscrash, runnercrash, harnessexit (start_replays)
+            ("H1", "a replay child that crashes before the runner"),
+            ("H2", "a replay child whose runner raises"),
+            ("H3", "a replay child that exits before its version check, silently")):
+        fields, lines, summary = replays[label].result()
         check(f"{label} {text} is a harness error: INVALID, no Gate D verdict, never a difference or a pass",
               "INVALID harness error" in lines and fields["gate_d"] == "invalid"
               and fields["reason"] == "harness_error" and not any(line.startswith("Gate D:") for line in lines)
@@ -755,10 +847,15 @@ def main() -> int:
         root.mkdir()
         section("S  setup")
         build_tree(root)
-        control = inert_checks(work, root)
-        capture = record_checks(work, root, control)
-        fault_checks(work, root, capture)
-        harness_checks(work, root, capture)
+        pool = concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS)
+        try:
+            runs, head = collection_runs(work, root, pool)
+            control = inert_checks(runs)
+            capture, replays = record_checks(work, root, control, runs, head, pool)
+            fault_checks(replays)
+            harness_checks(work, root, capture, replays)
+        finally:  # nothing may still be writing under `work` when it is removed
+            pool.shutdown(wait=True, cancel_futures=True)
         skip_checks(work, root, capture)
     finally:
         shutil.rmtree(work, ignore_errors=True)
