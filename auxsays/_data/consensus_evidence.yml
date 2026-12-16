@@ -157884,3 +157884,65 @@ evidence:
   title_dedup_sha256: fe0aa6ceec4052a6caf164fda1d8007113575a4ff04e95716b8e465a8f47cc67
   issue_bucket: unspecified powerpoint issue
   facts_rule_version: v1
+- id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-671-indesign-pdf-is-corrupt-select-another-pdf-when-importin
+  product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-671/indesign-pdf-is-corrupt-select-another-pdf-when-importing-pdf-comments-into-indd-750-comments-1643668
+  parent_title: 'InDesign: "PDF is corrupt. Select another PDF." when importing PDF comments into INDD (~750 comments)'
+  report_title: 'InDesign: "PDF is corrupt. Select another PDF." when importing PDF comments into INDD (~750 comments)'
+  report_text_excerpt: '...Select another PDF." Environment InDesign version: 21.0 Acrobat / Reader version: 2026.002.21931 OS: Windows 11 What I''m trying to do Import the review comments (about 750) from a PDF into the original INDD file, using File > Import PDF Comments. What I''ve already...'
+  captured_at: '2026-12-16T14:41:04Z'
+  source_date: '2026-09-24'
+  target_release_date: '2026-09-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21931
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6531f92d33c777b15e55080ffba3c59df10972d59441d03457758a294488e91d
+  title_dedup_sha256: 8bb472393b17aa43a6b368c310d7295c2bda4d544809060987ea06fc2926a610
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-24-002-20736-adobe-community-bug-report-https-community-adobe-com-questions-12-pdf-reader-filled-black-text-wont-print-black-1505591
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/pdf-reader-filled-black-text-wont-print-black-1505591
+  parent_title: PDF Reader Filled Black Text wont Print Black
+  report_title: PDF Reader Filled Black Text wont Print Black
+  report_text_excerpt: PDF Reader Filled Black Text wont Print Black I am using Acrobat Reader 2024.002.20736 (64Bit) on Win10 to "Fill and Sign" an Australian Tax Office (ATO) Company Tax Return PDF. The ATO requires that the filled text fields be in B:ACK. And indeed they are in black as seen on...
+  captured_at: '2026-12-16T14:41:04Z'
+  source_date: '2024-05-11'
+  target_release_date: '2024-05-05'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20736
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cd37e55392f437e7518937132ad55c8aecd1ef63a6d1dea0d14e443986dc7a7a
+  title_dedup_sha256: e2301d25dd87507796437435914d3ef5f0715cb9600a97f9a9f8dd449d2c1c8c
+  issue_bucket: printing regression
+  facts_rule_version: v1

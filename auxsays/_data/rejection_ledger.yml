@@ -17497,11 +17497,41 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-crashes-closes-abruptly-if-i-use-the-annotating-comment-tools-properties-1505594
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-is-not-showing-files-i-have-shared-1292972
-  reason: missing_exact_patch_version_match
-  run_id: 47565356089-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-pro-version-2024-002-20736-64-bit-freezing-and-or-continuous-clocking-1293103
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-edit-pdf-auto-changes-causing-issues-1294152
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20736
   target_build: ''
@@ -17511,17 +17541,37 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/archive-function-missing-in-outlook-version-1-2024-501-300-1293074
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-edit-quick-toolbar-in-adobe-1293154
+  reason: missing_product_attribution
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20736
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/error-1328-1603-1293800
-  reason: not_a_real_issue_report
-  run_id: 47565356089-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20736
   target_build: ''
@@ -17531,7 +17581,27 @@ rejections:
   reason: missing_product_attribution
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/printer-adobe-pdf-disappeared-1292994
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20736
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/printer-adobe-pdf-disappeared-1293022
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20759
   target_build: ''
@@ -17711,7 +17781,7 @@ rejections:
   reason: wrong_product
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20854
   target_build: ''
@@ -18171,7 +18241,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/popup-an-internal-error-occurred-although-acrobat-reader-is-not-running-1506863
+  reason: not_a_real_issue_report
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
@@ -18181,7 +18261,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
@@ -18191,7 +18271,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
@@ -18201,7 +18281,17 @@ rejections:
   reason: wrong_product
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-randomly-opens-to-a-white-blank-screen-version-2025-001-20643-64-bit-win-11-1304434
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
@@ -18218,20 +18308,30 @@ rejections:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/aktuelles-adobe-update-nicht-verfuegbar-1304157
-  reason: not_a_real_issue_report
-  run_id: 47776535488-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bug-report-1304335
+  reason: missing_product_attribution
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/distiller-crashes-when-using-watched-folders-1304160
-  reason: missing_exact_patch_version_match
-  run_id: 47776535488-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
@@ -18241,7 +18341,17 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issue-to-update-adobe-acrobat-1304649
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20643
   target_build: ''
@@ -18251,7 +18361,37 @@ rejections:
   reason: missing_product_attribution
   run_id: 47776535488-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/only-ms-office-files-can-t-print-to-pdf-no-problem-on-other-apps-1304211
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-created-by-scanning-is-too-small-1304306
+  reason: not_a_real_issue_report
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20643
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-ua-analyze-and-fix-greyed-out-1304261
+  reason: missing_product_attribution
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20693
   target_build: ''
@@ -18647,11 +18787,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobata-2025-table-editor-not-updating-when-th-tags-are-correct-in-tag-tree-structure-map-1305751
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20844
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-application-is-closing-automatically-in-4-5-seconds-1305745
-  reason: missing_exact_patch_version_match
-  run_id: 47384040491-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20844
   target_build: ''
@@ -18661,7 +18811,7 @@ rejections:
   reason: wrong_product
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20844
   target_build: ''
@@ -18671,7 +18821,7 @@ rejections:
   reason: wrong_product
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20844
   target_build: ''
@@ -18681,7 +18831,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20844
   target_build: ''
@@ -18691,17 +18841,57 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20844
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bug-adobe-acrobat-pro-breaks-semibold-and-medium-italic-fonts-when-creating-pdfs-from-word-1305619
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20844
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-print-ms-products-to-pdf-without-glitching-1305634
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20844
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/enable-auto-adjust-layout-by-default-setting-missing-1305577
-  reason: not_a_real_issue_report
-  run_id: 47384040491-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20844
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/plugins-for-local-open-and-save-as-local-not-working-1621038
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20844
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/update-on-acrobat-does-not-allow-form-fields-to-be-read-1305722
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20918
   target_build: ''
@@ -18741,7 +18931,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18751,7 +18941,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18761,7 +18951,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-cannot-start-the-image-editing-application-you-ve-specified-1305760
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18771,7 +18971,7 @@ rejections:
   reason: wrong_product
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18781,17 +18981,17 @@ rejections:
   reason: wrong_product
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/bad-file-handler-when-trying-to-save-pdfs-1620653
-  reason: not_a_real_issue_report
-  run_id: 47860719228-1
+  reason: wrong_product
+  run_id: 49817397602-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18801,7 +19001,27 @@ rejections:
   reason: missing_product_attribution
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/coverting-pdf-to-word-doesn-t-keep-table-format-1620460
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-remove-the-move-page-controls-out-of-toolbar-button-from-adobe-acrobat-1620645
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18811,7 +19031,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20937
   target_build: ''
@@ -18821,7 +19041,17 @@ rejections:
   reason: wrong_product
   run_id: 47860719228-1
   first_seen: '2026-12-07'
-  last_seen: '2026-12-07'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/resizing-stamp-from-clipboard-no-long-works-1620572
+  reason: missing_product_attribution
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20982
   target_build: ''
@@ -19102,6 +19332,156 @@ rejections:
   run_id: 47284853051-1
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/bug-reports-157/acrobat-exe-allocates-memory-at-1-gb-sec-and-exhausts-system-memory-when-closing-a-pdf-intermittent-windows-11-1643177
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/%e4%bd%95%e3%82%82%e6%93%8d%e4%bd%9c%e3%81%97%e3%81%aa%e3%81%8f%e3%81%a6%e3%82%82%e5%8b%9d%e6%89%8b%e3%81%ab%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e7%94%bb%e9%9d%a2%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%81%9f%e3%82%8a-%e4%bf%9d%e8%ad%b7%e3%83%a2%e3%83%bc%e3%83%89%e3%81%a7%e3%81%aeapp-container%e3%81%ae%e9%9d%9e%e4%ba%92%e6%8f%9b%e6%80%a7%e3%83%a1%e3%83%83%e3%82%bb%e3%83%bc%e3%82%b8%e3%81%8c%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%82%8b-1644350
+  reason: missing_product_attribution
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/font-capture-windows-application-error-0xc06d007e-on-every-pdf-open-acrobat-reader-64-bit-26-002-21931-and-26-002-21996-windows-11-1646099
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/openssl-3-5-8-0-1644159
+  reason: not_a_real_issue_report
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/adobe-acrobat-sign-certification-disappears-after-closing-pdf-1643443
+  reason: missing_exact_patch_version_match
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-6/adobe-creative-cloud-us-license-not-working-in-israel-1644924
+  reason: not_a_real_issue_report
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-26-002-21931-64-bit-creates-10-000-user-objects-12-000-windows-exhausts-the-windows-desktop-heap-and-freezes-the-whole-pc-1643484
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-intermittently-hangs-during-wia-network-scanning-on-hp-mfp-3302fdw-1644718
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-2026-003-22110-rsa-signature-cryptographically-valid-but-reports-3-other-changes-after-signing-no-warning-in-older-versions-1658753
+  reason: version_named_but_rollback_target
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-updater-appears-to-leave-windows-installer-busy-configuration-error-1602-and-adobearm-error-120100-1651344
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-previously-valid-pades-signatures-now-reported-as-invalid-error-codes-2013-and-4000-1657126
+  reason: missing_exact_patch_version_match
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/auto-scroll-reversed-direction-after-serval-ctrl-shift-h-1644352
+  reason: not_a_real_issue_report
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/recent-adobe-acrobat-pro-crashes-freezes-infecting-multiple-programs-1651335
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.21931
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/since-last-week-acrobat-freezes-when-i-close-a-pdf-document-1644236
+  reason: wrong_product
+  run_id: 49817397602-1
+  first_seen: '2026-12-16'
+  last_seen: '2026-12-16'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.21996
   target_build: ''
