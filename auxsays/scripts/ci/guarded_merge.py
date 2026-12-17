@@ -43,6 +43,20 @@ locked. Apart from that acknowledgment, with nothing locked anywhere the verdict
 this gate gave before the lock box existed.
 This is a convention the automation keeps, not a server-side gate: `gh pr merge` or a
 direct push still bypasses it.
+
+WRITERS IN FLIGHT. A collection or ingest lane commits its output with automation_writeback.py,
+which rebases onto main before pushing. A pull request that edits one of the files a lane commits,
+merged while that lane runs, makes the lane's rebase conflict, and the lane then drops its whole
+cycle. So when the pull request changes a path some writer's `--allow` covers (a rename's OLD path
+counts: the list is read with no rename folding) and a run of any writer workflow has not finished,
+the gate refuses and names the run; retry once it has finished. A pull request that changes no
+writer-owned path never asks for the run list and is unaffected. When the run list cannot be read
+for a pull request that does (or whose file list is incomplete), the gate refuses. The writer set
+and the owned paths are derived from the workflow files (lib/writer_lanes.py), not copied here.
+Residuals: the lanes are read from the checkout this script runs from, not from main, so run it
+from an up-to-date main checkout (a stale tree, or a branch that edits a writer's `--allow`, is
+judged by its own view of the lanes). The derivation needs PyYAML; without it every pull request
+exits 2 (an error, never an allow).
 """
 from __future__ import annotations
 
@@ -101,6 +115,14 @@ LOCKBOX_RUN_PAGES = 10
 # The validator job that scans the change for readable locked code; a run whose disclosure scan
 # did not succeed never clears a head.
 LOCKBOX_DISCLOSURE_JOB = "disclosure"
+
+# Writers in flight. The run list is read one status at a time (the API filters on one), in the
+# order a run moves through them, so a run that stays unfinished for the whole read is seen at
+# least once even while it advances. None of the writer workflows uses a deployment environment,
+# so a writer run never goes back to `waiting` once it is running.
+WRITER_LANES_LIB = Path(__file__).resolve().parents[1] / "lib" / "writer_lanes.py"
+WRITER_RUN_STATUSES = ("requested", "pending", "queued", "waiting", "in_progress")
+PR_FILE_PAGES = 30  # the API lists at most 3000 files of a pull request, 100 a page
 
 
 def lockbox_title(number: int, head_sha: str) -> str:
@@ -214,6 +236,34 @@ class GhClient:
             raise RuntimeError(
                 f"run list truncated for {head_sha[:12]}: {len(runs)} of {total} returned")
         return runs
+
+    def pull_files(self, number: int) -> list[dict]:
+        """Every changed file of the pull request (filename, status, previous_filename for a
+        rename). The gate compares the count with the pull request's changed_files."""
+        files: list[dict] = []
+        for page in range(1, PR_FILE_PAGES + 1):
+            batch = self._api(f"pulls/{number}/files?per_page=100&page={page}")
+            if not isinstance(batch, list):
+                raise RuntimeError(f"file list of pull request {number} is not a list")
+            files += batch
+            if len(batch) < 100:
+                break
+        return files
+
+    def writer_runs(self) -> list[dict]:
+        """Every unfinished run in the repository, one status at a time. A page shorter than the
+        API's total raises: the missing run could be the writer."""
+        runs: dict = {}
+        for status in WRITER_RUN_STATUSES:
+            data = self._api(f"actions/runs?status={status}&per_page=100")
+            batch = list(data.get("workflow_runs") or [])
+            total = data.get("total_count")
+            if not isinstance(total, int) or total > len(batch):
+                raise RuntimeError(f"{status} run list truncated: {len(batch)} of {total} returned")
+            for r in batch:
+                rid = r.get("id")  # a run with no id is never merged into another one
+                runs.setdefault(rid if rid is not None else ("no id", len(runs)), r)
+        return list(runs.values())
 
     def merge(self, number: int, head_sha: str, method: str) -> dict:
         # sha is the lease. GitHub refuses with 409 if the head is no longer this.
@@ -412,9 +462,109 @@ def lockbox_refusal(view: LockboxView, number: int | None, head_sha: str) -> tup
     return None
 
 
+# ------------------------------------------------------------------------------- writers in flight
+@dataclass(frozen=True)
+class WriterView:
+    """What the gate read about writers for one pull request. Built by writer_view(); decide()
+    turns it into refusals.
+
+    data_paths: (changed path, owning workflows) for each changed path a writer's --allow covers.
+    paths_complete: the file list was read and its length equals the pull request's changed_files.
+    runs: the unfinished runs of writer workflows (None when they were not asked for).
+    runs_error: why the run list could not be read ("" when it was, or was not needed)."""
+    data_paths: tuple = ()
+    paths_complete: bool = True
+    paths_error: str = ""
+    runs: tuple | None = None
+    runs_error: str = ""
+
+
+def changed_paths(files: list[dict]) -> list[str]:
+    """Every path the pull request touches. A rename contributes BOTH its new and its old path:
+    folding a rename into its destination would hide that a writer-owned file was moved away."""
+    paths = set()
+    for f in files:
+        for key in ("filename", "previous_filename"):
+            p = f.get(key)
+            if p:
+                paths.add(str(p).replace("\\", "/"))
+    return sorted(paths)
+
+
+def load_writer_lanes():
+    spec = importlib.util.spec_from_file_location("auxsays_guarded_merge_writer_lanes", WRITER_LANES_LIB)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"cannot load {WRITER_LANES_LIB}")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = mod  # dataclasses resolve annotations through sys.modules
+    spec.loader.exec_module(mod)
+    return mod.writer_lanes()
+
+
+def read_pull_files(client, number: int) -> tuple[list[dict], str]:
+    """(files, "") or ([], why). An unreadable file list is never a code-only pull request."""
+    try:
+        return list(client.pull_files(number)), ""
+    except Exception as exc:
+        return [], str(exc)[:200] or exc.__class__.__name__
+
+
+def writer_view(client, pr: dict, lanes, files: list[dict], files_error: str = "") -> WriterView:
+    """Given the changed files, read the unfinished writer runs, but only when the files touch a
+    writer-owned path or are not known completely."""
+    paths_error = files_error
+    expected = pr.get("changed_files")
+    complete = not paths_error and isinstance(expected, int) and len(files) == expected
+    if not paths_error and not complete:
+        paths_error = f"read {len(files)} changed file(s), the pull request reports {expected}"
+    data = tuple((p, tuple(lanes.owners(p))) for p in changed_paths(files) if lanes.owners(p))
+    if complete and not data:
+        return WriterView(data_paths=(), paths_complete=True)
+    try:
+        listed = client.writer_runs()
+    except Exception as exc:  # never "no writer is running"
+        return WriterView(data_paths=data, paths_complete=complete, paths_error=paths_error,
+                          runs=None, runs_error=str(exc)[:200] or exc.__class__.__name__)
+    # A run that names no workflow path could be a writer: it counts as one (a change in the API's
+    # shape must refuse, not wave a data change through).
+    mine = tuple(r for r in listed
+                 if (not r.get("path") or r.get("path") in lanes.workflows)
+                 and (r.get("status") or "").lower() in NON_TERMINAL)
+    return WriterView(data_paths=data, paths_complete=complete, paths_error=paths_error, runs=mine)
+
+
+def _describe_run(r: dict) -> str:
+    name = (r.get("path") or "?").rsplit("/", 1)[-1]
+    url = r.get("html_url") or ""
+    return f"run {r.get('id')} ({name}, {r.get('status')})" + (f" {url}" if url else "")
+
+
+def writer_refusal(view: WriterView | None) -> tuple[str, str] | None:
+    """(code, detail) when a writer in flight forbids this merge, else None. Pure."""
+    if view is None or (view.paths_complete and not view.data_paths):
+        return None
+    if view.data_paths:
+        shown = ", ".join(f"{p} ({'/'.join(w.rsplit('/', 1)[-1] for w in owners)})"
+                          for p, owners in view.data_paths[:3])
+        more = f" and {len(view.data_paths) - 3} more" if len(view.data_paths) > 3 else ""
+        why = f"this pull request changes writer-owned path(s): {shown}{more}"
+    else:
+        why = f"the changed-file list is incomplete ({view.paths_error})"
+    if view.runs is None:
+        return ("writer_runs_unreadable",
+                f"{why}, and the list of running writers could not be read ({view.runs_error}); "
+                "retry when it can be read")
+    if view.runs:
+        runs = "; ".join(_describe_run(r) for r in view.runs[:4])
+        code = "writer_run_in_flight" if view.data_paths else "changed_paths_unknown_writer_in_flight"
+        return (code, f"{why}, and a writer is running: {runs}. Merging now would make its writeback "
+                      "conflict and drop its cycle; retry after it finishes")
+    return None
+
+
 def decide(pr: dict, head_sha: str | None, runs: list[dict], *, number: int | None = None,
            base: str = EXPECTED_BASE, workflow_path: str = GOVERNED_WORKFLOW_PATH,
-           lockbox: LockboxView | None = None) -> Verdict:
+           lockbox: LockboxView | None = None, writers: WriterView | None = None) -> Verdict:
     """Pure. Every refusal this gate can issue is decided here and nowhere else. guarded_merge()
     always passes the lock-box view it read; None (direct callers only) means not required."""
     if not head_sha:
@@ -477,6 +627,14 @@ def decide(pr: dict, head_sha: str | None, runs: list[dict], *, number: int | No
         refused = lockbox_refusal(lockbox, number, head_sha)
         if refused:
             return Verdict(False, refused[0], refused[1], head_sha, tuple(mine))
+
+    # Checked last: it is the only refusal that clears by itself, so a pull request that is also
+    # red is told about the red first.
+    refused = writer_refusal(writers)
+    if refused:
+        return Verdict(False, refused[0], refused[1], head_sha, tuple(mine))
+
+    if lockbox is not None:
         if lockbox.required:
             return Verdict(True, "required_ci_and_lockbox_success_for_current_head",
                            f"{len(mine)} governed run(s) green for this commit and a protected "
@@ -510,14 +668,18 @@ def _view(client, pr: dict, head: str | None, number: int, acknowledged: bool) -
 def guarded_merge(client, number: int, *, base: str = EXPECTED_BASE,
                   workflow_path: str = GOVERNED_WORKFLOW_PATH,
                   method: str = MERGE_METHOD, do_merge: bool = False, sleep=time.sleep,
-                  trust_root_change: bool = False):
-    """Read, gate, re-read everything, then merge under a lease."""
+                  trust_root_change: bool = False, lanes=None):
+    """Read, gate, re-read everything, then merge under a lease. ``lanes`` (tests only) replaces
+    the writer lanes derived from the workflow files."""
+    lanes = lanes if lanes is not None else load_writer_lanes()
     pr = read_pull_request(client, number, sleep=sleep)
     head = ((pr.get("head") or {}).get("sha")) or None
     runs = client.workflow_runs(head) if head else []
     view = _view(client, pr, head, number, trust_root_change)
+    files, files_error = read_pull_files(client, number)
+    writers = writer_view(client, pr, lanes, files, files_error)
     verdict = decide(pr, head, runs, number=number, base=base, workflow_path=workflow_path,
-                     lockbox=view)
+                     lockbox=view, writers=writers)
 
     if not verdict.allowed or not do_merge:
         return verdict, None
@@ -534,8 +696,11 @@ def guarded_merge(client, number: int, *, base: str = EXPECTED_BASE,
 
     fresh_runs = client.workflow_runs(fresh_head)
     fresh_view = _view(client, fresh, fresh_head, number, trust_root_change)
+    # The head did not move, so the changed files are the ones already read; the writers are read
+    # again, because a lane can start between the two reads.
+    fresh_writers = writer_view(client, fresh, lanes, files, files_error)
     reaffirmed = decide(fresh, fresh_head, fresh_runs, number=number, base=base,
-                        workflow_path=workflow_path, lockbox=fresh_view)
+                        workflow_path=workflow_path, lockbox=fresh_view, writers=fresh_writers)
     if not reaffirmed.allowed:
         return reaffirmed, None
 

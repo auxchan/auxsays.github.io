@@ -68,7 +68,7 @@ NO_SLEEP = lambda _seconds: None
 def pr(head: str = PR163_HEAD, **over) -> dict:
     """An otherwise perfectly mergeable pull request, so each test varies one thing."""
     base = {"state": "open", "merged": False, "draft": False, "base": {"ref": "main", "sha": BASE_SHA},
-            "head": {"sha": head}, "mergeable": True, "mergeable_state": "clean"}
+            "head": {"sha": head}, "mergeable": True, "mergeable_state": "clean", "changed_files": 1}
     base.update(over)
     return base
 
@@ -113,6 +113,14 @@ class FakeClient:
         return None
 
     def lockbox_runs(self, created_since):
+        return []
+
+    # The writer view: a code-only change, so the run list is never asked for
+    # (test_guarded_merge_writer_guard covers writers in flight).
+    def pull_files(self, number):
+        return [{"filename": "auxsays/scripts/ci/guarded_merge.py", "status": "modified"}]
+
+    def writer_runs(self):
         return []
 
     def merge(self, number, head_sha, method):

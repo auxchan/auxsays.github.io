@@ -118,6 +118,13 @@ auxsays/scripts/tests/test_davinci_gpu_plugin_bucket.py = 34
 # gate are killed by it, including the one that made a missing required run read as green and the
 # one that let a hand-dispatched run of the same workflow stand in for the pull request's own.
 auxsays/scripts/tests/test_guarded_merge.py = 82
+# Writers in flight. On 2026-12-16 a pull request that edited a generated record was merged while a
+# collection run was in flight; that run's writeback hit rebase_conflict and dropped its whole cycle.
+# The gate now refuses a pull request that changes a writer-owned path (a rename's old path counts)
+# while any writer run is unfinished, and refuses when the run list cannot be read for one. Writers
+# and their paths are derived from the workflow files with the writeback's own parser and matcher
+# (lib/writer_lanes.py), including the PowerPoint graph's allow list held in Python. Fake client, offline.
+auxsays/scripts/tests/test_guarded_merge_writer_guard.py = 71
 
 # --- PowerPoint collection expansion: same-author context + OfficeDev issues -----
 auxsays/scripts/tests/test_powerpoint_same_author_context.py = 18
