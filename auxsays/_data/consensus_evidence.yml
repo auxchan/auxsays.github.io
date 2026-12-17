@@ -158008,3 +158008,1805 @@ evidence:
   title_dedup_sha256: 205573b08c260e80ba132e27234c14b7911058de6ee13ec84092e67d3c912b5e
   issue_bucket: form behavior regression
   facts_rule_version: v1
+- id: acrobat-23-003-20244-adobe-community-bug-report-https-community-adobe-com-questions-9-form-field-keeps-changing-to-visible-but-doesn-t-print-128
+  product_id: adobe-acrobat-pro
+  update_version: 23.003.20244
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/form-field-keeps-changing-to-visible-but-doesn-t-print-1283791
+  parent_title: Form Field keeps changing to "Visible but doesn't print".
+  report_title: Form Field keeps changing to "Visible but doesn't print".
+  report_text_excerpt: '...But it will change on its own again! I''ve done some research and it looks like this has been a bug for some time. Why hasn''t it be fixed? Is there anything else I can do it make it "stick"? I use Acrobat Pro through Create Cloud. Continuous Release version 2023.003.20244.'
+  captured_at: '2026-12-17T00:04:59Z'
+  source_date: '2023-07-18'
+  target_release_date: '2023-07-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.003.20244
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7b275652efd455ac89f247585f0a17fbd759616b86b64c6d85c37e10871ef45b
+  title_dedup_sha256: 026089ad5dc118ea33020c15e50cc90bfb73f6d44d3ed091d15f46d34821c830
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-005-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-install-old-version-of-acrobat-pro-1276262
+  product_id: adobe-acrobat-pro
+  update_version: 21.005.20058
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/install-old-version-of-acrobat-pro-1276262
+  parent_title: Install old Version of Acrobat Pro
+  report_title: Install old Version of Acrobat Pro
+  report_text_excerpt: Install old Version of Acrobat Pro I want to install an old Version of Acrobat Pro on my Mac because PitStop - an AddOn I have to use at work - doesn't function as normal as it used to. My colleague has version 2021.005.20058 of Acrobat installed and PitStop works perfectly. I...
+  captured_at: '2026-12-17T00:04:59Z'
+  source_date: '2022-11-11'
+  target_release_date: '2021-07-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.005.20058
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b3a5146330b4a97777f9dbc89a889bd37f3facce28de4fa9626db606a7cd283d
+  title_dedup_sha256: 8f73866e52a3c9a1a90fedf841d8e8d9cf8debdcc31de2befd7369640d61b779
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-005-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-redaction-tool-not-working-1261120
+  product_id: adobe-acrobat-pro
+  update_version: 21.005.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-redaction-tool-not-working-1261120
+  parent_title: Adobe Acrobat Pro DC - Redaction tool not working
+  report_title: Adobe Acrobat Pro DC - Redaction tool not working
+  report_text_excerpt: '...click ''End Task'' for Adobe Acrobat. (See attached image.) This is a huge problem, since my role as an employee and my unit''s function requires the ability to fully and securely redact on a daily basis. I am using Adobe Acrobat Pro DC - Version 2021.005.20048 Can anyone help...'
+  captured_at: '2026-12-17T00:04:59Z'
+  source_date: '2021-06-28'
+  target_release_date: '2021-06-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.005.20048
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d4eb8a936f07075307e2ce13150ab604400583747225deeb9534c7f0ec05ea3e
+  title_dedup_sha256: 3484f87ad6c3fe3dadbfb6626b5ed04895a3076e870b19a808b81e15c7e9f358
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-004-30005-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-has-stopped-working-1261296
+  product_id: adobe-acrobat-pro
+  update_version: 20.004.30005
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-has-stopped-working-1261296
+  parent_title: Adobe Acrobat Pro 2020 has stopped working
+  report_title: Adobe Acrobat Pro 2020 has stopped working
+  report_text_excerpt: '...pop up when user perform the fowlloing action. This issue is intemitten on all pdf file. Aanyone have solution to this. This is a new installation and user started facing this issue. Open file and scroll the page Insert signatuyre from fill and sign. Version: 2020.004.30005...'
+  captured_at: '2026-12-17T00:04:59Z'
+  source_date: '2021-07-06'
+  target_release_date: '2021-06-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.004.30005
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f01e8baf3457d7ab1856361288c5fb4e103e9c20939231f31809b98ade3f842b
+  title_dedup_sha256: a7692b1987a16ddc15d0704c1463e5719a0339fc24863b4f12b63f01d476ab75
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-questions-12-free-adobe-reader-asks-me-to-login-and-then-crashes-when
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.21111
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/free-adobe-reader-asks-me-to-login-and-then-crashes-when-i-don-t-1546814
+  parent_title: FREE adobe reader asks me to login and then crashes when I don't
+  report_title: FREE adobe reader asks me to login and then crashes when I don't
+  report_text_excerpt: '...The problem started happening again today. MacOs. Adobe Reader Free Version 2025.001.21111. I try to open any PDF and the app opens a window asking me to login to Adobe. I click the X to close the window and the entire program crashes. The only workaround is...'
+  captured_at: '2026-12-17T00:18:08Z'
+  source_date: '2026-01-27'
+  target_release_date: '2026-01-20'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.21111
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 586c42061ad2486be9475bc8721dce18c231f66f0885b626fb9efcf18b654b23
+  title_dedup_sha256: eb270969dd4687d85da7e48bb54ae0d18b89dd030384ab496aacfcea24cea03d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-21111-adobe-community-bug-report-https-community-adobe-com-bug-reports-31-free-adobe-reader-asks-me-to-login-and-then-crashes-whe
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.21111
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/bug-reports-31/free-adobe-reader-asks-me-to-login-and-then-crashes-when-i-don-t-1546813
+  parent_title: FREE adobe reader asks me to login and then crashes when I don't
+  report_title: FREE adobe reader asks me to login and then crashes when I don't
+  report_text_excerpt: '...The problem started happening again today. MacOs. Adobe Reader Free Version 2025.001.21111. I try to open any PDF and the app opens a window asking me to login to Adobe. I click the X to close the window and the entire program crashes. The only workaround is...'
+  captured_at: '2026-12-17T00:18:08Z'
+  source_date: '2026-01-27'
+  target_release_date: '2026-01-20'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.21111
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 586c42061ad2486be9475bc8721dce18c231f66f0885b626fb9efcf18b654b23
+  title_dedup_sha256: eb270969dd4687d85da7e48bb54ae0d18b89dd030384ab496aacfcea24cea03d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-hevc-codec-won-t-install-mc-enc-hevc-dll-adobeinstalle
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/hevc-codec-won-t-install-mc-enc-hevc-dll-adobeinstalledcodecstier2-process-monitor-proves-premiere-never-even-attempts-the-write-pr-26-3-win-11-every-standard-fix-ruled-out-1630915
+  parent_title: 'HEVC codec won''t install (mc_enc_hevc.dll, AdobeInstalledCodecsTier2): Process Monitor proves Premiere never even attempts the write. Pr 26.3, Win 11. Every standard fix ruled out.'
+  report_title: 'HEVC codec won''t install (mc_enc_hevc.dll, AdobeInstalledCodecsTier2): Process Monitor proves Premiere never even attempts the write. Pr 26.3, Win 11. Every standard fix ruled out.'
+  report_text_excerpt: Posting after an exhaustive diagnosis session with Process Monitor proof, hoping it reaches Premiere engineering. Every standard fix is ruled out and the root cause is inside Adobe's own code. ENVIRONMENT - Windows 11 Home, build 26200 - Premiere Pro 26.3.0, Media Encoder...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-07-07'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 94d9efd333b60f81315fb952c78d74f0893f1849a7cd80e505f285fa6165f43f
+  title_dedup_sha256: d988bdb0939b1580b863954428c852e9d99804c9a08f01affcfa1dbdc24c99cf
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-vs-26-5-read-sony-xavc-50p-start-tim
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-3-vs-26-5-read-sony-xavc-50p-start-timecode-differently-all-sequence-clips-slip-when-a-project-moves-between-versions-1645306
+  parent_title: Premiere Pro 26.3 vs 26.5 read Sony XAVC 50p start timecode differently — all sequence clips slip when a project moves between versions
+  report_title: Premiere Pro 26.3 vs 26.5 read Sony XAVC 50p start timecode differently — all sequence clips slip when a project moves between versions
+  report_text_excerpt: Hello Adobe Premiere Pro team, I am a professional editor. I would like to report a timecode bug that silently damages edited sequences. I need it fixed with a patch. Summary The same project opened in two Premiere Pro versions reads a different start timecode for the same...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-10-06'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f84879862d02c5d620e6f317f7f3913b86a4b637978371c57d7852c617ba1366
+  title_dedup_sha256: b018637135cf1d0f84e98fc0601741419db6c44ca5a88879702a64015eb7e89c
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-dji-hevc-10-bit-4-2-0-footage-freezes-from-the-first-f
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/dji-hevc-10-bit-4-2-0-footage-freezes-from-the-first-frame-in-26-3-appears-in-the-export-as-well-as-the-timeline-fresh-projects-reproduce-it-the-identical-clips-work-perfectly-in-25-6-on-the-same-computer-1633136
+  parent_title: DJI HEVC 10-bit 4:2:0 footage. Freezes from the first frame in 26.3. Appears in the export as well as the timeline. Fresh projects reproduce it. The identical clips work perfectly in 25.6 on the same computer.
+  report_title: DJI HEVC 10-bit 4:2:0 footage. Freezes from the first frame in 26.3. Appears in the export as well as the timeline. Fresh projects reproduce it. The identical clips work perfectly in 25.6 on the same computer.
+  report_text_excerpt: DJI HEVC 10-bit 4:2:0 footage. Freezes from the first frame in 26.3. Appears in the export as well as the timeline. Fresh projects reproduce it. The identical clips work perfectly in 25.6 on the same computer.
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-07-21'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: timeline crash or hang
+  workflow_area: timeline editing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0bdd6885bfa610a4abbc3220538ad648b848dbf83bdf1044c4dfefadc9a47945
+  title_dedup_sha256: 5ad575735293bf379b6aec9783e01611f7bc0f4f085c019899a3a6fb9e176e5f
+  issue_bucket: timeline crash or hang
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-the-premiere-version-26-3-is-causing-issues-with-scale
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/the-premiere-version-26-3-is-causing-issues-with-scale-and-position-when-exporting-and-rendering-videos-1629240
+  parent_title: The Premiere version 26.3 is causing issues with scale and position when exporting and rendering videos
+  report_title: The Premiere version 26.3 is causing issues with scale and position when exporting and rendering videos
+  report_text_excerpt: 'Issue: The Premiere version 26.3 is causing issues with scale and position when exporting and rendering videos, but everything looks fine when I''m in the project and timeline, so the only way I can check for errors is to export a whole video. This only happens with some file...'
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 51e5eb171f8068ac18a29f79ba5ce832a659ace6bc34a0a55cd68da7efe5f9ac
+  title_dedup_sha256: c8e4a2bbe5dcab1ad73bee1a5406fbef5442a5d975529c5a8b393466bd614e9f
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-2-2-freezes-sometimes-all-windows-wh
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-3-2-2-freezes-sometimes-all-windows-when-the-interface-changes-main-thread-stuck-in-accessibility-ui-automation-requests-1653348
+  parent_title: 'Premiere Pro 26.3.2.2 freezes (sometimes all windows) when the interface changes: main thread stuck in accessibility (UI Automation) requests'
+  report_title: 'Premiere Pro 26.3.2.2 freezes (sometimes all windows) when the interface changes: main thread stuck in accessibility (UI Automation) requests'
+  report_text_excerpt: '...project stored outside OneDrive; GPU passed OCCT VRAM and 3D stress tests; no hardware errors in the Windows logs. Question: is this a known issue with UI Automation handling in 26.2/26.3? I can provide the memory dumps if needed. If you send me the link to your post...'
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-10-28'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: interface lag or freezing
+  workflow_area: editing interface
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a229e319ec330f7fc5f71e47e087f0b23b23db9f4638d8f1bfbb294df7789c8a
+  title_dedup_sha256: 8157f86447b76effd277097ef34534b200a86cfb40c3603a4f358c11581c8d67
+  issue_bucket: interface lag or freezing
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-incorrectly-interprets-xbox-game-bar
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-3-incorrectly-interprets-xbox-game-bar-capture-clipchamp-export-h-264-mp4s-as-pixel-aspect-ratio-1-778-1629960
+  parent_title: Premiere Pro 26.3 incorrectly interprets Xbox Game Bar capture & Clipchamp export H.264 MP4s as Pixel Aspect Ratio 1.778
+  report_title: Premiere Pro 26.3 incorrectly interprets Xbox Game Bar capture & Clipchamp export H.264 MP4s as Pixel Aspect Ratio 1.778
+  report_text_excerpt: 'Description: When importing h.264 mp4 files that are from Xbox game bar capture or other h.264 mp4 files that are imported and the exported through Microsoft Clipchamp, it causes them to be stretched/distorted from square pixels to pixel aspect ratio of 1.778. In both the...'
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-06-30'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: beaa2c6bb7c5a283a1e263d2c84ee2d1d666e46b82569ef2555cdcf473ade776
+  title_dedup_sha256: 355bba6dd1d4bb364dea3443bb8844c30b4f247c527906725aceb16f95dfa72b
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-pixel-aspect-ratio-getting-wrongly-interpreted-after-2
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/pixel-aspect-ratio-getting-wrongly-interpreted-after-26-2-and-still-on-26-3-1630083
+  parent_title: Pixel aspect ratio getting wrongly interpreted after 26.2 and still on 26.3
+  report_title: Pixel aspect ratio getting wrongly interpreted after 26.2 and still on 26.3
+  report_text_excerpt: Pixel aspect ratio gets wrongly interpreted on some footage after 26.2 version, i don’t know what triggers but it happens. Please test it with Pr 2025 and Pr 2026 (after 26.2 because 26.0 doesn’t have this bug.) Pixel aspect ratio gets wrongly interpreted as 1.778 and footage...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-06-30'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 13e6ddfc459452c1b9b0d71e6d12a1bd7e0c16a512c050a88f01360bd11ef51f
+  title_dedup_sha256: cb43d1db42f202e243440e36df98ca9b77d96d2dc6908dc7adcc92bae07eb656
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-26-3-creates-new-media-cache-for-every-projec
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-26-3-creates-new-media-cache-for-every-project-1635831
+  parent_title: Premiere 26.3 creates new media cache for every project
+  report_title: Premiere 26.3 creates new media cache for every project
+  report_text_excerpt: I'm experiencing an issue after updating Premiere Pro from version 26.0 to 26.3.2 I have a pretty beefy SFX library with over 1,000 sound effects. Whenever I generate the audio cache for it, it takes around 10 minutes because of how large it is. My workflow has always been to...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-08-07'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 509ec7550fe31f699e7a420b6e3f19f60d4e47c1c5457fa0150232c87f45e986
+  title_dedup_sha256: c1b8f053e0e192ad45de5b7fdf2a39865ca597b4ae91edc5310ae74359e1dd3d
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-video-clips-become-black-with-audio-after-save-reopen
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/video-clips-become-black-with-audio-after-save-reopen-saved-source-in-out-points-are-corrupted-premiere-26-3-macos-1641895
+  parent_title: Video clips become black with audio after save/reopen; saved source In/Out points are corrupted (Premiere 26.3, macOS)
+  report_title: Video clips become black with audio after save/reopen; saved source In/Out points are corrupted (Premiere 26.3, macOS)
+  report_text_excerpt: Issue Some phone-recorded video clips in an edited sequence became completely black while their audio continued to play normally. The timeline had worked normally for several hours. The problem appeared after saving the project, closing Premiere, and reopening it. This was not...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-09-14'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 461e245e1b618fec1ed24139dbae4256c4bd2f70586b272dcd27e00ae51e735a
+  title_dedup_sha256: 67fabb3d37d44783da640caa5ebc096912f5c10f77b134a1309ab7b1454094b9
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-v26-some-mogrts-faulty-but-work-fine-if-impor
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-v26-some-mogrts-faulty-but-work-fine-if-imported-as-aegraphic-1634743
+  parent_title: Premiere v26 - Some MOGRTs faulty, but work fine if imported as .aegraphic
+  report_title: Premiere v26 - Some MOGRTs faulty, but work fine if imported as .aegraphic
+  report_text_excerpt: Premiere Pro v26.3 Apple M4 Pro MacOS Tahoe BBC corporate environment - This requires a fix before BBC can move en masse from v25 to v26. Legacy AE-authored MOGRTs that have worked for years on both Windows and macOS are rendering incorrectly in Premiere Pro 26.3 on macOS. The...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-07-31'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d982a39289e93b36e4b4cf2fbc0851f7cd83fec75df41711d4fedccf716f54ae
+  title_dedup_sha256: 9077455a4d640e2e6e3cd4ffd9c7747124ef55e4ab6b250aa7d7f05e33497d17
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-r3d-red-issues-worked-fine-before-25-6-162918
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-r3d-red-issues-worked-fine-before-25-6-1629180
+  parent_title: Première R3D Red issues, worked fine before 25.6
+  report_title: Première R3D Red issues, worked fine before 25.6
+  report_text_excerpt: Premiere Pro 25.6-26.3 CUDA/R3D Issue (RTX 3090) Up to Premiere Pro 25.5 (version that introduced film impact plugins), RED Komodo and RED V-Raptor footage worked flawlessly on my system. Starting with Premiere Pro 25.6, projects containing RED R3D footage frequently crash or...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c654b8022296e9db3bc00b179bcf8614391bd8eef37c14736061e964deabefa1
+  title_dedup_sha256: 3704afbd0abb07762e0895c11a3bad507e4dda9c44aa3d5197587b43b3916f99
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-freezes-white-screens-on-repeated-ti
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-3-freezes-white-screens-on-repeated-timeline-playback-thread-wait-chain-traced-1634948
+  parent_title: Premiere Pro 26.3 freezes/white-screens on repeated timeline playback thread wait chain traced
+  report_title: Premiere Pro 26.3 freezes/white-screens on repeated timeline playback thread wait chain traced
+  report_text_excerpt: Premiere Pro 25.6 freezes/white-screens on repeated playback of the same timeline section — all threads blocked on single internal thread Premiere Pro repeatedly freezes (Windows "Not Responding" state, playback audio/video continues briefly in background) when rewatching the...
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-08-02'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: application crash or hang
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: da617ca434179d3a90a48fe306037cf775ff14eee46c5016e8c6ab22e4356966
+  title_dedup_sha256: c55a5cb45505b2469a2b07a682bd3db2aaa9c87399725d2fb314f49fa19bd7ba
+  issue_bucket: application crash or hang
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-26-3-exports-random-footage-as-black-gold-pos
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-26-3-exports-random-footage-as-black-gold-posterized-or-inverted-while-titles-and-logos-remain-unaffected-1634331
+  parent_title: Premiere 26.3 exports random footage as black/gold, posterized, or inverted while titles and logos remain unaffected.
+  report_title: Premiere 26.3 exports random footage as black/gold, posterized, or inverted while titles and logos remain unaffected.
+  report_text_excerpt: 'System: Premiere Pro 26.3.0, Build 93 macOS 26.5.2 MacBook Pro with Apple M4 Max and 48 GB memory Approximately 283 GiB of available internal storage Steps to reproduce: Open my approximately four-minute sequence containing video clips with Lumetri Color, plus Premiere-...'
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-07-28'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 87056f7a3b4227c2bc6beb8f5b58c6dcd4fac18b5dbf0cd6a3e621ea35b57062
+  title_dedup_sha256: e468da69dc49db6d5be62de9cebc7db857958f438790f3391811926e0b2398d9
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-export-button-does-nothing-ui-tabs-i
+  product_id: adobe-premiere-pro
+  update_version: '26.3'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-3-export-button-does-nothing-ui-tabs-import-edit-become-unclickable-after-clicking-export-1631531
+  parent_title: Premiere Pro 26.3 Export button does nothing; UI tabs (Import/Edit) become unclickable after clicking Export
+  report_title: Premiere Pro 26.3 Export button does nothing; UI tabs (Import/Edit) become unclickable after clicking Export
+  report_text_excerpt: 'Product/Version: Adobe Premiere Pro 26.3 (regression; works in 26.2 ) OS: Windows (please fill in exact version/build: e.g., Windows 11 23H2 build ____ ) GPU: NVIDIA RTX 6000 Ada Generation NVIDIA Driver: 581.80 Renderer: Mercury Playback Engine GPU Acceleration (CUDA) Steps...'
+  captured_at: '2026-12-17T00:32:29Z'
+  source_date: '2026-07-10'
+  target_release_date: '2026-06-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.3'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5eca2f4b86fe98fba5b960b053531a344f80fd76577e5b2948c3e7aa9805963a
+  title_dedup_sha256: 408a753cb5a2de62a56280bd1777f531ec6adb3dbe713c2cdae1581bac50a8d4
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-5-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-uhd-xavc-intra-class-300-mxf-export-causes-single-fram
+  product_id: adobe-premiere-pro
+  update_version: '26.5'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/uhd-xavc-intra-class-300-mxf-export-causes-single-frame-gray-washed-out-flashes-in-premiere-pro-media-encoder-26-2-26-5-apple-silicon-1660295
+  parent_title: UHD XAVC Intra Class 300 MXF Export Causes Single-Frame Gray/Washed-Out Flashes in Premiere Pro & Media Encoder 26.2 / 26.5 (Apple Silicon)
+  report_title: UHD XAVC Intra Class 300 MXF Export Causes Single-Frame Gray/Washed-Out Flashes in Premiere Pro & Media Encoder 26.2 / 26.5 (Apple Silicon)
+  report_text_excerpt: 'Issue Summary: When exporting UHD (3840x2160) .mov footage to MXF OP1a (XAVC Intra Class 300) in Premiere Pro 26.2 / 26.5 and Adobe Media Encoder (AME) on Apple Silicon (Mac Studio), random single frames appear corrupted as washed-out gray frames, causing brief flashing...'
+  captured_at: '2026-12-17T00:33:19Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.5'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cec1e8a15afc94f89cd3b46bb7ddfc2ecef0c203c12ca643ed9cedd769f18d67
+  title_dedup_sha256: d7083705fbed533b0294837539097ed16c44ed29e9b365adf380180ecd0dff02
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-5-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-vs-26-5-read-sony-xavc-50p-start-tim
+  product_id: adobe-premiere-pro
+  update_version: '26.5'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-3-vs-26-5-read-sony-xavc-50p-start-timecode-differently-all-sequence-clips-slip-when-a-project-moves-between-versions-1645306
+  parent_title: Premiere Pro 26.3 vs 26.5 read Sony XAVC 50p start timecode differently — all sequence clips slip when a project moves between versions
+  report_title: Premiere Pro 26.3 vs 26.5 read Sony XAVC 50p start timecode differently — all sequence clips slip when a project moves between versions
+  report_text_excerpt: Hello Adobe Premiere Pro team, I am a professional editor. I would like to report a timecode bug that silently damages edited sequences. I need it fixed with a patch. Summary The same project opened in two Premiere Pro versions reads a different start timecode for the same...
+  captured_at: '2026-12-17T00:33:19Z'
+  source_date: '2026-10-06'
+  target_release_date: '2026-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.5'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f84879862d02c5d620e6f317f7f3913b86a4b637978371c57d7852c617ba1366
+  title_dedup_sha256: b018637135cf1d0f84e98fc0601741419db6c44ca5a88879702a64015eb7e89c
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-26-5-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-5-home-blocks-all-interaction-for-5-se
+  product_id: adobe-premiere-pro
+  update_version: '26.5'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-26-5-home-blocks-all-interaction-for-5-seconds-on-every-launch-m5-macos-26-6-2-1641254
+  parent_title: 'Premiere Pro 26.5: Home blocks all interaction for ~5 seconds on every launch (M5 / macOS 26.6.2)'
+  report_title: 'Premiere Pro 26.5: Home blocks all interaction for ~5 seconds on every launch (M5 / macOS 26.6.2)'
+  report_text_excerpt: Issue On a MacBook Pro M5 running macOS 26.6.2, Premiere Pro 26.5 displays its Home screen after the splash screen, but all application interaction remains unavailable for approximately five seconds. Recent-project links, buttons and menus cannot be used during this interval....
+  captured_at: '2026-12-17T00:33:19Z'
+  source_date: '2026-09-10'
+  target_release_date: '2026-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.5'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: adb10308949a5b9f56589a04119d0fd5e35302a49229f1fc5dac27e82d1f9d59
+  title_dedup_sha256: f40466ee32b4ed9d059140eee9d7b5523dc3145e3d20048b75ec5b531a940779
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-15-second-home-screen-freeze-in-premiere-pro-stable-26
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/15-second-home-screen-freeze-in-premiere-pro-stable-26-2-27-0-when-adobe-desktop-app-usage-is-opted-out-1658513
+  parent_title: 15-Second Home Screen Freeze in Premiere Pro Stable (26.2–27.0) When Adobe "Desktop App Usage" Is Opted Out
+  report_title: 15-Second Home Screen Freeze in Premiere Pro Stable (26.2–27.0) When Adobe "Desktop App Usage" Is Opted Out
+  report_text_excerpt: Issue Since Premiere 26.2 (still present in 27.0.0.88 ), Stable freezes on launch for 15 seconds total (3 × 5s) — ~5s blank grey Home Screen, then ~10s where Home Screen UI is visible but unclickable. Premiere (Beta) ( 27.1.0.61 ) opens immediately on the exact same PC and...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: application crash or hang
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1540a496164e967acc46bdbef031095d0abdfca2a9961c1f538fb5f9edf0b95a
+  title_dedup_sha256: 32e65e94af2fad3dc666c94f5df366fb39554e87902e38a4159cd598568d3a98
+  issue_bucket: application crash or hang
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-mac-style-modules-browser-fails-to-o
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-27-0-mac-style-modules-browser-fails-to-open-in-color-mode-issue-returns-after-resetting-preferences-1659868
+  parent_title: 'Premiere Pro 27.0 (Mac): Style Modules browser fails to open in Color Mode, issue returns after resetting preferences'
+  report_title: 'Premiere Pro 27.0 (Mac): Style Modules browser fails to open in Color Mode, issue returns after resetting preferences'
+  report_text_excerpt: I'm experiencing a recurring issue with the new Color Mode in Adobe Premiere Pro 2027 (standard release, version 27.0) on macOS. When I open a Style operation and click on Style Modules, nothing happens. The Modules browser fails to open, preventing me from accessing the...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: bb3308107dcc171610e883570154dd9ec816f2894422cf8bb6d23254c465347a
+  title_dedup_sha256: e08713089abb6a3afffa8b9cdf86240907dcb5993ccc878b9f45319047b44490
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-critical-premiere-pro-27-0-native-hevc-importer-exhaus
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/critical-premiere-pro-27-0-native-hevc-importer-exhausts-64-gb-ram-and-freezes-windows-same-footage-works-with-influx-1658471
+  parent_title: 'CRITICAL: Premiere Pro 27.0 Native HEVC Importer Exhausts 64 GB RAM and Freezes Windows — Same Footage Works With Influx'
+  report_title: 'CRITICAL: Premiere Pro 27.0 Native HEVC Importer Exhausts 64 GB RAM and Freezes Windows — Same Footage Works With Influx'
+  report_text_excerpt: 'Critical system-wide memory exhaustion during native HEVC media import in Premiere Pro 27.0 on Windows Severity: Critical — System-wide freeze, forced shutdown, and potential loss of unsaved work. Affected version: Adobe Premiere Pro 2027 (27.0.0 (BUILD 88)) Platform: Windows...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3e3a6611e14672f218052c950c8142f981826097771a84a03bd1bfd3ed6443f8
+  title_dedup_sha256: cec9fa727b7d08c3da05357a35976a3563ec5dca0243d1a2b3b6f2e6ce15652b
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-video-village-mirage-persistent-crashes-in-premiere-pr
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/video-village-mirage-persistent-crashes-in-premiere-pro-27-0-on-apple-silicon-1660030
+  parent_title: Video Village Mirage – Persistent crashes in Premiere Pro 27.0 on Apple Silicon
+  report_title: Video Village Mirage – Persistent crashes in Premiere Pro 27.0 on Apple Silicon
+  report_text_excerpt: Is anyone else experiencing stability issues with Video Village's Mirage plugin in Premiere Pro 2027? I'm experiencing repeated crashes when adjusting the effect. Initially, the crashes appeared to be triggered by keyframing parameters, but they also occur without any...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: application crash or hang
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 90303155496665588441115024cca623d629c6f63579f649efca0e9c628c85e7
+  title_dedup_sha256: e8fb785d5d36727549485dd9457b69f83a414632c67e1fbb391ce231caad43e7
+  issue_bucket: application crash or hang
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-27-0-mac-timeline-right-click-menu-opens-cut
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-27-0-mac-timeline-right-click-menu-opens-cut-off-at-the-bottom-of-the-screen-instead-of-shifting-up-1655539
+  parent_title: 'Premiere 27.0 (Mac): timeline right-click menu opens cut off at the bottom of the screen instead of shifting up'
+  report_title: 'Premiere 27.0 (Mac): timeline right-click menu opens cut off at the bottom of the screen instead of shifting up'
+  report_text_excerpt: Environment - Premiere Pro 27.0.0 (2027), macOS 27.2.1, Apple M5 Max - Main display 2560x1440 (scaled), second display 1920x1080 - Premiere Pro 26.5.2 is installed on the same Mac, with the same preferences Steps to reproduce 1. Open any project with the Timeline in the lower...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-11'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 90b7998e89ceca973a5485544de3f3cc53ef7c2833d6ac13ee64685e7604f343
+  title_dedup_sha256: 497e2ee6e8c9e664d7319ecc5d5bb8864595a984956404a123a907ffd944df37
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-significant-playback-degradation-dur
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-27-0-significant-playback-degradation-during-macos-screen-recording-not-observed-in-27-1-beta-1659167
+  parent_title: Premiere Pro 27.0 — Significant Playback Degradation During macOS Screen Recording, Not Observed in 27.1 Beta
+  report_title: Premiere Pro 27.0 — Significant Playback Degradation During macOS Screen Recording, Not Observed in 27.1 Beta
+  report_text_excerpt: Premiere Pro 27.0 — Significant Playback Degradation During macOS Screen Recording, Not Observed in 27.1 Beta Environment Adobe Premiere Pro 27.0 (production release) Adobe Premiere Pro Beta 27.1.0 (Build 67) macOS Tahoe 26.7.3 MacBook Pro 16-inch Apple M1 Max 64 GB unified...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 44d9c5c2901ec6833c864a9b6fa8f76aba4d4528c6b810106eecbbdfc75fbe31
+  title_dedup_sha256: 6b4f25896d5a39e882108bf766e482de68f068227cebe4253900903ec88b94c0
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-27-0-25-6-3-on-apple-m5-hevc-video-freezes-du
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-27-0-25-6-3-on-apple-m5-hevc-video-freezes-during-2x-playback-audio-continues-1658893
+  parent_title: 'Premiere 27.0 / 25.6.3 on Apple M5: HEVC video freezes during 2x playback, audio continues'
+  report_title: 'Premiere 27.0 / 25.6.3 on Apple M5: HEVC video freezes during 2x playback, audio continues'
+  report_text_excerpt: 'Title: Premiere 27.0 and 25.6.3 (macOS, Apple M5): video freezes a few seconds into 2x playback (L key), shows a frame ~2 minutes ahead – HEVC 8-bit media plays fine at 10x in QuickTime ENVIRONMENT - Computer: MacBook Air 13" (Apple M5), 32 GB unified memory - macOS: Tahoe...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c8c9c77d9b8e189ae6a63834a098ca04fc0cbdb379bdcb2d4a93e52d09329ccd
+  title_dedup_sha256: f2c2e40eb12ff8aed8b6081eb13eac343445f37d0e4aa91e19988b9591329e40
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-27-0-enhance-audio-export-fails-with-unable-t
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-27-0-enhance-audio-export-fails-with-unable-to-create-audio-renderer-error-6-1658680
+  parent_title: 'Premiere 27.0: Enhance Audio export fails with “Unable to create audio renderer” (Error 6)'
+  report_title: 'Premiere 27.0: Enhance Audio export fails with “Unable to create audio renderer” (Error 6)'
+  report_text_excerpt: Environment Premiere Pro 27.0.0 (Build 88), macOS 15.8.1, Apple M1 Max. We saw the short-form export failure on two Macs and a Windows PC. The source is a standalone Premiere project, about 36 MB. Its generated WAVs are stored under Adobe Premiere Pro Captured and Generated....
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-12-01'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: caa616991873092ec87e0fea7bd03faa3e713193b9dfd5cd2d341c6fc6190eea
+  title_dedup_sha256: 03c11c45c2f8c0c9692211a05adc76629918d982626037c23eae576616a5aa14
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-rgb-split-fails-with-error-71009-on-a-built-in-color-m
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/rgb-split-fails-with-error-71009-on-a-built-in-color-matte-in-premiere-27-0-on-apple-m4-1658269
+  parent_title: RGB Split fails with error 71009 on a built-in Color Matte in Premiere 27.0 on Apple M4
+  report_title: RGB Split fails with error 71009 on a built-in Color Matte in Premiere 27.0 on Apple M4
+  report_text_excerpt: Environment Adobe Premiere 27.0.0 Apple M4, macOS 27.2.1 Built-in RGB Split effect, shown as version 27.0.2 in the event details Simplified Chinese UI Steps to reproduce Create a new project without importing any media. Create a 1920 × 1080 Color Matte and place it in a new...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-28'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c547e54e67f325199276731a072032e7316737ebb62613fa4297f6cc6cdcefbb
+  title_dedup_sha256: 4900bf96c50a2f215f246f70f1c994eb9d22834b02bc54b772d48f13e17a906b
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-macos-startup-freezes-90-s-with-a-la
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-27-0-macos-startup-freezes-90-s-with-a-large-installed-font-set-main-thread-stuck-in-fontsamplemanager-createfontsamplesfromfontset-1658068
+  parent_title: 'Premiere Pro 27.0 (macOS): startup freezes ~90 s with a large installed font set — main thread stuck in FontSampleManager::CreateFontSamplesFromFontSet'
+  report_title: 'Premiere Pro 27.0 (macOS): startup freezes ~90 s with a large installed font set — main thread stuck in FontSampleManager::CreateFontSamplesFromFontSet'
+  report_text_excerpt: 'Environment - Adobe Premiere Pro 27.0.0 (build 88), macOS 26.3 (25D125), MacBook Pro Apple M2 Max (Mac14,5), native ARM - About 10,200 font faces active in total: ~5,100 from a cloud font service, ~2,800 macOS system faces, ~1,850 in ~/Library/Fonts, ~400 others - Version 26.x...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-26'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: install issue
+  workflow_area: installation
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6fc7453df5e09d7be14b8debe10db53549573f11934ddfc5418dc891753f06e1
+  title_dedup_sha256: 2a66a25f442aa765b3a3ca807104be8e975daada1e5fdf7eb58f3126b234d51b
+  issue_bucket: install issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-pr-27-0-delete-tracks-drop-down-not-closing-on-click-1
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/pr-27-0-delete-tracks-drop-down-not-closing-on-click-1657890
+  parent_title: PR 27.0 "Delete Tracks" drop down not closing on click
+  report_title: PR 27.0 "Delete Tracks" drop down not closing on click
+  report_text_excerpt: in PR27.0 in the dialogue window of “delete tracks”, when selecting a track option from the drop-down (all empty tracks, or V1 f.e.), the drop down does not close on click. this is usually the case, f.e. when choosing the blend mode or in every other DAW ever, so it’s...
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: Premiere Pro workflow
+  platform: macos
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 37cf30d233ef14e47738c5a0d1d012603cb0b6f45504daeaf5da8cb91e0ae604
+  title_dedup_sha256: 4465d5fa00457a2c929103eaa2cae0c7a61d9150de0f522cf5df032f45b8dc9c
+  issue_bucket: premiere pro workflow
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-background-auto-save-fails-error-1609629691-when-after
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/background-auto-save-fails-error-1609629691-when-after-effects-has-a-dynamic-linked-project-open-1660538
+  parent_title: Background Auto-Save fails (error -1609629691) when After Effects has a Dynamic Linked project open
+  report_title: Background Auto-Save fails (error -1609629691) when After Effects has a Dynamic Linked project open
+  report_text_excerpt: '...next interval. I''ve reproduced this on demand. During the failing period, dynamiclinkmanager Log.txt (in %APPDATA%\Adobe\dynamiclinkmanager\27.0\logs\ ) logged repeated <dvamarshal> SendError: Application not registered errors. Workarounds: close After Effects while editing...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8becc58703e11db854af5209dd841c8c50ad447a904a7a6e85c89fff4b1dde04
+  title_dedup_sha256: 957a60a0359395569895c7dfee327d5d7529a3fdc48493e366995aa3e9376d89
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-in-premiere-pro-2027-the-audio-waveform-display-on-the
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/in-premiere-pro-2027-the-audio-waveform-display-on-the-timeline-looks-noticeably-different-and-inaccurate-when-zoomed-out-compared-to-premiere-pro-2026-1656037
+  parent_title: In Premiere Pro 2027, the audio waveform display on the timeline looks noticeably different and inaccurate when zoomed out compared to Premiere Pro 2026.
+  report_title: In Premiere Pro 2027, the audio waveform display on the timeline looks noticeably different and inaccurate when zoomed out compared to Premiere Pro 2026.
+  report_text_excerpt: 'Title: [Bug] Inaccurate audio waveform rendering when zoomed out in Premiere Pro 2027 (v27.0) Body: Premiere Pro version: 27.0 (2027 release) OS: Windows 11 Issue description: In Premiere Pro 2027, the audio waveform display on the timeline looks noticeably different and...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-13'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9a0ac813608eab0b705778a7b445c61a44fc30a38c9be2227965d2217cd7afd4
+  title_dedup_sha256: fe64fd5b2befcce12f153c02b0436161bd4cf3664797684de248e8bbd07b892a
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-jumps-to-120-gb-of-memory-use-on-a-s
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-27-0-jumps-to-120-gb-of-memory-use-on-a-simple-project-then-crashes-every-time-1657292
+  parent_title: Premiere Pro 27.0 jumps to 120+GB of memory use on a simple project, then crashes every time.
+  report_title: Premiere Pro 27.0 jumps to 120+GB of memory use on a simple project, then crashes every time.
+  report_text_excerpt: 'Premiere Pro 27.0 is crashing every time I use it. MacOS tells me it''s using too much memory — usually 120 GB — and pauses it, won''t resume it and I need to force quit. I have an M1 Max MacBook Pro with 32GB RAM and 270GB free HD space. I''m editing a simple project: one video...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-21'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: application crash or hang
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2d60a9197242b76613303380367fffb5c589b9e23c62a17aec5303523d24ce1e
+  title_dedup_sha256: d77d40ace0032dd161e101c38a1c17cebd9d0c2f617558c98db812308d6d4db2
+  issue_bucket: application crash or hang
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-project-name-reverts-after-save-as-r
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-27-0-project-name-reverts-after-save-as-risk-of-losing-edits-1657079
+  parent_title: 'Premiere Pro 27.0: Project Name Reverts After Save As, Risk of Losing Edits'
+  report_title: 'Premiere Pro 27.0: Project Name Reverts After Save As, Risk of Losing Edits'
+  report_text_excerpt: 'System Information Application: Adobe Premiere Pro 27.0 Operating System: macOS Hardware: Mac Studio (Apple M5 Max, 64 GB RAM) Frequency: Recurring across multiple projects Environment: Professional video editing workflow Summary of the Issue Since upgrading to Premiere Pro...'
+  captured_at: '2026-12-17T00:34:08Z'
+  source_date: '2026-11-19'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: project open/load failure
+  workflow_area: project opening
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 682eecd7e5b1c8da45920aa80f9a0d6c3f3e20319d579dedc9f5ec33943e9c37
+  title_dedup_sha256: 5b627785c4cce6763c3c73c0c4174b749304467bebc6af3eae63936c2a3967a6
+  issue_bucket: project open/load failure
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18517
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18517
+  parent_title: 'Krea2: SIGABRT cuMemFreeAsync CUDA_ERROR_INVALID_VALUE in model_prefetch on first sampling step (fixed by --disable-comfy-compiler)'
+  report_title: 'Krea2: SIGABRT cuMemFreeAsync CUDA_ERROR_INVALID_VALUE in model_prefetch on first sampling step (fixed by --disable-comfy-compiler)'
+  report_text_excerpt: 'Krea2: SIGABRT cuMemFreeAsync CUDA_ERROR_INVALID_VALUE in model_prefetch on first sampling step (fixed by --disable-comfy-compiler) On CUDA, Krea2 sampling aborts the process in the allocator on the first step. `--disable-cuda-graphs` does not help. `--disable-comfy-compiler`...'
+  captured_at: '2026-12-17T00:44:03Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...620.70.06 - L40S 48 GB (default device) + RTX A4500 20 GB, 251 GB RAM - ComfyUI 0.49.0 (`4cd0211e4`; also crashed on `08915eed4`), torch 2.14.1+cu130, Python 3.13.18...'
+  excerpt_norm_sha256: a7e279c900c65e943514af170a9c305bdff7e62f41c06f728b3f2753428c877b
+  title_dedup_sha256: 0583ce04e95b4f8f2c0040667930d387f9a7fbd249ee0b042457f4e1e3f65f01
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18505
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18505
+  parent_title: 'Join Image with Alpha: a 2D [H, W] alpha mask is repeated H times (regression from #13686)'
+  report_title: 'Join Image with Alpha: a 2D [H, W] alpha mask is repeated H times (regression from #13686)'
+  report_text_excerpt: 'Join Image with Alpha: a 2D [H, W] alpha mask is repeated H times (regression from #13686) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-17T00:44:03Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: out of memory
+  workflow_area: GPU and system memory
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...float32 alpha tensor. ``` ### Other Seen on v0.48.0. The code is the same in v0.49.0 and in master (d01a947). Suggested fix: give a 2D mask its batch axis before c...'
+  excerpt_norm_sha256: c5b592d7295db3805412dfc50e6803f9adbd5010146e3fa18a0f1c228a177437
+  title_dedup_sha256: b8111c5cb75f683f30f0f49712459a46c922277b573636258a1d1e5ba0a6de1e
+  issue_bucket: out of memory
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18505
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18505
+  parent_title: 'Join Image with Alpha: a 2D [H, W] alpha mask is repeated H times (regression from #13686)'
+  report_title: 'Join Image with Alpha: a 2D [H, W] alpha mask is repeated H times (regression from #13686)'
+  report_text_excerpt: 'Join Image with Alpha: a 2D [H, W] alpha mask is repeated H times (regression from #13686) ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-17T00:44:03Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: out of memory
+  workflow_area: GPU and system memory
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...B matches the [6183, 6183, 8000] float32 alpha tensor. ``` ### Other Seen on v0.48.0. The code is the same in v0.49.0 and in master (d01a947). Suggested fix: give...'
+  excerpt_norm_sha256: c5b592d7295db3805412dfc50e6803f9adbd5010146e3fa18a0f1c228a177437
+  title_dedup_sha256: b8111c5cb75f683f30f0f49712459a46c922277b573636258a1d1e5ba0a6de1e
+  issue_bucket: out of memory
+  facts_rule_version: v1
+- id: comfyui-0-46-0-github-issue-18524
+  product_id: comfyui
+  update_version: 0.46.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18524
+  parent_title: /free takes minutes on MPS because models are copied to CPU before the cache is dropped
+  report_title: /free takes minutes on MPS because models are copied to CPU before the cache is dropped
+  report_text_excerpt: '/free takes minutes on MPS because models are copied to CPU before the cache is dropped ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists Run with `--disable-all-custom-nodes --whitelist-custom-nodes ComfyUI-GGUF`. ComfyUI-GGUF is only...'
+  captured_at: '2026-12-17T00:44:03Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.46.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.46.0
+  matched_field: report_text
+  matched_context: '...: 3.13.16 (main, Oct 14 2026, 00:55:38) [Clang 23.1.3 ] [INFO] ComfyUI version: 0.46.0 [INFO] comfy-aimdo version: 0.6.0 [INFO] comfy-kitchen version: 0.2.41 [INFO] c...'
+  excerpt_norm_sha256: c897d3d446c4fbe8929ffc788f6f432057dc87445e094ca86c130fae28c13232
+  title_dedup_sha256: d5d9647afb4a707d1a8b31cb850e95e71c10f1778f1b0fe0c8708f45c2d6797b
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638846
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638846
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Feature request (not a bug): native Windows brightness slider for external DDC/CI monitors, still missing on 621.47. Details: [link]'
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-16T23:48:38Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...native Windows brightness slider for external DDC/CI monitors, still missing on 621.47. Details: [link]'
+  excerpt_norm_sha256: 492dfbe6bb8ecc9794c71db5f8929349abd32bb7a550de8ef9b830e9479f5ab2
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638855
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638855
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 4070 Ti black screen on 621.47 (LiveKernelEvent 141) My display went black while I was opening the League of Legends client on Windows 11 with Game Ready driver 621.47. I wasn't in a match. WinDbg confirmed VIDEO_ENGINE_TIMEOUT_DETECTED (0x141) in nvlddmkm.sys, and Windows...
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-17T01:12:29Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: RTX 4070 Ti black screen on 621.47 (LiveKernelEvent 141) My display went black while I was opening the League of...
+  excerpt_norm_sha256: b7383b49f185108839470fece05e9c6c1557032d39a0c1ac8a24e33ef49ebc62
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638700
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638700
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '621.47 (notebook): NvAPI I2C write to an HDMI monitor fails (-1) for several seconds; 581.29 is fine GPU / system: GeForce RTX 4070 Laptop GPU, Lenovo Legion (82WK), Windows 11 Monitor: external LG HDR QHD on HDMI (DDC/CI input switching) Problem: After updating from 581.29...'
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-16T02:51:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '621.47 (notebook): NvAPI I2C write to an HDMI monitor fails (-1) for several seconds;...'
+  excerpt_norm_sha256: 81463c496845f4e010764d182cf41f0f7e625f3bf62a0ab17ca28f98a53e372d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638669
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638669
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with every cell load and are never released, ends in out-of-memory crash. Does not happen with the same driver through Vulkan (DXVK). **System** - GPU: RTX 4090 (24 GB), driver 621.47 (also...'
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-15T22:58:39Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with ev...'
+  excerpt_norm_sha256: a0bf0448a839b9fe48d5cb17e2bafc48945d5216a61f4c3a88cd3b60a663c38f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638621
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638621
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GTX 1660 Ti (Optimus laptop) never enters runtime D3 / stays powered on at idle - regression since 610.91 (591.74 OK) Note: I found this on 610.91 and posted here because this is the current feedback thread. I have not tested 621.47 yet, so I can''t confirm whether it is fixed...'
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-15T18:49:50Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...and posted here because this is the current feedback thread. I have not tested 621.47 yet, so I can''t confirm whether it is fixed in this release. SUMMARY On driver...'
+  excerpt_norm_sha256: 4791c27c8b9f54e21a00d85debf1d4c8101aaea8e4055bcdafc7f8733637f519
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3638611
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638611
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Night light stuck after sleep and toggles don't respond until HDR is toggled – NVIDIA output in YCbCr 4:2:2 MORE DETAILS Environment - Windows 11 Pro 26H2, build 26300.10248 - NVIDIA GeForce RTX 3070 Ti, driver 621.47 (32.0.16.2147) - Intel UHD Graphics 770 also enabled (no...
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-15T18:00:42Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...t - Windows 11 Pro 26H2, build 26300.10248 - NVIDIA GeForce RTX 3070 Ti, driver 621.47 (32.0.16.2147) - Intel UHD Graphics 770 also enabled (no display connected to i...'
+  excerpt_norm_sha256: 6236fdff8777b768634fba10ef8db25ea9b8ea9b2e9a09f1f7187935d9838dbe
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3638669
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638669
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with every cell load and are never released, ends in out-of-memory crash. Does not happen with the same driver through Vulkan (DXVK). **System** - GPU: RTX 4090 (24 GB), driver 621.47 (also...'
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-15T22:58:39Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with every cell...'
+  excerpt_norm_sha256: a0bf0448a839b9fe48d5cb17e2bafc48945d5216a61f4c3a88cd3b60a663c38f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3638855
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638855
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 4070 Ti black screen on 621.47 (LiveKernelEvent 141) My display went black while I was opening the League of Legends client on Windows 11 with Game Ready driver 621.47. I wasn't in a match. WinDbg confirmed VIDEO_ENGINE_TIMEOUT_DETECTED (0x141) in nvlddmkm.sys, and Windows...
+  captured_at: '2026-12-17T01:20:32Z'
+  source_date: '2026-12-17T01:12:29Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...lated the cause. I previously had a black screen during Apex Legends on driver 616.92. Steam logged DXGI_ERROR_DEVICE_RESET during that incident. I submitted NVIDIA...'
+  excerpt_norm_sha256: b7383b49f185108839470fece05e9c6c1557032d39a0c1ac8a24e33ef49ebc62
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638855
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638855
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 4070 Ti black screen on 621.47 (LiveKernelEvent 141) My display went black while I was opening the League of Legends client on Windows 11 with Game Ready driver 621.47. I wasn't in a match. WinDbg confirmed VIDEO_ENGINE_TIMEOUT_DETECTED (0x141) in nvlddmkm.sys, and Windows...
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-17T01:12:29Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: RTX 4070 Ti black screen on 621.47 (LiveKernelEvent 141) My display went black while I was opening the League of...
+  excerpt_norm_sha256: b7383b49f185108839470fece05e9c6c1557032d39a0c1ac8a24e33ef49ebc62
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638846
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638846
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Feature request (not a bug): native Windows brightness slider for external DDC/CI monitors, still missing on 621.47. Details: [link]'
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-16T23:48:38Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...native Windows brightness slider for external DDC/CI monitors, still missing on 621.47. Details: [link]'
+  excerpt_norm_sha256: 492dfbe6bb8ecc9794c71db5f8929349abd32bb7a550de8ef9b830e9479f5ab2
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638700
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638700
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '621.47 (notebook): NvAPI I2C write to an HDMI monitor fails (-1) for several seconds; 581.29 is fine GPU / system: GeForce RTX 4070 Laptop GPU, Lenovo Legion (82WK), Windows 11 Monitor: external LG HDR QHD on HDMI (DDC/CI input switching) Problem: After updating from 581.29...'
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-16T02:51:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '621.47 (notebook): NvAPI I2C write to an HDMI monitor fails (-1) for several seconds;...'
+  excerpt_norm_sha256: 81463c496845f4e010764d182cf41f0f7e625f3bf62a0ab17ca28f98a53e372d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638669
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638669
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with every cell load and are never released, ends in out-of-memory crash. Does not happen with the same driver through Vulkan (DXVK). **System** - GPU: RTX 4090 (24 GB), driver 621.47 (also...'
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-15T22:58:39Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with ev...'
+  excerpt_norm_sha256: a0bf0448a839b9fe48d5cb17e2bafc48945d5216a61f4c3a88cd3b60a663c38f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638621
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638621
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GTX 1660 Ti (Optimus laptop) never enters runtime D3 / stays powered on at idle - regression since 610.91 (591.74 OK) Note: I found this on 610.91 and posted here because this is the current feedback thread. I have not tested 621.47 yet, so I can''t confirm whether it is fixed...'
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-15T18:49:50Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...and posted here because this is the current feedback thread. I have not tested 621.47 yet, so I can''t confirm whether it is fixed in this release. SUMMARY On driver...'
+  excerpt_norm_sha256: 4791c27c8b9f54e21a00d85debf1d4c8101aaea8e4055bcdafc7f8733637f519
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3638611
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638611
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Night light stuck after sleep and toggles don't respond until HDR is toggled – NVIDIA output in YCbCr 4:2:2 MORE DETAILS Environment - Windows 11 Pro 26H2, build 26300.10248 - NVIDIA GeForce RTX 3070 Ti, driver 621.47 (32.0.16.2147) - Intel UHD Graphics 770 also enabled (no...
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-15T18:00:42Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...t - Windows 11 Pro 26H2, build 26300.10248 - NVIDIA GeForce RTX 3070 Ti, driver 621.47 (32.0.16.2147) - Intel UHD Graphics 770 also enabled (no display connected to i...'
+  excerpt_norm_sha256: 6236fdff8777b768634fba10ef8db25ea9b8ea9b2e9a09f1f7187935d9838dbe
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3638669
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638669
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with every cell load and are never released, ends in out-of-memory crash. Does not happen with the same driver through Vulkan (DXVK). **System** - GPU: RTX 4090 (24 GB), driver 621.47 (also...'
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-15T22:58:39Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '[621.47 / 621.40] Skyrim Special Edition (DX11): committed memory and VRAM grow with every cell...'
+  excerpt_norm_sha256: a0bf0448a839b9fe48d5cb17e2bafc48945d5216a61f4c3a88cd3b60a663c38f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3638855
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638855
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 4070 Ti black screen on 621.47 (LiveKernelEvent 141) My display went black while I was opening the League of Legends client on Windows 11 with Game Ready driver 621.47. I wasn't in a match. WinDbg confirmed VIDEO_ENGINE_TIMEOUT_DETECTED (0x141) in nvlddmkm.sys, and Windows...
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-17T01:12:29Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...lated the cause. I previously had a black screen during Apex Legends on driver 616.92. Steam logged DXGI_ERROR_DEVICE_RESET during that incident. I submitted NVIDIA...'
+  excerpt_norm_sha256: b7383b49f185108839470fece05e9c6c1557032d39a0c1ac8a24e33ef49ebc62
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-591-74-nvidia-forum-comment-3638621
+  product_id: nvidia-studio-driver
+  update_version: '591.74'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3638621
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GTX 1660 Ti (Optimus laptop) never enters runtime D3 / stays powered on at idle - regression since 610.91 (591.74 OK) Note: I found this on 610.91 and posted here because this is the current feedback thread. I have not tested 621.47 yet, so I can''t confirm whether it is fixed...'
+  captured_at: '2026-12-17T01:22:38Z'
+  source_date: '2026-12-15T18:49:50Z'
+  target_release_date: '2026-01-05'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '591.74'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '591.74'
+  matched_field: report_text
+  matched_context: '...) never enters runtime D3 / stays powered on at idle - regression since 610.91 (591.74 OK) Note: I found this on 610.91 and posted here because this is the current f...'
+  excerpt_norm_sha256: 4791c27c8b9f54e21a00d85debf1d4c8101aaea8e4055bcdafc7f8733637f519
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197159
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/minecraft-bedrock-game-capture-freezes-when-entering-fullscreen-%E2%80%93-intel-iris-xe.197159/
+  parent_title: Minecraft Bedrock Game Capture freezes when entering fullscreen – Intel Iris Xe
+  report_title: Minecraft Bedrock Game Capture freezes when entering fullscreen – Intel Iris Xe
+  report_text_excerpt: 'F2BR CPU: Intel Core i5-1135G7 GPU: Intel Iris Xe Graphics RAM: 16 GB OS: Windows 11 OBS: 33.0.3 Current GPU Driver: 32.0.101.7092 The problem: Game Capture works perfectly while Minecraft is windowed. However, as soon as I enter fullscreen, the recording freezes. Interestingly:'
+  captured_at: '2026-12-17T01:27:27Z'
+  source_date: '2026-12-16'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: be8833886ec97663f2217bd53c3d24fe28e7ec547bd4f1965c79fb36a4047fa1
+  title_dedup_sha256: 9b2b0c939b31ec239d1cc69bc10348571804f14ffb11098b8da24a7e4f38e397
+  issue_bucket: capture-source issues
+  facts_rule_version: v1

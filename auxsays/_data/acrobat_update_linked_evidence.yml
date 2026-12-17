@@ -30,7 +30,7 @@ reports:
   associated_target_build: 23.001.20143
   associated_update_version: 23.001.20143
   association_basis: release_window_containment
-  captured_at: '2026-09-09T05:45:49Z'
+  captured_at: '2026-12-17T00:04:59Z'
   classification: update_linked
   confirmation_state: not_confirmed
   product_id: adobe-acrobat-pro
