@@ -19,7 +19,7 @@ It reallocates the SAME budget. Per edition and per untargeted run:
   3. Cap: the walk stops after `max_records_per_run()` records (default 10, below the measured mean),
      so Adobe Community requests per run cannot rise: the method's per-record request count is fixed.
   4. Request ceiling and pause: the walk also stops before a record that could take the run's Adobe
-     requests past `max_adobe_requests_per_run()` (30), and consecutive records are at least
+     requests past `max_adobe_requests_per_run()` (40), and consecutive records are at least
      `MIN_RECORD_PAUSE_SECONDS` apart. The order is planned for the walk the ceiling allows
      (`order_cap`), so the retry slots never take the fill's share.
 
@@ -73,12 +73,15 @@ MAX_REQUESTS_PER_RECORD = 5
 # run, rotation or targeted, also stops starting records once the next one could take the edition's
 # Adobe requests for the run past this ceiling. The unvisited records wait for a later run, exactly as
 # a deadline stop leaves them. Configuration can lower it, never raise it.
-DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN = 30
+# Raised from 30 to 40 on 2026-12-17 as an owner-approved trial: 8 records of 5 requests per run instead
+# of 6, which shortens the worst-case revisit of the older records from about 25.5 to about 17 days.
+# To undo, set this back to 30 (or lower it per run with the environment variable below).
+DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN = 40
 MAX_ADOBE_REQUESTS_ENV = "AUXSAYS_ACROBAT_MAX_REQUESTS_PER_RUN"
 # THE PAUSE. Consecutive Acrobat records are at least this far apart, so the requests the faster run
 # keeps are not sent closer together than one record's own searches. Without the CPU gaps a run's
 # average spacing is still denser than before (about 24 s per request on CI instead of 64-77 s); the
-# owner approved that increase in rate, with the per-run volume above held at 30.
+# owner approved that increase in rate, and later the per-run volume above at 40.
 MIN_RECORD_PAUSE_SECONDS = 60.0
 NEVER = float("-inf")
 # A failed primary search older than this is retried ahead of the least-recently-checked fill.

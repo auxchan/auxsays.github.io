@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""The faster Acrobat collector sends no more Adobe requests per run than before, and never sends them closer.
+"""The faster Acrobat collector sends no more Adobe requests per run than its ceiling, and never sends them closer.
 
 With the repeated parses gone, the record cap of 10 would let a run send up to 50 Adobe Community + Algolia
 requests per edition, about five times closer together than CPU time used to space them. The owner's rule
-for these collectors is a slow, polite rate with no increase, so every run, rotation or targeted, now
-  * stops starting records once the next one could take the edition's Adobe requests for the run past 30
-    (the most a recorded run sent), and refuses unsent any request past it (the backstop for the retired
+for these collectors is a slow, polite rate, raised only with their approval (30 per edition per run, then
+40 as an approved trial), so every run, rotation or targeted, now
+  * stops starting records once the next one could take the edition's Adobe requests for the run past 40,
+    and refuses unsent any request past it (the backstop for the retired
     methods, whose cost per record has no fixed bound); the records not reached wait for a later run;
   * waits 60 s before each record that follows one that reached Adobe, never after the last record, through
     the collector module's `time`, which a lock-box replay answers at once.
 
-  Q  the ceiling: its configuration only lowers it; 5-request records stop at 6, 4-request records at 7;
+  Q  the ceiling: its configuration only lowers it; 5-request records stop at 8, 4-request records at 9;
      randomised record costs never exceed it and stop only when the next record could; the retired methods
      are held to it by the backstop; the stop is reported (event and coverage telemetry); the records not
      reached are the ones a deadline stop at the same point leaves, for rotation and targeted runs; the
@@ -60,7 +61,7 @@ _ERRORS: list[str] = []
 P, R = ac.PRO_ID, ac.READER_ID
 NOW = datetime(2026, 12, 16, 12, 0, tzinfo=timezone.utc)
 CAPTURED = "2026-12-16T12:00:00Z"
-CEILING = 30
+CEILING = 40
 LOG: list[tuple[str, object]] = []  # ("req", host) / ("sleep", seconds) / ("record", version), in order
 COST: dict[str, str] = {}  # version -> "hits" (5 requests) / "nohits" (4) / "badtoken" (1)
 CURRENT = {"version": ""}
@@ -254,12 +255,12 @@ def part_q(tmp: Path, module=ac) -> dict:
     out: dict = {}
     print("\n-- Q. the request ceiling --")
     if module is ac:
-        check("Q1 the ceiling is 30 and configuration can only lower it (50, junk, 0, -4 -> 30; 20 -> 20), never "
+        check("Q1 the ceiling is 40 and configuration can only lower it (50, junk, 0, -4 -> 40; 20 -> 20), never "
               "below one record's 5 requests (1, 4 -> 5)",
               rot.max_adobe_requests_per_run({}) == CEILING == rot.DEFAULT_MAX_ADOBE_REQUESTS_PER_RUN
               and [rot.max_adobe_requests_per_run({rot.MAX_ADOBE_REQUESTS_ENV: v})
-                   for v in ("50", "abc", "0", "-4", "20", "1", "4", "5")] == [30, 30, 30, 30, 20, 5, 5, 5])
-    # 5-request records: 6 fit (30), the 7th could take the run to 35.
+                   for v in ("50", "abc", "0", "-4", "20", "1", "4", "5")] == [40, 40, 40, 40, 20, 5, 5, 5])
+    # 5-request records: 8 fit (40), the 9th could take the run to 45.
     LOG.clear()
     records = synthetic(P, 30, "hits")
     with Harness(module, records, tmp=tmp) as h:
@@ -269,16 +270,16 @@ def part_q(tmp: Path, module=ac) -> dict:
     out["five"] = (len(results), adobe_requests(LOG))
     reset_after_return = module._REQUEST_CEILING is None
     if module is ac:
-        check("Q2 5-request records: 6 records, 30 requests, stopped by the ceiling before the cap (10)",
-              len(results) == 6 and adobe_requests(LOG) == 30 and event["stop_reason"] == "request_ceiling"
-              and [row.get("requests") for row in primary(results)] == [5] * 6, f"{len(results)} {adobe_requests(LOG)}")
+        check("Q2 5-request records: 8 records, 40 requests, stopped by the ceiling before the cap (10)",
+              len(results) == 8 and adobe_requests(LOG) == 40 and event["stop_reason"] == "request_ceiling"
+              and [row.get("requests") for row in primary(results)] == [5] * 8, f"{len(results)} {adobe_requests(LOG)}")
         check("Q3 the stop is reported: one acrobat_request_ceiling_stop event (ceiling, sent, records left) and "
               "the coverage telemetry (ceiling, Adobe requests, stop reason)",
-              len(stops) == 1 and stops[0]["ceiling"] == 30 and stops[0]["requests_sent"] == 30
-              and stops[0]["remaining_records"] == 24 and event["request_ceiling"] == 30
-              and event["adobe_requests_total"] == 30 and event["records_per_run_at_ceiling"] == 6
+              len(stops) == 1 and stops[0]["ceiling"] == 40 and stops[0]["requests_sent"] == 40
+              and stops[0]["remaining_records"] == 22 and event["request_ceiling"] == 40
+              and event["adobe_requests_total"] == 40 and event["records_per_run_at_ceiling"] == 8
               and not [e for e in events if e["event"] == "acrobat_record_cap_stop"], str(stops))
-    # 4-request records (no hits): 7 fit (28); the 8th could take the run to 33.
+    # 4-request records (no hits): 9 fit (36); the 10th could take the run to 41.
     LOG.clear()
     records = synthetic(P, 30, "nohits")
     with Harness(module, records, tmp=tmp) as h:
@@ -286,8 +287,8 @@ def part_q(tmp: Path, module=ac) -> dict:
     statuses = {row["status"] for row in primary(results)}
     out["four"] = (len(results), adobe_requests(LOG), statuses)
     if module is ac:
-        check("Q4 4-request records: 7 records, 28 requests; no record is started that could cross 30, so none "
-              "is cut short by the backstop", len(results) == 7 and adobe_requests(LOG) == 28
+        check("Q4 4-request records: 9 records, 36 requests; no record is started that could cross 40, so none "
+              "is cut short by the backstop", len(results) == 9 and adobe_requests(LOG) == 36
               and statuses == {"no_results"}, f"{len(results)} {adobe_requests(LOG)} {statuses}")
     # Randomised costs: never above the ceiling, and the walk stops only when the next record could cross it.
     rng = random.Random(20261216)
@@ -307,7 +308,7 @@ def part_q(tmp: Path, module=ac) -> dict:
             early.append((i, reason, sent, len(results)))
     out["random"] = worst
     if module is ac:
-        check(f"Q5 {runs} runs of randomised record costs: at most 30 requests each (max {worst}), and every stop "
+        check(f"Q5 {runs} runs of randomised record costs: at most 40 requests each (max {worst}), and every stop "
               "is the ceiling with no room for another record, the cap, or the end of the corpus",
               worst <= CEILING and not early, str(early[:3]))
     # The retired methods (re-test flag): a record can cost far more than 5; the backstop refuses the rest unsent.
@@ -323,7 +324,7 @@ def part_q(tmp: Path, module=ac) -> dict:
     out["retired"] = adobe_requests(LOG)
     if module is ac:
         check("Q6 with the retired HTML search re-enabled (over 40 requests a record), the transport still sees at most "
-              "30 Adobe requests: the rest are refused unsent and the method row says why",
+              "40 Adobe requests: the rest are refused unsent and the method row says why",
               adobe_requests(LOG) == CEILING and len(results) == 1 and bool(refused), f"{adobe_requests(LOG)} {len(results)}")
     # Carry-over: the records the ceiling leaves are those a deadline stop at the same point leaves.
     LOG.clear()
@@ -334,7 +335,7 @@ def part_q(tmp: Path, module=ac) -> dict:
     rot.max_adobe_requests_per_run = lambda env=None: 10 ** 6  # no ceiling: the deadline stops it instead
     try:
         with Harness(module, records, tmp=tmp) as h:
-            c2, by_deadline = h.collect(P, _Ctx(budget=_Budget(expire_after=6)))
+            c2, by_deadline = h.collect(P, _Ctx(budget=_Budget(expire_after=8)))
     finally:
         rot.max_adobe_requests_per_run = saved_ceiling
 
@@ -344,7 +345,7 @@ def part_q(tmp: Path, module=ac) -> dict:
     after_ceiling, after_deadline = next_run(by_ceiling), next_run(by_deadline)
     out["carry"] = (visited(by_ceiling), after_ceiling)
     if module is ac:
-        check("Q7 rotation carry-over: the ceiling stop reaches the records a deadline stop after 6 reaches, and the "
+        check("Q7 rotation carry-over: the ceiling stop reaches the records a deadline stop after 8 reaches, and the "
               "next run continues exactly as after that deadline stop (no record repeated)",
               visited(by_ceiling) == visited(by_deadline) and c2.last_coverage["stop_reason"] == "collector_finalize"
               and after_ceiling == after_deadline and not set(after_ceiling) & set(visited(by_ceiling)),
@@ -352,9 +353,9 @@ def part_q(tmp: Path, module=ac) -> dict:
         named = {r.update_version for r in records[:12]}
         with Harness(module, records, tmp=tmp) as h:
             c3, targeted = h.collect(P, _Ctx(target_versions=named))
-        check("Q8 a targeted run keeps its newest-first order and is held to the ceiling too (6 of 12 named)",
+        check("Q8 a targeted run keeps its newest-first order and is held to the ceiling too (8 of 12 named)",
               visited(targeted) == visited([{"version": r.update_version} for r in
-                                            ac._newest_first([r for r in records if r.update_version in named])])[:6]
+                                            ac._newest_first([r for r in records if r.update_version in named])])[:8]
               and c3.last_coverage["stop_reason"] == "request_ceiling" and c3.last_coverage["cap"] is None,
               str(visited(targeted)))
     # Stale failures cannot take the fill's share of a walk the ceiling shortens.
@@ -373,10 +374,10 @@ def part_q(tmp: Path, module=ac) -> dict:
     retried = [v for v in visited(results) if v in due]
     out["fill"] = (len(retried), len(results))
     if module is ac:
-        check("Q9 the order is planned for the 6 records the ceiling allows: 2 recent, 2 stale failures, and the "
-              "fill keeps its 2 (not 4 failures and no fill, as a plan for 10 slots would give)",
-              len(results) == 6 and len(retried) == 2 and rot.order_cap(10, 30) == 6
-              and rot.order_cap(None, 30) is None and rot.order_cap(3, 30) == 3, f"{visited(results)} {retried}")
+        check("Q9 the order is planned for the 8 records the ceiling allows: 2 recent, 3 stale failures, and the "
+              "fill keeps its 3 (not 4 failures and a fill of 2, as a plan for 10 slots would give)",
+              len(results) == 8 and len(retried) == 3 and rot.order_cap(10, 40) == 8
+              and rot.order_cap(None, 40) is None and rot.order_cap(3, 40) == 3, f"{visited(results)} {retried}")
     # Requests to any other host are reported but are not Adobe requests: neither the ceiling nor
     # adobe_requests_total counts them. (The fixture's own requests all go to Adobe hosts.)
     LOG.clear()
@@ -392,9 +393,9 @@ def part_q(tmp: Path, module=ac) -> dict:
     event = collector.last_coverage
     out["other"] = (len(results), event["adobe_requests_total"], event["requests_total"])
     if module is ac:
-        check("Q10 a request to another host is in requests_total only: 6 records, 30 Adobe requests, 36 in all; an "
+        check("Q10 a request to another host is in requests_total only: 8 records, 40 Adobe requests, 48 in all; an "
               "Adobe host with an explicit port is still Adobe, a look-alike host is not",
-              out["other"] == (6, 30, 36) and event["requests_by_host"].get("www.reddit.com") == 6
+              out["other"] == (8, 40, 48) and event["requests_by_host"].get("www.reddit.com") == 8
               and module._is_adobe_host("community.adobe.com:443") and module._is_adobe_host("X.algolia.net:8443")
               and not module._is_adobe_host("adobe.com.example.net") and not module._is_adobe_host("notadobe.com"),
               str(out["other"]))
@@ -443,17 +444,17 @@ def part_p(tmp: Path, module=ac) -> dict:
     out["shape"] = shape
     out["sleeps"] = sleeps
     if module is ac:
-        check("P1 a pause sits between every two records of a run: record, pause, record, ... (5 pauses for 6)",
-              shape == ["record", "sleep"] * 5 + ["record"] and c_pro.last_coverage["record_pauses"] == 5, str(shape))
+        check("P1 a pause sits between every two records of a run: record, pause, record, ... (7 pauses for 8)",
+              shape == ["record", "sleep"] * 7 + ["record"] and c_pro.last_coverage["record_pauses"] == 7, str(shape))
         check("P2 never after the last record: the run's last event is a request of its last record",
-              [k for k, _v in pro_log][-1] == "req" and pro_log[-1][1] and len(pro) == 6, str(pro_log[-3:]))
-        check("P3 each pause is 60 s, and the telemetry says so (60 s configured, 300 s slept over 5 pauses)",
+              [k for k, _v in pro_log][-1] == "req" and pro_log[-1][1] and len(pro) == 8, str(pro_log[-3:]))
+        check("P3 each pause is 60 s, and the telemetry says so (60 s configured, 420 s slept over 7 pauses)",
               set(sleeps) == {60.0} and c_pro.last_coverage["record_pause_seconds"] == 60 == rot.MIN_RECORD_PAUSE_SECONDS
-              and c_pro.last_coverage["record_pause_seconds_total"] == 300.0,
+              and c_pro.last_coverage["record_pause_seconds_total"] == 420.0,
               str(c_pro.last_coverage.get("record_pause_seconds_total")))
         first_reader = next(i for i, (k, v) in enumerate(LOG) if k == "record" and v == reader[0]["version"])
-        check("P4 the first Reader record waits after the last Pro record too (11 pauses over 12 records)",
-              len(sleeps) == 11 and LOG[first_reader - 1][0] == "sleep" and c_reader.last_coverage["record_pauses"] == 6,
+        check("P4 the first Reader record waits after the last Pro record too (15 pauses over 16 records)",
+              len(sleeps) == 15 and LOG[first_reader - 1][0] == "sleep" and c_reader.last_coverage["record_pauses"] == 8,
               f"{len(sleeps)} {LOG[first_reader - 1]}")
     # A record that never reached Adobe does not make the next one wait.
     LOG.clear()
@@ -512,10 +513,10 @@ def part_l(tmp: Path, module=ac, capture=lc) -> dict:
         out[mode] = (collector.last_coverage["record_pauses"], real)
     if module is ac and capture is lc:
         print("\n-- L. a recording sleeps, a replay does not --")
-        check("L1 in a replay the 5 pauses are taken and none really sleeps",
-              out["replay"][0] == 5 and out["replay"][1] == [], str(out["replay"]))
+        check("L1 in a replay the 7 pauses are taken and none really sleeps",
+              out["replay"][0] == 7 and out["replay"][1] == [], str(out["replay"]))
         check("L2 in a recording each pause is a real 60 s sleep",
-              out["record"][0] == 5 and out["record"][1] == [60.0] * 5, str(out["record"]))
+              out["record"][0] == 7 and out["record"][1] == [60.0] * 7, str(out["record"]))
     return out
 
 
@@ -539,28 +540,28 @@ def part_m(tmp: Path) -> None:
     m = variant("if ceiling is not None and sent + rot.MAX_REQUESTS_PER_RECORD > ceiling:", "if False:")
     if applies("M1 no ceiling stop", m):
         o = part_q(tmp, m)
-        check("M1 no ceiling stop: caught by Q2 (5-request records run to the cap and pass 30)",
-              o["five"] != (6, 30), str(o["five"]))
+        check("M1 no ceiling stop: caught by Q2 (5-request records run to the cap and pass 40)",
+              o["five"] != (8, 40), str(o["five"]))
     m = variant("if ceiling is not None and sent + rot.MAX_REQUESTS_PER_RECORD > ceiling:",
                 "if ceiling is not None and sent >= ceiling:")
     if applies("M2 stop only once the ceiling is reached", m):
         o = part_q(tmp, m)
-        check("M2 stop only once the ceiling is reached: caught by Q4 (an 8th record starts and is cut short)",
-              o["four"][:2] != (7, 28) or o["four"][2] != {"no_results"}, str(o["four"]))
+        check("M2 stop only once the ceiling is reached: caught by Q4 (a 10th record starts and is cut short)",
+              o["four"][:2] != (9, 36) or o["four"][2] != {"no_results"}, str(o["four"]))
     m = variant("    _refuse_past_ceiling(url)\n    try:\n        budget.note_request()",
                 "    try:\n        budget.note_request()")
     if applies("M3 no backstop", m):
         o = part_q(tmp, m)
-        check("M3 no backstop: caught by Q6 (the retired search sends past 30)", o["retired"] > CEILING, str(o["retired"]))
+        check("M3 no backstop: caught by Q6 (the retired search sends past 40)", o["retired"] > CEILING, str(o["retired"]))
     m = variant("cap=rot.order_cap(cap, ceiling))", "cap=cap)")
     if applies("M4 the order planned for the cap, not the walk", m):
         o = part_q(tmp, m)
         check("M4 the order planned for 10 slots: caught by Q9 (stale failures take the fill's slots)",
-              o["fill"] != (2, 6), str(o["fill"]))
+              o["fill"] != (3, 8), str(o["fill"]))
     m = variant("self._paused_seconds += _pause_between_records(pause, budget)", "self._paused_seconds += 0.0")
     if applies("M5 no pause", m):
         o = part_p(tmp, m)
-        check("M5 no pause: caught by P1", o["shape"] != ["record", "sleep"] * 5 + ["record"], str(o["shape"]))
+        check("M5 no pause: caught by P1", o["shape"] != ["record", "sleep"] * 7 + ["record"], str(o["shape"]))
     m = variant("            results.append(result)\n",
                 "            results.append(result)\n            _pause_between_records(rot.MIN_RECORD_PAUSE_SECONDS, budget)\n")
     if applies("M6 a pause after every record", m):
@@ -588,12 +589,12 @@ def part_m(tmp: Path) -> None:
     m = variant('"adobe_requests_total": _adobe_requests_sent(),', '"adobe_requests_total": sum(_REQUEST_COUNTS.values()),')
     if applies("M11 adobe_requests_total counts every host", m):
         o = part_q(tmp, m)
-        check("M11 adobe_requests_total counts every host: caught by Q10", o["other"] != (6, 30, 36), str(o["other"]))
+        check("M11 adobe_requests_total counts every host: caught by Q10", o["other"] != (8, 40, 48), str(o["other"]))
     m = variant("    return sum(n for host, n in _REQUEST_COUNTS.items() if _is_adobe_host(host))",
                 "    return sum(_REQUEST_COUNTS.values())")
     if applies("M12 the ceiling counts every host", m):
         o = part_q(tmp, m)
-        check("M12 the ceiling counts every host: caught by Q10 (5 records, not 6)", o["other"][0] != 6, str(o["other"]))
+        check("M12 the ceiling counts every host: caught by Q10 (6 records, not 8)", o["other"][0] != 8, str(o["other"]))
     m = variant("            _set_active_budget(None)\n            _REQUEST_CEILING = None\n",
                 "            _set_active_budget(None)\n")
     if applies("M13 the ceiling is not cleared after collect", m):
