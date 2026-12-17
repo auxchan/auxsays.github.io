@@ -17,8 +17,8 @@ update_version: December updates to the Figma agent
 update_logo_text: FIG
 update_published_at: '2026-12-15T00:00:00.000Z'
 update_last_checked: '2026-12-15T20:17:33Z'
-source_last_checked: '2026-12-16T19:52:56Z'
-official_body_last_checked: '2026-12-16T19:52:56Z'
+source_last_checked: '2026-12-17T03:24:27Z'
+official_body_last_checked: '2026-12-17T03:24:27Z'
 record_last_updated: '2026-12-15T20:17:33Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -69,11 +69,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-15T20:17:33Z'
-  url: https://www.figma.com/release-notes/?title=december-updates-to-the-figma-agent
-  status: captured-from-rss-feed
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-16T02:59:04Z'
   url: https://www.figma.com/release-notes/?title=december-updates-to-the-figma-agent
   status: captured-from-rss-feed
@@ -90,6 +85,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-16T19:52:56Z'
+  url: https://www.figma.com/release-notes/?title=december-updates-to-the-figma-agent
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-17T03:24:27Z'
   url: https://www.figma.com/release-notes/?title=december-updates-to-the-figma-agent
   status: captured-from-rss-feed
   body_captured: true
