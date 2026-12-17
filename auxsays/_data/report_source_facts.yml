@@ -4281,6 +4281,17 @@ facts:
   closed_by_reporter: false
   checked_at: '2026-12-15'
   rule: source-facts-3
+- key: https://github.com/obsproject/obs-studio/issues/14343
+  source: github.com/obsproject/obs-studio
+  state: closed
+  state_reason: not_planned
+  labels: []
+  os: ''
+  crash_log: null
+  form_version: ''
+  closed_by_reporter: false
+  checked_at: '2026-12-17'
+  rule: source-facts-3
 - key: https://github.com/officedev/office-js/issues/5680
   source: github.com/officedev/office-js
   state: open

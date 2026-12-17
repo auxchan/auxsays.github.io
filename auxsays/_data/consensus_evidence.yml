@@ -161036,3 +161036,465 @@ evidence:
   title_dedup_sha256: 04c85baeed12f3c36a9c42ea30b88402afc877666981d81e3db613a6ce0b4e91
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-26-003-22210-helper-process-crashes-on-launch-on-m
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-26-003-22210-helper-process-crashes-on-launch-on-macos-27-2-1-sigabrt-1660774
+  parent_title: Acrobat 26.003.22210 helper process crashes on launch on macOS 27.2.1 (SIGABRT)
+  report_title: Acrobat 26.003.22210 helper process crashes on launch on macOS 27.2.1 (SIGABRT)
+  report_text_excerpt: Acrobat 26.003.22210 helper process crashes on launch on macOS 27.2.1 (SIGABRT) Every time Acrobat Pro opens, its helper process ("Adobe Acrobat Helper") crashes within a second and macOS shows a crash report. The main window keeps working. - Acrobat Pro 26.003.22210 (Apple...
+  captured_at: '2026-12-17T19:18:29Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22210
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e781fa8f68f5da71f2cdcfc6f3ef3048ae863e06cd1572e042a3e4cfa1c0bfbe
+  title_dedup_sha256: cb1b3810e988e806c9f0e2e6e20122a194ef2e7ea9f1bb04f8ccab6a2d27da7d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-21005-adobe-community-bug-report-https-community-adobe-com-questions-9-pdfmofficeaddin-runtime-error-1296051
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.21005
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/pdfmofficeaddin-runtime-error-1296051
+  parent_title: pdfmofficeaddin runtime error
+  report_title: pdfmofficeaddin runtime error
+  report_text_excerpt: pdfmofficeaddin runtime error Hi, I have Acrobat Pro version 2024.002.21005 | 64-bit andMicrosoft 365. In Word the pugin PDFMaker OfficeAddin.dll will not load and the error "There is a runtimeerror occured while loading the COM add-in. I aleready did uninstall Acrobat and the...
+  captured_at: '2026-12-17T19:18:29Z'
+  source_date: '2024-08-23'
+  target_release_date: '2024-08-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.21005
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9213e2b28096241cee1680d791330b57fb10def9054d5997aba57e619d427fc1
+  title_dedup_sha256: 3e4bc71080c7f553f3d679ca656bacd7f9e8a814d60545103869eefaae5c63b5
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20991-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-when-comparing-files-1295440
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20991
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-when-comparing-files-1295440
+  parent_title: Acrobat Crashes when comparing files
+  report_title: Acrobat Crashes when comparing files
+  report_text_excerpt: '...error, old acrobat brings up the error report dialog box (which I have filled in). I have tried this with multiple files and even with two very basic three line files. Version number is 2024.002.20991 (64 Bit), and I am using Windows 10 Business 10.0.19045 Build 19045...'
+  captured_at: '2026-12-17T19:18:29Z'
+  source_date: '2024-08-06'
+  target_release_date: '2024-08-05'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20991
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: af3769358f8b81facd178b35fee7f8c6b66e1471042beefa829133a905226cf9
+  title_dedup_sha256: 637e93f698ba56d86255b840aa53b5c6e995579dbc1851d2c5c4d55b2ab9b307
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20933-adobe-community-bug-report-https-community-adobe-com-questions-35-adobe-sign-crashes-on-macos-14-5-sonoma-20217
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20933
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-35/adobe-sign-crashes-on-macos-14-5-sonoma-20217
+  parent_title: Adobe Sign crashes on MacOS 14.5 Sonoma
+  report_title: Adobe Sign crashes on MacOS 14.5 Sonoma
+  report_text_excerpt: '...hitting escape does cancel whatever it''s trying to do, but I am a law clerk and getting clients signatures fast is a very important part of my job. Running Adobe Acrobat Pro Version 2024.002.20933 (Continuous Release) on a 2021, M1, iMac running macOS Sonoma 14.5...'
+  captured_at: '2026-12-17T19:18:29Z'
+  source_date: '2024-07-24'
+  target_release_date: '2024-07-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20933
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fe2125a568c8b6d001d1a93f536f0fb27a971eb7f2daa1b20c472104a6cc1a4d
+  title_dedup_sha256: 5c56ddd00df134d0e0b2d8031baefd1e3d4e5b88f2626d4be09e4f147456e6b8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20933-adobe-community-bug-report-https-community-adobe-com-questions-9-jump-to-specific-instance-in-search-results-not-working-12
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20933
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/jump-to-specific-instance-in-search-results-not-working-1295077
+  parent_title: Jump to specific instance in search results - not working
+  report_title: Jump to specific instance in search results - not working
+  report_text_excerpt: '...select another instance in the results ." Selecting an instance does not jump to the instance. (Worked as recently as a few months ago, unsure when it stopped working) Is this broken, or is there a settings change I need to adjust? Acrobat Pro version 2024.002.20933'
+  captured_at: '2026-12-17T19:18:29Z'
+  source_date: '2024-07-24'
+  target_release_date: '2024-07-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20933
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5e90cbcb347461deca7968743ecc1e873d77f89b7e87afa2b6c9c62a35220f4c
+  title_dedup_sha256: 8caae2523019ae28a306bac2ed917682bf2ce0432de78fc6668f26b63eae8c11
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-17T19:50:50Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14343
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14343
+  parent_title: 'libobs-metal/libobs-opengl: block-compressed (DXT1/DXT5) textures crash or fail on macOS'
+  report_title: 'libobs-metal/libobs-opengl: block-compressed (DXT1/DXT5) textures crash or fail on macOS'
+  report_text_excerpt: 'NULL, GS_DYNAMIC)` followed by `gs_texture_map` / `gs_texture_unmap`. ### Environment OBS 33.0.3 (the relevant code is identical on current master), macOS on Apple M1 Pro. The GPU supports BC textures (`MTLDevice.supportsBCTextureCompression == true`). ### Expected behavior Creat'
+  captured_at: '2026-12-17T20:27:07Z'
+  source_date: '2026-12-17'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: f0bc803ddccf335066571c9a5b630e9fbd34534e305947905ad8de247fe655b6
+  title_dedup_sha256: 267811f1ed3329d888e67b689b97e08199797cd1752421febb63f76859768da6
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
