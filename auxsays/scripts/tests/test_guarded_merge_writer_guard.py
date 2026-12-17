@@ -201,6 +201,65 @@ def run_suite() -> int:
             raised = True
     check("W1.15 a missing workflow directory raises", raised)
 
+    # The PowerPoint graph commits through the writeback with an allow list held in Python.
+    graph_allow = [p for sc, src, name in wl.PYTHON_WRITERS if sc == "orchestrate_evidence_run.py"
+                   for p in wl.python_allow(src, name)]
+    unowned = [p for p in graph_allow if COLLECT not in lanes.owners(p.replace("*", "x"))]
+    check("W1.16 every path the PowerPoint graph may commit is owned by the collection lane",
+          bool(graph_allow) and not unowned, f"{graph_allow} unowned={unowned}")
+    with tempfile.TemporaryDirectory() as td:
+        d = Path(td)
+        (d / "lane_allow.py").write_text(
+            '"""A lane module."""\nLANE_ALLOW = [\n    "py/owned.yml",  # a comment\n    "py/*.md",\n]\n',
+            encoding="utf-8")
+        (d / "graph.yml").write_text(
+            "name: graph\non: workflow_dispatch\njobs:\n  g:\n    runs-on: ubuntu-latest\n    steps:\n"
+            "      - run: |\n          python auxsays/scripts/lane_graph.py \\\n            --write\n",
+            encoding="utf-8")
+        (d / "jobgroup.yml").write_text(
+            "name: jobgroup\non: workflow_dispatch\njobs:\n  j:\n    runs-on: ubuntu-latest\n"
+            "    concurrency:\n      group: auxsays-main-writeback\n    steps:\n      - run: echo hi\n",
+            encoding="utf-8")
+        (d / "yamlane.yml").write_text(
+            "name: yamlane\non: workflow_dispatch\njobs:\n  y:\n    runs-on: ubuntu-latest\n    steps:\n"
+            "      - run: python auxsays/scripts/lib/automation_writeback.py --message m --allow y/owned.yml\n",
+            encoding="utf-8")
+        syn = wl.writer_lanes(d, python_writers=(("lane_graph.py", d / "lane_allow.py", "LANE_ALLOW"),))
+        check("W1.17 a workflow running a Python-held writeback lane is a writer",
+              ".github/workflows/graph.yml" in syn.workflows, str(sorted(syn.workflows)))
+        check("W1.18 that lane's Python allow list is owned by its workflow",
+              syn.owners("py/owned.yml") == [".github/workflows/graph.yml"]
+              and syn.owners("py/a.md") == [".github/workflows/graph.yml"], str(syn.allow))
+        check("W1.19 a workflow whose JOB is in the main-writeback group is a writer",
+              ".github/workflows/jobgroup.yml" in syn.workflows, str(sorted(syn.workflows)))
+        raised = False
+        try:
+            wl.python_allow(d / "lane_allow.py", "NOT_THERE")
+        except RuntimeError:
+            raised = True
+        check("W1.20 a Python allow list that cannot be found raises", raised)
+        (d / "named.yml").write_text(
+            "name: named\non: workflow_dispatch\njobs:\n  n:\n    runs-on: ubuntu-latest\n    steps:\n"
+            "      - run: ls auxsays/scripts/lib/automation_writeback.py.bak\n", encoding="utf-8")
+        raised = False
+        try:
+            wl.writer_lanes(d, python_writers=())
+        except ValueError:
+            raised = True
+        check("W1.21 a writeback named in a command but not invoked raises (never read as 'no lane')", raised)
+    # Every Python caller of the writeback is registered, so none holds an allow list the gate misses.
+    scripts = (ROOT / "scripts").resolve()
+    if str(scripts) not in sys.path:
+        sys.path.insert(0, str(scripts))
+    from lib.production_sources import iter_production_sources  # noqa: PLC0415
+    registered = {Path(s).resolve().relative_to(scripts).as_posix() for _sc, s, _n in wl.PYTHON_WRITERS}
+    registered.add(wl.WRITEBACK_LIB.resolve().relative_to(scripts).as_posix())
+    callers = sorted(src.script_rel for src in iter_production_sources(
+        "**/*.py", expect=("lib/automation_writeback.py", "orchestrate_evidence_run.py"))
+        if src.script_rel not in registered and "run_writeback(" in src.text)
+    check("W1.22 no unregistered module calls the writeback from Python",
+          callers == [] and len(registered) == 2, f"{callers} {sorted(registered)}")
+
     def gate(client, merge=True):
         return gm.guarded_merge(client, NUMBER, do_merge=merge, sleep=NO_SLEEP, lanes=lanes)
 
@@ -275,6 +334,30 @@ def run_suite() -> int:
     check("W2.19 a red pull request is told about the red first",
           not v.allowed and v.code == "run_not_success", v.render())
 
+    v, _ = gate(Client([f(DAVINCI_RECORD)], [[{"id": 7, "status": "in_progress"}]]))
+    check("W2.20 a running run that names no workflow counts as a writer (fail-closed)",
+          not v.allowed and v.code == "writer_run_in_flight", v.render())
+
+    # A pull request that also needs (and has) a protected lock-box validation is allowed by its own
+    # branch of decide(); the writer refusal must come before it.
+    validator_sha = "e" * 40
+    validated = {"id": 42, "path": gm.LOCKBOX_WORKFLOW_PATH, "event": gm.LOCKBOX_EVENT,
+                 "head_branch": gm.LOCKBOX_BRANCH, "display_title": gm.lockbox_title(NUMBER, HEAD),
+                 "created_at": "2026-01-02T00:00:00Z", "head_sha": validator_sha,
+                 "triggering_actor": {"login": gm.LOCKBOX_DISPATCHER}, "actor": {"login": gm.LOCKBOX_DISPATCHER},
+                 "status": "completed", "conclusion": "success"}
+    box = gm.LockboxView(required=True, why="a module is locked", runs=(validated,),
+                         created_at="2026-01-01T00:00:00Z", bundle_now=("trust", "data"),
+                         bundle_at={validator_sha: ("trust", "data")},
+                         jobs_of={42: {gm.LOCKBOX_DISCLOSURE_JOB: "success"}})
+    v = gm.decide(pr(), HEAD, [ci()], number=NUMBER, lockbox=box, writers=None)
+    check("W2.21 control: that lock-box view alone allows the merge",
+          v.allowed and v.code == "required_ci_and_lockbox_success_for_current_head", v.render())
+    busy = gm.WriterView(data_paths=((DAVINCI_RECORD, (COLLECT,)),), runs=(wrun(),))
+    v = gm.decide(pr(), HEAD, [ci()], number=NUMBER, lockbox=box, writers=busy)
+    check("W2.22 a lock-box-validated data change is still refused while a writer runs",
+          not v.allowed and v.code == "writer_run_in_flight", v.render())
+
     print("=" * 92)
     print("W3  renames and deletions (a rename's old path counts)")
     print("=" * 92)
@@ -332,7 +415,10 @@ def run_suite() -> int:
 
     def runs_of(path):
         status = path.split("status=")[1].split("&")[0]
-        return {"total_count": 1, "workflow_runs": [wrun(status=status, rid=hash(status) % 1000)]}
+        # A distinct, deterministic id per status (hash() is salted per process, and two equal ids
+        # would be deduplicated into one run).
+        rid = 100 + gm.WRITER_RUN_STATUSES.index(status)
+        return {"total_count": 1, "workflow_runs": [wrun(status=status, rid=rid)]}
     api = Api({"actions/runs?": runs_of})
     got = api.writer_runs()
     asked = [p.split("status=")[1].split("&")[0] for p in api.paths]
@@ -357,6 +443,8 @@ def run_suite() -> int:
     check("W5.7 a run list with no total raises", raised)
     api = Api({"actions/runs?": {"total_count": 1, "workflow_runs": [wrun(rid=9)]}})
     check("W5.8 a run seen under two statuses is counted once", len(api.writer_runs()) == 1)
+    api = Api({"actions/runs?": {"total_count": 2, "workflow_runs": [{"status": "queued"}, {"status": "queued"}]}})
+    check("W5.9 runs without an id are never merged into one another", len(api.writer_runs()) == 10)
 
     print("=" * 92)
     print("W6  a derivation failure is never a pass")

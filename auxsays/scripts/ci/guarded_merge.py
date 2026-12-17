@@ -53,6 +53,10 @@ the gate refuses and names the run; retry once it has finished. A pull request t
 writer-owned path never asks for the run list and is unaffected. When the run list cannot be read
 for a pull request that does (or whose file list is incomplete), the gate refuses. The writer set
 and the owned paths are derived from the workflow files (lib/writer_lanes.py), not copied here.
+Residuals: the lanes are read from the checkout this script runs from, not from main, so run it
+from an up-to-date main checkout (a stale tree, or a branch that edits a writer's `--allow`, is
+judged by its own view of the lanes). The derivation needs PyYAML; without it every pull request
+exits 2 (an error, never an allow).
 """
 from __future__ import annotations
 
@@ -257,7 +261,8 @@ class GhClient:
             if not isinstance(total, int) or total > len(batch):
                 raise RuntimeError(f"{status} run list truncated: {len(batch)} of {total} returned")
             for r in batch:
-                runs.setdefault(r.get("id"), r)
+                rid = r.get("id")  # a run with no id is never merged into another one
+                runs.setdefault(rid if rid is not None else ("no id", len(runs)), r)
         return list(runs.values())
 
     def merge(self, number: int, head_sha: str, method: str) -> dict:
@@ -520,8 +525,10 @@ def writer_view(client, pr: dict, lanes, files: list[dict], files_error: str = "
     except Exception as exc:  # never "no writer is running"
         return WriterView(data_paths=data, paths_complete=complete, paths_error=paths_error,
                           runs=None, runs_error=str(exc)[:200] or exc.__class__.__name__)
+    # A run that names no workflow path could be a writer: it counts as one (a change in the API's
+    # shape must refuse, not wave a data change through).
     mine = tuple(r for r in listed
-                 if (r.get("path") or "") in lanes.workflows
+                 if (not r.get("path") or r.get("path") in lanes.workflows)
                  and (r.get("status") or "").lower() in NON_TERMINAL)
     return WriterView(data_paths=data, paths_complete=complete, paths_error=paths_error, runs=mine)
 

@@ -12,11 +12,16 @@ Nothing here is a hand copy. The writer set and the owned paths are derived on e
     shared main-writeback concurrency group;
   * an OWNED path is anything matched by an `--allow` of a writeback invocation, as the writeback's
     own argument parser reads it (comments stripped quote-aware, continuations joined, shlex-split),
-    and matched with the writeback's own path matcher.
+    and matched with the writeback's own path matcher;
+  * a lane that calls the writeback from Python (PYTHON_WRITERS: the PowerPoint graph) holds its
+    allow list in that module. A workflow that runs such a script is a writer, and the list is read
+    from the module's source (never imported), so it is derived the same way.
 A workflow file that cannot be read or parsed raises: an unreadable lane is never "no lane".
+The lanes are read from THIS checkout's workflow files, not from main's.
 """
 from __future__ import annotations
 
+import ast
 import importlib.util
 import re
 import shlex
@@ -29,6 +34,11 @@ WRITER_GROUP = "auxsays-main-writeback"
 WRITEBACK_LIB = Path(__file__).resolve().parent / WRITEBACK_SCRIPT
 DEFAULT_WORKFLOWS = Path(__file__).resolve().parents[3] / ".github" / "workflows"
 WORKFLOW_PREFIX = ".github/workflows/"
+SCRIPTS_DIR = Path(__file__).resolve().parents[1]
+# (script a workflow runs, its source, the module-level list it passes to the writeback as --allow)
+PYTHON_WRITERS = (
+    ("orchestrate_evidence_run.py", SCRIPTS_DIR / "orchestrate_evidence_run.py", "POWERPOINT_ALLOW"),
+)
 
 
 @dataclass(frozen=True)
@@ -113,6 +123,21 @@ def writeback_argvs(doc: dict, script: str = WRITEBACK_SCRIPT) -> list[list[str]
     return found
 
 
+def python_allow(source: Path, name: str) -> list[str]:
+    """The literal list of strings bound to ``name`` at the top of ``source``, read without importing
+    it. Missing, not a literal, empty or not all strings: raises."""
+    tree = ast.parse(Path(source).read_text(encoding="utf-8"), filename=str(source))
+    for node in tree.body:
+        targets = node.targets if isinstance(node, ast.Assign) else (
+            [node.target] if isinstance(node, ast.AnnAssign) and node.value is not None else [])
+        if any(isinstance(t, ast.Name) and t.id == name for t in targets):
+            value = ast.literal_eval(node.value)
+            if not isinstance(value, (list, tuple)) or not value or not all(isinstance(v, str) for v in value):
+                raise RuntimeError(f"{Path(source).name}: {name} is not a non-empty list of paths")
+            return [v.replace("\\", "/") for v in value]
+    raise RuntimeError(f"{Path(source).name}: no top-level {name}")
+
+
 def _group(doc: dict, job: dict | None = None) -> str:
     conc = (job if job is not None else doc).get("concurrency")
     if isinstance(conc, dict):
@@ -120,7 +145,7 @@ def _group(doc: dict, job: dict | None = None) -> str:
     return str(conc or "").strip()
 
 
-def writer_lanes(workflows_dir: Path = DEFAULT_WORKFLOWS) -> WriterLanes:
+def writer_lanes(workflows_dir: Path = DEFAULT_WORKFLOWS, python_writers=PYTHON_WRITERS) -> WriterLanes:
     import yaml  # the gate's only third-party import, and only here
 
     parser = _load_writeback().build_parser()
@@ -144,6 +169,10 @@ def writer_lanes(workflows_dir: Path = DEFAULT_WORKFLOWS) -> WriterLanes:
                 raise RuntimeError(f"{path.name}: unparseable writeback arguments") from exc
             writers.add(rel)
             allow.extend((rel, a.replace("\\", "/")) for a in args.allow)
+        for script, source, name in python_writers:
+            if writeback_argvs(doc, script):
+                writers.add(rel)
+                allow.extend((rel, p) for p in python_allow(source, name))
     if not allow:
         raise RuntimeError(f"no writeback --allow found under {workflows_dir}")
     return WriterLanes(workflows=frozenset(writers), allow=tuple(sorted(set(allow))))
