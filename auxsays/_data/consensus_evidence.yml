@@ -159841,3 +159841,687 @@ evidence:
   title_dedup_sha256: 9b170d20dfa139e648bf8478b6f6b294a6465d4e73fa45f8d25869fa8ce4e2d7
   issue_bucket: install/update failure
   facts_rule_version: v1
+- id: acrobat-20-013-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-double-click-doesn-t-open-pdf-on-the-2nd-file-1255568
+  product_id: adobe-acrobat-pro
+  update_version: 20.013.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/double-click-doesn-t-open-pdf-on-the-2nd-file-1255568
+  parent_title: Double Click Doesn't Open PDF on the 2nd file
+  report_title: Double Click Doesn't Open PDF on the 2nd file
+  report_text_excerpt: Double Click Doesn't Open PDF on the 2nd file Hi there, I couldn't open the 2nd PDF file via double click recently. I'm able to open the 2nd PDF file via drag and drop or File menu > Open in Acrobat Pro. i'm using Adobe Acrobat Pro DC version 2020.013.20074. Help!
+  captured_at: '2026-12-17T05:04:32Z'
+  source_date: '2021-01-27'
+  target_release_date: '2020-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.013.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6dc32cab01bac2b350afad70933d765d013655c3cf76218950d90bca42a3c1ca
+  title_dedup_sha256: 2e3cc2c1808b9cc0bfe878ef9e9fbba36ea1fa46c52cbdf5ffcc3f9d858aa06e
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-013-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-2020-013-20074-keeps-crashing-1255066
+  product_id: adobe-acrobat-pro
+  update_version: 20.013.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-2020-013-20074-keeps-crashing-1255066
+  parent_title: adobe acrobat dc 2020.013.20074 keeps crashing
+  report_title: adobe acrobat dc 2020.013.20074 keeps crashing
+  report_text_excerpt: adobe acrobat dc 2020.013.20074 keeps crashing Adobe Acrobat DC v. 2020.013.20074 keeps crashing soon after starting, with or without an open file. it starts up fine, but closes at approximately 30 seconds. I've tried disabling 'fast find' feature and it does not provide...
+  captured_at: '2026-12-17T05:04:32Z'
+  source_date: '2021-01-12'
+  target_release_date: '2020-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.013.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 793db237af0527bca96acf6dc7daacf9fd3d56a778203b89dbd0853a241ee104
+  title_dedup_sha256: 72f4011d4db8ea9ae9addc9532040f5bfd849e4e57be4d41a664c9ecea9b685a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20121-adobe-community-bug-report-https-community-adobe-com-questions-9-constant-crashing-in-acrobat-pro-dc-for-mac-2024-003-20121
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20121
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/constant-crashing-in-acrobat-pro-dc-for-mac-2024-003-20121-1297482
+  parent_title: Constant crashing in Acrobat Pro DC for Mac 2024.003.20121
+  report_title: Constant crashing in Acrobat Pro DC for Mac 2024.003.20121
+  report_text_excerpt: Constant crashing in Acrobat Pro DC for Mac 2024.003.20121 Hello, until recently, my Acrobat Pro installation crashes every time I open a PDF file. It functions marginally well with small PDFs, but larger ones cause the application to crash. Before crashing, it displays a...
+  captured_at: '2026-12-17T05:04:32Z'
+  source_date: '2024-10-10'
+  target_release_date: '2024-09-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.003.20121
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9cb2338ee0bd4eeaef72823298a097be1eae6416510e53161a52bebeef4c77d8
+  title_dedup_sha256: f818c5a7da3e6223f035c55ebaeb8f7a8428b1dd3d2c2ae64b28fd70dcbd7d8e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-008-20082-adobe-community-bug-report-https-community-adobe-com-questions-27-unable-to-add-text-with-fill-sign-616255
+  product_id: adobe-acrobat-reader
+  update_version: 15.008.20082
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-27/unable-to-add-text-with-fill-sign-616255
+  parent_title: Unable to add text with Fill & Sign
+  report_title: Unable to add text with Fill & Sign
+  report_text_excerpt: Unable to add text with Fill & Sign I recently upgraded to Reader DC Ver 2015.008.20082. I'm running Windows 7 Home Premium SP1 64-bit OS. Prior to upgrading(Adobe XI), I was able to open PDF documents and use Fill & Sign to add information. However, since the upgrade when I...
+  captured_at: '2026-12-17T05:15:04Z'
+  source_date: '2015-09-24'
+  target_release_date: '2015-07-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.008.20082
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a353281c1461084c36d37d7835d992713b93f38455748d406f46ea25317ce806
+  title_dedup_sha256: 518e295b14b3ff4f91a111be84e90e3b769d7bdb270148fb6fd3542f1909fdf7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-17T05:37:16Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
