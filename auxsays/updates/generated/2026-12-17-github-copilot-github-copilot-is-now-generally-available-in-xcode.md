@@ -18,8 +18,8 @@ update_version: GitHub Copilot is now generally available in Xcode
 update_logo_text: GIT
 update_published_at: '2026-12-17T01:09:56Z'
 update_last_checked: '2026-12-17T03:25:10Z'
-source_last_checked: '2026-12-17T15:06:27Z'
-official_body_last_checked: '2026-12-17T15:06:27Z'
+source_last_checked: '2026-12-17T22:00:08Z'
+official_body_last_checked: '2026-12-17T22:00:08Z'
 record_last_updated: '2026-12-17T03:25:10Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -88,6 +88,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-17T15:06:27Z'
+  url: https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-17T22:00:08Z'
   url: https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/
   status: captured-from-rss-feed
   body_captured: true

@@ -17,9 +17,9 @@ update_version: TypeSafe Jev 1.16.0 Now Available in AI Gateway
 update_logo_text: NET
 update_published_at: '2026-12-17T00:00:00Z'
 update_last_checked: '2026-12-17T15:06:36Z'
-source_last_checked: '2026-12-17T15:06:36Z'
-official_body_last_checked: '2026-12-17T15:06:36Z'
-record_last_updated: '2026-12-17T15:06:36Z'
+source_last_checked: '2026-12-17T22:00:40Z'
+official_body_last_checked: '2026-12-17T22:00:40Z'
+record_last_updated: '2026-12-17T22:00:40Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -76,6 +76,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-17T22:00:40Z'
+  url: https://www.netlify.com/changelog/typesafe-jev-1-16-0-ai-gateway/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 17, 2026 TypeSafe Jev 1.16.0 Now Available in AI Gateway ai gateway\
   \ ai TypeSafe’s Jev 1.16.0 model is now available through Netlify’s AI Gateway with zero configuration required. It’s TypeSafe’s\
   \ first long-term support (LTSafe) model: TypeSafe supports it through at least December 16, 2028, and gives at least 12\
@@ -92,9 +97,10 @@ official_patch_notes_body: "← All changelog entries December 17, 2026 TypeSafe
   \ bug: null,\x7F feature: null,\x7F question: null,\x7F }),\x7F },\x7F });\x7F\x7F return Response.json(response);\x7F};\"\
   >\n Jev 1.16.0 is also available across Scheduled Functions, Background Functions, and Edge Functions. You get automatic\
   \ access to Netlify’s caching, rate limiting, and authentication infrastructure.\n\n\n Learn more in the AI Gateway documentation\
-  \ and the TypeSafe documentation .\n\n\n Previous: December 16, 2026 Sign in to Netlify with Claude Next: December 17, 2026\
-  \ Meta’s Muse Image 2 Now Available in AI Gateway Changelog\n\n Every Netlify release, in your inbox One short email when\
-  \ something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ and the TypeSafe documentation .\n\n\n Previous: December 17, 2026 Updates to our Self-Serve Subscription Agreement and\
+  \ Privacy Statement Next: December 17, 2026 Meta’s Muse Image 2 Now Available in AI Gateway Follow the changelog Email\n\
+  \n The Netlify newsletter: a recap of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign UTM\
+  \ Content UTM Medium UTM Source UTM Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---

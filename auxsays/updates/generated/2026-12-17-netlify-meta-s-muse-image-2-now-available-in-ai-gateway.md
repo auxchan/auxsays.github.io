@@ -17,9 +17,9 @@ update_version: Meta’s Muse Image 2 Now Available in AI Gateway
 update_logo_text: NET
 update_published_at: '2026-12-17T00:00:00Z'
 update_last_checked: '2026-12-17T15:06:36Z'
-source_last_checked: '2026-12-17T15:06:36Z'
-official_body_last_checked: '2026-12-17T15:06:36Z'
-record_last_updated: '2026-12-17T15:06:36Z'
+source_last_checked: '2026-12-17T22:00:40Z'
+official_body_last_checked: '2026-12-17T22:00:40Z'
+record_last_updated: '2026-12-17T22:00:40Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -76,6 +76,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-17T22:00:40Z'
+  url: https://www.netlify.com/changelog/meta-muse-image-2-ai-gateway/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 17, 2026 Meta’s Muse Image 2 Now Available in AI Gateway ai gateway\
   \ ai Meta’s Muse Image 2 model is now available through Netlify’s AI Gateway with zero configuration required. Use muse-image-2.0\
   \ for generating and editing images from text and up to 10 input images, with clean lettering and people and products that\
@@ -88,8 +93,9 @@ official_patch_notes_body: "← All changelog entries December 17, 2026 Meta’s
   };\">\n Muse Image 2 also works in Scheduled Functions, Background Functions, and Edge Functions, with Netlify’s caching,\
   \ rate limiting, and authentication infrastructure available automatically.\n\n\n Learn more in the AI Gateway documentation\
   \ and explore the model on Meta’s developer site .\n\n\n Previous: December 17, 2026 TypeSafe Jev 1.16.0 Now Available in\
-  \ AI Gateway Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\n\n Email address\
-  \ Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ AI Gateway Next: December 17, 2026 Agent Runners can configure, troubleshoot, and manage more Follow the changelog Email\n\
+  \n The Netlify newsletter: a recap of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign UTM\
+  \ Content UTM Medium UTM Source UTM Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
