@@ -17,8 +17,8 @@ update_version: Sign in to Netlify with Claude
 update_logo_text: NET
 update_published_at: '2026-12-16T00:00:00Z'
 update_last_checked: '2026-12-16T19:53:35Z'
-source_last_checked: '2026-12-17T03:25:33Z'
-official_body_last_checked: '2026-12-17T03:25:33Z'
+source_last_checked: '2026-12-17T07:52:09Z'
+official_body_last_checked: '2026-12-17T07:52:09Z'
 record_last_updated: '2026-12-16T19:53:35Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -77,6 +77,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-17T03:25:33Z'
+  url: https://www.netlify.com/changelog/2026-12-16-sign-in-with-claude/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-17T07:52:09Z'
   url: https://www.netlify.com/changelog/2026-12-16-sign-in-with-claude/
   status: captured-from-official-html
   body_captured: true
