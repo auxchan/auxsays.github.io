@@ -159810,3 +159810,34 @@ evidence:
   title_dedup_sha256: 9b2b0c939b31ec239d1cc69bc10348571804f14ffb11098b8da24a7e4f38e397
   issue_bucket: capture-source issues
   facts_rule_version: v1
+- id: acrobat-20-005-30763-adobe-community-bug-report-https-community-adobe-com-questions-9-errors-when-importing-security-settings-file-on-different
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30763
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/errors-when-importing-security-settings-file-on-different-systems-1301327
+  parent_title: Errors when importing security settings file on different systems
+  report_title: Errors when importing security settings file on different systems
+  report_text_excerpt: '...trusted root certificates from Adobe". The file was created with Adobe Acrobat Pro 2020.005.30763. When attempting to import the file on other systems, it occasionally fails with the message "Security settings update failed." It''s unclear where this error originates....'
+  captured_at: '2026-12-17T03:46:44Z'
+  source_date: '2025-03-27'
+  target_release_date: '2025-03-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.005.30763
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 92d4157d898c844cc433824e4c2addeea96b36754fa54921e9ac44837477cc8c
+  title_dedup_sha256: 9b170d20dfa139e648bf8478b6f6b294a6465d4e73fa45f8d25869fa8ce4e2d7
+  issue_bucket: install/update failure
+  facts_rule_version: v1

@@ -5191,7 +5191,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30730
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/script-error-when-signing-into-new-installation-of-acrobat-1297946
+  reason: missing_exact_patch_version_match
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30748
   target_build: ''
@@ -5201,7 +5211,17 @@ rejections:
   reason: wrong_product
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30748
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2020-is-not-printing-the-entire-pdf-1300016
+  reason: not_a_real_issue_report
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30748
   target_build: ''
@@ -5211,7 +5231,27 @@ rejections:
   reason: wrong_product
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30748
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-v-2020-005-30748-1299253
+  reason: not_a_real_issue_report
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30748
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/auto-tag-in-adobe-acrobat-adding-random-brackets-1299057
+  reason: missing_exact_patch_version_match
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30748
   target_build: ''
@@ -5221,7 +5261,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30748
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/text-starts-overlapping-when-scrolling-down-a-page-1299378
+  reason: not_a_real_issue_report
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30763
   target_build: ''
@@ -5231,7 +5281,27 @@ rejections:
   reason: wrong_product
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30763
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-617/end-user-is-stuck-in-the-signin-enter-sn-loop-565874
+  reason: missing_product_attribution
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30763
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-producing-erroneous-file-links-when-converting-html-href-to-pdf-1300999
+  reason: missing_exact_patch_version_match
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30763
   target_build: ''
@@ -5241,7 +5311,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30763
   target_build: ''
@@ -5251,7 +5321,7 @@ rejections:
   reason: wrong_product
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30774
   target_build: ''
@@ -5261,7 +5331,7 @@ rejections:
   reason: wrong_product
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30774
   target_build: ''
@@ -5271,7 +5341,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30774
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-configure-adobe-pro-2020-preferences-use-file-name-1303686
+  reason: missing_product_attribution
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30774
   target_build: ''
@@ -5281,7 +5361,37 @@ rejections:
   reason: wrong_product
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30774
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/transfer-adobe-acrobat-pro-2020-license-to-another-laptop-1303861
+  reason: not_a_real_issue_report
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30774
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/what-version-of-acrobat-to-install-on-new-macbook-air-1303065
+  reason: not_a_real_issue_report
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30774
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/with-creative-cloud-why-do-i-still-have-adobe-acrobat-standard-2020-1304318
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30803
   target_build: ''
@@ -5291,7 +5401,27 @@ rejections:
   reason: missing_product_attribution
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30803
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/object-properties-grayed-out-on-elements-in-content-panel-unable-to-edit-tags-or-content-1304688
+  reason: missing_exact_patch_version_match
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30838
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-perpetual-sofware-1659269
+  reason: not_a_real_issue_report
+  run_id: 49970307347-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30838
   target_build: ''
@@ -5301,7 +5431,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30838
   target_build: ''
