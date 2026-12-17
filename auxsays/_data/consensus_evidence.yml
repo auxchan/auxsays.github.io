@@ -160525,3 +160525,514 @@ evidence:
   title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
   issue_bucket: sign in failure
   facts_rule_version: v1
+- id: acrobat-24-003-20112-adobe-community-bug-report-https-community-adobe-com-questions-9-problem-with-print-function-adobe-acrobat-pro-version-2024
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/problem-with-print-function-adobe-acrobat-pro-version-2024-003-20112-64-bits-1297002
+  parent_title: Problem with print function Adobe Acrobat Pro, version 2024.003.20112|64 bits
+  report_title: Problem with print function Adobe Acrobat Pro, version 2024.003.20112|64 bits
+  report_text_excerpt: Problem with print function Adobe Acrobat Pro, version 2024.003.20112|64 bits Herewith I want to record that my Adobe Acrobat Pro, version 2024.003.20112|64 bits (see the enclosed sysinfo.txt file) does not print the enclosed PDF-file properly with respect to the thickness of...
+  captured_at: '2026-12-17T11:55:45Z'
+  source_date: '2024-09-24'
+  target_release_date: '2024-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.003.20112
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8de495f9978a58174065340142da1616fe5c57e284a40f3714025d7ca1bfd1ba
+  title_dedup_sha256: 70aeae1b0ba42dedbdddec81752a900414d07d209557fca699a5aa7e2cabfc28
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-24-003-20112-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-slow-instead-of-pro-1296888
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-slow-instead-of-pro-1296888
+  parent_title: '"Adobe Acrobat Slow" instead of Pro.'
+  report_title: '"Adobe Acrobat Slow" instead of Pro.'
+  report_text_excerpt: '...my 2nd screen. Adobe Acrobat Pro 2024 (64 bit version) has been fully updated to version 2024.003.20112. I also use the latest versions of After Effects and Photoshop, but also AutoCAD and Revit (3D modeling program), programs that require a huge amount of memory from my...'
+  captured_at: '2026-12-17T11:55:45Z'
+  source_date: '2024-09-20'
+  target_release_date: '2024-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.003.20112
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2db45947387fe1e768faca322ad3c39b24c320b0d57e05356047c688c61d6a47
+  title_dedup_sha256: 2dc6f89c266a45e0c9cd5c5d81ebdce9afa476c67f4f2dc6686614bd389372c7
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-24-003-20112-adobe-community-bug-report-https-community-adobe-com-questions-9-problem-printing-in-black-and-white-version-2024-003-20112
+  product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/problem-printing-in-black-and-white-version-2024-003-20112-1297043
+  parent_title: Problem printing in Black and White - Version 2024.003.20112
+  report_title: Problem printing in Black and White - Version 2024.003.20112
+  report_text_excerpt: Problem printing in Black and White - Version 2024.003.20112 Dear all, Are you all using version 2024.003.20112 having problems printing a color document in black and white? Please note that on the website below, Adobe did not list this as a known error because it does not...
+  captured_at: '2026-12-17T11:55:45Z'
+  source_date: '2024-09-26'
+  target_release_date: '2024-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.003.20112
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 70ab68ec35e82026ee097a4350f779c491fd3ec8d0baa84ba70a30d28951eae5
+  title_dedup_sha256: c9b86a202af065f06042dfe2ac92c6929e70444db6fcc8532010a07bc25eefa7
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18540
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18540
+  parent_title: 'Qwen-Image 2.1 edit (TextEncodeQwenImage21 with an image) segfaults on AMD RDNA3: Conv3d patch embed with cuDNN disabled'
+  report_title: 'Qwen-Image 2.1 edit (TextEncodeQwenImage21 with an image) segfaults on AMD RDNA3: Conv3d patch embed with cuDNN disabled'
+  report_text_excerpt: 'Qwen-Image 2.1 edit (TextEncodeQwenImage21 with an image) segfaults on AMD RDNA3: Conv3d patch embed with cuDNN disabled ### Expected Behavior `TextEncodeQwenImage21` with a reference image encodes the prompt and the image, as it does on NVIDIA. ### Actual Behavior ComfyUI...'
+  captured_at: '2026-12-17T12:32:09Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...ion 1024) → `KSampler` → `VAEDecode` → `SaveImage`. ### Environment - ComfyUI 0.49.0 (81ede5430, 2026-12-14), started with `--reserve-vram 4 --disable-async-offload...'
+  excerpt_norm_sha256: cedba8b9a1d5d2433afd5541b6abe77ccd01737da5d81f3b980701cafd2b7c29
+  title_dedup_sha256: fed53d9d660afca74803a4b56df1310efcc210602a3e1cb3dc1b798283368a0f
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-17T12:34:40Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6105634-question-6105634
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105634/how-to-fix-update-2026-12-kb5143899-26300-10253
+  parent_title: How to fix update 2026-12 KB5143899 26300.10253 - Microsoft Q&A
+  report_title: How to fix update 2026-12 KB5143899 26300.10253 - Microsoft Q&A
+  report_text_excerpt: How to fix update 2026-12 KB5143899 26300.10253 - Microsoft Q&A When updating my laptop, I get an error install error 0x800f0989.
+  captured_at: '2026-12-17T12:48:05Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ff9cb0b8e207f2b6a4f884a1a18f2d0bd28db5a33bf7f83eee332c84de9094b2
+  title_dedup_sha256: baf5229ef1eb7b0a928168b1ce54b782d2ec21d6a5eaa756aa99fc543fc146c5
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104662-question-6104662
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104662/windows-11-26h2-kb5143899-fails-to-install-with-er
+  parent_title: Windows 11 26H2 KB5143899 fails to install with error 0x800f081f - Microsoft Q&A
+  report_title: Windows 11 26H2 KB5143899 fails to install with error 0x800f081f - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 26H2 KB5143899 fails to install with error 0x800f081f - Microsoft Q&A Windows 11 26H2 Update KB5143899 fails with error 0x800f081f Windows version: Windows 11 Pro 26H2 OS Build: 26300.10248 Architecture: x64 Failed update: KB5143899 Target OS Build: 26300.10253...'
+  captured_at: '2026-12-17T12:48:05Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: ab1223b1e74af929730e3932233e144d92ba55924f2c79ad207287f7887f5d1c
+  title_dedup_sha256: 1b070acc0374b2f99c31158805f636ecd7187c3695fd1b9dc3d219564c7a9212
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6105440-question-6105440
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105440/security-update
+  parent_title: Security Update - Microsoft Q&A
+  report_title: Security Update - Microsoft Q&A
+  report_text_excerpt: Security Update - Microsoft Q&A 2026-12 Security Update (KB5143579)(26300.10251) (91Gb) seems to down load OK then it goes to install windows update and fails after a period of time. It the comes up with Error connecting to the update server. This started to happen on the 8th...
+  captured_at: '2026-12-17T12:49:03Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: cdcc9a97511be671db4d502e7cb3ad32be8fc8da2e4043f44accba59e068e77b
+  title_dedup_sha256: 04c85baeed12f3c36a9c42ea30b88402afc877666981d81e3db613a6ce0b4e91
+  issue_bucket: update/install failure
+  facts_rule_version: v1

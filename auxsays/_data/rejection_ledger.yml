@@ -5183,6 +5183,86 @@ rejections:
   first_seen: '2026-12-17'
   last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
+  update_version: 20.005.30680
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/announcements-11/adobe-acrobat-and-reader-september-2024-updates-now-available-1506010
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30680
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-and-reader-september-2024-updates-now-available-1506009
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30680
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-15/android-does-not-recognize-long-pdf-file-names-6210
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30680
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-september-2024-updates-now-available-1296647
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30680
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-september-2024-updates-now-available-1296648
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30680
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/problem-with-print-function-adobe-acrobat-pro-version-2024-003-20112-64-bits-1297002
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30710
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/problem-with-print-function-adobe-acrobat-pro-version-2024-003-20112-64-bits-1297002
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30710
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/properties-bar-shows-no-current-selection-for-acrobat-pro-2020-1296920
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
   update_version: 20.005.30730
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -6972,6 +7052,316 @@ rejections:
   run_id: 49895440867-1
   first_seen: '2026-12-16'
   last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-is-incredibly-slow-keeps-hanging-again-1505975
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-24-003-20112-update-fails-with-error-code-1642-1296735
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-is-displaying-square-characters-instead-of-text-pdf-displays-properly-in-chrome-1296394
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-plugin-in-word-2016-not-working-1296395
+  reason: version_named_but_fixed_in_target
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-windows-10-can-t-start-preflight-tool-1296535
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-crashing-during-save-as-or-print-to-pdf-1296250
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-august-2024-optional-updates-available-1296138
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-august-2024-optional-updates-available-1296140
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bug-comment-colors-all-the-same-after-recent-update-s-1296314
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/customize-quick-tools-rotation-not-same-as-organize-pages-rotation-1296559
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/e-sign-agreement-signed-but-doesn-t-send-completed-doc-1296453
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-message-when-open-pdf-there-was-an-error-processing-a-page-operation-or-data-is-too-complex-1296168
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fonts-show-up-as-squares-like-they-re-missing-but-they-re-not-1296226
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/messed-up-update-1296374
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/remove-permanently-hide-navigation-pane-in-portfolio-documents-1301260
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20054
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/windows-11-acrobat-pro-64-bit-keine-rueckmeldung-1296389
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/%e5%9c%a8-windows-%e4%b8%8a%e4%bd%bf%e7%94%a8%e9%81%a9%e7%94%a8%e6%96%bc-acrobat-reader-%e7%9a%84-32-64-%e4%bd%8d%e5%85%83%e5%ad%97%e5%9e%8b%e5%a5%97%e4%bb%b6%e5%92%8c%e6%8b%bc%e5%ad%97%e5%ad%97%e5%85%b8%e5%a5%97%e4%bb%b6-1506046
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-consistently-fails-with-error-1328-when-upgrading-win-10-32-bit-computers-1506533
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-617/acrobat-reader-compatible-with-macos-sequoia-565286
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-error-when-checking-for-new-comments-on-sharepoint-shared-review-server-1296982
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-crashing-1296989
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/convert-doc-word-documents-to-pdf-1297003
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/embedding-or-removing-fonts-in-pdf-form-documents-1297088
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-one-page-missed-in-printing-from-big-file-i-from-adobe-acrobat-reader-solution-in-details-1297237
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/export-pdf-to-jpeg-is-strange-1296924
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-determine-adobe-reader-versus-adobe-pro-cloud-the-version-numbers-look-similar-1304953
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issue-adding-text-with-existing-text-boxes-1296849
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/proceso-adobecollabsync-exe-1621019
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/table-of-contents-toc-adding-link-tag-to-multiple-lines-at-once-1296752
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/trusted-function-to-import-text-does-not-work-in-reader-but-does-in-acrobat-1298785
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20112
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-esign-via-desktop-application-directed-to-web-app-1297162
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
   update_version: 24.003.20121
   target_build: ''
@@ -21603,6 +21993,246 @@ rejections:
   first_seen: '2026-12-17'
   last_seen: '2026-12-17'
 - product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/fehler-in-adobe-acrobat-25-es-ist-ein-grafikfehler-aufgetreten-und-arialmt-fehlt-1552072
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/font-capture-windows-application-error-0xc06d007e-on-every-pdf-open-acrobat-reader-64-bit-26-002-21931-and-26-002-21996-windows-11-1646099
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/multiple-users-are-experiencing-a-drawing-error-and-timesnewromanpsmt-is-not-availabe-messages-1550906
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-25-1-update-opens-tool-bar-but-no-document-can-t-access-menus-or-document-1550609
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/auto-tag-document-tool-bug-1551639
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-export-a-pdf-to-eps-1552167
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-am-unable-to-open-adobe-acrobat-dc-unless-i-run-as-admin-1551357
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/ocr-specific-pages-broken-in-new-view-version-25-1-1550774
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/open-sans-appears-uneven-in-pdf-but-fine-in-word-1551149
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21223
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdfhandler-1552077
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21265
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/a-few-users-open-their-adobe-pro-25-version-25-001-2019-and-they-see-a-punch-hole-like-1-pixel-icon-on-their-screen-which-must-me-manipulated-to-open-to-regular-or-maximized-size-cause-and-solution-1552293
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21265
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-and-point-click-care-1552312
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21265
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/duplicate-bookmarks-when-converting-from-word-to-pdf-what-can-be-the-reason-and-solution-for-it-1552340
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/acrobat-%e3%82%92%e8%b5%b7%e5%8b%95-pdf-%e3%82%92%e3%83%80%e3%83%96%e3%83%ab%e3%82%af%e3%83%aa%e3%83%83%e3%82%af%e3%81%99%e3%82%8b%e3%81%a8%e3%82%af%e3%83%a9%e3%83%83%e3%82%b7%e3%83%a5%e3%81%99%e3%82%8b%e4%bb%b6%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-1553826
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/bug-reports-81/v-25-001-21288-update-issues-1553960
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/dynamic-stamp-not-working-after-update-1559412
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/dynamic-stamp-with-prompted-entry-1553751
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fill-and-sign-1554844
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-links-change-when-file-is-copied-1554051
+  reason: not_a_real_issue_report
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/take-a-snapshot-in-the-new-toolbar-1554252
+  reason: missing_product_attribution
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.21288
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-98/where-in-acrobat-pro-is-the-command-to-display-the-bookmark-for-the-current-page-1554077
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 26.001.21346
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/acrobat-26-001-21745-%e3%81%ab%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e5%be%8c-%e3%83%97%e3%83%aa%e3%83%95%e3%83%a9%e3%82%a4%e3%83%88%e3%82%92%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e3%81%a8%e3%83%95%e3%83%aa%e3%83%bc%e3%82%ba%e3%81%99%e3%82%8b%e4%bb%b6%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-1635526
+  reason: missing_exact_patch_version_match
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 26.001.21346
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-s-print-on-both-sides-option-does-not-do-anything-and-instead-defers-to-the-settings-the-printer-has-selected-1635246
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
+  update_version: 26.001.21346
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/new-issue-with-create-pdf-multiple-files-batch-processing-of-ms-word-docs-1556348
+  reason: wrong_product
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: adobe-acrobat-reader
   update_version: 26.001.21367
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -25877,6 +26507,16 @@ rejections:
   target_build: '22631.7376'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -26147,6 +26787,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -26417,6 +27067,16 @@ rejections:
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -26687,6 +27347,16 @@ rejections:
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -26957,6 +27627,16 @@ rejections:
   target_build: '22631.7652'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27227,6 +27907,16 @@ rejections:
   target_build: '22631.7654'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27497,6 +28187,16 @@ rejections:
   target_build: '22631.7711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -27767,6 +28467,16 @@ rejections:
   target_build: '22631.7714'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
@@ -28037,6 +28747,16 @@ rejections:
   target_build: '22631.7783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
@@ -28307,6 +29027,16 @@ rejections:
   target_build: '26100.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -28577,6 +29307,16 @@ rejections:
   target_build: '26100.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -28792,6 +29532,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -33577,6 +34327,16 @@ rejections:
   target_build: '26100.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -33847,6 +34607,16 @@ rejections:
   target_build: '26100.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -34112,6 +34882,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -34387,6 +35167,16 @@ rejections:
   target_build: '26100.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -34657,6 +35447,16 @@ rejections:
   target_build: '26100.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -34922,6 +35722,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9278'
@@ -35197,6 +36007,16 @@ rejections:
   target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -35462,6 +36282,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -35737,6 +36567,16 @@ rejections:
   target_build: '26100.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -36007,6 +36847,16 @@ rejections:
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -36272,6 +37122,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -36542,6 +37402,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -36817,6 +37687,16 @@ rejections:
   target_build: '26200.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -37087,6 +37967,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -37357,6 +38247,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -37572,6 +38472,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -42087,6 +42997,16 @@ rejections:
   target_build: '26200.8655'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -42357,6 +43277,16 @@ rejections:
   target_build: '26200.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -42627,6 +43557,16 @@ rejections:
   target_build: '26200.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -42892,6 +43832,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -43167,6 +44117,16 @@ rejections:
   target_build: '26200.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -43437,6 +44397,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -43702,6 +44672,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -43977,6 +44957,16 @@ rejections:
   target_build: '26200.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -44242,6 +45232,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -44492,6 +45492,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9550'
@@ -44767,6 +45777,16 @@ rejections:
   target_build: '26200.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -45037,6 +46057,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -45302,6 +46332,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -45557,6 +46597,16 @@ rejections:
   target_build: '26200.9974'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -47987,6 +49037,16 @@ rejections:
   target_build: '28000.2269'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -48257,6 +49317,16 @@ rejections:
   target_build: '28000.2340'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -48527,6 +49597,16 @@ rejections:
   target_build: '28000.2525'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -48797,6 +49877,16 @@ rejections:
   target_build: '28000.2608'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -49067,6 +50157,16 @@ rejections:
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -49337,6 +50437,16 @@ rejections:
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -49607,6 +50717,16 @@ rejections:
   target_build: '28000.2954'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -49877,6 +50997,16 @@ rejections:
   target_build: '28000.2956'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -50147,6 +51277,16 @@ rejections:
   target_build: '28000.3086'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -50417,6 +51557,16 @@ rejections:
   target_build: '28000.3231'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -50687,6 +51837,16 @@ rejections:
   target_build: '28000.3237'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -50957,6 +52117,16 @@ rejections:
   target_build: '28000.3365'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -51227,6 +52397,16 @@ rejections:
   target_build: '28000.3501'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -51497,6 +52677,16 @@ rejections:
   target_build: '28000.3620'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -51767,6 +52957,16 @@ rejections:
   target_build: '28000.3779'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -52037,6 +53237,16 @@ rejections:
   target_build: '28000.3782'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -52252,6 +53462,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -52527,6 +53747,16 @@ rejections:
   target_build: '26300.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -52797,6 +54027,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -53067,6 +54307,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -53282,6 +54532,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-13'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10253'
@@ -53552,6 +54812,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -53822,6 +55092,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -54087,6 +55367,16 @@ rejections:
   target_build: '26300.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -54357,6 +55647,16 @@ rejections:
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -54622,6 +55922,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9818'
@@ -54882,6 +56192,16 @@ rejections:
   run_id: 48968720037-1
   first_seen: '2026-12-12'
   last_seen: '2026-12-12'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
