@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-16T10:28:40Z'
+  captured_at: '2026-12-17T05:04:32Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -46,7 +46,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-17T00:04:59Z'
+  captured_at: '2026-12-17T11:55:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -66,7 +66,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-17T00:04:59Z'
+  captured_at: '2026-12-17T11:55:45Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -427,7 +427,7 @@ reports:
   window_start: '2025-10-17'
   window_version: 25.001.20813
 - attribution_state: not_established
-  captured_at: '2026-12-05T20:26:25Z'
+  captured_at: '2026-12-17T03:46:44Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -507,7 +507,7 @@ reports:
   window_start: '2024-11-06'
   window_version: 24.004.20243
 - attribution_state: not_established
-  captured_at: '2026-12-06T13:50:32Z'
+  captured_at: '2026-12-17T03:46:44Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -527,7 +527,7 @@ reports:
   window_start: '2024-10-08'
   window_version: 20.005.30730
 - attribution_state: not_established
-  captured_at: '2026-10-28T12:49:03Z'
+  captured_at: '2026-12-17T05:04:32Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -928,7 +928,7 @@ reports:
   window_start: '2021-02-15'
   window_version: 21.001.20138
 - attribution_state: not_established
-  captured_at: '2026-09-09T14:09:12Z'
+  captured_at: '2026-12-17T05:04:32Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -947,6 +947,26 @@ reports:
   window_end: '2020-08-19'
   window_start: '2020-08-11'
   window_version: 20.012.20041
+- attribution_state: not_established
+  captured_at: '2026-12-17T05:04:32Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.009.20074|20.009.20074
+  report_date: '2020-07-07'
+  report_excerpt: Acrobat Pro DC 'find' feature I've used Acrobat Pro DC for quite a while. The "find"
+    feature isn't working. I updated to the current version but that didn't fix the issue. Any ideas?
+    Thanks,
+  report_id: adobe-acrobat-pro:8febe0bf446f12e8
+  report_title: Acrobat Pro DC 'find' feature
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-find-feature-1249173
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.009.20074
+  window_end: '2020-08-11'
+  window_start: '2020-07-06'
+  window_version: 20.009.20074
 - attribution_state: not_established
   captured_at: '2026-12-01T02:46:07Z'
   classification: recent_report
@@ -1027,7 +1047,7 @@ reports:
   window_start: '2020-06-02'
   window_version: 20.009.20067
 - attribution_state: not_established
-  captured_at: '2026-09-09T14:09:12Z'
+  captured_at: '2026-12-17T05:04:32Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true

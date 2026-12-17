@@ -167,21 +167,11 @@ legacy_manual_report_count_note: Previous 7-report value appears to be a pre-evi
 known_issues_present: true
 official_checksums_body: ''
 intelligence_stage: pilot
-source_last_checked: '2026-12-16T19:54:28Z'
-official_body_last_checked: '2026-12-16T19:54:28Z'
+source_last_checked: '2026-12-17T07:52:42Z'
+official_body_last_checked: '2026-12-17T07:52:42Z'
 primary_official_source: https://www.blackmagicdesign.com/media/release/20260414-01
 fallback_official_sources: []
 official_source_attempts:
-- at: '2026-12-15T20:19:30Z'
-  url: https://www.blackmagicdesign.com/media/release/20260414-01
-  status: official-source-parser-failed
-  body_captured: false
-  checksums_captured: false
-- at: '2026-12-16T03:01:10Z'
-  url: https://www.blackmagicdesign.com/media/release/20260414-01
-  status: official-source-parser-failed
-  body_captured: false
-  checksums_captured: false
 - at: '2026-12-16T07:25:15Z'
   url: https://www.blackmagicdesign.com/media/release/20260414-01
   status: official-source-parser-failed
@@ -197,8 +187,18 @@ official_source_attempts:
   status: official-source-parser-failed
   body_captured: false
   checksums_captured: false
+- at: '2026-12-17T03:26:17Z'
+  url: https://www.blackmagicdesign.com/media/release/20260414-01
+  status: official-source-parser-failed
+  body_captured: false
+  checksums_captured: false
+- at: '2026-12-17T07:52:42Z'
+  url: https://www.blackmagicdesign.com/media/release/20260414-01
+  status: official-source-parser-failed
+  body_captured: false
+  checksums_captured: false
 evidence_last_checked: '2026-06-14T06:05:56Z'
-record_last_updated: '2026-12-17T01:57:06.171791Z'
+record_last_updated: '2026-12-17T13:44:54.357778Z'
 evidence_samples:
 - source_name: Blackmagic Design Community Forum
   source_url: https://forum.blackmagicdesign.com/viewtopic.php?f=42&t=235117
@@ -381,5 +381,4 @@ accepted_report_sources:
   workflow_area: application stability
 evidence_source_limitations:
 - Current reports are Reddit-heavy, so production users should test before updating.
-- Some community sources were unavailable during the last check; unavailable sources were not counted as reports.
 ---

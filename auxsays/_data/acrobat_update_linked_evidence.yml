@@ -231,7 +231,7 @@ reports:
   associated_target_build: 17.009.20044
   associated_update_version: 17.009.20044
   association_basis: release_window_containment
-  captured_at: '2026-10-09T01:44:16Z'
+  captured_at: '2026-12-17T05:15:04Z'
   classification: update_linked
   confirmation_state: not_confirmed
   product_id: adobe-acrobat-reader
