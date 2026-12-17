@@ -647,7 +647,7 @@ auxsays/scripts/tests/test_powerpoint_write_path_safety.py = 68
 # and eligible threads, exhaustion) is written into the context-resolution health note, and survives
 # the real writer. Offline: the thread transport is injected.
 auxsays/scripts/tests/test_powerpoint_budget_telemetry.py = 33
-auxsays/scripts/tests/test_premiere_editorial_protection.py = 36
+auxsays/scripts/tests/test_premiere_editorial_protection.py = 37
 auxsays/scripts/tests/test_premiere_algolia_discovery.py = 107
 
 # Published evidence fields must be EARNED from their row. `patch_version_matched` and the samples'
