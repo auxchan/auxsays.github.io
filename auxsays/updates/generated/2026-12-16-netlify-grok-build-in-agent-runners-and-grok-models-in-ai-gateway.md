@@ -17,8 +17,8 @@ update_version: Grok Build in Agent Runners and Grok models in AI Gateway
 update_logo_text: NET
 update_published_at: '2026-12-16T00:00:00Z'
 update_last_checked: '2026-12-16T19:53:35Z'
-source_last_checked: '2026-12-17T07:52:09Z'
-official_body_last_checked: '2026-12-17T07:52:09Z'
+source_last_checked: '2026-12-17T15:06:36Z'
+official_body_last_checked: '2026-12-17T15:06:36Z'
 record_last_updated: '2026-12-16T19:53:35Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -82,6 +82,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-17T07:52:09Z'
+  url: https://www.netlify.com/changelog/xai-grok-models-ai-gateway/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-17T15:06:36Z'
   url: https://www.netlify.com/changelog/xai-grok-models-ai-gateway/
   status: captured-from-official-html
   body_captured: true

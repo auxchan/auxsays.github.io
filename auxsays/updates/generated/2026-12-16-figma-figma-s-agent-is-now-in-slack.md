@@ -17,8 +17,8 @@ update_version: Figma’s agent is now in Slack
 update_logo_text: FIG
 update_published_at: '2026-12-16T00:00:00.000Z'
 update_last_checked: '2026-12-17T03:24:27Z'
-source_last_checked: '2026-12-17T07:51:33Z'
-official_body_last_checked: '2026-12-17T07:51:33Z'
+source_last_checked: '2026-12-17T15:06:13Z'
+official_body_last_checked: '2026-12-17T15:06:13Z'
 record_last_updated: '2026-12-17T03:24:27Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -76,6 +76,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-17T07:51:33Z'
+  url: https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-17T15:06:13Z'
   url: https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack
   status: captured-from-rss-feed
   body_captured: true

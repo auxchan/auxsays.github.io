@@ -17,9 +17,9 @@ update_version: Sign in to Netlify with Claude
 update_logo_text: NET
 update_published_at: '2026-12-16T00:00:00Z'
 update_last_checked: '2026-12-16T19:53:35Z'
-source_last_checked: '2026-12-17T07:52:09Z'
-official_body_last_checked: '2026-12-17T07:52:09Z'
-record_last_updated: '2026-12-16T19:53:35Z'
+source_last_checked: '2026-12-17T15:06:36Z'
+official_body_last_checked: '2026-12-17T15:06:36Z'
+record_last_updated: '2026-12-17T15:06:36Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -86,6 +86,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-17T15:06:36Z'
+  url: https://www.netlify.com/changelog/2026-12-16-sign-in-with-claude/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 16, 2026 Sign in to Netlify with Claude ai security You can now\
   \ sign in or sign up for Netlify with your Claude account. Choose Sign in with Claude on the Netlify login or signup page,\
   \ approve access on claude.ai, and you’re in. It works like the GitHub, GitLab, Bitbucket and Google options you already\
@@ -95,8 +100,9 @@ official_patch_notes_body: "← All changelog entries December 16, 2026 Sign in 
   \ login page. Ask Claude to build something, deploy it to Netlify, and keep going.\n\n\n Sign in with Claude handles identity\
   \ only. It doesn’t change your Netlify plan or billing, and it doesn’t connect your Claude subscription to Netlify.\n\n\n\
   \ Netlify is a launch partner for Sign in with Claude.\n\n\n Previous: December 16, 2026 Grok Build in Agent Runners and\
-  \ Grok models in AI Gateway Changelog\n\n Every Netlify release, in your inbox One short email when something ships.\n\n\
-  \n\n Email address Subscribe\nPrefer a feed? Follow the changelog via RSS ."
+  \ Grok models in AI Gateway Next: December 17, 2026 TypeSafe Jev 1.16.0 Now Available in AI Gateway Changelog\n\n Every\
+  \ Netlify release, in your inbox One short email when something ships.\n\n\n\n Email address Subscribe\nPrefer a feed? Follow\
+  \ the changelog via RSS ."
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
