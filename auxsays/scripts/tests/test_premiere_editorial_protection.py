@@ -325,9 +325,19 @@ def run() -> int:
     check("P6-I the withdrawn rows are not among the counted ones",
           not [r for r in counted if r.get("id") in {str(w.get("id")) for w in withdrawn}],
           str([r.get("id") for r in counted if r.get("id") in {str(w.get("id")) for w in withdrawn}]))
+    # "Tracked" means a Premiere record exists for that version. This used to be a literal
+    # {"26.2", "26.2.2"}, which went stale the moment official ingestion legitimately added newer
+    # Premiere releases: the same snapshot-pinning mistake described above, one line later.
+    premiere_records = {}
+    for path in sorted((_REPO / "auxsays" / "updates" / "generated").glob("*.md")):
+        fm = front(path)
+        if fm.get("product_id") == PRODUCT and str(fm.get("update_version") or "").strip():
+            premiere_records[str(fm.get("update_version"))] = (path.name, fm)
+    tracked = set(premiere_records)
     check("P6-I every counted row names a tracked Premiere patch",
-          counted and all(str(r.get("update_version")) in {"26.2", "26.2.2"} for r in counted),
-          str(sorted({str(r.get("update_version")) for r in counted})))
+          counted and tracked and all(str(r.get("update_version")) in tracked for r in counted),
+          f"untracked={sorted({str(r.get('update_version')) for r in counted} - tracked)} "
+          f"tracked={sorted(tracked)}")
     import patch_collectors.adobe_premiere as _ap  # noqa: PLC0415
     published = [str(s.get("source_url") or "") for s in (data.get("accepted_report_sources") or [])
                  if isinstance(s, dict)]
@@ -366,6 +376,17 @@ def run() -> int:
                   str(record.get("evidence_state")) == "official_only"
                   and str(record.get("update_consensus_label")) == "Insufficient data",
                   f"{record.get('evidence_state')!r} {record.get('update_consensus_label')!r}")
+    # The same count relationship for every OTHER Premiere record, as one check so the governed
+    # total does not move each time a new release is ingested.
+    drift = []
+    for version, (name, record) in sorted(premiere_records.items()):
+        if version in {"26.2", "26.2.2"}:
+            continue
+        population = sum(1 for r in counted if str(r.get("update_version")) == version)
+        if int(record.get("update_report_count") or 0) != population:
+            drift.append((name, record.get("update_report_count"), population))
+    check("P6-M every other Premiere record's count is its counted population",
+          not drift, f"(record, count, store)={drift}")
     check("P6 no record claims a theme frequency the counted population cannot support",
           not (data.get("complaint_themes") or []) or len(data.get("complaint_themes") or [])
           <= int(data.get("update_report_count") or 0),
