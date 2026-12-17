@@ -83,6 +83,7 @@
     "auxsays/scripts/tests/test_growth3_verdict_policy.py": 740.0,
     "auxsays/scripts/tests/test_guarded_merge.py": 0.1,
     "auxsays/scripts/tests/test_guarded_merge_lockbox.py": 0.5,
+    "auxsays/scripts/tests/test_guarded_merge_writer_guard.py": 0.3,
     "auxsays/scripts/tests/test_homepage_signals.py": 20.5,
     "auxsays/scripts/tests/test_http_challenge_detection.py": 0.7,
     "auxsays/scripts/tests/test_http_credential_scope.py": 1.1,

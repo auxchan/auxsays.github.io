@@ -71,7 +71,7 @@ BUNDLE = (("lib.secret_rules.lbx", "file", "1" * 40), ("manifest.json", "file", 
 def pr(**over) -> dict:
     base = {"state": "open", "merged": False, "draft": False, "created_at": CREATED,
             "base": {"ref": "main", "sha": BASE}, "head": {"sha": HEAD},
-            "mergeable": True, "mergeable_state": "clean"}
+            "mergeable": True, "mergeable_state": "clean", "changed_files": 1}
     base.update(over)
     return base
 
@@ -128,6 +128,13 @@ class Client:
     def run_jobs(self, run_id):
         return list(self.jobs.get(run_id, [{"name": n, "conclusion": "success"} for n in
                                            ("admit", "shard", "disclosure", "log-scan", "verdict")]))
+
+    # A code-only change: the writer view never asks for the run list.
+    def pull_files(self, number):
+        return [{"filename": "auxsays/scripts/ci/guarded_merge.py", "status": "modified"}]
+
+    def writer_runs(self):
+        return []
 
     def merge(self, number, head_sha, method):
         self.merges.append({"number": number, "sha": head_sha})
