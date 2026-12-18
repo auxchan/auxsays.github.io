@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-17T19:18:29Z'
+  captured_at: '2026-12-18T08:08:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -66,7 +66,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-18T01:40:04Z'
+  captured_at: '2026-12-18T08:08:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -105,7 +105,7 @@ reports:
   window_start: '2026-09-08'
   window_version: 26.002.21901
 - attribution_state: not_established
-  captured_at: '2026-11-26T21:27:44Z'
+  captured_at: '2026-12-18T08:08:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1884,7 +1884,7 @@ reports:
   window_start: '2025-08-25'
   window_version: 25.001.20643
 - attribution_state: not_established
-  captured_at: '2026-11-27T08:45:06Z'
+  captured_at: '2026-12-18T08:21:22Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

@@ -161828,3 +161828,315 @@ evidence:
   title_dedup_sha256: 196f960793dc633eadf968d6f772383b32664ed38ae044cd76b5382540bd4e1c
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: acrobat-26-001-21529-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-failing-to-launch-correctly-multiple-adobe-process
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21529
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-failing-to-launch-correctly-multiple-adobe-processes-stuck-in-background-1630342
+  parent_title: Acrobat Failing to Launch Correctly; Multiple Adobe Processes Stuck in Background
+  report_title: Acrobat Failing to Launch Correctly; Multiple Adobe Processes Stuck in Background
+  report_text_excerpt: '...so affecting multiple Acrobat versions (last confirmed version it was happening on is 2026.001.21529 (64x). Nothing of note in Event Viewer. Our clients use a multitude of third party programs when trying to open PDFs, and this has happened across all of our different...'
+  captured_at: '2026-12-18T08:08:08Z'
+  source_date: '2026-07-02'
+  target_release_date: '2026-05-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21529
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7609d0d6f4ce714d0426ea45f19f024a0e017f10ca8d9ff063bd9ce0d6bc0abf
+  title_dedup_sha256: 183891dc9450acd68542f9ef1804a00efc504287b99e7e31948737cb3c2d92e7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-26-001-21529-adobe-community-bug-report-https-community-adobe-com-questions-9-empty-save-as-filename-after-applying-digital-signature-ma
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21529
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/empty-save-as-filename-after-applying-digital-signature-macos-tahoe-26-4-1-1560553
+  parent_title: Empty Save As filename after applying digital signature - macOS Tahoe 26.4.1
+  report_title: Empty Save As filename after applying digital signature - macOS Tahoe 26.4.1
+  report_text_excerpt: '...Adobe Acrobat Pro. Setup: - Mac mini M4 (2024) - macOS Tahoe 26.4.1 - Adobe Acrobat Pro 26.001.21529 (Universal, Apple Silicon) Steps to reproduce: 1. Open any PDF 2. Apply digital signature 3. Save As dialog appears with EMPTY filename field 4. Cannot even paste text...'
+  captured_at: '2026-12-18T08:08:08Z'
+  source_date: '2026-05-06'
+  target_release_date: '2026-05-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.001.21529
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a9f0a6397a475717f4c2a2c9196e65bf42854ed7d4b127a83c74176d80afb43a
+  title_dedup_sha256: ea617fbea7e8561fae2bcb0a0140ef78abfb896df4195ebbd92a2111ff3e995f
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-26-001-21529-adobe-community-bug-report-https-community-adobe-com-questions-9-save-as-filename-empty-after-digital-signature-on-macos-ta
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21529
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/save-as-filename-empty-after-digital-signature-on-macos-tahoe-26-4-1-1560548
+  parent_title: Save As filename empty after digital signature on macOS Tahoe 26.4.1
+  report_title: Save As filename empty after digital signature on macOS Tahoe 26.4.1
+  report_text_excerpt: '...Adobe Acrobat Pro. Setup: - Mac mini M4 (2024) - macOS Tahoe 26.4.1 - Adobe Acrobat Pro 26.001.21529 (Universal, Apple Silicon) Steps to reproduce: 1. Open any PDF 2. Apply digital signature 3. Save As dialog appears with EMPTY filename field 4. Cannot even paste text...'
+  captured_at: '2026-12-18T08:08:08Z'
+  source_date: '2026-05-06'
+  target_release_date: '2026-05-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.001.21529
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a9f0a6397a475717f4c2a2c9196e65bf42854ed7d4b127a83c74176d80afb43a
+  title_dedup_sha256: 1a68d682cca0ef89bac83132fd01bfebf131062f2d8d3a92bb1fb29d4a0e8278
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-26-002-21901-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-preflight-dialog-will-not-open-1641040
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.21901
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-preflight-dialog-will-not-open-1641040
+  parent_title: Adobe Acrobat Preflight dialog will not open.
+  report_title: Adobe Acrobat Preflight dialog will not open.
+  report_text_excerpt: Adobe Acrobat Preflight dialog will not open. Adobe Acrobat 2026.002.21901 64-bit. Windows 11. The Preflight dialog is not opening using the Preflight button or the shortcut Ctrl + Shift + X. I’ve uninstalled, reinstalled, rebooted, waited for the Preflight plugin to install....
+  captured_at: '2026-12-18T08:08:08Z'
+  source_date: '2026-09-09'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21901
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 97605e0c4a15cd6652dd63b8e507ca261e08d9d311ea329d747fa83b3d3c32f4
+  title_dedup_sha256: 0a711fc71c629f00352ffefa6dfb34e715bd9951980d0369a0d8457d00d1f4aa
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-26-002-21869-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-will-not-save-docs-to-my-mac-studio-or-external-ha
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.21869
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-will-not-save-docs-to-my-mac-studio-or-external-hard-drives-have-turned-on-mac-studio-privacy-settings-for-full-disk-access-the-problem-of-not-saving-docs-in-acrobat-continues-what-to-do-1641196
+  parent_title: acrobat will not save docs to my mac studio or external hard drives... have turned on mac studio privacy settings for full disk access ... the problem of not saving docs in Acrobat continues... what to do?
+  report_title: acrobat will not save docs to my mac studio or external hard drives... have turned on mac studio privacy settings for full disk access ... the problem of not saving docs in Acrobat continues... what to do?
+  report_text_excerpt: '...to mac studio drive and external hard drives and jump drives … presently unable to do that … please advise… prior to the latest update .. creative cloud … acrobat release version 2026.002.21869 Mac Studio chip: Apple M3 Ultra Memory: 96 GB Mac Os: Tahoe 26.6.2 Please advise...'
+  captured_at: '2026-12-18T08:08:08Z'
+  source_date: '2026-09-10'
+  target_release_date: '2026-08-31'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21869
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: dd702ce3e176e220dfdf26fcfcc99f15ca7ff2491c9e4b480bcb7706f6f3a555
+  title_dedup_sha256: 807d0e8e5cf0a5a4da97b630e2968470bc9b72ba144987478b160e3b76dc1d84
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-12-can-t-print-any-pdf-s-since-upgrading-my-adobe-reader-150
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20577
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/can-t-print-any-pdf-s-since-upgrading-my-adobe-reader-1506827
+  parent_title: Can't print any pdf's since upgrading my Adobe Reader
+  report_title: Can't print any pdf's since upgrading my Adobe Reader
+  report_text_excerpt: '...over wi-fi on a network printer - the current version of Acrobat Reader on my laptop is 2025.001.20577 Like I said, up until yesterday, the previous version always worked. It''s only this new version that''s not working for me. I even tried to get back an older version but...'
+  captured_at: '2026-12-18T08:21:22Z'
+  source_date: '2025-08-15'
+  target_release_date: '2025-07-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20577
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0ba9174b691bc603214aa82cf3a18b8de88d833c90842dc81a58f50e439d649e
+  title_dedup_sha256: e86ce0f963a704f179200dcaf89f55e61d01aa80b114beeb1248ff8fbaafbb4b
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-version-2025-001-20577-64-bit-on-windows
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20577
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-version-2025-001-20577-64-bit-on-windows-11-pro-1506793
+  parent_title: Adobe Reader DC version 2025.001.20577 64 bit on Windows 11 Pro.
+  report_title: Adobe Reader DC version 2025.001.20577 64 bit on Windows 11 Pro.
+  report_text_excerpt: Adobe Reader DC version 2025.001.20577 64 bit on Windows 11 Pro. In Adobe Reader DC Version 2025.001.20577 64 bit, when I go to Edit>Preferences>Documents I put a check on "Restore last view settings when reopening documents" and I put a check by "remember the last state of...
+  captured_at: '2026-12-18T08:21:22Z'
+  source_date: '2025-07-21'
+  target_release_date: '2025-07-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20577
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2c54159901b9f200cc46d26e139504a18fa7e63c055b3aee5343de8a72e9173a
+  title_dedup_sha256: 3ce3fe81c79aed24776a791d9bcb7e5ab0859bacc77b4d6c2b2573a787c41fef
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-25-001-20566-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-crashes-without-error-message-for-si
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20566
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-crashes-without-error-message-for-signed-documents-1506777
+  parent_title: Adobe Acrobat Reader crashes without error message for signed documents
+  report_title: Adobe Acrobat Reader crashes without error message for signed documents
+  report_text_excerpt: '...6. the problem has been occurring since about the last 3, 4 or 5 released versions. 7. 2025.001.20566 is currently installed. 8. the problem occurs mainly on 2016 RDS servers, of which there are several, but also occasionally locally on Windows 10/11 computers. What has...'
+  captured_at: '2026-12-18T08:21:22Z'
+  source_date: '2025-07-14'
+  target_release_date: '2025-07-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20566
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8e78a01a467dca5505c57b02c035302fb50f907fb48a6546989dbc4314389894
+  title_dedup_sha256: 2fbcb67898a9bd92ca3727555723615bebcb9eca37d93692a26cf54c23777036
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18557
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18557
+  parent_title: 'TypeError: tuple indices must be integers or slices, not str'
+  report_title: 'TypeError: tuple indices must be integers or slices, not str'
+  report_text_excerpt: 'TypeError: tuple indices must be integers or slices, not str Easy Apply InstantID (Advanced) hit a bug in its own code. Update the node''s custom node pack, or report the error to its author. # ComfyUI Error Report ## Error Details - **Node ID:** 275 - **Node Type:** easy...'
+  captured_at: '2026-12-18T08:44:26Z'
+  source_date: '2026-12-18'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_declaration
+  counted: false
+  exclusion_reason: custom_node_in_failure_path
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...l''] ~~~~^^^^^^^^^ ``` ## System Information - **ComfyUI Version:** 0.49.0 - **Arguments:** main.py --auto-launch --preview-method taesd --cuda-device all...'
+  excerpt_norm_sha256: 457f035bf09403f8ac9a2c21e9581928963dca69233eee682c13a807e3132e1c
+  title_dedup_sha256: 6effe63f414e63794d798797a8fc4a95732d96dc59ade37f99312582dbd23d60
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-42-1-github-issue-18558
+  product_id: comfyui
+  update_version: 0.42.1
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18558
+  parent_title: ComfySwitchNode wildcard type resolution marks unmodified workflows as modified on load
+  report_title: ComfySwitchNode wildcard type resolution marks unmodified workflows as modified on load
+  report_text_excerpt: 'ComfySwitchNode wildcard type resolution marks unmodified workflows as modified on load ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-18T08:44:26Z'
+  source_date: '2026-12-18'
+  target_release_date: '2026-10-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.42.1
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.42.1
+  matched_field: report_text
+  matched_context: '...ion: 3.13.18 (main, Oct 26 2026, 15:28:14) [GCC 15.2.0] [INFO] ComfyUI version: 0.42.1 [INFO] comfy-aimdo version: 0.5.6 [INFO] comfy-kitchen version: 0.2.39 [INFO] c...'
+  excerpt_norm_sha256: 6f574793200895015b3003e4484d4754096928bdd5360feefcabcff16b2d5ff9
+  title_dedup_sha256: 55afb7b98a85274914f6c128b5b4faa98e0d05c2a6fff2c5beef1a4e12490633
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
