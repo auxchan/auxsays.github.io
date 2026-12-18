@@ -18,8 +18,8 @@ update_version: List GitHub Code Quality findings with the GitHub MCP server
 update_logo_text: GIT
 update_published_at: '2026-12-17T21:38:38Z'
 update_last_checked: '2026-12-17T22:00:08Z'
-source_last_checked: '2026-12-17T22:00:08Z'
-official_body_last_checked: '2026-12-17T22:00:08Z'
+source_last_checked: '2026-12-18T04:53:39Z'
+official_body_last_checked: '2026-12-18T04:53:39Z'
 record_last_updated: '2026-12-17T22:00:08Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -80,6 +80,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-17T22:00:08Z'
+  url: https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-18T04:53:39Z'
   url: https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/
   status: captured-from-rss-feed
   body_captured: true
