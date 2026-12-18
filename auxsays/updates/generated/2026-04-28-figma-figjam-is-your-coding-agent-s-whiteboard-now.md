@@ -60,8 +60,8 @@ intelligence_stage: official_live
 official_source_captured: true
 confirmed_patch_specific_report_count: 0
 known_issues_present: null
-source_last_checked: '2026-11-02T18:47:33Z'
-official_body_last_checked: '2026-11-02T18:47:33Z'
+source_last_checked: '2026-12-18T15:28:37Z'
+official_body_last_checked: '2026-12-18T15:28:37Z'
 primary_official_source: https://www.figma.com/release-notes/
 fallback_official_sources:
 - https://forum.figma.com/product-updates-3
@@ -77,6 +77,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-02T18:47:33Z'
+  url: https://www.figma.com/release-notes/?title=figjam-is-your-coding-agents-whiteboard-now
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-18T15:28:37Z'
   url: https://www.figma.com/release-notes/?title=figjam-is-your-coding-agents-whiteboard-now
   status: captured-from-rss-feed
   body_captured: true

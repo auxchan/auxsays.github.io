@@ -18,8 +18,8 @@ update_version: Corrected VS Code agent counts in Copilot usage metrics
 update_logo_text: GIT
 update_published_at: '2026-12-18T00:58:37Z'
 update_last_checked: '2026-12-18T04:53:39Z'
-source_last_checked: '2026-12-18T11:11:22Z'
-official_body_last_checked: '2026-12-18T11:11:22Z'
+source_last_checked: '2026-12-18T15:28:55Z'
+official_body_last_checked: '2026-12-18T15:28:55Z'
 record_last_updated: '2026-12-18T04:53:39Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -94,6 +94,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-18T11:11:22Z'
+  url: https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-18T15:28:55Z'
   url: https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/
   status: captured-from-rss-feed
   body_captured: true
