@@ -162140,3 +162140,601 @@ evidence:
   title_dedup_sha256: 55afb7b98a85274914f6c128b5b4faa98e0d05c2a6fff2c5beef1a4e12490633
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-26-001-21745-adobe-community-bug-report-https-community-adobe-com-questions-9-yoiks-huge-memory-leak-in-acrobat-1634343
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21745
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/yoiks-huge-memory-leak-in-acrobat-1634343
+  parent_title: Yoiks. Huge memory leak in Acrobat
+  report_title: Yoiks. Huge memory leak in Acrobat
+  report_text_excerpt: 'Yoiks. Huge memory leak in Acrobat Anyone else experiencing a runaway memory leak issue with the latest Acrobat version (2026.001.21745) Mac OS: Ventura Even with no document open it spirals quickly. e.g….'
+  captured_at: '2026-12-18T12:38:51Z'
+  source_date: '2026-07-28'
+  target_release_date: '2026-07-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21745
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 19f35d72c34ee31cc0939eb430d9bde3239cae8307c83df9c840ae83cd454016
+  title_dedup_sha256: d1a7c1797dc95fef4f6632002bf043726c32b5a7251d51954a622cd7c4a2378b
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-questions-9-compare-crashing-1632561
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21691
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/compare-crashing-1632561
+  parent_title: compare crashing
+  report_title: compare crashing
+  report_text_excerpt: compare crashing macOS Tahoe Adobe Acrobat Pro 2026.001.21691 I cannot review a compare without Acrobat immediately crashing. I have used the Adobe Acrobat Cleaner Tool, which made the program work once. After that, it started crashing while reviewing compares again. In...
+  captured_at: '2026-12-18T12:38:51Z'
+  source_date: '2026-07-17'
+  target_release_date: '2026-06-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21691
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d8cdd49de512dc00eed94839e29818d4c8f4762113b915b6fa7a5d135a003221
+  title_dedup_sha256: 1dce44a28994bd7eb1782e99c90114f6b94b141bd9bee72944f2560c16957d02
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-questions-9-i-am-also-experiencing-the-issue-many-users-are-acrobat-wi
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21691
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/i-am-also-experiencing-the-issue-many-users-are-acrobat-will-not-launch-until-all-running-acrobat-processes-are-ended-in-task-manager-1630002
+  parent_title: 'I am also experiencing the issue many users are: Acrobat will not launch until all running Acrobat processes are ended in task manager'
+  report_title: 'I am also experiencing the issue many users are: Acrobat will not launch until all running Acrobat processes are ended in task manager'
+  report_text_excerpt: '...(end task) before the app will actually launch. The user I am working with is on version 2026.001.21691 (windows 11 25H2) which is the most up to date version we are allowed to install per our environment’s rules. I actually ended up reimaging the laptop and installing a...'
+  captured_at: '2026-12-18T12:38:51Z'
+  source_date: '2026-06-30'
+  target_release_date: '2026-06-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21691
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 01b93de8be2491768b30eb720f92fdc5cca8c577a4cfc89d2e129ec780307af8
+  title_dedup_sha256: b95075b933d8b68197adefe0442830e7e2f106179113f54443c53715b3490075
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-bug-reports-601-acrobat-prevents-sleep-on-windows-after-edit-using-ado
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21691
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/bug-reports-601/acrobat-prevents-sleep-on-windows-after-edit-using-adobe-photoshop-1633112
+  parent_title: Acrobat prevents sleep on Windows after "Edit Using... Adobe Photoshop"
+  report_title: Acrobat prevents sleep on Windows after "Edit Using... Adobe Photoshop"
+  report_text_excerpt: Acrobat prevents sleep on Windows after "Edit Using... Adobe Photoshop" In version 2026.001.21691 of Acrobat, a new bug has occurred which prevents Windows 10 machines from sleeping. Once you have chosen, “Edit Using . . . Adobe Photoshop,” the computer will no longer sleep...
+  captured_at: '2026-12-18T12:38:51Z'
+  source_date: '2026-07-21'
+  target_release_date: '2026-06-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21691
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 99cb1f42ea5d1cbb1bb9209ba015ca5dac7b1763531ed9dcc46d5ba3c99fe639
+  title_dedup_sha256: 6df69d49c72b182118dcefbeebeea149d42c3463edee4c9e4b4533967d14501f
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-questions-9-share-button-dialog-box-is-blank-again-constantly-1631267
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21691
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/share-button-dialog-box-is-blank-again-constantly-1631267
+  parent_title: Share button dialog box is blank - again, constantly
+  report_title: Share button dialog box is blank - again, constantly
+  report_text_excerpt: '...blank window. Restarting the application does get it working again, but this requires constant restarting which is very disruptive. This is a simple feature and it should either work or not exist… Can Adobe please look at making this feature reliable? Acrobat 2026.001.21691...'
+  captured_at: '2026-12-18T12:38:51Z'
+  source_date: '2026-07-09'
+  target_release_date: '2026-06-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21691
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 87b4e147e6966e499b30608ae859094c3c97b19308ee96f2bc5ac6c53214a857
+  title_dedup_sha256: c9809e36f03e6d153b3aa22b9147ebad689b44f2eb9bb8522ac9708859cf1f0f
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-001-21662-adobe-community-bug-report-https-community-adobe-com-questions-9-starting-acrobat-dc-in-windows-11-creates-new-processes-bu
+  product_id: adobe-acrobat-pro
+  update_version: 26.001.21662
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/starting-acrobat-dc-in-windows-11-creates-new-processes-but-does-not-start-1629566
+  parent_title: Starting Acrobat DC in Windows 11 creates new processes but does not start
+  report_title: Starting Acrobat DC in Windows 11 creates new processes but does not start
+  report_text_excerpt: 'Starting Acrobat DC in Windows 11 creates new processes but does not start Since the last two updates, Acrobat DC (now: 2026.001.21662) does oftentimes not start anymore. When that happens, I have 2 or more “Adobe Acrobat” processes running plus all the other stuff...'
+  captured_at: '2026-12-18T12:38:51Z'
+  source_date: '2026-06-25'
+  target_release_date: '2026-06-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21662
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a126981feb3a15980fc6475fd0274017b2a7625363dee987fbd12f8ee462c0f1
+  title_dedup_sha256: 804207bbd6ed5e60eb93f032e5d5e74d47beb686539278958183e45cb918be59
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20458-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-version-2025-001-20458-won-t-open-recent-f
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20458
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-version-2025-001-20458-won-t-open-recent-files-1506621
+  parent_title: Acrobat Reader Version 2025.001.20458 won't open recent files
+  report_title: Acrobat Reader Version 2025.001.20458 won't open recent files
+  report_text_excerpt: Acrobat Reader Version 2025.001.20458 won't open recent files For over a week now I've been having an issue open files from Recent. They show up, I select one, and the side tool bar doesn't have an "open" option as it used to. I open two or more, the "open" option appears, but...
+  captured_at: '2026-12-18T12:51:01Z'
+  source_date: '2025-04-18'
+  target_release_date: '2025-04-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20458
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 280b0222a4e70d918ce2a176e63e957d80fba88d41bd20038e2f348971442c78
+  title_dedup_sha256: 82f5ce3a787c6be74f1a9ba72858dbd4408fd8062893e5bd5d9124d1060fc6e7
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30763-adobe-community-bug-report-https-community-adobe-com-questions-9-errors-when-importing-security-settings-file-on-different
+  product_id: adobe-acrobat-reader
+  update_version: 20.005.30763
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/errors-when-importing-security-settings-file-on-different-systems-1301327
+  parent_title: Errors when importing security settings file on different systems
+  report_title: Errors when importing security settings file on different systems
+  report_text_excerpt: '...trusted root certificates from Adobe". The file was created with Adobe Acrobat Pro 2020.005.30763. When attempting to import the file on other systems, it occasionally fails with the message "Security settings update failed." It''s unclear where this error originates....'
+  captured_at: '2026-12-18T12:51:01Z'
+  source_date: '2025-03-27'
+  target_release_date: '2025-03-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.005.30763
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 92d4157d898c844cc433824e4c2addeea96b36754fa54921e9ac44837477cc8c
+  title_dedup_sha256: 9b170d20dfa139e648bf8478b6f6b294a6465d4e73fa45f8d25869fa8ce4e2d7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-18T13:13:04Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6106912-question-6106912
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6106912/how-to-fix-update-2026-12-kb5143899-26300-10253-in
+  parent_title: How to fix update 2026-12 KB5143899 26300.10253 Install error - 0x800f0989 - Microsoft Q&A
+  report_title: How to fix update 2026-12 KB5143899 26300.10253 Install error - 0x800f0989 - Microsoft Q&A
+  report_text_excerpt: How to fix update 2026-12 KB5143899 26300.10253 Install error - 0x800f0989 - Microsoft Q&A I have attemtped update 4 times since release, never compelets, generatnig Install error - 0x800f0989. Please list steps to remediate.
+  captured_at: '2026-12-18T13:24:34Z'
+  source_date: '2026-12-18'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4cdd9e22dea928d97ce765a1417aef5209501aba109eb712c5e4f454ecc50606
+  title_dedup_sha256: 67cf012e098bd8b99d6642a6090f7e6a3a6547a78a5724f63c32be7747c5a572
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6106360-question-6106360
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6106360/error-update-windows-11
+  parent_title: error update windows 11 - Microsoft Q&A
+  report_title: error update windows 11 - Microsoft Q&A
+  report_text_excerpt: 'error update windows 11 - Microsoft Q&A Title: Windows Update Error 0x800706be Hello I''m having trouble with Windows Update on Windows 11. I keep getting error 0x800706be when checking for or installing updates. System information: Windows 11 pro OS Build: 26300.9457 I''ve...'
+  captured_at: '2026-12-18T13:30:46Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9457'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9457'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9457'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1d823f3f7a84365a5ad679afb58a1b652a5b43538fb85fd76230ff212faf09bf
+  title_dedup_sha256: c7a7254483ccecce39772aaf587e1ba642bcbf571f7e482984f2e396ee919255
+  issue_bucket: update/install failure
+  facts_rule_version: v1
