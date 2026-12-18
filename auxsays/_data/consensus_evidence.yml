@@ -161498,3 +161498,333 @@ evidence:
   title_dedup_sha256: 267811f1ed3329d888e67b689b97e08199797cd1752421febb63f76859768da6
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: acrobat-26-002-21869-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-reader-2026-002-21869-hangs-in-full-screen-mode-af
+  product_id: adobe-acrobat-reader
+  update_version: 26.002.21869
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-reader-2026-002-21869-hangs-in-full-screen-mode-after-3-pages-1640171
+  parent_title: Acrobat Reader 2026.002.21869 hangs in Full Screen mode after 3 pages
+  report_title: Acrobat Reader 2026.002.21869 hangs in Full Screen mode after 3 pages
+  report_text_excerpt: Acrobat Reader 2026.002.21869 hangs in Full Screen mode after 3 pages After the latest Acrobat Reader update to version 2026.002.21869 (was installed Aug. 29, 2026 on my system), full screen mode is hanging after I view the first few (3-4) pages of a document. I have tried...
+  captured_at: '2026-12-18T01:53:52Z'
+  source_date: '2026-09-02'
+  target_release_date: '2026-08-31'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21869
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 89aea78c018de27e73b9618b15c2b708b05e8140c081925f6cba57e94b251079
+  title_dedup_sha256: e0252d376a4e8242f8a82836a8daddec719c7cb7ab522c43086d956b8be7986d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-001-21789-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-reader-2026-001-21789-64-bit-does-not-open-t
+  product_id: adobe-acrobat-reader
+  update_version: 26.001.21789
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-2026-001-21789-64-bit-does-not-open-tel-links-1637610
+  parent_title: 'Adobe Acrobat Reader 2026.001.21789 (64 Bit) does not open tel: links.'
+  report_title: 'Adobe Acrobat Reader 2026.001.21789 (64 Bit) does not open tel: links.'
+  report_text_excerpt: 'Adobe Acrobat Reader 2026.001.21789 (64 Bit) does not open tel: links. Adobe Acrobat Reader 2026.001.21789 (64 Bit) does not open tel: links. PDF contains a valid telephone hyperlink: tel:[P.I Removed by Moderator] Behavior: - Acrobat shows the security warning - Clicking...'
+  captured_at: '2026-12-18T01:53:52Z'
+  source_date: '2026-08-18'
+  target_release_date: '2026-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21789
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7cea98129094dfd36c970cb2aa4ac05f5733c25a308d9987afcd8713282658d6
+  title_dedup_sha256: dca3e0cff27f9ba693bce11b54ba44c82059067e53d1d547a89aa7ee943cae2d
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-bug-reports-601-acrobat-prevents-sleep-on-windows-after-edit-using-ado
+  product_id: adobe-acrobat-reader
+  update_version: 26.001.21691
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/bug-reports-601/acrobat-prevents-sleep-on-windows-after-edit-using-adobe-photoshop-1633112
+  parent_title: Acrobat prevents sleep on Windows after "Edit Using... Adobe Photoshop"
+  report_title: Acrobat prevents sleep on Windows after "Edit Using... Adobe Photoshop"
+  report_text_excerpt: Acrobat prevents sleep on Windows after "Edit Using... Adobe Photoshop" In version 2026.001.21691 of Acrobat, a new bug has occurred which prevents Windows 10 machines from sleeping. Once you have chosen, “Edit Using . . . Adobe Photoshop,” the computer will no longer sleep...
+  captured_at: '2026-12-18T01:53:52Z'
+  source_date: '2026-07-21'
+  target_release_date: '2026-06-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.001.21691
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 99cb1f42ea5d1cbb1bb9209ba015ca5dac7b1763531ed9dcc46d5ba3c99fe639
+  title_dedup_sha256: 6df69d49c72b182118dcefbeebeea149d42c3463edee4c9e4b4533967d14501f
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-001-21691-adobe-community-bug-report-https-community-adobe-com-questions-9-replace-selected-text-tool-not-showing-in-pop-up-menu-in-l
+  product_id: adobe-acrobat-reader
+  update_version: 26.001.21691
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/replace-selected-text-tool-not-showing-in-pop-up-menu-in-latest-acrobat-reader-is-this-being-fixed-is-there-a-way-i-can-get-it-back-now-1630612
+  parent_title: Replace selected text tool not showing in pop up menu in latest Acrobat Reader - is this being fixed? Is there a way I can get it back now?
+  report_title: Replace selected text tool not showing in pop up menu in latest Acrobat Reader - is this being fixed? Is there a way I can get it back now?
+  report_text_excerpt: Replace selected text tool not showing in pop up menu in latest Acrobat Reader - is this being fixed? Is there a way I can get it back now? I’ve just updated to Macintosh installers (26.001.21691) based on another post but this hasn’t fixed this issue.
+  captured_at: '2026-12-18T01:53:52Z'
+  source_date: '2026-07-04'
+  target_release_date: '2026-06-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.001.21691
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 612fceb861e3b327f3be9675af68c6003bf091cee97994952876a109dfc6625b
+  title_dedup_sha256: 820001ffd989e438a8d19b6d1ce68354d156ec43e43d8db5927dcca4fd661a82
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-green-magenta-macroblock-corruption-with-intel-arc-dec
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/green-magenta-macroblock-corruption-with-intel-arc-decoding-of-10-bit-4-2-2-hevc-arc-a380-rtx-3080-ti-premiere-27-0-1-1660818
+  parent_title: Green/magenta macroblock corruption with Intel Arc decoding of 10-bit 4:2:2 HEVC (Arc A380 + RTX 3080 Ti, Premiere 27.0.1)
+  report_title: Green/magenta macroblock corruption with Intel Arc decoding of 10-bit 4:2:2 HEVC (Arc A380 + RTX 3080 Ti, Premiere 27.0.1)
+  report_text_excerpt: '...GPU scheduling off. Premiere Pro 27.0.1; also reproduced after rolling back to 27.0. Isolation tests: - ffmpeg decoding the same clip on the Arc (hevc_qsv) is bit-exact with CPU decoding across all 2,124 frames, including four simultaneous decodes. The card and...'
+  captured_at: '2026-12-18T02:12:57Z'
+  source_date: '2026-12-18'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 42f46024f7fb8138096d5a2152caf0a7b4812b6d77e6c41c0ca84fdb6f5628f5
+  title_dedup_sha256: 5da2155852245e256ba2910632a69230b209fb4041f6ead3ccf0d7f3692913a6
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-1-ctrl-c-ctrl-v-and-ctrl-z-intermitt
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/premiere-pro-27-0-1-ctrl-c-ctrl-v-and-ctrl-z-intermittently-stop-working-when-a-clip-is-selected-1660702
+  parent_title: Premiere Pro 27.0.1 – Ctrl+C, Ctrl+V, and Ctrl+Z Intermittently Stop Working When a Clip Is Selected
+  report_title: Premiere Pro 27.0.1 – Ctrl+C, Ctrl+V, and Ctrl+Z Intermittently Stop Working When a Clip Is Selected
+  report_text_excerpt: '...Premiere Pro preferences. Resetting the workspace layout. Updating Premiere Pro from 27.0 to 27.0.1. Updating the NVIDIA Studio graphics driver. Testing the same keyboard using both Bluetooth and USB wired connections. Checking for conflicting or duplicate keyboard...'
+  captured_at: '2026-12-18T02:12:57Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: Premiere Pro workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1bd11a6244c766695a49f18cb026b8151ee93fd797fe2a87d929c1ff0d90384b
+  title_dedup_sha256: d11dba86ecf6647a1fdd9bef8ef7a0aa82a7269ec4d92573f070197f6972c580
+  issue_bucket: premiere pro workflow
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3639008
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639008
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'And what about 2-3 seconds of black screen when alt-tabbing from any game? GPU: RTX 3070 8GB CPU: i5-11400F OS: Windows 11 Pro 26H2 (26300.10251) Monitor: AOC G27Q4XF connected via DP from its box with VRR and HDR disabled Current Driver version: 621.01 Last normally working...'
+  captured_at: '2026-12-18T02:57:18Z'
+  source_date: '2026-12-17T20:40:32Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...onnected via DP from its box with VRR and HDR disabled Current Driver version: 621.01 Last normally working driver version: 577.00 The issue seems to not appear in...'
+  excerpt_norm_sha256: 4841e1759da10dacb5c030452289b2158ccdcceb9fba0025480c4d8e019adeea
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639015
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/?comment=3639015
+  parent_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 5050 Laptop GPU (ASUS TUF Gaming A18 FA808UH), hybrid with AMD Radeon 780M iGPU, MUX / Advanced Optimus CPU: AMD Ryzen 7 260 Display Configuration: built-in laptop panel only, 1920x1200 144 Hz, no external displays Operating System: Windows 11 build...'
+  captured_at: '2026-12-18T02:57:18Z'
+  source_date: '2026-12-17T21:37:21Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...build 26300, HAGS on Driver Regression: yes. 596.49 was smooth in Optimus mode, 617.42 is not Affected Applications/Games: Hearthstone (Unity 6, DirectX 11) with NVID...'
+  excerpt_norm_sha256: 070ac46cd68121c6712d42da7f895a2100ddfedbe4bd16e5aa30dcd3f1d76c88
+  title_dedup_sha256: b87d93f69df8239a2b440415c0a70c3f6d0b462330d2552bfc991f6acfeeb77f
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639015
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/?comment=3639015
+  parent_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 5050 Laptop GPU (ASUS TUF Gaming A18 FA808UH), hybrid with AMD Radeon 780M iGPU, MUX / Advanced Optimus CPU: AMD Ryzen 7 260 Display Configuration: built-in laptop panel only, 1920x1200 144 Hz, no external displays Operating System: Windows 11 build...'
+  captured_at: '2026-12-18T02:58:41Z'
+  source_date: '2026-12-17T21:37:21Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...build 26300, HAGS on Driver Regression: yes. 596.49 was smooth in Optimus mode, 617.42 is not Affected Applications/Games: Hearthstone (Unity 6, DirectX 11) with NVID...'
+  excerpt_norm_sha256: 070ac46cd68121c6712d42da7f895a2100ddfedbe4bd16e5aa30dcd3f1d76c88
+  title_dedup_sha256: b87d93f69df8239a2b440415c0a70c3f6d0b462330d2552bfc991f6acfeeb77f
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197173
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/experienced-newbie-to-obs-with-audio-mishap.197173/
+  parent_title: Experienced (Newbie to OBS) with Audio Mishap
+  report_title: Experienced (Newbie to OBS) with Audio Mishap
+  report_text_excerpt: Hello all! Using OBS Studio 33.0.3 on Windows 11, 26H2, on an Intel(R) Core (TM) i7 - 9750H CPU @ 2.60GHz, 64GB RAM, 128MB Graphics Card with plenty of storage. Also I'm usually a Mac user and am a bit clumsy with PC's
+  captured_at: '2026-12-18T03:03:18Z'
+  source_date: '2026-12-18'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 675487a588a90cb218bd594e5992f0ddca180b72d4a07d3d4c8a32fb5c2ff7ff
+  title_dedup_sha256: 3e6efa3cb6afc9ebc807c74a87520477b03bf9d8bc4551fd09c02872dea93814
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-32-2-2-github-issue-14346
+  product_id: obs-studio
+  update_version: 32.2.2
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14346
+  parent_title: OBS crashes when switching Scene Collections if OBS has been open for a while
+  report_title: OBS crashes when switching Scene Collections if OBS has been open for a while
+  report_text_excerpt: '### Operating System Info Windows 11 ### Other OS _No response_ ### OBS Studio Version 32.2.2 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL https://obsproject.com/logs/QqYRSonJGhX1wTE8 ### OBS Studio Crash Log URL https://obsproject.com/logs/crashes/mG66E'
+  captured_at: '2026-12-18T03:16:03Z'
+  source_date: '2026-12-18'
+  patch_version_matched: true
+  matched_version: 32.2.2
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 7eb0a85c14bd2a8e2c3a3887f816d22f61072cebdcb6f9ad8a648d38dab14750
+  title_dedup_sha256: 196f960793dc633eadf968d6f772383b32664ed38ae044cd76b5382540bd4e1c
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
