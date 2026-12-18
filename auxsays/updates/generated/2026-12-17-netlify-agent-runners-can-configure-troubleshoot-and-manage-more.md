@@ -18,9 +18,9 @@ update_version: Agent Runners can configure, troubleshoot, and manage more
 update_logo_text: NET
 update_published_at: '2026-12-17T00:00:00Z'
 update_last_checked: '2026-12-17T22:00:40Z'
-source_last_checked: '2026-12-18T15:29:10Z'
-official_body_last_checked: '2026-12-18T15:29:10Z'
-record_last_updated: '2026-12-17T22:00:40Z'
+source_last_checked: '2026-12-18T23:09:45Z'
+official_body_last_checked: '2026-12-18T23:09:45Z'
+record_last_updated: '2026-12-18T23:09:45Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -92,6 +92,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-18T23:09:45Z'
+  url: https://www.netlify.com/changelog/2026-12-17-agent-runners-just-became-more-powerful/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 17, 2026 Agent Runners can configure, troubleshoot, and manage\
   \ more agent runners ai build database domains forms logs workflow Agent Runners can now help you configure more Netlify\
   \ features, troubleshoot problems, and manage your project before and after launch.\n\n Agent Runners can now help with\
@@ -107,9 +112,9 @@ official_patch_notes_body: "← All changelog entries December 17, 2026 Agent Ru
   \ Observability data to find the cause of an error, fix it, and check the result.\n Usage: Agents can explain how your team\
   \ uses credits and what’s left on your plan.\n Project name: Ask an agent to rename your project, and it suggests a name\
   \ you can accept or edit.\n\n Related documentation Agent Runners overview Make changes with Agent Runners Previous: December\
-  \ 17, 2026 Meta’s Muse Image 2 Now Available in AI Gateway Follow the changelog Email\n\n The Netlify newsletter: a recap\
-  \ of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source UTM\
-  \ Term"
+  \ 17, 2026 Meta’s Muse Image 2 Now Available in AI Gateway Next: December 18, 2026 New certificate authority for netlify.app\
+  \ and netlify.com on January 4, 2027 Follow the changelog Email\n\n The Netlify newsletter: a recap of the latest releases,\
+  \ AI updates, and community projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source UTM Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
