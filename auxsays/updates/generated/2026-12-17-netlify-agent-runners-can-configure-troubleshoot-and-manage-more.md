@@ -18,8 +18,8 @@ update_version: Agent Runners can configure, troubleshoot, and manage more
 update_logo_text: NET
 update_published_at: '2026-12-17T00:00:00Z'
 update_last_checked: '2026-12-17T22:00:40Z'
-source_last_checked: '2026-12-18T04:54:11Z'
-official_body_last_checked: '2026-12-18T04:54:11Z'
+source_last_checked: '2026-12-18T11:11:41Z'
+official_body_last_checked: '2026-12-18T11:11:41Z'
 record_last_updated: '2026-12-17T22:00:40Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -78,6 +78,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-18T04:54:11Z'
+  url: https://www.netlify.com/changelog/2026-12-17-agent-runners-just-became-more-powerful/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-18T11:11:41Z'
   url: https://www.netlify.com/changelog/2026-12-17-agent-runners-just-became-more-powerful/
   status: captured-from-official-html
   body_captured: true
