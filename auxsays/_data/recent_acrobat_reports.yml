@@ -4,7 +4,26 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-19T08:10:30Z'
+  captured_at: '2026-12-19T18:48:08Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|26.003.22210|26.003.22210
+  report_date: '2026-12-18'
+  report_excerpt: What is wrong with the new Acrobat? Past week or two, EVERY time I open acrobat, it
+    hangs and freezes for up to a minute. I've "disabled new acrobat" and changed the security settings
+    as advised, but it still hangs. It's worth noting that even trying to change preferences...
+  report_id: adobe-acrobat-pro:25e91137efcbed6e
+  report_title: What is wrong with the new Acrobat?
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/what-is-wrong-with-the-new-acrobat-1660895
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 26.003.22210
+  window_start: '2026-12-08'
+  window_version: 26.003.22210
+- attribution_state: not_established
+  captured_at: '2026-12-19T18:48:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2084,7 +2103,7 @@ reports:
   window_start: '2024-07-15'
   window_version: 24.002.20933
 - attribution_state: not_established
-  captured_at: '2026-12-06T03:48:05Z'
+  captured_at: '2026-12-19T19:02:28Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2124,7 +2143,7 @@ reports:
   window_start: '2023-11-14'
   window_version: 23.006.20380
 - attribution_state: not_established
-  captured_at: '2026-11-29T07:45:31Z'
+  captured_at: '2026-12-19T19:02:28Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
