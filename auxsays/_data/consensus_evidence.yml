@@ -163539,3 +163539,3030 @@ evidence:
   title_dedup_sha256: d6de656872703aa28b2fc9c7c91e5bdf2bee04f1877fa53519e4911bee1c4280
   issue_bucket: capture-source issues
   facts_rule_version: v1
+- id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-highlight-colors-darker-since-december-update-yellow-swatc
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/highlight-colors-darker-since-december-update-yellow-swatch-now-applies-mustard-brown-1660928
+  parent_title: Highlight colors darker since December update – "Yellow" swatch now applies mustard/brown
+  report_title: Highlight colors darker since December update – "Yellow" swatch now applies mustard/brown
+  report_text_excerpt: '...as a highlighter. Was this an intended change? It would be great to have the previous colors back, or an option to set custom swatches, since many of us color-code documents and rely on consistent colors. Acrobat 26.003.22210 (the 8 Dec update), macOS Sonoma 14.5 (23F79)...'
+  captured_at: '2026-12-19T08:10:30Z'
+  source_date: '2026-12-18'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22210
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8f96d05c29dcc877c763d58c0ef8b122ffaf6543d5e87e223051f6a030d4a1aa
+  title_dedup_sha256: af0877077e258bc02f00894bf146fa1125074f59e1ec64623665717e08864db1
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-says-acrobat-unexpectedly-quit-when-it-did-not-error-messa
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/says-acrobat-unexpectedly-quit-when-it-did-not-error-message-will-not-go-away-1660910
+  parent_title: Says Acrobat unexpectedly quit, when it did not. Error message will not go away.
+  report_title: Says Acrobat unexpectedly quit, when it did not. Error message will not go away.
+  report_text_excerpt: '...discovery: Adobe''s community forum has reports from December 2026 involving: Acrobat 26.003.22210 macOS 27.2.1 Apple Silicon Macs, including M4 machines The exact same NSMenuBarDisplayManager crash sequence. Other users traced it to Acrobat''s Spelling plug-in (...'
+  captured_at: '2026-12-19T08:10:30Z'
+  source_date: '2026-12-18'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22210
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ad5f0c06b9af89fd02c755e7955e54089408665829eaecdfbe5acd2bcf1addc4
+  title_dedup_sha256: d788ef7b5cec0be3e27a4babf38a9538868b057b3594bf0900cd57e5683e8df3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-v-2023-006-20360-on-macbook-pro-2019-very-lagg
+  product_id: adobe-acrobat-pro
+  update_version: 23.006.20360
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-v-2023-006-20360-on-macbook-pro-2019-very-laggy-when-resizing-windows-1290346
+  parent_title: 'Acrobat Pro (V: 2023.006.20360) on Macbook Pro 2019 very laggy when resizing windows'
+  report_title: 'Acrobat Pro (V: 2023.006.20360) on Macbook Pro 2019 very laggy when resizing windows'
+  report_text_excerpt: 'Acrobat Pro (V: 2023.006.20360) on Macbook Pro 2019 very laggy when resizing windows It seems to take ages when resizing a window & freezes while doing so'
+  captured_at: '2026-12-19T08:10:30Z'
+  source_date: '2024-02-15'
+  target_release_date: '2023-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20360
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e38caafb10e034ce1dd1abd16e6fc78f1b501f839fa1acb861d14b09193a8096
+  title_dedup_sha256: a437b5ccf02ec872ba07f3019150f1e8a43fc0b476925a6c9a83a13f88e87e68
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-9-i-can-no-longer-view-an-acrobat-pro-ver-2023-006-20360-art
+  product_id: adobe-acrobat-pro
+  update_version: 23.006.20360
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/i-can-no-longer-view-an-acrobat-pro-ver-2023-006-20360-artwork-file-without-continuous-flashing-1287687
+  parent_title: I can no longer view an Acrobat Pro ver 2023.006.20360 artwork file without continuous flashing
+  report_title: I can no longer view an Acrobat Pro ver 2023.006.20360 artwork file without continuous flashing
+  report_text_excerpt: I can no longer view an Acrobat Pro ver 2023.006.20360 artwork file without continuous flashing Everytime I open a file it starts flashing in segmented view. If it doesn't start flashing as soon as it opens, it starts as soon as I try to zoom or open print production. I can't...
+  captured_at: '2026-12-19T08:10:30Z'
+  source_date: '2023-11-13'
+  target_release_date: '2023-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20360
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b55346193189b9b0f670f977571eb94ccac58d3d5ff2a94f0de00643b2a3aea0
+  title_dedup_sha256: 98e7209eef9f19733e6fd47b1f78e333456fa80d651a5344626a6ec38abc1264
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-latest-acrobat-update-2023-006-20320-has-several-bugs-1285
+  product_id: adobe-acrobat-pro
+  update_version: 23.006.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/latest-acrobat-update-2023-006-20320-has-several-bugs-1285969
+  parent_title: Latest Acrobat update (2023.006.20320) has several bugs.
+  report_title: Latest Acrobat update (2023.006.20320) has several bugs.
+  report_text_excerpt: Latest Acrobat update (2023.006.20320) has several bugs. Latest Acrobat update (2023.006.20320) has several bugs. 1, Always show document page size not working. Can hover and info pops up, but always show doesn't work 2. Fit one full page crops the top and the bottom of the...
+  captured_at: '2026-12-19T08:10:30Z'
+  source_date: '2023-09-22'
+  target_release_date: '2023-09-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20320
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0b60525e519cc300d6156fb224d8c378e3f54f380450ebf9d8c670f79e8709b6
+  title_dedup_sha256: 66f4c79bb3c9c3717925266344c6d4a65a653edc8f0e6581f734746e5adf0567
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-version-2023-006-20320-64-bit-blank-popu
+  product_id: adobe-acrobat-pro
+  update_version: 23.006.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-version-2023-006-20320-64-bit-blank-popup-with-loading-circle-1285927
+  parent_title: Adobe Acrobat Pro Version 2023.006.20320 64 bit blank popup with loading circle
+  report_title: Adobe Acrobat Pro Version 2023.006.20320 64 bit blank popup with loading circle
+  report_text_excerpt: Adobe Acrobat Pro Version 2023.006.20320 64 bit blank popup with loading circle Dear all, I am running Windows 10 Enterprise 64 bit, and I have installed Adobe Acrobat Pro Version 2023.006.20320 64 bit When I receive a PDF document on my email (Office outlook) , and when I...
+  captured_at: '2026-12-19T08:10:30Z'
+  source_date: '2023-09-21'
+  target_release_date: '2023-09-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20320
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 234fe9b1da6cbbb631bf39f8cfa394cc1201f824873a98dba4a749bbb4942d24
+  title_dedup_sha256: b4e22e9ad0ca1dcebff4f8e1938e2f56214071757f3f79044161c3f1f4ce117d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102683-translate-tag-disappears-from-the-word
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102683/translate-tag-disappears-from-the-word-365-ribbon
+  parent_title: TRANSLATE tag disappears from the WORD 365 ribbon - Microsoft Q&A
+  report_title: TRANSLATE tag disappears from the WORD 365 ribbon - Microsoft Q&A
+  report_text_excerpt: 'TRANSLATE tag disappears from the WORD 365 ribbon Dear Microsoft Support, I am a Microsoft 365 Personal subscriber and the Translate feature in Word has disappeared from the Review → Language menu. Submit the support ticket Microsoft Support ticket and include: Version 2612...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 64f54c4ade2fb18ebb7b941cae20317dca9447e759ce75fa3824e0028047463b
+  title_dedup_sha256: ad6acadaeffc82d29ecf76700f1376389f7374b8f285b147019894f45bec9165
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094776-microsoft-teams-intermittent-crashing
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094776/microsoft-teams-intermittent-crashing-and-delayed
+  parent_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_title: Microsoft Teams | Intermittent Crashing and Delayed Message Input - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Teams | Intermittent Crashing and Delayed Message Input We are experiencing intermittent stability and performance issues with the Microsoft Teams desktop application. Symptoms include: Random application crashes without a consistent or identifiable trigger....'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5e158ed9272a926d982b17b180baf06c9baf8fc19194ab82cccb4c9856521d58
+  title_dedup_sha256: 6da240012938544143307cd44aa00439175aa5bdd5cde281bd0ce4f94e7b5f35
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6079544-outlook-teams-crash
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6079544/outlook-teams-crash
+  parent_title: Outlook teams crash - Microsoft Q&A
+  report_title: Outlook teams crash - Microsoft Q&A
+  report_text_excerpt: Outlook teams crash Outlook keeps crashing every single time I try to join a Microsoft Teams meeting. I’ve already restarted both applications, but nothing works. What else am I supposed to do? I really don’t want to uninstall and reinstall everything just to fix this annoying...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-23'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 48629dc515a93ea537006adafc8513279f317da96077d8f1463289885d9fc5c3
+  title_dedup_sha256: fbdcf228661a0de396be72137b37d23bb6970e45c66d4eafc5230a3b7bfd8a23
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6079544-outlook-teams-crash-answer-13060307
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6079544/outlook-teams-crash#answer-13060307
+  parent_title: Outlook teams crash - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Dear William B , Thank you for reaching out. To help narrow down the issue, could you please confirm: Does this happen every time you attempt to schedule a Teams meeting? Is this affecting only your account, or are other users in your organization experiencing the same issue?...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-23T07:29:55.7133333+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 3e9e90dcd0e119ff3c1f06e480e8c759c181d9ed488cf0b912048f8f4f691d3a
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6079544-outlook-teams-crash-answer-2895376
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6079544/outlook-teams-crash#answer-2895376
+  parent_title: Outlook teams crash - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Jade Ng • Follow 18,050 Reputation points • Microsoft External Staff • Moderator 2026-11-24T03:26:13.2933333+00:00 Dear William B , I hope you’re doing well. I just wanted to check in regarding your issue and see...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-24T03:26:13.2933333'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ca998874b3e3ffdb6c6b310d3cb704ad3268a2bf248679794a5ca25f4694198e
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095874-there-is-no-in-bound-audio-during-my-t
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095874/there-is-no-in-bound-audio-during-my-teams-meeting
+  parent_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_title: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. - Microsoft Q&A
+  report_text_excerpt: There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. There is no in-bound audio during my Teams meeting. They can hear me and I cannot hear the meeting. I am unable to participate in the meeting because I cannot hear others.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 952c3479fbcf01022cde1bfc911528f25a9da5fed288b7ab2c5b401cc3e8a06d
+  title_dedup_sha256: 58f8dbbd9c4799ad2f84bdb316040b9793d8744e2ea1d1cc654bbdfa301d8dd6
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104200-teams-microphone-becomes-unavailable-a
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104200/teams-microphone-becomes-unavailable-after-sharing
+  parent_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_title: Teams microphone becomes unavailable after sharing my screen - Microsoft Q&A
+  report_text_excerpt: Teams microphone becomes unavailable after sharing my screen My microphone works at the beginning of a meeting. As soon as I start presenting, participants can no longer hear me. Stopping screen sharing does not restore the audio. Has anyone encountered this behavior?
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-15'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ac0829553c1af7aaaaa493fcb53cef154710fb334f9acbc364edbb43c82d900b
+  title_dedup_sha256: 8da7bc584704d5147bd78a2175bf7cb0e778dadf31b6190ad132f3db571aea10
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091864-cannot-watch-meeting-recording-on-team
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091864/cannot-watch-meeting-recording-on-teams-from-share
+  parent_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_title: Cannot watch meeting recording on teams from sharepoint - Microsoft Q&A
+  report_text_excerpt: Cannot watch meeting recording on teams from sharepoint Hi Guys I can no longer watch the Teams meeting recording on sharepoint. Untill recently I could watch them by simply clicking on the title in the shared folder. But now, after clicking, a blank page just opens.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-04'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 90cc6b838036c2fa624fd53284797be838688fe8646d22abd47fe5b3dd10f566
+  title_dedup_sha256: 3d0375c9152ebcc9762a91b7d79cdc64c7db10ebac1446d471969d98990a0474
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095778-teams-rooms-finds-the-meeting-on-the-c
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095778/teams-rooms-finds-the-meeting-on-the-console-why-d
+  parent_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_title: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? - Microsoft Q&A
+  report_text_excerpt: Teams Rooms finds the meeting on the console. Why does my laptop offer the room next door? The room console shows today’s meeting with the correct room name. From my Windows laptop inside that room, Teams offers the neighboring room when I try to add a room to the meeting. We...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 16df6e90115dcfd3fa9729b3345fd2e2fd89172effce370ca0f7ae8dedbd2558
+  title_dedup_sha256: e4b14100f4d02214603d07d98811ae95b6e6f57e98cf804f9bb0b8d2f707f7c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6096499-my-microphone-is-not-working-during-me
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6096499/my-microphone-is-not-working-during-meetings
+  parent_title: My microphone is not working during meetings - Microsoft Q&A
+  report_title: My microphone is not working during meetings - Microsoft Q&A
+  report_text_excerpt: My microphone is not working during meetings I’m having an issue with my microphone in Microsoft Teams. Other participants cannot hear me during meetings, even though Teams detects my microphone as an available device. I’ve checked my Windows microphone permissions and...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2b61af8209b45632c1cc34dc5f462cdf66d0466f940eddaab33309c78c345b79
+  title_dedup_sha256: 619ae1de8c5283fedb82a2e55a5aea856831592d6772e930ce173da75d84446c
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6060066-audio-files-of-team-meeting-recordings
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6060066/audio-files-of-team-meeting-recordings
+  parent_title: Audio files of Team Meeting recordings - Microsoft Q&A
+  report_title: Audio files of Team Meeting recordings - Microsoft Q&A
+  report_text_excerpt: Audio files of Team Meeting recordings What format is the audio files when you record a meeting in MS Teams, please.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-03'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f8a961ba8c3e4e3d24ede871e8af888ea2ff13b3ae7c05b0a883ec8bc355b2bc
+  title_dedup_sha256: 7712d82fba93e4f5dc9cf07c9fb71bc1788e91fef7a688aa01ba13a6f22c2678
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: How to use Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: How to use Microsoft Teams I am trying to test microsoft Teams, i have an important meeting in a few hours, my screen doesnt show make a test call, Can you please help me test Teams, I have had issues in the past where they can hear me at the other end, I can see them but cant...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4b3514823de33e83691313a1478faf0cf90a64c653fa59e12a218b97acc9a59a
+  title_dedup_sha256: f611b8f0b8fcf16afccdccfb2ec6ecb3a6619d225be134f4f910696c4d4a77f7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-1308
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-13086071
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Rochelle TaMattia Harris I understand your concern, especially with an important meeting coming up in a few hours. I'd be happy to help you make sure your audio is working properly. Regarding your question, Microphone Array (AMD Audio Device) is most likely your laptop's...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-10T06:52:36.3633333+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 73458fe3b892965011bc511ef915b5525f3ae00d964cc1bffc6fdf58cffc35ab
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2911
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2911948
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Rochelle TaMattia Harris • Follow 0 Reputation points 2026-12-09T17:51:03.3766667+00:00 how do I know which is the right microphone, it is currentlt coming up as Microphone Array (AMD Audio Device) I also have a...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-09T17:51:03.3766667'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0d37f86fb8831eb15282d5bf6dbc3b7880a6d06b2e1a7464669b43e34d8ea02f
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6097269-how-to-use-microsoft-teams-answer-2913
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6097269/how-to-use-microsoft-teams#answer-2913489
+  parent_title: How to use Microsoft Teams - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > Chloe-V • Follow 16,380 Reputation points • Microsoft External Staff • Moderator 2026-12-10T23:56:47.4433333+00:00 Hi @Rochelle TaMattia Harris Is there any update from you? If yes, please feel free to let us...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-10T23:56:47.4433333'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f91e0b7cc350f8b48011ac0af974d7d5ba8b186a498f56e1738cb0c76d7f2482
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6105617-when-i-create-a-teams-meeting-in-outlo
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6105617/when-i-create-a-teams-meeting-in-outlook-it-doesnt
+  parent_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_title: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. - Microsoft Q&A
+  report_text_excerpt: When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. When I create a Teams meeting in Outlook, it doesn't provide a phone number for owners to call. I don't have the option to add a phone number to the meeting.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8f22fded48887e2e77d16ec0ae931f571edb8c41204883ad67f52ef16723ebd3
+  title_dedup_sha256: 68cb48e19cebb8714d60152f1ae3bf14df13f363faf705cca00e09b860a02e6d
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6061244-toggling-between-2-screens-in-ms-teams
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6061244/toggling-between-2-screens-in-ms-teams
+  parent_title: Toggling between 2 screens in MS Teams - Microsoft Q&A
+  report_title: Toggling between 2 screens in MS Teams - Microsoft Q&A
+  report_text_excerpt: Toggling between 2 screens in MS Teams With the amount of online meetings being held, is MS going to release an update for Teams to be able to toggle between 2 screens when sharing screens?
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-04'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 088ff4fb5ca1fb5147bbbdcda1ae3165e0e468d4407e6ab2ae60d3e53116bcdd
+  title_dedup_sha256: 9af6d2044d8289a8021b2efa9940f80fef4e46c96e6dd20e5ae1d4323d64d9e5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: New Teams can't sign in - Microsoft Q&A
+  report_text_excerpt: 'New Teams can''t sign in After entering my email to sign in to Teams a screen flashes a few times and I am back at the Welcome to Teams screen. I have tried: Clearing Teams cache Running a Teams repair Running a Teams reset Reinstalling Teams Clearing the Edge cache Checking...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b7d27e757ddedc8af1d66d090e25f6f47fa644a93b5be5e999f7754dcf987177
+  title_dedup_sha256: af83a69b71ab8ee123036f51d1e1cbcaddabbb8e4341c9c7d629ce69af26dafd
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-13066686
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-13066686
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: What are you using your Teams on? Windows 11, or macOS? Please provide the OS info. If it is Windows. can you go to Settings > Accounts > Your info, share a screenshot of this page, edit to mask your personal email address when you share.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-27T03:10:37.47+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1ce0437ad93a1d6be84c555d2d91fa4c4f062604f4fd796359fe2b0801c247be
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-13064833
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-13064833
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear YajairaC , As a forum moderator, I genuinely wish I could directly review your account's sign-in activity or your device's settings to diagnose and fix this for you. Unfortunately, my role here is limited to providing general guidance and solutions that can be applied by...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-25T18:30:33.0366667+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5076cfa685d67eb2938dcef6a3893ced00b243c71f99614ca4fdcfb005dc1a3d
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2898846
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2898846
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Kai-L • Follow 22,580 Reputation points • Microsoft External Staff • Moderator 2026-11-26T21:07:49.06+00:00 Dear YajairaC , It has been a while and I am writing to see how things are going with...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-26T21:07:49.06'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 032105f7d4827c4230a560dc2795db44f3b90881411efc822c7f7eb4192d30cc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6082748-new-teams-cant-sign-in-answer-2910455
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6082748/new-teams-cant-sign-in#answer-2910455
+  parent_title: New Teams can't sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="1" class="margin-top-xxs is-unstyled padding-block-xxs " > Tom Wallace • Follow 0 Reputation points 2026-12-08T13:34:30.98+00:00 Hi @Kai-L , Just wondering if you have any further guidance on this, I have run the PowerShell command you suggested but still have the same...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-08T13:34:30.98'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0a1fcb42046436a359fc2fafa6911ceb7c78edd7667e6d546733552f58a680a9
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6083624-cant-sign-in-to-teams
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6083624/cant-sign-in-to-teams
+  parent_title: Can't sign in to Teams. - Microsoft Q&A
+  report_title: Can't sign in to Teams. - Microsoft Q&A
+  report_text_excerpt: Can't sign in to Teams. Since yesterday, I can no longer dial in to Teams with my account. It says I don't have the permission. I am the overall license holder. I have assigned licenses to my profile, but they disappear immediately and are not saved. The automatic support is...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-26'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fd7b764b1b43a7b81e72eb0c34caae5e2118d8123fd9466395380448e5912c80
+  title_dedup_sha256: 4eb3d5eeccb5677faec8ddf3fb90356569a2055343c426d272fd44008bc650a9
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6083624-cant-sign-in-to-teams-answer-13065977
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6083624/cant-sign-in-to-teams#answer-13065977
+  parent_title: Can't sign in to Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi @Quantumdune , From your description, it sounds like you are still able to access the Microsoft 365 admin center and manage licenses. Could you please confirm what happens when you assign the license and click Save changes? Does the license disappear immediately afterward...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-26T13:47:58.0433333+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 34ab21d32ac34d2154b333de6edcab12cc860ec75acaa67df495a7a6f72ca247
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: Cannot open Teams. - Microsoft Q&A
+  report_text_excerpt: Cannot open Teams. I have an MS 365 Personal subscription. All apps that I use open correctly. I have not used Teams previously. When I clicked on the Teams icon on my desktop, I got a message stating that my account was deactivated and I could not find any information about...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b9fb0fd09e80cca658f9a0945fd34d42a9209041d444f167194d7530ca38cde9
+  title_dedup_sha256: 3b7c4dd1a64c29d86eeb425c25d9af5f26040fdaf3f77607be968131ac5b95e6
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094848-cannot-open-teams-answer-2909620
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094848/cannot-open-teams#answer-2909620
+  parent_title: Cannot open Teams. - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs " > EmilyS726 • Follow 288.8K Reputation points • Independent Advisor 2026-12-07T21:03:41.4333333+00:00 First, let's determine if the issue is account related or app related. Can you launch your web browser, go to...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-07T21:03:41.4333333'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f95983001dffbcf19fea91e086ae0aa9547289a0fb25dfc3c987ca48de6dc7dc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: Teams not letting me sign in - Microsoft Q&A
+  report_text_excerpt: 'Teams not letting me sign in Hi, I''m unable to log in to my work account on the desktop version of Microsoft Teams. The application keeps prompting me to sign in and enter my password repeatedly, creating an endless login loop. Here is the reference code: Error Code: 50058...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 01d5f213c8963b104e3f8a6e18cd14eb66118ae7e91306ad7ba2a7de109843fb
+  title_dedup_sha256: 6f64a280aab75bacf1478dad935035fc4f6fa39980851114dd944f80d93a21d3
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-13
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-13082866
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Hi Oussama, Thank you for reaching out and providing the error details. Error code 50058 generally indicates that the authentication session could not be completed successfully, rather than necessarily suggesting an incorrect password. As outlined in the AI-generated answer, I...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-08T09:04:30.2433333+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ae4bdd9e4a3490c99e4925734b0a2175bc8bb2fedffcaadcf9f96fe71dc42d77
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095307-teams-not-letting-me-sign-in-answer-29
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095307/teams-not-letting-me-sign-in#answer-2910182
+  parent_title: Teams not letting me sign in - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: data="0" class="margin-top-xxs is-unstyled padding-block-xxs margin-bottom-xxs " > Oussama Omrani • Follow 0 Reputation points 2026-12-08T09:08:49.33+00:00 hello, I'm able to use teams on web with my account and also i can use teams on desktop but with a personal account,...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-08T09:08:49.33'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5502547d887ae203f15e99b146701d1d6affe67df3bbc9d1f840c0ac24ba5031
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6088801-how-to-log-into-teams-app-with-school
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6088801/how-to-log-into-teams-app-with-school-account
+  parent_title: How to log into teams app with school account? - Microsoft Q&A
+  report_title: How to log into teams app with school account? - Microsoft Q&A
+  report_text_excerpt: How to log into teams app with school account? Teams will not let my school account login when I go to add another account. I've tried logging out of my personal account and it immediately logs back in. When I try to log in with my school account, I make it all the way to the...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-02'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cf9e7a6b1d13bb9565e6d18193d742016a3aebc74cc926a94ed9fc00f0fe6595
+  title_dedup_sha256: bfbe4e7175448c78a71dfc0b2dc21c8470c6c000ebafb7a5d3e2963ca7b2faab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6087207-cannot-login-to-teams-without-sign-in
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6087207/cannot-login-to-teams-without-sign-in-to-access-wo
+  parent_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_title: Cannot Login to Teams without sign in to Access work or school - Microsoft Q&A
+  report_text_excerpt: Cannot Login to Teams without sign in to Access work or school We have shared computer, and multiple user can sign in Microsoft Teams before without signing to Access work or School. But now we cannot do it anymore.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe6ee7323e71d0600c7e415ae5ec6087c377fad03bf34fa96703eebeb482e953
+  title_dedup_sha256: 97776d55e51d301252376bf479043e1b9e2f2c69f6eaf727823eed490adc960b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6064829-microsoft-sign-in-fails-inside-outlook
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6064829/microsoft-sign-in-fails-inside-outlook-teams-and-g
+  parent_title: Microsoft sign-in fails inside Outlook, Teams and Gmail on new Samsung Galaxy S26 Ultra (works in Chrome) - Microsoft Q&A
+  report_title: Microsoft sign-in fails inside Outlook, Teams and Gmail on new Samsung Galaxy S26 Ultra (works in Chrome) - Microsoft Q&A
+  report_text_excerpt: Microsoft sign-in fails inside Outlook, Teams and Gmail on new Samsung Galaxy S26 Ultra (works in Chrome) Hello Microsoft Support, I recently bought a Samsung Galaxy S26 Ultra (One UI 9) and I cannot sign in with my Microsoft account in any app. I would like to know if this is...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-08'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bdcd6ec8bbc1dc07975733c34fe46d3e3a04e301af5947435947f4c864211c27
+  title_dedup_sha256: 6909e67c257d6ee1c9442f4eb2d7db21c4ef5a14f9d41489528fee34bfa693e1
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099728-issues-with-signing-on-microsoft-teams
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099728/issues-with-signing-on-microsoft-teams
+  parent_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_title: Issues with signing on Microsoft Teams - Microsoft Q&A
+  report_text_excerpt: Issues with signing on Microsoft Teams Issues with signing on Microsoft Teams, the system won't let me switch accounts (sign in or sign out). I can not sign in on Microsoft Admin 365 either
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1a96d9a2655ee57fa434329810d66b60133a560c489219581666a62713523d9b
+  title_dedup_sha256: 806a0ac360ce41b61285be95d52ffd19f889a83680888a8f9df4c56ff1d5d08b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6078543-unable-to-join-or-start-meetings-in-mi
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6078543/unable-to-join-or-start-meetings-in-microsoft-team
+  parent_title: Unable to join or start meetings in Microsoft teams - Microsoft Q&A
+  report_title: Unable to join or start meetings in Microsoft teams - Microsoft Q&A
+  report_text_excerpt: 'Unable to join or start meetings in Microsoft teams Hello, I''m having trouble joining or starting meetings in Microsoft Teams. I keep getting the error: "Unable to make the call. Check your network connection." I''ve tried both Wi-Fi and mobile data, cleared the app cache,...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-21'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 6e2afbc9a37ce0b0633dd6b218ced492cc9f35fe8a8a9f77af1fa0343323aa1c
+  title_dedup_sha256: 552696d301822c131500d721b1099df0771377910a42eef24f12acda1bbb3052
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6071675-teams-desktop-keeps-auto-signing-in-a
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6071675/teams-desktop-keeps-auto-signing-in-a-personal-acc
+  parent_title: Teams desktop keeps auto-signing in a personal account I can’t remove, rejects my second personal account, and my work account fails after 2FA - Microsoft Q&A
+  report_title: Teams desktop keeps auto-signing in a personal account I can’t remove, rejects my second personal account, and my work account fails after 2FA - Microsoft Q&A
+  report_text_excerpt: Teams desktop keeps auto-signing in a personal account I can’t remove, rejects my second personal account, and my work account fails after 2FA Hi everyone, I’m having several linked problems with the new Teams desktop app on Windows 11 and I’m hoping someone can help. My setup...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-14'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1e299cb8110ebf5004a886ff40ed8dbbd192ba935ae1aa0aa1a12c281ce63c60
+  title_dedup_sha256: 95c26ec2fd6fa458d50e0afcd5606d1458aa5183b6b8a59c471d8c0ed7d33ae2
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6099943-how-to-sync-the-work-profile-in-my-tea
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6099943/how-to-sync-the-work-profile-in-my-teams-calendar
+  parent_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_title: How to sync the work profile in my Teams calendar - Microsoft Q&A
+  report_text_excerpt: How to sync the work profile in my Teams calendar How to sync the work profile in my Teams calendar. I am getting an error when accessing Teams calendar for Work
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bca54a6585564727a34bb6a9a869eaefce294b6162cf69b3f8a838578595a912
+  title_dedup_sha256: e82de3c525404c9ac1f69e93b77f788fbc0862e767bc9cd81192f3b6e3853d90
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6066202-ms-teams-responding-with-a-message-tha
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6066202/ms-teams-responding-with-a-message-that-i-have-an
+  parent_title: MS Teams responding with a message that I have an outdated version even after uninstalling and reinstalling the latest version - Microsoft Q&A
+  report_title: MS Teams responding with a message that I have an outdated version even after uninstalling and reinstalling the latest version - Microsoft Q&A
+  report_text_excerpt: MS Teams responding with a message that I have an outdated version even after uninstalling and reinstalling the latest version MS Team message stating that I have an outdated version of the program/app even after I uninstalled the program and reinstalled the latest version....
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-09'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1b50aca53c08ecbdda5c4cf7a2d9f4de3431a426a80d58951649e1dbe66ade8e
+  title_dedup_sha256: ab5b424b2be86b72858fb8265f9fa0f483bc44d95062e2572ee62ab90e2ca970
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5764199-token-exchange-fails-specifically-on-m
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/5764199/token-exchange-fails-specifically-on-mobile-client
+  parent_title: Token exchange fails specifically on Mobile Clients with AADSTS50013 - Microsoft Q&A
+  report_title: Token exchange fails specifically on Mobile Clients with AADSTS50013 - Microsoft Q&A
+  report_text_excerpt: Token exchange fails specifically on Mobile Clients with AADSTS50013 I have developed a custom Microsoft Teams Tab application using the Teams Toolkit (v5.x) and Teams JS SDK v2.19. The Single Sign-On (SSO) flow works seamlessly on both the Teams Desktop and Web clients....
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-02-06'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 343004783f1ea7299e72bf9ae37396bb2bed534741f96f0acb4ad408c4aad63c
+  title_dedup_sha256: 589221db764ed9fc3626e047129442d321ca7054b64b88bc1ae6f94a831d036b
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: Teams integration is not working - Microsoft Q&A
+  report_text_excerpt: Teams integration is not working I can now access Microsoft Planner directly through my browser, but the Planner tab inside Microsoft Teams still fails to load.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-12'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12e1e3078ca745cbc901c5198f7952ceb370c537f71d4eeaaf6b06fee06ed756
+  title_dedup_sha256: 4dcf52ea8f06797653372ce9a0968d6393c6c8de8fba3ffb4584427d92a65b89
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6100872-teams-integration-is-not-working-answe
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6100872/teams-integration-is-not-working#answer-13090650
+  parent_title: Teams integration is not working - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: 'Hi @Jane E I’d like to share an update regarding the issue you’re experiencing with Microsoft Planner. According to Microsoft''s latest service health update (Advisory: PL1589395), Microsoft has begun deploying remediation actions to a portion of the affected service...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-12T23:04:12.0733333+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9218cb43996ec2d50ba1e4eb9d8d13b84ccbe17a7ec181e53d16341a93552efc
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6094815-recurring-microsoft-account-sign-in-pr
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6094815/recurring-microsoft-account-sign-in-prompts-in-edg
+  parent_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_title: Recurring Microsoft account sign-in prompts in Edge and Teams Free - Microsoft Q&A
+  report_text_excerpt: Recurring Microsoft account sign-in prompts in Edge and Teams Free Hello, Edge and Teams Free ask me to sign in again every one to two days. I use the same personal Microsoft account in both apps. In Edge, “Verify” appears next to my profile picture and sync pauses. Clicking...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8695ec4c0157e318d7dc81b12dd6a53ffb4e8150ce12b95a9f7f7615e5141ab6
+  title_dedup_sha256: 17f9b0b72b24cc9c28465c2f55ef52dae5e536487d76e5fe1445b17da65ecd62
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102766-cant-sign-in-to-mobile-outlook-or-team
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102766/cant-sign-in-to-mobile-outlook-or-teams-app-after
+  parent_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_title: Cant sign in to mobile outlook or teams app after work email password update - Microsoft Q&A
+  report_text_excerpt: Cant sign in to mobile outlook or teams app after work email password update I recently had to update my work email password. The screen should a loading circle and then goes completely white. This happens in both Outlook and Teams. I have cleared the cache, I have cleared the...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 184b320bc3b784af0258249c1aaf381840a13a86b32837b003bf8ddfcb1ef916
+  title_dedup_sha256: 23ca8612738872f9b6e43165ddcfb9c3fb7fb25b92f0b4a0d1d638b2f3130ad4
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6067759-planner-tabs-fail-to-load-in-microsoft
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6067759/planner-tabs-fail-to-load-in-microsoft-teams-deskt
+  parent_title: Planner tabs fail to load in Microsoft Teams (Desktop and Web) - Microsoft Q&A
+  report_title: Planner tabs fail to load in Microsoft Teams (Desktop and Web) - Microsoft Q&A
+  report_text_excerpt: 'Planner tabs fail to load in Microsoft Teams (Desktop and Web) Incident: Planner tabs fail to load in Microsoft Teams (Desktop and Web) Affected service: Microsoft Teams / Microsoft Planner Issue start date: November 9, 2026 Scope: Multiple users across the organization...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-11'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 96e5ed85cfee1c64d4dfd48ddcd9550d70ba498ad23fa660b6217694fc1211cc
+  title_dedup_sha256: ae00b720f36bf3ca2361c43f4c967fcea1e254ca9d103ff4674d5f6318071785
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6102825-how-to-fix-401-unauthorized-error-when
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6102825/how-to-fix-401-unauthorized-error-when-viewing-sha
+  parent_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_title: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? - Microsoft Q&A
+  report_text_excerpt: How to fix '401 UNAUTHORIZED' error when viewing SharePoint page in Teams Channel Tab? Hello! Currently, we have multiple SharePoint pages added as Teams Channel Tabs in a few different Teams channels. Intermittently, users report receiving a '401 UNAUTHORIZED' error when...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-14'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7e0ef480819d4c78d3b71b4652f67ea940313ec9e9565825cd220142c762bb5a
+  title_dedup_sha256: 5617a22be631f4155eaa30735d6ae50ebc0e6fc0addfbb48bf21559317bbac9b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-is-there-a-good-way-to-build-an-emp
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/is-there-a-good-way-to-build-an-employee-feedback-system-in-teams/4577431
+  parent_title: Is there a good way to build an employee feedback system in Teams?
+  report_title: Is there a good way to build an employee feedback system in Teams?
+  report_text_excerpt: Is there a good way to build an employee feedback system in Teams? Is there a good way to build an employee feedback system in Teams without it just becoming another chat message? We’re trying to encourage more continuous feedback between managers and employees instead of only...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-27'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b57f937076208928471cdb8431a61e5bd1bfe878257e9dd24eaf531d14ca2df7
+  title_dedup_sha256: dc57670f6d85e38f490ca94453f73df2982ece6fdb37c3332c1a13191959a7c7
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-sections-limited-to-50-458269
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-sections-limited-to-50/4582690
+  parent_title: Teams Sections Limited to 50
+  report_title: Teams Sections Limited to 50
+  report_text_excerpt: Teams Sections Limited to 50 Could we please have the option to have more than 50 sections? I order my team chats per business and I&apos;m now limited to 50. Is there a reason there&apos;s even a cap for this?&amp;nbsp;&amp;nbsp;Best regards,
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c109c6aa8b8acb1f1d5fdf2dde83c02b725ae1d810a197e81b524f009656e9b5
+  title_dedup_sha256: 60407e1234405aa6326dd8233a1fcf9878e8c5eee1ea98fc9b8d68a706378a38
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-scan-qr-code-to-install-missing-174
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/scan-qr-code-to-install-missing/1740107
+  parent_title: Scan QR code to Install missing
+  report_title: Scan QR code to Install missing
+  report_text_excerpt: Scan QR code to Install missing I have been using Teams for quite some time. Just happen to log in as a different user and they have the icon at the bottom left corner to install the Mobile client via a QR code.&amp;nbsp; No matter what I do, I do not see this option when I...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-10-02'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f003d64ae361f0392245cb314cf89e2b18af2a48406a5ad746c09e19513910fb
+  title_dedup_sha256: ec985b23cb2873692ff884104769eee1a2c4f4c2c08b0ef3b5a79f45b4edf6e1
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-unable-to-auto-login-on-microsoft-t
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/unable-to-auto-login-on-microsoft-teams-room-devices-/3585806
+  parent_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_title: Unable to Auto Login on Microsoft Teams Room devices ?
+  report_text_excerpt: Unable to Auto Login on Microsoft Teams Room devices ? Experts,We recently joined our Microsoft teams rooms device to Azure AD and upgraded OS from Win10 1903 to Win 10 20H2 (automatic updates). We are not pushing any policies on this device either through SCCM or Intune but...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-07-29'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 35b5fdbf37f00010e0965002d01f48167aebe2c9d718078aa3b1371db7601669
+  title_dedup_sha256: 2d900816194ba1158a4512c1082aacfb23c6f27f0133294b273ff00f902ad9cc
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-bot-for-receiving-notifications-in
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/bot-for-receiving-notifications-in-11-chats/4581383
+  parent_title: Bot for receiving notifications in 1:1 chats
+  report_title: Bot for receiving notifications in 1:1 chats
+  report_text_excerpt: Bot for receiving notifications in 1:1 chats Hello,What would be the best way to configure a Teams chat bot to receive notifications as direct chat messages? We got such request from a Dev team in our company so we tried creating an Azure Bot and a Teams App, but that...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 517409913c0406869bce8f492c65052d5db6a355e4952c45d6c5c1bf60f45cee
+  title_dedup_sha256: 2c6476d93355894a969dac91db53d78ff11c41b75db99c48c0e5aaa594396b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-qr-codes-and-teams-content-chat-lis
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/qr-codes-and-teams-content---chat-lists-and-documents/3300086
+  parent_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_title: QR Codes and Teams Content - Chat, Lists and Documents
+  report_text_excerpt: QR Codes and Teams Content - Chat, Lists and Documents We are looking to use iBeacons and QR Codes to link users to documents that open within the Teams App. The documents relate to the physical location such as site plans, drawings, and schematics.&amp;nbsp;&amp;nbsp;Browser...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-05-02'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8d0d9aba33885ec56b628cf335935b85aa71a6bcdea34cd1633fe55830b13620
+  title_dedup_sha256: f23854be9c19f16c610f5ae8bc163f6b09f142b22f80251747fb1975f14bb67f
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-sip-gateway-4580785
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-sip-gateway/4580785
+  parent_title: MS Teams SIP Gateway
+  report_title: MS Teams SIP Gateway
+  report_text_excerpt: MS Teams SIP Gateway How do I get a new Yealink AX86R phone with the MAC address of 64:4F:56 to pull its config. My older phone works fine with a different MAC C4:FC:22.&amp;nbsp; I have read the Microsoft made some changes in the detection software on the SIP Gateway that...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 79bbb7c12885b1dbc78eaad4e5c035975b747c022d9168c197cfe706910874eb
+  title_dedup_sha256: 8e754b25f76dfcbe642ca154b598e50a4f677b56ccdf49459270dd5a62825255
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-account-locked-out-e2-80-94-s
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-account-locked-out-%e2%80%94-sole-admin-cannot-get-mfa-code/4580168
+  parent_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_title: Teams Account Locked Out — Sole Admin Cannot Get MFA Code
+  report_text_excerpt: Teams Account Locked Out — Sole Admin Cannot Get MFA Code Hi,I&apos;m the only Global Administrator of our Microsoft 365 tenant, and I&apos;m located in China. My account was signed out, and I hadn&apos;t signed in to the Authenticator app beforehand, so now I cannot get the...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-07'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeee9e10b8095cb6d913e36ae8e2d3e398ef7573f0dc7bf7d32c7a21302d04f5
+  title_dedup_sha256: 363ca6d08a1441bc728b9cc288e655ddf1f2be44eb52d38ee5e032afea30f73b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-set-calendar-view-as-default-when-o
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/set-calendar-view-as-default-when-opening-teams/1843611
+  parent_title: Set calendar view as default when opening Teams
+  report_title: Set calendar view as default when opening Teams
+  report_text_excerpt: Set calendar view as default when opening Teams Hi,&amp;nbsp;Is there a way to change the default app view when opening Teams desktop app? I have several users I want the view to default to the calendar and not chat.&amp;nbsp;Rahamim.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-11-02'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b74da74521498a95203b7f6e4b4a2423ca6950d109e8b2cfcae86b046808a24c
+  title_dedup_sha256: 99e03e375cff59c29c51eb13073c2a86212fd78ecfc7d2f33d7bcf4fe25f02cf
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-i-join-a-scheduled-invite-ms
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-join-a-scheduled-invite-ms-teams-meeting/4580709
+  parent_title: How do I join a scheduled invite MS teams meeting?
+  report_title: How do I join a scheduled invite MS teams meeting?
+  report_text_excerpt: How do I join a scheduled invite MS teams meeting? I don&apos;t see anything join options (e.g., links) in both USC.edu&apos;s Office 365&apos;s Calendar and e-mail like Zoom does in Google Chrome web browser in macOS Sequoia v15.8.3. Do I have to wait until the meeting time?...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-12-09'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 92b1992fbb0d5094f4b46e7bb342a8e89f1fc5217e5127aed8fa1ca275378c81
+  title_dedup_sha256: f0fcd6d1a87a23e66934d2275ced2ca8d1d9534875ae3aba8c00826dcbfb18db
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meetings-scheduled-via-ms-teams-hav
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meetings-scheduled-via-ms-teams-have-no-join-microsoft-teams-meeting-links-and-c/1588239
+  parent_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_title: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined
+  report_text_excerpt: Meetings Scheduled via MS Teams have no &quot;Join Microsoft Teams Meeting&quot; links and can&apos;t be joined Does anyone have the same question / issue?&amp;nbsp;&amp;nbsp;Steps:Logged in to MS Teams Desktop version using&amp;nbsp;Global O365 Admin account. Tried other...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-08-13'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fc59c58a4691ce24f80166cddb3af7bd54cd06bed5cb2a760c8a4c03795bd3de
+  title_dedup_sha256: e1038bd763875154307e31a3d15d3d58f996702eb90c5791b3d6a35a70e481d4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-issues-with-cursor-jumping-around-w
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/issues-with-cursor-jumping-around-while-typing-on-documents-in-teamsrandomly-del/2276355
+  parent_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_title: Issues with cursor jumping around while typing on documents in teams/randomly deleting text
+  report_text_excerpt: Issues with cursor jumping around while typing on documents in teams/randomly deleting text Hi, wondering if anyone else has seen this issue. Sometimes, when working on a shared document in Teams and using the &quot;Reviewing&quot; function (aka tracking edits), our employees,...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2021-04-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b83dda63f47ed29834a733a4750978d7f53217a731f36c5f333ddff399608779
+  title_dedup_sha256: eee7921d1f57a4bc2f97c827a581e182bdcc0727fb24612713eed74f6dc806ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sole-global-admin-locked-out-by-mfa
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sole-global-admin-locked-out-by-mfa-no-backup-method/4576477
+  parent_title: Sole Global Admin locked out by MFA, no backup method
+  report_title: Sole Global Admin locked out by MFA, no backup method
+  report_text_excerpt: Sole Global Admin locked out by MFA, no backup method I lost access to Microsoft Authenticator, there are no other MFA verification methods and recovery codes. I cannot log in. What is the solution to this issue? Thanks!!
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b6f81c3dde91ff3d7f4eaabb2382359c97d23f7c8e589c0bb56d097994b0f229
+  title_dedup_sha256: 0a9bf82d49be1622fc16ba462712847fab43bc2e3dfc013e669ce530ff76f33f
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-silence-the-activity-feed-36
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-silence-the-activity-feed/3686219
+  parent_title: How to silence the activity feed?
+  report_title: How to silence the activity feed?
+  report_text_excerpt: How to silence the activity feed? How do I silence the activity feed in Teams?&amp;nbsp; It provides nothing of value, but I can&apos;t find a way to get it stop notifying me of pointless things, like someone giving a thumbs up to a post somewhere.&amp;nbsp; It&apos;s doubly...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-11-29'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 334fdc1b8555ab4ca8f5460705e627cddef0fd5ecb284bfdd13ce9d55abf27d6
+  title_dedup_sha256: eca56d49cfb2305850db26722b19f77111b97c26d0c56326f61435ac0d13e109
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-cqd-building-data-not-available-175
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/cqd-building-data-not-available/1750739
+  parent_title: CQD Building Data Not Available
+  report_title: CQD Building Data Not Available
+  report_text_excerpt: CQD Building Data Not Available Hi&amp;nbsp;We have uploaded some tenant building information to CQD and the file has finished processing however we cannot see this information anywhere within the reports. I thought we would be able to use the building names in the filters but...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-10-06'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44b8291c75e69a9d55a2b9bb8400888f5cf818cb3da7e6fe6ef690b659f3f395
+  title_dedup_sha256: 14046e12573097d9bc042f7e5a4ba91db00f24d88fba18dbf9c96e5e18e1f69b
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-paging-solution-to-work-with-ms-tea
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/paging-solution-to-work-with-ms-teams/3295417
+  parent_title: paging solution  to work with MS Teams
+  report_title: paging solution  to work with MS Teams
+  report_text_excerpt: paging solution to work with MS Teams Hi Team,&amp;nbsp;&amp;nbsp;Do you have any solution for&amp;nbsp;paging&amp;nbsp; to work with MS Teams
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-04-26'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c3d5934463bb6740467b1c71513c366872efd2e64b6f5b99857abb51d5843ea2
+  title_dedup_sha256: 5594666f7c13c8aaae4a8c3f52ef459298b7bb824202f46f138f3d3286fdb7b3
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-sort-teams-into-groups-4577699
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/sort-teams-into-groups/4577699
+  parent_title: Sort teams into groups
+  report_title: Sort teams into groups
+  report_text_excerpt: Sort teams into groups I am desperately searching for a way to sort my TEAMS and NOT just channels and chats. It&apos;s a pretty useless feature for what I do. I am a member of about 100+ teams in my orginasation and manage about 25 of them myself, every 6 months they change,...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-29'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 86735316e9eb0dd203bb6f226d52692c81a0e0675894ef87ee1cfee0ae9409ca
+  title_dedup_sha256: 8a315006c75a3fa9f7e7f7ef6b9569bb968e669c0e88b71b5b3491cd23b9926b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-organization-chart-support-dotted-l
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/organization-chart---support-dotted-lines/4134417
+  parent_title: Organization chart - support dotted lines
+  report_title: Organization chart - support dotted lines
+  report_text_excerpt: Organization chart - support dotted lines Hi,In the Microsoft teams organizational chart - we only see direct reporting line relationships. We have a matrix structure so it would be extremely useful to also show functional manager relationships (dotted line). This makes it...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2024-05-08'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9db57e55bd2d6f5b7dec1d9fd5f6baf401a52f45fa7759068216633c9b0c1f54
+  title_dedup_sha256: 4eceab3c3060b6c858e6113274a4481bf00c1107693d1f93e82900c28ed8fc30
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-translate-captions-in-teams-meeting
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/translate-captions-in-teams-meetings/4576365
+  parent_title: Translate Captions in Teams Meetings
+  report_title: Translate Captions in Teams Meetings
+  report_text_excerpt: Translate Captions in Teams Meetings Hello,I think I&apos;m close to getting translated captions to work in Teams meetings but must be something.Meeting organizer has a Teams Premium license and enables Multilingual in the settings for the meetingParticipants turn on Captions...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2e1a868a5def91dd0b4028bf02a525a3c3c2ed0b7ae21aef5cad76f571f8e8ba
+  title_dedup_sha256: 6f4676bf6595796faa3069799d3424bc39132e071e1440db09d0c53c53680bfb
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-display-teams-chat-message-with-dat
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/display-teams-chat-message-with-date-stamp-rather-than-relative-day/4230119
+  parent_title: Display Teams chat message with date stamp rather than relative day
+  report_title: Display Teams chat message with date stamp rather than relative day
+  report_text_excerpt: Display Teams chat message with date stamp rather than relative day Is there a way to force Teams Chat messages to display the date of a message rather than &quot;yesterday&quot; or &quot;today&quot;?e.g. display &quot;27/08/2024&quot; instead of displaying &quot;yesterday...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2024-08-27'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 61b99d73d4b2d44aeb558e558e2db02b4fd77f189c89d3db3ed03aab3507c4cb
+  title_dedup_sha256: 6314fb4e3f8712463d711b9a918a83595094326bdd8ede413b9b80ca8e2c88c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-planner-template-1385169
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-planner-template/1385169
+  parent_title: Microsoft Planner Template
+  report_title: Microsoft Planner Template
+  report_text_excerpt: Microsoft Planner Template Good morning,&amp;nbsp;&amp;nbsp;We have a team that works with multiple projects, and we want to be able to appropriately track each. Each project has multiple identical steps. I thought that we could create one &quot;template&quot; planner to use...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-05-12'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f18f9db0f04aaf17652e366a5694132086b7d2c2467f67b36c3df9694fe6c2b0
+  title_dedup_sha256: 3f981f9f9f75be0072af1636d7323df91ed4d07441f594898c36ad4761139b56
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-disable-not-show-up-facilita
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-disable--not-show-up-facilitator-at-microsoft-teams-room-ui/4575779
+  parent_title: How to disable / not show up Facilitator at Microsoft Teams room UI?
+  report_title: How to disable / not show up Facilitator at Microsoft Teams room UI?
+  report_text_excerpt: How to disable / not show up Facilitator at Microsoft Teams room UI? Since latest updates, Facilitator icon show up at each Microsoft Teams rooms. we have disabled facilitator in teams admin and do not want end user to use it. Inmeetings as self facilitator does not show up,...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-23'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 78a81efbd50da73a6dfae9d0bf963cfba30ce582661de15d7d37b6c556954020
+  title_dedup_sha256: 2b694d3fc2b0ddcf97d66f6d8d1a700395a64d0f4bb59fc65b56d2cc25527a66
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-not-getting-any-notifications-for-t
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/not-getting-any-notifications-for-teams-mac--ios/4177280
+  parent_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_title: Not getting any notifications for Teams Mac &amp; iOS
+  report_text_excerpt: Not getting any notifications for Teams Mac &amp; iOS Hi,Recently I was on vacation from work so I muted my Teams notifications - Usually, when I get a notification, I get an audio ping to my Mac, my Apple Watch and my iPhone - It used to annoy me a bit but now, since...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2024-06-27'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: macos
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4c6fd47e44ea40f025433524b4564c7c5396649096d0a8019c353183d3fb4293
+  title_dedup_sha256: 8900a184a61402eec4b220831c2c3a1cd1a156ea8b736f0ded382c1da1a3e930
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-has-anyone-found-a-good-way-to-use
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/has-anyone-found-a-good-way-to-use-teams-transcripts-as-a-record-of-manager-empl/4575096
+  parent_title: Has anyone found a good way to use Teams transcripts as a record of manager-employee commitments?
+  report_title: Has anyone found a good way to use Teams transcripts as a record of manager-employee commitments?
+  report_text_excerpt: Has anyone found a good way to use Teams transcripts as a record of manager-employee commitments? Has anyone found a good way to use Teams transcripts as a record of manager-employee commitments? We’ve started using transcription more consistently in recurring 1:1s and manager...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-20'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f4d245711eadac62a040c7e996ca87a3fcb5bbd9b544123ca9a9997eee2e8aeb
+  title_dedup_sha256: 7d96405363b72e6c84f23942e91cb9bba9832012bba7b58cfe5d3c8e0f592989
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-what-e2-80-99s-new-in-microsoft-tea
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/what%e2%80%99s-new-in-microsoft-teams-feature-spotlight-%e2%80%93-together-emojis/3822872
+  parent_title: What’s New in Microsoft Teams Feature Spotlight – Together Emojis
+  report_title: What’s New in Microsoft Teams Feature Spotlight – Together Emojis
+  report_text_excerpt: What’s New in Microsoft Teams Feature Spotlight – Together Emojis We’re discussing a new feature each week in Microsoft Teams and this week we’re looking at the new Together Emoji. &amp;nbsp; I start every work day with a &apos;Good Morning&apos; message to my team and I...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2023-05-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f71da46f59e8543f6a3db88492f5549d3835c656248a281d77d4529f40dd941e
+  title_dedup_sha256: ba31c3079ce51c1eecfcff6300018e899a83ec35225526b04f6bb4c54b395897
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-approvals-api-only-working-in-the-d
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/approvals-api-only-working-in-the-default-environment/4576405
+  parent_title: Approvals API only working in the default environment
+  report_title: Approvals API only working in the default environment
+  report_text_excerpt: Approvals API only working in the default environment The approvals are created by a Power Automate flow with the Approvals connector (Create an approval).We want to complete or cancel the approval from outside Power Automate. For this we call the beta Graph approvals API from...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-24'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fbfda8bd8ee055fab56e835e3e762e653dd0b5ad00a5cd7444f102001af8131b
+  title_dedup_sha256: 2a70119bb6a07a1ccfa4bd943654764c01d4994e7a138137c2099ce910f99023
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-has-microsoft-released-windows-11-2
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/has-microsoft-released-windows-11-26h2-for-mtr-devices-yet/4572822
+  parent_title: Has Microsoft released Windows 11 26H2 for MTR devices yet?
+  report_title: Has Microsoft released Windows 11 26H2 for MTR devices yet?
+  report_text_excerpt: Has Microsoft released Windows 11 26H2 for MTR devices yet? Hi Experts,Hopefully, some Microsoft experts will see this post and release Windows 11 26H2 for MTR soon.Thank you!ROSE
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-12'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: c51e53730892b2b0c0a45f3b8c1af62c3e851f078e4ce9c9e0ea0856307bc2b0
+  title_dedup_sha256: 53123d7aa8c0a9f08959ea031151f349f3880eeb4b02dcfa167f42cd2736baf5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-update-qr-code-prot
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-update-qr-code-protection-for-messages-from-external-users/4568497
+  parent_title: 'Microsoft Teams update: QR code protection for messages from external users'
+  report_title: 'Microsoft Teams update: QR code protection for messages from external users'
+  report_text_excerpt: 'Microsoft Teams update: QR code protection for messages from external users Microsoft Teams is adding extra security to protect users from phishing and fraud. QR code images sent by external users will be hidden by default. Users can choose to reveal the image before viewing...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-10-28'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 7bc6e87ad54212f8a30ee4e7ec57180a2675f47e326ba92de06ffb83c6bf7283
+  title_dedup_sha256: 0c04e4d969df5981c08995325e988820d7b8416afeff291cac1b8f9a9d28870e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-unexpectedly-ends-calls-with
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-unexpectedly-ends-calls-with-anker-powerconf-s3-a3302-over-usb/4561624
+  parent_title: Teams unexpectedly ends calls with Anker PowerConf S3 A3302 over USB
+  report_title: Teams unexpectedly ends calls with Anker PowerConf S3 A3302 over USB
+  report_text_excerpt: 'Teams unexpectedly ends calls with Anker PowerConf S3 A3302 over USB ANKER POWERCONF SthreeUnintended Teams call terminations&amp;nbsp;Diagnostic dossier - public version&amp;nbsp;Model Athree three zero two ; Public version: hostname, GUIDs and original archive names...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-10-01'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a6e537a061f4814ab5a8ab7f227212928fece9167e57d523986198d9d729cb9b
+  title_dedup_sha256: 53091cc047a5963d6286df91b2624a244b18d9d5360e72cb4ae16ba3b911e487
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-meeting-chats-visible-for-only-one
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/meeting-chats-visible-for-only-one-month-in-microsoft-teams/4572073
+  parent_title: Meeting chats visible for only one month in Microsoft Teams
+  report_title: Meeting chats visible for only one month in Microsoft Teams
+  report_text_excerpt: Meeting chats visible for only one month in Microsoft Teams Hi Community,In Microsoft Teams, under Chat &amp;gt; Meeting chats, I am currently able to see meeting chats from only the last one month.Is there any way or setting to extend this so that I can see meeting chats from...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-10'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 983d272703125c040de07bfe24d84bbdbdb13ab270a22ab3a28f044c24f7a10f
+  title_dedup_sha256: 1893367a0f998414cec9affe072d7492bef5e313c259a0651b384eb126ae295b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-calls-disconnects-dropped-ter
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-calls-disconnects--dropped--terminated-when-users-are-logged-into-multiple/1362060
+  parent_title: Teams calls disconnects / dropped / terminated when users are logged into multiple devices
+  report_title: Teams calls disconnects / dropped / terminated when users are logged into multiple devices
+  report_text_excerpt: 'Teams calls disconnects / dropped / terminated when users are logged into multiple devices Hi everyone,[Edit : see my response below, we don&apos;t think this is due to different versions, but due to a user being logged into teams on multiple devices]What I think we&apos;re...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-05-05'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 794ad71fc4e57db36941897e29d0f3fe5210e3f1e07671d1dcdb30cc74cb80c2
+  title_dedup_sha256: f8c9c8457b44d6345b06f8e55cac9a8e555dbb7c9c7472bb0abcecc355cf90e4
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-apple-watch-notifications-3072591
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/apple-watch-notifications/3072591
+  parent_title: Apple Watch Notifications
+  report_title: Apple Watch Notifications
+  report_text_excerpt: Apple Watch Notifications Whenever i receive a Teams call, my watch will visibly alert me but it will not vibrate. However, when i receive a Teams message my watch will vibrate. I keep my iPhone and watch on silent and just rely on the watch vibrations for all my alerts and it...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-01-26'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f2613f24d2fc46419135e8b6c35296928ba88648a83c995c0fd2fded2b7c5415
+  title_dedup_sha256: 7a2ca4bd6a86def9c34cbb501dcec523f15fe0a0d8c879a91c86d5def2bbc529
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-dropping-calls-1584
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-dropping-calls/1584582
+  parent_title: Microsoft teams Dropping calls
+  report_title: Microsoft teams Dropping calls
+  report_text_excerpt: Microsoft teams Dropping calls So I am having an issue with Microsoft Teams on a daily meeting.&amp;nbsp; The issue is that one user continually gets dropped from the teams meetings.&amp;nbsp; He&apos;s tried both of our wifi networks, his personal network, and a wired...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-08-12'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4e7aaad66200df3be4cead6dd1860fe133cec365ad70a33f65cd48ec93c858e3
+  title_dedup_sha256: 8af2091371eef6ecc637de59d743f03eba7a3d6accc176e7c6a3cf6645909939
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-external-access-vs-b2b-direct
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-external-access-vs-b2b-direct-connect-vs-b2b-collab/4565309
+  parent_title: Teams External Access vs. B2B Direct Connect vs. B2B Collab
+  report_title: Teams External Access vs. B2B Direct Connect vs. B2B Collab
+  report_text_excerpt: Teams External Access vs. B2B Direct Connect vs. B2B Collab I&apos;ve received conflicting info regarding whether B2B Direct Connect and Teams External Access are the same thing.&amp;nbsp;Last time I looked into this, they both seemed to rely on the &apos;Default External...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-10-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 3d09d4af8aec03943fb2585b4f7f3f009153ac9e5636dbfcc3396ec2beef2c23
+  title_dedup_sha256: 34eb2b96137256cb25ee1b16db804e60dc8e5776dc184bc4726a3af2eca4328f
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-share-content-didnt-appear-or-freez
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/share-content-didnt-appear-or-freeze-during-teams-meeting-/4542778
+  parent_title: Share content didn&apos;t appear or freeze during teams meeting.
+  report_title: Share content didn&apos;t appear or freeze during teams meeting.
+  report_text_excerpt: Share content didn&apos;t appear or freeze during teams meeting. Hi Everyone,I having an issue where when participant trying to share content during microsoft teams meeting, the content didn&apos;t show on the display and sometime the content is freeze. We join the meeting...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-07-31'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f5bba0a0b6ed9d17cb714be3c7984a62ba9118eca66db7144b360ae50bba3800
+  title_dedup_sha256: 1dbcfbb27cfa3c2e8c832f87a57370705e5f831e69b753623fb49b594f32c248
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-archivinghiding-post-strings-in-a-c
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/archivinghiding-post-strings-in-a-channel/1611729
+  parent_title: Archiving/hiding post strings in a channel
+  report_title: Archiving/hiding post strings in a channel
+  report_text_excerpt: Archiving/hiding post strings in a channel Why can&apos;t posts strings be hidden/archived within team channels just like email strings can be archived? Am I missing something? It seems my only alternatives with channel posts are deleting them or leaving them in the channel to...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-08-25'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d626697007c24d4b8156777c84969d5e1b093906d79bb260bb8ca9fbd84db0f6
+  title_dedup_sha256: 19f9edda9ad1bcf4e9913263f5f86b3f7ba9bc41c2ce28d2c117a19cd0c51b25
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-has-anyone-noticed-a-recent-change
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/has-anyone-noticed-a-recent-change-in-outbound-pstn-ringing-behavior-in-microsof/4572051
+  parent_title: Has anyone noticed a recent change in outbound PSTN ringing behavior in Microsoft Teams?
+  report_title: Has anyone noticed a recent change in outbound PSTN ringing behavior in Microsoft Teams?
+  report_text_excerpt: Has anyone noticed a recent change in outbound PSTN ringing behavior in Microsoft Teams? Previously, when dialing an E.164 number, Teams would play its internal ringing tone and then switch to the PSTN ringback tone once the call reached the carrier.&amp;nbsp;Recently, the...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-10'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 6641d87c1c31314d78cc0f6ecba0c0f2afe82f18c03db74b8f00eb52b61f1e25
+  title_dedup_sha256: fa07b5568a9c3ecbde8c673a3a2a52a489a6b75ea5aca448dfa97673f02e5188
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-calendar-maximum-nu
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-calendar---maximum-number-of-events-for-meetings/4573352
+  parent_title: Microsoft Teams Calendar - maximum number of events for meetings
+  report_title: Microsoft Teams Calendar - maximum number of events for meetings
+  report_text_excerpt: Microsoft Teams Calendar - maximum number of events for meetings Effective today, 11/13/2026, my Microsoft Teams is limiting the number of meetings I can put on my calendar.&amp;nbsp; Does any one know why this is happening and how to fix it?&amp;nbsp; This is the error that I...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-13'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: cae526890d4d54a7a66d4c846fe27edadc71074ef3a06ea5f29a7a2182959f8b
+  title_dedup_sha256: 66060efc87567d26b66ed955aa3d0e72f3b1a987c725e797aa210514d398ef00
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-mtr-microphone-drops-during-calls-s
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/mtr---microphone-drops-during-calls-speaker-works-/4558436
+  parent_title: MTR - Microphone drops during calls. Speaker works.
+  report_title: MTR - Microphone drops during calls. Speaker works.
+  report_text_excerpt: 'MTR - Microphone drops during calls. Speaker works. Dear experts,&amp;nbsp;I&apos;m using Microsoft Teams Rooms (Rally/Rally Plus + Logitech tap cat5e) with the latest version on Windows 11 25H2, and I&apos;m experiencing the following issue:&amp;nbsp;Problem: microphone drops...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-09-20'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: audio / video failure
+  workflow_area: meeting audio and video
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 3409eb0bcb67a99193d8ae2f2a6b70bfaf21e115732039995b81b67853a2b99e
+  title_dedup_sha256: 369321c941b886ad2588c826d6836a4c4bdd9e0ece68eecafd4f4190110f6113
+  issue_bucket: audio / video failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-login-redirects-to
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-login-redirects-to-old-organization/3301259
+  parent_title: Microsoft Teams login redirects to old organization
+  report_title: Microsoft Teams login redirects to old organization
+  report_text_excerpt: Microsoft Teams login redirects to old organization When attempting to log in to Microsoft Teams, I am directed to an old organisation for which I no longer have an account, and so I am unable to login.&amp;nbsp;There appears to be no way to use an alternative login.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-05-03'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: sign-in failure
+  workflow_area: authentication
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fbafef0677046beed380b66053ebfd59dd400857aaac4d8c0a7b523d01f426d8
+  title_dedup_sha256: 87d75d5406138e9948fbcded312b276ade30bf910fd1ce8a359b9e270f2f4650
+  issue_bucket: sign in failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-speed-dial-and-saved-contacts-disap
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/speed-dial-and-saved-contacts-disappearing-in-teams-calls-section/2115156
+  parent_title: Speed dial and saved contacts disappearing in Teams calls section
+  report_title: Speed dial and saved contacts disappearing in Teams calls section
+  report_text_excerpt: Speed dial and saved contacts disappearing in Teams calls section Hello,&amp;nbsp;I have a bit of a complicated problem where my speed dials and saved contacts are disappearing from Teams &quot;calls&quot; section.&amp;nbsp;The contacts and speed dials mentioned appear again...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2021-02-05'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1de10eb63ba0ed061d9db0aa074097ea5620bf59c7568e8ecbf0b481640550eb
+  title_dedup_sha256: 19a44ff7dd1e90745445fbb020247f53d6fe4365c7e2f7ffaa0aa3237c52a5f2
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-speed-dial-in-new-teams-call-histor
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/speed-dial-in-new-teams-call-history-layout/2365143
+  parent_title: Speed dial in new Teams call history layout
+  report_title: Speed dial in new Teams call history layout
+  report_text_excerpt: Speed dial in new Teams call history layout Hello all,I have a query which I am hoping someone can help me out with.The new Teams desktop client layout has launched, but I am experiencing an issue with the layout of the call history section.Previously, speed dials that I add...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2021-05-18'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: f97e3d13e28689e24e924fddf2edf1311c624c876eb830afd810bea16411d412
+  title_dedup_sha256: 146767c897b9a1b42dad9cfc7d5a580cb7fe94dee9842c30bcd322c7954b2ed7
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-do-you-track-file-approvals-in
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-you-track-file-approvals-in-teams-chats/4571620
+  parent_title: How do you track file approvals in Teams chats?
+  report_title: How do you track file approvals in Teams chats?
+  report_text_excerpt: How do you track file approvals in Teams chats? When someone shares a document in a Teams group chat, feedback like “looks good” can get buried under later messages. If a revised version is shared, it also becomes unclear which version was approved.How does your team record...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-09'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0f6242daca042260c5fb16201f329bc78e75b01119a3e9d96848655912f3c258
+  title_dedup_sha256: dda8003100ed311b04f2f7eca7368f979cccaa6ef982224e9aaa8e280d97827e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-can-i-use-forms-inside-teams-to-aut
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/can-i-use-forms-inside-teams-to-automate-surveys-at-intervals/4567227
+  parent_title: Can I use forms inside Teams to automate surveys at intervals?
+  report_title: Can I use forms inside Teams to automate surveys at intervals?
+  report_text_excerpt: Can I use forms inside Teams to automate surveys at intervals? I’m trying to set up a few recurring surveys for things like monthly pulse checks and occasional employee feedback, ideally without someone from HR having to remember to send them out every time. I know Forms works...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-10-23'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: bf252c267b01de04739fa91a15dc8af34aaf61438e9b6ebd712cddb573eaa86c
+  title_dedup_sha256: 67513719f1cd8986295e8a946bfbe36bdb9f41c3617776fc3090d01a60d118a1
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-stopping-notifications-for-specific
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/stopping-notifications-for-specific-chats/4564806
+  parent_title: Stopping notifications for specific chats
+  report_title: Stopping notifications for specific chats
+  report_text_excerpt: Stopping notifications for specific chats When will you bring back the stop notifications for a specific post that was removed in the new Teams?This generate a lot of noise/notifications when there&apos;s a lot of replied in the post.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-10-15'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: ad835510effcc7da4bb39eb26f5aa021f6480290eb3828c2c51e95b0b71704fb
+  title_dedup_sha256: 99b3befcef995ca6779ca668a8ffd1895fcb14f2b2638c70c25c4693c52774ca
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ice-breaker-session-for-my-teams-wo
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ice-breaker-session-for-my-teams-working-in-a-hybrid-mode/3821482
+  parent_title: Ice breaker session for my teams working in a hybrid mode
+  report_title: Ice breaker session for my teams working in a hybrid mode
+  report_text_excerpt: Ice breaker session for my teams working in a hybrid mode Hello,&amp;nbsp;I am planning to deliver a session on communication gap.&amp;nbsp;To begin I need to start the session with a ice breaker session.I will use Microsoft teams meeting where people will join...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2023-05-15'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 56587090a58cd7d961ba544f0a918edd535afa3a21991f202e6e7836ffd211ae
+  title_dedup_sha256: cacf8b6c66e6a9af32087af29b4acc67a42321a54c8fa632fcda68c731626e25
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pictionary-on-microsoft-teams-41187
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pictionary-on-microsoft-teams/4118752
+  parent_title: Pictionary on Microsoft Teams
+  report_title: Pictionary on Microsoft Teams
+  report_text_excerpt: Pictionary on Microsoft Teams We want to play Pictionary on Microsoft Teams. I want to know, is there a built-in feature for this game in the Teams desktop version?Thank you.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2024-04-19'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2edd4eb9863a19b2cdfaa731b6e5d903bb0416613884d3ce077547757ee68455
+  title_dedup_sha256: edb23fedabe3f3a5a9f2ce5cde70d0d6951792e567a2e9eb4c31b2f6e15cb561
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-co-organizers-can-e2-80-99t-a
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-co-organizers-can%e2%80%99t-access-meeting-engagement-data-a-gap-for-centrally-man/4571110
+  parent_title: 'Teams co-organizers can’t access meeting engagement data: a gap for centrally managed meetings'
+  report_title: 'Teams co-organizers can’t access meeting engagement data: a gap for centrally managed meetings'
+  report_text_excerpt: 'Teams co-organizers can’t access meeting engagement data: a gap for centrally managed meetings Hi everyone,We’ve run into what seems to be a gap in the Microsoft Teams co-organizer model while working on moving our enterprise virtual learning delivery from a dedicated virtual-...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-11-06'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 12cedf3325e11ceaaa5a45e82189dedf0f7cb163eca2074a14f9d40835ba4462
+  title_dedup_sha256: c76745563859a166525f7bd2ae0c6ed18fb1890869e845b01fef3e4308c976b2
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-are-people-keeping-manager-note
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-are-people-keeping-manager-notes-private-in-teams-without-creating-a-mess-of/4567222
+  parent_title: How are people keeping manager notes private in Teams without creating a mess of separate files?
+  report_title: How are people keeping manager notes private in Teams without creating a mess of separate files?
+  report_text_excerpt: How are people keeping manager notes private in Teams without creating a mess of separate files? We’re trying to get managers to keep better notes from 1:1s, performance conversations, development discussions, etc., but the privacy side gets messy pretty quickly.If everything...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2026-10-23'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e0c09eff5a146aac52b0b8160f30c18c63e7d292a3db65c654597d975d140071
+  title_dedup_sha256: f73cef60a4e37edd4ee5413eea2adf911b85e55ef8810c8a9afa7faee4aa5e76
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-webcam-quality-bad-on-teams-desktop
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/webcam-quality-bad-on-teams-desktop-but-good-on-team-web/3130569
+  parent_title: Webcam quality bad on Teams desktop but good on Team web
+  report_title: Webcam quality bad on Teams desktop but good on Team web
+  report_text_excerpt: Webcam quality bad on Teams desktop but good on Team web Hello,Has anyone noticed the webcam quality in Teams desktop is bad vs Teams web? I am not sure if I am doing something wrong, but this is happening to me on the same computer with the same webcam.
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2022-02-07'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: eeebeff5712e7a527f871e9fc55f76df7f6235e819e9a6ab0554261f89f7f1fd
+  title_dedup_sha256: d6558f67c50f08bd50acb198c71bc666290cba415a1385bd872de73c4753fbe9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ability-to-take-personal-notes-on-i
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ability-to-take-personal-notes-on-interactions-in-teams/2237979
+  parent_title: Ability to take Personal Notes on Interactions in TEAMS
+  report_title: Ability to take Personal Notes on Interactions in TEAMS
+  report_text_excerpt: Ability to take Personal Notes on Interactions in TEAMS I have a lot of situations where I would like to take and keep personal notes associated to a specific TEAMS interactions. I don&apos;t want to have to keep my notes in a separate place like OneNote or...
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2021-03-26'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fa73c888c9ed8d8fa3c1a8576caf29bd48235d3ad89f29ec23da32f8899980d3
+  title_dedup_sha256: 4eb05c8104c26cb5a876a41c58170310d7f03e10afca0ff67b5e4024f8d384fa
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-coming-soon-a-review-of-provisionin
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/coming-soon-a-review-of-provisioning-and-governance-solutions-for-microsoft-team/1961215
+  parent_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_title: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams'
+  report_text_excerpt: 'Coming soon: A review of Provisioning and Governance Solutions for Microsoft Teams This new report is coming soon. We have reviewed 7 different solutions for Microsoft Teams that empower end-users, create operational efficiencies &amp;amp; support better governance of...'
+  captured_at: '2026-12-19T08:52:10Z'
+  source_date: '2020-12-06'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 4359c85e6871df04dfda50ac547ad2d2b2c0e761aef47081ba2f3c156a0dabfa
+  title_dedup_sha256: 1fcb9b5ebeffdcbeab3dc752b2b41576dfa9f3131797d0a25d93555a32357698
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639152
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639152
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[RTX 50] "Perform scaling on: GPU" missing on primary display when a second monitor is physically connected System - GPU: GeForce RTX 5070, Driver 621.47 (DCH) - OS: Windows 11 Pro (build 26300) - CPU/MB: Ryzen 7 5700X3D / ASRock B550M Pro4 - Display 1 (primary): LG ULTRAGEAR+...'
+  captured_at: '2026-12-19T09:25:49Z'
+  source_date: '2026-12-18T17:17:54Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...second monitor is physically connected System - GPU: GeForce RTX 5070, Driver 621.47 (DCH) - OS: Windows 11 Pro (build 26300) - CPU/MB: Ryzen 7 5700X3D / ASRock B55...'
+  excerpt_norm_sha256: dc0dae4108de5909239a57bb634a89288396c52a4c903db210156753be0627f1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639163
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639163
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Same here, also Crimson Desert (quits after launch) and Bodycam fail to launch with the new drivers. With 617.42 as recommended by the Stalker II launch message, all works fine. 5080 GTX Windows 11.
+  captured_at: '2026-12-19T09:25:49Z'
+  source_date: '2026-12-18T19:06:29Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ert (quits after launch) and Bodycam fail to launch with the new drivers. With 617.42 as recommended by the Stalker II launch message, all works fine. 5080 GTX Wind...'
+  excerpt_norm_sha256: 188651019e82ef8d11e3e675d0b5005271c86201207f1348feb751a941f5ba37
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639152
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639152
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[RTX 50] "Perform scaling on: GPU" missing on primary display when a second monitor is physically connected System - GPU: GeForce RTX 5070, Driver 621.47 (DCH) - OS: Windows 11 Pro (build 26300) - CPU/MB: Ryzen 7 5700X3D / ASRock B550M Pro4 - Display 1 (primary): LG ULTRAGEAR+...'
+  captured_at: '2026-12-19T09:27:07Z'
+  source_date: '2026-12-18T17:17:54Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...second monitor is physically connected System - GPU: GeForce RTX 5070, Driver 621.47 (DCH) - OS: Windows 11 Pro (build 26300) - CPU/MB: Ryzen 7 5700X3D / ASRock B55...'
+  excerpt_norm_sha256: dc0dae4108de5909239a57bb634a89288396c52a4c903db210156753be0627f1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639163
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639163
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Same here, also Crimson Desert (quits after launch) and Bodycam fail to launch with the new drivers. With 617.42 as recommended by the Stalker II launch message, all works fine. 5080 GTX Windows 11.
+  captured_at: '2026-12-19T09:27:07Z'
+  source_date: '2026-12-18T19:06:29Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ert (quits after launch) and Bodycam fail to launch with the new drivers. With 617.42 as recommended by the Stalker II launch message, all works fine. 5080 GTX Wind...'
+  excerpt_norm_sha256: 188651019e82ef8d11e3e675d0b5005271c86201207f1348feb751a941f5ba37
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
