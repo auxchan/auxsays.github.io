@@ -18,8 +18,8 @@ update_version: GitHub Copilot models deprecated on December 18, 2026
 update_logo_text: GIT
 update_published_at: '2026-12-18T19:18:01Z'
 update_last_checked: '2026-12-18T23:09:12Z'
-source_last_checked: '2026-12-18T23:09:12Z'
-official_body_last_checked: '2026-12-18T23:09:12Z'
+source_last_checked: '2026-12-19T05:35:04Z'
+official_body_last_checked: '2026-12-19T05:35:04Z'
 record_last_updated: '2026-12-18T23:09:12Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -83,6 +83,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-18T23:09:12Z'
+  url: https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-19T05:35:04Z'
   url: https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
   status: captured-from-rss-feed
   body_captured: true

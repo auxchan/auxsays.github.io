@@ -18,8 +18,8 @@ update_version: New certificate authority for netlify.app and netlify.com on Jan
 update_logo_text: NET
 update_published_at: '2026-12-18T00:00:00Z'
 update_last_checked: '2026-12-18T23:09:45Z'
-source_last_checked: '2026-12-18T23:09:45Z'
-official_body_last_checked: '2026-12-18T23:09:45Z'
+source_last_checked: '2026-12-19T05:35:16Z'
+official_body_last_checked: '2026-12-19T05:35:16Z'
 record_last_updated: '2026-12-18T23:09:45Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -73,6 +73,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-18T23:09:45Z'
+  url: https://www.netlify.com/changelog/netlify-app-certificate-authority-change/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-19T05:35:16Z'
   url: https://www.netlify.com/changelog/netlify-app-certificate-authority-change/
   status: captured-from-official-html
   body_captured: true
