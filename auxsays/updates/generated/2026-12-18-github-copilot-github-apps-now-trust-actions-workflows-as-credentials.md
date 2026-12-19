@@ -17,8 +17,8 @@ update_version: GitHub Apps now trust Actions workflows as credentials
 update_logo_text: GIT
 update_published_at: '2026-12-18T19:13:01Z'
 update_last_checked: '2026-12-18T23:09:12Z'
-source_last_checked: '2026-12-19T11:25:31Z'
-official_body_last_checked: '2026-12-19T11:25:31Z'
+source_last_checked: '2026-12-19T17:27:36Z'
+official_body_last_checked: '2026-12-19T17:27:36Z'
 record_last_updated: '2026-12-18T23:09:12Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -100,6 +100,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-19T11:25:31Z'
+  url: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-19T17:27:36Z'
   url: https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
   status: captured-from-rss-feed
   body_captured: true
