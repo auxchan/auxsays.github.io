@@ -162895,3 +162895,647 @@ evidence:
   title_dedup_sha256: c47e87f1e5cd1b2c08b82b73b4ce3efad9b19f9216d6aeda41fc5ecfe19ea66e
   issue_bucket: crash or freeze
   facts_rule_version: v1
+- id: acrobat-23-008-20555-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-2015-on-windows-11-version-2023-008-20555-does
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20555
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2015-on-windows-11-version-2023-008-20555-doesn-t-have-any-preflight-profiles-1291346
+  parent_title: Acrobat Pro 2015 on Windows 11 (version 2023.008.20555) doesn't have any Preflight Profiles
+  report_title: Acrobat Pro 2015 on Windows 11 (version 2023.008.20555) doesn't have any Preflight Profiles
+  report_text_excerpt: Acrobat Pro 2015 on Windows 11 (version 2023.008.20555) doesn't have any Preflight Profiles Hello, I have Acrobat Pro 2015 64 bit on a Windows 11 machine. This is brand new workstation, with fresh install of Acrobat. I tried fixing Installation and checked and no updates. When...
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2024-03-19'
+  target_release_date: '2024-02-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20555
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d628b9be3fe8f4cd5b1b324baa61ba8c5e525c98e295856a5d7c77b03493358c
+  title_dedup_sha256: be093ecd51e7fc1fd341ba386e90b658cd7a0f564e541af25da03af792aa5538
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-update-for-generative-ai-beta-will-not-install-constant-me
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/update-for-generative-ai-beta-will-not-install-constant-message-to-restart-1290513
+  parent_title: Update for generative AI (beta) will not install - constant message to restart
+  report_title: Update for generative AI (beta) will not install - constant message to restart
+  report_text_excerpt: '...my Macbook and restarted Acrobat mnay times but same meesage comes up. Running Ventura 13.6.3 on Apple M2. I actually dont need the AI function, so I would like to disable the need to install and/or get rid of the constant message. Acrobat is up to date, V 2023.008.20533.'
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2024-02-20'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20533
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: bb4e3c8afb5d479157dbce22f6c211e306836da921d3fc0e80a6daf29a48a996
+  title_dedup_sha256: ac144e6a99800c5477f3dcec97a02766cf8a728567e78e7afb8a08a6a00ce3cc
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-9-colour-palette-size-is-very-small-after-update-23-008-2042
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20458
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/colour-palette-size-is-very-small-after-update-23-008-2042-1288986
+  parent_title: Colour palette size is very small after update 23.008.2042
+  report_title: Colour palette size is very small after update 23.008.2042
+  report_text_excerpt: '...Attached a snapshot of the occurence. Before this update, the size was normal and easy to select a colour. The last update 23.008.20458 did not fix this issue. The occurence remains with either "Use system setting 240 pixels/inch " or "Custom resolution 110 pixels/inch"...'
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2024-01-06'
+  target_release_date: '2024-01-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20458
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 65a75343543e4f4d37727daed2ba3f1b6d64ed4d393e0974db884eab5f411eb9
+  title_dedup_sha256: 67e8cb6d5e6dc3c1fd44bc7b578dd7c0d9531d7a30d8447338d9a27acae1a047
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-ver-2023-008-20458-64-bit-crashes-closes
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20458
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-ver-2023-008-20458-64-bit-crashes-closes-after-opening-a-pdf-1289015
+  parent_title: 'Adobe Acrobat Pro Ver: 2023.008.20458 64-bit Crashes/Closes after opening a PDF'
+  report_title: 'Adobe Acrobat Pro Ver: 2023.008.20458 64-bit Crashes/Closes after opening a PDF'
+  report_text_excerpt: 'Adobe Acrobat Pro Ver: 2023.008.20458 64-bit Crashes/Closes after opening a PDF Acrobat Pro will close within 3-10 seconds after opening a PDF document. I have attempted the repair installation several times with no success. There are no current updates available. I was using...'
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2024-01-08'
+  target_release_date: '2024-01-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20458
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4a66247d96b6e5d84448ffaa54eda326c7456baf8ba37b1fb576a801e69df5a6
+  title_dedup_sha256: d64787c3a24183b20fd31fc3cc142dab13bc5c061afafe48fe24dbf5d096af45
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-crashes-when-printing-on-new-mac-1289299
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20458
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-crashes-when-printing-on-new-mac-1289299
+  parent_title: Adobe crashes when printing on new Mac
+  report_title: Adobe crashes when printing on new Mac
+  report_text_excerpt: Adobe crashes when printing on new Mac I have Adobe Acrobat Pro Version 2023.008.20458 on a new Mac running Sonoma 14.2.1. It will not print PDFs on my Office Jet Pro 9015e. Crashes every time I ask it to print. Have tried multiple documents multiple times. This worked...
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2024-01-16'
+  target_release_date: '2024-01-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20458
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a7cc1d438694ce2273c4e7eb4c4a2e31b5ff64fb00de56f9b163cc211511ade5
+  title_dedup_sha256: 12d433c1780941ce79fee7c2dfc88314f0272ba8558a354f57b76e19da56441e
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-9-can-t-sign-documents-through-rdp-1289187
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20458
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/can-t-sign-documents-through-rdp-1289187
+  parent_title: Can 't sign documents through RDP
+  report_title: Can 't sign documents through RDP
+  report_text_excerpt: Can 't sign documents through RDP Can't sign documents with Adobe Acrobat through Remote Desktop Connection after applying Windows January Update. Tried on 2 more servers one with the January update and one without. Adobe Version - 2023.008.20458 - 64 bit Windows Server 2022
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2024-01-12'
+  target_release_date: '2024-01-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20458
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: db09ceac680260b109e33ac3c10eab38ee045970b28b713e74688cd2b4b4e4d2
+  title_dedup_sha256: 7988dbcd8edbe1f353ef6dab564c2a5027311f43230762459bb1a2cfb3947fcc
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-23-006-20380-adobe-community-bug-report-https-community-adobe-com-questions-9-view-adobe-pdf-results-not-working-1288812
+  product_id: adobe-acrobat-pro
+  update_version: 23.006.20380
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/view-adobe-pdf-results-not-working-1288812
+  parent_title: View Adobe PDF results" not working
+  report_title: View Adobe PDF results" not working
+  report_text_excerpt: View Adobe PDF results" not working Windows 11, Office 365, Acrobat Pro 2023.006.20380. Until recently, When I saved a Word document as a PDF, the PDF opened. As of a few days ago, it stopped working. I read in other posts about uninstalling using an Adobe Cleaner tool and...
+  captured_at: '2026-12-19T02:20:47Z'
+  source_date: '2023-12-29'
+  target_release_date: '2023-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.006.20380
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9dc323d2f531baf11fe35367afe963f944f951a2c69855e6c34b98c0800d866c
+  title_dedup_sha256: b4316053cf48df115f80a6f5dde6a0c48ca87f60db5d05a4d7e6bc1f52e47aba
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-freezing-when-opening-drawings-windo
+  product_id: adobe-acrobat-reader
+  update_version: 24.003.20180
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-freezing-when-opening-drawings-windows-11-pro-1506144
+  parent_title: Adobe Acrobat Reader Freezing when opening Drawings - Windows 11 Pro
+  report_title: Adobe Acrobat Reader Freezing when opening Drawings - Windows 11 Pro
+  report_text_excerpt: '...tool. Rebooted the machine, reinstalled Adobe Acrobat Reader, and updated it to version 2024.003.20180. Despite all these steps, the issue persists for the affected user. Impacted Services: Adobe Acrobat Reader (freezing on locally stored PDF drawings) Any advice on...'
+  captured_at: '2026-12-19T02:35:49Z'
+  source_date: '2024-10-23'
+  target_release_date: '2024-10-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.003.20180
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 300cc8fb4e3a9f07268b5b988ddad663400e8e9c971de530e4d2c165e46c99ac
+  title_dedup_sha256: 835c4c786f9527ff1b103493b8b919f5f1304c08ef4b9a625d5b5e209c9bc515
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-003-20112-adobe-community-bug-report-https-community-adobe-com-questions-9-problem-with-print-function-adobe-acrobat-pro-version-2024
+  product_id: adobe-acrobat-reader
+  update_version: 24.003.20112
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/problem-with-print-function-adobe-acrobat-pro-version-2024-003-20112-64-bits-1297002
+  parent_title: Problem with print function Adobe Acrobat Pro, version 2024.003.20112|64 bits
+  report_title: Problem with print function Adobe Acrobat Pro, version 2024.003.20112|64 bits
+  report_text_excerpt: Problem with print function Adobe Acrobat Pro, version 2024.003.20112|64 bits Herewith I want to record that my Adobe Acrobat Pro, version 2024.003.20112|64 bits (see the enclosed sysinfo.txt file) does not print the enclosed PDF-file properly with respect to the thickness of...
+  captured_at: '2026-12-19T02:35:49Z'
+  source_date: '2024-09-24'
+  target_release_date: '2024-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.003.20112
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8de495f9978a58174065340142da1616fe5c57e284a40f3714025d7ca1bfd1ba
+  title_dedup_sha256: 70aeae1b0ba42dedbdddec81752a900414d07d209557fca699a5aa7e2cabfc28
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-20-005-30680-adobe-community-bug-report-https-community-adobe-com-questions-15-android-does-not-recognize-long-pdf-file-names-6210
+  product_id: adobe-acrobat-reader
+  update_version: 20.005.30680
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-15/android-does-not-recognize-long-pdf-file-names-6210
+  parent_title: Android does not recognize long .pdf file names
+  report_title: Android does not recognize long .pdf file names
+  report_text_excerpt: '...to use. Notice that the file thumbnail place holders in the included photo are all gray with a blank page. Samsung: SM-X818U Tablet Android Version 14 w/Adobe Acrobat Version 24.9.1.35566 Workstation Windows 11 w/Adobe Acrobat Std 2020 Classic Version 2020.005.30680'
+  captured_at: '2026-12-19T02:35:49Z'
+  source_date: '2024-09-23'
+  target_release_date: '2024-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.005.30680
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a76226dba1cb017737813d316879e0090dd41fe06bdadc18084acf975185907d
+  title_dedup_sha256: e6263c8163df4bfbf1d9ec266f96d3aa8621c4599e5193fd089a69c46f727c9c
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-pause-screen-function-on-teams-4583
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/pause-screen-function-on-teams/4583360
+  parent_title: Pause Screen Function on Teams
+  report_title: Pause Screen Function on Teams
+  report_text_excerpt: Pause Screen Function on Teams Is there a way to pause your screen on teams? Currently that is the only reason I still have a zoom subscription,&amp;nbsp; but seems like a simple thing teams should have.&amp;nbsp;I am a concept architectural designer, and I like to show my...
+  captured_at: '2026-12-19T03:02:20Z'
+  source_date: '2026-12-17'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 27eeb58f58d8f83661a8292665941d3c88401cb878b6147e7800d26798766ec5
+  title_dedup_sha256: 546a144845e9d07bef8df0712ea3d2cd7918c77912f213aa9a17411fb0fa3319
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14350
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14350
+  parent_title: Crash during game capture shutdown while capturing Valorant
+  report_title: Crash during game capture shutdown while capturing Valorant
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/uOlKHCe8rogZZp4D ### OBS Studio Crash Log URL No crash report generated ### Expected Behavior That OBS would correctly shut off the'
+  captured_at: '2026-12-19T03:40:38Z'
+  source_date: '2026-12-19'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 3bbaf749c9826a2b5e36d35658d2e91fdc5b87966461d565683a98e04d02b956
+  title_dedup_sha256: d6de656872703aa28b2fc9c7c91e5bdf2bee04f1877fa53519e4911bee1c4280
+  issue_bucket: capture-source issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-1-github-issue-14350
+  product_id: obs-studio
+  update_version: 33.0.1
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14350
+  parent_title: Crash during game capture shutdown while capturing Valorant
+  report_title: Crash during game capture shutdown while capturing Valorant
+  report_text_excerpt: ticularly during repeated Alt-Tab and scene transitions. > > This has occurred across OBS 33.0.1 and 33.0.3. Some incidents terminate OBS without generating its usual crash report. > > A full user-mode ProcDump captured an unhandled 0xC0000005 access violation in ntdll!LdrpCallIn
+  captured_at: '2026-12-19T03:45:02Z'
+  source_date: '2026-12-19'
+  patch_version_matched: true
+  matched_version: 33.0.1
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 38b4e873cc6ee9539d8f3e986ea00cb6a259e2f61c0fa8555c066ce734c2b23c
+  title_dedup_sha256: d6de656872703aa28b2fc9c7c91e5bdf2bee04f1877fa53519e4911bee1c4280
+  issue_bucket: capture-source issues
+  facts_rule_version: v1
