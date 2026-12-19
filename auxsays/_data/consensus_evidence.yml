@@ -166566,3 +166566,224 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-23-003-20201-adobe-community-bug-report-https-community-adobe-com-questions-9-signature-and-redact-not-working-1282834
+  product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/signature-and-redact-not-working-1282834
+  parent_title: Signature and redact not working
+  report_title: Signature and redact not working
+  report_text_excerpt: 'Signature and redact not working Hello, I have two PCs, one running Windows 10 Pro and the other running Windows 11 Pro. Both are running Acrobat Pro 2023.003.20201, and I''m facing the same issues on both of them: - I cannot sign a document by typing or drawing a signature....'
+  captured_at: '2026-12-19T14:21:21Z'
+  source_date: '2023-06-15'
+  target_release_date: '2023-06-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.003.20201
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2f9e6ac8a4d16e9f5678a56662bf2f138b5ad331d794f74cecc7e7ef1a6769ac
+  title_dedup_sha256: 8e9514ad72d75d19b73bdb9ef45028348cd1192939d95628a965300116bde828
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-23-003-20201-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-version-2023-003-20201-64-bit-not-respon
+  product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-version-2023-003-20201-64-bit-not-responding-1282837
+  parent_title: Adobe Acrobat Pro Version 2023.003.20201 / 64 Bit Not Responding
+  report_title: Adobe Acrobat Pro Version 2023.003.20201 / 64 Bit Not Responding
+  report_text_excerpt: Adobe Acrobat Pro Version 2023.003.20201 / 64 Bit Not Responding I have Adobe Acrobat Pro installed on my computer with an AMD Ryzen 3700X, RTX 2070, and a 1TB SSD, but adobe acrobat pro becomes unresponsive whenever ı use it... Windows 10
+  captured_at: '2026-12-19T14:21:21Z'
+  source_date: '2023-06-15'
+  target_release_date: '2023-06-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.003.20201
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 72aedf8b660cd8ddf0008d27eea4aff3cb68caba3db85a6789adaed61b573474
+  title_dedup_sha256: 3aff3680587dfffef622bb139d032c7fe4ac599a1802b4f16ed55317ed7f2498
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20531-adobe-community-bug-report-https-community-adobe-com-questions-12-i-cannot-sign-in-adobe-acrobat-reader-2025-001-20531-64-b
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/i-cannot-sign-in-adobe-acrobat-reader-2025-001-20531-64-bit-1506774
+  parent_title: I cannot sign in Adobe Acrobat Reader 2025.001.20531 (64 bit)
+  report_title: I cannot sign in Adobe Acrobat Reader 2025.001.20531 (64 bit)
+  report_text_excerpt: I cannot sign in Adobe Acrobat Reader 2025.001.20531 (64 bit) Hello, I have two PCs and use the same personal certificate on both. One computer is running Windows 11 Pro, and the other is running Windows 11 Home. Adobe Acrobat Reader 2025.001.20531 (64-bit) is installed on...
+  captured_at: '2026-12-19T14:33:58Z'
+  source_date: '2025-07-10'
+  target_release_date: '2025-06-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20531
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7f28b7bb93b823f409780c248adecc320e6840232a543bf0bd04153bd8a31d53
+  title_dedup_sha256: 53d5ee044dbcd2e354b6a1ddbad254c30a1a09516531d2edec7d6e05a1a949b6
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20531-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-reader-crashes-after-startup-in-windows-1303
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-crashes-after-startup-in-windows-1303277
+  parent_title: Adobe Acrobat Reader crashes after startup in Windows
+  report_title: Adobe Acrobat Reader crashes after startup in Windows
+  report_text_excerpt: 'Adobe Acrobat Reader crashes after startup in Windows Product name: Adobe Acrobat Product version: 25.1.20531.0 Adobe acrobat reader crashes everytime I try to open a pdf file. It opens up the file then immediately after a few seconds it crashes down with the following error...'
+  captured_at: '2026-12-19T14:33:58Z'
+  source_date: '2025-07-07'
+  target_release_date: '2025-06-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 25.001.20531
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a9235273f7e4ff1c4019f6cdced88760d6f0b7949560d139858378c6b503b07d
+  title_dedup_sha256: 91f3ee1d8162bf151b592b7e323746a5f05bb8da6d81a74a3589a8c0d7c56d36
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-crashes-when-trying-to-edit-a-fillable-form-pdf-1
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-crashes-when-trying-to-edit-a-fillable-form-pdf-1505262
+  parent_title: Acrobat crashes when trying to edit a fillable-form PDF
+  report_title: Acrobat crashes when trying to edit a fillable-form PDF
+  report_text_excerpt: '...form, Adobe Acrobat crashes. The user is on Windows 11 Pro and on Adobe Reader Version 2023.008.20533. I''ve tried uninstalling and re-installing Adobe Acrobat, removed all anti-virus, and run the Adobe cleaner/uninstall tool and the issue still persists. If anyone has...'
+  captured_at: '2026-12-19T14:33:58Z'
+  source_date: '2024-02-21'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20533
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fb28b3dc091ff0d0f8bd38df025e0a60459d5db37562a5aa9e842365662dc857
+  title_dedup_sha256: 55008b472f8a9129465ac91f55f3fd34882a01379cd0de9a50f8707fd6effa00
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-mac-os-12-7-3-adobe-reader-version-2023-008-20533-crash-1
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/mac-os-12-7-3-adobe-reader-version-2023-008-20533-crash-1505161
+  parent_title: mac os 12.7.3 adobe reader Version 2023.008.20533 crash
+  report_title: mac os 12.7.3 adobe reader Version 2023.008.20533 crash
+  report_text_excerpt: mac os 12.7.3 adobe reader Version 2023.008.20533 crash MacBook Air M1, 16GB RAM, 1TB SSD, OS 12.7.3, Adobe Reader 2023.008.20533 For about a week, every single time I quit Reader, I get crash report popups that I have to wade through. This is a PITA because the buttons only...
+  captured_at: '2026-12-19T14:33:58Z'
+  source_date: '2024-02-23'
+  target_release_date: '2024-02-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20533
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 797bf67ffc83ac283fdf8aa26b810b45f7a128d751b4917c0eb924000b9c09c0
+  title_dedup_sha256: e2d1bec733406bea2911af038ed4f159e8906c0cfcdfe1a066f29eafefdb824d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6107847-question-6107847
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6107847/windows-hello-face-sign-in-broken-since-kb5135566
+  parent_title: Windows Hello face sign-in broken since KB5135566 on an unmanaged PC - Microsoft Q&A
+  report_title: Windows Hello face sign-in broken since KB5135566 on an unmanaged PC - Microsoft Q&A
+  report_text_excerpt: Windows Hello face sign-in broken since KB5135566 on an unmanaged PC - Microsoft Q&A Face sign-in stopped working on 12/9 right after KB5135566 (26300.10248) installed. It's still broken on KB5143899 (26300.10253). Windows says to remove anything blocking the camera, and the...
+  captured_at: '2026-12-19T15:16:50Z'
+  source_date: '2026-12-19'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 3ddbc0ab882a49dc6108076619ecc22b0b8940759e395ca15e3a5f4ef04346a7
+  title_dedup_sha256: bec01632784db713831b46cf6e004748fc6acaed67ec877769885cee076d6abc
+  issue_bucket: update/install failure
+  facts_rule_version: v1

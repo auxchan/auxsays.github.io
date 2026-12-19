@@ -5183,6 +5183,66 @@ rejections:
   first_seen: '2026-12-17'
   last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
+  update_version: 20.005.30467
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2020-classic-track-signature-validity-is-unknown-1281847
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30467
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-on-pc-running-windows-11-is-missing-key-accessibility-tools-1283482
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30467
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bug-named-destinations-not-found-if-strings-are-in-a-different-format-1283926
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30467
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/character-encoding-error-using-acrobat-pro-2020-ocr-1280947
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30467
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-installing-20-005-30467-1281045
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 20.005.30467
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/generic-signature-form-1284129
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
   update_version: 20.005.30524
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -6962,6 +7022,456 @@ rejections:
   run_id: 49937147565-1
   first_seen: '2026-12-17'
   last_seen: '2026-12-17'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-update-schlaegt-fehl-1505126
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/email-attachment-option-missing-in-acrobat-reader-2023-001-20143-1527425
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/experiencing-memory-leak-in-23-001-20143-1527483
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/permanently-close-tool-pane-1527507
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/printing-to-a-mfc-l2707dw-printer-from-adobe-acrobat-reader-2023-001-20143-on-windows-10-is-slow-1527432
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/0b-2b-etc-appearing-in-front-of-header-upon-export-from-word-365-1284213
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-search-feature-is-severely-slow-1281306
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2023-001-20143-unable-to-select-text-or-move-pages-after-merging-files-1281498
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-update-23-001-20143-updates-not-in-scup-catalog-1280967
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-update-to-2023-001-20143-throwing-errors-1281043
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/date-picker-in-latest-release-2023-001-20143-not-working-1281691
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/digital-signature-error-cannot-create-box-need-help-1281115
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/open-documents-in-separate-windows-1281025
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-reduce-file-size-for-a-pdf-in-acrobat-pro-1281081
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.001.20143
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/where-is-toolbar-in-2023-001-20143-1280918
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/highlight-in-black-background-1506006
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/recently-getting-reports-of-multiple-users-not-able-to-open-up-adobe-reader-1504145
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acobat-pro-text-garbage-when-saving-1283351
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-2023-remember-current-state-of-tools-pane-does-not-work-1282827
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/converting-to-pdf-from-word-365-loses-alternate-text-1282617
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/forced-to-use-cloud-storage-for-shared-reviews-1282732
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/having-issues-with-add-on-tool-not-appearing-and-not-being-able-to-use-my-custom-stamp-after-update-1282929
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-want-to-revert-to-a-previous-version-of-acrobat-pro-how-1283018
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/navigation-tools-icons-in-acrobat-pro-2023-003-20201-1282816
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdf-disappears-when-i-click-on-add-text-icon-1285924
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/printing-looks-like-the-paper-got-wet-1287590
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/set-default-desplay-to-two-pages-per-sheet-after-acrobat-update-1282965
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20201
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/sign-document-function-missing-1282724
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/disable-the-welcome-to-acrobat-reader-start-tour-on-first-launch-1504148
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/32-bit-installer-for-2022-acrobat-pro-dc-and-reader-dc-1283462
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-install-fail-windows-11-1283301
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-stuck-at-loading-state-1283098
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adding-pluging-as-shortcut-to-toolbar-new-adobe-acrobat-experience-1283637
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-new-version-bug-link-alternative-text-disappears-when-opening-in-older-version-1283224
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-edit-pdfs-created-in-word-you-cannot-edit-this-file-as-a-form-due-to-its-security-settings-1283398
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/font-missing-in-adobe-reader-2023-003-20215-64-bit-1283072
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/font-problem-when-exporting-a-word-file-to-acrobat-1283284
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/hide-all-tools-pane-1283288
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/hide-layers-payne-by-default-1283059
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-hide-left-toolbar-in-adobe-acrobat-pro-version-2023-003-20215-1283428
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/larger-files-5mb-freeze-when-signing-adding-text-1283533
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/page-drag-and-drop-not-working-in-acrobat-23-003-20215-1283272
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdfs-are-displaying-with-preview-icon-instead-of-traditional-acrobat-logo-after-installing-ventura-1283157
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/save-as-adobe-pdf-from-ms-office-365-apps-fails-occasionally-1283363
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 23.003.20215
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/stop-acrobat-pro-opening-documents-in-tabs-1283204
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: adobe-acrobat-pro
   update_version: 23.003.20244
   target_build: ''
@@ -10862,6 +11372,246 @@ rejections:
   run_id: 49895440867-1
   first_seen: '2026-12-16'
   last_seen: '2026-12-16'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/new-adobe-acrobat-and-reader-june-updates-1506718
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/problemas-con-adobe-reader-editable-y-macos-sequoia-15-5-1506751
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-15/scrolling-tackpad-in-acrobat-doesn-t-work-7201
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-read-any-pdf-files-in-acrobat-using-voiceover-on-mac-os-1302980
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-new-pdf-from-scanner-not-working-macos-15-5-1303138
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/new-adobe-acrobat-and-reader-june-updates-1302908
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/reduced-size-pdf-conversion-warning-adobe-acrobat-reduce-file-will-not-export-pdf-1303452
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/save-a-certified-copy-gives-an-error-on-lengthy-document-1303286
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/%e8%ab%8b%e5%95%8fadobe-acrobat-reader%e7%89%88%e6%9c%ac-25-001-20531%e9%9b%a2%e7%b7%9a%e5%ae%89%e8%a3%9d%e8%83%bd%e5%93%aa%e8%a3%a1%e4%b8%8b%e8%bc%89-1506766
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-error-the-memory-could-not-be-read-1506752
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/i-cannot-sign-in-adobe-acrobat-reader-2025-001-20531-64-bit-1506774
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/is-there-a-version-2025-001-20566-of-adobe-reader-dc-1506783
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/screen-reader-compatability-issues-with-acrobat-pro-and-jaws-2024-1506764
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/troubles-with-adobe-reader-25-001-20531-1506745
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-extremely-slow-during-editing-1303171
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-crashes-after-startup-in-windows-1303277
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-show-the-ai-assistant-on-the-desktop-adobe-acrobat-1302974
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-pdf-from-web-page-doesn-t-work-1303167
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-pdf-from-webpage-does-not-capture-all-items-on-web-page-1303471
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-when-opening-pdf-attachment-from-new-old-outlook-1303450
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/file-explorer-combine-files-not-selecting-showing-all-selected-files-1303088
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/mip-sensitivity-labels-on-gcc-high-1303175
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/page-labeling-in-browser-1303444
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/rotate-pages-bug-continuous-release-2025-001-20531-64-bit-1303192
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20566
   target_build: ''
@@ -24313,6 +25063,646 @@ rejections:
   first_seen: '2026-12-06'
   last_seen: '2026-12-06'
 - product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/edits-sometimes-don-t-show-up-and-later-randomly-reappear-1505133
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/reader-on-macos-sonoma-has-no-menu-or-ui-1505137
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-stop-working-with-bpdx-files-again-again-again-1291457
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-continuous-release-keeps-freezing-while-scrolling-through-some-pdfs-1291141
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-update-23-008-20533-not-in-scup-catalog-1290329
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/constant-embarrassing-errors-now-a-serious-acrobat-installation-problem-1290403
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-140000-while-updating-acrobat-pro-1290946
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fill-and-sign-not-appearing-in-floating-tool-bar-1290595
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-export-data-from-multiple-forms-in-adobe-pro-1290604
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/save-to-document-cloud-functionality-not-available-1290508
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/send-as-email-box-is-blank-1290424
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-preview-pdfs-from-file-explorer-1293750
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20533
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/update-for-generative-ai-beta-will-not-install-constant-message-to-restart-1290513
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/2024-3-%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9-24-001-20603-%e3%81%ab%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e5%be%8c-acrobat-%e3%81%8c%e3%82%af%e3%83%a9%e3%83%83%e3%82%b7%e3%83%a5%e3%81%99%e3%82%8b%e4%bb%b6%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-335405
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-send-by-e-mail-1505181
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/looking-for-a-full-install-of-adobe-reader-64-bit-version-23-008-20555-1505321
+  reason: version_named_but_rollback_target
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/update-errors-with-acrobat-reader-have-to-uninstall-to-update-1505255
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/date-time-missing-from-review-and-sign-e-signed-pdf-s-19937
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/date-timestamps-no-longer-showing-19936
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-2023-008-20555-doesn-t-upgrade-1297212
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pdfmaker-office-com-error-1290928
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2015-on-windows-11-version-2023-008-20555-doesn-t-have-any-preflight-profiles-1291346
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/ai-assistant-in-adobe-acrobat-reader-february-updates-now-available-1290697
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/document-search-cntl-f-not-working-in-version-2023-008-20555-1291111
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-140000-while-updating-acrobat-pro-1290946
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-print-all-text-as-black-1290887
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-puedo-instalar-acrobat-1290991
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/restore-installation-results-in-error-0xc0000142-1290663
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20555
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/save-as-save-in-recent-folder-1292926
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/2024%e5%b9%b4-3%e6%9c%88-21%e6%97%a5%e4%bb%a5%e9%99%8d-adobe-pdf-%e3%83%97%e3%83%aa%e3%83%b3%e3%82%bf%e3%83%bc%e3%81%8c%e8%a6%8b%e3%81%a4%e3%81%8b%e3%82%89%e3%81%aa%e3%81%84%e4%ba%8b%e8%b1%a1%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-adobe-pdf-printer-does-not-appear-335413
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/2024-%e5%b9%b4-3%e6%9c%88-21%e6%97%a5%e4%bb%a5%e9%99%8d-acrobat-%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%99%e3%82%8b-335412
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/announcements-11/adobe-acrobat-and-reader-march-2024-updates-now-available-1505252
+  reason: source_url_not_specific_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/after-closing-adobe-reader-comes-not-responding-1505391
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/files-opened-from-icloud-drive-not-showing-in-recent-files-1505273
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/update-errors-with-acrobat-reader-have-to-uninstall-to-update-1505255
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-27/adobe-document-cloud-for-microsoft-outlook-acrobat-622815
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-error-instruction-at-0x00-1291641
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-mac-no-screen-scale-setting-in-preferences-1297254
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-update-broke-onedrive-files-showing-up-in-recent-1291389
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-sign-in-prompt-shows-at-launch-despite-being-disabled-1301125
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/an-error-exists-on-this-page-acrobat-may-not-display-the-page-correctly-1297663
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/in-adobe-acrobat-pro-64-bit-version-2024-001-20604-the-keyboard-shortcuts-1291578
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/radio-button-bug-acrobat-2024-001-20604-1291212
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/simply-adding-a-table-1291231
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20604
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/why-the-hell-is-the-text-function-in-adobe-acrobat-reader-since-version-24-001-20604-so-buggy-1291885
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/2024-%e5%b9%b4-3%e6%9c%88-21%e6%97%a5%e4%bb%a5%e9%99%8d-acrobat-%e3%81%ae%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%ab%e5%a4%b1%e6%95%97%e3%81%99%e3%82%8b-335412
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/announcements-11/adobe-acrobat-and-reader-march-optional-2024-updates-now-available-1505300
+  reason: source_url_not_specific_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-save-as-overwrite-changes-the-file-name-to-random-characters-1505340
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-and-reader-march-optional-2024-updates-now-available-1505299
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/insufficient-data-for-an-image-after-update-24-002-20759-1505551
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-march-optional-2024-updates-now-available-1291448
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-march-optional-2024-updates-now-available-1291449
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-and-reader-march-optional-2024-updates-now-available-1291552
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-error-instruction-at-0x00-1291641
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-crash-exception-exception-access-violation-1295276
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-there-was-an-error-opening-this-document-the-file-cannot-be-found-1291826
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-update-broke-onedrive-files-showing-up-in-recent-1291389
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/crash-and-freeze-when-editing-pfd-in-fill-and-sign-1291636
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/mise-a-jour-d-acrobat-impossible-1293881
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-more-link-creation-on-pdf-file-1291482
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/poster-printing-only-prints-to-one-page-1291577
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/retain-original-color-for-signature-setting-in-adobe-acrobat-pro-2024-1291583
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/search-function-intermittent-after-upgrade-from-adobe-acrobat-dc-1291650
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20615
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/signature-not-persistant-in-adobe-1291561
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
   update_version: 24.001.20643
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -27172,6 +28562,246 @@ rejections:
   run_id: 50296890307-1
   first_seen: '2026-12-18'
   last_seen: '2026-12-18'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/new-adobe-acrobat-and-reader-june-updates-1506718
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/problemas-con-adobe-reader-editable-y-macos-sequoia-15-5-1506751
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-15/scrolling-tackpad-in-acrobat-doesn-t-work-7201
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-read-any-pdf-files-in-acrobat-using-voiceover-on-mac-os-1302980
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-new-pdf-from-scanner-not-working-macos-15-5-1303138
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/new-adobe-acrobat-and-reader-june-updates-1302908
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/reduced-size-pdf-conversion-warning-adobe-acrobat-reduce-file-will-not-export-pdf-1303452
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20529
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/save-a-certified-copy-gives-an-error-on-lengthy-document-1303286
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/%e8%ab%8b%e5%95%8fadobe-acrobat-reader%e7%89%88%e6%9c%ac-25-001-20531%e9%9b%a2%e7%b7%9a%e5%ae%89%e8%a3%9d%e8%83%bd%e5%93%aa%e8%a3%a1%e4%b8%8b%e8%bc%89-1506766
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-%e7%9a%84%e5%ad%97%e9%ab%94%e5%8c%85%e5%92%8c%e6%8b%bc%e5%af%ab%e8%a9%9e%e5%85%b8%e5%8c%85-%e6%9c%89%e4%b8%8b%e8%bc%89%e9%bb%9e2024-x%e7%89%88%e5%97%8e-1506765
+  reason: missing_exact_patch_version_match
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-error-the-memory-could-not-be-read-1506752
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/is-there-a-version-2025-001-20566-of-adobe-reader-dc-1506783
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/screen-reader-compatability-issues-with-acrobat-pro-and-jaws-2024-1506764
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/troubles-with-adobe-reader-25-001-20531-1506745
+  reason: not_a_real_issue_report
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-extremely-slow-during-editing-1303171
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-standard-pro-context-menu-trying-to-use-reader-1304040
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-show-the-ai-assistant-on-the-desktop-adobe-acrobat-1302974
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-pdf-from-web-page-doesn-t-work-1303167
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-pdf-from-webpage-does-not-capture-all-items-on-web-page-1303471
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-when-opening-pdf-attachment-from-new-old-outlook-1303450
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/file-explorer-combine-files-not-selecting-showing-all-selected-files-1303088
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/mip-sensitivity-labels-on-gcc-high-1303175
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/page-labeling-in-browser-1303444
+  reason: wrong_product
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20531
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/rotate-pages-bug-continuous-release-2025-001-20531-64-bit-1303192
+  reason: missing_product_attribution
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20566
   target_build: ''
@@ -33867,6 +35497,16 @@ rejections:
   target_build: '22631.6936'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6936'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -34021,7 +35661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-12'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6936'
@@ -34142,6 +35782,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7079'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7079'
@@ -34427,6 +36077,16 @@ rejections:
   target_build: '22631.7219'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7219'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -34707,6 +36367,16 @@ rejections:
   target_build: '22631.7376'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -34987,6 +36657,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -35267,6 +36947,16 @@ rejections:
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -35547,6 +37237,16 @@ rejections:
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -35827,6 +37527,16 @@ rejections:
   target_build: '22631.7652'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -36107,6 +37817,16 @@ rejections:
   target_build: '22631.7654'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -36387,6 +38107,16 @@ rejections:
   target_build: '22631.7711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -36667,6 +38397,16 @@ rejections:
   target_build: '22631.7714'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48251726500-1
@@ -36947,6 +38687,16 @@ rejections:
   target_build: '22631.7783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48251726500-1
@@ -37227,6 +38977,16 @@ rejections:
   target_build: '26100.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
@@ -37507,6 +39267,16 @@ rejections:
   target_build: '26100.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
@@ -37772,6 +39542,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -41252,6 +43032,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8246'
@@ -41532,6 +43322,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8328'
@@ -41812,6 +43612,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8457'
@@ -42092,6 +43902,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8524'
@@ -42372,6 +44192,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8655'
@@ -42652,6 +44482,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -42932,6 +44772,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8875'
@@ -43212,6 +45062,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -43492,6 +45352,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8973'
@@ -43772,6 +45642,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9168'
@@ -44052,6 +45932,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9278'
@@ -44332,6 +46222,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -44612,6 +46512,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -44892,6 +46802,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -45177,6 +47097,16 @@ rejections:
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -45452,6 +47382,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -45732,6 +47672,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -46012,6 +47962,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -46297,6 +48257,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
@@ -46577,6 +48547,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
@@ -46842,6 +48822,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -50322,6 +52312,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8246'
@@ -50602,6 +52602,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8328'
@@ -50882,6 +52892,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8457'
@@ -51162,6 +53182,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8524'
@@ -51442,6 +53472,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -51722,6 +53762,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8737'
@@ -52002,6 +54052,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8875'
@@ -52282,6 +54342,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -52562,6 +54632,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8973'
@@ -52847,6 +54927,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -53122,6 +55212,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -53402,6 +55502,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -53682,6 +55792,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -53962,6 +56082,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9550'
@@ -54227,6 +56357,16 @@ rejections:
   target_build: '26200.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -54507,6 +56647,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -54782,6 +56932,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -55062,6 +57222,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -56447,6 +58617,16 @@ rejections:
   target_build: '28000.1836'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1836'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -56727,6 +58907,16 @@ rejections:
   target_build: '28000.1896'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1896'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -57007,6 +59197,16 @@ rejections:
   target_build: '28000.2113'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2113'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -57287,6 +59487,16 @@ rejections:
   target_build: '28000.2179'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2179'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -57567,6 +59777,16 @@ rejections:
   target_build: '28000.2269'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -57847,6 +60067,16 @@ rejections:
   target_build: '28000.2340'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -58127,6 +60357,16 @@ rejections:
   target_build: '28000.2525'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -58407,6 +60647,16 @@ rejections:
   target_build: '28000.2608'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -58687,6 +60937,16 @@ rejections:
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -58967,6 +61227,16 @@ rejections:
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -59247,6 +61517,16 @@ rejections:
   target_build: '28000.2954'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -59527,6 +61807,16 @@ rejections:
   target_build: '28000.2956'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -59807,6 +62097,16 @@ rejections:
   target_build: '28000.3086'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -60087,6 +62387,16 @@ rejections:
   target_build: '28000.3231'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -60367,6 +62677,16 @@ rejections:
   target_build: '28000.3237'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -60647,6 +62967,16 @@ rejections:
   target_build: '28000.3365'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -60927,6 +63257,16 @@ rejections:
   target_build: '28000.3501'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -61207,6 +63547,16 @@ rejections:
   target_build: '28000.3620'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
@@ -61487,6 +63837,16 @@ rejections:
   target_build: '28000.3779'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
@@ -61767,6 +64127,16 @@ rejections:
   target_build: '28000.3782'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
@@ -62032,6 +64402,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -62272,6 +64652,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -62557,6 +64947,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
@@ -62837,6 +65237,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
@@ -63102,6 +65512,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10253'
@@ -63342,6 +65762,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -63622,6 +66052,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -63902,6 +66342,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -64172,6 +66622,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9725'
@@ -64452,6 +66912,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9818'
@@ -64732,6 +67202,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -66002,6 +68482,16 @@ rejections:
   run_id: 49460397310-1
   first_seen: '2026-12-15'
   last_seen: '2026-12-15'
+- product_id: obs-studio
+  update_version: 33.0.3
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14352
+  reason: generic_or_no_concrete_issue
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
 - product_id: obs-studio
   update_version: 33.0.3
   target_build: ''
