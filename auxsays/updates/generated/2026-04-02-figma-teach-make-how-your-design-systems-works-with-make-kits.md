@@ -17,8 +17,8 @@ update_version: Teach Make how your design systems works with Make kits
 update_logo_text: FIG
 update_published_at: '2026-04-02T00:00:00.000Z'
 update_last_checked: '2026-07-22T04:19:18Z'
-source_last_checked: '2026-11-04T17:28:23Z'
-official_body_last_checked: '2026-11-04T17:28:23Z'
+source_last_checked: '2026-12-20T07:59:11Z'
+official_body_last_checked: '2026-12-20T07:59:11Z'
 record_last_updated: '2026-07-22T04:19:18Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-04T17:28:23Z'
+  url: https://www.figma.com/release-notes/?title=teach-make-how-your-design-systems-works-with-make-kits
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-20T07:59:11Z'
   url: https://www.figma.com/release-notes/?title=teach-make-how-your-design-systems-works-with-make-kits
   status: captured-from-rss-feed
   body_captured: true
