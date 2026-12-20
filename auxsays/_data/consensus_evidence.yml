@@ -167960,3 +167960,1228 @@ evidence:
   title_dedup_sha256: 9cf15c66c2e07d6b2bd896c673fb1b9987e604449e86922f1cfa164644dd635d
   issue_bucket: audio regression
   facts_rule_version: v1
+- id: acrobat-22-001-20169-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-crashes-when-combining-files-1273016
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20169
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-crashes-when-combining-files-1273016
+  parent_title: Acrobat DC crashes when combining files
+  report_title: Acrobat DC crashes when combining files
+  report_text_excerpt: Acrobat DC crashes when combining files Hi - I am running Windows 11 Home (22000.795) and Acrobat DC (2022.001.20169). I often combine individual PDFs into a single PDF. A few weeks ago, this started causing a crash. I open one PDF and then select combine and when Windows...
+  captured_at: '2026-12-20T16:04:44Z'
+  source_date: '2022-07-28'
+  target_release_date: '2022-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20169
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: cca75ac911bc052fd9787960229377b317beaf0caac55a95db4b1705ad2c4ee7
+  title_dedup_sha256: ab13a70d815b892617a142c0149676fee5ea163e182dbafc68431a32da5e563d
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20169-adobe-community-bug-report-https-community-adobe-com-questions-9-bad-parameter-error-when-distributing-form-1272724
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20169
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/bad-parameter-error-when-distributing-form-1272724
+  parent_title: Bad Parameter Error when Distributing Form
+  report_title: Bad Parameter Error when Distributing Form
+  report_text_excerpt: Bad Parameter Error when Distributing Form Hello. I created a form in Adobe Acrobat Pro DC - Version 2022.001.20169. When I click on "Distribute" to use the distribution wizard and go through the steps....when I hit "send" I get an error of "Bad Parameter". I can't figure out...
+  captured_at: '2026-12-20T16:04:44Z'
+  source_date: '2022-07-19'
+  target_release_date: '2022-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20169
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: af004346a11a3c5a3212abeb1eee592878562c9e0cbf35ddb69d5028cb73e8ec
+  title_dedup_sha256: 31fc04c9417bebc004569b4b2a9be5b53d18fcaee9940b7d6327de3a51c876e3
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-9-preparing-to-install-pop-up-appears-when-i-open-acrobat-pr
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/preparing-to-install-pop-up-appears-when-i-open-acrobat-pro-dc-1272332
+  parent_title: Preparing to install... pop up appears when I open Acrobat Pro DC
+  report_title: Preparing to install... pop up appears when I open Acrobat Pro DC
+  report_text_excerpt: '...Adobe Acrobat DC (because it is already installed): I am updated to the latest version 2022.001.20142 When I click check for updates I get the error code "111100" I have tried to repair the installation and it just freezes Acrobat Pro DC and makes it unable to open if...'
+  captured_at: '2026-12-20T16:04:44Z'
+  source_date: '2022-07-06'
+  target_release_date: '2022-06-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20142
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: bac44cecca7600704d6f67d1d5b6b42cf1630a8dc805ab94ff7c57474b9cefd5
+  title_dedup_sha256: 335899309c601cb0883e8527a8d6d4f846c2c9a87b3fdf831bb830a7af548215
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20314-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-lagging-slow-and-unusable-macos-ventura-13-2
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20314
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-lagging-slow-and-unusable-macos-ventura-13-2-1-1527226
+  parent_title: Adobe Reader Lagging, Slow and Unusable macOS Ventura 13.2.1
+  report_title: Adobe Reader Lagging, Slow and Unusable macOS Ventura 13.2.1
+  report_text_excerpt: '...app which runs smoothly. Have I got a setting wrong? I am using default settings from a fresh install. Adobe Reader: 2022.003.20314 Adobe Install Info: Architecture: x86_64 Processor: Intel Build: 22.3.20314.0 AGM: 7.0.2 CoolType: 8.1.1 JP2K: 4.0.0.52132 Please help...'
+  captured_at: '2026-12-20T16:21:15Z'
+  source_date: '2023-02-26'
+  target_release_date: '2023-01-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20314
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 514819903830a1f2cdb78442e28d77ebe702fc321b5bf7b9411d8a54c3f04551
+  title_dedup_sha256: ee40ed3cfa505ab3012e1d8f9141525b5d18e39957ebb570a395da9f75f36525
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18598
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18598
+  parent_title: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0'
+  report_title: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0'
+  report_text_excerpt: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0 ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-20T16:50:47Z'
+  source_date: '2026-12-20'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0 ### Custom Node Testing - [ ] I have tried disabling custom node...'
+  excerpt_norm_sha256: 71b67474e612087cbc8b6ae7bd0d17ec0453007492e631b0c9cf6d73146f687c
+  title_dedup_sha256: 3d4a5edec147e5f00142f92cbcc940455ebb60aa98080f8fbcefb172424f0e36
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-47-0-github-issue-18598
+  product_id: comfyui
+  update_version: 0.47.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18598
+  parent_title: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0'
+  report_title: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0'
+  report_text_excerpt: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0 ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-20T16:50:47Z'
+  source_date: '2026-12-20'
+  target_release_date: '2026-12-02'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.47.0
+  matched_field: report_text
+  matched_context: '...age ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0 ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issu...'
+  excerpt_norm_sha256: 71b67474e612087cbc8b6ae7bd0d17ec0453007492e631b0c9cf6d73146f687c
+  title_dedup_sha256: 3d4a5edec147e5f00142f92cbcc940455ebb60aa98080f8fbcefb172424f0e36
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-19-0-github-issue-18598
+  product_id: comfyui
+  update_version: 0.19.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18598
+  parent_title: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0'
+  report_title: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0'
+  report_text_excerpt: 'Wan2.2 TI2V-5B (GGUF): output is exactly 2x the submitted size, start image ignored, ~74 min for 33 frames — reproduces on clean portable 0.49.0 and on 0.47.0 ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom...'
+  captured_at: '2026-12-20T16:50:47Z'
+  source_date: '2026-12-20'
+  target_release_date: '2026-04-13'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: 0.19.0
+  matched_field: report_text
+  matched_context: '...l-portable - Node: ComfyUI-GGUF (city96), current main branch; pip package gguf 0.19.0 installed into the embedded Python - Models: Wan2.2-TI2V-5B-Q4_K_M.gguf (unet),...'
+  excerpt_norm_sha256: 71b67474e612087cbc8b6ae7bd0d17ec0453007492e631b0c9cf6d73146f687c
+  title_dedup_sha256: 3d4a5edec147e5f00142f92cbcc940455ebb60aa98080f8fbcefb172424f0e36
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6091293-teams-mobile-application-after-updatin
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6091293/teams-mobile-application-after-updating-dual-accou
+  parent_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_title: Teams mobile application after updating dual accounts auto logout and app is auto closing - Microsoft Q&A
+  report_text_excerpt: Teams mobile application after updating dual accounts auto logout and app is auto closing Whenever I tired to login Teams mobile app after updating from playstore app is auto closing and auto logout. But Outlook and in my computer Outlook , Teams app there is no issue . Please...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-03'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 5a165f5e735cd05b06d7e0fd450ead11c7000133881652573131e58c4df1663a
+  title_dedup_sha256: e4b3c06c49a7a387bf7b42d9d0ca1177a529e4b25fed625f0063eea15df97b8e
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-is-not-adding-a-link-to-calen
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-is-not-adding-a-link-to-calendar-invites/4583068
+  parent_title: TEAMS is not adding a link to Calendar invites
+  report_title: TEAMS is not adding a link to Calendar invites
+  report_text_excerpt: TEAMS is not adding a link to Calendar invites I am having many users reporting that TEAMS is not adding a link to calendar invites.
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1d7d1bcf590f3af3bdd54aca0d94c5e3876498435a2d34e48a268c2f6645e35a
+  title_dedup_sha256: 0be5172f47f4a6005ed1e57d7ef2ae1362b234d23e19e8934e79ee87e2400de0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-upvote-request-read-tracking-for-me
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/upvote-request-read-tracking-for-messages-and-files-in-groups-and-channels/4581555
+  parent_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_title: 'Upvote request: read tracking for messages and files in groups and channels'
+  report_text_excerpt: 'Upvote request: read tracking for messages and files in groups and channels I posted an idea asking Teams to show senders who has opened their messages and files in groups and channels, and when. Today that only exists in small group chats. It would especially help state and...'
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-12-11'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a828d91e5b2af5dfdda844bd7c8bdea1f12e109bcac0a6c611c47e6bebf6f62a
+  title_dedup_sha256: 69a0e25697ed1fd76b9b4aaaf7356f7606825dd78d7f1518f3f1f43ac0f485ba
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-loop-automatically-carryi
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-loop---automatically-carrying-over-meeting-notes-between-recurring-tea/4576570
+  parent_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_title: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings
+  report_text_excerpt: Microsoft Loop - Automatically Carrying Over Meeting Notes Between Recurring Teams Meetings Hi everyone,In our organization, we use Microsoft Loop for taking meeting notes.We have several recurring Microsoft Teams meetings scheduled on a weekly basis, and I would like to know...
+  captured_at: '2026-12-20T16:52:47Z'
+  source_date: '2026-11-25'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 83bce983a367a7bcf00c32da7e5b9091b67b8d4cdfeb7afd06bdcdb04dcfb111
+  title_dedup_sha256: c1b019d3cf2319fe99aa8ebe5921f8a0652bb42084a793954e1300d0ab3509f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14355
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14355
+  parent_title: Audio Cutting in and out on Stream
+  report_title: Audio Cutting in and out on Stream
+  report_text_excerpt: '27 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/25V5CgoVOA1BDXut ### OBS Studio Crash Log URL _No response_ ### Expected Behavior Audio should be steady on stream and monitor shoul'
+  captured_at: '2026-12-20T17:34:43Z'
+  source_date: '2026-12-20'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: a7f9d75d5707ae2f033b08e1953aa977c9d7a81f0b89ed1723669630e5de9207
+  title_dedup_sha256: a5f5f4592e420877b5e277068a5070c5b9b485d807080fa2ecfbd2926c642d9b
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14354
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14354
+  parent_title: 'obs-nvenc: HEVC HDR mastering display primaries are cyclically misassigned in the SEI and disagree with Matroska'
+  report_title: 'obs-nvenc: HEVC HDR mastering display primaries are cyclically misassigned in the SEI and disagree with Matroska'
+  report_text_excerpt: '## Operating System Info Windows 11 x64, 26H2, build 26300.10251 ## OBS Studio Version 33.0.3 (64-bit, Windows) ## OBS Studio Log URL https://obsproject.com/logs/TmYyKPr1ve6aMzc5 Privacy-redacted excerpts from the same OBS session cover both recordings. Timestamps have been re'
+  captured_at: '2026-12-20T17:34:43Z'
+  source_date: '2026-12-20'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 552b94757b7cd615f00bf0224c0406ab05d0ca678711c64b777455151fd5dfcb
+  title_dedup_sha256: 2958ac7a0c5ff3301c6bedd97fab052c4c4f79ba6255ba0a6fe9d63f378fbea8
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
