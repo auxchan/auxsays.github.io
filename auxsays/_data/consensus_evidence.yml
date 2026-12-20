@@ -167433,3 +167433,345 @@ evidence:
   title_dedup_sha256: 77b3a7968a72fbc76e3e729f6687966ae2c14ac573c3f6be5e51d681675242ed
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-20-005-30436-adobe-community-bug-report-https-community-adobe-com-questions-9-how-to-get-acrobat-pro-2020-activated-on-macos-ventura-127
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30436
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/how-to-get-acrobat-pro-2020-activated-on-macos-ventura-1279662
+  parent_title: How to get Acrobat Pro 2020 activated on MacOS Ventura?
+  report_title: How to get Acrobat Pro 2020 activated on MacOS Ventura?
+  report_text_excerpt: '...see in the Acrobat Updater DC.log is that Acrobat Pro is updated from 20.001.30002.0 to 20.005.30436. it tries to update to 20.005.30441 several times but for some reason it fails. It does closes the update in the log with: No update available. Application Adobe Acrobat...'
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2023-03-06'
+  target_release_date: '2023-01-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 20.005.30436
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 24ad0a955c6d3bbcbc44e8d4d7aba4f180949881326f0e328897762df3dba399
+  title_dedup_sha256: 6ddb64a52f60538d701a4c07f49a7a5743449552d616ee63413fdb74ff3dae05
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20282-adobe-community-bug-report-https-community-adobe-com-questions-9-blank-icons-and-menus-in-acrobat-pro-2022-003-20282-64-bit
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20282
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/blank-icons-and-menus-in-acrobat-pro-2022-003-20282-64-bit-1277187
+  parent_title: Blank icons and menus in Acrobat Pro 2022.003.20282 64-bit
+  report_title: Blank icons and menus in Acrobat Pro 2022.003.20282 64-bit
+  report_text_excerpt: Blank icons and menus in Acrobat Pro 2022.003.20282 64-bit I have tried the repair installation through the help menu. I have uninstalled and reinstalled several times. Still no change to the view that I see, see attached screenshot. Some items in the menu do not work, like...
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2022-12-14'
+  target_release_date: '2022-11-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20282
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 941ed6c38bd47554bbd15020bfd305f637b4771cb7137054ca56392a86028c99
+  title_dedup_sha256: b20dae225c2246910cecac773953793321a08e6795a6840a60fde3e267fdf3e0
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-005-30418-adobe-community-bug-report-https-community-adobe-com-questions-18-adobe-acrobat-2020-has-stopped-working-dialog-is-displaye
+  product_id: adobe-acrobat-pro
+  update_version: 20.005.30418
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/adobe-acrobat-2020-has-stopped-working-dialog-is-displayed-609619
+  parent_title: '"Adobe Acrobat 2020 has stopped working" dialog is displayed'
+  report_title: '"Adobe Acrobat 2020 has stopped working" dialog is displayed'
+  report_text_excerpt: '...(formApp != null) { Marshal.ReleaseComObject(formApp); } if (avDoc != null) { avDoc.Close(1); Marshal.ReleaseComObject(avDoc); } } Environment Windows Server 2016 Datacenter Adobe Acrobat Pro 2020 : 2020 Release(Classic)|Version 2020.005.30418 Interop.Acrobat.dll File...'
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2023-01-26'
+  target_release_date: '2022-11-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.005.30418
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 75e70710437e0b507f43af89bda72fe07990a2b3e8e67cf3ca6e8d19160008c2
+  title_dedup_sha256: 77597156ead368f2015f521de48b6ea6b3605d066371be49103093a4d5e25b9a
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-22-003-20263-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-preflight-broken-1276069
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20263
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-preflight-broken-1276069
+  parent_title: Adobe Acrobat Preflight broken
+  report_title: Adobe Acrobat Preflight broken
+  report_text_excerpt: '...this one is in the Acro2015.kfp - but i cannot import it "Unable to import Preflight profile file Acro2015.kfp"... I am using Windows 11 Pro. I tried reinstalling acrobat but the behaviour was the same. Installed also the Optional update 22.003.20263, didnt fix the problem.'
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2022-11-04'
+  target_release_date: '2022-10-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 22.003.20263
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: beb823b8caa04439180475c60aac6532bc9fc031a078f2f74e003b56f2a9ea1c
+  title_dedup_sha256: e46d8f6bd20da7d88cbbe7936a0f4987b4367fefe5340695666e96fc9d29a594
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20263-adobe-community-bug-report-https-community-adobe-com-questions-9-convert-dwf-to-pdf-problem-1277501
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20263
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/convert-dwf-to-pdf-problem-1277501
+  parent_title: Convert DWF to PDF Problem ?
+  report_title: Convert DWF to PDF Problem ?
+  report_text_excerpt: '...without issue. but today when I try to conver some DWF files, it stopped working with all files. And this message was appeerd: " conversion of this file format to pdf is not supported " I using Adobe Acrobat Pro (32-bit) 2022.003.20263 what can I do to solve this problem ??...'
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2022-12-28'
+  target_release_date: '2022-10-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20263
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: form behavior regression
+  workflow_area: forms
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3a73044de1db220510f78f7fb0367dc648c758492573a0b30e594023a1c06ecd
+  title_dedup_sha256: d16f5c82b5edbffd262e699c862fec1a03ed1ce6b3e27318f995cc68751e5e1b
+  issue_bucket: form behavior regression
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-won-t-open-image-in-photoshop-for-editing-1275
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-won-t-open-image-in-photoshop-for-editing-1275876
+  parent_title: Acrobat Pro won't open image in Photoshop for editing
+  report_title: Acrobat Pro won't open image in Photoshop for editing
+  report_text_excerpt: Acrobat Pro won't open image in Photoshop for editing So this just started this week. I'm running Acrobat version 2022.003.20258 on a mac (OS12.6). I open the Edit PDF sidebar, select the image in my pdf that needs to be edited, right click and select Edit Using... Photoshop....
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2022-10-28'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20258
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b1abfe44a9a6bbf52927e84dab387a1aa460808e3d6de0874642251793f25b19
+  title_dedup_sha256: e6d6e0c9a934ad88def04bf744e41932575331b304705c6c43e6f68959d35248
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-com-plug-in-crashing-outlook-1275578
+  product_id: adobe-acrobat-pro
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-com-plug-in-crashing-outlook-1275578
+  parent_title: Acrobat Com Plug In Crashing Outlook
+  report_title: Acrobat Com Plug In Crashing Outlook
+  report_text_excerpt: '...and then completely uninstalling and reinstalling Adobe DC via Creative Cloud and I am still having the issue. I really need to get this working as I need the conversion function to work so I can do my job! Help! I have Adobe version 2022.003.20258 and Outlook 365.'
+  captured_at: '2026-12-20T04:55:01Z'
+  source_date: '2022-10-19'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20258
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 65a4c9a6e5288ff776f57d40616fb681b289abc6877781b17133fb49243c8d2f
+  title_dedup_sha256: 0c40720a7964cfa2ce4d6bfead78272a05f315bb618b3eb9d0dc7b624ff0ab64
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-003-20284-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-version-2023-003-20284-1504426
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20284
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-version-2023-003-20284-1504426
+  parent_title: Adobe Acrobat Reader version 2023.003.20284
+  report_title: Adobe Acrobat Reader version 2023.003.20284
+  report_text_excerpt: Adobe Acrobat Reader version 2023.003.20284 Hello, in the new version of the program you cannot print pdf files, changing to the old gui solves the problem. Windows 10, HP 3015 printer. Has anyone had similar problems?
+  captured_at: '2026-12-20T05:08:58Z'
+  source_date: '2023-09-01'
+  target_release_date: '2023-08-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.003.20284
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c5cdea498ebad4d864bab44bf14ab831c05f3e84793a12dbba8b215a5b7a92f9
+  title_dedup_sha256: c5309dbf98abc093d95f0faa4ac0b8dcde2167a282837ff9b1a7c664843990d9
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-003-20269-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-mui-23-003-20269-corrupted-character
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20269
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-mui-23-003-20269-corrupted-characters-1504358
+  parent_title: Adobe Acrobat Reader MUI 23.003.20269 - corrupted characters
+  report_title: Adobe Acrobat Reader MUI 23.003.20269 - corrupted characters
+  report_text_excerpt: Adobe Acrobat Reader MUI 23.003.20269 - corrupted characters Hello, after update Adobe Acrobat Reader MUI to the latest version 23.003.20269 we have issues with notes created in some PDF file with tool Fill & Sign. Our default system language is 1029=Czech (čeština). When I...
+  captured_at: '2026-12-20T05:08:58Z'
+  source_date: '2023-08-18'
+  target_release_date: '2023-08-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.003.20269
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2f2091f9a585eaf7a455f237cba61b87635fa2a596ecffbb0eff65db725df59a
+  title_dedup_sha256: 32395b87c07105ef533b5459ea843d1456cf438b5196f70b6d212c06c8cfbad9
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-23-003-20269-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-updated-to-2023-003-20269-asian-language-fon
+  product_id: adobe-acrobat-reader
+  update_version: 23.003.20269
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-updated-to-2023-003-20269-asian-language-font-pack-stopped-working-1504388
+  parent_title: Adobe reader updated to 2023.003.20269, Asian Language font pack stopped working
+  report_title: Adobe reader updated to 2023.003.20269, Asian Language font pack stopped working
+  report_text_excerpt: Adobe reader updated to 2023.003.20269, Asian Language font pack stopped working if i install old version it works, but then updates straight away to 2023 version and stops working.
+  captured_at: '2026-12-20T05:08:58Z'
+  source_date: '2023-08-15'
+  target_release_date: '2023-08-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.003.20269
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8f8382c18635baaca09fdecf7cc50aa3b034d4e280df645ddea95066a0513ec3
+  title_dedup_sha256: d4957d767cb55a56dc1d7779e996ecefc909c674dd67175235e562386c03b163
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18596
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18596
+  parent_title: P-H3-Image (W4A8) completely ignores text prompts during image editing since v0.48.0
+  report_title: P-H3-Image (W4A8) completely ignores text prompts during image editing since v0.48.0
+  report_text_excerpt: P-H3-Image (W4A8) completely ignores text prompts during image editing since v0.48.0
+  captured_at: '2026-12-20T05:33:04Z'
+  source_date: '2026-12-20'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: P-H3-Image (W4A8) completely ignores text prompts during image editing since v0.48.0
+  excerpt_norm_sha256: 32e668bdafc263dce156a60ef0bab0630e205493f8539db901103cd356dd938d
+  title_dedup_sha256: ccf3d724b2a33a3adf79165cd643ff263b5dd077b4185ae484469d9333c6ca0f
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

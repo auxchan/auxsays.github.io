@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-19T14:21:21Z'
+  captured_at: '2026-12-20T04:55:01Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-19T14:21:21Z'
+  captured_at: '2026-12-20T04:55:01Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -707,7 +707,7 @@ reports:
   window_start: '2023-01-24'
   window_version: 22.003.20314
 - attribution_state: not_established
-  captured_at: '2026-11-29T02:42:45Z'
+  captured_at: '2026-12-20T04:55:01Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -726,6 +726,26 @@ reports:
   window_end: '2023-01-24'
   window_start: '2023-01-10'
   window_version: 22.003.20310
+- attribution_state: not_established
+  captured_at: '2026-12-20T04:55:01Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|22.003.20282|22.003.20282
+  report_date: '2022-12-05'
+  report_excerpt: All PDFs created with Acrobat 2020 will not print Hi All, Have discovered that I cannot
+    print any pdfs I create in Adobe Acrobat 2020; running on Windows 11 and using a Canon printer. Computer
+    is brand new with oodles of memory etc. I get a the message "A drawing error has...
+  report_id: adobe-acrobat-pro:38d942b01ee947ff
+  report_title: All PDFs created with Acrobat 2020 will not print
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/all-pdfs-created-with-acrobat-2020-will-not-print-1276915
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 22.003.20282
+  window_end: '2023-01-10'
+  window_start: '2022-11-17'
+  window_version: 22.003.20282
 - attribution_state: not_established
   captured_at: '2026-11-29T02:42:45Z'
   classification: recent_report
@@ -1922,6 +1942,26 @@ reports:
   window_end: '2025-08-11'
   window_start: '2025-07-17'
   window_version: 25.001.20577
+- attribution_state: not_established
+  captured_at: '2026-12-20T05:08:58Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|25.001.20476|25.001.20476
+  report_date: '2025-05-14'
+  report_excerpt: Cant Login to Google in Desktop/PC Acrobat Reader app Hi, i have a issue since some
+    time ago and contacted many times to support but they never fixed it. The issue is when i try to login
+    with my google account on PC never completes due a issue/hang of the app. The process:...
+  report_id: adobe-acrobat-reader:0e87b92caf63793e
+  report_title: Cant Login to Google in Desktop/PC Acrobat Reader app
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/cant-login-to-google-in-desktop-pc-acrobat-reader-app-1506669
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20476
+  window_end: '2025-06-02'
+  window_start: '2025-04-28'
+  window_version: 25.001.20476
 - attribution_state: not_established
   captured_at: '2026-11-27T08:45:06Z'
   classification: recent_report
