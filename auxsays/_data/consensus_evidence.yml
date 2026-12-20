@@ -169185,3 +169185,311 @@ evidence:
   title_dedup_sha256: 2958ac7a0c5ff3301c6bedd97fab052c4c4f79ba6255ba0a6fe9d63f378fbea8
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-organize-pages-stopped-working-adobe-acrobat-pro-dc-126952
+  product_id: adobe-acrobat-pro
+  update_version: 22.001.20085
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/organize-pages-stopped-working-adobe-acrobat-pro-dc-1269521
+  parent_title: Organize Pages stopped working Adobe Acrobat Pro DC
+  report_title: Organize Pages stopped working Adobe Acrobat Pro DC
+  report_text_excerpt: Organize Pages stopped working Adobe Acrobat Pro DC Organize Pages stopped working in Adobe Acrobat Pro DC. Version 2022.001.20085 The button on the right side of the screen opens the Organize Pages screen, but I no longer have the ability to drag and drop pages into a...
+  captured_at: '2026-12-20T19:58:27Z'
+  source_date: '2022-03-29'
+  target_release_date: '2022-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20085
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b01c7b35b629fae6d54c6162f40741fa4fa4f00380f5dcb750f6219c8e1bfdec
+  title_dedup_sha256: 3c7400597812a79de6b3fb9388d7c6288ce10fe46b3e9ff4489d79a3941f061a
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-2021-011-20039-crashing-randomly-1268
+  product_id: adobe-acrobat-pro
+  update_version: 21.011.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-2021-011-20039-crashing-randomly-1268313
+  parent_title: Adobe Acrobat Pro DC 2021.011.20039 crashing randomly
+  report_title: Adobe Acrobat Pro DC 2021.011.20039 crashing randomly
+  report_text_excerpt: Adobe Acrobat Pro DC 2021.011.20039 crashing randomly I have 20 different computers each with their own subscription to Adobe Acrobat Pro. Sometime in January Adobe on all of them started randomly crashing throughout the day. Sometimes it is 4 or 5 times a day, sometimes just...
+  captured_at: '2026-12-20T19:58:27Z'
+  source_date: '2022-02-20'
+  target_release_date: '2022-01-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.011.20039
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 942b5ec3d7210078edcd02a07aae9ee8a7f2096b31f3b8360beee29e1db5fd59
+  title_dedup_sha256: ad0562ef5ab8d3cd3b6ac471874a96f600e902b98475804ef00c6acfd17b637a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-standard-64-crashing-2021-011-20039-1266965
+  product_id: adobe-acrobat-pro
+  update_version: 21.011.20039
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-standard-64-crashing-2021-011-20039-1266965
+  parent_title: Acrobat DC Standard 64 Crashing 2021.011.20039
+  report_title: Acrobat DC Standard 64 Crashing 2021.011.20039
+  report_text_excerpt: Acrobat DC Standard 64 Crashing 2021.011.20039 Hi in one of our workstations Acrobat DC keeps crashing intermittently. The error reporting box initiates but crashes as well. I have attempted restarts, repairs & even uninstall & reinstall lates version. Need a fix as all this...
+  captured_at: '2026-12-20T19:58:27Z'
+  source_date: '2022-01-14'
+  target_release_date: '2022-01-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.011.20039
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: f8b82449fe0d2de95900aa85c4dcf41547d79816b430b67523e7981824559d4f
+  title_dedup_sha256: 80f3897c15de802f16515586e45dbd92269d1a75b2c9a70511fd0f0ef35a7fb8
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-003-20263-adobe-community-bug-report-https-community-adobe-com-questions-12-printing-bug-with-version-2022-003-20263-of-acrobat-reade
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20263
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/printing-bug-with-version-2022-003-20263-of-acrobat-reader-1526717
+  parent_title: Printing bug with Version 2022.003.20263 of Acrobat Reader
+  report_title: Printing bug with Version 2022.003.20263 of Acrobat Reader
+  report_text_excerpt: Printing bug with Version 2022.003.20263 of Acrobat Reader The attached pdf file (main.pdf) does not print properly using Adobe Acrobat Reader (version in subject line) under Windows 11 and Windows 10 (both desktops), but surprisingly, it is printed properly on my laptop...
+  captured_at: '2026-12-20T20:12:12Z'
+  source_date: '2022-11-02'
+  target_release_date: '2022-10-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20263
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 08393b1103416e95a731fc47df679b30bc4e20fd6a314897615bbe9fa334ebd4
+  title_dedup_sha256: 8e572313d86484a28b393a18ba013280ea481f148b78b586a2df2effb07582cb
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-12-problem-opening-pdf-files-from-url-trusted-location-share
+  product_id: adobe-acrobat-reader
+  update_version: 22.003.20258
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/problem-opening-pdf-files-from-url-trusted-location-sharepoint-1526836
+  parent_title: Problem opening PDF files from URL trusted location (Sharepoint)
+  report_title: Problem opening PDF files from URL trusted location (Sharepoint)
+  report_text_excerpt: '...deactivate the Sandbox protection in Adobe Reader i''m able to open the file with no error. With sandbox protection on and even with sharepoint added to the privilleged locations it fails to open the file. Continious Release version 2022.003.20258 of Acrobat Reader Any ideas...'
+  captured_at: '2026-12-20T20:12:12Z'
+  source_date: '2022-11-28'
+  target_release_date: '2022-10-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.003.20258
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 60581ee4c1a646d5dcaa6a6978abf3035635ee38998f1d6af7d97b87bfde0947
+  title_dedup_sha256: afca4b6d2963cfe2d5c2a29175c870b840628480023654049be0fbda968f07db
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639322
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639322
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Additional workarounds confirmed on the same system (Windows 11 25H2, RTX 5060, driver 621.47, Chrome 158.0.8127.89): - chrome://settings/system -> disable "Use graphics acceleration when available" also makes the video render normally. - Launching with --use-angle=d3d11-warp...'
+  captured_at: '2026-12-20T21:11:23Z'
+  source_date: '2026-12-19T18:21:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...nal workarounds confirmed on the same system (Windows 11 25H2, RTX 5060, driver 621.47, Chrome 158.0.8127.89): - chrome://settings/system -> disable "Use graphics ac...'
+  excerpt_norm_sha256: e564d428e8215d7a4b8737dfab51402072d70d50c562e914268e79e00784351c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639318
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639318
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX Video / HDR display: Chromium videos over-bright, oversaturated and blurry (RTX 5060, driver 621.47) Windows 11 25H2 (26200.9457), NVIDIA GeForce RTX 5060, driver 621.47 (32.0.16.2147), display GB24R1 2560x1440@150Hz, Chrome 158.0.8127.89 64-bit. With Windows HDR enabled,...'
+  captured_at: '2026-12-20T21:11:23Z'
+  source_date: '2026-12-19T17:43:00Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...isplay: Chromium videos over-bright, oversaturated and blurry (RTX 5060, driver 621.47) Windows 11 25H2 (26200.9457), NVIDIA GeForce RTX 5060, driver 621.47 (32.0.16...'
+  excerpt_norm_sha256: c1f815430b2dcc5659d91cf018b297d0ade85ce05a91b44676549b1bf45b9ac8
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639322
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639322
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Additional workarounds confirmed on the same system (Windows 11 25H2, RTX 5060, driver 621.47, Chrome 158.0.8127.89): - chrome://settings/system -> disable "Use graphics acceleration when available" also makes the video render normally. - Launching with --use-angle=d3d11-warp...'
+  captured_at: '2026-12-20T21:12:32Z'
+  source_date: '2026-12-19T18:21:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...nal workarounds confirmed on the same system (Windows 11 25H2, RTX 5060, driver 621.47, Chrome 158.0.8127.89): - chrome://settings/system -> disable "Use graphics ac...'
+  excerpt_norm_sha256: e564d428e8215d7a4b8737dfab51402072d70d50c562e914268e79e00784351c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639318
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639318
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'RTX Video / HDR display: Chromium videos over-bright, oversaturated and blurry (RTX 5060, driver 621.47) Windows 11 25H2 (26200.9457), NVIDIA GeForce RTX 5060, driver 621.47 (32.0.16.2147), display GB24R1 2560x1440@150Hz, Chrome 158.0.8127.89 64-bit. With Windows HDR enabled,...'
+  captured_at: '2026-12-20T21:12:32Z'
+  source_date: '2026-12-19T17:43:00Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...isplay: Chromium videos over-bright, oversaturated and blurry (RTX 5060, driver 621.47) Windows 11 25H2 (26200.9457), NVIDIA GeForce RTX 5060, driver 621.47 (32.0.16...'
+  excerpt_norm_sha256: c1f815430b2dcc5659d91cf018b297d0ade85ce05a91b44676549b1bf45b9ac8
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14356
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14356
+  parent_title: HDR colours are labelled differently in the MKV and HEVC metadata when recording with NVENC
+  report_title: HDR colours are labelled differently in the MKV and HEVC metadata when recording with NVENC
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 (64-bit, Windows) ### OBS Studio Log URL https://obsproject.com/logs/TmYyKPr1ve6aMzc5 ### OBS Studio Crash Log URL _No response_ ### Expected Behavior I use OBS pretty much every day'
+  captured_at: '2026-12-20T21:18:17Z'
+  source_date: '2026-12-20'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: b91b224f1b970ff35a0814a8004f5c893cb9185bae6977c1c0a7ccf284c70445
+  title_dedup_sha256: e9cc94d85a6a9cdf6734fb59c2546290112e456f89b75f52ca55e58d96932284
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
