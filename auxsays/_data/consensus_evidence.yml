@@ -167775,3 +167775,188 @@ evidence:
   title_dedup_sha256: ccf3d724b2a33a3adf79165cd643ff263b5dd077b4185ae484469d9333c6ca0f
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-25-001-20438-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-25-1-update-fails-1301690
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20438
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-25-1-update-fails-1301690
+  parent_title: Acrobat 25.1 update Fails
+  report_title: Acrobat 25.1 update Fails
+  report_text_excerpt: Acrobat 25.1 update Fails Acrobat 25.1 shows as an update in Creative Clud desktop app. Update fails after running through progress. Currently running Acrobat 2025.001.20438 OSX Sequioa 15.4. Mac Studio M1
+  captured_at: '2026-12-20T10:57:04Z'
+  source_date: '2025-04-14'
+  target_release_date: '2025-03-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20438
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 385d5d994b2a1778c9134209b1780322dc3a499669bdf84435b1fd17e82e60e0
+  title_dedup_sha256: 5a45aa0aa29b0b982534528c6aa6934161aa1659ea4950e92df1b1130acd9d73
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-an-internal-error-occured-1274478
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/an-internal-error-occured-1274478
+  parent_title: An internal error occured.
+  report_title: An internal error occured.
+  report_text_excerpt: An internal error occured. Hello, I am on Windows 11 version 10.0.22000 Build 22000. My Adobe Acrobat version is 2022.002.20212. Whenever I click on or group select a/ a number of pdf file(s), I got the "An internal error occured" error message. I therefore cannot perform...
+  captured_at: '2026-12-20T10:57:04Z'
+  source_date: '2022-09-14'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.002.20212
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 794020752300438ca96b2f79f6a45ae5a476e2a79209c364a538d024f8a4c8e4
+  title_dedup_sha256: b9b57c41479b8c9c9f10c83a62d406efce32958d5e69267d73ca6e14e3b62536
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-freezes-when-filling-out-form-1275088
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20212
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-freezes-when-filling-out-form-1275088
+  parent_title: Acrobat DC freezes when filling out form
+  report_title: Acrobat DC freezes when filling out form
+  report_text_excerpt: Acrobat DC freezes when filling out form I am using Adobe Acrobat DC Version 2022.002.20212 on Windows 11 Build 25211.1001 When I open any PDF and attempt to enter text into a text field or sign, the entire program freezes. Moving the window results in multiple copies of the...
+  captured_at: '2026-12-20T10:57:04Z'
+  source_date: '2022-10-04'
+  target_release_date: '2022-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.002.20212
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ad87cdadee83e843e1ceb8f887ef82237729e2bc6f28eda17140363b410bf871
+  title_dedup_sha256: c3fb63492fd272da629b8fd89169e08c11b2a8d85f14870bbe4d1d579f06e464
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-002-20191-adobe-community-bug-report-https-community-adobe-com-questions-9-scanning-in-adobe-acrobat-pro-dc-continuous-release-2022-0
+  product_id: adobe-acrobat-pro
+  update_version: 22.002.20191
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/scanning-in-adobe-acrobat-pro-dc-continuous-release-2022-002-20191-1274147
+  parent_title: Scanning in Adobe Acrobat Pro DC Continuous Release 2022.002.20191
+  report_title: Scanning in Adobe Acrobat Pro DC Continuous Release 2022.002.20191
+  report_text_excerpt: Scanning in Adobe Acrobat Pro DC Continuous Release 2022.002.20191 I recently upgraded my iMac desktop to Monterey OS 12.5.1. This change resulted in my no longer being able to use Adobe Acrobat Pro 11.0.23, an application that interacted well with my Canon MG8220...
+  captured_at: '2026-12-20T10:57:04Z'
+  source_date: '2022-09-03'
+  target_release_date: '2022-08-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.002.20191
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a28cc1aaf7040c23dc1641e562aae7bb482f064e6a1eef62a25234c1e6159a94
+  title_dedup_sha256: 061325fb109c12ea1efa0dc5f690b4a194be59e011c59818e7fa8edb5d65f12f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6086970-suddenly-unable-to-join-any-team-meeti
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6086970/suddenly-unable-to-join-any-team-meetings-even-my
+  parent_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_title: Suddenly unable to join any Team meetings, even my own - Microsoft Q&A
+  report_text_excerpt: Suddenly unable to join any Team meetings, even my own On Friday last week Teams worked as it should and I joined meetings without any problems. Today (Monday) I tried joining a colleague's meeting this morning and was unable to. I then tried joining a meeting I had created,...
+  captured_at: '2026-12-20T11:28:24Z'
+  source_date: '2026-11-30'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8955ed37adb19f203e24da0fce38070514b54c6adf68489b16ca535162f6e7eb
+  title_dedup_sha256: cd2247c8348fd5d9f9d001a45e66af8563a1502ca59ed4bee59254bde1da1177
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-windows-11-26300-10253-bluetooth-no-soun
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  parent_title: Windows 11 26300.10253 - Bluetooth No Sound from connected Amps
+  report_title: Windows 11 26300.10253 - Bluetooth No Sound from connected Amps
+  report_text_excerpt: Windows 11 26300.10253 - Bluetooth No Sound from connected Amps I have two Amps able to connect to Windows via Bluetooth and neither will produce sound. One use to work fine (DENON PMA-60) but now will not work.I have deleted it, re-connected all looks fine but there is no...
+  captured_at: '2026-12-20T11:38:58Z'
+  source_date: '2026-12-19'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio regression
+  workflow_area: audio
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: techcommunity_windows_sitemap
+  excerpt_norm_sha256: 0123c84dc38d63fa4713a496ec2e878ad0c099f50e7e155c2e88ed95e711198c
+  title_dedup_sha256: 9cf15c66c2e07d6b2bd896c673fb1b9987e604449e86922f1cfa164644dd635d
+  issue_bucket: audio regression
+  facts_rule_version: v1
