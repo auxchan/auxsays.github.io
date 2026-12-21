@@ -17,8 +17,8 @@ update_version: Code scanning webhook for completed SARIF uploads
 update_logo_text: GIT
 update_published_at: '2026-12-14T18:03:52Z'
 update_last_checked: '2026-12-14T18:52:27Z'
-source_last_checked: '2026-12-14T18:52:27Z'
-official_body_last_checked: '2026-12-14T18:52:27Z'
+source_last_checked: '2026-12-21T16:18:23Z'
+official_body_last_checked: '2026-12-21T16:18:23Z'
 record_last_updated: '2026-12-14T18:52:27Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -78,6 +78,11 @@ official_sources: []
 official_source_attempts:
 - at: '2026-12-14T18:52:27Z'
   url: https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-21T16:18:23Z'
+  url: https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/
   status: captured-from-rss-feed
   body_captured: true
   checksums_captured: false
