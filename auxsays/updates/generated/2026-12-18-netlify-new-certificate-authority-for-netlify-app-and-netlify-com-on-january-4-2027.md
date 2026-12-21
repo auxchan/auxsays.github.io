@@ -18,9 +18,9 @@ update_version: New certificate authority for netlify.app and netlify.com on Jan
 update_logo_text: NET
 update_published_at: '2026-12-18T00:00:00Z'
 update_last_checked: '2026-12-18T23:09:45Z'
-source_last_checked: '2026-12-21T16:18:48Z'
-official_body_last_checked: '2026-12-21T16:18:48Z'
-record_last_updated: '2026-12-18T23:09:45Z'
+source_last_checked: '2026-12-21T22:26:20Z'
+official_body_last_checked: '2026-12-21T22:26:20Z'
+record_last_updated: '2026-12-21T22:26:20Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -72,11 +72,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-20T13:30:25Z'
-  url: https://www.netlify.com/changelog/netlify-app-certificate-authority-change/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-20T19:35:01Z'
   url: https://www.netlify.com/changelog/netlify-app-certificate-authority-change/
   status: captured-from-official-html
@@ -93,6 +88,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-21T16:18:48Z'
+  url: https://www.netlify.com/changelog/netlify-app-certificate-authority-change/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-21T22:26:20Z'
   url: https://www.netlify.com/changelog/netlify-app-certificate-authority-change/
   status: captured-from-official-html
   body_captured: true
@@ -115,8 +115,9 @@ official_patch_notes_body: "← All changelog entries December 18, 2026 New cert
   \ accepts several PEM certificates in one string. Then flash the update to your devices.\n For curl and other scripts, remove\
   \ --cacert so that curl uses the system certificate store, or add the new roots to the file that you pass.\n\n If you have\
   \ questions, contact Netlify Support .\n\n\n Previous: December 17, 2026 Agent Runners can configure, troubleshoot, and\
-  \ manage more Follow the changelog Email\n\n The Netlify newsletter: a recap of the latest releases, AI updates, and community\
-  \ projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source UTM Term"
+  \ manage more Next: December 21, 2026 Claude Sonnet 5.6 and Claude Opus 5.6 now available in AI Gateway and Agent Runners\
+  \ Follow the changelog Email\n\n The Netlify newsletter: a recap of the latest releases, AI updates, and community projects.\n\
+  \n Email UTM Campaign UTM Content UTM Medium UTM Source UTM Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
