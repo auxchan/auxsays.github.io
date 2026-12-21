@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-20T19:58:27Z'
+  captured_at: '2026-12-21T13:32:58Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -966,6 +966,26 @@ reports:
   window_start: '2021-07-28'
   window_version: 21.005.20060
 - attribution_state: not_established
+  captured_at: '2026-12-21T13:32:58Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|21.001.20145|21.001.20145
+  report_date: '2021-03-26'
+  report_excerpt: Cannot save a document after it has been signed. When I try to save a document in acrobat
+    pro after signing it, it hangs. Saving other documents is no problem. Only a document where I have
+    added my signature. - Pro update performed -Mac version update performed. -Acrobat Pro...
+  report_id: adobe-acrobat-pro:e8b2a0dc1486b7b2
+  report_title: Cannot save a document after it has been signed.
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-save-a-document-after-it-has-been-signed-1258000
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 21.001.20145
+  window_end: '2021-05-11'
+  window_start: '2021-03-10'
+  window_version: 21.001.20145
+- attribution_state: not_established
   captured_at: '2026-11-30T15:59:29Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -986,7 +1006,7 @@ reports:
   window_start: '2021-02-15'
   window_version: 21.001.20138
 - attribution_state: not_established
-  captured_at: '2026-11-30T08:12:16Z'
+  captured_at: '2026-12-21T13:32:58Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2082,6 +2102,26 @@ reports:
   window_end: '2025-03-11'
   window_start: '2025-03-04'
   window_version: 25.001.20428
+- attribution_state: not_established
+  captured_at: '2026-12-21T13:44:47Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|24.005.20400|24.005.20400
+  report_date: '2025-02-12'
+  report_excerpt: Adobe Acrobat Reader crashes on Esc key Hi All, I am usin Windows 10 I used to be able
+    to close Full screen mode of Adobe Acrobat Reader, but lately it make it seem like the software shuts
+    off it even disappeares from the taskbar but it keeps running in the task manage....
+  report_id: adobe-acrobat-reader:ecd4bba5f0bc9b68
+  report_title: Adobe Acrobat Reader crashes on Esc key
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-crashes-on-esc-key-1506478
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.005.20400
+  window_end: '2025-02-18'
+  window_start: '2025-01-30'
+  window_version: 24.005.20400
 - attribution_state: not_established
   captured_at: '2026-12-18T20:07:07Z'
   classification: recent_report

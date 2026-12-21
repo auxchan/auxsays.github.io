@@ -169679,3 +169679,657 @@ evidence:
   title_dedup_sha256: 3c71f4b1964e1e6b89cb4bc04bab7b93faa8cd1dfa982f5512a2b87c37844871
   issue_bucket: install/update failure
   facts_rule_version: v1
+- id: acrobat-21-001-20140-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-update-acrobat-pro-for-windows-to-version-2021-0
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20140
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-update-acrobat-pro-for-windows-to-version-2021-001-20140-1256706
+  parent_title: unable to update acrobat pro for windows  to version 2021.001.20140
+  report_title: unable to update acrobat pro for windows  to version 2021.001.20140
+  report_text_excerpt: unable to update acrobat pro for windows to version 2021.001.20140 Hello, I don't succeed to update Acrobat Pro for Windows to version 2021.001.20140. I have an error message saying that the update is not possible because I have to close before all Acrobat pro file and close...
+  captured_at: '2026-12-21T13:32:58Z'
+  source_date: '2021-02-25'
+  target_release_date: '2021-02-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20140
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2794f71e95099ff11af62300adf7a5cf54c08e2a2b0a4d2d19843f2567eb4d44
+  title_dedup_sha256: 93b3db4c74e5edb2139cfb4c489d06b33f9a51ea873f47a5ed1ab108f8e80fe3
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-12-unable-to-update-acrobat-due-to-programs-running-1523129
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/unable-to-update-acrobat-due-to-programs-running-1523129
+  parent_title: Unable to update Acrobat due to programs running
+  report_title: Unable to update Acrobat due to programs running
+  report_text_excerpt: '...then finally "Prrogram Manager", whatever that is. I am on Adobe Acrobat Pro DC Version 2021.001.20138. I am on Windows 10 OS build 17763.1757. I''ve tried restarting my computer and the same issue persists. What can I do about this to get my issue resolved? This is on a...'
+  captured_at: '2026-12-21T13:32:58Z'
+  source_date: '2021-03-02'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20138
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 02dbcea08248b3b52a97363ad0147c5d6f3fc2ed134abf9b0a77ba78c518a59c
+  title_dedup_sha256: dceac3023a088d86210142ee256e400a86befc6d118032250b9fff0478b474a0
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-21-001-20135-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-create-portfolios-binders-and-convert-images-to
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20135
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-create-portfolios-binders-and-convert-images-to-pdf-s-after-11-feb-2021-update-1256132
+  parent_title: Unable to create portfolios/binders and convert images to PDF's after 11-Feb-2021 update
+  report_title: Unable to create portfolios/binders and convert images to PDF's after 11-Feb-2021 update
+  report_text_excerpt: '...do get a warning saying you do need Adobe Acrobat X to be able to view it, despite being Adobe Acrobat DC Continuous Release Version 2021.001.20135 Following are a few screenshots of what settings are used when attempting an image conversion and the merging of multiple PDFs...'
+  captured_at: '2026-12-21T13:32:58Z'
+  source_date: '2021-02-12'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20135
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 844f755c5f7aae32b5a3027c95ce5abc8c8a7705ac0ccb8cce347b0024b3ef2e
+  title_dedup_sha256: 8e6defeed76b61e3dd34911042e2234faee58c69534aec26fd2a743166a46954
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-20-001-30020-adobe-community-bug-report-https-community-adobe-com-questions-9-mac-acrobat-pro-2020-crashes-when-saving-after-signature-1
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30020
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/mac-acrobat-pro-2020-crashes-when-saving-after-signature-1257180
+  parent_title: Mac Acrobat Pro 2020 crashes when saving after signature
+  report_title: Mac Acrobat Pro 2020 crashes when saving after signature
+  report_text_excerpt: Mac Acrobat Pro 2020 crashes when saving after signature Hi all, I'm on a iMac (OS 11.2.2) using Acrobat 2020 Pro (version 2020.001.30020). Apparently I am up to date on my Acrobat version, as well as my MacOS. I have a problem where Adobe crashes (spinning wheel on Mac) every...
+  captured_at: '2026-12-21T13:32:58Z'
+  source_date: '2021-03-09'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30020
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: df32ae9704d1607a9b668fc50670d424dfef33a556500e8539c8e270d473d52a
+  title_dedup_sha256: f8e7465a4feac5436221bca44509530842749acfe7b9874ffd876d21279bfe27
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-20-001-30020-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-crashes-windows-10-by-exhausting-vi
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30020
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-crashes-windows-10-by-exhausting-virtual-memory-1259088
+  parent_title: Adobe Acrobat Pro 2020 Crashes Windows 10 By Exhausting Virtual Memory
+  report_title: Adobe Acrobat Pro 2020 Crashes Windows 10 By Exhausting Virtual Memory
+  report_text_excerpt: '...conclusively proves Acrobat is the cause of the problem. This machine has 32 GB of physical RAM. Running Windows 10 Pro version 2004, fully patched to OS Build 19041.867. Acrobat is version 2020.001.30020. How do I get the attention of Adobe Techj Support to start...'
+  captured_at: '2026-12-21T13:32:58Z'
+  source_date: '2021-04-25'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30020
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0dd54f381494e7a278664f6f61de1acf70ad26db3aa4b72a404ee3e2c56e3d3b
+  title_dedup_sha256: 81f643e3d41c81a8f65d6c390598c6fb81c05fb644721524c4b29729f59bbde6
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-12-slow-cad-layout-pdf-opening-in-adobe-26-003-22210-windows
+  product_id: adobe-acrobat-reader
+  update_version: 26.003.22210
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/slow-cad-layout-pdf-opening-in-adobe-26-003-22210-windows-11-26h2-1661103
+  parent_title: Slow CAD Layout PDF Opening in Adobe 26.003.22210 Windows 11 26H2
+  report_title: Slow CAD Layout PDF Opening in Adobe 26.003.22210 Windows 11 26H2
+  report_text_excerpt: 'Slow CAD Layout PDF Opening in Adobe 26.003.22210 Windows 11 26H2 Hi everyone :) 1. Issue Description Few of our users is experiencing severe performance issues when opening CAD-generated PDF layout drawings using Adobe Acrobat Reader. The symptoms include: Adobe Acrobat...'
+  captured_at: '2026-12-21T13:44:47Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 26.003.22210
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: beb27f420dc1509846135ffb374c3a0abacf258ddf37f9e3605116ebc53029c2
+  title_dedup_sha256: db6f631137ee59883a8ff004afc7fc707926f4b8446ee742288b71c90fa85684
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-22-001-20117-adobe-community-bug-report-https-community-adobe-com-questions-12-pdf-load-freezes-ie-11-with-adobe-acrobat-reader-reader-v
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20117
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/pdf-load-freezes-ie-11-with-adobe-acrobat-reader-reader-version-2022-001-20117-1525785
+  parent_title: PDF load freezes IE 11 with adobe acrobat reader (reader version 2022.001.20117)
+  report_title: PDF load freezes IE 11 with adobe acrobat reader (reader version 2022.001.20117)
+  report_text_excerpt: PDF load freezes IE 11 with adobe acrobat reader (reader version 2022.001.20117) Morning, Issue We are experiencing an issue across our server and pc estate where when viewing PDFs using internet explorer 11 with adobe acrobat reader (reader version 2022.001.20117) (IE plugin...
+  captured_at: '2026-12-21T13:44:47Z'
+  source_date: '2022-04-25'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20117
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b5692aaf66eded0bf106b9fafd4e9df8d057883876468a40b68b382ee9e5c1b7
+  title_dedup_sha256: 1266c74d006e45c3642445faf94b834fe9d35adcb89768cd1ee74d6cb6bfd17e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20117-adobe-community-bug-report-https-community-adobe-com-questions-12-microsoft-information-protection-plugin-broken-with-versi
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20117
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/microsoft-information-protection-plugin-broken-with-version-2022-001-20117-version-of-adobe-reader-1525808
+  parent_title: Microsoft Information Protection Plugin broken with version 2022.001.20117 version of Adobe Reader
+  report_title: Microsoft Information Protection Plugin broken with version 2022.001.20117 version of Adobe Reader
+  report_text_excerpt: Microsoft Information Protection Plugin broken with version 2022.001.20117 version of Adobe Reader Hi, when I install the latest version of Adobe Reader DC and later try to install the Microsoft Informatiom Protection Plugin it is not possible to install the plugin. The...
+  captured_at: '2026-12-21T13:44:47Z'
+  source_date: '2022-04-27'
+  target_release_date: '2022-04-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20117
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 49ba96f341bca4dc1d04f4add277cc642c733d014acf6caf14cb2ec697d88cfe
+  title_dedup_sha256: 645b58afa46d451e44fb5f1d61c97d514c8d03f04cd6d134f0769ca2135de7df
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6108854-question-6108854
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6108854/windows-11-26h2-windows-update-error-0x80072f8f-an
+  parent_title: 'Windows 11 26H2: Windows Update error 0x80072F8F and Schannel error 0x80090305 - Microsoft Q&A'
+  report_title: 'Windows 11 26H2: Windows Update error 0x80072F8F and Schannel error 0x80090305 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11 26H2: Windows Update error 0x80072F8F and Schannel error 0x80090305 - Microsoft Q&A Windows Update fails and Microsoft Store shows an initialization error on my Monster Abra A7 laptop. Both problems existed on Windows 11 Pro 22H2 and persisted after an in-place...'
+  captured_at: '2026-12-21T14:23:45Z'
+  source_date: '2026-12-20'
+  target_release_date: '2026-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9457'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9457'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9457'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1508796cdc2690c28753c9a98fe5645b81fb83ae5a91f8a79a48fb14991ef254
+  title_dedup_sha256: acd5999ba926f984c54578851d33f227dbc7c5021733b5d04aba49fb661f4026
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3633152
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3633152
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: Only fix is go back to 617.42
+  captured_at: '2026-12-21T14:37:31Z'
+  source_date: '2026-11-09T11:40:00Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: Only fix is go back to 617.42
+  excerpt_norm_sha256: b5b7a08bd6c4cdafa0be43b27b609c4c6528545faf62e10d032e6570556f0f8c
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3629971
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3629971
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: 'I''m experiencing similar issues and wanted to ask if you managed to find a solution... My specs: GPU: MSI RTX 5070 Ventus 3X OC 12GB CPU: AMD Ryzen 7 7800X3D Motherboard: ASUS TUF Gaming B650-PLUS WiFi NVIDIA driver: 617.42 Errors: LiveKernelEvent 141 — nvlddmkm.sys Minecraft...'
+  captured_at: '2026-12-21T14:37:31Z'
+  source_date: '2026-10-15T21:20:01Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...AMD Ryzen 7 7800X3D Motherboard: ASUS TUF Gaming B650-PLUS WiFi NVIDIA driver: 617.42 Errors: LiveKernelEvent 141 — nvlddmkm.sys Minecraft also crashed with BEX64 —...'
+  excerpt_norm_sha256: 6439371c3ae302c33e1b060a36bd5ab0a4640afa2962de8e609aaca5444dcd09
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3629651
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3629651
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: Yep im having an oddly similar issue. Whilst watching Netfilx its happened to me twice now, BSOD with a bunch of 153 errors in event viewer, then the second time it restarted the graphics driver without BSOD but still spitting out 153 errors. The only change I can think of is...
+  captured_at: '2026-12-21T14:37:31Z'
+  source_date: '2026-10-13T11:35:11Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ge I can think of is a new Windows update. I''ve tried the latest NVIDIA driver (617.42) but no change. I''ve just updated to Windows 11 26H2 26300.9457 see if that mak...'
+  excerpt_norm_sha256: f98cf23ebfc996f31cd98306eb2f1c18bc6af5c18db13ec4c5fd1539b50d381d
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639558
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3639558
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: I've just rolled back to 617.42 (DDU Safe Mode) as advised when loading up Stalker 2. My PC is so much faster at everything, from loading into Windows to viewing email in OWA. Whatever the extra 50MB on the newer driver versions update does, it doesn't help performance in...
+  captured_at: '2026-12-21T14:37:31Z'
+  source_date: '2026-12-21T08:35:47Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: I've just rolled back to 617.42 (DDU Safe Mode) as advised when loading up Stalker 2. My PC is so much faster...
+  excerpt_norm_sha256: 08c0a407a9f8bc407e1de9fc1c6525f70becacd003e31c285e4d938e950b5edd
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3628684
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3628684
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD System: - NVIDIA GeForce RTX 5070, 12 GB; driver 616.92 (32.0.16.1692) - AMD Ryzen 7 9700X; Windows 11 Pro build 26200 - AMD Radeon integrated graphics also installed - Monitor model, connection,...'
+  captured_at: '2026-12-21T14:37:31Z'
+  source_date: '2026-10-08T14:21:21Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD System: - NVIDIA GeFor...'
+  excerpt_norm_sha256: d8c1c34a178c2c409f2e0d8d12ea298bef799e7350f86205e0da75d6b7cedc09
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3630081
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3630081
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: Similar issue w/ Bugcheck 141. I seem to get it almost every night at 8 pmish. That or if i update to the latest driver above 610.88 and it happens when windows loads the login screen and the driver permacrashes and all i see is a black screen. Its 141 then...
+  captured_at: '2026-12-21T14:37:31Z'
+  source_date: '2026-10-16T23:41:49Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...t almost every night at 8 pmish. That or if i update to the latest driver above 610.88 and it happens when windows loads the login screen and the driver permacrashes...'
+  excerpt_norm_sha256: 4a80069715de486172f773e6c03769eb96f38c5660d50c3d6a2d1cc62b0514fe
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3633152
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3633152
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: Only fix is go back to 617.42
+  captured_at: '2026-12-21T14:38:22Z'
+  source_date: '2026-11-09T11:40:00Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: Only fix is go back to 617.42
+  excerpt_norm_sha256: b5b7a08bd6c4cdafa0be43b27b609c4c6528545faf62e10d032e6570556f0f8c
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3629971
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3629971
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: 'I''m experiencing similar issues and wanted to ask if you managed to find a solution... My specs: GPU: MSI RTX 5070 Ventus 3X OC 12GB CPU: AMD Ryzen 7 7800X3D Motherboard: ASUS TUF Gaming B650-PLUS WiFi NVIDIA driver: 617.42 Errors: LiveKernelEvent 141 — nvlddmkm.sys Minecraft...'
+  captured_at: '2026-12-21T14:38:22Z'
+  source_date: '2026-10-15T21:20:01Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...AMD Ryzen 7 7800X3D Motherboard: ASUS TUF Gaming B650-PLUS WiFi NVIDIA driver: 617.42 Errors: LiveKernelEvent 141 — nvlddmkm.sys Minecraft also crashed with BEX64 —...'
+  excerpt_norm_sha256: 6439371c3ae302c33e1b060a36bd5ab0a4640afa2962de8e609aaca5444dcd09
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3629651
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3629651
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: Yep im having an oddly similar issue. Whilst watching Netfilx its happened to me twice now, BSOD with a bunch of 153 errors in event viewer, then the second time it restarted the graphics driver without BSOD but still spitting out 153 errors. The only change I can think of is...
+  captured_at: '2026-12-21T14:38:22Z'
+  source_date: '2026-10-13T11:35:11Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ge I can think of is a new Windows update. I''ve tried the latest NVIDIA driver (617.42) but no change. I''ve just updated to Windows 11 26H2 26300.9457 see if that mak...'
+  excerpt_norm_sha256: f98cf23ebfc996f31cd98306eb2f1c18bc6af5c18db13ec4c5fd1539b50d381d
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639558
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593258/geforce-grd-62140-feedback-thread-released-112426/?comment=3639558
+  parent_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_title: GeForce GRD 621.40 Feedback Thread (Released 11/24/26)
+  report_text_excerpt: I've just rolled back to 617.42 (DDU Safe Mode) as advised when loading up Stalker 2. My PC is so much faster at everything, from loading into Windows to viewing email in OWA. Whatever the extra 50MB on the newer driver versions update does, it doesn't help performance in...
+  captured_at: '2026-12-21T14:38:22Z'
+  source_date: '2026-12-21T08:35:47Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: I've just rolled back to 617.42 (DDU Safe Mode) as advised when loading up Stalker 2. My PC is so much faster...
+  excerpt_norm_sha256: 08c0a407a9f8bc407e1de9fc1c6525f70becacd003e31c285e4d938e950b5edd
+  title_dedup_sha256: fa1fdb81d0576f500cc1222b95ecdbe00b2d4791d89f902cce9ee2a4ed94a21a
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3628684
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3628684
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD System: - NVIDIA GeForce RTX 5070, 12 GB; driver 616.92 (32.0.16.1692) - AMD Ryzen 7 9700X; Windows 11 Pro build 26200 - AMD Radeon integrated graphics also installed - Monitor model, connection,...'
+  captured_at: '2026-12-21T14:38:22Z'
+  source_date: '2026-10-08T14:21:21Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD System: - NVIDIA GeFor...'
+  excerpt_norm_sha256: d8c1c34a178c2c409f2e0d8d12ea298bef799e7350f86205e0da75d6b7cedc09
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3630081
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591609/rtx-5070-61692-netflix-black-screen-livekernelevent-141-and-0xd1-bsod/?comment=3630081
+  parent_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_title: 'RTX 5070 / 616.92: Netflix black screen, LiveKernelEvent 141 and 0xD1 BSOD'
+  report_text_excerpt: Similar issue w/ Bugcheck 141. I seem to get it almost every night at 8 pmish. That or if i update to the latest driver above 610.88 and it happens when windows loads the login screen and the driver permacrashes and all i see is a black screen. Its 141 then...
+  captured_at: '2026-12-21T14:38:22Z'
+  source_date: '2026-10-16T23:41:49Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...t almost every night at 8 pmish. That or if i update to the latest driver above 610.88 and it happens when windows loads the login screen and the driver permacrashes...'
+  excerpt_norm_sha256: 4a80069715de486172f773e6c03769eb96f38c5660d50c3d6a2d1cc62b0514fe
+  title_dedup_sha256: c055c9e99853b997b2c96a77505554ded36a36de2a776aca4829a542ee8dbf08
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
