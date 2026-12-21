@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-20T16:04:44Z'
+  captured_at: '2026-12-21T05:32:27Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-20T16:04:44Z'
+  captured_at: '2026-12-21T05:32:27Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -446,6 +446,26 @@ reports:
   window_start: '2025-10-17'
   window_version: 25.001.20813
 - attribution_state: not_established
+  captured_at: '2026-12-21T05:32:27Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20531|25.001.20531
+  report_date: '2025-06-27'
+  report_excerpt: Acrobat Pro won't print Worked fine a couple of days ago but now says can't print and
+    sends me to Help page. Tried everything there. Acrobat Pro Continuous Release v 2024. 005.20400 Unified
+    Version on Mac Sequoia 15.5. Will print if "print as image" is selected. Creative cloud...
+  report_id: adobe-acrobat-pro:e99f95252e58c4ab
+  report_title: Acrobat Pro won't print
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-won-t-print-1303169
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20531
+  window_end: '2025-07-08'
+  window_start: '2025-06-10'
+  window_version: 25.001.20531
+- attribution_state: not_established
   captured_at: '2026-12-17T03:46:44Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
@@ -486,11 +506,11 @@ reports:
   window_start: '2025-04-15'
   window_version: 25.001.20458
 - attribution_state: not_established
-  captured_at: '2026-12-06T07:27:37Z'
+  captured_at: '2026-12-21T05:32:27Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|24.005.20320|24.005.20320
+  release_window_key: adobe-acrobat-pro|24.005.20400|24.005.20400
   report_date: '2025-02-09'
   report_excerpt: acrobat pro crashing within ~5 seconsds of opening a downloaded document with other
     pdf, i have no problems. now, here's what's baffling me, on win 10 version 22H2 (build 19045.5440)
@@ -501,10 +521,10 @@ reports:
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-pro-crashing-within-5-seconsds-of-opening-a-downloaded-document-1300155
   strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 24.005.20320
+  window_build: 24.005.20400
   window_end: '2025-02-18'
-  window_start: '2024-12-10'
-  window_version: 24.005.20320
+  window_start: '2025-01-30'
+  window_version: 24.005.20400
 - attribution_state: not_established
   captured_at: '2026-12-16T20:20:12Z'
   classification: recent_report
@@ -687,7 +707,7 @@ reports:
   window_start: '2023-02-16'
   window_version: 22.003.20322
 - attribution_state: not_established
-  captured_at: '2026-11-30T08:12:16Z'
+  captured_at: '2026-12-21T05:32:27Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -886,7 +906,7 @@ reports:
   window_start: '2022-04-12'
   window_version: 22.001.20117
 - attribution_state: not_established
-  captured_at: '2026-11-30T08:12:16Z'
+  captured_at: '2026-12-21T05:32:27Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true

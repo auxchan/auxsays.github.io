@@ -169493,3 +169493,189 @@ evidence:
   title_dedup_sha256: e9cc94d85a6a9cdf6734fb59c2546290112e456f89b75f52ca55e58d96932284
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: acrobat-24-005-20400-adobe-community-bug-report-https-community-adobe-com-questions-9-pdf-protection-fails-to-allow-selected-rights-1300314
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20400
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/pdf-protection-fails-to-allow-selected-rights-1300314
+  parent_title: PDF protection fails to allow selected rights
+  report_title: PDF protection fails to allow selected rights
+  report_text_excerpt: PDF protection fails to allow selected rights On MacOS Acrobat Pro 2024.005.20400, I can no longer delete and insert pages on duly password-protected PDFs (we want to protect the pages' content but leaving everything else possible). It says "operation not allowed" and then...
+  captured_at: '2026-12-21T05:32:27Z'
+  source_date: '2025-02-14'
+  target_release_date: '2025-01-30'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20400
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 19e2eb9870e1cb54f8d6c5d816cae75dec45588453c18f3452550ec88624eb28
+  title_dedup_sha256: 1071432af3a426a00e382493180fb06786d1c82ee5bc2bb338f3d21f7350c0bd
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-005-20400-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-keeps-crashing-1300420
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20400
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-keeps-crashing-1300420
+  parent_title: Acrobat Keeps Crashing
+  report_title: Acrobat Keeps Crashing
+  report_text_excerpt: 'Acrobat Keeps Crashing I work in prepress. MacOS Monterey: Vs 12.6.2 (cant update because of other programs that are almost obsolete) Acrobat DC: Vs 2024.005.20400 Seems like EVERY TIME I close a window, acrobat crashes... each time it crashes, the toolbar moves from the top...'
+  captured_at: '2026-12-21T05:32:27Z'
+  source_date: '2025-02-18'
+  target_release_date: '2025-01-30'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20400
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ec2d113d814de131d2bb8df2cbe470cb6ad3014686e63fd405ffa34aa9e851ec
+  title_dedup_sha256: 9287300c5790bfa9a68c20c366b295d73b48b3c98993e899d9598b0ff29c6493
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20169-adobe-community-bug-report-https-community-adobe-com-questions-12-registry-lockdown-dc-continuous-64-bit-version-2022-001-2
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20169
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/registry-lockdown-dc-continuous-64-bit-version-2022-001-20169-1526276
+  parent_title: Registry lockdown dc continuous 64 bit version 2022.001.20169
+  report_title: Registry lockdown dc continuous 64 bit version 2022.001.20169
+  report_text_excerpt: Registry lockdown dc continuous 64 bit version 2022.001.20169 I wish to lockdown my latest adobe reader dc continous to make it more secure. This worked fine with versions a few years ago. However all the registry paths to the lockable keys seem to have changed. for example:...
+  captured_at: '2026-12-21T05:45:27Z'
+  source_date: '2022-08-05'
+  target_release_date: '2022-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20169
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e6f2a5dc910aa2985eaeb0e0a8fc809d794d4b1d1eb0a4e47a7b2b5586ca8c6f
+  title_dedup_sha256: 8cfe3971f11d578661c6ddd6cac89e5aab8859e4eb1f30deb8a7eb235d0f7598
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-005-30362-adobe-community-bug-report-https-community-adobe-com-questions-12-crash-or-freeze-1526834
+  product_id: adobe-acrobat-reader
+  update_version: 20.005.30362
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/crash-or-freeze-1526834
+  parent_title: Crash or freeze
+  report_title: Crash or freeze
+  report_text_excerpt: Crash or freeze Auch in der Adobe Reader DC 2020.005.30362 (Classic Version) crascht der Adobe Reader, wenn man im Windows Explorer mehr als eine Datei auswählt und aus dem Kontext heraus Drucken wählt. Die Meldung "Adobe Acrobat Reader 2020 funktioniert nicht mehr" erscheint...
+  captured_at: '2026-12-21T05:45:27Z'
+  source_date: '2022-07-27'
+  target_release_date: '2022-07-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.005.30362
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 94f65999e9b0c08b9e7689687f9c450260162f23441a22b4bfb6c0f1c0e7433e
+  title_dedup_sha256: cb6e50227593cff2825c729120791afc60fef92defa51fb200cb271efcd3818c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-4gb-memory-leak-in-adobe-reader-dc-1526104
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/4gb-memory-leak-in-adobe-reader-dc-1526104
+  parent_title: 4GB Memory leak in Adobe Reader DC
+  report_title: 4GB Memory leak in Adobe Reader DC
+  report_text_excerpt: 4GB Memory leak in Adobe Reader DC ADOBE READER Version 2022.001.20142 (64-BIT), Windows 10 21H2 (OS Builld 19044.1806). I have had a few hangs and blank (black) screens recently, and thought it was an OS or Video Driver issue, but tonight, I had an "Out of memory" message, as...
+  captured_at: '2026-12-21T05:45:27Z'
+  source_date: '2022-07-03'
+  target_release_date: '2022-06-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2022.001.20142
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1d2303c7c00a46c76930d5278fd4780aab765a7e5103ba85577b1ad9a17c79f6
+  title_dedup_sha256: 1e5a59ccf48728d7e904f1337199ddb75ca4d47277286555abe2a8897ea29299
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-2022-001-20142-fails-to-install-1526048
+  product_id: adobe-acrobat-reader
+  update_version: 22.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-2022-001-20142-fails-to-install-1526048
+  parent_title: Acrobat Reader DC 2022-001-20142 fails to install
+  report_title: Acrobat Reader DC 2022-001-20142 fails to install
+  report_text_excerpt: Acrobat Reader DC 2022-001-20142 fails to install When trying to upgrade Acrobat Reader DC 2200120117 to version 2200120142, the upgrade fails to install.
+  captured_at: '2026-12-21T05:45:27Z'
+  source_date: '2022-06-21'
+  target_release_date: '2022-06-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '2200120142'
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: bc46b29c30e13b0fc6a4be43b20f6a14869afee746d6761be7b352855285b583
+  title_dedup_sha256: 3c71f4b1964e1e6b89cb4bc04bab7b93faa8cd1dfa982f5512a2b87c37844871
+  issue_bucket: install/update failure
+  facts_rule_version: v1
