@@ -17,8 +17,8 @@ update_version: Email notification fixes on github.com
 update_logo_text: GIT
 update_published_at: '2026-12-21T22:29:48Z'
 update_last_checked: '2026-12-22T03:21:00Z'
-source_last_checked: '2026-12-22T03:21:00Z'
-official_body_last_checked: '2026-12-22T03:21:00Z'
+source_last_checked: '2026-12-22T09:46:58Z'
+official_body_last_checked: '2026-12-22T09:46:58Z'
 record_last_updated: '2026-12-22T03:21:00Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -81,6 +81,11 @@ official_source_classification_note: Official vendor sources are classified befo
 official_sources: []
 official_source_attempts:
 - at: '2026-12-22T03:21:00Z'
+  url: https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-22T09:46:58Z'
   url: https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/
   status: captured-from-rss-feed
   body_captured: true

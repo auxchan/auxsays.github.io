@@ -17,8 +17,8 @@ update_version: Create multiple component mappings in Code Connect UI
 update_logo_text: FIG
 update_published_at: '2026-03-04T00:00:00.000Z'
 update_last_checked: '2026-07-23T19:48:26Z'
-source_last_checked: '2026-11-08T08:45:00Z'
-official_body_last_checked: '2026-11-08T08:45:00Z'
+source_last_checked: '2026-12-22T09:46:40Z'
+official_body_last_checked: '2026-12-22T09:46:40Z'
 record_last_updated: '2026-07-23T19:48:26Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -85,6 +85,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-08T08:45:00Z'
+  url: https://www.figma.com/release-notes/?title=multiple-component-mappings
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-22T09:46:40Z'
   url: https://www.figma.com/release-notes/?title=multiple-component-mappings
   status: captured-from-rss-feed
   body_captured: true
