@@ -18,9 +18,9 @@ update_version: Claude Sonnet 5.6 and Claude Opus 5.6 now available in AI Gatewa
 update_logo_text: NET
 update_published_at: '2026-12-21T00:00:00Z'
 update_last_checked: '2026-12-21T22:26:20Z'
-source_last_checked: '2026-12-21T22:26:20Z'
-official_body_last_checked: '2026-12-21T22:26:20Z'
-record_last_updated: '2026-12-21T22:26:20Z'
+source_last_checked: '2026-12-22T03:21:10Z'
+official_body_last_checked: '2026-12-22T03:21:10Z'
+record_last_updated: '2026-12-22T03:21:10Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -77,6 +77,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-22T03:21:10Z'
+  url: https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 21, 2026 Claude Sonnet 5.6 and Claude Opus 5.6 now available\
   \ in AI Gateway and Agent Runners ai gateway agent runners Anthropic’s Claude Sonnet 5.6 and Claude Opus 5.6 models are\
   \ now available through Netlify’s AI Gateway and Agent Runners with zero configuration required.\n\n\n Use the Anthropic\
@@ -90,9 +95,10 @@ official_patch_notes_body: "← All changelog entries December 21, 2026 Claude S
   };\">\n To use Claude Opus 5.6, set model to claude-opus-5-6 .\n\n\n Claude Sonnet 5.6 and Claude Opus 5.6 are also available\
   \ across Scheduled Functions, Background Functions, and Edge Functions. You get automatic access to Netlify’s caching, rate\
   \ limiting, and authentication infrastructure.\n\n\n Learn more in the AI Gateway documentation and Agent Runners documentation\
-  \ .\n\n\n Previous: December 18, 2026 New certificate authority for netlify.app and netlify.com on January 4, 2027 Follow\
-  \ the changelog Email\n\n The Netlify newsletter: a recap of the latest releases, AI updates, and community projects.\n\n\
-  \ Email UTM Campaign UTM Content UTM Medium UTM Source UTM Term"
+  \ .\n\n\n Previous: December 18, 2026 New certificate authority for netlify.app and netlify.com on January 4, 2027 Next:\
+  \ December 21, 2026 Team login protection for individual routes Follow the changelog Email\n\n The Netlify newsletter: a\
+  \ recap of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source\
+  \ UTM Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
