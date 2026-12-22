@@ -170925,3 +170925,675 @@ evidence:
   title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
   issue_bucket: sign in failure
   facts_rule_version: v1
+- id: acrobat-20-001-30005-adobe-community-bug-report-https-community-adobe-com-questions-9-acobat-pro-2020-pdf-maker-doesn-t-print-1252249
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30005
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acobat-pro-2020-pdf-maker-doesn-t-print-1252249
+  parent_title: 'Acobat Pro 2020 : PDF-Maker doesn''t print'
+  report_title: 'Acobat Pro 2020 : PDF-Maker doesn''t print'
+  report_text_excerpt: 'Acobat Pro 2020 : PDF-Maker doesn''t print System: Acrobat Pro 2020 (Release Classic) Version 2020.001.30005 Windows 10 / 2004, Build 19041.508 Problem description: In Microsoft Office 2010 and all other programs, Acrobat doesn''t ... create a PDF in MS-Office files with the...'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2020-10-08'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30005
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b60056c6b88a92aced7feb0eabf9837af4022fd6f7ab2f272353fa4a8f601623
+  title_dedup_sha256: 109f5e501274b095acf6ef50e8cb1286126dcbf8a780a32c005b8be12ed68ecd
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-since-last-week-acrobat-freezes-when-i-close-a-pdf-documen
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.21931
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/since-last-week-acrobat-freezes-when-i-close-a-pdf-document-1644236
+  parent_title: Since last week, Acrobat freezes when I close a PDF document
+  report_title: Since last week, Acrobat freezes when I close a PDF document
+  report_text_excerpt: '...document, but when I try to close the document, Acrobat freezes. This happens when closing the last open document and happens with every PDF document. I am using Adobe Acrobat Version 2026.002.21931 on a 2022 Mac Studio running Mac OS 26.6.2. I am attaching the Sample...'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2026-09-28'
+  target_release_date: '2026-09-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21931
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9ec3e681ec5341f7db46b885ad095bf8aa4d904bf8b3ecd54c4d8e8c926d52bf
+  title_dedup_sha256: 9553cd4a25f2fcded3913d65557554f4e3775e0f7893bff29af2e9487ec6cb09
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-intermittently-hangs-during-wia-network-scanning-o
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.21931
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-intermittently-hangs-during-wia-network-scanning-on-hp-mfp-3302fdw-1644718
+  parent_title: Acrobat intermittently hangs during WIA network scanning on HP MFP 3302fdw
+  report_title: Acrobat intermittently hangs during WIA network scanning on HP MFP 3302fdw
+  report_text_excerpt: 'Acrobat intermittently hangs during WIA network scanning on HP MFP 3302fdw Acrobat 2026.002.21931 intermittently hangs during WIA network scanning and retains scanner lock after cancellation Environment Application: Adobe Acrobat, Continuous Release Version: 2026.002.21931,...'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2026-10-01'
+  target_release_date: '2026-09-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21931
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9749f56d3cfca3fd1cc7ec974675c96cf5f98868acdb49fa9fd65f18d78490e7
+  title_dedup_sha256: bd9feddbd7edfd86be4cf084a67f5ef295359be5e0c53a5b6d733390853d9bca
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-671-indesign-pdf-is-corrupt-select-another-pdf-when-importin
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.21931
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-671/indesign-pdf-is-corrupt-select-another-pdf-when-importing-pdf-comments-into-indd-750-comments-1643668
+  parent_title: 'InDesign: "PDF is corrupt. Select another PDF." when importing PDF comments into INDD (~750 comments)'
+  report_title: 'InDesign: "PDF is corrupt. Select another PDF." when importing PDF comments into INDD (~750 comments)'
+  report_text_excerpt: '...Select another PDF." Environment InDesign version: 21.0 Acrobat / Reader version: 2026.002.21931 OS: Windows 11 What I''m trying to do Import the review comments (about 750) from a PDF into the original INDD file, using File > Import PDF Comments. What I''ve already...'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2026-09-24'
+  target_release_date: '2026-09-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.21931
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6531f92d33c777b15e55080ffba3c59df10972d59441d03457758a294488e91d
+  title_dedup_sha256: 8bb472393b17aa43a6b368c310d7295c2bda4d544809060987ea06fc2926a610
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-20-004-30006-adobe-community-bug-report-https-community-adobe-com-questions-9-drawing-markups-not-showing-up-when-exported-to-jpg-126187
+  product_id: adobe-acrobat-pro
+  update_version: 20.004.30006
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/drawing-markups-not-showing-up-when-exported-to-jpg-1261870
+  parent_title: Drawing Markups not showing up when exported to JPG
+  report_title: Drawing Markups not showing up when exported to JPG
+  report_text_excerpt: '...the relevant ones under the "Commenting" section and checked the Export PDF to > JPG settings and saw nothing relevant. User is on Acrobat Pro 2020 | 2020 Release (Classic) | Version 2020.004.30006 and the PDF has "Security Method: No Security" Any advice is welcomed.'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2021-07-23'
+  target_release_date: '2021-07-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.004.30006
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2baef768bbaf5e19d91a8553d3db3a80b26c09bfcda77cbd16875583795bae26
+  title_dedup_sha256: c8d1009933712ab5411bb75adc6e942fa971a1fb2306f5c4afae8eb4af088e3f
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-20-004-30006-adobe-community-bug-report-https-community-adobe-com-questions-9-pdf-postscript-print-problem-from-apple-computer-but-print
+  product_id: adobe-acrobat-pro
+  update_version: 20.004.30006
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/pdf-postscript-print-problem-from-apple-computer-but-prints-fine-from-iphone-1261974
+  parent_title: PDF postscript print problem from Apple computer, but prints fine from iPhone...
+  report_title: PDF postscript print problem from Apple computer, but prints fine from iPhone...
+  report_text_excerpt: '...prints fine from iPhone... Error message: "Unable to convert Postscript file" when printing a particular PDF to a HP printer. Workaround: Print the exact same PDF from my iPhone. So this is obviously an Adobe quirk. Someone please advise. Adobe Acrobat Pro 2020.004.30006...'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2021-07-28'
+  target_release_date: '2021-07-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.004.30006
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fa5078fe3a624b25b4741a7fdcb8865f887db93341c4c0d854bb2c2de255d7f1
+  title_dedup_sha256: f15310b1c5de94636e625acdd34b3c104997deef821af4b1186faef318de4881
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-005-20054-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-licensing-error-we-see-pop-up-in-our-rds-environment
+  product_id: adobe-acrobat-pro
+  update_version: 21.005.20054
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-licensing-error-we-see-pop-up-in-our-rds-environment-1269474
+  parent_title: Adobe licensing error we see pop up in our RDS environment.
+  report_title: Adobe licensing error we see pop up in our RDS environment.
+  report_text_excerpt: '...This occurs when trying to print to PDF from a third-party application. It happens randomly. From my search so far all I can find is an issue with AcroTray.exe and ending that process. But that''s not a great long-term fix. Windows Server 2016 Acrobat Version 2021.005.20054'
+  captured_at: '2026-12-22T00:30:02Z'
+  source_date: '2022-03-28'
+  target_release_date: '2021-06-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.005.20054
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0947a053d62186b94d64ac8e601976ed1831351534c1007bee482891e2ea4e64
+  title_dedup_sha256: 1c80bdfb2bbdebe817452ab5daac93d2c637aa95cc8fdb159310e9b44dd0a95b
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20145-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-2021-001-20145-32-bit-unable-to-combi
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20145
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-2021-001-20145-32-bit-unable-to-combine-files-1257980
+  parent_title: Adobe Acrobat Pro DC / 2021.001.20145 (32-bit) - Unable to combine files!!
+  report_title: Adobe Acrobat Pro DC / 2021.001.20145 (32-bit) - Unable to combine files!!
+  report_text_excerpt: Adobe Acrobat Pro DC / 2021.001.20145 (32-bit) - Unable to combine files!! Hey folks, Running into some troubles with Adobe Acrobat Pro DC and it's ability to combine files (or lack thereof). When combining any type of files, the Adobe Acrobat software will hang or give the...
+  captured_at: '2026-12-22T00:42:53Z'
+  source_date: '2021-03-26'
+  target_release_date: '2021-03-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20145
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 49e2a395df52f3367451d62e3faf922f90f819c5ba605a0d7be35dcc2e1eccf9
+  title_dedup_sha256: fe56fb71c036fc8390ecfe59cae02013e7f2f31d04acd6093e020040daad0d3a
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-9-clicking-mail-icon-causes-acrobat-reader-to-freeze-1257033
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/clicking-mail-icon-causes-acrobat-reader-to-freeze-1257033
+  parent_title: Clicking Mail Icon Causes Acrobat Reader to Freeze
+  report_title: Clicking Mail Icon Causes Acrobat Reader to Freeze
+  report_text_excerpt: Clicking Mail Icon Causes Acrobat Reader to Freeze Hello! We have a Citrix terminal server, and it has Adobe Acrobat Reader DC 2021.001.20142 installed. For the past couple of months, a couple users have had an issue emailing from Reader. When they click the Mail icon, the...
+  captured_at: '2026-12-22T00:42:53Z'
+  source_date: '2021-03-04'
+  target_release_date: '2021-02-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20142
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5457d4fe9e6c19585bdbc1e982f9967978dffd565eb2d6f351b59b32cc6f45a1
+  title_dedup_sha256: abef7228389e8203d790f9e521d442d730914cb35edbe64933a55f459d1f9deb
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-unable-to-update-acrobat-reader-1523617
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20142
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/unable-to-update-acrobat-reader-1523617
+  parent_title: Unable to update Acrobat Reader
+  report_title: Unable to update Acrobat Reader
+  report_text_excerpt: Unable to update Acrobat Reader Acrobat Reader Continuous Release Version 2021.001.20142. I am unable to update Adobe Acrobat Reader. I tried to uninstall several times. I ran AdobeAcroCleaner_DC2021.exe and rebooted and still was unable to uninstall or reinstall. I received...
+  captured_at: '2026-12-22T00:42:53Z'
+  source_date: '2021-05-03'
+  target_release_date: '2021-02-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20142
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8de29d787b32f5a86def943bd80a3ee9ed1a1983319761fd3d5fecce74c0e362
+  title_dedup_sha256: e712bd37ee42f61765319b0780dbc672aa3b35989037191395a2e7252217f19b
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-camera-too-dark-1283139
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-camera-too-dark/1283139
+  parent_title: Teams camera too dark
+  report_title: Teams camera too dark
+  report_text_excerpt: Teams camera too dark My teams camera is to dark and has wierd contrast. Camera works fine in other apps like Skype.Please let me know if there is any fix.
+  captured_at: '2026-12-22T01:05:06Z'
+  source_date: '2020-04-05'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 1eeef46a8176dcddf47511a9fe74b9add8485c5e1fd36083b72dcc2301b57595
+  title_dedup_sha256: b7270c6aa6513c25771051aae2f28d13ab9a37350e0ef0241710af3986214642
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14361
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14361
+  parent_title: 'win-wasapi: OBS crashes when including browser audio sources from "Application Audio Capture (BETA)"'
+  report_title: 'win-wasapi: OBS crashes when including browser audio sources from "Application Audio Capture (BETA)"'
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/llx27I6DivNwq5BD ### OBS Studio Crash Log URL _No response_ ### Expected Behavior `WASAPISource::ProcessCaptureData()` should safely'
+  captured_at: '2026-12-22T01:42:23Z'
+  source_date: '2026-12-22'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 45b3ef737c0ef4192746d9ae83eceb8c0cd878b6cbafd5056ee2cd8d8829ccc8
+  title_dedup_sha256: 20bad2e888965169b6981b77af049b8e3ea326aa4f6dc8139039c6b0915bf48a
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1
+- id: obs-studio-32-1-2-github-issue-14361
+  product_id: obs-studio
+  update_version: 32.1.2
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14361
+  parent_title: 'win-wasapi: OBS crashes when including browser audio sources from "Application Audio Capture (BETA)"'
+  report_title: 'win-wasapi: OBS crashes when including browser audio sources from "Application Audio Capture (BETA)"'
+  report_text_excerpt: c0000005`) reading address `0x0` inside `swresample-6.dll` (and `swresample-5.dll` on OBS 32.1.2) while capturing audio via **Application Audio Capture** (`wasapi_process_output_capture` / `[VIRTUAL_AUDIO_DEVICE_PROCESS_LOOPBACK]`), most commonly on browser processes (`chrome.exe
+  captured_at: '2026-12-22T01:56:06Z'
+  source_date: '2026-12-22'
+  patch_version_matched: true
+  matched_version: 32.1.2
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: audio mixer regression
+  workflow_area: audio mixer UI
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 9c2fda6b51d9ee57b1da6c7b9c8b56fb311d88a5890de5ef37285d0f137fb94c
+  title_dedup_sha256: 20bad2e888965169b6981b77af049b8e3ea326aa4f6dc8139039c6b0915bf48a
+  issue_bucket: audio mixer or routing issues
+  facts_rule_version: v1

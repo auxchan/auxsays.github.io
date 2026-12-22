@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-21T13:32:58Z'
+  captured_at: '2026-12-22T00:30:02Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2026-12-20T10:57:04Z'
+  captured_at: '2026-12-22T00:30:02Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -946,7 +946,7 @@ reports:
   window_start: '2022-03-09'
   window_version: 20.005.30314
 - attribution_state: not_established
-  captured_at: '2026-12-01T02:46:07Z'
+  captured_at: '2026-12-22T00:30:02Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1026,6 +1026,26 @@ reports:
   window_end: '2021-02-22'
   window_start: '2021-02-15'
   window_version: 21.001.20138
+- attribution_state: not_established
+  captured_at: '2026-12-22T00:30:02Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|20.013.20066|20.013.20066
+  report_date: '2020-12-02'
+  report_excerpt: Acrobat Autotag Form Fields not working I have a PDF form which I have added form fields
+    to. In order to make this fully accessible I need to tag the form fields and add these to the tag
+    structure. There is a function in Acrobat to do this under "Accessibility" called "Autotag...
+  report_id: adobe-acrobat-pro:a43b3d52cbf64357
+  report_title: Acrobat Autotag Form Fields not working
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-autotag-form-fields-not-working-1253941
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.013.20066
+  window_end: '2020-12-09'
+  window_start: '2020-11-23'
+  window_version: 20.013.20066
 - attribution_state: not_established
   captured_at: '2026-12-17T05:04:32Z'
   classification: recent_report
@@ -2303,7 +2323,7 @@ reports:
   window_start: '2023-07-11'
   window_version: 23.003.20244
 - attribution_state: not_established
-  captured_at: '2026-12-04T01:41:07Z'
+  captured_at: '2026-12-22T00:42:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2464,7 +2484,7 @@ reports:
   window_start: '2021-09-14'
   window_version: 21.007.20091
 - attribution_state: not_established
-  captured_at: '2026-12-02T11:24:19Z'
+  captured_at: '2026-12-22T00:42:53Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
