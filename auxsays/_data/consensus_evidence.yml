@@ -171597,3 +171597,344 @@ evidence:
   title_dedup_sha256: 20bad2e888965169b6981b77af049b8e3ea326aa4f6dc8139039c6b0915bf48a
   issue_bucket: audio mixer or routing issues
   facts_rule_version: v1
+- id: acrobat-24-004-20219-adobe-community-bug-report-https-community-adobe-com-questions-9-pdfs-crash-on-sequoia-15-1298447
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/pdfs-crash-on-sequoia-15-1298447
+  parent_title: PDFs crash on Sequoia 15
+  report_title: PDFs crash on Sequoia 15
+  report_text_excerpt: PDFs crash on Sequoia 15 Since updating my Mac to Sequoia 15.1, 2-3 seconds after opening some PDFs from my hard drive, they close abruptly. PDFs created after updating to 15.1 work fine. I uninstalled and reinstalled Adobe Acrobat Pro version. I now have 2024.004.20219. Still...
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2024-11-18'
+  target_release_date: '2024-10-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.004.20219
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8cb92d76f5896ce2f5fc046e29dfb7cde2eaaf29069f4e48f4464b657675680f
+  title_dedup_sha256: bccdd1cc8b266f96f9e72ad61f15b23495d8d5e0964dc77eff391e6b47cb0c2c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-004-20219-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-constantly-not-responding-on-mac-1298178
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-constantly-not-responding-on-mac-1298178
+  parent_title: Adobe Acrobat Constantly Not responding on MAC
+  report_title: Adobe Acrobat Constantly Not responding on MAC
+  report_text_excerpt: '...Acrobat Pro application which are going through the same issue. Acrobat Pro version : 2024.004.20219 Architecture : arm64 Processor: Apple M1 Pro MacOS : Ventura 13.7 Can you please help us look into this issue as it is causing a lot of trouble for our opertaors even...'
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2024-11-07'
+  target_release_date: '2024-10-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.004.20219
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d0f7fc6e62f43f9343d0080f22f6987738e9ec2aeb81d43eab85d391b641536d
+  title_dedup_sha256: 6a7bac4c26ed16ff38258f7d64964dc9a8300004f6cfd9d90534c8a52ee0306a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-001-30025-adobe-community-bug-report-https-community-adobe-com-questions-9-issue-signing-document-adobe-acrobat-pro-mac-1259785
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/issue-signing-document-adobe-acrobat-pro-mac-1259785
+  parent_title: Issue signing document adobe acrobat pro mac
+  report_title: Issue signing document adobe acrobat pro mac
+  report_text_excerpt: Issue signing document adobe acrobat pro mac Hi, I'm using Adobe Acrobat pro (version 2020.001.30025) on mac. Sometimes when I try to sign a document the software will crash. Anyone knows why it is doing that? And yes, I did look for update and it says that my software is up...
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2021-05-15'
+  target_release_date: '2021-05-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30025
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2ecf1a14ab48bb625f2c50bf077bc266750b67743ba4373a96aa8a59e1ae99ad
+  title_dedup_sha256: 0d5bf14be71729ca48e34b484408ee6c36f36b5db33e15c794baeb61db2709e6
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-crashes-when-saving-with-signature
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-crashes-when-saving-with-signature-1255969
+  parent_title: Adobe Acrobat Pro 2020 crashes when saving with signature
+  report_title: Adobe Acrobat Pro 2020 crashes when saving with signature
+  report_text_excerpt: Adobe Acrobat Pro 2020 crashes when saving with signature Whenever I try to save a PDF document after adding a signature it freezes and all I see is the rainbow wheel. The only way out is to force quit. I'm using Adobe Acrobat Pro 2020 2020.001.30018 and my OS is Big Sur 11.1....
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2021-02-08'
+  target_release_date: '2020-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30018
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 48e64f1cc48f90f54874f0c62b36851217a21ee5d9de2493070aa231a7a469b5
+  title_dedup_sha256: c7a2e0d23c7efacc2367138fe25f584e43a1825f7c308e0d1f4cafa594a02c2c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-freezes-completely-when-clicking-on
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-freezes-completely-when-clicking-on-save-1254210
+  parent_title: Adobe Acrobat Pro 2020 freezes completely when clicking on "save"
+  report_title: Adobe Acrobat Pro 2020 freezes completely when clicking on "save"
+  report_text_excerpt: '...bad and I''ve already lost important data due to this issue. I never know when I click on save if the program decides to stop working. Can anyone help me? I''ve updated to the last versioin and already deinstalled and reinstalled it completely. I have Version 2020.001.30018...'
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2020-12-09'
+  target_release_date: '2020-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30018
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1d103660814bf49e8323f7e225dc6cdbcde182a82d6a85c5df4837aa4e62c710
+  title_dedup_sha256: 0e3ca7972ab35763065e80a26971be1d004275f705446efbaae6d51d542cdb7f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-crashes-upon-save-after-signature-insertion-1254993
+  product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/crashes-upon-save-after-signature-insertion-1254993
+  parent_title: Crashes upon save after signature insertion
+  report_title: Crashes upon save after signature insertion
+  report_text_excerpt: Crashes upon save after signature insertion I am running Acrobat Pro 2020 version 2020.001.30018 (most current version per the software) on OS 11.0.1 Big Sur. I have had this problem numerous times with at least 5-6 different forms (for example, self-created from Word, IRS-...
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2021-01-11'
+  target_release_date: '2020-12-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30018
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 300a933be7cfd39038dec74f2fc4a1dc75685d5b6b8dcb441fccd988f0477766
+  title_dedup_sha256: ab8290dd940d432aeb6842d58c45774f081646e6b61db0b92624950c971478a6
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20067-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-2020-009-20067-on-macos-catalina-10-15-5-124861
+  product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-2020-009-20067-on-macos-catalina-10-15-5-1248616
+  parent_title: Acrobat DC 2020.009.20067 on MacOS Catalina 10.15.5
+  report_title: Acrobat DC 2020.009.20067 on MacOS Catalina 10.15.5
+  report_text_excerpt: Acrobat DC 2020.009.20067 on MacOS Catalina 10.15.5 Using Acrobat DC 2020.009.20067 on MacOS Catalina 10.15.5, when opening any PDF, Acrobat DC would hang, endlessly displaying "spinning beachball". This was as standard user on my MacBook Pro. On suspicion, I logged in as...
+  captured_at: '2026-12-22T06:57:36Z'
+  source_date: '2020-06-18'
+  target_release_date: '2020-06-02'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20067
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b918e67cb3bf3a314e2094a994a423b1fb74342052e8997d856b3e5b15d846f9
+  title_dedup_sha256: 425bb55770694d7d418f8721e9f9f6414b7c151900a18890689870bd5f94aa6a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20140-adobe-community-bug-report-https-community-adobe-com-questions-12-my-mac-big-sur-won-t-print-correctly-past-the-2nd-page-15
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/my-mac-big-sur-won-t-print-correctly-past-the-2nd-page-1523045
+  parent_title: My Mac (Big Sur) won't print correctly past the 2nd page
+  report_title: My Mac (Big Sur) won't print correctly past the 2nd page
+  report_text_excerpt: My Mac (Big Sur) won't print correctly past the 2nd page I recently updated my Mac to Big Sur (it is up to date as of today). I'm trying to print a 41 page document from Acrobat Reader DC (which is also up to date version 2021.001.20140). The first 2 pages print fine but then...
+  captured_at: '2026-12-22T07:09:33Z'
+  source_date: '2021-02-23'
+  target_release_date: '2021-02-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20140
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7fb8ea1baa52507c9409bbee73fae0ce57d4d24ede41021778d23652f96cff05
+  title_dedup_sha256: 45bd4e93734bd0231c77b912a6c6620beb80f4b11504818efffeed7d722e9884
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20138-adobe-community-bug-report-https-community-adobe-com-questions-12-unable-to-update-acrobat-due-to-programs-running-1523129
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/unable-to-update-acrobat-due-to-programs-running-1523129
+  parent_title: Unable to update Acrobat due to programs running
+  report_title: Unable to update Acrobat due to programs running
+  report_text_excerpt: '...then finally "Prrogram Manager", whatever that is. I am on Adobe Acrobat Pro DC Version 2021.001.20138. I am on Windows 10 OS build 17763.1757. I''ve tried restarting my computer and the same issue persists. What can I do about this to get my issue resolved? This is on a...'
+  captured_at: '2026-12-22T07:09:33Z'
+  source_date: '2021-03-02'
+  target_release_date: '2021-02-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20138
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 02dbcea08248b3b52a97363ad0147c5d6f3fc2ed134abf9b0a77ba78c518a59c
+  title_dedup_sha256: dceac3023a088d86210142ee256e400a86befc6d118032250b9fff0478b474a0
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639447
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594467/driver-62147-background-application-max-frame-rate-incorrectly-limits-foreground-games/?comment=3639447
+  parent_title: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games'
+  report_title: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games'
+  report_text_excerpt: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games Enabling Background Application Max Frame Rate globally in the NVIDIA App causes games to remain capped at the configured background frame rate even when they are actively running in the...'
+  captured_at: '2026-12-22T08:00:02Z'
+  source_date: '2026-12-20T14:12:13Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games Enab...'
+  excerpt_norm_sha256: c9fee0fd0b043b80e4641dff736d79c866e7467135d2b976d2e75956601ae212
+  title_dedup_sha256: 3b74069efe528fa3e10d0d0e65c85a006fa956cc05effd731734435a4cf02e18
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639447
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594467/driver-62147-background-application-max-frame-rate-incorrectly-limits-foreground-games/?comment=3639447
+  parent_title: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games'
+  report_title: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games'
+  report_text_excerpt: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games Enabling Background Application Max Frame Rate globally in the NVIDIA App causes games to remain capped at the configured background frame rate even when they are actively running in the...'
+  captured_at: '2026-12-22T08:00:49Z'
+  source_date: '2026-12-20T14:12:13Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games Enab...'
+  excerpt_norm_sha256: c9fee0fd0b043b80e4641dff736d79c866e7467135d2b976d2e75956601ae212
+  title_dedup_sha256: 3b74069efe528fa3e10d0d0e65c85a006fa956cc05effd731734435a4cf02e18
+  issue_bucket: performance or stutter
+  facts_rule_version: v1

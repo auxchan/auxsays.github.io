@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-21T14:36:43Z",
+    "at": "2026-12-22T07:59:26Z",
     "outcome": "ok",
-    "requests": 13
+    "requests": 10
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -111,6 +111,24 @@
           1768428759
         ]
       ]
+    },
+    "586563": {
+      "community_id": 39,
+      "community_slug": "studio-drivers",
+      "created": 1779883452,
+      "deferred": {
+        "first_deferred_at": "2026-12-22T07:59:26Z",
+        "queued_at": "2026-12-22T07:59:26Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "latest 610.47 Studio driver.",
+      "title_versions": [
+        "610.47"
+      ],
+      "window": []
     },
     "589999": {
       "community_id": 13,
@@ -241,7 +259,7 @@
         "first_deferred_at": "2026-12-21T14:36:43Z",
         "queued_at": "2026-12-21T14:36:43Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
@@ -334,7 +352,7 @@
         "first_deferred_at": "2026-12-21T14:36:43Z",
         "queued_at": "2026-12-21T14:36:43Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -458,7 +476,7 @@
         "first_deferred_at": "2026-12-21T14:36:43Z",
         "queued_at": "2026-12-21T14:36:43Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -540,12 +558,6 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
-      "deferred": {
-        "first_deferred_at": "2026-12-20T21:10:46Z",
-        "queued_at": "2026-12-20T21:10:46Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1797543441,
@@ -664,6 +676,12 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1791469281,
+      "deferred": {
+        "first_deferred_at": "2026-12-22T07:59:26Z",
+        "queued_at": "2026-12-22T07:59:26Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-21T14:37:15Z",
       "gap_reasons": [],
       "last_activity": 1797683492,
@@ -700,6 +718,12 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-22T07:59:26Z",
+        "queued_at": "2026-12-22T07:59:26Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1797473960,
@@ -825,7 +849,7 @@
         "first_deferred_at": "2026-12-21T14:36:43Z",
         "queued_at": "2026-12-21T14:36:43Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
@@ -1001,12 +1025,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-20T21:10:46Z",
-        "queued_at": "2026-12-20T21:10:46Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1287,6 +1305,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-22T07:59:26Z",
+        "queued_at": "2026-12-22T07:59:26Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1797842147,
@@ -1432,12 +1456,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
-      "deferred": {
-        "first_deferred_at": "2026-12-20T21:10:46Z",
-        "queued_at": "2026-12-20T21:10:46Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1467,7 +1485,7 @@
         "first_deferred_at": "2026-12-21T14:36:43Z",
         "queued_at": "2026-12-21T14:36:43Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
@@ -1613,12 +1631,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796523560,
-      "deferred": {
-        "first_deferred_at": "2026-12-20T21:10:46Z",
-        "queued_at": "2026-12-20T21:10:46Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
       "last_activity": 1796523560,
@@ -1670,6 +1682,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
+      "deferred": {
+        "first_deferred_at": "2026-12-22T07:59:26Z",
+        "queued_at": "2026-12-22T07:59:26Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
@@ -1683,21 +1701,20 @@
       "window": []
     },
     "594467": {
-      "community_id": 13,
-      "community_slug": "game-ready-drivers",
+      "community_id": 5,
+      "community_slug": "geforce-graphics-cards",
+      "coverage": [],
       "created": 1797775933,
-      "deferred": {
-        "first_deferred_at": "2026-12-20T21:10:46Z",
-        "queued_at": "2026-12-20T21:10:46Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
+      "first_read_at": "2026-12-22T08:00:02Z",
+      "gap_reasons": [],
+      "last_activity": 1797775933,
+      "last_read_at": "2026-12-22T08:00:02Z",
       "staff": false,
       "title": "[Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games",
       "title_versions": [
         "621.47"
       ],
+      "total_rows": 0,
       "window": []
     }
   }

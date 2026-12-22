@@ -5303,6 +5303,56 @@ rejections:
   first_seen: '2026-12-21'
   last_seen: '2026-12-21'
 - product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2020-desktop-crashes-when-optimizing-reducing-1254175
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2020-v20-001-30018-can-t-scan-from-a-samsung-m288x-1255925
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-desktop-version-sign-in-problem-1254947
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/beim-lesen-dieses-dokuments-ist-ein-problem-aufgetreten-15-1256325
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30018
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/remove-share-button-and-sign-in-on-task-bar-1255718
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
   update_version: 20.001.30020
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -5362,6 +5412,76 @@ rejections:
   run_id: 50811912732-1
   first_seen: '2026-12-21'
   last_seen: '2026-12-21'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/pdf-missing-component-quickbooks-locked-1527140
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/diese-schrift-kann-nicht-installiert-werden-897880
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-digital-sign-not-working-1260487
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pdfmaker-was-not-able-to-mail-merge-the-document-1280145
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashes-when-trying-to-edit-forms-in-tahoe-26-1-1305727
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-crash-exception-exception-access-violation-1295276
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-get-acrobat-pro-2020-activated-on-macos-ventura-1279662
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30005
   target_build: ''
@@ -7623,6 +7743,176 @@ rejections:
   first_seen: '2026-12-17'
   last_seen: '2026-12-17'
 - product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-still-crashing-after-installing-20-009-20067-hotfix-patch-1520523
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-20-009-20067-1520429
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/different-toolbars-in-same-browserile-1523105
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/unable-to-install-adobe-acrobat-reader-dc-the-upgrade-patch-cannot-be-installed-1520599
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/validation-of-pades-ltv-signatures-fails-on-newer-acrobat-reader-dc-version-2020-009-20067-1520433
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-extension-missing-in-firefox-1248500
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-11-and-adobe-reader-dc-crashes-on-startup-1248665
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-closes-when-using-dynamic-zoom-tool-1248718
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-trying-to-convert-file-to-a-form-1248254
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-1248931
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-insert-a-video-in-a-pdf-using-acrobat-dc-pro-2020-009-20067-1248161
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/context-menu-entry-combine-files-in-acrobat-has-disappeared-1249081
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/docusign-question-1248758
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/export-pdf-to-single-image-1248551
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/insufficient-data-for-an-image-error-when-opening-a-pdf-file-1248870
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/print-to-pdf-slower-in-version-20-009-20067-1248934
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 20.009.20067
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/trouble-redacting-grayed-out-document-after-choosing-apply-1249703
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
   update_version: 20.009.20074
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -9482,6 +9772,186 @@ rejections:
   run_id: 50735915394-1
   first_seen: '2026-12-21'
   last_seen: '2026-12-21'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-113/2021-11-18%e6%9b%b4%e6%96%b0-acrobat%e3%82%92%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%81%97%e3%81%9f%e3%82%89adobe-pdf-%e3%81%ae%e3%83%97%e3%83%aa%e3%83%b3%e3%82%bf%e3%83%bc%e3%81%8c%e5%89%8a%e9%99%a4%e3%81%95%e3%82%8c%e3%81%9f-%e4%bf%9d%e8%ad%b7%e3%83%84%e3%83%bc%e3%83%ab%e3%81%ae%e3%83%91%e3%82%b9%e3%83%af%e3%83%bc%e3%83%89%e8%a8%ad%e5%ae%9a%e3%81%8c6%e6%96%87%e5%ad%97%e4%bb%a5%e4%b8%8a%e3%81%ab-acrobat6%e6%9c%88%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e3%81%ae%e5%a4%89%e6%9b%b4%e7%82%b9%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-334266
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-does-accept-image-formats-but-only-pdf-while-importing-graphic-for-digital-signature-1523778
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/document-properties-text-gets-distorted-1523951
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/highligting-texts-in-acrobate-reader-dc-version-2021-001-20155-1523711
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/how-to-install-further-languages-1523775
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/several-bugs-in-2021-001-20155-1523762
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-15/cannot-fill-or-print-a-secured-pdf-using-iphone-mobile-app-940
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-21-001-20155-document-not-allowing-saving-at-random-1260066
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-standard-21-001-20155-is-using-more-memory-1261182
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-delete-pdf-while-being-previewed-in-explorer-preview-pane-1259879
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-t-seem-to-use-save-as-anymore-on-acrobat-pro-dc-with-mac-os-x-11-3-1-1259818
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/copy-and-paste-that-does-not-take-accents-into-account-1260690
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-rendering-xfa-form-1262805
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/flatten-pdf-that-contains-multiple-attachments-1266169
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/letters-fi-pasted-both-time-instead-of-one-word-fin-become-fifin-1270578
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/print-to-file-but-not-open-1260453
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/signature-is-invalid-invalid-policy-constraint-certificate-from-eutl-1259720
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 21.001.20155
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/transparent-png-file-pasted-into-acrobat-pro-has-a-black-background-1260570
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-pro
   update_version: 21.005.20048
   target_build: ''
@@ -16563,6 +17033,216 @@ rejections:
   first_seen: '2026-12-06'
   last_seen: '2026-12-06'
 - product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-652/problems-placing-pdf-in-illustrator-814294
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/multiple-mp3-s-on-an-indesign-page-893316
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-now-crashes-when-emojis-are-used-in-the-destination-folders-name-structure-1298570
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2025-on-os-15-1-not-displaying-certain-fonts-1301013
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-a-fillable-form-be-saved-as-a-pdf-a-document-1298449
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-delete-attachments-from-a-pdf-1300258
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/microsoft-information-protection-mip-does-not-work-after-24-004-202xx-planned-update-1298860
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-fonts-crashing-intune-autopilot-in-latest-october-28-release-1506167
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/disable-recently-used-documents-1506348
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/download-site-https-get-adobe-com-reader-enterprise-1506300
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/multiple-mp3-s-on-an-indesign-page-893316
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-causing-bsod-clock-watchdog-timout-error-1298149
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-now-crashes-when-emojis-are-used-in-the-destination-folders-name-structure-1298570
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-and-reader-coexistence-issue-on-windows-server-2019-rds-1298997
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/ai-feature-not-appearing-in-adobe-acrobat-1298373
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/combiner-de-fichier-pdf-1301133
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/crashing-when-separating-pdf-tabs-1298869
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fonts-not-displayed-correctly-on-some-computers-1298109
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fyi-for-shared-review-hosts-the-latest-acrobat-pro-version-no-longer-has-the-send-for-comments-tool-1298126
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/microsoft-information-protection-mip-does-not-work-after-24-004-202xx-planned-update-1298860
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-reader-after-installing-acrobat-pro-2024-004-20220-1298995
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
   update_version: 24.004.20243
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -21157,6 +21837,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-202/26-003-22110-%e3%81%ab%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e5%be%8c%e3%81%ab-sso-%e8%aa%8d%e8%a8%bc%e3%81%8c%e8%a1%8c%e3%81%88%e3%81%aa%e3%81%84%e4%bb%b6%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-1661209
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-pro
+  update_version: 26.003.22110
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/invalid-signatures-after-adobe-reader-update-26-003-22110-1657708
   reason: wrong_product
   run_id: 47242221379-1
@@ -21211,7 +21901,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -21351,7 +22041,7 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -32283,6 +32973,286 @@ rejections:
   first_seen: '2026-12-04'
   last_seen: '2026-12-04'
 - product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/21-001-20138-does-not-find-text-1523027
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/21-001-20138-reader-crashing-in-digital-signature-checking-process-1522958
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-21-001-20138-29261-prompts-for-log-in-spontaniusly-and-on-send-mail-1523533
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-no-error-warning-ver-20-13-20074-onwards-lexis-smartforms-1522972
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/error-sending-mail-from-acrobat-reader-dc-1522965
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/explanation-needed-for-fips-mode-setting-in-acrobat-reader-dc-1523647
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/please-tell-me-about-acrobat-reader-dc-1523399
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/problem-while-adobe-acrobat-dc-error-1651-1523164
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/reader-2021-001-20138-freezing-during-javascripts-1523008
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/unable-to-see-blue-ribbon-on-pdf-a-document-1524192
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-643/pdf-bookmarks-out-of-order-for-multiple-flow-document-750543
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-error-when-requesting-signature-1256451
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issue-sanitizing-after-redacting-file-corrupts-file-1256548
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issue-when-zoomed-in-moving-multiple-fields-recenters-on-bottom-rightmost-field-usually-1256459
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/problem-with-updating-adobe-acrobat-dc-21-001-20138-win-10-1256714
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20138
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/suppress-adobe-pdfmaker-is-disabled-in-outlook-1258572
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/announcements-11/a-valid-digital-signature-error-message-bug-fix-1523035
+  reason: source_url_not_specific_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-displays-distorted-characters-on-some-pdfs-1523056
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/file-save-and-file-save-as-1523066
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/if-this-message-is-not-eventually-replaced-by-the-proper-contents-of-the-document-1523098
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/japanese-language-support-download-for-adobe-acrobat-dc-1523447
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/pdf-does-not-show-in-internet-explorer-11-without-refresh-1523599
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/revert-back-to-adobe-acrobat-reader-dc-2021-001-20140-1523954
+  reason: version_named_but_rollback_target
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/stop-reader-from-opening-additional-document-1523036
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/the-acrobat-reader-dc-could-not-be-closed-or-killed-1523086
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adding-certified-signature-to-lock-document-from-further-changes-causes-invalid-previous-signatures-1274370
+  reason: version_named_but_rollback_target
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/problem-with-updating-adobe-acrobat-dc-21-001-20138-win-10-1256714
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 21.001.20140
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-update-acrobat-pro-for-windows-to-version-2021-001-20140-1256706
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -40333,6 +41303,206 @@ rejections:
   first_seen: '2026-12-19'
   last_seen: '2026-12-19'
 - product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-652/problems-placing-pdf-in-illustrator-814294
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/multiple-mp3-s-on-an-indesign-page-893316
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-now-crashes-when-emojis-are-used-in-the-destination-folders-name-structure-1298570
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2025-on-os-15-1-not-displaying-certain-fonts-1301013
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-constantly-not-responding-on-mac-1298178
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-a-fillable-form-be-saved-as-a-pdf-a-document-1298449
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/microsoft-information-protection-mip-does-not-work-after-24-004-202xx-planned-update-1298860
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pdfs-crash-on-sequoia-15-1298447
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-fonts-crashing-intune-autopilot-in-latest-october-28-release-1506167
+  reason: version_named_but_working
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/disable-recently-used-documents-1506348
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/download-site-https-get-adobe-com-reader-enterprise-1506300
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-causing-bsod-clock-watchdog-timout-error-1298149
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-and-reader-coexistence-issue-on-windows-server-2019-rds-1298997
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/ai-feature-not-appearing-in-adobe-acrobat-1298373
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/combiner-de-fichier-pdf-1301133
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/crashing-when-separating-pdf-tabs-1298869
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fonts-not-displayed-correctly-on-some-computers-1298109
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fyi-for-shared-review-hosts-the-latest-acrobat-pro-version-no-longer-has-the-send-for-comments-tool-1298126
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/microsoft-information-protection-mip-does-not-work-after-24-004-202xx-planned-update-1298860
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 24.004.20220
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/no-reader-after-installing-acrobat-pro-2024-004-20220-1298995
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
   update_version: 24.004.20243
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -46001,7 +47171,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.21996
   target_build: ''
@@ -46031,7 +47201,37 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2026-003-x-64-bit-does-not-detect-scanner-1660750
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-previously-valid-pades-signatures-now-reported-as-invalid-error-codes-2013-and-4000-1657126
+  reason: missing_exact_patch_version_match
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/applying-digital-certificates-with-adobe-acrobat-64-bit-2026-003-22110-1658534
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -46041,7 +47241,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -46051,7 +47251,27 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-make-ocr-visible-1649629
+  reason: missing_product_attribution
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/scans-pages-as-entirely-black-acrobat-pro-v-26-003-22110-1657440
+  reason: wrong_product
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -46071,7 +47291,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22031
   target_build: ''
@@ -46377,6 +47597,16 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/%e3%82%a2%e3%83%89%e3%83%93%e3%81%8b%e3%82%89%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-202/26-003-22110-%e3%81%ab%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e5%be%8c%e3%81%ab-sso-%e8%aa%8d%e8%a8%bc%e3%81%8c%e8%a1%8c%e3%81%88%e3%81%aa%e3%81%84%e4%bb%b6%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-1661209
+  reason: not_a_real_issue_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: adobe-acrobat-reader
+  update_version: 26.003.22110
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/font-pack-error-message-1657750
   reason: missing_product_attribution
   run_id: 47242221379-1
@@ -46451,7 +47681,7 @@ rejections:
   reason: wrong_product
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -46631,7 +47861,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-22'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -47857,11 +49087,21 @@ rejections:
   target_build: '22631.6345'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6345'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47871,7 +49111,17 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6345'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47881,7 +49131,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47891,7 +49141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47911,7 +49161,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47921,7 +49171,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47931,7 +49181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47961,7 +49211,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -47987,11 +49237,51 @@ rejections:
   target_build: '22631.6345'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6345'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6345'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6345'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6345'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -48001,7 +49291,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -48021,7 +49311,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -48051,7 +49341,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -48071,7 +49361,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6345'
@@ -48081,7 +49371,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6491'
@@ -48251,7 +49541,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6491'
@@ -48261,7 +49551,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6491'
@@ -48551,7 +49841,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6494'
@@ -48731,7 +50021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -48851,7 +50141,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -49031,7 +50321,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -49151,7 +50441,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -54047,11 +55337,21 @@ rejections:
   target_build: '26100.7309'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54061,7 +55361,17 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54071,7 +55381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54081,7 +55391,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54101,7 +55411,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54111,7 +55421,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54121,7 +55431,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54151,7 +55461,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54177,11 +55487,51 @@ rejections:
   target_build: '26100.7309'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54191,7 +55541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54211,7 +55561,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54241,7 +55591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54261,7 +55611,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -54271,7 +55621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7462'
@@ -54741,7 +56091,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7623'
@@ -54751,7 +56101,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7623'
@@ -55041,7 +56391,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7627'
@@ -55221,7 +56571,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7628'
@@ -55341,7 +56691,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7628'
@@ -55521,7 +56871,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -55641,7 +56991,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -55821,7 +57171,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7840'
@@ -55941,7 +57291,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7840'
@@ -56121,7 +57471,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7922'
@@ -56241,7 +57591,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7922'
@@ -63837,11 +65187,21 @@ rejections:
   target_build: '26200.7309'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63851,7 +65211,17 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63861,7 +65231,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63871,7 +65241,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63891,7 +65261,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63901,7 +65271,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63911,7 +65281,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63941,7 +65311,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63967,11 +65337,51 @@ rejections:
   target_build: '26200.7309'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  reason: wrong_kb_for_current_patch
+  run_id: 50995176857-1
+  first_seen: '2026-12-22'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7309'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -63981,7 +65391,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -64001,7 +65411,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -64031,7 +65441,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -64051,7 +65461,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -64061,7 +65471,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7462'
@@ -64531,7 +65941,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7623'
@@ -64541,7 +65951,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7623'
@@ -64831,7 +66241,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -65011,7 +66421,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -65131,7 +66541,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -65311,7 +66721,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7705'
@@ -65431,7 +66841,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7705'
@@ -65611,7 +67021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7840'
@@ -65731,7 +67141,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7840'
@@ -72771,7 +74181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 49498903194-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1575'
@@ -72891,7 +74301,7 @@ rejections:
   reason: official_note_not_user_report
   run_id: 49419429960-1
   first_seen: '2026-12-15'
-  last_seen: '2026-12-15'
+  last_seen: '2026-12-22'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1575'
