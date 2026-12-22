@@ -17,8 +17,8 @@ update_version: Team login protection for individual routes
 update_logo_text: NET
 update_published_at: '2026-12-21T00:00:00Z'
 update_last_checked: '2026-12-22T03:21:10Z'
-source_last_checked: '2026-12-22T09:46:58Z'
-official_body_last_checked: '2026-12-22T09:46:58Z'
+source_last_checked: '2026-12-22T17:11:56Z'
+official_body_last_checked: '2026-12-22T17:11:56Z'
 record_last_updated: '2026-12-22T03:21:10Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -77,6 +77,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-22T09:46:58Z'
+  url: https://www.netlify.com/changelog/2026-12-21-team-login-protection-for-individual-routes/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-22T17:11:56Z'
   url: https://www.netlify.com/changelog/2026-12-21-team-login-protection-for-individual-routes/
   status: captured-from-official-html
   body_captured: true
