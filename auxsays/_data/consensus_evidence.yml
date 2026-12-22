@@ -171938,3 +171938,521 @@ evidence:
   title_dedup_sha256: 3b74069efe528fa3e10d0d0e65c85a006fa956cc05effd731734435a4cf02e18
   issue_bucket: performance or stutter
   facts_rule_version: v1
+- id: acrobat-20-009-20065-adobe-community-bug-report-https-community-adobe-com-questions-12-error-1635-when-trying-to-update-1520355
+  product_id: adobe-acrobat-pro
+  update_version: 20.009.20065
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/error-1635-when-trying-to-update-1520355
+  parent_title: Error 1635 when trying to update
+  report_title: Error 1635 when trying to update
+  report_text_excerpt: Error 1635 when trying to update I have now spent 3 days trying to update Adobe Reader DC to version 2020.009.20065. I have no trouble installing 20063 but when I check for updates, I get the 1635 error. I cannot uninstall the program either with out the Adobe cleaner tool. I...
+  captured_at: '2026-12-22T13:56:02Z'
+  source_date: '2020-06-02'
+  target_release_date: '2020-05-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20065
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 622f7adc15734ce115eb337629246f20ea3cacba705b50c2e3fd3e5981802407
+  title_dedup_sha256: 5191e76e89cd733b66081376b54755e23273691ee74bc2acdbc2d28151cb02b7
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20065-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-print-adobe-acrobat-dc-pro-1248020
+  product_id: adobe-acrobat-pro
+  update_version: 20.009.20065
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-print-adobe-acrobat-dc-pro-1248020
+  parent_title: Unable to Print - Adobe Acrobat DC Pro
+  report_title: Unable to Print - Adobe Acrobat DC Pro
+  report_text_excerpt: Unable to Print - Adobe Acrobat DC Pro Hi, Hoping someone can help me with printing issues from Acrobat DC Pro (version 2020.009.20065) printing on Windows 10. The basic issue is that I can not print to any printer on my system, or call up the print dialogue box. I have so far...
+  captured_at: '2026-12-22T13:56:02Z'
+  source_date: '2020-06-01'
+  target_release_date: '2020-05-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20065
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0d518e27cee36f450098a9ae8ba199a575206f5249aafd6c7112f667c43f175d
+  title_dedup_sha256: 554c5a87db2a2295bdd5d2945f187094552e633e884844853386720e133e9c2d
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-19-021-20061-adobe-community-bug-report-https-community-adobe-com-questions-9-look-up-causes-acrobat-to-crash-1242999
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20061
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/look-up-causes-acrobat-to-crash-1242999
+  parent_title: '"Look up _____" causes Acrobat to Crash!'
+  report_title: '"Look up _____" causes Acrobat to Crash!'
+  report_text_excerpt: '"Look up _____" causes Acrobat to Crash! I''m not sure what''s changed. It used to work just fine. But now, when I highlight a word in a PDF in Adobe Acrobat Pro DC (Version 2019.021.20061) and use the context menu to select "Look up _____," Adobe just hanges and crashes. This...'
+  captured_at: '2026-12-22T13:56:02Z'
+  source_date: '2020-01-12'
+  target_release_date: '2019-12-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20061
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1b6222343bfe63e73e305db635b6010086a9641be49bf30a1bc8396596ff50c5
+  title_dedup_sha256: 8d98b7a1b59404f9f9111475345a2ae3bb08f3fd29d4fcb2b8d922915bc47706
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-021-20056-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-2019-021-20056-can-t-open-in-finder-1242013
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2019-021-20056-can-t-open-in-finder-1242013
+  parent_title: Acrobat Pro 2019.021.20056 can't open in finder
+  report_title: Acrobat Pro 2019.021.20056 can't open in finder
+  report_text_excerpt: Acrobat Pro 2019.021.20056 can't open in finder When I have a document open in acrobat I can't right klik the tab to open the file in finder.
+  captured_at: '2026-12-22T13:56:02Z'
+  source_date: '2019-11-28'
+  target_release_date: '2019-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20056
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a4193b64179be3eb0b89d68f551eac41f4fc383b8c7777b7f0c6024a32502c5e
+  title_dedup_sha256: 94aac6243a997a243269ccaa0c5dc9189790ae533c613eeba51ff983a1035d15
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-19-021-20056-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-2019-021-20056-can-t-open-in-finder-1242012
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2019-021-20056-can-t-open-in-finder-1242012
+  parent_title: Acrobat Pro 2019.021.20056 can't open in finder
+  report_title: Acrobat Pro 2019.021.20056 can't open in finder
+  report_text_excerpt: Acrobat Pro 2019.021.20056 can't open in finder When I have a document open in acrobat I can't right klik the tab to open the file in finder.
+  captured_at: '2026-12-22T13:56:02Z'
+  source_date: '2019-11-28'
+  target_release_date: '2019-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20056
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a4193b64179be3eb0b89d68f551eac41f4fc383b8c7777b7f0c6024a32502c5e
+  title_dedup_sha256: 94aac6243a997a243269ccaa0c5dc9189790ae533c613eeba51ff983a1035d15
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-19-021-20049-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-2019-021-20049-on-mac-os-catalina-10-15-1-c
+  product_id: adobe-acrobat-pro
+  update_version: 19.021.20049
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-2019-021-20049-on-mac-os-catalina-10-15-1-combine-files-not-working-1241357
+  parent_title: Acrobat Pro DC 2019.021.20049 on Mac OS Catalina 10.15.1 -- Combine Files not working
+  report_title: Acrobat Pro DC 2019.021.20049 on Mac OS Catalina 10.15.1 -- Combine Files not working
+  report_text_excerpt: Acrobat Pro DC 2019.021.20049 on Mac OS Catalina 10.15.1 -- Combine Files not working I am on a 15-in Macbook Pro (2018) with Acrobat Pro DC 2019.021.20049 on Mac OS Catalina 10.15.1 -- latest update of both. Combine Files in Acrobat is now broken. When I load multiple PNG...
+  captured_at: '2026-12-22T13:56:02Z'
+  source_date: '2019-11-05'
+  target_release_date: '2019-10-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20049
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 755a2c1892f420f9a55fd44057596f09da593e601e4ad54fef0ef590ee5b5b42
+  title_dedup_sha256: a81f5bb0a0d8953dee18e7dba745950b80829bfbacf9f11a5c30d9151f440b07
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20135-adobe-community-bug-report-https-community-adobe-com-questions-12-mixed-page-size-printing-issue-2021-001-20135-1522847
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20135
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/mixed-page-size-printing-issue-2021-001-20135-1522847
+  parent_title: Mixed Page Size Printing Issue (2021.001.20135)
+  report_title: Mixed Page Size Printing Issue (2021.001.20135)
+  report_text_excerpt: Mixed Page Size Printing Issue (2021.001.20135) I have 50+ users that use Acrobat Reader DC for printing PDFs. They receive a decent number of PDFs with mixed, letter and legal, sized paper. At least 3 so far, the only ones I know who have tried at all, can no longer print...
+  captured_at: '2026-12-22T14:10:20Z'
+  source_date: '2021-02-10'
+  target_release_date: '2021-02-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20135
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d70a77f19fe36955a9b35b1d39745d34a20647bfc273a2b79b7c53f2e9f4625b
+  title_dedup_sha256: 34844ff8f1c4bf6eb5abd7c482ce7b5a64ee85098338d3e30fc3846b7191da00
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-20-013-20066-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-issue-when-save-as-1522249
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20066
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-dc-issue-when-save-as-1522249
+  parent_title: Adobe Reader DC issue when save as
+  report_title: Adobe Reader DC issue when save as
+  report_text_excerpt: '...Adobe reader dc. We have reset the defaults, disabled protected mode at start up and we still have the issue. The user is on Win 10 Pro x64 build 19041 with 16GB RAM with 100 GB Free space on the HDD. The version that is installed is 2020.013.20066. I also have this same...'
+  captured_at: '2026-12-22T14:10:20Z'
+  source_date: '2020-12-07'
+  target_release_date: '2020-11-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.013.20066
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 366695027a711898240282729fc86ed36a59a2ca2436726a876b3b840104909d
+  title_dedup_sha256: 28058fa2bbb689a139c14ea37c81a2a8d33f2771821ab22e01468bee12f4b24a
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18637
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18637
+  parent_title: Idle server pins one CPU core at 100% on ROCm — bundled HSA runtime busy-polls against newer amdgpu KFD driver
+  report_title: Idle server pins one CPU core at 100% on ROCm — bundled HSA runtime busy-polls against newer amdgpu KFD driver
+  report_text_excerpt: 'Idle server pins one CPU core at 100% on ROCm — bundled HSA runtime busy-polls against newer amdgpu KFD driver **System** - GPU: AMD Radeon RX 9070 XT (gfx1201), 16 GB VRAM - CPU: AMD Ryzen 9 9950X (16c), 128 GB RAM - System ROCm: installed via `amdgpu-install` (2026 build,...'
+  captured_at: '2026-12-22T14:34:07Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.49.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...dgpu-install` (2026 build, `amdrocm-core10.2-gfx1201`), `/opt/rocm` - ComfyUI: v0.49.0 (clean install from this repo, no custom nodes) - Python 3.12.16 (uv-managed ve...'
+  excerpt_norm_sha256: 2936db89fb3063d0edd49d89aade9eeab7475283bda9f7a24091fbb5f96083d4
+  title_dedup_sha256: 0c195cbf75f155355a24e6135d9de3370722d97f58703c79415fd1f29c0e62f5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6109746-question-6109746
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6109746/december-cumulative-servicing-26300-10248-componen
+  parent_title: 'December cumulative servicing (26300.10248 components) breaks multiple inbox apps: SearchHost, Calculator, Microsoft Store - Microsoft Q&A'
+  report_title: 'December cumulative servicing (26300.10248 components) breaks multiple inbox apps: SearchHost, Calculator, Microsoft Store - Microsoft Q&A'
+  report_text_excerpt: 'December cumulative servicing (26300.10248 components) breaks multiple inbox apps: SearchHost, Calculator, Microsoft Store - Microsoft Q&A After the December 2026 updates on Windows 11 Pro for Workstations 26H2 (26300.10253), several inbox WinUI apps fail deterministically in...'
+  captured_at: '2026-12-22T14:48:28Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: a574fd696f622ab992e83e9ce4ea0a77df24e7cee98852da8b9261eab145fe49
+  title_dedup_sha256: a5107261451b6ba3b3cf94d2423512c0339a003d43157e0b6bb52d6d91162aa6
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6109242-question-6109242
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6109242/why-is-the-following-update-not-installing-update
+  parent_title: 'WHY IS THE FOLLOWING UPDATE NOT INSTALLING??  UPDATE: 2026-12 Update (KB5143899) (26300.10253) - Microsoft Q&A'
+  report_title: 'WHY IS THE FOLLOWING UPDATE NOT INSTALLING??  UPDATE: 2026-12 Update (KB5143899) (26300.10253) - Microsoft Q&A'
+  report_text_excerpt: 'WHY IS THE FOLLOWING UPDATE NOT INSTALLING?? UPDATE: 2026-12 Update (KB5143899) (26300.10253) - Microsoft Q&A THE FOLLOWING UPDATE (2026-12 Update (KB5143899) (26300.10253)) IS NOT INSTALLING AND I HAVE TRIED MULTIPLE TIMES AND STILL TO NO AVAIL HAS THE UPDATE BEEN INSTALLED.'
+  captured_at: '2026-12-22T14:48:28Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 468a81ef6094cf846d8aa060940f794b30195063d5d11490ceda6f1006fea705
+  title_dedup_sha256: 4a2b95e73e40b827fb287ae81c2a4018339053a57aaacceb9f75dc8c7c76df0f
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110072-question-6110072
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6110072/forza-horizon-4-fails-to-install-to-a-separate-app
+  parent_title: Forza Horizon 4 fails to install to a separate AppX volume – Microsoft Store reports 0x8007007B (ERROR_INVALID_NAME) - Microsoft Q&A
+  report_title: Forza Horizon 4 fails to install to a separate AppX volume – Microsoft Store reports 0x8007007B (ERROR_INVALID_NAME) - Microsoft Q&A
+  report_text_excerpt: Forza Horizon 4 fails to install to a separate AppX volume – Microsoft Store reports 0x8007007B (ERROR_INVALID_NAME) - Microsoft Q&A I'm having persistent problems installing Forza Horizon 4 through the Xbox app on Windows 11 . Despite extensive troubleshooting, I haven't...
+  captured_at: '2026-12-22T14:48:28Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 07842511b41e3c08d547d7321f0d636966b83908e4da84ee6d390e296ec22b01
+  title_dedup_sha256: f783c808969dbf57ff78b535ee63b980449bb36fd20434b66ca4466a36518fa7
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6109927-question-6109927
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6109927/2026-12-security-update-kb5143579-26300-10251-erro
+  parent_title: 2026-12 Security Update (KB5143579) (26300.10251) error - 0x800f0831 - Microsoft Q&A
+  report_title: 2026-12 Security Update (KB5143579) (26300.10251) error - 0x800f0831 - Microsoft Q&A
+  report_text_excerpt: 2026-12 Security Update (KB5143579) (26300.10251) error - 0x800f0831 - Microsoft Q&A Why can't microsoft create a 2026 Security Update (KB5143579) (26300.10251) that actually installs and performs? Every 30 days I dread the monthly update. The current update is akin to a...
+  captured_at: '2026-12-22T14:49:15Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 370559feb2db2c60a49bc2f726bc8046ba8dd30c962766dd6540a32e2555c1ed
+  title_dedup_sha256: 45d6bb64b3047a155637d39f85404def610778533694d55fff2c1385f6d1cff1
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6109776-question-6109776
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6109776/microsoft-platform-crypto-provider-fails-with-nte
+  parent_title: Microsoft Platform Crypto Provider fails with NTE_DEVICE_NOT_READY (0x80090030) in a Windows service - Microsoft Q&A
+  report_title: Microsoft Platform Crypto Provider fails with NTE_DEVICE_NOT_READY (0x80090030) in a Windows service - Microsoft Q&A
+  report_text_excerpt: 'Microsoft Platform Crypto Provider fails with NTE_DEVICE_NOT_READY (0x80090030) in a Windows service - Microsoft Q&A I am investigating an issue with Microsoft Platform Crypto Provider on Windows 11. System configuration: Windows 11 Pro, version 26H2, OS build 26300.10251....'
+  captured_at: '2026-12-22T14:49:15Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 029a3b91fdede03e0cd182b079f9c1c6ab8fce50ab349f07b0e9b065511b5029
+  title_dedup_sha256: cae646779f04ef814e29cbbd69159612e16d131e92fd01e96aff30d437eda46c
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6109866-question-6109866
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6109866/windows-app-just-hangs-on-connecting-on-one-laptop
+  parent_title: Windows App just hangs on "connecting" on one laptop, but the browser works fine - Microsoft Q&A
+  report_title: Windows App just hangs on "connecting" on one laptop, but the browser works fine - Microsoft Q&A
+  report_text_excerpt: Windows App just hangs on "connecting" on one laptop, but the browser works fine - Microsoft Q&A I'm stuck on this one and hoping someone has seen it before. One of our users can't connect to her AVD desktop from Windows App on her laptop. It sits on "connecting" for about a...
+  captured_at: '2026-12-22T14:49:15Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 263f089541db01369e8a4d951d7b0a4455ba193ab2594051d2b58201d616fb0c
+  title_dedup_sha256: 3f1b61d7331d6b97657501bb53932c4ea68b6e0f6188df7fc5bf0fa563782441
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6109259-question-6109259
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6109259/the-fingerprint-cant-use-to-sign-in-after-25h2-os
+  parent_title: The Fingerprint can't use to sign in after 25H2 OS update to 12B (KB5135566) - Microsoft Q&A
+  report_title: The Fingerprint can't use to sign in after 25H2 OS update to 12B (KB5135566) - Microsoft Q&A
+  report_text_excerpt: The Fingerprint can't use to sign in after 25H2 OS update to 12B (KB5135566) - Microsoft Q&A I got below issues for fingerprint can't use to sign in to desktop and it's blocked after update OS hotfix (KB5135566) , you can refer attached pic! Could you please help share me fix...
+  captured_at: '2026-12-22T14:50:28Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5135566
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5135566
+  matched_feature_version: 25H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d810fa87f688cc45b2a72b4cbec114b7610ac3fa39daadac6b0878f5fbd391e0
+  title_dedup_sha256: 8f3345cd2c7fa7ca42cf121182ebd48d7bddce8ca82978720d78e59d4a652992
+  issue_bucket: update/install failure
+  facts_rule_version: v1
