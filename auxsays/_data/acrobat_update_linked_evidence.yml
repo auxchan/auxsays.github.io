@@ -75,7 +75,7 @@ reports:
   associated_target_build: 19.008.20081
   associated_update_version: 19.008.20081
   association_basis: release_window_containment
-  captured_at: '2026-12-02T14:59:54Z'
+  captured_at: '2026-12-22T21:06:31Z'
   classification: update_linked
   confirmation_state: not_confirmed
   product_id: adobe-acrobat-pro
@@ -97,7 +97,7 @@ reports:
   associated_target_build: 19.008.20080
   associated_update_version: 19.008.20080
   association_basis: release_window_containment
-  captured_at: '2026-12-02T14:59:54Z'
+  captured_at: '2026-12-22T21:06:31Z'
   classification: update_linked
   confirmation_state: not_confirmed
   product_id: adobe-acrobat-pro

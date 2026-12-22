@@ -172456,3 +172456,1281 @@ evidence:
   title_dedup_sha256: 8f3345cd2c7fa7ca42cf121182ebd48d7bddce8ca82978720d78e59d4a652992
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-19-012-20040-adobe-community-bug-report-https-community-adobe-com-questions-9-3d-pdf-crashing-acrobat-dc-mac-2019-012-20040-1239370
+  product_id: adobe-acrobat-pro
+  update_version: 19.012.20040
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/3d-pdf-crashing-acrobat-dc-mac-2019-012-20040-1239370
+  parent_title: 3D PDF Crashing Acrobat DC Mac 2019.012.20040
+  report_title: 3D PDF Crashing Acrobat DC Mac 2019.012.20040
+  report_text_excerpt: 3D PDF Crashing Acrobat DC Mac 2019.012.20040 I design packaging and for a number of years now I have created 3D pdf files (from Illustrator via appsforlife Origami) for clients. Until recently all has been well but in the last couple of weeks Acrobat DC mac refuses to open...
+  captured_at: '2026-12-22T21:06:31Z'
+  source_date: '2019-09-24'
+  target_release_date: '2019-08-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20040
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ac6c903e24a22eb5d26b0b0a5639e2cf271b886db1bffc03d735cf47f44fd4ba
+  title_dedup_sha256: bbabc086340b86879a48256b7062beb5073f37f404dd2d70fd518b68c280e9a7
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20036-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-crash-after-using-actual-text-1285136
+  product_id: adobe-acrobat-pro
+  update_version: 19.012.20036
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crash-after-using-actual-text-1285136
+  parent_title: Acrobat Pro DC Crash after using Actual Text
+  report_title: Acrobat Pro DC Crash after using Actual Text
+  report_text_excerpt: 'Acrobat Pro DC Crash after using Actual Text Acrobat Version: Adobe Acrobat Pro DC 2019.012.20036 Word: 2021 LTSC Acrobat will crash if I modify an element''s actual text property and then try to copy any other text in the document. This happens about 95% of the time. After...'
+  captured_at: '2026-12-22T21:06:31Z'
+  source_date: '2023-08-29'
+  target_release_date: '2019-08-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20036
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 49bf08147a76082f2f607a186855b97c225c21e885b59c254df824b524ba2f59
+  title_dedup_sha256: 8878caf69bed37ad60fb6d959e2453027074b9d00f55c482f9ad156e57d7970c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-012-20036-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-version-2019-012-20036-will-not-print
+  product_id: adobe-acrobat-pro
+  update_version: 19.012.20036
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-version-2019-012-20036-will-not-print-anything-1239083
+  parent_title: Adobe Acrobat Pro DC Version 2019.012.20036 will not print ANYTHING
+  report_title: Adobe Acrobat Pro DC Version 2019.012.20036 will not print ANYTHING
+  report_text_excerpt: Adobe Acrobat Pro DC Version 2019.012.20036 will not print ANYTHING Adobe Acrobat Pro DC Version 2019.012.20036 will not print ANYTHING. I can't print to ANY PRINTERS, I can't print to file. I am using Windows 10 Pro. Since the latest update I can't print to ANYTHING. Any...
+  captured_at: '2026-12-22T21:06:31Z'
+  source_date: '2019-09-16'
+  target_release_date: '2019-08-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.012.20036
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a805d0bae9c90297bc7247f7c58e7f04a70ab26d13e6d88bc26cc59341ad97aa
+  title_dedup_sha256: e06fa56bb1238a8f202505c5e199b741364c1bc57b2ac8e7dea6dc1d85e5e463
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-19-010-20069-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-2019-010-20069-steigert-eigenen-ram-verbrauc
+  product_id: adobe-acrobat-pro
+  update_version: 19.010.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2019-010-20069-steigert-eigenen-ram-verbrauch-nach-einiger-zeit-auch-wenn-idle-1234762
+  parent_title: Adobe Acrobat 2019.010.20069 steigert eigenen Ram Verbrauch nach einiger Zeit, auch wenn Idle
+  report_title: Adobe Acrobat 2019.010.20069 steigert eigenen Ram Verbrauch nach einiger Zeit, auch wenn Idle
+  report_text_excerpt: 'Adobe Acrobat 2019.010.20069 steigert eigenen Ram Verbrauch nach einiger Zeit, auch wenn Idle Mac Pro (Ende 2013) 3,7 GHz Quad-Core Intel Xeon E5 16 GB 1866 MHz DDR3 Mojave 10.14.3 Zusatzmodul: Application: Enfocus PitStop Pro BuildDate: Apr 20 2018 11:30:40 Version: 18 Build...'
+  captured_at: '2026-12-22T21:06:31Z'
+  source_date: '2019-02-14'
+  target_release_date: '2019-01-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20069
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b87c3229f0328feef954d82eb2f17db806d7da9353aef9cca911a6209bda4802
+  title_dedup_sha256: acb5aa7a7e2cee89793e0f9604bef0d2031de969a8ffdc3b1b1b0af84d26c62c
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-crashes-when-opening-multiple-files-1233177
+  product_id: adobe-acrobat-pro
+  update_version: 19.008.20080
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-opening-multiple-files-1233177
+  parent_title: Acrobat Pro DC crashes when opening multiple files
+  report_title: Acrobat Pro DC crashes when opening multiple files
+  report_text_excerpt: '...Acrobat crashing when moving the open window between monitors (removing from one and docking on another). I have tried this with many different files of varying size, restarted windows, and no luck so far. I am using version 2019.008.20080 on a Windows 10 Pro machine...'
+  captured_at: '2026-12-22T21:06:31Z'
+  source_date: '2018-11-08'
+  target_release_date: '2018-10-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.008.20080
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ede350f489b8ddc409d491ed3cccb6d97b2aaf290aa0020e0b58e246eba28267
+  title_dedup_sha256: e21a892311b60fe59e30e4787f5881dba84aa80c36822a0f8bc2d4f82ea7490e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-quick-print-acrobat-reader-dc-version-2020-013-20064-cras
+  product_id: adobe-acrobat-reader
+  update_version: 20.013.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/quick-print-acrobat-reader-dc-version-2020-013-20064-crash-windows-8-1-outook-2010-1522067
+  parent_title: Quick/Print Acrobat Reader DC Version 2020.013.20064 Crash Windows 8.1 & Outook 2010
+  report_title: Quick/Print Acrobat Reader DC Version 2020.013.20064 Crash Windows 8.1 & Outook 2010
+  report_text_excerpt: 'Quick/Print Acrobat Reader DC Version 2020.013.20064 Crash Windows 8.1 & Outook 2010 Hello, I need your help quick print from outlook 2010, windows 8.1 adobe reader crash. I have tried the solution: HKEY_CURRENT_USER\Software\Microsoft\Office\12.0\Outlook\Options\Attachments\...'
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-11-20'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.013.20064
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 7fe35521da80d15b1adb383da8e0fca27c3ae577f3667f592b411663e245d4fe
+  title_dedup_sha256: 610f9f29e4b1c85a096c6b7b6082eb6efc525ba02df3e1678e22fa3c262dc5d0
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-001-30010-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-2020-crashing-when-opening-hyperlinks-1254153
+  product_id: adobe-acrobat-reader
+  update_version: 20.001.30010
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2020-crashing-when-opening-hyperlinks-1254153
+  parent_title: Acrobat Pro 2020 crashing when opening hyperlinks
+  report_title: Acrobat Pro 2020 crashing when opening hyperlinks
+  report_text_excerpt: Acrobat Pro 2020 crashing when opening hyperlinks Currently running Arobat Pro 2020 ver. 2020.001.30010 and everytime I try and open a hyperlink in a .pdf document the program goes 'not responding' and needs to be restarted. I am able to open the links in Acrobat Reader in...
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-12-08'
+  target_release_date: '2020-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.001.30010
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader + acrobat pro
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9005d62d8643fa43a0b1feeedd1cd8c57e59d25324c16402bb6b33afe1a2639c
+  title_dedup_sha256: c42f830f3958f11339089f7f770db59e714203e83f70cc9ad732f6ee1c989864
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-can-t-sign-or-create-signature-acrobat-freezes-and-the-scr
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/can-t-sign-or-create-signature-acrobat-freezes-and-the-screen-goes-black-my-adobe-acrobta-reader-dc-1252603
+  parent_title: can't sign or create signature. Acrobat freezes and the screen goes black?My adobe Acrobta Reader DC
+  report_title: can't sign or create signature. Acrobat freezes and the screen goes black?My adobe Acrobta Reader DC
+  report_text_excerpt: can't sign or create signature. Acrobat freezes and the screen goes black?My adobe Acrobta Reader DC Hi, Recently upgraded computers and now on Catalin 10.15.7 My Adobe Acobat Reader DC Version 2020.012.20048 For the life of me, can not Sign any documents nor create one? When...
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-10-19'
+  target_release_date: '2020-09-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20048
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0f15ed81fe37c07562a1e80f4b3d5407575bb63e478e3034e5c2dd862df835c2
+  title_dedup_sha256: 862d500d3953e2d55c7b3505332c9727dd000ce0dbf53f6fbc729b4fd8c3a152
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-updated-os-and-acrobat-reader-dc-1252849
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/updated-os-and-acrobat-reader-dc-1252849
+  parent_title: Updated OS and Acrobat Reader DC
+  report_title: Updated OS and Acrobat Reader DC
+  report_text_excerpt: Updated OS and Acrobat Reader DC Hello! Hoping to resolve my issue with my Acrobat Reader DC (continuous release | version 2020.012.20048) and Catalina 10.15.7 For some reason it freezes when I try to add a signature? It goes all ghosted and I have to force quit. Is the above...
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-10-27'
+  target_release_date: '2020-09-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20048
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6f56272cc1e740995292328cec5f1bfd038d5c0e449e33ea75ec94a40439b292
+  title_dedup_sha256: 8f649855e28f477f87b3c0b8dbfa28ce4a695b57f4b342f061786a76d39264b7
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-crashing-when-right-click-print-o
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-crashing-when-right-click-print-on-windows-server-2012-r2-1521095
+  parent_title: Adobe Acrobat Reader DC crashing when right-click -&gt; print on Windows server 2012 R2
+  report_title: Adobe Acrobat Reader DC crashing when right-click -&gt; print on Windows server 2012 R2
+  report_text_excerpt: Adobe Acrobat Reader DC crashing when right-click -&gt; print on Windows server 2012 R2 running version 2020.012.20041 on windows server 2012 R2 on remote sessions if I try to print a PDF by right-clicking a file and selecting "print" I get an application error and it crashes...
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-08-19'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20041
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 231cc184d03c77656d4283ecae198af12b588d2069641bd5a4f3d2fea5eb84b4
+  title_dedup_sha256: 0601ba56ba067a1478e8bb910c843e2aa42d31b429369edb397a3133402a7b4b
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-dc-v-2020-012-20041-crash-when-opening-some-signe
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-dc-v-2020-012-20041-crash-when-opening-some-signed-files-1521030
+  parent_title: ACROBAT DC v. 2020.012.20041 CRASH WHEN OPENING SOME SIGNED FILES
+  report_title: ACROBAT DC v. 2020.012.20041 CRASH WHEN OPENING SOME SIGNED FILES
+  report_text_excerpt: ACROBAT DC v. 2020.012.20041 CRASH WHEN OPENING SOME SIGNED FILES Hi, Recently my Acrobat DC has updated to last version 2020.012.20041 Some signed files I had , cant be opened with this version. When opening, windows shows message that HAS STOPPED WORKING (in Spanish):...
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-08-13'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20041
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1fd3ea0835279a767a3530332d253fb1ea094fbf255cf9cdac379cf060b76f41
+  title_dedup_sha256: 30fc1023aeff8b9fefbfd99fb9afff1fe47ee661b55e5a9df9fb24f76df7f869
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-is-crashed-after-upgraded-to-2020-012-2
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-is-crashed-after-upgraded-to-2020-012-20041-1521378
+  parent_title: Acrobat reader DC is crashed after upgraded to 2020.012.20041
+  report_title: Acrobat reader DC is crashed after upgraded to 2020.012.20041
+  report_text_excerpt: 'Acrobat reader DC is crashed after upgraded to 2020.012.20041 My acrobat reader DC is crashed after upgraded, could anyone help? Thanks in advance! Symptom: When we trigger a batch command to print a pdf file, the acrobat reader will be crashed after the document is spooled to...'
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-09-17'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20041
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c0ea7247e333b04d2ab94822d2fc10205ecac984d9b7a31a1dc9899f2935761a
+  title_dedup_sha256: bf526f8af497aa59b87b3dbc3ff3bed3b9ea58e4651334417fce5e04a761eda3
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-2020-012-20041-crash-when-opening-signed-files-152
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/reader-2020-012-20041-crash-when-opening-signed-files-1521054
+  parent_title: Reader 2020.012.20041 crash when opening signed files
+  report_title: Reader 2020.012.20041 crash when opening signed files
+  report_text_excerpt: 'Reader 2020.012.20041 crash when opening signed files Reader is crashing since I put up the new release. I have a crashdump that I can send to support The file works fine on foxitsoftware reader. Is there a fix or circumvention? Faulting application name: AcroRd32.exe,...'
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-08-15'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20041
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 862b2c409d43360f5c8523e7ef33d576c657fd2ee8447a29130f31edded315fb
+  title_dedup_sha256: 2289fbebf78088f6cbbec2e801e22255b8cc148032a059ce0b9849343a5bc8eb
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-update-to-2020-012-20041-crashing-opening-certain-pdfs-15
+  product_id: adobe-acrobat-reader
+  update_version: 20.012.20041
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/update-to-2020-012-20041-crashing-opening-certain-pdfs-1521037
+  parent_title: Update to 2020.012.20041 crashing opening certain pdfs
+  report_title: Update to 2020.012.20041 crashing opening certain pdfs
+  report_text_excerpt: 'Update to 2020.012.20041 crashing opening certain pdfs Since the latest update was installed some of the pdfs we have won''t open in Reader DC. Has anyone else had this isssue? We get the following error message in the event log: Faulting application name: AcroRd32.exe,...'
+  captured_at: '2026-12-22T21:19:49Z'
+  source_date: '2020-08-13'
+  target_release_date: '2020-08-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.012.20041
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e2eb3f2f53056db04aec8a9e8e84c83ac156bee6a30b2f07ab7ab95d966ad28d
+  title_dedup_sha256: 8537b8858c25288f4f82507ff920ffb90ce88a5dcb2306278d3f330386853ef4
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639585
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639585
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: after updating to 621.47 (32.0.16.2147) and rebooting, the 4K 120Hz mode is still refused by the driver. ChangeDisplaySettingsEx returns DISP_CHANGE_FAILED (-1) for 120Hz, while 144Hz and 160Hz apply normally. The regression therefore persists from 591.74 through...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T13:30:20Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Update: after updating to 621.47 (32.0.16.2147) and rebooting, the 4K 120Hz mode is still refused by the driver....'
+  excerpt_norm_sha256: 76da25c27b0700967cdc5a6f7b06ce5b566ae79ddd5cf399af89c324db587278
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639778
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639778
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 621.47 is bad news all the way around. I have tried it many times and trash.
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-22T17:03:25Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 621.47 is bad news all the way around. I have tried it many times and trash.
+  excerpt_norm_sha256: f4b673d76c362a1e1575fe5c6e6919fe23cce4cc17a0d4767e34dc6bafbfba8f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639606
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639606
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47] Black screen with a visible cursor on display wake over HDMI (RTX 4060 Laptop, dwm.exe 0x88980006) On December 21, I tried to wake the display and saw a black screen with the mouse pointer still visible. The Windows desktop never came back. I reconnected HDMI, tried a...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T16:26:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.47] Black screen with a visible cursor on display wake over HDMI (RTX 4060 Laptop,...'
+  excerpt_norm_sha256: fcfffa3e02254677eefc3951059bfeee8d854d64ee263e1c2250adb6cebf3fcb
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639582
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639582
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 4070 SUPER, driver 32.0.16.2147 (617.47). Note: a GameViewer Virtual Display Adapter is also present in this system (see below). CPU: Intel Core i5-12600KF / ASUS PRIME H610M-A D4 / 32 GB Display Configuration: Primary: "G7u Pro" (EDID ID SAC2766),...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T13:11:59Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...has a GameViewer Virtual Display Adapter installed. I noticed [7046247] in the 621.47 Open Issues about virtual display adapters, and I am going to retest with that...'
+  excerpt_norm_sha256: 97544125cf7eaf968665e9bb32eb65bcd9aaacb90154d4770e79879b972ed231
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639581
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639581
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Been having issues with all drivers following 566.14, full bug report made with AI assistance: Title: [RTX 4080 Laptop / AD104M / dGPU-only] DPC_WATCHDOG_VIOLATION (0x133) in nvlddmkm.sys on all drivers >566.14 — stuck CTRL_DISP / ERROR_DISP (0x611848 bit 26 RG_SEM_SKIPPED)...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T13:10:15Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...— no 0x133 BSODs - Failing Drivers: All tested releases after 566.14, including 621.47 (32.0.16.2147) Problem Description: On all drivers newer than 566.14, the syst...'
+  excerpt_norm_sha256: 37ca40d42e551201349f5a3f22b246aa70da9b0b715a4d45d30c11a182a5ba8b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639563
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639697
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639697
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Thanks for the suggestion! Interestingly, my 0.25s nvidia-smi boot logs show the opposite of max boost: the card is completely stable at P0 (2527-2542 / 14001 MHz) and in heavy 3D games, while UCodeReset TDR happens right after dropping down to P3 -> P5 (210 MHz core / 810 MHz...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-22T07:21:26Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...another user in this thread (Fugalism) reported Chromium/Electron artifacts on 621.47 fixed by disabling hardware acceleration, so I''m currently testing Chrome/Steam...'
+  excerpt_norm_sha256: 3457ddda7e596b4d9daba370d1c1d7390959eb45c23188de7b39a1e117ea87b7
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3639563
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3639563
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...BSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 1...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-14-nvidia-forum-comment-3639563
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 12.02), 1...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3639563
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...BIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 12.02), 16GB DDR4...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639563
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 12.02), 16GB DDR4-2667 (X...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3639606
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639606
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47] Black screen with a visible cursor on display wake over HDMI (RTX 4060 Laptop, dwm.exe 0x88980006) On December 21, I tried to wake the display and saw a black screen with the mouse pointer still visible. The Windows desktop never came back. I reconnected HDMI, tried a...'
+  captured_at: '2026-12-22T22:15:29Z'
+  source_date: '2026-12-21T16:26:07Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...creen with a cursor or a confirmed last working driver. I later clean-installed 610.88 and verified HDMI output. I haven''t confirmed whether that resolves the wake is...'
+  excerpt_norm_sha256: fcfffa3e02254677eefc3951059bfeee8d854d64ee263e1c2250adb6cebf3fcb
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639778
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639778
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 621.47 is bad news all the way around. I have tried it many times and trash.
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-22T17:03:25Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 621.47 is bad news all the way around. I have tried it many times and trash.
+  excerpt_norm_sha256: f4b673d76c362a1e1575fe5c6e6919fe23cce4cc17a0d4767e34dc6bafbfba8f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639606
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639606
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47] Black screen with a visible cursor on display wake over HDMI (RTX 4060 Laptop, dwm.exe 0x88980006) On December 21, I tried to wake the display and saw a black screen with the mouse pointer still visible. The Windows desktop never came back. I reconnected HDMI, tried a...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T16:26:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '[621.47] Black screen with a visible cursor on display wake over HDMI (RTX 4060 Laptop,...'
+  excerpt_norm_sha256: fcfffa3e02254677eefc3951059bfeee8d854d64ee263e1c2250adb6cebf3fcb
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639585
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639585
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: after updating to 621.47 (32.0.16.2147) and rebooting, the 4K 120Hz mode is still refused by the driver. ChangeDisplaySettingsEx returns DISP_CHANGE_FAILED (-1) for 120Hz, while 144Hz and 160Hz apply normally. The regression therefore persists from 591.74 through...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T13:30:20Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Update: after updating to 621.47 (32.0.16.2147) and rebooting, the 4K 120Hz mode is still refused by the driver....'
+  excerpt_norm_sha256: 76da25c27b0700967cdc5a6f7b06ce5b566ae79ddd5cf399af89c324db587278
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639582
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639582
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 4070 SUPER, driver 32.0.16.2147 (617.47). Note: a GameViewer Virtual Display Adapter is also present in this system (see below). CPU: Intel Core i5-12600KF / ASUS PRIME H610M-A D4 / 32 GB Display Configuration: Primary: "G7u Pro" (EDID ID SAC2766),...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T13:11:59Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...has a GameViewer Virtual Display Adapter installed. I noticed [7046247] in the 621.47 Open Issues about virtual display adapters, and I am going to retest with that...'
+  excerpt_norm_sha256: 97544125cf7eaf968665e9bb32eb65bcd9aaacb90154d4770e79879b972ed231
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639581
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639581
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Been having issues with all drivers following 566.14, full bug report made with AI assistance: Title: [RTX 4080 Laptop / AD104M / dGPU-only] DPC_WATCHDOG_VIOLATION (0x133) in nvlddmkm.sys on all drivers >566.14 — stuck CTRL_DISP / ERROR_DISP (0x611848 bit 26 RG_SEM_SKIPPED)...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T13:10:15Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...— no 0x133 BSODs - Failing Drivers: All tested releases after 566.14, including 621.47 (32.0.16.2147) Problem Description: On all drivers newer than 566.14, the syst...'
+  excerpt_norm_sha256: 37ca40d42e551201349f5a3f22b246aa70da9b0b715a4d45d30c11a182a5ba8b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639563
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639697
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639697
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Thanks for the suggestion! Interestingly, my 0.25s nvidia-smi boot logs show the opposite of max boost: the card is completely stable at P0 (2527-2542 / 14001 MHz) and in heavy 3D games, while UCodeReset TDR happens right after dropping down to P3 -> P5 (210 MHz core / 810 MHz...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-22T07:21:26Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...another user in this thread (Fugalism) reported Chromium/Electron artifacts on 621.47 fixed by disabling hardware acceleration, so I''m currently testing Chrome/Steam...'
+  excerpt_norm_sha256: 3457ddda7e596b4d9daba370d1c1d7390959eb45c23188de7b39a1e117ea87b7
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3639563
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3639563
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...BSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 1...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-14-nvidia-forum-comment-3639563
+  product_id: nvidia-studio-driver
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 12.02), 1...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639563
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639563
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Already submitted via the Display Driver Feedback Form, posting here as well for visibility: GPU: ASUS DUAL-RTX5060-O8G-WHITE (90YV0N15-M0NA00, SUBSYS_8A4F1043, VBIOS 98.06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F,...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T10:26:52Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...06.40.40.95) Driver: 621.47 (also reproduced on 621.40, 621.24, 621.14, 621.01, 617.42) System: i5-13400F, ASRock B760M Pro RS/D4 WiFi (BIOS 12.02), 16GB DDR4-2667 (X...'
+  excerpt_norm_sha256: eee6648a5b3a97b79fc6f7b4dd90b1edb71c6d02a1560ad80ffabf7976205281
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3639606
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639606
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '[621.47] Black screen with a visible cursor on display wake over HDMI (RTX 4060 Laptop, dwm.exe 0x88980006) On December 21, I tried to wake the display and saw a black screen with the mouse pointer still visible. The Windows desktop never came back. I reconnected HDMI, tried a...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T16:26:07Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...creen with a cursor or a confirmed last working driver. I later clean-installed 610.88 and verified HDMI output. I haven''t confirmed whether that resolves the wake is...'
+  excerpt_norm_sha256: fcfffa3e02254677eefc3951059bfeee8d854d64ee263e1c2250adb6cebf3fcb
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-591-74-nvidia-forum-comment-3639585
+  product_id: nvidia-studio-driver
+  update_version: '591.74'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639585
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: after updating to 621.47 (32.0.16.2147) and rebooting, the 4K 120Hz mode is still refused by the driver. ChangeDisplaySettingsEx returns DISP_CHANGE_FAILED (-1) for 120Hz, while 144Hz and 160Hz apply normally. The regression therefore persists from 591.74 through...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T13:30:20Z'
+  target_release_date: '2026-01-05'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '591.74'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '591.74'
+  matched_field: report_text
+  matched_context: '...z, while 144Hz and 160Hz apply normally. The regression therefore persists from 591.74 through 617.47 and 621.47.'
+  excerpt_norm_sha256: 76da25c27b0700967cdc5a6f7b06ce5b566ae79ddd5cf399af89c324db587278
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-591-74-nvidia-forum-comment-3639582
+  product_id: nvidia-studio-driver
+  update_version: '591.74'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639582
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: NVIDIA GeForce RTX 4070 SUPER, driver 32.0.16.2147 (617.47). Note: a GameViewer Virtual Display Adapter is also present in this system (see below). CPU: Intel Core i5-12600KF / ASUS PRIME H610M-A D4 / 32 GB Display Configuration: Primary: "G7u Pro" (EDID ID SAC2766),...'
+  captured_at: '2026-12-22T22:16:46Z'
+  source_date: '2026-12-21T13:11:59Z'
+  target_release_date: '2026-01-05'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '591.74'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '591.74'
+  matched_field: report_text
+  matched_context: '...ro 25H2, build 26200. Driver Regression: Last working driver = 591.59. Broken = 591.74 and 617.47. 144Hz and 160Hz at 10 bpc work on all three versions. Issue Descrip...'
+  excerpt_norm_sha256: 97544125cf7eaf968665e9bb32eb65bcd9aaacb90154d4770e79879b972ed231
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1

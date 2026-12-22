@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-22T06:57:36Z'
+  captured_at: '2026-12-22T21:06:31Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-22T06:57:36Z'
+  captured_at: '2026-12-22T21:06:31Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1304,7 +1304,7 @@ reports:
   window_start: '2019-02-21'
   window_version: 19.010.20098
 - attribution_state: not_established
-  captured_at: '2026-12-02T14:59:54Z'
+  captured_at: '2026-12-22T21:06:31Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2543,6 +2543,26 @@ reports:
   window_end: '2021-06-08'
   window_start: '2021-05-11'
   window_version: 21.001.20155
+- attribution_state: not_established
+  captured_at: '2026-12-22T21:19:49Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|20.012.20041|20.012.20041
+  report_date: '2020-08-18'
+  report_excerpt: Issue with digital signature in adobe acrobat with sectigo certificate hello, i have
+    purchase sectigo certificate to signature on adobe pdf files when i create the digital signature on
+    pdf files i cant open them on adobe reader version 2020.012 when i open the file i get...
+  report_id: adobe-acrobat-reader:d05bf1b0485bdc73
+  report_title: Issue with digital signature in adobe acrobat with sectigo certificate
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/issue-with-digital-signature-in-adobe-acrobat-with-sectigo-certificate-1521082
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 20.012.20041
+  window_end: '2020-08-19'
+  window_start: '2020-08-11'
+  window_version: 20.012.20041
 - attribution_state: not_established
   captured_at: '2026-12-12T11:51:29Z'
   classification: recent_report
