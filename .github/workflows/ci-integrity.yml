@@ -101,12 +101,13 @@ jobs:
     #
     # By 239 suites five shards no longer fit either: they predicted 2,109 s (35.2 min) each, and
     # shard 3 was cancelled at 45 min on PR #345 and on runs 51407071180 and 51407079353 while the
-    # other four passed in 24-35 min. On those runners every suite ran about 1.3x its hint (1.7x
-    # its time on main run 51368011480), and 2,109 s x 1.3 is past 45 min. Six shards predict
-    # 1,758 s (29.3 min) each, which fits the cap at that slowdown with about seven minutes to
-    # spare. The cap is not raised: a slower runner should cost a shard, not hide a hung job.
-    # test_ci_integrity_sharding.py (P12) fails once the heaviest predicted shard, at that
-    # slowdown, no longer fits this timeout.
+    # other four passed in 24-35 min. On the two measured runs shard 3 in total ran 1.27x and 1.29x
+    # its hints (single suites about 1.0x to 4x, and about 1.7x their time on main run
+    # 51368011480). The hints were then raised to the slowest time those three runs observed, and
+    # on them six shards predict 1,868 s (31.1 min) each -- 2,428 s (40.5 min) at 1.3x, inside the
+    # cap. The cap is not raised: a slower runner should cost a shard, not hide a hung job.
+    # test_ci_integrity_sharding.py (P10.1) fails once the heaviest predicted shard, at 1.3x, no
+    # longer fits this timeout, and W34 there fails if lockbox-validation.yml shards any other way.
     timeout-minutes: 45
     strategy:
       # Every shard runs to its own verdict. Failing fast would cancel the others, and a cancelled

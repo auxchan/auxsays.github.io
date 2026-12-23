@@ -40,14 +40,17 @@ RUNNER = CI / "run_integrity_tests.py"
 AGGREGATOR = CI / "aggregate_integrity_receipts.py"
 GATE = CI / "guarded_merge.py"
 WORKFLOW = REPO / ".github" / "workflows" / "ci-integrity.yml"
+LOCKBOX_WORKFLOW = REPO / ".github" / "workflows" / "lockbox-validation.yml"
 # The shard count ci-integrity.yml runs. W8 requires the matrix to be exactly 1..this, the W checks
 # derive the --shard argument, artifact names and --shards from that matrix, and P10 requires the
 # shipped hints to balance this many shards.
 WORKFLOW_SHARDS = 6
-# How much slower than its duration hint a suite has run on a slow runner. The hints are each suite's
-# slowest observed time, and still shard 3 ran 1.27x and 1.29x its hints on runs 51407079353 and
-# 51407071180 and was cancelled at the 45-minute cap both times. P10.1 requires the heaviest shard's
-# prediction, scaled by this, to fit the shard job's timeout-minutes.
+# How much slower than its duration hint a shard has run on a slow runner. Shard 3 ran 1.27x and
+# 1.29x its hints in total on runs 51407079353 and 51407071180 and was cancelled at the 45-minute cap
+# both times (single suites ranged from about 1.0x to 4x). The hints have since been raised to the
+# slowest time those runs observed, so for the suites they measured this margin is partly counted
+# twice. P10.1 requires the heaviest shard's prediction, scaled by this, to fit the shard job's
+# timeout-minutes.
 RUNNER_SLOWDOWN = 1.3
 
 PASS = FAIL = 0
@@ -111,7 +114,7 @@ def section_partition(runner) -> None:
     hints, default_ms = runner.load_duration_hints()
     check("P1 the shipped duration-hint table loads", isinstance(hints, dict) and default_ms > 0)
 
-    for shards in (1, 2, 3, 4, 5, 7):
+    for shards in sorted({1, 2, 3, 4, 5, WORKFLOW_SHARDS, WORKFLOW_SHARDS + 1}):
         buckets = runner.partition_suites(population, shards, hints, default_ms)
         flat = [n for b in buckets for n in b]
         check(f"P2 {shards} shard(s): disjoint and exhaustive over all {len(population)} suites",
@@ -1017,6 +1020,26 @@ def section_workflow(runner, aggregator, gate) -> None:
         check("W32 executed for real: a missing shard artifact is rejected",
               rc == 1 and "MISSING_ARTIFACT" in out, f"rc={rc}")
 
+    # The protected lockbox validator runs the same population in an identical shard job, and
+    # carries the count in the same four places. Nothing else ties it to this workflow, so a count
+    # change here could leave it behind silently -- and it runs only from main, when something is
+    # keyed, so its first failure would come long after the change that caused it.
+    lwf = yaml.safe_load(LOCKBOX_WORKFLOW.read_text(encoding="utf-8")) or {}
+    ljobs = lwf.get("jobs") or {}
+    lshard = ljobs.get("shard") or {}
+    lvalues = ((lshard.get("strategy") or {}).get("matrix") or {}).get("shard") or []
+    lart = [eval_expr(str(((s.get("with") or {}).get("name", ""))), {"matrix": {"shard": i}})
+            for s in lshard.get("steps", []) if s.get("name") == "Upload the shard receipt"
+            for i in lvalues]
+    lruns = [str(s.get("run", "")) for job in ljobs.values() for s in (job.get("steps") or [])]
+    shard_args = [int(m) for r in lruns for m in re.findall(r'--shard "\$SHARD/(\d+)"', r)]
+    shards_args = [int(m) for r in lruns for m in re.findall(r"--shards (\d+)", r)]
+    check(f"W34 the lockbox validator shards exactly as this workflow does ({WORKFLOW_SHARDS})",
+          lvalues == list(range(1, WORKFLOW_SHARDS + 1))
+          and lart == [f"lockbox-receipt-shard-{i}-of-{WORKFLOW_SHARDS}" for i in lvalues]
+          and shard_args == [WORKFLOW_SHARDS] and shards_args == [WORKFLOW_SHARDS],
+          f"matrix={lvalues} artifacts={lart} --shard={shard_args} --shards={shards_args}")
+
 
 # ==================================================================================================
 # [G] the merge authority
@@ -1054,7 +1077,9 @@ def section_gate(gate) -> None:
 
 
 def refuse_network() -> None:
-    """Offline by construction: any in-process connection attempt raises instead of reaching out."""
+    """Offline by construction: an in-process lookup or connection raises instead of reaching out.
+
+    Child processes are not covered; the ones this suite starts are offline by construction."""
     import socket
     import urllib.request
 
@@ -1063,7 +1088,9 @@ def refuse_network() -> None:
 
     socket.socket.connect = refused
     socket.socket.connect_ex = refused
+    socket.socket.sendto = refused
     socket.create_connection = refused
+    socket.getaddrinfo = refused
     urllib.request.urlopen = refused
 
 
