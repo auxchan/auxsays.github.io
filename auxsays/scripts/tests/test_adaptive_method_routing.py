@@ -24,9 +24,11 @@ Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_adaptive_method
 from __future__ import annotations
 
 import os
+import socket
 import sys
 import tempfile
 import traceback
+import urllib.request
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -457,9 +459,31 @@ def davinci_checks() -> None:
             errors: list[dict] = []
             dv.creative_cow_forum_search_candidates(record, ctx, errors)
             errors_by_record.append(errors)
-        check("C5 a refused pass is made once, and every record it served reports that refusal",
-              len(calls) == 2 and all(len(e) == 2 for e in errors_by_record),
+        check("C5 a refused pass is made once, stops at the first refusal, and every record reports it",
+              len(calls) == 1 and all(len(e) == 1 for e in errors_by_record),
               f"{len(calls)} requests, errors {[len(e) for e in errors_by_record]}")
+
+        def server_error_request(url: str) -> str:
+            calls.append(url)
+            raise dv.SourceAccessError("http_500_Internal Server Error", status=500)
+
+        def no_network(*_args, **_kwargs):
+            raise AssertionError("C5b attempted a real network call")
+
+        dv.request_text = server_error_request
+        dv._CREATIVE_COW_RUN_CACHE = {}
+        calls.clear()
+        errors = []
+        saved_socket, saved_urlopen = socket.socket, urllib.request.urlopen
+        try:
+            socket.socket = no_network  # type: ignore[assignment]
+            urllib.request.urlopen = no_network  # type: ignore[assignment]
+            dv.creative_cow_forum_search_candidates(records[0], ctx, errors)
+        finally:
+            socket.socket, urllib.request.urlopen = saved_socket, saved_urlopen
+        check("C5b a failure that is not a refusal (5xx) still walks both listing pages",
+              len(calls) == 2 and len(errors) == 2,
+              f"{len(calls)} requests, {len(errors)} errors")
 
         dv.request_text = fake_request
         dv._CREATIVE_COW_RUN_CACHE = None

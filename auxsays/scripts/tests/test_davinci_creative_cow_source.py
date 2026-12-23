@@ -265,8 +265,54 @@ def run() -> int:
     check("Creative COW health no_results when no candidates are found", creative_cow_method_status([], [], [], []) == "no_results")
     check("generic method health success status", method_status(candidates, [valid_row], [], []) == "success")
     check(
-        "Creative COW health blocked status",
-        creative_cow_method_status([], [], [], [{"reason": "creative_cow_listing_fetch_failed:http_403_Blocked"}]) == "blocked",
+        "Creative COW health blocked status for the real 403 reason text",
+        creative_cow_method_status([], [], [], [{"reason": "creative_cow_listing_fetch_failed:http_403_Forbidden"}]) == "blocked",
+    )
+    check(
+        "Creative COW health stays broken for a 5xx answer (not a refusal)",
+        creative_cow_method_status([], [], [], [{"reason": "creative_cow_listing_fetch_failed:http_500_Internal Server Error"}]) == "broken",
+    )
+
+    # Thread stage: two threads answer, the third is refused with 429. The walk must stop there,
+    # keep the two candidates already read, and report partial. Sockets are refused throughout.
+    import socket
+    import urllib.request as _urlreq
+
+    def _no_network(*_args, **_kwargs):
+        raise AssertionError("test attempted a real network call")
+
+    thread_urls = [f"https://creativecow.net/forums/thread/davinci-resolve-21-render-crash-{n}/" for n in range(1, 6)]
+    listing_many = "<html><body>" + "".join(f'<a href="{u}">t{n}</a>' for n, u in enumerate(thread_urls)) + "</body></html>"
+    thread_calls: list[str] = []
+
+    def staged_request(url: str) -> str:
+        if url == "https://creativecow.net/forums/forum/davinci-resolve/":
+            return listing_many
+        thread_calls.append(url)
+        if len(thread_calls) <= 2:
+            return THREAD_HTML
+        raise davinci.SourceAccessError("http_429_Too Many Requests", status=429)
+
+    original_socket, original_urlopen = socket.socket, _urlreq.urlopen
+    original_request_text = davinci.request_text
+    staged_errors: list[dict[str, str]] = []
+    try:
+        socket.socket = _no_network  # type: ignore[assignment]
+        _urlreq.urlopen = _no_network  # type: ignore[assignment]
+        davinci.request_text = staged_request
+        staged = creative_cow_forum_search_candidates(
+            stable_record(),
+            CollectorContext(write=False, since=None, max_pages=1),
+            staged_errors,
+        )
+    finally:
+        davinci.request_text = original_request_text
+        socket.socket, _urlreq.urlopen = original_socket, original_urlopen
+    check(
+        "Creative COW thread walk stops at the first 429 and keeps the candidates already read",
+        len(thread_calls) == 3 and len(staged) == 2 and len(staged_errors) == 1
+        and creative_cow_method_status(staged, [], [], staged_errors) == "partial",
+        f"thread_calls={len(thread_calls)}, candidates={len(staged)}, errors={staged_errors!r}",
     )
 
     print()

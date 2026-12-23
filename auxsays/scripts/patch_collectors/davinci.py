@@ -1619,6 +1619,14 @@ def creative_cow_forum_search_candidates(record: PatchRecord, context: Collector
     return [dict(candidate) for candidate in candidates]
 
 
+# A REFUSAL ENDS THE PASS. HTTP 403 and 429 are the forum saying stop, so the pass does not ask for
+# the remaining listing pages or threads once it has heard one. A refused listing page ends the pass
+# with no candidates; a refused thread ends the thread walk and keeps the candidates already read
+# (the row then says `partial`). Other failures (timeouts, 5xx) are not a refusal and keep the walk
+# going, as before.
+_CREATIVE_COW_REFUSAL_STATUSES = frozenset({403, 429})
+
+
 def _creative_cow_fetch_pass(context: CollectorContext, errors: list[dict[str, Any]]) -> list[dict[str, Any]]:
     thread_urls: list[str] = []
     seen_urls: set[str] = set()
@@ -1627,6 +1635,8 @@ def _creative_cow_fetch_pass(context: CollectorContext, errors: list[dict[str, A
             text = request_text(listing_url)
         except Exception as exc:
             errors.append({"source_url": listing_url, "reason": f"creative_cow_listing_fetch_failed:{error_reason(exc)}"})
+            if getattr(exc, "status", None) in _CREATIVE_COW_REFUSAL_STATUSES:
+                return []
             continue
         links = creative_cow_thread_links(text)
         if not links:
@@ -1644,6 +1654,8 @@ def _creative_cow_fetch_pass(context: CollectorContext, errors: list[dict[str, A
             page = request_text(source_url)
         except Exception as exc:
             errors.append({"source_url": source_url, "reason": f"creative_cow_thread_fetch_failed:{error_reason(exc)}"})
+            if getattr(exc, "status", None) in _CREATIVE_COW_REFUSAL_STATUSES:
+                break
             continue
         candidate = creative_cow_thread_candidate(source_url, page)
         if not candidate:
@@ -1665,6 +1677,11 @@ def creative_cow_method_status(
         return "partial"
     if candidates:
         return "success"
+    # A 403 is a refusal, not an unreadable answer. Python's reason text for it is "Forbidden", which
+    # carries none of the generic blocked tokens, so without this it fell through to `broken`, a
+    # status this method does not declare. Scoped to Creative COW; other callers are unchanged.
+    if any(re.search(r":http_403_", str(error.get("reason") or "")) for error in errors):
+        return "blocked"
     return method_status(candidates, accepted, rejected, errors)
 
 

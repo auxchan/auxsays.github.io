@@ -871,7 +871,7 @@ auxsays/scripts/tests/test_acquisition_method_registry.py = 45
 # histories through the real graph and requires identical accepted evidence; test_method_reprobe
 # drives the probe against a simulated source and proves a closed source is never asked;
 # test_vendor_onboarding_playbook drives every playbook step to a failure.
-auxsays/scripts/tests/test_adaptive_method_routing.py = 55
+auxsays/scripts/tests/test_adaptive_method_routing.py = 56
 auxsays/scripts/tests/test_method_reprobe.py = 140
 auxsays/scripts/tests/test_vendor_onboarding_playbook.py = 56
 auxsays/scripts/tests/test_teams_record_cleanup.py = 9
@@ -1405,7 +1405,7 @@ auxsays/scripts/tests/test_adobe_photoshop_adapter.py = 63
 auxsays/scripts/tests/test_adobe_release_notes_adapter.py = 8
 auxsays/scripts/tests/test_blackmagic_support_downloads.py = 19
 auxsays/scripts/tests/test_css_design_tokens.py = 22
-auxsays/scripts/tests/test_davinci_creative_cow_source.py = 23
+auxsays/scripts/tests/test_davinci_creative_cow_source.py = 25
 auxsays/scripts/tests/test_davinci_reddit_source.py = 27
 auxsays/scripts/tests/test_elgato_help_center_adapter.py = 111
 auxsays/scripts/tests/test_failsoft_collection.py = 25
