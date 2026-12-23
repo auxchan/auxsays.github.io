@@ -1,0 +1,245 @@
+/* AUXSAYS READER THEMES.
+ *
+ * Five looks a reader picks from the Theme menu in the top bar: Dune (the default), Soft Aurora,
+ * Tide Pool, Manga Dark and Manga (the one light theme). The choice is stored in localStorage
+ * under `auxsays.theme`; with no stored choice a reader whose system asks for light gets Manga and
+ * everyone else gets Dune. aux-base.html applies it to <html data-theme> before first paint.
+ *
+ * How it works. auxsays-custom.css writes its palette as channel tokens (--ink-rgb, --gold-rgb,
+ * --cyan-rgb, ...) and named tokens (--bg-0, --text-0, --accent-0, ...). Each theme below only
+ * re-binds those tokens, then restyles a small set of shared surfaces (panel, top bar, buttons,
+ * headings). Status colours written as var(--tone-*, #literal) keep their literal everywhere
+ * except Manga, the light theme, which darkens them so they stay readable on paper white.
+ *
+ * Load order: this file comes after auxsays-custom.css, and every rule is scoped to
+ * html[data-theme=...], so with no data-theme attribute the site renders exactly as before.
+ */
+
+@font-face { font-family: 'AUX Sans'; font-weight: 400; font-style: normal; font-display: swap; src: url('../fonts/aux-sans/aux-sans-400.woff2') format('woff2'); }
+@font-face { font-family: 'AUX Sans'; font-weight: 500; font-style: normal; font-display: swap; src: url('../fonts/aux-sans/aux-sans-500.woff2') format('woff2'); }
+@font-face { font-family: 'AUX Sans'; font-weight: 700; font-style: normal; font-display: swap; src: url('../fonts/aux-sans/aux-sans-700.woff2') format('woff2'); }
+
+/* ---------------------------------------------------------------- shared */
+html[data-theme] {
+  --t-font: 'AUX Sans', 'Helvetica Neue', Arial, ui-sans-serif, system-ui, sans-serif;
+  --radius-md: var(--t-r2);
+}
+html[data-theme], html[data-theme] body { font-family: var(--t-font); background: var(--bg-0); }
+html[data-theme] .aux-bg { background: var(--t-ground); }
+html[data-theme] .systems-lottie, html[data-theme] .systems-rings { display: none; }
+html[data-theme] .panel {
+  background: var(--t-card);
+  border: var(--t-card-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--t-card-shadow);
+}
+html[data-theme] .aux-topbar { background: var(--t-bar); border-bottom: var(--t-bar-border); }
+html[data-theme] .btn:hover, html[data-theme] .btn:focus-visible,
+html[data-theme] .btn-home:hover, html[data-theme] .btn-home:focus-visible { color: var(--t-on-accent); }
+html[data-theme] ::selection { background: var(--accent-1); color: var(--t-on-accent); }
+html[data-theme] .hero-panel-backdrop { filter: var(--t-photo); }
+/* Small accent text sits on the ground's brightest glow: use the text-safe accent. */
+html[data-theme] .home-section-label { color: var(--accent-1); }
+
+/* The Theme menu (aux-base.html). */
+.aux-theme-pick { display: none; }
+html[data-theme] .aux-theme-pick {
+  display: inline-flex; align-items: center; gap: .45rem; flex: 0 0 auto;
+  color: var(--text-2); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase;
+}
+.aux-theme-pick select {
+  appearance: none; -webkit-appearance: none; cursor: pointer;
+  font: 500 .86rem/1.2 var(--t-font, inherit); letter-spacing: .02em; text-transform: none;
+  color: var(--text-0); background-color: rgba(var(--ink-rgb), .04);
+  background-image: linear-gradient(45deg, transparent 50%, var(--accent-1) 50%), linear-gradient(135deg, var(--accent-1) 50%, transparent 50%);
+  background-position: calc(100% - 15px) 52%, calc(100% - 10px) 52%;
+  background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+  border: 1px solid var(--border-strong); border-radius: var(--t-r2);
+  padding: .5rem 1.9rem .5rem .75rem;
+}
+.aux-theme-pick select:focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
+.aux-theme-pick option { color: #111; background: #fff; }
+/* Phones: the menu shares the brand row instead of adding a third row to the sticky bar. */
+@media (max-width: 760px) {
+  html[data-theme] .aux-topbar-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: .75rem; row-gap: .6rem; }
+  html[data-theme] .aux-topbar-inner > .brand { grid-column: 1; grid-row: 1; width: auto; }
+  html[data-theme] .aux-topbar-inner > .aux-theme-pick { grid-column: 2; grid-row: 1; }
+  html[data-theme] .aux-topbar-inner > .aux-nav { grid-column: 1 / -1; grid-row: 2; }
+  html[data-theme] .aux-theme-pick select { padding: .4rem 1.75rem .4rem .65rem; font-size: .8rem; }
+}
+@media (max-width: 860px) {
+  html[data-theme] .aux-theme-pick span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
+/* ---------------------------------------------------------------- Dune (default) */
+html[data-theme="dune"] {
+  --rail-gradient: linear-gradient(180deg, #ffb36b, #f08a3c 55%, #fff3e2);
+  color-scheme: dark;
+  --ink-rgb: 255,236,214; --text-rgb: 253,238,221;
+  --gold-rgb: 255,179,107; --gold0-rgb: 240,138,60; --golddim-rgb: 214,140,84;
+  --cyan-rgb: 255,201,143; --cyan2-rgb: 255,170,100; --teal-rgb: 255,180,120;
+  --deep-rgb: 26,10,4; --deep2-rgb: 36,14,6;
+  --bg-0: #120703; --bg-1: #1a0a04; --bg-2: #24100a; --bg-3: #2e150b;
+  --text-0: #fdeedd; --text-1: #f0d2b0; --text-2: #c49a74;
+  --accent-0: #f08a3c; --accent-1: #ffb36b;
+  --cyan-0: #ffc98f; --cyan-1: #ffe0bd;
+  --teal-ambient: rgba(255,150,80,.12);
+  --border-subtle: rgba(255,180,110,.16); --border-strong: rgba(255,180,110,.32);
+  --shadow-soft: 0 18px 40px rgba(10,3,0,.55);
+  --radius-xl: 18px; --radius-lg: 14px; --t-r2: 10px;
+  --t-ground: radial-gradient(1500px 760px at 50% -260px, rgba(255,140,50,.30), transparent 66%), linear-gradient(180deg, #2c1106 0, #190a04 760px, #120703 100%);
+  --t-card: rgba(36,14,6,.62); --t-card-border: 1px solid rgba(255,180,110,.22); --t-card-shadow: 0 18px 40px rgba(10,3,0,.55);
+  --t-bar: rgba(30,11,4,.78); --t-bar-border: 1px solid rgba(255,180,110,.14);
+  --t-on-accent: #1a0a04;
+  --t-photo: sepia(.55) saturate(1.5) hue-rotate(-18deg) brightness(.92);
+}
+
+/* ---------------------------------------------------------------- Soft Aurora */
+html[data-theme="aurora"] {
+  --rail-gradient: linear-gradient(180deg, #7fe3ff, #2a6bff 60%, #ffd27a);
+  color-scheme: dark;
+  --ink-rgb: 232,241,251; --text-rgb: 232,241,251;
+  --gold-rgb: 127,227,255; --gold0-rgb: 69,193,239; --golddim-rgb: 110,170,220;
+  --cyan-rgb: 255,210,122; --cyan2-rgb: 255,190,90; --teal-rgb: 90,160,230;
+  --deep-rgb: 13,23,35; --deep2-rgb: 18,32,49;
+  --bg-0: #0f1a27; --bg-1: #122031; --bg-2: #152538; --bg-3: #1f3249;
+  --text-0: #e8f1fb; --text-1: #b7c8dc; --text-2: #8fa5be;
+  --accent-0: #45c1ef; --accent-1: #7fe3ff;
+  --cyan-0: #ffd27a; --cyan-1: #ffe3a8;
+  --teal-ambient: rgba(63,182,255,.12);
+  --border-subtle: #1f3249; --border-strong: #2c4766;
+  --shadow-soft: 10px 10px 24px #08101a, -8px -8px 20px #1a2c42;
+  --radius-xl: 26px; --radius-lg: 18px; --t-r2: 14px;
+  --t-ground: radial-gradient(1000px 560px at 85% -12%, rgba(63,182,255,.24), transparent 62%), #0f1a27;
+  --t-card: linear-gradient(150deg, #16293f, #111d2c 75%); --t-card-border: 0 solid transparent;
+  --t-card-shadow: 10px 10px 24px #08101a, -8px -8px 20px #1a2c42;
+  --t-bar: rgba(15,26,39,.82); --t-bar-border: 1px solid #1f3249;
+  --t-on-accent: #0b1420;
+  --t-photo: saturate(.9) hue-rotate(8deg);
+}
+
+/* ---------------------------------------------------------------- Tide Pool */
+html[data-theme="tide"] {
+  --rail-gradient: linear-gradient(180deg, #8ff0dc, #2fd0c0 45%, #ff9a7a);
+  color-scheme: dark;
+  --ink-rgb: 228,247,243; --text-rgb: 228,247,243;
+  --gold-rgb: 255,154,122; --gold0-rgb: 242,119,90; --golddim-rgb: 230,140,110;
+  --cyan-rgb: 143,240,220; --cyan2-rgb: 47,208,192; --teal-rgb: 120,230,210;
+  --deep-rgb: 4,22,25; --deep2-rgb: 6,32,36;
+  --bg-0: #041417; --bg-1: #061b1e; --bg-2: #0a2a2c; --bg-3: #0e3538;
+  --text-0: #e4f7f3; --text-1: #b6d9d2; --text-2: #86b0a8;
+  --accent-0: #f2775a; --accent-1: #ff9a7a;
+  --cyan-0: #8ff0dc; --cyan-1: #c2fff0;
+  --teal-ambient: rgba(40,210,190,.14);
+  --border-subtle: rgba(120,230,210,.16); --border-strong: rgba(120,230,210,.3);
+  --shadow-soft: 0 18px 40px rgba(0,8,10,.5);
+  --radius-xl: 18px; --radius-lg: 14px; --t-r2: 12px;
+  --t-ground: radial-gradient(1500px 760px at 50% -260px, rgba(40,210,190,.34), transparent 66%), radial-gradient(900px 500px at 100% 40%, rgba(255,140,110,.08), transparent 60%), linear-gradient(180deg, #0a3a3c 0, #06201f 760px, #041417 100%);
+  --t-card: rgba(6,32,36,.64); --t-card-border: 1px solid rgba(120,230,210,.22); --t-card-shadow: 0 18px 40px rgba(0,8,10,.5);
+  --t-bar: rgba(4,24,27,.8); --t-bar-border: 1px solid rgba(120,230,210,.14);
+  --t-on-accent: #041417;
+  --t-photo: hue-rotate(-12deg) saturate(1.1);
+}
+html[data-theme="tide"] .panel { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+
+/* ---------------------------------------------------------------- Manga Dark */
+html[data-theme="manga-dark"] {
+  --rail-gradient: linear-gradient(180deg, #ff6357, #ebe6da);
+  color-scheme: dark;
+  --ink-rgb: 235,230,218; --text-rgb: 235,230,218;
+  --gold-rgb: 255,79,66; --gold0-rgb: 217,58,46; --golddim-rgb: 207,201,187;
+  --cyan-rgb: 235,230,218; --cyan2-rgb: 255,79,66; --teal-rgb: 207,201,187;
+  --deep-rgb: 20,20,20; --deep2-rgb: 27,27,27;
+  --bg-0: #141414; --bg-1: #1b1b1b; --bg-2: #202020; --bg-3: #2a2a2a;
+  --text-0: #ebe6da; --text-1: #cfc9bb; --text-2: #a39d90;
+  --accent-0: #f2554a; --accent-1: #ff6357;
+  --cyan-0: #ff8a80; --cyan-1: #ffb3ab;
+  --teal-ambient: transparent;
+  --border-subtle: #3a3a3a; --border-strong: #cfc9bb;
+  --shadow-soft: 6px 6px 0 #050505;
+  --radius-xl: 0; --radius-lg: 0; --t-r2: 0;
+  --t-ground: #141414;
+  --t-card: #1b1b1b; --t-card-border: 2px solid #cfc9bb; --t-card-shadow: 6px 6px 0 #050505;
+  --t-bar: #141414; --t-bar-border: 2px solid #cfc9bb;
+  --t-on-accent: #141414;
+  --t-photo: grayscale(1) contrast(1.15) brightness(.85);
+}
+
+/* ---------------------------------------------------------------- Manga (light) */
+html[data-theme="manga"] {
+  --rail-gradient: linear-gradient(180deg, #0d0d0d, #cc1209);
+  color-scheme: light;
+  --ink-rgb: 13,13,13; --text-rgb: 13,13,13;
+  --gold-rgb: 204,18,9; --gold0-rgb: 181,14,8; --golddim-rgb: 13,13,13;
+  --cyan-rgb: 13,13,13; --cyan2-rgb: 204,18,9; --teal-rgb: 13,13,13;
+  --deep-rgb: 255,255,255; --deep2-rgb: 255,255,255;
+  --bg-0: #f7f5ef; --bg-1: #ffffff; --bg-2: #efece4; --bg-3: #e4e0d6;
+  --text-0: #0d0d0d; --text-1: #262626; --text-2: #555555;
+  --accent-0: #b80e08; --accent-1: #cc1209;
+  --cyan-0: #b3150e; --cyan-1: #cc1209;
+  --teal-ambient: transparent;
+  --border-subtle: #d6d2c6; --border-strong: #0d0d0d;
+  --shadow-soft: 7px 7px 0 #0d0d0d;
+  --radius-xl: 0; --radius-lg: 0; --t-r2: 0;
+  --t-ground: #f7f5ef;
+  --t-card: #ffffff; --t-card-border: 3px solid #0d0d0d; --t-card-shadow: 7px 7px 0 #0d0d0d;
+  --t-bar: #f7f5ef; --t-bar-border: 3px solid #0d0d0d;
+  --t-on-accent: #ffffff;
+  --t-photo: grayscale(1) contrast(1.1) brightness(1.6);
+  /* Status text, darkened for paper white (auxsays-custom.css keeps the light literals as fallbacks). */
+  --tone-pos: #0f6b3a; --tone-neg: #b50e08; --tone-warn: #7a4b00; --tone-info: #0b5a6e;
+  --tone-plain: #333333; --tone-violet: #4b2fa0;
+}
+
+/* Brutalist geometry for both Manga themes: square corners, heavy type. */
+html[data-theme^="manga"] .aux-topbar *, html[data-theme^="manga"] .aux-shell *, html[data-theme^="manga"] .aux-footer * { border-radius: 0 !important; }
+html[data-theme^="manga"] .aux-topbar { -webkit-backdrop-filter: none; backdrop-filter: none; }
+html[data-theme^="manga"] h1, html[data-theme^="manga"] h2, html[data-theme^="manga"] h3 { font-weight: 700; letter-spacing: -.015em; }
+html[data-theme^="manga"] .aux-nav a.is-active { background: var(--accent-1); border-color: var(--accent-1); color: var(--t-on-accent); }
+html[data-theme="manga"] .hero-panel-backdrop { opacity: .35; }
+html[data-theme="manga"] .systems-field { display: none; }
+
+/* ---------------------------------------------------------------- type scale (every theme)
+ * The patch page used three different header styles for its sections (plain 16px, tracked
+ * uppercase, and a 1.85rem headline) and set its evidence notes in 11.5px tracked capitals.
+ * One step for every section header, sentence-case notes that wrap cleanly. */
+/* Same frame for every section card, open or closed: the card pads the sides, the header spans it. */
+html[data-theme] .update-content-grid > details.update-info-card { padding: 0 1.3rem; }
+html[data-theme] .update-content-grid > details.update-info-card[open] { padding-bottom: 1.25rem; }
+html[data-theme] .update-technical-details__body, html[data-theme] .update-sources-disclosure__body { padding: 0; }
+html[data-theme] .update-content-grid > .update-info-card > summary {
+  display: flex; align-items: baseline; gap: .6rem; list-style: none; cursor: pointer;
+  margin: 0 -1.3rem; padding: 1.05rem 1.3rem; color: var(--text-0);
+  font-size: 1.08rem; font-weight: 650; line-height: 1.3; letter-spacing: -.005em; text-transform: none;
+}
+html[data-theme] .update-content-grid > .update-info-card > summary::-webkit-details-marker { display: none; }
+html[data-theme] .update-content-grid > .update-info-card > summary::before {
+  content: "\25B8"; flex: 0 0 auto; margin: 0; color: var(--accent-1); font-size: .85em;
+  transform: none; transition: transform .18s ease;
+}
+html[data-theme] .update-content-grid > .update-info-card[open] > summary::before { transform: rotate(90deg); }
+html[data-theme] .update-info-card__title { font: inherit; letter-spacing: inherit; text-transform: inherit; }
+html[data-theme] .update-sources-count { font-size: .8rem; font-weight: 500; letter-spacing: .02em; text-transform: none; color: var(--text-2); }
+html[data-theme] .consensus-chart-meta {
+  font-size: .82rem; font-weight: 500; line-height: 1.5; letter-spacing: 0; text-transform: none;
+  text-align: left; color: var(--text-2);
+}
+html[data-theme] .update-evidence-panel .aux-collapsible-card summary { font-size: .95rem; font-weight: 600; line-height: 1.4; }
+/* Home tracker tiles: even rhythm between name and source, so the two-up grid on a phone reads as rows. */
+html[data-theme] .home-tracker-item .home-tracker-link { padding: .55rem .8rem; gap: .18rem; align-content: start; }
+html[data-theme] .home-tracker-name { font-weight: 600; line-height: 1.25; }
+html[data-theme] .home-tracker-desc { font-size: .74rem; line-height: 1.35; }
+/* Home reading text: one body size (15px) for the panel copy, 14px for its notes, nothing
+ * smaller than 13.5px for a verdict line. */
+html[data-theme] .home-findings-summary, html[data-theme] .home-findings-empty, html[data-theme] .home-tracker-nav > p { font-size: .94rem; line-height: 1.6; }
+html[data-theme] .home-findings-note, html[data-theme] .home-findings-follow { font-size: .875rem; line-height: 1.55; }
+html[data-theme] .home-patch-copy > em { font-size: .85rem; line-height: 1.45; }
+/* Phone titles: two lines of a long build name, not three lines of a poster. */
+@media (max-width: 760px) {
+  html[data-theme] .update-title, html[data-theme] .article-title { font-size: clamp(1.6rem, 7vw, 2.1rem); line-height: 1.08; letter-spacing: -.025em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme] .update-content-grid > .update-info-card > summary::before { transition: none; }
+}
+/* Manga sets section headers like its other headings: heavy capitals. */
+html[data-theme^="manga"] .update-content-grid > .update-info-card > summary { font-weight: 800; text-transform: uppercase; letter-spacing: .03em; font-size: 1rem; }

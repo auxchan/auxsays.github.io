@@ -55,6 +55,10 @@ from pathlib import Path
 _REPO = Path(__file__).resolve().parents[3]
 _AUX = _REPO / "auxsays"
 CSS_PATH = _AUX / "assets" / "css" / "auxsays-custom.css"
+# The reader-selectable site themes. Linked after auxsays-custom.css so a theme can restyle the
+# shared surfaces; every heading must still clear the threshold with it in the cascade.
+THEMES_CSS_PATH = _AUX / "assets" / "css" / "aux-themes.css"
+SHEET_ORDER = ["theme", "site", "themes"]
 UPDATE_LAYOUT = _AUX / "_layouts" / "aux-update.html"
 BASE_LAYOUT = _AUX / "_layouts" / "aux-base.html"
 
@@ -1046,7 +1050,7 @@ SURFACES = [
 ]
 
 
-def sheets_for(dom: Node, site_rules: list, theme_rules: list) -> tuple:
+def sheets_for(dom: Node, site_rules: list, theme_rules: list, themes_rules: list = None) -> tuple:
     """Stylesheets in the order the rendered <head> links them -> (sheets, names, unknown)."""
     sheets, names, unknown = [], [], []
     for link in select(dom, "link"):
@@ -1059,6 +1063,9 @@ def sheets_for(dom: Node, site_rules: list, theme_rules: list) -> tuple:
         elif href.endswith("/auxsays-custom.css"):
             sheets.append(site_rules)
             names.append("site")
+        elif href.endswith("/aux-themes.css") and themes_rules is not None:
+            sheets.append(themes_rules)
+            names.append("themes")
         else:
             unknown.append(href)
     return sheets, names, unknown
@@ -1169,6 +1176,7 @@ def run() -> int:
 
     site_rules = parse_stylesheet(CSS_PATH.read_text(encoding="utf-8"), start_order=100000)
     theme_rules = parse_stylesheet(THEME_CONTRACT, start_order=0)
+    themes_rules = parse_stylesheet(THEMES_CSS_PATH.read_text(encoding="utf-8"), start_order=200000)
 
     # ---------- R: the real page ----------
     print("\n[R] the real layout renders, and is styled in the order its <head> links")
@@ -1180,15 +1188,15 @@ def run() -> int:
     check("R2 the rendered body carries the layout-derived class aux-update",
           bool(body) and {"aux-page", "aux-update"} <= body[0].classes,
           body[0].attrs.get("class") if body else "no <body>")
-    sheets, names, unknown = sheets_for(dom, site_rules, theme_rules)
-    check("R3 the theme stylesheet is linked before auxsays-custom.css, and nothing else is",
-          names == ["theme", "site"] and not unknown, f"order={names} unknown={unknown}")
-    if names != ["theme", "site"]:
-        sheets = [theme_rules, site_rules]
+    sheets, names, unknown = sheets_for(dom, site_rules, theme_rules, themes_rules)
+    check("R3 the theme stylesheet, then auxsays-custom.css, then aux-themes.css -- and nothing else",
+          names == SHEET_ORDER and not unknown, f"order={names} unknown={unknown}")
+    if names != SHEET_ORDER:
+        sheets = [theme_rules, site_rules, themes_rules]
     # Every rule that could colour or paint something must be one the evaluator understands.
     relevant = ("color", "background", "background-color", "background-image", "position", "z-index")
     blind = []
-    for r in site_rules + theme_rules:
+    for r in site_rules + theme_rules + themes_rules:
         if any(p in relevant or p.startswith("--") for p, _v, _i in r.decls):
             try:
                 [parse_selector(s) for s in r.selectors]
@@ -1337,9 +1345,9 @@ def run() -> int:
         check(f"L {label} carries the AUXSAYS ground class",
               bool(lbody) and "aux-page" in lbody[0].classes,
               lbody[0].attrs.get("class") if lbody else "no <body>")
-        lsheets, lnames, _unknown = sheets_for(ldom, site_rules, theme_rules)
-        if lnames != ["theme", "site"]:
-            lsheets = [theme_rules, site_rules]
+        lsheets, lnames, _unknown = sheets_for(ldom, site_rules, theme_rules, themes_rules)
+        if lnames != SHEET_ORDER:
+            lsheets = [theme_rules, site_rules, themes_rules]
         lheadings = [n for n in ldom.walk() if re.fullmatch(r"h[1-6]", n.tag)]
         for scheme, width in ENVS:
             st = styler(lsheets, scheme, width)
