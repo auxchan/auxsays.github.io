@@ -355,10 +355,13 @@ def section_c(render) -> None:
     eout = render({"explain": {"template": "{% include patch-evidence-overview.html part='explain' record=page %}",
                                "site": esite, "page": {"product_id": "p", "update_version": "1.0"}}})
     ex = " ".join(re.sub(r"<[^>]+>", " ", (eout or {}).get("explain", "")).split())
-    check("CT7 rendered: the What-breaks links cite a forum thread in APA style (semicolon-separated); other links keep "
-          "their numbers",
-          "(counted reports: Adobe Community. (2025, December 3). Install fails with Exit Code 7 [Online forum post]. "
-          "https://community.adobe.com/questions-9/x-1 ; 2 )" in ex and "(counted reports: 3 , 4 )" in ex, ex)
+    raw = (eout or {}).get("explain", "")
+    check("CT7 rendered: a What-breaks line with a forum thread lists its reports under the line, the thread in APA "
+          "style and the other report by its number; a line with no forum thread keeps its numbered links inline",
+          "say X. 2 counted reports Adobe Community. (2025, December 3). Install fails with Exit Code 7 [Online forum "
+          "post]. https://community.adobe.com/questions-9/x-1 Counted report 2 1 says Y. (counted reports: 3 , 4 )" in ex
+          and raw.count('<details class="update-explanation__cites">') == 1
+          and raw.count('<ul class="update-explanation__lines">') == 1, ex)
     vsite = {"data": {"verdict_projection": {"schema_version": 1, "pages": {},
                                              "withheld": {key: "No verdict yet: FORUM LINE."}}}}
     gtpl = "{% include patch-verdict-gate.html record=page count=2 %}[{{ gate_label }}|{{ gate_body }}]"
