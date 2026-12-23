@@ -20,8 +20,9 @@ corrects the theme one of them carries. Their contract, pinned here:
   F  the writers are the two scoped Reader commands, never anything unscoped
   G  auditability: the run audit names the manifest, the store before and after, the labels and the deltas, and
      the committed audits agree with the committed manifests
-  H  the committed store holds the two re-admitted and corrected, and on stored text the shipped veto refuses
-     exactly the manifest's rows among all counted Acrobat rows (the manifest is the exemption list)
+  H  the committed store holds the two re-admitted and corrected, and on stored text the shipped veto (the
+     Acrobat collector's build-role gate) refuses exactly the manifest's rows among all counted Acrobat rows
+     (the manifest is the exemption list)
   I  writeback stability: a rediscovery is never appended, and a collector may not modify a re-admitted row
   J  the pinned label correction refuses anything but the shipped classifier's own answer
 
@@ -55,7 +56,7 @@ import yaml  # noqa: E402
 import readmit_adjudicated_rows as ra  # noqa: E402
 import withdraw_windows_identity_not_the_subject_rows as aux072  # noqa: E402
 from lib import collector_ownership, evidence_loss  # noqa: E402
-from lib.target_outcome import target_is_contradicted  # noqa: E402
+from patch_collectors import adobe_acrobat_community as acrobat  # noqa: E402
 from patch_collectors import base  # noqa: E402
 
 TOOL = SCRIPTS / "readmit_adjudicated_rows.py"
@@ -602,9 +603,15 @@ def run() -> int:  # noqa: PLR0915
     check("H3 the tool over the committed tree is a no-op: both already re-admitted",
           live_dry.returncode == 0 and live_dry.stdout.count("[already_readmitted") == 2
           and "rows re-admitted by this run: 0" in live_dry.stdout, live_dry.stdout[-300:] + live_dry.stderr[-300:])
+    # The shipped veto is the one the Acrobat collector applies: since #306 that is its build-role gate
+    # (`_target_role`, lib/acrobat_build_roles.py), which sits on top of the shared classifier and clears phrasings
+    # the shared cue list misreads, such as "the user I am working with is on version X" (thread 1630002). Replaying
+    # the bare shared `target_is_contradicted` here would flag rows the collector rightly counts.
+    tracked = acrobat.TrackedVersionsForRun()
     vetoed = sorted(short(r) for r in live_rows
                     if r.get("product_id") in (READER, PRO) and r.get("counted") is True
-                    and target_is_contradicted(joined_text(r), str(r.get("update_version") or "")) is not None)
+                    and acrobat._target_role(joined_text(r), r["product_id"], str(r.get("update_version") or ""),
+                                             tracked(r["product_id"]), title=acrobat._post_title(r)).vetoes)
     counted_acrobat = sum(1 for r in live_rows if r.get("product_id") in (READER, PRO) and r.get("counted") is True)
     check("H4 on stored text the shipped veto refuses exactly the manifest's rows among every counted Acrobat row "
           "(the manifest is the exemption list; the veto itself is unchanged)",
