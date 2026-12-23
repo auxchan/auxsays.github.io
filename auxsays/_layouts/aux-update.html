@@ -654,6 +654,15 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
 {% endif %}
 
 <div id="top" class="update-page-shell reveal-up">
+  {%- comment -%}
+    SPLIT LAYOUT (wide screens). The page is two columns from 1180px: on the left, what the reader
+    decides with -- which build this is, the AUXSAYS verdict, and the numbered list of sections; on the
+    right, the evidence and every section, each numbered in the right margin. Below 1180px both
+    wrappers are `display: contents`, so the page keeps its single column and the section list stays
+    sticky across the whole page. Nothing inside moved except this list, which used to follow the
+    evidence card and now follows the verdict.
+  {%- endcomment %}
+  <div class="update-split-side">
   <section class="panel update-hero update-hero--v3">
     <div class="update-hero-main update-hero-main--clean">
       <a class="update-back-link" href="{{ company.company_url | default: product.product_url | default: '/updates/' | relative_url }}">&lt; Back to {{ company.company_name | default: product.product_name | default: 'Patch Feed' }}</a>
@@ -877,6 +886,23 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
       {%- endif %}
 
 
+    </div>
+  </section>
+
+  <nav class="update-section-nav" aria-label="Patch page sections">
+    <a href="#evidence">Evidence</a>
+    <a href="#official-patch-notes">Official Patch Notes</a>
+    {% if technical_details_renderable %}<a href="#technical-details">Technical Details</a>{% endif %}
+    <a href="#user-reports-sources">User Reports / Sources</a>
+    <a href="#monitoring">Collection Health</a>
+    <a href="{{ '/updates/methodology/' | relative_url }}">Methodology</a>
+    {% if has_public_history %}<a href="#history">History / Updates</a>{% endif %}
+  </nav>
+  </div>
+
+  <div class="update-split-main">
+  <section class="panel update-evidence-panel" id="evidence" aria-label="Evidence">
+    <div class="update-hero-main update-evidence-main">
       {%- comment -%}
         TWO AXES, NAMED. The verdict above is AUXSAYS's recommendation; the word below is the RAW
         SENTIMENT of the user-report sample. They are different questions, and labelling the second
@@ -951,14 +977,6 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
     </div>
   </section>
 
-  <nav class="update-section-nav" aria-label="Patch page sections">
-    <a href="#official-patch-notes">Official Patch Notes</a>
-    {% if technical_details_renderable %}<a href="#technical-details">Technical Details</a>{% endif %}
-    <a href="#user-reports-sources">User Reports / Sources</a>
-    <a href="#monitoring">Collection Health</a>
-    <a href="{{ '/updates/methodology/' | relative_url }}">Methodology</a>
-    {% if has_public_history %}<a href="#history">History / Updates</a>{% endif %}
-  </nav>
 
   <section class="update-content-grid">
     {%- comment -%} Whose notes these are, when the vendor published this version's notes per
@@ -1386,4 +1404,5 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         {% endif %}
     </div>
   </section>
+  </div>
 </div>

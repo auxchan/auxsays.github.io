@@ -1925,3 +1925,127 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 });
+
+/* PATCH PAGE SECTION NUMBERS AND CONNECTOR LINE (aux-update.html, split layout from 1180px).
+ *
+ * Numbers follow the sections as the reader SEES them (top to bottom), not their order in the source:
+ * the content grid places sections with CSS `order`, and a section that is not rendered for a record
+ * gets no number, so the list never skips one. The same number is written onto the matching link in
+ * the section list. Between consecutive numbers a short line segment is drawn; each fills, in the
+ * theme's gradient, as the reading line passes it. Everything here is decoration on top of a page that
+ * is complete without it: on narrow screens, or if this never runs, the page is unchanged. */
+document.addEventListener('DOMContentLoaded', () => {
+  const main = document.querySelector('.update-split-main');
+  const nav = document.querySelector('.update-section-nav');
+  if (!main || !nav) return;
+  const wide = window.matchMedia('(min-width: 1180px)');
+  const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const rail = document.createElement('div');
+  rail.className = 'update-rail';
+  rail.setAttribute('aria-hidden', 'true');
+  main.appendChild(rail);
+  let marks = [];
+  let segs = [];
+  const GAP = 22;
+
+  const sectionsInView = () => {
+    const ids = links.map((a) => a.getAttribute('href').slice(1));
+    return ids.map((id) => document.getElementById(id))
+      .filter((el) => el && main.contains(el) && el.getClientRects().length > 0)
+      .sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+  };
+
+  const numberLinks = (sections) => {
+    links.forEach((a) => { delete a.dataset.secN; });
+    sections.forEach((el, i) => {
+      const n = String(i + 1).padStart(2, '0');
+      links.filter((a) => a.getAttribute('href') === `#${el.id}`).forEach((a) => { a.dataset.secN = n; });
+    });
+    // List the links in the same order, so 01, 02, 03 read down the list as they read down the page.
+    // Links to sections that are not shown, and links off the page, keep their order after them.
+    const ordered = sections.map((el) => links.find((a) => a.getAttribute('href') === `#${el.id}`))
+      .filter((a) => a && a.parentNode === nav);
+    const rest = Array.from(nav.children).filter((c) => !ordered.includes(c));
+    ordered.concat(rest).forEach((c) => nav.appendChild(c));
+  };
+
+  const build = () => {
+    const sections = sectionsInView();
+    numberLinks(sections);
+    rail.textContent = '';
+    marks = [];
+    segs = [];
+    if (!wide.matches || sections.length === 0) return;
+    const top0 = main.getBoundingClientRect().top;
+    const ys = sections.map((el) => {
+      const head = el.querySelector(':scope > summary') || el;
+      const r = head.getBoundingClientRect();
+      const lineH = Math.min(r.height, 44);
+      return (head === el ? r.top + 32 : r.top + lineH / 2) - top0;
+    });
+    ys.forEach((y, i) => {
+      const num = document.createElement('span');
+      num.className = 'update-rail-num';
+      num.textContent = String(i + 1).padStart(2, '0');
+      num.style.top = `${y}px`;
+      rail.appendChild(num);
+      marks.push({ y, el: num, id: sections[i].id });
+    });
+    const total = ys[ys.length - 1] - ys[0];
+    rail.style.setProperty('--rail-h', `${Math.max(total, 1)}px`);
+    for (let k = 0; k < ys.length - 1; k += 1) {
+      const a = ys[k] + GAP;
+      const b = ys[k + 1] - GAP;
+      if (b - a < 8) continue;
+      const seg = document.createElement('span');
+      seg.className = 'update-rail-seg';
+      seg.style.top = `${a}px`;
+      seg.style.height = `${b - a}px`;
+      const fill = document.createElement('i');
+      fill.style.setProperty('--rail-y', `${ys[0] - a}px`);
+      seg.appendChild(fill);
+      rail.appendChild(seg);
+      segs.push({ a, b, fill });
+    }
+    paint();
+  };
+
+  const paint = () => {
+    if (!marks.length) return;
+    const read = window.innerHeight * 0.42 - main.getBoundingClientRect().top;
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    segs.forEach((s) => {
+      const p = atEnd ? 1 : Math.max(0, Math.min(1, (read - s.a) / (s.b - s.a)));
+      s.fill.style.setProperty('--f', p.toFixed(3));
+    });
+    let cur = 0;
+    marks.forEach((m, i) => { if (read >= m.y - 8) cur = i; });
+    if (atEnd) cur = marks.length - 1;
+    marks.forEach((m, i) => {
+      m.el.classList.toggle('is-current', i === cur);
+      m.el.classList.toggle('is-reached', i < cur);
+    });
+    links.forEach((a) => a.classList.toggle('is-current', a.getAttribute('href') === `#${marks[cur].id}`));
+  };
+
+  let queued = 0;
+  const soon = () => {
+    if (queued) return;
+    queued = window.requestAnimationFrame(() => { queued = 0; build(); });
+  };
+  window.addEventListener('scroll', () => window.requestAnimationFrame(paint), { passive: true });
+  window.addEventListener('resize', soon);
+  if (wide.addEventListener) wide.addEventListener('change', soon);
+  if (window.ResizeObserver) new ResizeObserver(soon).observe(main);
+  main.addEventListener('toggle', soon, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+
+  // A link to a closed section opens it, so the jump lands on its content rather than on a bare heading.
+  links.forEach((a) => {
+    a.addEventListener('click', () => {
+      const target = document.getElementById(a.getAttribute('href').slice(1));
+      if (target && target.tagName === 'DETAILS' && !target.open) target.open = true;
+    });
+  });
+  build();
+});

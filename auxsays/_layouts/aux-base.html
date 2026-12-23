@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dune">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -47,6 +47,24 @@
     {%- comment -%} END FEED AUTODISCOVERY {%- endcomment %}
     <link rel="stylesheet" href="{{ '/assets/css/jekyll-theme-chirpy.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/auxsays-custom.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/aux-themes.css' | relative_url }}">
+    <script>
+      /* READER THEME, APPLIED BEFORE FIRST PAINT (assets/css/aux-themes.css). A theme the reader
+       * picked from the Theme menu is kept in localStorage; with none, a system that asks for light
+       * gets Manga and everyone else Dune, the theme already written on <html>. An unknown stored
+       * value, or storage that throws, leaves that server-side default in place. */
+      (function () {
+        try {
+          var ok = { 'dune': 1, 'aurora': 1, 'tide': 1, 'manga-dark': 1, 'manga': 1 };
+          var t = null;
+          try { t = window.localStorage.getItem('auxsays.theme'); } catch (e) { t = null; }
+          if (!ok[t]) {
+            t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'manga' : 'dune';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) { /* the server-side theme stands */ }
+      })();
+    </script>
     <script>
       /* ARM THE REVEAL ANIMATION BEFORE FIRST PAINT.
        *
@@ -139,6 +157,29 @@
           <a href="{{ '/articles/' | relative_url }}" {% if page.url contains '/articles/' or page.layout == 'aux-post' %}class="is-active"{% endif %}>Articles</a>
           <a href="{{ '/about/' | relative_url }}" {% if page.url contains '/about/' %}class="is-active"{% endif %}>About Aux</a>
         </nav>
+
+        <label class="aux-theme-pick">
+          <span>Theme</span>
+          <select id="aux-theme-select" aria-label="Site theme">
+            <option value="dune">Dune</option>
+            <option value="aurora">Soft Aurora</option>
+            <option value="tide">Tide Pool</option>
+            <option value="manga-dark">Manga Dark</option>
+            <option value="manga">Manga</option>
+          </select>
+        </label>
+        <script>
+          (function () {
+            var sel = document.getElementById('aux-theme-select');
+            if (!sel) return;
+            var root = document.documentElement;
+            sel.value = root.getAttribute('data-theme') || 'dune';
+            sel.addEventListener('change', function () {
+              root.setAttribute('data-theme', sel.value);
+              try { window.localStorage.setItem('auxsays.theme', sel.value); } catch (e) { /* this visit only */ }
+            });
+          })();
+        </script>
       </div>
     </header>
 
