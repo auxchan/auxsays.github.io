@@ -411,6 +411,34 @@ def tier2_row_from_rejection(rejected_row: dict[str, Any], *, windows: list[Rele
         captured_at=captured_at)
 
 
+# The fields an UNRESOLVED row is built with -- exactly what unresolved_row_from_rejection sets.
+UNRESOLVED_ROW_FIELDS = frozenset({
+    "report_id", "product_id", "source_family", "source_type", "source_url", "source_report_id",
+    "report_date", "report_title", "report_excerpt", "classification", "confirmation_state",
+    "promotion_eligible", "strict_exclusion_reason", "captured_at",
+})
+
+# Every other Tier2Row field is set only when a report is LINKED to a release (the PowerPoint and
+# Acrobat update-linked builders): the patch key the templates filter on, the associated version and
+# build, the basis, the update_link_* reasons, the stated families and the issue/author facts read
+# with the linkage. Derived from the dataclass, so a field added to Tier2Row later is treated as
+# linked-only until someone deliberately adds it to the unresolved shape.
+LINKED_ONLY_FIELDS = frozenset(
+    name for name in Tier2Row.__dataclass_fields__ if name != "extra") - UNRESOLVED_ROW_FIELDS
+
+
+def strip_linkage(row: dict[str, Any]) -> dict[str, Any]:
+    """A row that is not update_linked carries none of the linked-only fields.
+
+    Merging a re-captured row over a held one used to keep every field the fresh row lacked, so a
+    report re-captured as UNRESOLVED kept the held row's associated_patch_key -- and the templates,
+    which filter on that key, kept showing it as update-linked on the patch page. A linked row is
+    returned unchanged."""
+    if row.get("classification") == TIER_UPDATE_LINKED:
+        return row
+    return {k: v for k, v in row.items() if k not in LINKED_ONLY_FIELDS}
+
+
 # A fresh row that is a held report under a new spelling takes these from the HELD row: the held
 # row wins its identity, and a stored id or cited URL is never rewritten (AUX-078).
 HELD_IDENTITY_FIELDS = ("report_id", "source_url", "source_report_id")
@@ -479,7 +507,9 @@ def merge_tier2_rows(existing: list[dict[str, Any]], fresh: list[dict[str, Any]]
                 row = _adopt_held_identity(row, by_id[held])
                 rid = held
         if rid in by_id:
-            merged = {**by_id[rid], **row}
+            # The fresh row's classification wins, and a non-linked result keeps nothing of the
+            # held row's linkage: no patch key, no associated build, no update_link_* reasons.
+            merged = strip_linkage({**by_id[rid], **row})
             stats["updated" if merged != by_id[rid] else "unchanged"] += 1
             by_id[rid] = merged
         else:
@@ -521,6 +551,10 @@ def write_tier2(rows: list[dict[str, Any]], path) -> None:
 
     Sorted and key-ordered deterministically so an unchanged corpus produces an unchanged file and
     a run that found nothing new leaves no diff to review.
+
+    Every row is passed through strip_linkage first, so a non-linked row is written without any
+    linked-only field whatever path produced it. It strips rather than raises: a raise here would
+    stop a collection lane, and the stored file is repaired on its next write instead.
     """
     import yaml  # noqa: PLC0415
 
@@ -532,6 +566,6 @@ def write_tier2(rows: list[dict[str, Any]], path) -> None:
                "note": ("Update-linked user reports. These are REAL community reports about a "
                         "PowerPoint update whose exact build was never stated. They are shown to "
                         "readers and are deliberately NOT counted toward consensus."),
-               "reports": [dict(sorted(r.items())) for r in rows]}
+               "reports": [dict(sorted(strip_linkage(r).items())) for r in rows]}
     target.write_text(yaml.safe_dump(payload, sort_keys=False, allow_unicode=True, width=100),
                       encoding="utf-8")

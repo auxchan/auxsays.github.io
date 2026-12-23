@@ -124,7 +124,9 @@
   {%- assign row_l3_all = site.data.recent_acrobat_reports.reports | default: empty -%}
 {%- endif -%}
 {%- capture row_t2_key %}{{ item.product_id }}|{{ item.update_version }}|{{ row_tier_build }}{% endcapture -%}
-{%- assign row_t2 = row_t2_all | where: "associated_patch_key", row_t2_key -%}
+{%- comment -%} Both the key AND the class: a row that is not update_linked never counts here,
+  even if it still carries a patch key. {%- endcomment -%}
+{%- assign row_t2 = row_t2_all | where: "associated_patch_key", row_t2_key | where: "classification", "update_linked" -%}
 {%- assign row_t2_count = row_t2 | size -%}
 {%- assign row_l3 = row_l3_all | where: "release_window_key", row_t2_key -%}
 {%- assign row_l3_count = row_l3 | size -%}
