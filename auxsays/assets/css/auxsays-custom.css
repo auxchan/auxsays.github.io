@@ -102,7 +102,8 @@
                                         .article-rail-card   3, .article-related-card 6
      Nothing else moved. .update-side-card, .update-summary and .update-consensus also reference
      --radius-lg but match 0 elements anywhere in the built site, so they are dead selectors.
-     --radius-md is defined but referenced by nothing.
+     --radius-md was then referenced by nothing; the patch-page section list (split layout) now
+     uses it, and the reader themes rebind it.
 
      Panels render round-cornered again, which is what the surrounding design intends. Changing
      either value is a design decision: re-measure the components above when you do. */
