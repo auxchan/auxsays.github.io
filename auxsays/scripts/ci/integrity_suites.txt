@@ -659,8 +659,9 @@ auxsays/scripts/tests/test_powerpoint_multibuild_ingestion.py = 167
 auxsays/scripts/tests/test_powerpoint_realpath_identity.py = 40
 auxsays/scripts/tests/test_powerpoint_write_path_safety.py = 68
 # A changelog entry the vendor retitles keeps its entry URL: the writer refreshes the existing record
-# (rss-feed / html-changelog only, same product, never the listing URL) instead of a second page.
-auxsays/scripts/tests/test_entry_url_retitle_identity.py = 5
+# (rss-feed / html-changelog only, same product, never the listing URL, only a URL one record holds on the same
+# publication day) instead of a second page.
+auxsays/scripts/tests/test_entry_url_retitle_identity.py = 7
 # AUX-068: the PowerPoint Learn Q&A collection budget (attempted vs max, successful, run-wide distinct
 # and eligible threads, exhaustion) is written into the context-resolution health note, and survives
 # the real writer. Offline: the thread transport is injected.

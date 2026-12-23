@@ -145,6 +145,32 @@ def run() -> int:
               and {front_of(p).get("product_id") for p in out.glob("*.md")} == {"github", "figma"},
               f"{a2} {files(out)}")
 
+    # 6. a stable alias URL (/releases/latest) shared by entries of DIFFERENT days is not one entry:
+    #    a retitle keeps its publication day, a new release behind the alias does not.
+    alias = "https://github.blog/changelog/releases/latest"
+    with tempfile.TemporaryDirectory() as td:
+        out = Path(td)
+        p1, _ = wur.write_record(out, rss_record("Release 1.0", alias, published="2026-10-16T07:00:00Z"))
+        p2, a2 = wur.write_record(out, rss_record("Release 1.1", alias, published="2026-10-23T07:00:00Z"))
+        check("E6 the same entry URL on a DIFFERENT publication day is a new record, the old one untouched",
+              a2 == "created" and p2 != p1 and len(files(out)) == 2
+              and front_of(p1).get("update_version") == "Release 1.0",
+              f"{a2} {files(out)}")
+
+    # 7. once two records of the product hold a URL, it no longer identifies one entry: a same-day
+    #    entry with a new title behind it is created, never merged into whichever holder sorts first.
+    with tempfile.TemporaryDirectory() as td:
+        out = Path(td)
+        p1, _ = wur.write_record(out, rss_record("Release 1.0", alias, published="2026-10-16T07:00:00Z"))
+        wur.write_record(out, rss_record("Release 1.1", alias, published="2026-10-23T07:00:00Z"))
+        incoming = rss_record("Release 1.0.1 hotfix", alias, published="2026-10-16T19:00:00Z")
+        matched = wur._matching_existing_path(out, incoming)
+        _, a3 = wur.write_record(out, incoming)
+        check("E7 a URL held by two records of the product is not an entry identity: the entry is created",
+              matched is None and a3 == "created" and len(files(out)) == 3
+              and front_of(p1).get("update_version") == "Release 1.0",
+              f"matched={matched} {a3} {files(out)}")
+
     print()
     print("=" * 74)
     total = _PASS + _FAIL
