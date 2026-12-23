@@ -17,8 +17,8 @@ update_version: Public monitoring adds alerts for generic patterns
 update_logo_text: GIT
 update_published_at: '2026-12-22T17:03:34Z'
 update_last_checked: '2026-12-23T00:10:36Z'
-source_last_checked: '2026-12-23T04:31:01Z'
-official_body_last_checked: '2026-12-23T04:31:01Z'
+source_last_checked: '2026-12-23T10:12:45Z'
+official_body_last_checked: '2026-12-23T10:12:45Z'
 record_last_updated: '2026-12-23T00:10:36Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -81,6 +81,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-23T04:31:01Z'
+  url: https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-23T10:12:45Z'
   url: https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/
   status: captured-from-rss-feed
   body_captured: true

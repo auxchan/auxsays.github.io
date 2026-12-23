@@ -17,8 +17,8 @@ update_version: Managed authorization for Figma in ChatGPT
 update_logo_text: FIG
 update_published_at: '2026-12-17T00:00:00.000Z'
 update_last_checked: '2026-12-17T21:59:09Z'
-source_last_checked: '2026-12-23T04:30:29Z'
-official_body_last_checked: '2026-12-23T04:30:29Z'
+source_last_checked: '2026-12-23T10:12:24Z'
+official_body_last_checked: '2026-12-23T10:12:24Z'
 record_last_updated: '2026-12-17T21:59:09Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -70,11 +70,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-22T03:20:39Z'
-  url: https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
-  status: captured-from-rss-feed
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-22T09:46:40Z'
   url: https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
   status: captured-from-rss-feed
@@ -91,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-23T04:30:29Z'
+  url: https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-23T10:12:24Z'
   url: https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
   status: captured-from-rss-feed
   body_captured: true
