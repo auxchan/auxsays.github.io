@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-22T13:56:02Z'
+  captured_at: '2026-12-23T01:18:25Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -385,7 +385,27 @@ reports:
   window_start: '2026-01-20'
   window_version: 25.001.21111
 - attribution_state: not_established
-  captured_at: '2026-12-22T06:57:36Z'
+  captured_at: '2026-12-23T01:18:25Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.20937|25.001.20937
+  report_date: '2025-11-20'
+  report_excerpt: Adobe Acrobat cannot start the image editing application you've specified New issue.
+    This happens on two different Windows 11 computers running the latest version of Acrobat. Open a PDF
+    created from a scanned document. If using the old interface, tight-click the document and...
+  report_id: adobe-acrobat-pro:751bd8475b70d5ed
+  report_title: Adobe Acrobat cannot start the image editing application you've specified
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-cannot-start-the-image-editing-application-you-ve-specified-1305760
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.20937
+  window_end: '2025-12-02'
+  window_start: '2025-11-20'
+  window_version: 25.001.20937
+- attribution_state: not_established
+  captured_at: '2026-12-23T01:18:25Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2223,7 +2243,7 @@ reports:
   window_start: '2024-10-08'
   window_version: 20.005.30730
 - attribution_state: not_established
-  captured_at: '2026-12-05T07:51:21Z'
+  captured_at: '2026-12-23T01:33:20Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

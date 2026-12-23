@@ -21117,21 +21117,41 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-not-opening-pdf-files-after-password-encrypted-file-1506940
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/adobe-reader-update-details-link-broken-1506949
   reason: wrong_product
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-x64-2025-001-20756-disappearing-menu-1506954
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/cannot-drag-and-drop-documents-nor-paste-into-combine-files-into-a-single-pdf-in-acrobat-1506945
-  reason: not_a_real_issue_report
-  run_id: 47284853051-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21141,7 +21161,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21151,7 +21171,7 @@ rejections:
   reason: wrong_product
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21161,7 +21181,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-updated-and-file-thumbnail-now-missing-1305169
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21171,7 +21201,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21181,7 +21211,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/creative-cloud-is-cursing-removed-1305280
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21201,7 +21241,7 @@ rejections:
   reason: wrong_product
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20756
   target_build: ''
@@ -21211,7 +21251,37 @@ rejections:
   reason: missing_product_attribution
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-turn-off-bounding-boxes-while-editing-a-pdf-in-acrobat-1305744
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/spanish-spelling-pack-for-adobe-pro-version-2025-001-20756-64-bits-where-do-i-find-it-1304908
+  reason: missing_product_attribution
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/understanding-licensing-in-terminal-server-environment-1304969
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20813
   target_build: ''
@@ -21411,7 +21481,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20918
   target_build: ''
@@ -21421,7 +21491,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20918
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/in-acrobat-werden-kommentare-in-mazedonisch-nicht-richtig-angezeigt-1305707
+  reason: missing_exact_patch_version_match
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20937
   target_build: ''
@@ -21431,7 +21511,27 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/rouvrir-le-fichier-pdf-de-la-derniere-session-1623722
+  reason: missing_product_attribution
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-cannot-start-the-image-editing-application-you-ve-specified-1305760
+  reason: missing_exact_patch_version_match
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20937
   target_build: ''
@@ -21441,7 +21541,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20937
   target_build: ''
@@ -21451,7 +21551,37 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cant-completely-close-adobe-from-taskbar-1620491
+  reason: missing_product_attribution
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/coverting-pdf-to-word-doesn-t-keep-table-format-1620460
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-do-i-remove-the-move-page-controls-out-of-toolbar-button-from-adobe-acrobat-1620645
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20937
   target_build: ''
@@ -21461,7 +21591,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20937
   target_build: ''
@@ -21471,7 +21601,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-04'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20937
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/resizing-stamp-from-clipboard-no-long-works-1620572
+  reason: missing_product_attribution
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20982
   target_build: ''
@@ -21551,7 +21691,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21561,7 +21701,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20997
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-2025-001-20997-crashes-upon-viewing-any-pdf-file-os-windows-11-24h2-1623742
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21571,7 +21721,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21591,7 +21741,27 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20997
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-actions-build-2025-001-20997-tools-missing-under-more-tools-1549633
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20997
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-compare-files-shows-changes-that-weren-t-made-1620938
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21601,7 +21771,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21611,7 +21781,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21621,7 +21791,27 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20997
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-message-this-document-contains-embedded-actions-e-g-openaction-or-additional-actions-when-signing-document-in-acrobat-caused-by-setting-the-initial-view-magnification-setting-1549875
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20997
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-handle-comments-from-other-reviewers-in-a-shared-review-in-adobe-acrobat-1620905
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21631,7 +21821,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21641,7 +21831,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.20997
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pourquoi-ne-peut-on-plus-selectionner-du-texte-dans-adobe-acrobat-1620932
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21651,7 +21851,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.20997
   target_build: ''
@@ -21661,7 +21861,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21078
   target_build: ''
@@ -23461,7 +23661,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-pro
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-to-make-ocr-visible-1649629
+  reason: missing_product_attribution
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.22008
   target_build: ''
@@ -23481,7 +23691,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.22031
   target_build: ''
@@ -24001,7 +24211,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -24121,7 +24331,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -24151,7 +24361,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -24161,7 +24371,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -24231,7 +24441,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 49775154340-1
   first_seen: '2026-12-16'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22210
   target_build: ''
@@ -29951,7 +30161,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -29961,7 +30171,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -29971,7 +30181,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -29981,7 +30191,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -29991,7 +30201,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -30001,7 +30211,37 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/aip-plugin-for-adobe-acrobat-reader-not-installing-1518385
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/constantly-receiving-error-10-10-when-adobe-renders-in-iframe-in-ie11-1518647
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/intermittent-error-523-523-received-when-viewing-pdfs-in-ie11-1520318
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -30011,27 +30251,77 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/problem-with-a-valid-signature-using-mac-1518313
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-error-installation-error-1239619
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crash-after-using-actual-text-1285136
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-cd-19-012-20036-adding-signature-insufficient-disk-space-to-perform-operation-1247396
-  reason: not_a_real_issue_report
-  run_id: 47622862266-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-version-2019-012-20036-will-not-print-anything-1239083
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/downloading-acrobat-dc-issue-1239361
-  reason: not_a_real_issue_report
-  run_id: 47622862266-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.012.20036
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/embedded-font-error-opening-pdf-1238523
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20036
   target_build: ''
@@ -30041,7 +30331,7 @@ rejections:
   reason: wrong_product
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20040
   target_build: ''
@@ -30361,7 +30651,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
@@ -30371,7 +30661,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
@@ -30381,7 +30671,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
@@ -30391,17 +30681,37 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/523-523-error-update-to-2019-021-20048-1240646
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-dc-19-021-20048-changes-windows-window-shadowing-settings-1240906
-  reason: not_a_real_issue_report
-  run_id: 47460734542-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-2019-021-20048-text-properties-not-available-when-commenting-1240784
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
@@ -30421,17 +30731,17 @@ rejections:
   reason: wrong_product
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-19-021-20048-how-to-downgrade-to-19-012-20040-1240912
-  reason: multiple_builds_named_target_not_blamed
-  run_id: 47460734542-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
@@ -30441,7 +30751,17 @@ rejections:
   reason: wrong_product
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-moves-when-saving-a-pdf-with-another-name-1240706
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20048
   target_build: ''
@@ -30451,7 +30771,37 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47460734542-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fill-and-sign-issues-with-remoteapp-1240694
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fill-sign-is-missing-or-not-working-in-acrobat-pro-dc-latest-version-2019-021-20048-1240918
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fillable-form-activating-edit-text-image-1240827
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20049
   target_build: ''
@@ -30621,7 +30971,7 @@ rejections:
   reason: version_named_but_working
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30631,7 +30981,27 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/automatic-strikethrough-on-text-selections-with-comment-tools-open-bug-1519311
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/javascript-this-metadata-is-not-return-correct-xmp-metadata-when-pdf-is-locked-by-password-1518912
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30651,7 +31021,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30661,7 +31031,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30677,11 +31047,51 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-671/an-error-exists-on-this-page-acrobat-may-not-display-page-correctly-when-create-pdf-from-id-15-0-837509
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-after-newest-update-19-021-20056-when-adding-more-than-one-pdf-file-to-another-1241871
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2019-021-20056-can-t-open-in-finder-1242012
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2019-021-20056-can-t-open-in-finder-1242013
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-version-19-021-20056-29309-keeps-crashing-under-win-10-1241932
   reason: wrong_product
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30691,7 +31101,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/changing-colour-of-pencil-before-using-it-1242641
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30701,7 +31121,17 @@ rejections:
   reason: wrong_product
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/form-fields-are-gone-1242562
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30721,7 +31151,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30731,7 +31161,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20056
   target_build: ''
@@ -30741,7 +31171,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 19.021.20058
   target_build: ''
@@ -34167,11 +34597,31 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-crashes-with-switching-input-methods-i-e-keyboard-languages-1520776
+  reason: missing_exact_patch_version_match
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-iacroaxdocshim-loadfile-stealing-focus-1520830
   reason: not_a_real_issue_report
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/cannot-extract-the-embedded-font-glyohlessfont-using-acrobat-reader-dc-version-2020-009-20074-1520777
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34191,7 +34641,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34201,7 +34651,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34211,7 +34661,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34221,7 +34671,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/voice-speed-in-adobe-acrobat-reader-dc-version-2020-009-20074-1520764
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34231,7 +34691,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34258,10 +34718,10 @@ rejections:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-dc-slow-to-open-documents-from-network-files-1250031
-  reason: not_a_real_issue_report
-  run_id: 47565356089-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34271,27 +34731,47 @@ rejections:
   reason: wrong_product
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/convert-webpage-to-pdf-1249954
-  reason: not_a_real_issue_report
-  run_id: 47565356089-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/editing-a-text-box-only-allows-one-single-keystroke-1249997
-  reason: not_a_real_issue_report
-  run_id: 47565356089-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-cannot-send-pdf-for-esign-says-upgrade-we-are-using-adobe-acrobat-pro-dc-ver-2020-009-20074-1249597
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/logtransport2-exe-error-on-closing-the-computer-1249442
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.009.20074
   target_build: ''
@@ -34321,7 +34801,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47565356089-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 20.012.20041
   target_build: ''
@@ -41341,7 +41821,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
@@ -41351,7 +41831,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
@@ -41361,7 +41841,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
@@ -41371,7 +41851,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
@@ -41381,27 +41861,87 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-crash-randomly-after-update-23-008-20470-1289731
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-2023-008-20470-1290081
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/contact-your-administrator-error-on-acrobat-1291413
-  reason: not_a_real_issue_report
-  run_id: 47603082987-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/embedding-multiple-videos-in-a-pdf-only-plays-the-first-despite-all-being-set-to-autoplay-1290127
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/fomulaire-acrobat-pro-ne-fonctionne-plus-dans-la-derniere-version-d-acrobat-reader-2023-008-20470-1290271
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/hot-fix-version-23-008-20470-1289289
-  reason: not_a_real_issue_report
-  run_id: 47603082987-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-have-adobe-acrobat-pro-version-2023-008-20470-64-bit-1289634
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issues-adding-a-text-box-with-a-border-in-new-version-of-adobe-acrobat-pro-2023-008-20470-1289927
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20470
   target_build: ''
@@ -41411,7 +41951,27 @@ rejections:
   reason: missing_product_attribution
   run_id: 47603082987-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/save-xmp-template-option-disappeared-after-update-1289565
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/unable-to-add-new-text-box-with-border-to-existing-pdf-s-with-latest-version-of-adobe-acrobat-pro-1289955
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 23.008.20533
   target_build: ''
@@ -42811,7 +43371,17 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47494276413-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/needs-clarification-on-the-scenario-i-have-encountered-with-adobe-acrobat-reader-application-1505784
+  reason: not_a_real_issue_report
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20933
   target_build: ''
@@ -42821,7 +43391,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47494276413-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/urgent-123-gb-of-adobe-msp-files-remain-in-windows-installer-cache-after-uninstall-and-cleaner-tool-windows-updates-blocked-1654254
+  reason: missing_exact_patch_version_match
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20933
   target_build: ''
@@ -42831,17 +43411,47 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47494276413-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-35/adobe-sign-crashes-on-macos-14-5-sonoma-20217
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-crashes-when-i-open-a-pdf-in-the-fill-sign-tool-1294879
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-se-cierra-solo-al-hacer-click-en-firmar-documento-1295020
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20933
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-acrobat-latest-32-bit-and-64-bit-versions-freezing-w11-pc-1296966
-  reason: version_named_but_rollback_target
-  run_id: 47494276413-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20933
   target_build: ''
@@ -42857,11 +43467,51 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-embed-installed-fonts-1295192
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/error-al-clicar-en-rellenar-y-firmar-adobe-acrobat-pro-version-2024-002-20933-1295031
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/jump-to-specific-instance-in-search-results-not-working-1295077
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/pdf-s-fonts-are-getting-very-messed-up-as-of-the-latest-update-1295508
   reason: missing_product_attribution
   run_id: 47494276413-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
+- product_id: adobe-acrobat-reader
+  update_version: 24.002.20933
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/reading-order-for-figures-always-put-at-the-end-of-the-page-1295115
+  reason: wrong_product
+  run_id: 51216917013-1
+  first_seen: '2026-12-23'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20933
   target_build: ''
@@ -42871,17 +43521,17 @@ rejections:
   reason: wrong_product
   run_id: 47494276413-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20933
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/windows-application-error-referenced-memory-could-not-be-written-1294954
-  reason: multiple_builds_named_target_not_blamed
-  run_id: 47494276413-1
+  reason: wrong_product
+  run_id: 51216917013-1
   first_seen: '2026-12-05'
-  last_seen: '2026-12-05'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 24.002.20991
   target_build: ''
@@ -50561,7 +51211,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -50611,7 +51261,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -50641,7 +51291,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -50651,7 +51301,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -50661,7 +51311,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -50681,7 +51331,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22182
   target_build: ''
@@ -50721,7 +51371,7 @@ rejections:
   reason: wrong_product
   run_id: 49775154340-1
   first_seen: '2026-12-16'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -50821,7 +51471,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -53831,7 +54481,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7079'
@@ -54131,7 +54781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7219'
@@ -54431,7 +55081,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7376'
@@ -54731,7 +55381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7517'
@@ -55031,7 +55681,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7582'
@@ -55331,7 +55981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7584'
@@ -55631,7 +56281,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7652'
@@ -55931,7 +56581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7654'
@@ -56231,7 +56881,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7711'
@@ -56491,7 +57141,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56501,7 +57151,7 @@ rejections:
   reason: generic_support_request
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56521,7 +57171,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56531,7 +57181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56551,7 +57201,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56561,7 +57211,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56571,7 +57221,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56601,7 +57251,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56671,7 +57321,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56681,7 +57331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56731,7 +57381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56751,7 +57401,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -56791,7 +57441,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56801,7 +57451,7 @@ rejections:
   reason: generic_support_request
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56821,7 +57471,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56831,7 +57481,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56851,7 +57501,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56861,7 +57511,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56871,7 +57521,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56901,7 +57551,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56971,7 +57621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -56981,7 +57631,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -57031,7 +57681,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -57051,7 +57701,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -57091,7 +57741,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57101,7 +57751,7 @@ rejections:
   reason: generic_support_request
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57121,7 +57771,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57131,7 +57781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57151,7 +57801,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57161,7 +57811,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57171,7 +57821,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57201,7 +57851,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57271,7 +57921,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57281,7 +57931,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57331,7 +57981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -57351,7 +58001,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -61881,7 +62531,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8328'
@@ -62181,7 +62831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8457'
@@ -62481,7 +63131,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8524'
@@ -62781,7 +63431,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8655'
@@ -63081,7 +63731,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -63381,7 +64031,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8875'
@@ -63681,7 +64331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -63965,906 +64615,6 @@ rejections:
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
-  reason: wrong_feature_train_for_kb
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
-  reason: wrong_kb_for_current_patch
-  run_id: 48411952839-1
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-failed-to-install-10-times-with-error-code-0x80070306/4572476
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-fails-to-install/4572245
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-update-failed---known-issues-in-this-update/4572914
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/request-for-temporary-mitigation-%e2%80%93-kb5070568-duplicate-machine-sid-authenticatio/4570638
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-backup-issue-persists-unresolved-issue-from-kb5101684/4560218
-  reason: wrong_feature_train_for_kb
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-lacks-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-build-2634/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48879884662-1
-  first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-missing-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-to-insta/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48366934780-1
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
-  reason: official_note_not_user_report
-  run_id: 49312522569-1
-  first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48968720037-1
-  first_seen: '2026-12-12'
-  last_seen: '2026-12-19'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
-  reason: wrong_kb_for_current_patch
-  run_id: 50046905491-1
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
-  reason: wrong_kb_for_current_patch
-  run_id: 50616120777-1
-  first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/%d0%bd%d0%b5-%d1%83%d0%b4%d0%b0%d1%91%d1%82%d1%8c%d1%81%d1%8f-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c-windows-11-insider-preview-feature-update-26320-9877/4573251
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge-prerelease/4569296
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/usbc-issues-following-install-of-26220-9836/4569707
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-build-22635-3936-not-receiving-updates-after-leaving-insider-program/4568729
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-26220-9587-keeps-reinstalling/4562253
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-channels-grayed-out-for-months-%e2%80%94-build-29648-1000-rs-/4568533
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-feature-update-26320-10022-wont-update-or-install/4577626
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.8973'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-taskbar-settings-crash-when-opening-%e2%80%93-insider-preview-build-26340-101/4580030
-  reason: wrong_kb_for_current_patch
-  run_id: 48879884662-1
-  first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/where-should-i-download-the-msu-file-of-kb5071959/4554845
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
-  reason: wrong_kb_for_current_patch
-  run_id: 50498206290-1
-  first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
-  reason: account_backend_issue_not_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
-  reason: wrong_kb_for_current_patch
-  run_id: 49460397310-1
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-22'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
-  reason: wrong_kb_for_current_patch
-  run_id: 48411952839-1
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-failed-to-install-10-times-with-error-code-0x80070306/4572476
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-fails-to-install/4572245
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-update-failed---known-issues-in-this-update/4572914
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/request-for-temporary-mitigation-%e2%80%93-kb5070568-duplicate-machine-sid-authenticatio/4570638
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-backup-issue-persists-unresolved-issue-from-kb5101684/4560218
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-lacks-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-build-2634/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48879884662-1
-  first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-missing-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-to-insta/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48366934780-1
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
-  reason: official_note_not_user_report
-  run_id: 49312522569-1
-  first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48968720037-1
-  first_seen: '2026-12-12'
-  last_seen: '2026-12-19'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
-  reason: wrong_kb_for_current_patch
-  run_id: 50046905491-1
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
-  reason: wrong_kb_for_current_patch
-  run_id: 50616120777-1
-  first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/%d0%bd%d0%b5-%d1%83%d0%b4%d0%b0%d1%91%d1%82%d1%8c%d1%81%d1%8f-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c-windows-11-insider-preview-feature-update-26320-9877/4573251
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge-prerelease/4569296
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/usbc-issues-following-install-of-26220-9836/4569707
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-build-22635-3936-not-receiving-updates-after-leaving-insider-program/4568729
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-26220-9587-keeps-reinstalling/4562253
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-channels-grayed-out-for-months-%e2%80%94-build-29648-1000-rs-/4568533
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-feature-update-26320-10022-wont-update-or-install/4577626
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9168'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-taskbar-settings-crash-when-opening-%e2%80%93-insider-preview-build-26340-101/4580030
-  reason: wrong_kb_for_current_patch
-  run_id: 48879884662-1
-  first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/where-should-i-download-the-msu-file-of-kb5071959/4554845
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
-  reason: wrong_kb_for_current_patch
-  run_id: 50498206290-1
-  first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
-  reason: account_backend_issue_not_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
-  reason: wrong_kb_for_current_patch
-  run_id: 49460397310-1
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-22'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
-  reason: wrong_kb_for_current_patch
-  run_id: 48411952839-1
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-failed-to-install-10-times-with-error-code-0x80070306/4572476
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-fails-to-install/4572245
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-update-failed---known-issues-in-this-update/4572914
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/request-for-temporary-mitigation-%e2%80%93-kb5070568-duplicate-machine-sid-authenticatio/4570638
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-backup-issue-persists-unresolved-issue-from-kb5101684/4560218
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-lacks-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-build-2634/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48879884662-1
-  first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-missing-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-to-insta/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48366934780-1
-  first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
-  reason: official_note_not_user_report
-  run_id: 49312522569-1
-  first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
-  reason: wrong_kb_for_current_patch
-  run_id: 48968720037-1
-  first_seen: '2026-12-12'
-  last_seen: '2026-12-19'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
-  reason: wrong_kb_for_current_patch
-  run_id: 50046905491-1
-  first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
-  reason: wrong_kb_for_current_patch
-  run_id: 50616120777-1
-  first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/%d0%bd%d0%b5-%d1%83%d0%b4%d0%b0%d1%91%d1%82%d1%8c%d1%81%d1%8f-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c-windows-11-insider-preview-feature-update-26320-9877/4573251
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge-prerelease/4569296
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/usbc-issues-following-install-of-26220-9836/4569707
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-build-22635-3936-not-receiving-updates-after-leaving-insider-program/4568729
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-26220-9587-keeps-reinstalling/4562253
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-channels-grayed-out-for-months-%e2%80%94-build-29648-1000-rs-/4568533
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-feature-update-26320-10022-wont-update-or-install/4577626
-  reason: wrong_kb_for_current_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9278'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-taskbar-settings-crash-when-opening-%e2%80%93-insider-preview-build-26340-101/4580030
-  reason: wrong_kb_for_current_patch
-  run_id: 48879884662-1
-  first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9445'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/where-should-i-download-the-msu-file-of-kb5071959/4554845
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-10'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9445'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
-  reason: wrong_kb_for_current_patch
-  run_id: 50498206290-1
-  first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9445'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
-  reason: account_backend_issue_not_patch
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9445'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
-  reason: generic_support_request
-  run_id: 47185598235-1
-  first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9445'
-  method_id: techcommunity_windows_sitemap
-  source_type: microsoft_tech_community
-  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
-  reason: wrong_kb_for_current_patch
-  run_id: 49460397310-1
-  first_seen: '2026-12-15'
-  last_seen: '2026-12-22'
-- product_id: microsoft-windows-11
-  update_version: 24H2
-  target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
@@ -64874,6 +64624,906 @@ rejections:
   last_seen: '2026-12-17'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-23'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-failed-to-install-10-times-with-error-code-0x80070306/4572476
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-fails-to-install/4572245
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-update-failed---known-issues-in-this-update/4572914
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/request-for-temporary-mitigation-%e2%80%93-kb5070568-duplicate-machine-sid-authenticatio/4570638
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-backup-issue-persists-unresolved-issue-from-kb5101684/4560218
+  reason: wrong_feature_train_for_kb
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-lacks-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-build-2634/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48879884662-1
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-missing-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-to-insta/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48366934780-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49312522569-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-21'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48968720037-1
+  first_seen: '2026-12-12'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  reason: wrong_kb_for_current_patch
+  run_id: 50616120777-1
+  first_seen: '2026-12-20'
+  last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/%d0%bd%d0%b5-%d1%83%d0%b4%d0%b0%d1%91%d1%82%d1%8c%d1%81%d1%8f-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c-windows-11-insider-preview-feature-update-26320-9877/4573251
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge-prerelease/4569296
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/usbc-issues-following-install-of-26220-9836/4569707
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-build-22635-3936-not-receiving-updates-after-leaving-insider-program/4568729
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-26220-9587-keeps-reinstalling/4562253
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-channels-grayed-out-for-months-%e2%80%94-build-29648-1000-rs-/4568533
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-feature-update-26320-10022-wont-update-or-install/4577626
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-taskbar-settings-crash-when-opening-%e2%80%93-insider-preview-build-26340-101/4580030
+  reason: wrong_kb_for_current_patch
+  run_id: 48879884662-1
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/where-should-i-download-the-msu-file-of-kb5071959/4554845
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
+  reason: account_backend_issue_not_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-23'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-failed-to-install-10-times-with-error-code-0x80070306/4572476
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-fails-to-install/4572245
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-update-failed---known-issues-in-this-update/4572914
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/request-for-temporary-mitigation-%e2%80%93-kb5070568-duplicate-machine-sid-authenticatio/4570638
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-backup-issue-persists-unresolved-issue-from-kb5101684/4560218
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-lacks-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-build-2634/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48879884662-1
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-missing-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-to-insta/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48366934780-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49312522569-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-21'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48968720037-1
+  first_seen: '2026-12-12'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  reason: wrong_kb_for_current_patch
+  run_id: 50616120777-1
+  first_seen: '2026-12-20'
+  last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/%d0%bd%d0%b5-%d1%83%d0%b4%d0%b0%d1%91%d1%82%d1%8c%d1%81%d1%8f-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c-windows-11-insider-preview-feature-update-26320-9877/4573251
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge-prerelease/4569296
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/usbc-issues-following-install-of-26220-9836/4569707
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-build-22635-3936-not-receiving-updates-after-leaving-insider-program/4568729
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-26220-9587-keeps-reinstalling/4562253
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-channels-grayed-out-for-months-%e2%80%94-build-29648-1000-rs-/4568533
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-feature-update-26320-10022-wont-update-or-install/4577626
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-taskbar-settings-crash-when-opening-%e2%80%93-insider-preview-build-26340-101/4580030
+  reason: wrong_kb_for_current_patch
+  run_id: 48879884662-1
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/where-should-i-download-the-msu-file-of-kb5071959/4554845
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
+  reason: account_backend_issue_not_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/install-error-windows-26h2-build-26200-9974/4579738
+  reason: wrong_kb_for_current_patch
+  run_id: 48411952839-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-23'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5127648-update/4566833
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-failed-to-install-10-times-with-error-code-0x80070306/4572476
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-fails-to-install/4572245
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/kb5132061-update-failed---known-issues-in-this-update/4572914
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/request-for-temporary-mitigation-%e2%80%93-kb5070568-duplicate-machine-sid-authenticatio/4570638
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-backup-issue-persists-unresolved-issue-from-kb5101684/4560218
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-lacks-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-build-2634/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48879884662-1
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-11'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win10-kb5134642-missing-kb5132057-file-history-fix-nov%e2%80%93dec-updates-fail-to-insta/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48366934780-1
+  first_seen: '2026-12-09'
+  last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-file-history-bug-kb5101684%e2%80%93kb5124010-upvote-feedback-hub-links-here/4581929
+  reason: official_note_not_user_report
+  run_id: 49312522569-1
+  first_seen: '2026-12-14'
+  last_seen: '2026-12-21'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/win11-kb5132057-26340-10147-file-history-fix-nov%e2%80%93dec-updates-fail/4580568
+  reason: wrong_kb_for_current_patch
+  run_id: 48968720037-1
+  first_seen: '2026-12-12'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-1011-file-history-bug-kb5124010-kb5126657-kb5101684-kb5120249-my-feedbac/4583170
+  reason: wrong_kb_for_current_patch
+  run_id: 50046905491-1
+  first_seen: '2026-12-17'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26300-10253---bluetooth-no-sound-from-connected-amps/4583904
+  reason: wrong_kb_for_current_patch
+  run_id: 50616120777-1
+  first_seen: '2026-12-20'
+  last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/%d0%bd%d0%b5-%d1%83%d0%b4%d0%b0%d1%91%d1%82%d1%8c%d1%81%d1%8f-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c-windows-11-insider-preview-feature-update-26320-9877/4573251
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/disabling-windows-hypervisor-on-windows-11-build-26340-9843-ge-prerelease/4569296
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/usbc-issues-following-install-of-26220-9836/4569707
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-build-22635-3936-not-receiving-updates-after-leaving-insider-program/4568729
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-26220-9587-keeps-reinstalling/4562253
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-channels-grayed-out-for-months-%e2%80%94-build-29648-1000-rs-/4568533
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-insider-preview-feature-update-26320-10022-wont-update-or-install/4577626
+  reason: wrong_kb_for_current_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-11-taskbar-settings-crash-when-opening-%e2%80%93-insider-preview-build-26340-101/4580030
+  reason: wrong_kb_for_current_patch
+  run_id: 48879884662-1
+  first_seen: '2026-12-11'
+  last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/where-should-i-download-the-msu-file-of-kb5071959/4554845
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-22h2-esu-update-kb5134642-fails-with-0x800f0984-after-in-place-upgrad/4583593
+  reason: wrong_kb_for_current_patch
+  run_id: 50498206290-1
+  first_seen: '2026-12-19'
+  last_seen: '2026-12-19'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows10space/windows-10-pro-22h2-%e2%80%94-esu-enrollment-option-missing-despite-kb5126256/4571441
+  reason: account_backend_issue_not_patch
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
+  reason: generic_support_request
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-still-broken-after-kb5124010-7-bugs-upvote-feedback-hub-links-here/4581963
+  reason: wrong_kb_for_current_patch
+  run_id: 49460397310-1
+  first_seen: '2026-12-15'
+  last_seen: '2026-12-22'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/file-history-timestamp-sync-bug-still-broken-in-kb5124010---anyone-else/4561643
+  reason: wrong_feature_train_for_kb
+  run_id: 47185598235-1
+  first_seen: '2026-12-03'
+  last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -64881,7 +65531,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -65181,7 +65831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -65481,7 +66131,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -65781,7 +66431,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9711'
@@ -66081,7 +66731,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -66381,7 +67031,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -66681,7 +67331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -66941,7 +67591,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -66951,7 +67601,7 @@ rejections:
   reason: generic_support_request
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -66971,7 +67621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -66981,7 +67631,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67001,7 +67651,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67011,7 +67661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67021,7 +67671,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67051,7 +67701,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67121,7 +67771,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67131,7 +67781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67181,7 +67831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -67201,7 +67851,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -71731,7 +72381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8328'
@@ -72031,7 +72681,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8457'
@@ -72331,7 +72981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8524'
@@ -72631,7 +73281,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -72931,7 +73581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8737'
@@ -73231,7 +73881,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8875'
@@ -73531,7 +74181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -73831,7 +74481,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8973'
@@ -74131,7 +74781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9168'
@@ -74431,7 +75081,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -74731,7 +75381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -75031,7 +75681,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -75321,7 +75971,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9550'
@@ -75611,7 +76261,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9711'
@@ -75911,7 +76561,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9725'
@@ -76211,7 +76861,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -77991,7 +78641,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1836'
@@ -78291,7 +78941,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1896'
@@ -78591,7 +79241,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2113'
@@ -78891,7 +79541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2179'
@@ -79191,7 +79841,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -79491,7 +80141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2340'
@@ -79791,7 +80441,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -80091,7 +80741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2608'
@@ -80391,7 +81041,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2704'
@@ -80691,7 +81341,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2804'
@@ -80991,7 +81641,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2954'
@@ -81291,7 +81941,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2956'
@@ -81591,7 +82241,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3086'
@@ -81891,7 +82541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3231'
@@ -82191,7 +82841,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3237'
@@ -82491,7 +83141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3365'
@@ -82791,7 +83441,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3501'
@@ -83091,7 +83741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -83351,7 +84001,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83361,7 +84011,7 @@ rejections:
   reason: generic_support_request
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83381,7 +84031,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83391,7 +84041,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83411,7 +84061,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83421,7 +84071,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83431,7 +84081,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83461,7 +84111,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83531,7 +84181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83541,7 +84191,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83591,7 +84241,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -83611,7 +84261,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -84241,7 +84891,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -84501,7 +85151,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84511,7 +85161,7 @@ rejections:
   reason: generic_support_request
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84531,7 +85181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84541,7 +85191,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84561,7 +85211,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84571,7 +85221,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84581,7 +85231,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84611,7 +85261,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84681,7 +85331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84691,7 +85341,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84741,7 +85391,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -84761,7 +85411,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -85381,7 +86031,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -85681,7 +86331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -85981,7 +86631,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -86271,7 +86921,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9725'
@@ -86571,7 +87221,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9818'
@@ -86871,7 +87521,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -88091,7 +88741,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-16'
+  last_seen: '2026-12-23'
 - product_id: obs-studio
   update_version: 33.0.3
   target_build: ''

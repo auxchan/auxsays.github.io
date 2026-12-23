@@ -173734,3 +173734,189 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: black screen or display loss
   facts_rule_version: v1
+- id: acrobat-25-001-20756-adobe-community-bug-report-https-community-adobe-com-questions-750-error-generating-pdf-after-latest-acrobat-update-1446487
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20756
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-750/error-generating-pdf-after-latest-acrobat-update-1446487
+  parent_title: Error generating PDF after latest Acrobat update
+  report_title: Error generating PDF after latest Acrobat update
+  report_text_excerpt: '...version in case there was a mismatch. Versions: Adobe Robohelp: 2022.6.34 Adoboe Acrobat: 2025.001.20756 Java: Version 8 Update 461 (build 1.8.0_461-b11) Command failed: java -jar -Djava.awt.headless=true -XX:+UseG1GC -XX:MaxGCPauseMillis=1000 "C:/Program Files/Adobe/Adobe...'
+  captured_at: '2026-12-23T01:18:25Z'
+  source_date: '2025-10-13'
+  target_release_date: '2025-10-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20756
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 114260627fdea6a8c773fe4456034aa50e6528a36fcd4eca45f0c66b91bf0f39
+  title_dedup_sha256: 5035abf5217e17bd0fd62f7a8475b6255c0402fda4b5b6a4a6b0f962324cce41
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-19-021-20048-adobe-community-bug-report-https-community-adobe-com-questions-12-window-resizing-causing-instability-and-viewing-errors-in
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20048
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/window-resizing-causing-instability-and-viewing-errors-in-acrobat-reader-dc-1518524
+  parent_title: Window resizing causing instability and viewing errors in Acrobat Reader DC
+  report_title: Window resizing causing instability and viewing errors in Acrobat Reader DC
+  report_text_excerpt: Window resizing causing instability and viewing errors in Acrobat Reader DC Today for the first time I experience errors in Acrobat Reader DC 2019.021.20048 (and 47) on Windows 10. Initial opening / viewing seems fine as maximized window. Then I drag the window down, which...
+  captured_at: '2026-12-23T01:33:20Z'
+  source_date: '2019-10-20'
+  target_release_date: '2019-10-17'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20048
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: be694ca386c901034f1f9ad8e877bea8ff07500adf201d6f275c3dfba467fda4
+  title_dedup_sha256: 8d0f29b91290c3d991915500bc9cce70665ca998f62f4a0ed03f244a1c8b019d
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-20-009-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-printing-stopped-after-sequoia-upgrade-1299921
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/printing-stopped-after-sequoia-upgrade-1299921
+  parent_title: Printing stopped after Sequoia upgrade
+  report_title: Printing stopped after Sequoia upgrade
+  report_text_excerpt: Printing stopped after Sequoia upgrade Running Adobe Reader 2020.009.20074 on M4 Mac Mini, Sequoia 15.3. Error message states unable to print; no pages selected. The pdf prints fine from Preview. It worked before upgrade to 15.3.
+  captured_at: '2026-12-23T01:33:20Z'
+  source_date: '2025-01-29'
+  target_release_date: '2020-07-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a414273ebdc8a8356fab479b1dd244737e68bed67b720cba2a8c14552fbfa607
+  title_dedup_sha256: 4f7f592832b4d922067bf5d03af7f439cb9aaaa281a17f5e2e5e04f930341593
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-20-009-20074-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-will-not-open-2020-009-20074-1520983
+  product_id: adobe-acrobat-reader
+  update_version: 20.009.20074
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-will-not-open-2020-009-20074-1520983
+  parent_title: Adobe Reader Will Not Open 2020.009.20074
+  report_title: Adobe Reader Will Not Open 2020.009.20074
+  report_text_excerpt: Adobe Reader Will Not Open 2020.009.20074 All users have the newest update 2020.009.20074 installed on Windows 10 1909. I have sporadic users tell me that they cannot open PDF attachments within email, on our shared drive or within our ERP system. The only remedy is to reboot...
+  captured_at: '2026-12-23T01:33:20Z'
+  source_date: '2020-08-05'
+  target_release_date: '2020-07-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2020.009.20074
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b33c12ebc7148bb8ef1f0420fc9120a28b6f896f38572dc8a1ac221fee93c990
+  title_dedup_sha256: 9c7285ea24b942f08ed447c7cabf02f5b66984b58be1568a475a68b0bbf379ba
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20470-adobe-community-bug-report-https-community-adobe-com-questions-12-memory-leak-in-2023-008-20470-1505113
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20470
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/memory-leak-in-2023-008-20470-1505113
+  parent_title: Memory leak in 2023.008.20470
+  report_title: Memory leak in 2023.008.20470
+  report_text_excerpt: Memory leak in 2023.008.20470 I am a server admin and in terminal services I see users who use Acrobat Reader and the Modified memory consumes most of the memory on the server (server has 52GB of RAM). When I kill the acrobat reader process the memory is regained. I have seen...
+  captured_at: '2026-12-23T01:33:20Z'
+  source_date: '2024-02-12'
+  target_release_date: '2024-01-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20470
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: d5079da2ed7b4bd0dfe8ecd1ab550062ee7637f89e25196213906097c6994772
+  title_dedup_sha256: 032e26558f0c57863c5af3f4867c283793d0e2bc2f7e2c73ee61aa35f95665ea
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-19-021-20056-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-2019-021-20056-on-windows-10-does
+  product_id: adobe-acrobat-reader
+  update_version: 19.021.20056
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-2019-021-20056-on-windows-10-does-not-open-last-saved-view-1518898
+  parent_title: Adobe Acrobat Reader DC 2019.021.20056 on Windows 10 does not open last saved view
+  report_title: Adobe Acrobat Reader DC 2019.021.20056 on Windows 10 does not open last saved view
+  report_text_excerpt: Adobe Acrobat Reader DC 2019.021.20056 on Windows 10 does not open last saved view Adobe Acrobat Reader DC (Continuous version 2019.021.20056 on Windows 10) does not open last saved view or location despite setting in Preferences. I had set the Page Display to Read Mode and...
+  captured_at: '2026-12-23T01:33:20Z'
+  source_date: '2019-12-10'
+  target_release_date: '2019-11-13'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.021.20056
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: a10e5e233f248a339efb9388fa6f3c5062d64cda0250e22179ea288783e49a3e
+  title_dedup_sha256: 8a3658d6d0f2dffa2a9c172877ff51ae4fd93802e17c201eba5b2a44ca18879f
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
