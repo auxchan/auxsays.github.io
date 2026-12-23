@@ -33,6 +33,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 from html import unescape
 from typing import Any
 
@@ -56,16 +57,52 @@ MAX_BYTES = 2_000_000
 PAGE_SIZE = 50
 _MIN_REQUEST_INTERVAL = 0.4
 _last_request_at = 0.0
+# The API's own `backoff` (seconds) from the last answer: no request is sent before this moment.
+_backoff_until = 0.0
+# Bound on how much of an HTTP error body is read to see whether it is a throttle answer.
+_ERROR_BODY_LIMIT = 8192
+
+# RUN-WIDE STOP. The keyless quota is about 300 calls a day per IP, and three PowerPoint callers draw
+# on it (the stack_exchange_search lane, the open-web Stack Exchange provider and open-web
+# hydration). Once the API has said the quota is gone, every later call in the run is refused too,
+# so asking again only spends time and keeps the throttle going. The stop is set ONLY on signals that
+# the quota is gone -- never on a first 429/503, which keeps its transient retry:
+#   * an answer whose quota_remaining is 0 or below;
+#   * an HTTP 400 whose body says throttle_violation (error_id 502);
+#   * rate_limited still answered after collect_stack_exchange_candidates' retry ladder.
+# While it is set, request_json raises the stored reason without sending anything. Its lifetime is
+# one collection run: reset_stop() is called from the run's cache reset.
+_STOP: dict[str, Any] | None = None
+
+
+def reset_stop() -> None:
+    """Clear the run-wide stop and the API backoff. Called once per collection run."""
+    global _STOP, _backoff_until
+    _STOP = None
+    _backoff_until = 0.0
+
+
+def stop_state() -> dict[str, Any] | None:
+    """The run-wide stop ({"reason", "status", "trigger"}) or None when requests may be sent."""
+    return dict(_STOP) if _STOP else None
+
+
+def _set_stop(reason: str, *, status: int | None, trigger: str) -> None:
+    global _STOP
+    if _STOP is None:
+        _STOP = {"reason": reason, "status": status, "trigger": trigger}
 
 
 class StackExchangeError(Exception):
     """Transport failure, carrying a stable reason token for method health."""
 
-    def __init__(self, reason: str, *, status: int | None = None) -> None:
+    def __init__(self, reason: str, *, status: int | None = None, stopped: bool = False) -> None:
         super().__init__(reason)
         self.reason = reason
         self.status = status
         self.endpoint_family = ENDPOINT_FAMILY
+        # True when the run-wide stop refused this call before anything was sent.
+        self.stopped = stopped
 
 
 def error_reason(exc: Exception) -> str:
@@ -93,13 +130,44 @@ def question_url(site: str, question_id: Any) -> str:
 def _pace() -> None:
     """Space requests. The API throttles aggressively on burst and answers with `backoff`."""
     global _last_request_at
+    wait = _backoff_until - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
     delta = time.monotonic() - _last_request_at
     if delta < _MIN_REQUEST_INTERVAL:
         time.sleep(_MIN_REQUEST_INTERVAL - delta)
     _last_request_at = time.monotonic()
 
 
+def _error_body_json(exc: urllib.error.HTTPError) -> dict[str, Any]:
+    """The JSON object in an HTTP error body, read up to _ERROR_BODY_LIMIT bytes; {} otherwise.
+
+    The API compresses its answers, so a gzip body is inflated (also bounded) before parsing."""
+    try:
+        raw = exc.read(_ERROR_BODY_LIMIT) or b""
+    except Exception:  # noqa: BLE001 - an unreadable body is simply not a throttle answer
+        return {}
+    if raw[:2] == b"\x1f\x8b":
+        try:
+            raw = zlib.decompressobj(16 + zlib.MAX_WBITS).decompress(raw, _ERROR_BODY_LIMIT)
+        except zlib.error:
+            return {}
+    try:
+        payload = json.loads(raw[:_ERROR_BODY_LIMIT].decode("utf-8", "replace"))
+    except ValueError:
+        return {}
+    return payload if isinstance(payload, dict) else {}
+
+
+def _is_throttle_answer(payload: dict[str, Any]) -> bool:
+    return str(payload.get("error_id")) == "502" or payload.get("error_name") == "throttle_violation"
+
+
 def request_json(url: str) -> dict[str, Any]:
+    global _backoff_until
+    if _STOP:
+        raise StackExchangeError(str(_STOP.get("reason") or "rate_limited"),
+                                 status=_STOP.get("status"), stopped=True)
     _pace()
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT,
                                                    "Accept": "application/json"})
@@ -113,6 +181,12 @@ def request_json(url: str) -> dict[str, Any]:
         # endpoint and hide the fact that the source is fine and simply needs to be asked slower.
         if exc.code in (429, 503):
             raise StackExchangeError("rate_limited", status=exc.code) from exc
+        # The API answers an exhausted quota / throttle with HTTP 400 and error_id 502
+        # (throttle_violation). That is the quota being gone, so it stops the run. Any other 400 (a
+        # bad parameter) stays http_400_error and stops nothing.
+        if exc.code == 400 and _is_throttle_answer(_error_body_json(exc)):
+            _set_stop("rate_limited", status=exc.code, trigger="throttle_violation")
+            raise StackExchangeError("rate_limited", status=exc.code) from exc
         raise StackExchangeError(f"http_{exc.code}_error", status=exc.code) from exc
     except urllib.error.URLError as exc:
         raise StackExchangeError("network_unreachable") from exc
@@ -124,6 +198,13 @@ def request_json(url: str) -> dict[str, Any]:
         raise StackExchangeError("payload_not_object", status=status)
     if payload.get("error_id") or payload.get("error_name"):
         raise StackExchangeError(f"api_error_{payload.get('error_id') or 'unknown'}", status=status)
+    backoff = payload.get("backoff")
+    if isinstance(backoff, (int, float)) and not isinstance(backoff, bool) and 0 < backoff <= 600:
+        _backoff_until = max(_backoff_until, time.monotonic() + float(backoff))
+    remaining = payload.get("quota_remaining")
+    if isinstance(remaining, int) and not isinstance(remaining, bool) and remaining <= 0:
+        # This answer is still good data; it is the LAST one the quota allows.
+        _set_stop("rate_limited", status=status, trigger="quota_exhausted")
     return payload
 
 
@@ -237,10 +318,19 @@ def collect_stack_exchange_candidates(
                     payload = request_json(url)
                     break
                 except StackExchangeError as exc:
-                    if exc.reason == "rate_limited" and attempt < 2:
+                    # No retry once the run-wide stop is set: a stopped call sent nothing, and a
+                    # retry would be refused the same way after a pointless 3 s / 6 s wait.
+                    if exc.reason == "rate_limited" and attempt < 2 and not stop_state():
                         time.sleep(2 ** attempt * 3)      # 3s, 6s -- bounded, never a busy loop
                         continue
                     errors.append({"source_url": url, "reason": exc.reason})
+                    if exc.reason == "rate_limited":
+                        # Still refused after the whole retry ladder, or refused by the run-wide stop
+                        # (a throttle answer, quota 0, or an earlier exhausted ladder): the quota is
+                        # gone for this run. Stop this lane here; the stop covers the other callers.
+                        _set_stop("rate_limited", status=exc.status, trigger="retry_ladder_exhausted")
+                        _note_low_quota(errors, quota_remaining)
+                        return candidates
                     break
                 except Exception as exc:  # noqa: BLE001 - reason recorded for method health
                     errors.append({"source_url": url, "reason": error_reason(exc)})
@@ -263,6 +353,10 @@ def collect_stack_exchange_candidates(
                 seen.add(key)
                 candidates.append(candidate)
 
+    _note_low_quota(errors, quota_remaining)
+    return candidates
+
+
+def _note_low_quota(errors: list[dict[str, Any]], quota_remaining: int | None) -> None:
     if quota_remaining is not None and quota_remaining <= 10:
         errors.append({"source_url": API_BASE, "reason": f"quota_low_{quota_remaining}"})
-    return candidates

@@ -171,7 +171,11 @@ auxsays/scripts/tests/test_davinci_refused_methods_disabled.py = 46
 auxsays/scripts/tests/test_powerpoint_hydration_cap_telemetry.py = 20
 # The PowerPoint open-web lane asks each question once a run and fetches each page once a run (per-query
 # and per-URL run caches); every record's outcome equals an empty-cache run, refusals are replayed.
-auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py = 23
+auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py = 24
+# The Stack Exchange keyless quota: a throttle answer, quota 0 or an exhausted retry ladder stops the run's
+# Stack Exchange calls (a first 429/503 and a bad-parameter 400 do not); backoff honoured; the stop lasts one
+# run; stopped calls are not counted as sent; a blocked lane names its rate limit.
+auxsays/scripts/tests/test_stack_exchange_quota_stop.py = 23
 
 # The two repairs AUX-027 made after a targeted collector dispatch was used to clear the AUX-026
 # health backlog. That was the wrong mechanism -- a full collector dispatch DISCOVERS EVIDENCE --

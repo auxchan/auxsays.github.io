@@ -26,6 +26,8 @@ one run, with the two providers and the page fetch stubbed (no network):
   D9  on a run shaped like production (38 records, 22 versions; every record's own build and version
       questions return pages of their own) the sent requests fall by more than 60 percent, with the
       same outcome per record; the numbers are printed
+  D10 a record's build/version questions are not sent to Stack Exchange (the stack_exchange_search
+      lane already asks that API for them, on the same quota); Learn is still asked every one
 
 Deterministic and offline. No file is written.
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py
@@ -295,6 +297,19 @@ def run() -> int:
     print(f"        after:  {sent_after} search calls + {sum(sidx.pages.values())} page fetches = {after}")
     check("D9.1 sent requests fall by more than 60 percent", after * 5 < before * 2, f"{after} vs {before}")
     check("D9.2 the same outcome per record", [comparable(a) for a in _s] == [comparable(b) for b in _f])
+
+    print("D10  identity questions stay off Stack Exchange")
+    with Index() as index:
+        r, t = recs[0]
+        ppt.run_open_web_method(r, t, CTX, set(), {}, CAPTURED)
+        identity = [q for q in ows.build_queries(version=t["update_version"], build=t["target_build"],
+                                                 max_queries=ppt.OPEN_WEB_MAX_QUERIES)
+                    if t["target_build"] in q or t["update_version"] in q]
+        check("D10.1 no build or version question is sent to Stack Exchange; Learn is asked each one",
+              len(identity) == 4
+              and not any(("stack_exchange_search", q) in index.searches for q in identity)
+              and all(("learn_qna_search", q) in index.searches for q in identity),
+              str(sorted(index.searches)))
 
     check("NET no socket was opened", NET[0] == net0, str(NET[0] - net0))
     print(f"\nResults: {PASS}/{PASS + FAIL} passed, {FAIL} failed")
