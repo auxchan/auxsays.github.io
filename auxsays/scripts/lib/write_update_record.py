@@ -383,6 +383,44 @@ def _matching_existing_path(output_dir: Path, record: dict[str, Any]) -> Path | 
         if build_aware and identity_build(front, product_id) != incoming_build:
             continue  # a sibling build is a DIFFERENT patch, never this record
         return path
+    return _matching_entry_url_path(output_dir, record, product_id)
+
+
+# Adapters whose `version` IS the vendor's entry title, and whose `source_url` is the entry's own
+# page (one URL per entry). Only these may be matched by URL: a retitled entry keeps its URL.
+ENTRY_URL_SOURCE_TYPES = frozenset({"rss-feed", "html-changelog"})
+
+
+def _entry_url_key(value: Any) -> str:
+    return str(value or "").strip().rstrip("/")
+
+
+def _matching_entry_url_path(output_dir: Path, record: dict[str, Any], product_id: str) -> Path | None:
+    """The existing record of the SAME product whose source URL is the incoming entry's own URL.
+
+    For changelog feeds the record identity is the vendor's headline, so when a vendor edits a
+    headline the version scan above finds nothing and the same entry was written a second time under
+    the new title. The entry URL does not change with the headline, so it identifies the entry.
+
+    Gated narrowly, because a shared URL would merge DIFFERENT patches: only the per-entry adapters
+    (ENTRY_URL_SOURCE_TYPES), and never when the incoming URL is the product's listing URL
+    (`official_url`) -- an rss item with no link falls back to it, and Microsoft 365 Apps /
+    PowerPoint records all cite one shared release-notes page. Those types are never rss-feed or
+    html-changelog, and the listing-URL guard refuses the shared page regardless."""
+    source_type = str(record.get("official_source_type") or record.get("source_type") or "").strip()
+    if source_type not in ENTRY_URL_SOURCE_TYPES:
+        return None
+    incoming = _entry_url_key(record.get("source_url"))
+    if not incoming or incoming == _entry_url_key(record.get("official_url")):
+        return None
+    for path in sorted(output_dir.glob("*.md")):
+        front, _ = _front_matter(path)
+        if str(front.get("product_id") or "").strip() != product_id:
+            continue
+        existing_urls = {_entry_url_key(front.get("official_patch_notes_source_url")),
+                         _entry_url_key(front.get("update_source_url"))}
+        if incoming in existing_urls:
+            return path
     return None
 
 
