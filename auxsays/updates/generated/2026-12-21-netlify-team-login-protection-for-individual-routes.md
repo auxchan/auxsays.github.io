@@ -17,9 +17,9 @@ update_version: Team login protection for individual routes
 update_logo_text: NET
 update_published_at: '2026-12-21T00:00:00Z'
 update_last_checked: '2026-12-22T03:21:10Z'
-source_last_checked: '2026-12-22T17:11:56Z'
-official_body_last_checked: '2026-12-22T17:11:56Z'
-record_last_updated: '2026-12-22T03:21:10Z'
+source_last_checked: '2026-12-23T00:11:02Z'
+official_body_last_checked: '2026-12-23T00:11:02Z'
+record_last_updated: '2026-12-23T00:11:02Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -86,6 +86,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-23T00:11:02Z'
+  url: https://www.netlify.com/changelog/2026-12-21-team-login-protection-for-individual-routes/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 21, 2026 Team login protection for individual routes security\
   \ functions edge functions cli announcement Team login protection no longer has to cover your whole site. Your Netlify Functions,\
   \ Edge Functions, and Netlify Server code can now require team login on just the routes you choose, such as an admin area\
@@ -100,8 +105,8 @@ official_patch_notes_body: "← All changelog entries December 21, 2026 Team log
   \ code doesn’t run, so there’s no context.user check, and everyone gets the same copy. For anything that depends on who’s\
   \ signed in, including pages only your team should see, send Cache-Control: private . That keeps it out of Netlify’s cache,\
   \ so your check runs on every request.\n\n\n To try it locally, run netlify dev with Netlify CLI 27.33.0 or later. It shows\
-  \ a local sign-in page where you choose who context.user is.\n\n\n Learn more in the Netlify documentation:\n\n\n\n Sign\
-  \ in with Netlify\n context.user in Netlify Functions\n context.user in Edge Functions\n user in Netlify Server\n\n Previous:\
+  \ a local sign-in page where you choose who context.user is.\n\n\n Learn more in the Netlify documentation:\n\n\n\n Team\
+  \ login for routes\n context.user in Netlify Functions\n context.user in Edge Functions\n user in Netlify Server\n\n Previous:\
   \ December 21, 2026 Claude Sonnet 5.6 and Claude Opus 5.6 now available in AI Gateway and Agent Runners Follow the changelog\
   \ Email\n\n The Netlify newsletter: a recap of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign\
   \ UTM Content UTM Medium UTM Source UTM Term"
