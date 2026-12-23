@@ -8,9 +8,12 @@ counted structured-evidence rows, and that the mismatch is now a BLOCKING error
 """
 from __future__ import annotations
 
+import shutil
+import socket
 import sys
 import tempfile
 import traceback
+import urllib.request
 from pathlib import Path
 
 _REPO = Path(__file__).resolve().parents[3]
@@ -306,6 +309,7 @@ def run() -> int:
             return qa.scan_record(rec)
         finally:
             qa.ROOT = saved
+            shutil.rmtree(tmp_dir, ignore_errors=True)
 
     _base = ("product_id: netlify\nupdate_version: 'Connectors for agent runners'\n"
              "update_report_count: 0\nevidence_state: official_only\n")
@@ -333,6 +337,11 @@ def run() -> int:
     _, _w = _scan(_gh + f"quick_verdict: 'Wait before installing this update. {_deferred}'\n")
     check("'wait' written around the deferred sentence (not exactly the writer's sentence) still warns",
           RECO in codes(_w), str(_w))
+    # The count-retraction path strips the product name before building the sentence.
+    _, _w = _scan(_gh.replace("update_product: GitHub / Copilot", "update_product: 'GitHub / Copilot  '")
+                  + f"quick_verdict: '{_deferred}'\n")
+    check("the deferred sentence built from the stripped product name is still the writer's sentence",
+          RECO not in codes(_w), str(_w))
 
     print()
     print("=" * 60)
@@ -346,9 +355,22 @@ def run() -> int:
     return 0 if _FAIL == 0 else 1
 
 
+def _refuse(*_a, **_k):
+    raise AssertionError("network used by an offline test")
+
+
+def main() -> int:
+    real = (socket.socket.connect, socket.create_connection, urllib.request.urlopen)
+    socket.socket.connect = socket.create_connection = urllib.request.urlopen = _refuse
+    try:
+        return run()
+    finally:
+        socket.socket.connect, socket.create_connection, urllib.request.urlopen = real
+
+
 if __name__ == "__main__":
     try:
-        raise SystemExit(run())
+        raise SystemExit(main())
     except Exception:
         traceback.print_exc()
         raise SystemExit(2)

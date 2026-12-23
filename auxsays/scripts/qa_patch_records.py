@@ -227,12 +227,15 @@ def is_deferred_quick_verdict(data: dict[str, Any], quick_verdict: str) -> bool:
     words before or after, another product's name -- is not the writer's sentence and is not exempt."""
     if not quick_verdict:
         return False
-    software = data.get("update_product") or data.get("product_id")
+    software = str(data.get("update_product") or data.get("product_id") or "")
     version = str(data.get("update_version") or data.get("version") or "").strip()
-    if not software or not version:
+    if not software.strip() or not version:
         return False
     label = patch_display_label(version, data.get("target_build"), data.get("product_id"))
-    return quick_verdict in {deferred_quick_verdict(software, label), deferred_quick_verdict(software, version)}
+    # The create path passes the product name as given; the count-retraction path
+    # (report_counts) strips it first. Both spellings are the writer's own sentence.
+    return quick_verdict in {deferred_quick_verdict(name, spelling)
+                             for name in (software, software.strip()) for spelling in (label, version)}
 
 
 # `has_structured_evidence` was REMOVED, not reworked. It required front-matter

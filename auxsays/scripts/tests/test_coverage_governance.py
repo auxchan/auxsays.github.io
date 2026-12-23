@@ -243,6 +243,9 @@ def section_a() -> None:
     check("A17d a tied run with only degraded rows (partial, partial) -> still impaired",
           cs([method("z", "forum", "partial", 2, "1.0"), method("z", "forum", "partial", 2, "1.1")])
           == "impaired")
+    check("A17e a tied `disabled` row is not displaced by a healthy row of the same last_run -> absent",
+          cs([method("z", "forum", "disabled", 2, "1.0"), method("z", "forum", "no_results", 2, "1.1")])
+          == "absent")
 
     check("A18 the label vocabulary is exactly the five plain-language labels",
           tuple(cov.COVERAGE_LABELS.values()) == PLAIN_LABELS, list(cov.COVERAGE_LABELS.values()))

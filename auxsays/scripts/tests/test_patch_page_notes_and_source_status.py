@@ -7,7 +7,8 @@
       OBS, ComfyUI and Teams record of this tree (non-vacuous: counts and branches asserted).
   [F] The notes heading names a short body captured from a feed (under 160 characters, capture status
       captured-from-rss-feed) a feed summary from the official changelog with the full notes at the source link,
-      never "vendor release notes captured from the official source". Fixtures plus every Figma record of this tree.
+      never "vendor release notes captured from the official source". Fixtures plus every Figma and GitHub
+      (rss-feed) record of this tree.
   [S] The Technical Details official-source line reads the same status authority as the product page
       (site.data.monitoring_state): "Official source checked" only when that status is healthy; otherwise the
       status label with the date as the last collection attempt, so a source that refuses checks never reads as
@@ -230,8 +231,9 @@ def run() -> int:
           {"official_patch_notes_body": teaser, "official_patch_notes_capture_status": "captured-from-official-html"},
           {"official_patch_notes_capture_status": "captured-from-rss-feed"}]
     figma = [r for r in records({"figma"}) if str(r.get("official_patch_notes_body") or "").strip()]
-    f_out = render_many([{"template": FEED_TPL, "page": p, "site": SITE, "includes": inc} for p in fx + figma]) \
-        or ["ruby not found"] * (len(fx) + len(figma))
+    github = [r for r in records({"github"}) if str(r.get("official_patch_notes_body") or "").strip()]
+    f_out = render_many([{"template": FEED_TPL, "page": p, "site": SITE, "includes": inc}
+                         for p in fx + figma + github]) or ["ruby not found"] * (len(fx) + len(figma) + len(github))
 
     def heading(h: str) -> str:
         m = re.search(r"<summary>(.*?)</summary>", h or "", re.S)
@@ -246,13 +248,29 @@ def run() -> int:
           "from the official source'; no body still reads 'not captured'",
           heads[1].endswith(NOTES_LABEL) and heads[2].endswith(NOTES_LABEL) and heads[3].endswith("not captured"),
           heads[1:4])
-    expect = [len(str(p["official_patch_notes_body"]).strip()) < 160
-              and p.get("official_patch_notes_capture_status") == "captured-from-rss-feed" for p in figma]
-    got = [h.endswith(FEED_LABEL) for h in heads[len(fx):]]
+    def teaser_expected(pages: list[dict]) -> list[bool]:
+        return [len(str(p["official_patch_notes_body"]).strip()) < 160
+                and p.get("official_patch_notes_capture_status") == "captured-from-rss-feed" for p in pages]
+    expect = teaser_expected(figma)
+    got = [h.endswith(FEED_LABEL) for h in heads[len(fx):len(fx) + len(figma)]]
     check("F3 this tree's Figma pages: exactly the short feed bodies are headed as feed summaries (non-vacuous: "
           "150+ teasers and 30+ full bodies rendered)",
           got == expect and sum(expect) >= 150 and len(expect) - sum(expect) >= 30,
           (sum(expect), len(expect), [p.get("permalink") for p, e, g in zip(figma, expect, got) if e != g][:4]))
+    gh_expect = teaser_expected(github)
+    gh_got = [h.endswith(FEED_LABEL) for h in heads[len(fx) + len(figma):]]
+    # The other rss-feed product: its 550 bodies are all full entries today (none under 160 characters), so the
+    # relabel must leave every one of them as it was -- vendor release notes, or "not captured" where the body is
+    # not renderable (17 today) -- and a future short body is still held to the same rule as Figma's.
+    gh_heads = heads[len(fx) + len(figma):]
+    check("F4 this tree's GitHub feed pages: exactly the short feed bodies are headed as feed summaries and every "
+          "other page keeps its notes heading (non-vacuous: 500+ feed bodies headed 'vendor release notes')",
+          gh_got == gh_expect and len(gh_got) == len(github)
+          and all(h.endswith(NOTES_LABEL) or h.endswith("not captured")
+                  for h, e in zip(gh_heads, gh_expect) if not e)
+          and sum(h.endswith(NOTES_LABEL) for h in gh_heads) >= 500,
+          (sum(gh_expect), len(gh_expect),
+           [p.get("permalink") for p, e, g in zip(github, gh_expect, gh_got) if e != g][:4]))
 
     print("\n[S] the official-source line reads the product page's status authority")
     page = {"product_id": "adobe-premiere-pro", "source_last_checked": "2026-12-08T10:00:00Z"}

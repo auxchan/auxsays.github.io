@@ -825,7 +825,7 @@ auxsays/scripts/tests/test_release_health_rows_beyond_cap.py = 45
 # The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
 # status authority (never "checked" for a refused source); in-suite mutants. A short body captured from a feed is
 # headed a feed summary with the full notes at the source link, never vendor release notes. Needs ruby + liquid.
-auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 13
+auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 14
 # A release that a later release on its own track supersedes keeps its verdict, scope, rule and counts byte-identical;
 # only its closing instruction takes a historical form (Python and the Liquid gate one sentence), under any build
 # clock. An install-code group that is part of a larger group prints inside it, never as a second problem (the
@@ -852,7 +852,7 @@ auxsays/scripts/tests/test_premiere_method_routing.py = 48
 # green and then broke Pages. scan_update_layout_public_copy() is the only part of that gate
 # which reads a template, and it is pure, so the suite calls it directly against the shipped
 # layout.
-auxsays/scripts/tests/test_qa_patch_records.py = 40
+auxsays/scripts/tests/test_qa_patch_records.py = 41
 # A record built from one platform's release notes says whose notes they are, read from the
 # article TITLE only, on create AND refresh, without moving identity; and no per-platform vendor
 # may count community reports until acceptance can respect the label (AUX-049).
@@ -1156,7 +1156,7 @@ auxsays/scripts/tests/test_coverage_aware_zero_report.py = 26
 # is), the deploy check on seeded contradictions (and on vendor record titles, which must never block),
 # real Liquid renders of the product, company and latest-signals templates, and the daily assessment's
 # flags, missing-capability reasons, detection latency and no-false-alarm cases.
-auxsays/scripts/tests/test_coverage_governance.py = 104
+auxsays/scripts/tests/test_coverage_governance.py = 105
 # Product-level issue signals, first pilot: Elgato's own Help Center issue notices for its four apps,
 # shown on the product page but never counted and never a verdict input. Pins the classification on 20
 # real articles (other products, standing troubleshooting pages, release notes and app-less titles stay
