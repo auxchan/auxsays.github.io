@@ -1151,7 +1151,7 @@ auxsays/scripts/tests/test_coverage_aware_zero_report.py = 26
 # is), the deploy check on seeded contradictions (and on vendor record titles, which must never block),
 # real Liquid renders of the product, company and latest-signals templates, and the daily assessment's
 # flags, missing-capability reasons, detection latency and no-false-alarm cases.
-auxsays/scripts/tests/test_coverage_governance.py = 101
+auxsays/scripts/tests/test_coverage_governance.py = 104
 # Product-level issue signals, first pilot: Elgato's own Help Center issue notices for its four apps,
 # shown on the product page but never counted and never a verdict input. Pins the classification on 20
 # real articles (other products, standing troubleshooting pages, release notes and app-less titles stay

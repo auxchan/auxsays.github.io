@@ -231,7 +231,18 @@ def working_methods(newest: Mapping[str, Mapping[str, Any]], *, now: datetime, m
     return out
 
 
+def _is_healthy_row(row: Mapping[str, Any]) -> bool:
+    return str(row.get("status") or "").strip().lower() in HEALTHY_STATUSES
+
+
 def _newest_by_method(rows: Iterable[Mapping[str, Any]]) -> dict[str, Mapping[str, Any]]:
+    """The newest row per method.
+
+    One collector run writes one row per version with the SAME last_run, so a tie is the normal case,
+    not an edge. On an exact tie a healthy row wins over an unhealthy one: the run demonstrably worked
+    for that method, and which row came first in the file is array position, not chronology (one
+    NVIDIA run's first row was `partial` by design while six rows of the same run were `no_results`,
+    and the product read impaired). A strictly newer row still always wins, whatever its status."""
     newest: dict[str, Mapping[str, Any]] = {}
     newest_at: dict[str, datetime] = {}
     for row in rows:
@@ -239,7 +250,8 @@ def _newest_by_method(rows: Iterable[Mapping[str, Any]]) -> dict[str, Mapping[st
         if not method:
             continue
         at = parse_instant(row.get("last_run")) or datetime.min.replace(tzinfo=timezone.utc)
-        if method not in newest or at > newest_at[method]:
+        if (method not in newest or at > newest_at[method]
+                or (at == newest_at[method] and _is_healthy_row(row) and not _is_healthy_row(newest[method]))):
             newest[method], newest_at[method] = row, at
     return newest
 
