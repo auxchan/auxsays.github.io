@@ -295,6 +295,45 @@ def run() -> int:
           "layout_public_copy_regression" in include_codes and "layout_pilot_sample_label_missing" in bare_codes,
           f"include={sorted(include_codes)} bare={sorted(bare_codes)}")
 
+    # ---- official source type classification + zero-report recommendation language ----------
+    def _scan(front: str):
+        tmp_dir = Path(tempfile.mkdtemp(prefix="auxsays-qa-rec-"))
+        rec = tmp_dir / "rec.md"
+        rec.write_text("---\n" + front + "---\n\nBody.\n", encoding="utf-8")
+        saved = qa.ROOT
+        qa.ROOT = tmp_dir
+        try:
+            return qa.scan_record(rec)
+        finally:
+            qa.ROOT = saved
+
+    _base = ("product_id: netlify\nupdate_version: 'Connectors for agent runners'\n"
+             "update_report_count: 0\nevidence_state: official_only\n")
+    for _t in ("html-changelog", "html-changelog-snapshot"):
+        _, _w = _scan(_base + f"official_patch_notes_source_type: {_t}\nofficial_source_type: {_t}\n")
+        check(f"'{_t}' (html_changelog adapter type) is a classified official source type",
+              "unknown_official_source_type" not in codes(_w), str(_w))
+    _, _w = _scan(_base + "official_source_type: made-up-type\n")
+    check("an unknown official source type still warns",
+          "unknown_official_source_type" in codes(_w), str(_w))
+
+    RECO = "official_only_zero_reports_recommendation_language"
+    _subject = "Wait for pull request events with GitHub CLI"
+    # Built by the writer's own function, so the fixture is the sentence the writer really stores.
+    from lib.write_update_record import deferred_quick_verdict
+    _deferred = deferred_quick_verdict("GitHub / Copilot", _subject)
+    _gh = (f"product_id: github\nupdate_product: GitHub / Copilot\nupdate_version: '{_subject}'\n"
+           "update_report_count: 0\nevidence_state: official_only\n")
+    _, _w = _scan(_gh + f"quick_verdict: '{_deferred}'\n")
+    check("a vendor title containing 'Wait' inside the writer's deferred verdict is not recommendation language",
+          RECO not in codes(_w), str(_w))
+    _, _w = _scan(_gh + f"quick_verdict: '{_deferred}'\nupdate_decision_label: WAIT\n")
+    check("a stored WAIT label on a zero-report record still warns",
+          RECO in codes(_w), str(_w))
+    _, _w = _scan(_gh + f"quick_verdict: 'Wait before installing this update. {_deferred}'\n")
+    check("'wait' written around the deferred sentence (not exactly the writer's sentence) still warns",
+          RECO in codes(_w), str(_w))
+
     print()
     print("=" * 60)
     total = _PASS + _FAIL

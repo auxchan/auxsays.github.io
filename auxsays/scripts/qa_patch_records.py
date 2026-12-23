@@ -16,6 +16,7 @@ from lib import assessment_facts, assessment_output, evidence_facts, maturity, p
 from lib import evidence_overview  # G82-A (AUX-123)
 from lib import report_facts_output
 from lib.patch_identity import patch_display_label, patch_key
+from lib.write_update_record import deferred_quick_verdict
 # The dedup identity the append path itself applies (base.evidence_key uses it), imported rather
 # than re-derived. A hand-rolled canonicaliser was measured against the corpus first and was WRONG:
 # stripping query strings collapsed six genuinely distinct Blackmagic forum threads
@@ -62,7 +63,12 @@ PATCH_NOTE_SOURCE_TYPES = {"release_notes", "fixed_issues", "security_advisory",
 NON_PATCH_NOTE_SOURCE_TYPES = {"whats_new", "vendor_blog", "community_official_post", "download_portal"}
 OPERATIONAL_SOURCE_TYPES = {"release_health", "known_issues", "help_center_release_notes"}
 LEGACY_SOURCE_TYPES = {"official-source", "adobe-official-release-source", "github-release", "rss-feed", "vendor-release-page"}
-KNOWN_SOURCE_TYPES = PATCH_NOTE_SOURCE_TYPES | NON_PATCH_NOTE_SOURCE_TYPES | OPERATIONAL_SOURCE_TYPES | LEGACY_SOURCE_TYPES
+# Transport-named types the html_changelog adapter stamps, the same family as rss-feed and
+# github-release: the writer files them as official_source_captured / "Official source summary",
+# never as release notes, so they are known types but deliberately NOT patch-note types.
+ADAPTER_CHANGELOG_SOURCE_TYPES = {"html-changelog", "html-changelog-snapshot"}
+KNOWN_SOURCE_TYPES = (PATCH_NOTE_SOURCE_TYPES | NON_PATCH_NOTE_SOURCE_TYPES | OPERATIONAL_SOURCE_TYPES
+                      | LEGACY_SOURCE_TYPES | ADAPTER_CHANGELOG_SOURCE_TYPES)
 BANNED_PUBLIC_TERMS = {
     "consensus_evidence.yml",
     "deterministically accepted",
@@ -210,6 +216,23 @@ def looks_like_url(value: Any) -> bool:
 
 def is_blank(value: Any) -> bool:
     return value is None or str(value).strip() == ""
+
+
+def is_deferred_quick_verdict(data: dict[str, Any], quick_verdict: str) -> bool:
+    """True only when quick_verdict is EXACTLY the writer's deferred sentence for this record.
+
+    The sentence is built by the writer's own function (not a copy of its text), for the two
+    version spellings the corpus carries: the display label (build-aware products) and the raw
+    update_version (older records written before the label existed). Anything else -- extra
+    words before or after, another product's name -- is not the writer's sentence and is not exempt."""
+    if not quick_verdict:
+        return False
+    software = data.get("update_product") or data.get("product_id")
+    version = str(data.get("update_version") or data.get("version") or "").strip()
+    if not software or not version:
+        return False
+    label = patch_display_label(version, data.get("target_build"), data.get("product_id"))
+    return quick_verdict in {deferred_quick_verdict(software, label), deferred_quick_verdict(software, version)}
 
 
 # `has_structured_evidence` was REMOVED, not reworked. It required front-matter
@@ -907,9 +930,15 @@ def scan_record(path: Path) -> tuple[list[dict[str, str]], list[dict[str, str]]]
             add(warnings, path, "official_only_zero_reports_known_issues_yes", "official_only record has 0 reports but known_issues_present is true; the UI may imply patch-specific user reports exist.")
         if data.get("complaint_themes"):
             add(warnings, path, "official_only_zero_reports_complaint_themes", "official_only record has 0 reports but complaint_themes are present; this can imply counted patch-specific user reports.")
+        # The writer's own deferred sentence names the patch by its version, and a changelog-titled
+        # version is vendor prose ("Wait for pull request events with GitHub CLI"). Only that exact
+        # sentence is exempt; any other stored quick_verdict is still matched in full.
+        quick_verdict = str(data.get("quick_verdict") or "")
+        if is_deferred_quick_verdict(data, quick_verdict):
+            quick_verdict = ""
         recommendation_text = " ".join(
             [
-                str(data.get("quick_verdict") or ""),
+                quick_verdict,
                 str(data.get("update_decision_label") or ""),
                 str(data.get("update_decision_body") or ""),
                 flatten_text(data.get("practical_recommendations")),
