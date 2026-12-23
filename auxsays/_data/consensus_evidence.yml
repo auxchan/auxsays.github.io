@@ -173920,3 +173920,155 @@ evidence:
   title_dedup_sha256: 8a3658d6d0f2dffa2a9c172877ff51ae4fd93802e17c201eba5b2a44ca18879f
   issue_bucket: unspecified acrobat issue
   facts_rule_version: v1
+- id: acrobat-25-001-20630-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-distiller-crashes-with-joboptions-containing
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20630
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-distiller-crashes-with-joboptions-containing-dothumbnails-true-2025-001-20630-1304189
+  parent_title: Adobe Acrobat Distiller crashes with .joboptions containing /DoThumbnails true (2025.001.20630)
+  report_title: Adobe Acrobat Distiller crashes with .joboptions containing /DoThumbnails true (2025.001.20630)
+  report_text_excerpt: Adobe Acrobat Distiller crashes with .joboptions containing /DoThumbnails true (2025.001.20630) Hi, Since Adobe Acrobat 2025.001.20630 (32-bit) update, Adobe Acrobat Distiller crashes when trying to convert .ps -> .pdf using .joboptions containing key/value pair "/DoThumbnails...
+  captured_at: '2026-12-23T07:24:07Z'
+  source_date: '2025-08-27'
+  target_release_date: '2025-08-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20630
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 22fa48ba3308fe7fc25e64c817fd6665b0207ec2fbf9903760cf75e4bbc1d3a9
+  title_dedup_sha256: 3c7000bf6637ba48d62ccddc9d1038818b299603acbcbc488bbc8d748212186f
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20965-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-freeze-after-opening-pdf-files-created-by-autocad
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20965
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/reader-freeze-after-opening-pdf-files-created-by-autocad-1505817
+  parent_title: Reader freeze after opening PDF files created by AutoCAD
+  report_title: Reader freeze after opening PDF files created by AutoCAD
+  report_text_excerpt: Reader freeze after opening PDF files created by AutoCAD I have the latest free release from Acrobat Reader 24.002.20965, and from the last 2 releases, I have had the same issue that the reader freezes when I open A file initially created from AutoCAD regardless of the size of...
+  captured_at: '2026-12-23T07:36:31Z'
+  source_date: '2024-07-25'
+  target_release_date: '2024-07-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20965
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 300a2e2b398f3497f5bf0e0ee9df642d18f2d4cde60904ffbb63c2c592fca5d6
+  title_dedup_sha256: ef3e6860eee403af081e0916fb581c477c72f540ea3a62612d8e46a806ddb202
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-19-010-20069-adobe-community-bug-report-https-community-adobe-com-questions-624-adobe-acrobat-reader-dc-version-2019-010-20069-not-worki
+  product_id: adobe-acrobat-reader
+  update_version: 19.010.20069
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/adobe-acrobat-reader-dc-version-2019-010-20069-not-working-intermittently-675695
+  parent_title: Adobe Acrobat Reader DC Version 2019.010.20069 not working intermittently
+  report_title: Adobe Acrobat Reader DC Version 2019.010.20069 not working intermittently
+  report_text_excerpt: 'Adobe Acrobat Reader DC Version 2019.010.20069 not working intermittently I have a user that uses Adobe quite heavily. He has a recurring issue that nothing I do seems to fix. The issue persists at a rate ranging from a couple times a week to a couple times a day. Issue: When...'
+  captured_at: '2026-12-23T07:36:31Z'
+  source_date: '2019-01-09'
+  target_release_date: '2019-01-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2019.010.20069
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 8333caaa94ff68a33cc50427901efdc19c74af231e68ed2ae5caf57672693d1d
+  title_dedup_sha256: dd6945ae5848daf736220954035207c04e9c9996e621b3fe73110b656cdb7593
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: comfyui-0-38-0-github-issue-18621
+  product_id: comfyui
+  update_version: 0.38.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18621
+  parent_title: 'Incident report: core file tampering and unauthorized GPU mining on a network-exposed installation'
+  report_title: 'Incident report: core file tampering and unauthorized GPU mining on a network-exposed installation'
+  report_text_excerpt: 'Incident report: core file tampering and unauthorized GPU mining on a network-exposed installation ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-23T07:57:31Z'
+  source_date: '2026-12-21'
+  target_release_date: '2026-09-29'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: linux
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.38.0
+  matched_field: report_text
+  matched_context: '...26.04 LTS (x86-64) with an NVIDIA GPU. - The active installation used an older 0.38.0 checkout as its base directory. Its virtual environment also referenced package...'
+  excerpt_norm_sha256: 7225501b712ac1feac97a971855d956f282cc37d61566f7d4f7a76ae1461dee5
+  title_dedup_sha256: 5c9fa97d1b78cd59fd20198e2344ccd765c2dfc836f78629708836051f5c10c9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-1-obs-forum-thread-197225
+  product_id: obs-studio
+  update_version: 33.0.1
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/obs-33-0-1-twitch-dual-format-detects-two-canvases-but-allows-one-track.197225/
+  parent_title: 'OBS 33.0.1: Twitch Dual Format detects two canvases but allows one track'
+  report_title: 'OBS 33.0.1: Twitch Dual Format detects two canvases but allows one track'
+  report_text_excerpt: I’m on Windows with OBS 33.0.1, Aitum Stream Suite, and a Ryzen 7 5825U with integrated Radeon graphics (driver 31.0.21927.6001). OBS detects both the Main output (1280×720) and Aitum Vertical (720×1280), but Enhan
+  captured_at: '2026-12-23T08:37:34Z'
+  source_date: '2026-12-23'
+  patch_version_matched: true
+  matched_version: 33.0.1
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 2a2ea5552c2026ba20302213e0e570c2241d9796836620314d008b61f6a87d42
+  title_dedup_sha256: be635528269b4309cd60b24007b74bbe0915d377274055d20a1ff2953b9d4748
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

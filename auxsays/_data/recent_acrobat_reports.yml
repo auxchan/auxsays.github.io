@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-22T21:06:31Z'
+  captured_at: '2026-12-23T07:24:07Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-22T21:06:31Z'
+  captured_at: '2026-12-23T07:24:07Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -405,7 +405,7 @@ reports:
   window_start: '2025-11-20'
   window_version: 25.001.20937
 - attribution_state: not_established
-  captured_at: '2026-12-23T01:18:25Z'
+  captured_at: '2026-12-23T07:24:07Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -586,7 +586,7 @@ reports:
   window_start: '2024-10-08'
   window_version: 20.005.30730
 - attribution_state: not_established
-  captured_at: '2026-12-17T05:04:32Z'
+  captured_at: '2026-12-23T07:24:07Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -626,6 +626,26 @@ reports:
   window_end: '2024-08-26'
   window_start: '2024-08-13'
   window_version: 24.002.21005
+- attribution_state: not_established
+  captured_at: '2026-12-23T07:24:07Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.002.20965|24.002.20965
+  report_date: '2024-07-29'
+  report_excerpt: Abobe Acrobat instantly crashing when opening PDFs with comments in Hi, have an issue
+    with Adobe Acrobat which has been installed with the latest version, repaired, reinstalled etc. When
+    opening a PDF with comments in, it will flash open for a split second and then immediately...
+  report_id: adobe-acrobat-pro:aac92e96b84ffba0
+  report_title: Abobe Acrobat instantly crashing when opening PDFs with comments in
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/abobe-acrobat-instantly-crashing-when-opening-pdfs-with-comments-in-1295177
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.20965
+  window_end: '2024-08-05'
+  window_start: '2024-07-24'
+  window_version: 24.002.20965
 - attribution_state: not_established
   captured_at: '2026-12-18T19:51:28Z'
   classification: recent_report
@@ -2624,7 +2644,7 @@ reports:
   window_start: '2019-12-10'
   window_version: 19.021.20058
 - attribution_state: not_established
-  captured_at: '2026-12-06T07:50:44Z'
+  captured_at: '2026-12-23T07:36:31Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2644,7 +2664,7 @@ reports:
   window_start: '2019-04-16'
   window_version: 19.010.20100
 - attribution_state: not_established
-  captured_at: '2026-12-06T07:50:44Z'
+  captured_at: '2026-12-23T07:36:31Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
