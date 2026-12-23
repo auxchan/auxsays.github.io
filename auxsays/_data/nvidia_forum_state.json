@@ -1,6 +1,6 @@
 {
   "last_cycle": {
-    "at": "2026-12-22T22:14:53Z",
+    "at": "2026-12-23T14:55:28Z",
     "outcome": "ok",
     "requests": 10
   },
@@ -111,24 +111,6 @@
           1768428759
         ]
       ]
-    },
-    "586563": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "created": 1779883452,
-      "deferred": {
-        "first_deferred_at": "2026-12-22T07:59:26Z",
-        "queued_at": "2026-12-22T07:59:26Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "last_activity": null,
-      "staff": false,
-      "title": "latest 610.47 Studio driver.",
-      "title_versions": [
-        "610.47"
-      ],
-      "window": []
     },
     "589999": {
       "community_id": 13,
@@ -255,6 +237,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-23T14:55:28Z",
+        "queued_at": "2026-12-23T14:55:28Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -342,6 +330,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-23T14:55:28Z",
+        "queued_at": "2026-12-23T14:55:28Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -460,6 +454,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-23T14:55:28Z",
+        "queued_at": "2026-12-23T14:55:28Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -544,7 +544,7 @@
         "first_deferred_at": "2026-12-22T22:14:53Z",
         "queued_at": "2026-12-22T22:14:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
@@ -664,12 +664,6 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1791469281,
-      "deferred": {
-        "first_deferred_at": "2026-12-22T07:59:26Z",
-        "queued_at": "2026-12-22T07:59:26Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-21T14:37:15Z",
       "gap_reasons": [],
       "last_activity": 1797683492,
@@ -706,12 +700,6 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
-      "deferred": {
-        "first_deferred_at": "2026-12-22T07:59:26Z",
-        "queued_at": "2026-12-22T07:59:26Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1797473960,
@@ -833,6 +821,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-23T14:55:28Z",
+        "queued_at": "2026-12-23T14:55:28Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -1011,7 +1005,7 @@
         "first_deferred_at": "2026-12-22T22:14:53Z",
         "queued_at": "2026-12-22T22:14:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
@@ -1293,12 +1287,6 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-22T07:59:26Z",
-        "queued_at": "2026-12-22T07:59:26Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1797842147,
@@ -1448,7 +1436,7 @@
         "first_deferred_at": "2026-12-22T22:14:53Z",
         "queued_at": "2026-12-22T22:14:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1474,6 +1462,12 @@
         "older_comments_outside_window"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-23T14:55:28Z",
+        "queued_at": "2026-12-23T14:55:28Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1797970993,
@@ -1622,7 +1616,7 @@
         "first_deferred_at": "2026-12-22T22:14:53Z",
         "queued_at": "2026-12-22T22:14:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1675,12 +1669,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
-      "deferred": {
-        "first_deferred_at": "2026-12-22T07:59:26Z",
-        "queued_at": "2026-12-22T07:59:26Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
@@ -1702,7 +1690,7 @@
         "first_deferred_at": "2026-12-22T22:14:53Z",
         "queued_at": "2026-12-22T22:14:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-22T08:00:02Z",
       "gap_reasons": [],
@@ -1724,7 +1712,7 @@
         "first_deferred_at": "2026-12-22T22:14:53Z",
         "queued_at": "2026-12-22T22:14:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "last_activity": null,
       "staff": false,

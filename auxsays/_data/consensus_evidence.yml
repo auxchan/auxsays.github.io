@@ -174072,3 +174072,475 @@ evidence:
   title_dedup_sha256: be635528269b4309cd60b24007b74bbe0915d377274055d20a1ff2953b9d4748
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-9-highlighting-in-a-large-file-causes-lagging-crash-1294520
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20895
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/highlighting-in-a-large-file-causes-lagging-crash-1294520
+  parent_title: Highlighting in a large file causes lagging/crash
+  report_title: Highlighting in a large file causes lagging/crash
+  report_text_excerpt: Highlighting in a large file causes lagging/crash Currently using version 24.002.20895 of Acrobat Pro. I use it to open and read large PDF versions of my textbooks. I also use the higlights frequently to help me find and recall important information. I recently had issues...
+  captured_at: '2026-12-23T13:42:28Z'
+  source_date: '2024-07-04'
+  target_release_date: '2024-06-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20895
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5341009baae4b29dd7b82b780b597f13a98776e2783962d57d45abb7f7f70c19
+  title_dedup_sha256: 14818f82d19fb18096068078f34a167003a82adb7e578cc625e809008a1eea5e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-9-access-violation-crash-when-using-stamps-1294671
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20895
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/access-violation-crash-when-using-stamps-1294671
+  parent_title: Access Violation crash when using stamps
+  report_title: Access Violation crash when using stamps
+  report_text_excerpt: 'Access Violation crash when using stamps Hello. Whenever one user tries to add a dynamic stamp, Acrobat crashes with EXCEPTION_ACCESS_VIOLATION Specs: Windows 11 Pro Acrobat: 24.002.20895 What I''ve tried: Disabling the Security Sandbox in Preferences Enabling compatibility...'
+  captured_at: '2026-12-23T13:42:28Z'
+  source_date: '2024-07-10'
+  target_release_date: '2024-06-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20895
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6d4be6273817c2d79814d98f96f8287d3edbad7e47b4161281a3fa86bfea5fdf
+  title_dedup_sha256: f55037985e0e094f03aa4a47a163e9440385ec96122bbdf07300fd9d38e422c6
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-crashes-seconds-after-opening-pdf-1294862
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20895
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-crashes-seconds-after-opening-pdf-1294862
+  parent_title: Acrobat Pro Crashes seconds after opening PDF
+  report_title: Acrobat Pro Crashes seconds after opening PDF
+  report_text_excerpt: '..."a few weeks ago". The only action that has been taken so far was deleting the Preferences folder in appdata/Roaming. Version : Acrobat Pro 2024.002.20895 OS : Windows 10 Pro v22H2 Windows Event Viewer : Faulting module : ntdll.dll Exception code : 0xc0000409 and...'
+  captured_at: '2026-12-23T13:42:28Z'
+  source_date: '2024-07-15'
+  target_release_date: '2024-06-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20895
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 531036ab8e921a2c4183d63cb676441d7e92edb4e26cca1c556df41cfcdfec45
+  title_dedup_sha256: 2344a2152e2a327f134e7dca19e3880dea5b7f64ba605e3abc6254143d9cc16c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20893-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-for-mac-crashing-constantly-1294560
+  product_id: adobe-acrobat-pro
+  update_version: 24.002.20893
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-for-mac-crashing-constantly-1294560
+  parent_title: Adobe Acrobat Pro (for Mac) crashing constantly
+  report_title: Adobe Acrobat Pro (for Mac) crashing constantly
+  report_text_excerpt: Adobe Acrobat Pro (for Mac) crashing constantly MacBook Pro, chip Apple M3 Max Mac OS Sonoma 14.4.1 Adobe Acrobat Pro, v. 2024.002.20893 Ever since purchasing my new MacBook Pro, I have had ongoing issues with Adobe Acrobat crashing unceremoniously. The problem has gotten...
+  captured_at: '2026-12-23T13:42:28Z'
+  source_date: '2024-07-07'
+  target_release_date: '2024-06-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.002.20893
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 495dc4175008b1d8526d4a1028d4daa059af0af95e040b7c18e91cda6b141d91
+  title_dedup_sha256: 7cc1d6d1068c8ad1fc1f2b1390174a0d4e0ebc1f4d2644e074b0cf690160f589
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-12-help-this-page-crashes-acrobat-reader-1505756
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20895
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/help-this-page-crashes-acrobat-reader-1505756
+  parent_title: '[Help] This page crashes Acrobat Reader'
+  report_title: '[Help] This page crashes Acrobat Reader'
+  report_text_excerpt: '[Help] This page crashes Acrobat Reader I downloaded the Sony BDP-S5200 Operating Instructions from the Sony website here: https://www.sony.com/electronics/support/product/bdp-s5200/manuals Each time I open that 48-page PDF, Acrobat Reader DC crashes (version 24.002.20895;...'
+  captured_at: '2026-12-23T13:57:19Z'
+  source_date: '2024-07-06'
+  target_release_date: '2024-06-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20895
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 296ebe0abc98b9f943953baee79d436cf6902cce028a19422b8e8d4d4b3dfac0
+  title_dedup_sha256: c597523e979cb1abddb966da6e566504fef73e4ad50ebaaec8054fd5ec590e49
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-12-after-update-to-24-002-20895-the-reader-crashes-to-deskto
+  product_id: adobe-acrobat-reader
+  update_version: 24.002.20895
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/after-update-to-24-002-20895-the-reader-crashes-to-desktop-when-certain-pdf-files-are-opened-1505747
+  parent_title: After update to  24.002.20895 the reader crashes to desktop when certain pdf files are opened
+  report_title: After update to  24.002.20895 the reader crashes to desktop when certain pdf files are opened
+  report_text_excerpt: After update to 24.002.20895 the reader crashes to desktop when certain pdf files are opened Hi, we sending out our invoices as protected pdf to our customers. The pdfs are protected against changes. Now received a call from one of our customers telling us, that after he...
+  captured_at: '2026-12-23T13:57:19Z'
+  source_date: '2024-07-03'
+  target_release_date: '2024-06-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 24.002.20895
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 1c312ef05cfdd81f71550fc824076127c91a77552fb57344d4c7e296e5772b68
+  title_dedup_sha256: 12ffb612cafba66654a8eda956105f8f7c934f6fd4d108194c64e978e6804581
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20063-adobe-community-bug-report-https-community-adobe-com-questions-12-fill-and-sign-won-t-open-1516260
+  product_id: adobe-acrobat-reader
+  update_version: 18.011.20063
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/fill-and-sign-won-t-open-1516260
+  parent_title: Fill and Sign won't open
+  report_title: Fill and Sign won't open
+  report_text_excerpt: '..."My Profile" comes up instead and I can only return to Reader, which doesn''t allow me to edit. This is a new problem that just started last week, no other computer issues seem to have caused it. I also am up to date on newest version using mac (2018.011.20063). Any ideas?...'
+  captured_at: '2026-12-23T13:57:19Z'
+  source_date: '2018-12-11'
+  target_release_date: '2018-09-19'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2018.011.20063
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 512bace4ee3bdde87b5b73c0a88a0814aeb5fb0f316c998f899a25e4f7e3c799
+  title_dedup_sha256: d1abf36586fad7fa33da166169ade4ff3c2a42ed77bd7970efec58d2cf544408
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-010-20060-adobe-community-bug-report-https-community-adobe-com-questions-12-error-110-on-acrobat-reader-dc-osx-1507184
+  product_id: adobe-acrobat-reader
+  update_version: 15.010.20060
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/error-110-on-acrobat-reader-dc-osx-1507184
+  parent_title: Error 110 on Acrobat Reader DC (OSX)
+  report_title: Error 110 on Acrobat Reader DC (OSX)
+  report_text_excerpt: '...be of some use: Working on OS X El Capitan V. 10.11.3 and Adobe Acrobat Reader DC Version 2015.010.20060 Have previously checked for an update on the Reader (none available). Have previously attempted to save as a new copy (new copy fails to save, same error). Have...'
+  captured_at: '2026-12-23T13:57:19Z'
+  source_date: '2016-03-16'
+  target_release_date: '2016-03-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.010.20060
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 56d0ff3c1939ffaf5be271e79f8b2c8733acb069d40b13a90d9c5ae2ee735761
+  title_dedup_sha256: e13a0ae6d13d39b3c7a5bbbb336dc5097d27a6e3aa7caebeb9fcb556aff6b09b
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-15-010-20060-adobe-community-bug-report-https-community-adobe-com-questions-18-send-for-signature-hangs-acrobat-603299
+  product_id: adobe-acrobat-reader
+  update_version: 15.010.20060
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/send-for-signature-hangs-acrobat-603299
+  parent_title: Send for signature hangs Acrobat
+  report_title: Send for signature hangs Acrobat
+  report_text_excerpt: Send for signature hangs Acrobat Acrobat DC 2015.010.20060 When ever I attempt to send a document for signatures DC completes the upload, opens the Send dialog enter recipients... And Hangs - If I look at my CPU usage I See Acrobat taking 18% and 2 AcroCEFs taking...
+  captured_at: '2026-12-23T13:57:19Z'
+  source_date: '2016-03-26'
+  target_release_date: '2016-03-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.010.20060
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 27ad4e2843b613924e6ea00c71838a9dfd82d7eef50129b614dcd7826a5115e3
+  title_dedup_sha256: c2511059136bb986fe6cd4a5d2b5cbdd8cbcdc348d519abf423050d0140c2cd2
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6104850-teams-opens-to-a-blank-white-screen-af
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6104850/teams-opens-to-a-blank-white-screen-after-installa
+  parent_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_title: Teams opens to a blank white screen after installation - Microsoft Q&A
+  report_text_excerpt: Teams opens to a blank white screen after installation I'm using Windows 11, and I'm having trouble launching Teams after installing it. The app opens, but nothing loads. It just stays on a white screen instead of showing the sign-in page. I've tried restarting my PC and...
+  captured_at: '2026-12-23T14:23:49Z'
+  source_date: '2026-12-16'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 44458a63b90eaa68f7e8394a6ff27cba36c0d35686971d4ee1c6c5d3ded02a30
+  title_dedup_sha256: 853307c1df7655bf9764e0dc2842892978e755f8895e023f1c862732d5840568
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6095744-teams-rooms-on-windows-lenovo-nuc-hdmi
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6095744/teams-rooms-on-windows-lenovo-nuc-hdmi-share-fails
+  parent_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_title: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug - Microsoft Q&A'
+  report_text_excerpt: 'Teams Rooms on Windows, Lenovo NUC: HDMI share fails on first plug-in after reboot, works after re-plug Hello, I am experiencing an issue with HDMI content sharing on a Microsoft Teams Rooms on Windows system running on a Lenovo NUC compute device. The same issue has been...'
+  captured_at: '2026-12-23T14:23:49Z'
+  source_date: '2026-12-08'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e6b7a081ec0b174e7f6e34b4c7e01c0ae18841d8ecc851f24578c2408d25a8e4
+  title_dedup_sha256: a5eeeaf4dfff9253bbe0cb2ab810e502271ac0f1a88c987c13a719b9f3ea99df
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110694-question-6110694
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6110694/how-to-fix-the-install-error-0x800f0991
+  parent_title: How to fix the Install error - 0x800f0991 - Microsoft Q&A
+  report_title: How to fix the Install error - 0x800f0991 - Microsoft Q&A
+  report_text_excerpt: How to fix the Install error - 0x800f0991 - Microsoft Q&A How to fix the following error please i got it while updating my windows 11 2026-12 Update (KB5143899) (26300.10253)Install error - 0x800f0991
+  captured_at: '2026-12-23T14:35:21Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 278f844ae1bdf635064f1f3f2822e0b64c8a70a0fe904862856cc86236f1689a
+  title_dedup_sha256: 060dc461f388a9a06630df5e360077dac89d291cc17895017d6969a706157a39
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110135-question-6110135
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6110135/computer-crashing-for-many-different-errors
+  parent_title: Computer crashing for many different errors - Microsoft Q&A
+  report_title: Computer crashing for many different errors - Microsoft Q&A
+  report_text_excerpt: Computer crashing for many different errors - Microsoft Q&A My computer has been crashing a lot for many different error reasons some of the latest are system service exception and page fault in non paged area. I believe it might be linked to my windows update since I am...
+  captured_at: '2026-12-23T14:35:21Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d1ed6a3f7637daf202472a27373dca997ed15d59688b15d3733b4abdd8e3081e
+  title_dedup_sha256: 38162ab6713cf1da359a470e64c1ab4d57c2383ab2824206214d62eea0e40489
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110541-question-6110541
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6110541/defenderaiplatformhost-fails-with-0x800706d9-at-ev
+  parent_title: DefenderAiPlatformHost fails with 0x800706D9 at every boot after Windows 11 KB5135566 - Microsoft Q&A
+  report_title: DefenderAiPlatformHost fails with 0x800706D9 at every boot after Windows 11 KB5135566 - Microsoft Q&A
+  report_text_excerpt: DefenderAiPlatformHost fails with 0x800706D9 at every boot after Windows 11 KB5135566 - Microsoft Q&A AppModel-Event-36.txt Since updating Windows 11 Enterprise 26H2 to build 26300.10248 (KB5135566), AppModel-Runtime Events 21 and 36 occur at every startup. The issue persists...
+  captured_at: '2026-12-23T14:37:00Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: bb8dbdc725d0ecf46c88ad947b70d0f171d2e7efb5ebcbf446791f2782d3017e
+  title_dedup_sha256: 00da5a2342bcf4c0f3d9e9848411bd953fb54f2d0c4bb9fb581d04d1029f1482
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110890-question-6110890
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6110890/windows-11-26h2-intermittent-system-freezes-and-hi
+  parent_title: Windows 11 26H2 – Intermittent System Freezes and High RAM Usage After Upgrade - Microsoft Q&A
+  report_title: Windows 11 26H2 – Intermittent System Freezes and High RAM Usage After Upgrade - Microsoft Q&A
+  report_text_excerpt: Windows 11 26H2 – Intermittent System Freezes and High RAM Usage After Upgrade - Microsoft Q&A Hi everyone, Is anyone experiencing similar issues with Windows 11 Pro 26H2? We are experiencing widespread intermittent system freezes across multiple offices in different regions....
+  captured_at: '2026-12-23T14:38:52Z'
+  source_date: '2026-12-23'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5132061
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5132061
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9974'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: add4fe077674e2b44b965a64241ea03fdf0d49312a5592a5bc63421c2fb524f2
+  title_dedup_sha256: 03f2b4d233fd1e194dd6544f4842c20899bc7d7a051bbeebdb4e1bc52e6bff02
+  issue_bucket: update/install failure
+  facts_rule_version: v1

@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-23T01:18:25Z'
+  captured_at: '2026-12-23T13:42:28Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2026-12-22T00:30:02Z'
+  captured_at: '2026-12-23T13:42:28Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -265,7 +265,7 @@ reports:
   window_start: '2026-08-11'
   window_version: 26.001.21789
 - attribution_state: not_established
-  captured_at: '2026-12-04T20:46:28Z'
+  captured_at: '2026-12-23T13:42:28Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -626,6 +626,26 @@ reports:
   window_end: '2024-08-26'
   window_start: '2024-08-13'
   window_version: 24.002.21005
+- attribution_state: not_established
+  captured_at: '2026-12-23T13:42:28Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|24.002.20991|24.002.20991
+  report_date: '2024-08-12'
+  report_excerpt: Acrobat Pro installation issue when Acrobat Reader is installed Hi, Hope someone can
+    help me out on this. Sorry for swedish language on screenshots. I have two clients, one Windows 10
+    and one Windows 11. I install same creative cloud installation file on both machines. I log...
+  report_id: adobe-acrobat-pro:a0515116f5a622dc
+  report_title: Acrobat Pro installation issue when Acrobat Reader is installed
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-installation-issue-when-acrobat-reader-is-installed-1295597
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.20991
+  window_end: '2024-08-13'
+  window_start: '2024-08-05'
+  window_version: 24.002.20991
 - attribution_state: not_established
   captured_at: '2026-12-23T07:24:07Z'
   classification: recent_report
@@ -2263,6 +2283,26 @@ reports:
   window_start: '2024-10-08'
   window_version: 20.005.30730
 - attribution_state: not_established
+  captured_at: '2026-12-23T13:57:19Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|24.002.20991|24.002.20991
+  report_date: '2024-08-12'
+  report_excerpt: Acrobat Pro installation issue when Acrobat Reader is installed Hi, Hope someone can
+    help me out on this. Sorry for swedish language on screenshots. I have two clients, one Windows 10
+    and one Windows 11. I install same creative cloud installation file on both machines. I log...
+  report_id: adobe-acrobat-reader:27a0210e5c56d93e
+  report_title: Acrobat Pro installation issue when Acrobat Reader is installed
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-installation-issue-when-acrobat-reader-is-installed-1295597
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 24.002.20991
+  window_end: '2024-08-13'
+  window_start: '2024-08-05'
+  window_version: 24.002.20991
+- attribution_state: not_established
   captured_at: '2026-12-23T01:33:20Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
@@ -2845,7 +2885,7 @@ reports:
   window_start: '2018-02-23'
   window_version: 18.011.20038
 - attribution_state: not_established
-  captured_at: '2026-12-06T20:49:46Z'
+  captured_at: '2026-12-23T13:57:19Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2885,7 +2925,7 @@ reports:
   window_start: '2017-08-29'
   window_version: 17.012.20098
 - attribution_state: not_established
-  captured_at: '2026-12-06T20:49:46Z'
+  captured_at: '2026-12-23T13:57:19Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
