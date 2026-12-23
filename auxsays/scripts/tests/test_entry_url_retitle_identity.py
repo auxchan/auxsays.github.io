@@ -127,7 +127,8 @@ def run() -> int:
                     "title": f"Microsoft PowerPoint {version} (Build {build})", "source_url": shared + "#v" + version,
                     "official_url": shared, "body": f"Notes for {version}.", "official_source_type": "release_notes"}
         wur.write_record(out, ppt("2607", "19929.20090", "2026-07-23T00:00:00Z"))
-        incoming = ppt("2608", "20026.20112", "2026-08-20T00:00:00Z")
+        # Same day as the existing record, so only the source-type gate can refuse the match.
+        incoming = ppt("2608", "20026.20112", "2026-07-23T00:00:00Z")
         incoming["source_url"] = shared + "#v2607"  # even an identical URL: release_notes is not a per-entry type
         matched = wur._matching_existing_path(out, incoming)
         _, a2 = wur.write_record(out, incoming)
