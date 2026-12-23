@@ -822,8 +822,9 @@ auxsays/scripts/tests/test_known_issue_applicability.py = 30
 # (telemetry only, keyed on the line's own branch). Adapter, writer and page explanation, offline.
 auxsays/scripts/tests/test_release_health_rows_beyond_cap.py = 45
 # The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
-# status authority (never "checked" for a refused source); in-suite mutants. Needs ruby + liquid.
-auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9
+# status authority (never "checked" for a refused source); in-suite mutants. A short body captured from a feed is
+# headed a feed summary with the full notes at the source link, never vendor release notes. Needs ruby + liquid.
+auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 13
 # A release that a later release on its own track supersedes keeps its verdict, scope, rule and counts byte-identical;
 # only its closing instruction takes a historical form (Python and the Liquid gate one sentence), under any build
 # clock. An install-code group that is part of a larger group prints inside it, never as a second problem (the
