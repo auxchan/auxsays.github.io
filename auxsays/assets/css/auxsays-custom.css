@@ -4416,6 +4416,66 @@ html.js-reveal .reveal-up.is-visible { opacity:1; transform:none; }
   line-height: 1.55;
 }
 
+/* K7 What breaks / Who is affected / What you can do. Each slot is a block of its own; a slot with several
+   lines lists them, and a line's forum references fold beneath it, so a long APA reference with its URL
+   never runs into the next line. */
+.update-explanation {
+  gap: .7rem;
+}
+
+.update-explanation__slot {
+  color: var(--text-1);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.update-explanation__slot > .update-explanation__line {
+  display: inline;
+}
+
+.update-explanation__lines {
+  display: grid;
+  gap: .5rem;
+  margin: .35rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.update-explanation__lines > li::marker {
+  color: var(--accent-1);
+}
+
+.update-explanation__cites {
+  margin: .3rem 0 0;
+  font-size: .82rem;
+}
+
+.update-explanation__cites > summary {
+  cursor: pointer;
+  width: max-content;
+  max-width: 100%;
+  color: var(--accent-1);
+  font-weight: 600;
+}
+
+.update-explanation__cites > ol {
+  display: grid;
+  gap: .4rem;
+  margin: .4rem 0 0;
+  padding-left: 1.3rem;
+  color: var(--text-2);
+  line-height: 1.45;
+}
+
+.update-explanation__cites cite {
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+.update-explanation__cites a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .update-credibility-note {
   margin: .65rem 0 0;
   padding: .72rem .82rem;

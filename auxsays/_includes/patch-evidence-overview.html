@@ -119,15 +119,25 @@
         {%- assign peo_ex_label = peo_ex_slot.label | default: '' | strip -%}
         {%- assign peo_ex_lines = peo_ex_slot.lines | default: empty -%}
         {%- if peo_ex_label != '' and peo_ex_lines.size > 0 %}
-        <p class="update-explanation__slot"><strong>{{ peo_ex_label | escape }}:</strong>
+        {%- comment %} One slot, one block: its label, then its line, or a list when it has several. A line whose reports include a forum thread folds its APA references (forum-citation.html, no author) into a numbered list under the line, so a long reference never runs into the next line. Every other line keeps its numbered links inline. {% endcomment -%}
+        {%- if peo_ex_lines.size > 1 -%}{%- assign peo_ex_open = '<ul class="update-explanation__lines">' -%}{%- assign peo_ex_close = '</ul>' -%}{%- assign peo_ex_item = 'li' -%}{%- else -%}{%- assign peo_ex_open = '' -%}{%- assign peo_ex_close = '' -%}{%- assign peo_ex_item = 'div' -%}{%- endif %}
+        <div class="update-explanation__slot"><strong>{{ peo_ex_label | escape }}:</strong>{{ peo_ex_open }}
           {%- for peo_ex_line in peo_ex_lines %}
           {%- assign peo_ex_text = peo_ex_line.text | default: '' | strip -%}
           {%- assign peo_ex_links = peo_ex_line.links | default: empty -%}
-          {%- comment %} A forum thread is cited in APA style without its author (forum-citation.html); a citation holds commas, so cited links are separated by semicolons. Every other link keeps its number. {% endcomment -%}
           {%- assign peo_ex_cites = false -%}
           {%- for peo_ex_link in peo_ex_links -%}{%- if site.data.evidence_overview_projection.forum_citations[peo_ex_link.url] -%}{%- assign peo_ex_cites = true -%}{%- endif -%}{%- endfor -%}
-          {%- if peo_ex_text != '' %} {{ peo_ex_text | escape }}{% if peo_ex_links.size > 1 %} (counted reports:{% for peo_ex_link in peo_ex_links %} {% include forum-citation.html url=peo_ex_link.url %}{% unless fc_cited %}<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% endunless %}{% unless forloop.last %}{% if peo_ex_cites %};{% else %},{% endif %}{% endunless %}{% endfor %}){% elsif peo_ex_links.size == 1 %}{% assign peo_ex_link = peo_ex_links | first %} ({% include forum-citation.html url=peo_ex_link.url %}{% unless fc_cited %}<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% endunless %}){% endif %}{% endif %}
-          {%- endfor %}</p>
+          {%- if peo_ex_text != '' %}
+          <{{ peo_ex_item }} class="update-explanation__line">{{ peo_ex_text | escape }}
+          {%- if peo_ex_cites %}
+            <details class="update-explanation__cites"><summary>{{ peo_ex_links.size }} counted report{% if peo_ex_links.size != 1 %}s{% endif %}</summary>
+              <ol>{% for peo_ex_link in peo_ex_links %}<li>{% include forum-citation.html url=peo_ex_link.url %}{% unless fc_cited %}<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">Counted report {{ peo_ex_link.text | escape }}</a>{% endunless %}</li>{% endfor %}</ol>
+            </details>
+          {%- elsif peo_ex_links.size > 1 %} (counted reports:{% for peo_ex_link in peo_ex_links %} <a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>{% unless forloop.last %},{% endunless %}{% endfor %})
+          {%- elsif peo_ex_links.size == 1 %}{% assign peo_ex_link = peo_ex_links | first %} (<a href="{{ peo_ex_link.url | escape }}" rel="nofollow noopener">{{ peo_ex_link.text | escape }}</a>)
+          {%- endif %}</{{ peo_ex_item }}>
+          {%- endif %}
+          {%- endfor %}{{ peo_ex_close }}</div>
         {%- endif %}
         {%- endfor %}
       </aside>
