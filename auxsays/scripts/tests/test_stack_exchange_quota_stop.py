@@ -14,10 +14,12 @@ WHAT THIS SUITE PINS (offline; every socket and DNS lookup is refused, urlopen i
   Q3  a single 503 does not stop the run: the existing retry recovers
   Q4  quota_remaining 0 stops the run; the answer that said so is still used; a low quota does not
   Q5  rate_limited after the whole retry ladder stops the run; later routes and records send nothing
-  Q6  the API's `backoff` is honoured before the next request
+  Q6  the API's `backoff` is honoured before the next request, but no single wait exceeds
+      _MAX_BACKOFF_WAIT: a longer backoff stops the run instead of being slept through
   Q7  reset_symptom_cache (one run's lifetime) clears the stop
   Q8  the open-web Stack Exchange provider checks the stop BEFORE counting a request, so "Sent this
-      record" stays truthful; a stopped hydration is not counted as a page fetch
+      record" stays truthful; Super User hits from the answer that set the stop are kept; a stopped
+      hydration is not counted as a page fetch
   Q9  a blocked lane names its rate limit even when another error came first
 
 Run: PYTHONDONTWRITEBYTECODE=1 python auxsays/scripts/tests/test_stack_exchange_quota_stop.py
@@ -243,6 +245,23 @@ def run() -> int:
             _call()
             check("Q6.1 the next request waits out the backoff the API asked for",
                   any(abs(x - 10.0) < 1e-6 for x in s.sleeps) and s.api.calls == 2, str(s.sleeps))
+        with Stubbed([{"items": [{"question_id": 13, "title": "PowerPoint slow"}], "quota_remaining": 50,
+                       "backoff": 300}]) as s:
+            payload, exc = _call()
+            _p, exc2 = _call()
+            check("Q6.2 a backoff longer than the cap stops the run instead of being slept through; "
+                  "the answer that asked for it is still used",
+                  exc is None and len(payload["items"]) == 1
+                  and (se.stop_state() or {}).get("trigger") == "backoff_too_long"
+                  and exc2 is not None and exc2.stopped and s.api.calls == 1
+                  and not any(x > se._MAX_BACKOFF_WAIT for x in s.sleeps),
+                  f"calls={s.api.calls} stop={se.stop_state()} sleeps={s.sleeps}")
+        with Stubbed([{"items": [], "quota_remaining": 50}]) as s:
+            se._backoff_until = clock[0] + 10_000.0
+            _call()
+            check("Q6.3 no single wait is longer than the cap, whatever the stored backoff says",
+                  s.api.calls == 1 and s.sleeps and max(s.sleeps) <= se._MAX_BACKOFF_WAIT,
+                  f"calls={s.api.calls} sleeps={s.sleeps}")
     finally:
         time.monotonic = saved_monotonic             # type: ignore[assignment]
 
@@ -268,6 +287,24 @@ def run() -> int:
               raised is not None and raised.reason == "rate_limited" and ows._network_calls == sent_before
               and s.api.calls == 0, f"raised={raised!r} counted={ows._network_calls - sent_before}")
 
+    with Stubbed([{"items": [{"question_id": 77, "title": "PowerPoint crash"}], "quota_remaining": 0}]) as s:
+        saved_interval = ows._MIN_REQUEST_INTERVAL
+        ows._MIN_REQUEST_INTERVAL = 0.0
+        try:
+            urls = ows.search_stack_exchange('PowerPoint after update')
+            raised = None
+        except se.StackExchangeError as exc:
+            urls, raised = [], exc
+        finally:
+            ows._MIN_REQUEST_INTERVAL = saved_interval
+        check("Q8.3 when Super User's answer is the one that reports quota 0, its hits are kept and "
+              "Stack Overflow is not asked",
+              raised is None and urls == ["https://superuser.com/questions/77"] and s.api.calls == 1
+              and se.stop_state() is not None,
+              f"raised={raised!r} urls={urls} calls={s.api.calls}")
+
+    with Stubbed([]) as s:
+        se._set_stop("rate_limited", status=400, trigger="throttle_violation")
         saved = (ows.PROVIDERS, ows._MIN_REQUEST_INTERVAL)
         ows.PROVIDERS = (("learn_qna_search", lambda q: []),
                          ("stack_exchange_search", lambda q: ["https://superuser.com/questions/4242"]))

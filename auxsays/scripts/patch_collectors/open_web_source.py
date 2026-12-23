@@ -145,6 +145,10 @@ def search_stack_exchange(query: str) -> list[str]:
         # a call the stop refuses sends nothing, so it must not appear in "Sent this record".
         stop = se.stop_state()
         if stop:
+            # Super User's answer can be the one that set the stop (quota 0): its hits are good
+            # data, so they are kept and only the Stack Overflow call is skipped.
+            if urls:
+                return urls
             raise se.StackExchangeError(str(stop.get("reason") or "rate_limited"),
                                         status=stop.get("status"), stopped=True)
         _pace()

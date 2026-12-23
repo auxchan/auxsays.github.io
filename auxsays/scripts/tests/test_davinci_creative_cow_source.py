@@ -315,6 +315,52 @@ def run() -> int:
         f"thread_calls={len(thread_calls)}, candidates={len(staged)}, errors={staged_errors!r}",
     )
 
+    # A 403 is a refusal too, at both stages. Listing stage: max_pages=3 offers three listing pages,
+    # so a walk that ignored the refusal would ask for all three; the pass must stop after the first.
+    def refused_403(url: str) -> str:
+        thread_calls.append(url)
+        raise davinci.SourceAccessError("http_403_Forbidden", status=403)
+
+    def thread_403(url: str) -> str:
+        if url == "https://creativecow.net/forums/forum/davinci-resolve/":
+            return listing_many
+        thread_calls.append(url)
+        if len(thread_calls) <= 2:
+            return THREAD_HTML
+        raise davinci.SourceAccessError("http_403_Forbidden", status=403)
+
+    outcomes: dict[str, tuple[list, list, list]] = {}
+    try:
+        socket.socket = _no_network  # type: ignore[assignment]
+        _urlreq.urlopen = _no_network  # type: ignore[assignment]
+        for name, fake, pages_offered in (("listing", refused_403, 3), ("thread", thread_403, 1)):
+            thread_calls.clear()
+            davinci.request_text = fake
+            stage_errors: list[dict[str, str]] = []
+            found = creative_cow_forum_search_candidates(
+                stable_record(),
+                CollectorContext(write=False, since=None, max_pages=pages_offered),
+                stage_errors,
+            )
+            outcomes[name] = (list(thread_calls), found, stage_errors)
+    finally:
+        davinci.request_text = original_request_text
+        socket.socket, _urlreq.urlopen = original_socket, original_urlopen
+    listing_calls, listing_found, listing_errors = outcomes["listing"]
+    check(
+        "Creative COW listing walk stops at the first 403: one request, no candidates, blocked",
+        len(listing_calls) == 1 and listing_found == [] and len(listing_errors) == 1
+        and creative_cow_method_status(listing_found, [], [], listing_errors) == "blocked",
+        f"calls={len(listing_calls)}, candidates={len(listing_found)}, errors={listing_errors!r}",
+    )
+    t_calls, t_found, t_errors = outcomes["thread"]
+    check(
+        "Creative COW thread walk stops at the first 403 and keeps the candidates already read",
+        len(t_calls) == 3 and len(t_found) == 2 and len(t_errors) == 1
+        and creative_cow_method_status(t_found, [], [], t_errors) == "partial",
+        f"thread_calls={len(t_calls)}, candidates={len(t_found)}, errors={t_errors!r}",
+    )
+
     print()
     print("=" * 60)
     total = _PASS + _FAIL

@@ -59,6 +59,11 @@ _MIN_REQUEST_INTERVAL = 0.4
 _last_request_at = 0.0
 # The API's own `backoff` (seconds) from the last answer: no request is sent before this moment.
 _backoff_until = 0.0
+# Longest single wait a `backoff` may impose. Real backoffs are seconds; a longer one is the API
+# saying "not now" for this run, so it sets the run-wide stop instead of being slept through (an
+# unbounded sleep per call is how a collector outgrows its runtime budget). _pace() also never sleeps
+# longer than this, whatever _backoff_until says.
+_MAX_BACKOFF_WAIT = 60.0
 # Bound on how much of an HTTP error body is read to see whether it is a throttle answer.
 _ERROR_BODY_LIMIT = 8192
 
@@ -69,7 +74,8 @@ _ERROR_BODY_LIMIT = 8192
 # the quota is gone -- never on a first 429/503, which keeps its transient retry:
 #   * an answer whose quota_remaining is 0 or below;
 #   * an HTTP 400 whose body says throttle_violation (error_id 502);
-#   * rate_limited still answered after collect_stack_exchange_candidates' retry ladder.
+#   * rate_limited still answered after collect_stack_exchange_candidates' retry ladder;
+#   * a `backoff` longer than _MAX_BACKOFF_WAIT (the run would otherwise sleep for minutes).
 # While it is set, request_json raises the stored reason without sending anything. Its lifetime is
 # one collection run: reset_stop() is called from the run's cache reset.
 _STOP: dict[str, Any] | None = None
@@ -130,7 +136,7 @@ def question_url(site: str, question_id: Any) -> str:
 def _pace() -> None:
     """Space requests. The API throttles aggressively on burst and answers with `backoff`."""
     global _last_request_at
-    wait = _backoff_until - time.monotonic()
+    wait = min(_backoff_until - time.monotonic(), _MAX_BACKOFF_WAIT)
     if wait > 0:
         time.sleep(wait)
     delta = time.monotonic() - _last_request_at
@@ -199,8 +205,12 @@ def request_json(url: str) -> dict[str, Any]:
     if payload.get("error_id") or payload.get("error_name"):
         raise StackExchangeError(f"api_error_{payload.get('error_id') or 'unknown'}", status=status)
     backoff = payload.get("backoff")
-    if isinstance(backoff, (int, float)) and not isinstance(backoff, bool) and 0 < backoff <= 600:
-        _backoff_until = max(_backoff_until, time.monotonic() + float(backoff))
+    if isinstance(backoff, (int, float)) and not isinstance(backoff, bool) and backoff > 0:
+        if backoff <= _MAX_BACKOFF_WAIT:
+            _backoff_until = max(_backoff_until, time.monotonic() + float(backoff))
+        else:
+            # Too long to wait out inside a run: this answer is still used, later calls are not sent.
+            _set_stop("rate_limited", status=status, trigger="backoff_too_long")
     remaining = payload.get("quota_remaining")
     if isinstance(remaining, int) and not isinstance(remaining, bool) and remaining <= 0:
         # This answer is still good data; it is the LAST one the quota allows.

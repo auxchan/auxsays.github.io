@@ -175,7 +175,7 @@ auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py = 24
 # The Stack Exchange keyless quota: a throttle answer, quota 0 or an exhausted retry ladder stops the run's
 # Stack Exchange calls (a first 429/503 and a bad-parameter 400 do not); backoff honoured; the stop lasts one
 # run; stopped calls are not counted as sent; a blocked lane names its rate limit.
-auxsays/scripts/tests/test_stack_exchange_quota_stop.py = 23
+auxsays/scripts/tests/test_stack_exchange_quota_stop.py = 26
 
 # The two repairs AUX-027 made after a targeted collector dispatch was used to clear the AUX-026
 # health backlog. That was the wrong mechanism -- a full collector dispatch DISCOVERS EVIDENCE --
@@ -1409,7 +1409,7 @@ auxsays/scripts/tests/test_adobe_photoshop_adapter.py = 63
 auxsays/scripts/tests/test_adobe_release_notes_adapter.py = 8
 auxsays/scripts/tests/test_blackmagic_support_downloads.py = 19
 auxsays/scripts/tests/test_css_design_tokens.py = 22
-auxsays/scripts/tests/test_davinci_creative_cow_source.py = 25
+auxsays/scripts/tests/test_davinci_creative_cow_source.py = 27
 auxsays/scripts/tests/test_davinci_reddit_source.py = 27
 auxsays/scripts/tests/test_elgato_help_center_adapter.py = 111
 auxsays/scripts/tests/test_failsoft_collection.py = 25
