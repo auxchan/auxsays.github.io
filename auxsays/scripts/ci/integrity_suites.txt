@@ -193,7 +193,7 @@ auxsays/scripts/tests/test_update_linked_tier2.py = 243
 # A Tier-2 row that is not update_linked carries no linkage field: merge_tier2_rows strips the held
 # row's patch key when a re-capture comes back unresolved, write_tier2 strips before writing, and both
 # templates render only update_linked rows. Liquid-gem render of the shipped slices; sockets refused.
-auxsays/scripts/tests/test_tier2_linkage_invariant.py = 39
+auxsays/scripts/tests/test_tier2_linkage_invariant.py = 40
 # AUX-078: ONE canonical Microsoft Learn Q&A report identity (question id + anchored segment, never the
 # title slug) at every dedup site -- the durable append guard and its write-authority twin, the RSS run
 # dedup, Windows ids and cross-patch claims, Teams fetch/candidate dedup, PowerPoint seen/exclusivity,

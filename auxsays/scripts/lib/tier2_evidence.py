@@ -555,6 +555,11 @@ def write_tier2(rows: list[dict[str, Any]], path) -> None:
     Every row is passed through strip_linkage first, so a non-linked row is written without any
     linked-only field whatever path produced it. It strips rather than raises: a raise here would
     stop a collection lane, and the stored file is repaired on its next write instead.
+
+    This is the write point of the PowerPoint lane (orchestrate_evidence_run.py) and the Acrobat
+    lane (lib/acrobat_tiering.py). The one other writer of these files, the second-tier promotion
+    tool, rewrites them through its own dump_tier_file, which applies the same strip_linkage to
+    every kept row.
     """
     import yaml  # noqa: PLC0415
 

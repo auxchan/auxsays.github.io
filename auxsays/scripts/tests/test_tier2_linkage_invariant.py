@@ -10,9 +10,9 @@ update-linked, and check I.8 of test_update_linked_tier2 went red on main.
 
   A  the invariant's field set, derived from the row builders
   B  merge_tier2_rows: the exact 1859085 shape, and the controls that linked rows keep their linkage
-  C  write_tier2 strips a planted key instead of raising
+  C  write_tier2 strips a planted key instead of raising; so does the promotion tool's rewrite
   D  the shipped templates: an unresolved row carrying a key does not render (liquid gem)
-  E  the stored data satisfies the invariant; the repair touched one row
+  E  the stored data satisfies the invariant (asserted per row, never a snapshot of a class)
   F  no non-demotion rule: a fresh unresolved row demotes a held linked row
 
 Offline: socket connect and DNS raise for the whole run; repo files are only read.
@@ -229,6 +229,17 @@ def section_c() -> None:
     check("C5 a row with no classification is not linked, so it is written without linkage",
           bool(stored.get("r3")) and not (set(stored["r3"]) & t2.LINKED_ONLY_FIELDS))
 
+    # The promotion tool rewrites a tier file through its own dump_tier_file, not write_tier2.
+    import yaml  # noqa: PLC0415
+
+    import promote_update_linked_evidence as promo  # noqa: PLC0415
+    dumped = yaml.safe_load(promo.dump_tier_file({"schema_version": 1, "note": "fixture"},
+                                                 [planted, linked]))
+    by_id = {r.get("report_id"): r for r in dumped.get("reports") or []}
+    check("C6 the promotion tool's rewrite strips a planted key too, and keeps a linked row's",
+          by_id.get(planted["report_id"]) == fresh_unresolved_1859085() and by_id.get("r1") == linked,
+          str(by_id.get(planted["report_id"]))[:200])
+
 
 def _slice(text: str, start_marker: str, end_marker: str) -> str:
     lines = text.splitlines()
@@ -314,11 +325,18 @@ def section_e() -> None:
             check(f"E2 {name}: every row carries classification update_linked, so the template's "
                   "class filter hides none of them",
                   all(r.get("classification") == expect_class for r in rows), str(len(rows)))
+    # The invariant for 1859085, NOT a snapshot of its classification: a later run that gets the
+    # question body may legitimately re-link it, and a data commit must not turn this suite red.
     rows = {r.get("report_id"): r for r in t2.load_tier2(ROOT / "_data" / "update_linked_evidence.yml")}
-    row = rows.get(HELD_1859085["report_id"], {})
-    check("E3 report 1859085 is stored unresolved, with no patch key",
-          row.get("classification") == "unresolved" and "associated_patch_key" not in row
-          and row.get("source_url") == URL_1859085, str(row)[:200])
+    row = rows.get(HELD_1859085["report_id"])
+    if row is None:
+        ok = True                       # evicted or promoted out: nothing left to render wrongly
+    elif row.get("classification") == "update_linked":
+        ok = bool(row.get("associated_patch_key"))
+    else:
+        ok = not (set(row) & t2.LINKED_ONLY_FIELDS)
+    check("E3 report 1859085 is stored either linked WITH a patch key, or not linked with no "
+          "linked-only field", ok, str(row)[:200])
 
 
 def section_f() -> None:
