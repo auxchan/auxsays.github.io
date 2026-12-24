@@ -176185,3 +176185,127 @@ evidence:
   title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-25-001-20844-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-print-ms-products-to-pdf-without-glitching-1305634
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20844
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cannot-print-ms-products-to-pdf-without-glitching-1305634
+  parent_title: Cannot print MS products to PDF without glitching
+  report_title: Cannot print MS products to PDF without glitching
+  report_text_excerpt: '...a glitch which significantly cuts down my productivity. Set up: Adobe Acrobat Pro Version 2025.001.20844 MS Windows 11 Pro (starting glitching in Windows 10) Steps: 1. In an open email I press the "Print" icon 2. I check that "Adobe PDF" is the default printer. The glitch...'
+  captured_at: '2026-12-24T08:08:34Z'
+  source_date: '2025-11-11'
+  target_release_date: '2025-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20844
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b5315135f5c8fe99d9e7c88ac578e8c9c8794dbee5c13a9f219ede17bf133fae
+  title_dedup_sha256: 60127196e84296d4262b06bd191847bce654812881af5e2b5418be797b01a157
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-25-001-20844-adobe-community-bug-report-https-community-adobe-com-questions-9-bug-adobe-acrobat-pro-breaks-semibold-and-medium-italic-fo
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20844
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/bug-adobe-acrobat-pro-breaks-semibold-and-medium-italic-fonts-when-creating-pdfs-from-word-1305619
+  parent_title: BUG? Adobe Acrobat Pro breaks Semibold and Medium Italic fonts when creating PDFs from Word
+  report_title: BUG? Adobe Acrobat Pro breaks Semibold and Medium Italic fonts when creating PDFs from Word
+  report_text_excerpt: '...Medium Italic fonts in recent Adobe versions. My system info: Adobe Acrobat Pro Version: 2025.001.20844 Windows Version: Windows 11 Pro Version 10.0.22631 Build 22631 Last working PDF created: June 28, 2025 First PDF with font problems: August 10, 2025 Problem persists as...'
+  captured_at: '2026-12-24T08:08:34Z'
+  source_date: '2025-11-11'
+  target_release_date: '2025-11-03'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20844
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b02005d297c2da8ebdf89cc50f72ee6546c0b6aa74ad45bb64463b6a1c24fabe
+  title_dedup_sha256: b94ce4039f538f1020cc61f7fbac041f6af18370b2ff67751cc40bb812e3ad5e
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-26-002-22031-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-on-macos-sequoia-unable-to-open-multiple-docum
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.22031
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-on-macos-sequoia-unable-to-open-multiple-documents-due-to-permission-errors-1652212
+  parent_title: 'Acrobat Pro on macOS Sequoia: Unable to Open Multiple Documents Due to Permission Errors'
+  report_title: 'Acrobat Pro on macOS Sequoia: Unable to Open Multiple Documents Due to Permission Errors'
+  report_text_excerpt: 'Acrobat Pro on macOS Sequoia: Unable to Open Multiple Documents Due to Permission Errors I am experiencing a persistent issue with Adobe Acrobat Pro on macOS Sequoia 15.8.1. Acrobat version: Continuous Release, Version 2026.002.22031 (Unified App) License: Acrobat Pro After...'
+  captured_at: '2026-12-24T08:08:34Z'
+  source_date: '2026-10-20'
+  target_release_date: '2026-10-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.22031
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 750179142c47410d27071cd05dc4982167bc55bbfd0d76eb4965e571478b368c
+  title_dedup_sha256: 72132576f96097b94fb1a29cecc6911fce7c250e85fdb421c383654bb08e1ccb
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-26-002-22031-adobe-community-bug-report-https-community-adobe-com-questions-9-bug-report-acrobat-pro-pdf-optimizer-shifts-text-in-pdfs-g
+  product_id: adobe-acrobat-pro
+  update_version: 26.002.22031
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/bug-report-acrobat-pro-pdf-optimizer-shifts-text-in-pdfs-generated-by-modern-browsers-1652707
+  parent_title: 'Bug Report: Acrobat Pro PDF Optimizer shifts text in PDFs generated by modern browsers'
+  report_title: 'Bug Report: Acrobat Pro PDF Optimizer shifts text in PDFs generated by modern browsers'
+  report_text_excerpt: 'Bug Report: Acrobat Pro PDF Optimizer shifts text in PDFs generated by modern browsers Product: Adobe Acrobat Pro 2026 Version: 2026.002.22031 Operating systems: macOS and Windows Affected browsers tested: Firefox 158.0.1 and Chrome 156.0.8078.47 Working browser version...'
+  captured_at: '2026-12-24T08:08:34Z'
+  source_date: '2026-10-23'
+  target_release_date: '2026-10-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.002.22031
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ca47fae70ce933345d1174e169ccd1f0868bb8e652a1b983c9a1700495118241
+  title_dedup_sha256: 6e4b35cd153e7923314143f8c595316ed261898d4a99be81dce14dfcedcfcfd1
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
