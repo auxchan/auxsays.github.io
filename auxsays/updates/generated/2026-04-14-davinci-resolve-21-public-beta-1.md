@@ -164,16 +164,11 @@ legacy_manual_report_count_note: Previous 7-report value appears to be a pre-evi
 known_issues_present: true
 official_checksums_body: ''
 intelligence_stage: pilot
-source_last_checked: '2026-12-24T11:47:01Z'
-official_body_last_checked: '2026-12-24T11:47:01Z'
+source_last_checked: '2026-12-24T17:17:50Z'
+official_body_last_checked: '2026-12-24T17:17:50Z'
 primary_official_source: https://www.blackmagicdesign.com/media/release/20260414-01
 fallback_official_sources: []
 official_source_attempts:
-- at: '2026-12-23T10:13:47Z'
-  url: https://www.blackmagicdesign.com/media/release/20260414-01
-  status: official-source-parser-failed
-  body_captured: false
-  checksums_captured: false
 - at: '2026-12-23T16:59:58Z'
   url: https://www.blackmagicdesign.com/media/release/20260414-01
   status: official-source-parser-failed
@@ -190,6 +185,11 @@ official_source_attempts:
   body_captured: false
   checksums_captured: false
 - at: '2026-12-24T11:47:01Z'
+  url: https://www.blackmagicdesign.com/media/release/20260414-01
+  status: official-source-parser-failed
+  body_captured: false
+  checksums_captured: false
+- at: '2026-12-24T17:17:50Z'
   url: https://www.blackmagicdesign.com/media/release/20260414-01
   status: official-source-parser-failed
   body_captured: false
