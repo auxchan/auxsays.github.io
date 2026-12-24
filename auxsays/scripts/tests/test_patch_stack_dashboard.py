@@ -333,6 +333,7 @@ const snapshot = (doc, store, track) => {
     focus: {
       product: active && active.dataset ? (active.dataset.watchProduct || '') : '',
       same: !!(active && active.probeMark && active.probeMark === lastMark),
+      tag: active ? active.tag : '',
       where: host ? (host.hasAttribute('data-stack-add-tags') ? 'add' : 'empty') : (active === doc.body ? 'body' : 'other'),
       attached: doc.body.contains(active),
       visible: !!active && active.offsetParent !== null,
@@ -368,6 +369,12 @@ const results = input.scenarios.map((sc) => {
         doc.dispatchEvent({ type: 'click', target: btn, preventDefault() {}, stopPropagation() {} });
       } else if (action === 'focus') {
         const btn = tagFor(where, id);
+        lastMark += 1; btn.probeMark = lastMark;
+        btn.focus();
+      } else if (action === 'focus-card') {
+        // Keyboard focus left on a card's own control (its unwatch button) from earlier.
+        const btn = doc.querySelector(`[data-stack-all-grid] [data-stack-card="${where}"] [data-watch-product]`);
+        if (!btn) throw new Error(`no card control for ${where}`);
         lastMark += 1; btn.probeMark = lastMark;
         btn.focus();
       } else if (action === 'installed') {
@@ -1466,6 +1473,9 @@ def run() -> int:
             # 3: focus on an add tag, then a render that is not about the tags (a saved version)
             {"watch": [first], "track": second,
              "steps": [["focus", "add", second], ["installed", "", ""]]},
+            # 4: Safari: focus sits on a card's control, then a pointer pick on an add tag re-renders the card
+            {"watch": [first], "track": second,
+             "steps": [["focus-card", first, ""], ["click-nofocus", "add", second]]},
         ])
     except AssertionError as exc:
         ad_error = str(exc)
@@ -1490,7 +1500,8 @@ def run() -> int:
         return json.dumps({k: (len(v) if isinstance(v, list) and k.endswith("Tags") else v)
                            for k, v in state.items()})[:400]
 
-    on_tag = lambda where: {"product": second, "same": True, "where": where, "attached": True, "visible": True}  # noqa: E731
+    on_tag = lambda where: {"product": second, "same": True, "tag": "button", "where": where,  # noqa: E731
+                            "attached": True, "visible": True}
     one = st(0, 0)
     check("AD1 with one product watched the add panel is visible and lists every tracked product",
           one.get("addVisible") is True and one.get("addTagsVisible") is True
@@ -1518,7 +1529,7 @@ def run() -> int:
           zero.get("emptyVisible") is True and sorted(tag_ids(zero.get("emptyTags"))) == sorted(cat_ids)
           and zero.get("addVisible") is False and not pressed(zero.get("emptyTags")), brief(zero))
     picked = st(1, 1)
-    moved_focus = {"product": second, "same": False, "where": "add", "attached": True, "visible": True}
+    moved_focus = {"product": second, "same": False, "tag": "button", "where": "add", "attached": True, "visible": True}
     check("AD7 the first pick from the empty state watches it, opens the stack and moves focus to that product's add tag",
           picked.get("stored") == [second] and picked.get("count") == "1" and picked.get("emptyVisible") is False
           and picked.get("addVisible") is True and sorted(tag_ids(picked.get("addTags"))) == sorted(cat_ids)
@@ -1651,6 +1662,14 @@ def run() -> int:
           and emptied.get("live") == f"{names.get(second)} removed from your stack."
           and iv0.get("live") == "" and iv_rendered.get("live") == "",
           f"{added.get('live')!r} / {dropped.get('live')!r} / {iv_rendered.get('live')!r}")
+    card_focus, card_after = st(4, 1), st(4, 2)
+    check("AD17 a pick on a tag that re-renders the card focus was on still rescues that focus to a heading",
+          (card_focus.get("focus") or {}).get("where") == "other" and (card_focus.get("focus") or {}).get("same") is True
+          and card_after.get("stored") == sorted([first, second])
+          and (card_after.get("focus") or {}).get("tag") == "h2"
+          and (card_after.get("focus") or {}).get("attached") is True
+          and (card_after.get("focus") or {}).get("visible") is True,
+          f"{card_focus.get('focus')} -> {card_after.get('focus')}")
 
     print()
     print("=" * 78)

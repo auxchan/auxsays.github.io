@@ -540,11 +540,11 @@ auxsays/scripts/tests/test_patch_watchlist.py = 35
 # runs the real card renderer: the date is "Newest accepted report captured", shown only with a report.
 # 113 -> 116 (GROWTH-3 review 1): the card, every upgrade-path release (rec[12]) and the attention
 # reason carry the verdict's scope (UP2b, PS-21, PS-22), against the authority's projection.
-# 116 -> 133 [AD]: the product chooser outlives the first pick. The shipped script runs over the rendered
+# 116 -> 134 [AD]: the product chooser outlives the first pick. The shipped script runs over the rendered
 # page under node: with products watched the reader can still add and drop any product, focus stays on the tag,
-# the tag stays put on screen as cards are added above it, the moved list is brought into view, and the live
-# region names the change.
-auxsays/scripts/tests/test_patch_stack_dashboard.py = 133
+# the tag stays put on screen as cards are added above it, the moved list is brought into view, the live
+# region names the change, and focus on a re-rendered card is still rescued.
+auxsays/scripts/tests/test_patch_stack_dashboard.py = 134
 # R3-RET: My Patch Stack "Since your last visit". Renders the shipped page with liquid (each product's Atom
 # feed found by front matter; a hidden block) and runs the shipped JavaScript under node: no storage, a throwing
 # accessor and malformed values give no block and no error; a second visit lists records new by IDENTITY and
