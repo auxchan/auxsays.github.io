@@ -68,14 +68,30 @@ from lib import verdict_reasons as vr  # noqa: E402
 from lib import report_facts_output  # noqa: E402
 
 
+def _lib_bindings() -> tuple:
+    """The identity of every module-level binding of every loaded lib module and of yaml, in a fixed order.
+
+    swap() and swap_many() are this suite's only way to break code, and each one rebinds a module
+    attribute, so any active mutant of a lib module (or of yaml) changes this value."""
+    return tuple((name, tuple(map(id, vars(module).values())))
+                 for name, module in sorted(list(sys.modules.items()), key=lambda item: item[0])
+                 if module is not None and (name in ("lib", "yaml") or name.startswith("lib.")))
+
+
 def _memo_by_content(fn, path_of):
-    """`fn` with its result kept per (file, exact bytes), handed out as a deep copy.
+    """`fn` with its result kept per (file, exact bytes, lib bindings), handed out as a deep copy.
 
     qa.scan_verdict_policy reads two shipped data files on every call (the report observations and
     patch_products.yml, with the pure-Python YAML loader), and [Q] and its mutants scan fixtures about
     3,000 times: re-parsing the same unchanged bytes was most of the suite's run time. The key is the
     file's full content, so a changed or replaced file is read afresh; a missing or unreadable one is
-    passed straight through; every caller gets its own copy. Nothing in this suite swaps either function.
+    passed straight through; every caller gets its own copy.
+
+    The key also holds _lib_bindings(). A kept result is reused only while every lib binding is the same
+    object it was when the result was computed, so a mutant that swaps anything `fn` might reach in lib
+    or yaml (the function itself, a helper such as report_facts_output.index or evidence_overview._text,
+    a pattern such as patch_decision.EXPLAIN_FORBIDDEN_RE) is computed afresh under that mutant and is
+    never handed the unmutated result. Only the 32 newest results are kept.
     """
     import hashlib
 
@@ -84,10 +100,12 @@ def _memo_by_content(fn, path_of):
     def memo(*args, **kwargs):
         path = Path(path_of(*args, **kwargs))
         try:
-            key = (str(path.resolve()), hashlib.sha256(path.read_bytes()).hexdigest())
+            key = (str(path.resolve()), hashlib.sha256(path.read_bytes()).hexdigest(), _lib_bindings())
         except OSError:
             return fn(*args, **kwargs)
         if key not in kept:
+            while len(kept) >= 32:
+                kept.pop(next(iter(kept)))
             kept[key] = fn(*args, **kwargs)
         return copy.deepcopy(kept[key])
     memo.__wrapped__ = fn
@@ -1343,7 +1361,13 @@ class _Started:
 def start_projection_builds(tmp: Path) -> dict:
     """Start both builder runs G3-P5 and G3-P6 read. run() starts them before [D], so the builder's own
     corpus load runs beside the sections before [P] instead of after them; the runs read the tree and
-    write only under `tmp`, and nothing in this suite writes the tree."""
+    write only under `tmp`, and nothing in this suite writes the tree. The two runs overlap, so the bad
+    run writes its reason candidates to a file of its own; the good run keeps the default beside its
+    projection, as pages.yml runs it.
+
+    Each timeout (600 s good, 300 s bad) counts from the moment [P] asks for that run's result, not from
+    its start, so a run gets those seconds plus however long [D] to [R] took. A run past its timeout is
+    still killed and raises TimeoutExpired, failing the suite as before."""
     tmp.mkdir(parents=True, exist_ok=True)
     script = _AUX / "scripts" / "build_verdict_projection.py"
     out = tmp / "vp.yml"
@@ -1352,10 +1376,11 @@ def start_projection_builds(tmp: Path) -> dict:
     (root / "updates" / "generated").mkdir(parents=True)
     (root / "_data" / "consensus_evidence.yml").write_text("evidence: [unclosed\n", encoding="utf-8")
     bad_out = tmp / "vp_bad.yml"
+    bad_candidates = tmp / "vp_bad_candidates.yml"
     return {"out": out, "bad_out": bad_out,
             "good": _Started([sys.executable, str(script), "--output", str(out)], tmp, "good", 600),
-            "bad": _Started([sys.executable, str(script), "--root", str(root), "--output", str(bad_out)], tmp,
-                            "bad", 300)}
+            "bad": _Started([sys.executable, str(script), "--root", str(root), "--output", str(bad_out),
+                             "--candidates-output", str(bad_candidates)], tmp, "bad", 300)}
 
 
 def check_projection_builder(tmp: Path, started: dict | None = None) -> None:
