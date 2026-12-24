@@ -65,6 +65,39 @@ from lib import patch_decision as pd  # noqa: E402
 from lib.production_sources import iter_production_sources  # noqa: E402
 from lib import verdict_projection as vp  # noqa: E402
 from lib import verdict_reasons as vr  # noqa: E402
+from lib import report_facts_output  # noqa: E402
+
+
+def _memo_by_content(fn, path_of):
+    """`fn` with its result kept per (file, exact bytes), handed out as a deep copy.
+
+    qa.scan_verdict_policy reads two shipped data files on every call (the report observations and
+    patch_products.yml, with the pure-Python YAML loader), and [Q] and its mutants scan fixtures about
+    3,000 times: re-parsing the same unchanged bytes was most of the suite's run time. The key is the
+    file's full content, so a changed or replaced file is read afresh; a missing or unreadable one is
+    passed straight through; every caller gets its own copy. Nothing in this suite swaps either function.
+    """
+    import hashlib
+
+    kept: dict = {}
+
+    def memo(*args, **kwargs):
+        path = Path(path_of(*args, **kwargs))
+        try:
+            key = (str(path.resolve()), hashlib.sha256(path.read_bytes()).hexdigest())
+        except OSError:
+            return fn(*args, **kwargs)
+        if key not in kept:
+            kept[key] = fn(*args, **kwargs)
+        return copy.deepcopy(kept[key])
+    memo.__wrapped__ = fn
+    return memo
+
+
+report_facts_output.load = _memo_by_content(
+    report_facts_output.load, lambda path=None: report_facts_output.OUTPUT_PATH if path is None else path)
+eo.split_products_from = _memo_by_content(
+    eo.split_products_from, lambda aux_root: Path(aux_root) / "_data" / "patch_products.yml")
 
 GATE_PATH = _AUX / "_includes" / "patch-verdict-gate.html"
 REASONS = yaml.safe_load((_AUX / "_data" / "verdict_reasons.yml").read_text(encoding="utf-8"))
@@ -1281,24 +1314,60 @@ def check_projection_official() -> None:
           len(security) >= 1 and len(withdrawn) == 2 and not missing, str(missing[:4]))
 
 
-def check_projection_builder(tmp: Path) -> None:
-    """The bare script pages.yml runs, on a temp tree: writes the projection, and fails closed."""
+class _Started:
+    """A subprocess started now and read later: its output goes to files, so a full pipe cannot stall it."""
+
+    def __init__(self, cmd: list, tmp: Path, name: str, timeout: int):
+        self.out_path, self.err_path, self.timeout = tmp / f"{name}.out", tmp / f"{name}.err", timeout
+        with open(self.out_path, "wb") as out, open(self.err_path, "wb") as err:
+            self.proc = subprocess.Popen(cmd, stdout=out, stderr=err, cwd=str(_REPO))
+
+    def result(self) -> subprocess.CompletedProcess:
+        """What subprocess.run(..., capture_output=True, text=True, errors='replace', timeout) returns."""
+        try:
+            code = self.proc.wait(timeout=self.timeout)
+        except subprocess.TimeoutExpired:
+            self.proc.kill()
+            self.proc.wait()
+            raise
+        text = lambda p: (p.read_text(encoding="utf-8", errors="replace")  # noqa: E731
+                          .replace("\r\n", "\n").replace("\r", "\n"))
+        return subprocess.CompletedProcess(self.proc.args, code, text(self.out_path), text(self.err_path))
+
+    def stop(self) -> None:
+        if self.proc.poll() is None:
+            self.proc.kill()
+            self.proc.wait()
+
+
+def start_projection_builds(tmp: Path) -> dict:
+    """Start both builder runs G3-P5 and G3-P6 read. run() starts them before [D], so the builder's own
+    corpus load runs beside the sections before [P] instead of after them; the runs read the tree and
+    write only under `tmp`, and nothing in this suite writes the tree."""
+    tmp.mkdir(parents=True, exist_ok=True)
     script = _AUX / "scripts" / "build_verdict_projection.py"
     out = tmp / "vp.yml"
-    proc = subprocess.run([sys.executable, str(script), "--output", str(out)], capture_output=True, text=True,
-                          encoding="utf-8", errors="replace", cwd=str(_REPO), timeout=600)
-    written = vp.load(out) if out.exists() else None
-    check("G3-P5 build_verdict_projection.py, run as pages.yml runs it, writes exactly this tree's projection",
-          proc.returncode == 0 and written is not None and written.get("pages") == corpus()["projection"]["pages"],
-          (proc.stdout + proc.stderr)[-300:])
     root = tmp / "broken"
     (root / "_data").mkdir(parents=True)
     (root / "updates" / "generated").mkdir(parents=True)
     (root / "_data" / "consensus_evidence.yml").write_text("evidence: [unclosed\n", encoding="utf-8")
     bad_out = tmp / "vp_bad.yml"
-    bad = subprocess.run([sys.executable, str(script), "--root", str(root), "--output", str(bad_out)],
-                         capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=str(_REPO),
-                         timeout=300)
+    return {"out": out, "bad_out": bad_out,
+            "good": _Started([sys.executable, str(script), "--output", str(out)], tmp, "good", 600),
+            "bad": _Started([sys.executable, str(script), "--root", str(root), "--output", str(bad_out)], tmp,
+                            "bad", 300)}
+
+
+def check_projection_builder(tmp: Path, started: dict | None = None) -> None:
+    """The bare script pages.yml runs, on a temp tree: writes the projection, and fails closed."""
+    started = started if started is not None else start_projection_builds(tmp)
+    out, bad_out = started["out"], started["bad_out"]
+    proc = started["good"].result()
+    written = vp.load(out) if out.exists() else None
+    check("G3-P5 build_verdict_projection.py, run as pages.yml runs it, writes exactly this tree's projection",
+          proc.returncode == 0 and written is not None and written.get("pages") == corpus()["projection"]["pages"],
+          (proc.stdout + proc.stderr)[-300:])
+    bad = started["bad"].result()
     bad_written = vp.load(bad_out) if bad_out.exists() else None
     check("G3-P6 an unreadable evidence store writes an EMPTY projection carrying the error and exits 0 "
           "(rendered: fail closed; QA then errors)",
@@ -1345,17 +1414,27 @@ class JekyllInclude < Liquid::Tag
     raise Liquid::FileSystemError, "missing include #{@file}" unless File.exist?(path)
     vals = {}
     @params.each { |k, v| vals[k] = (v =~ /\A"(.*)"\z/m || v =~ /\A'(.*)'\z/m) ? $1 : context[v] }
-    partial = (context.registers[:cache] ||= {})[path] ||=
-      Liquid::Template.parse(File.read(path, encoding: "utf-8"))
+    partial = PARTIALS[path] ||= Liquid::Template.parse(File.read(path, encoding: "utf-8"))
     context.stack { context["include"] = vals; partial.render!(context) }
   end
 end
+# Each include file is parsed ONCE per process and shared by every case. A parsed partial keeps no
+# render state (it renders into the case's own context, as Jekyll's include cache does); a cache per
+# case re-parsed every include for each of the ~9,000 feed cases and was most of [S]'s run time.
+PARTIALS = {}
 Liquid::Template.register_tag("include", JekyllInclude)
 payload = JSON.parse(File.read(ARGV[0], encoding: "utf-8"))
 out = {}
+# The ~9,000 feed cases share five template texts: each is parsed once. A Liquid::Template keeps its
+# assigns, instance assigns ({% assign %} results) and registers between renders, so all three are
+# emptied before every case, which then renders exactly as a freshly parsed template would.
+TEMPLATES = {}
 payload["cases"].each do |name, c|
   begin
-    tpl = Liquid::Template.parse(c["template"])
+    tpl = TEMPLATES[c["template"]] ||= Liquid::Template.parse(c["template"])
+    tpl.instance_assigns.clear
+    tpl.assigns.clear
+    tpl.registers.clear
     out[name] = tpl.render!({ "site" => payload["site"], "item" => c["item"], "summary" => c["summary"] },
                             registers: { include_root: payload["includes"] })
   rescue => e
@@ -2230,37 +2309,12 @@ def run() -> int:
         tmp = Path(td)
         (tmp / "q").mkdir()
         (tmp / "p").mkdir()
-        print("\n[D] the decision procedure")
-        check_decisions()
-        check_corpus_guard()
-        print("\n[F] the reason file's audits")
-        check_reason_audits()
-        print("\n[L] the single lifecycle exception")
-        check_lifecycle()
-        check_lifecycle_provenance()
-        print("\n[W] wording")
-        check_wording()
-        check_wording_writer()
-        print("\n[Q] QA: severities, and what renders against what the authority decides")
-        check_qa(tmp / "q")
-        check_qa_feed(tmp / "qf")
-        print("\n[R] the Liquid gate renders what Python decides")
-        check_render_matrix()
-        check_render_corpus()
-        check_render_official()
-        print("\n[P] one authority: the projection, review 1's probes, the builder")
-        check_projection()
-        check_projection_official()
-        check_projection_probes()
-        check_projection_builder(tmp / "p")
-        print("\n[S] the scope prints with the verdict on every surface; the feed card's wording")
-        check_surfaces()
-        check_feed_wording()
-        check_avoid_recommendations()
-        check_avoid_source_link()
-        check_feed_official()
-        print("\n[X] mutants, each caught by a named check")
-        check_mutations(tmp)
+        builds = start_projection_builds(tmp / "p")
+        try:
+            sections(tmp, builds)
+        finally:
+            for started in (builds["good"], builds["bad"]):
+                started.stop()
     print()
     print("=" * 78)
     print(f"Results: {_PASS}/{_PASS + _FAIL} passed, {_FAIL} failed")
@@ -2268,6 +2322,40 @@ def run() -> int:
         print(f"  - {e}")
     print("=" * 78)
     return 1 if _FAIL else 0
+
+
+def sections(tmp: Path, builds: dict) -> None:
+    print("\n[D] the decision procedure")
+    check_decisions()
+    check_corpus_guard()
+    print("\n[F] the reason file's audits")
+    check_reason_audits()
+    print("\n[L] the single lifecycle exception")
+    check_lifecycle()
+    check_lifecycle_provenance()
+    print("\n[W] wording")
+    check_wording()
+    check_wording_writer()
+    print("\n[Q] QA: severities, and what renders against what the authority decides")
+    check_qa(tmp / "q")
+    check_qa_feed(tmp / "qf")
+    print("\n[R] the Liquid gate renders what Python decides")
+    check_render_matrix()
+    check_render_corpus()
+    check_render_official()
+    print("\n[P] one authority: the projection, review 1's probes, the builder")
+    check_projection()
+    check_projection_official()
+    check_projection_probes()
+    check_projection_builder(tmp / "p", builds)
+    print("\n[S] the scope prints with the verdict on every surface; the feed card's wording")
+    check_surfaces()
+    check_feed_wording()
+    check_avoid_recommendations()
+    check_avoid_source_link()
+    check_feed_official()
+    print("\n[X] mutants, each caught by a named check")
+    check_mutations(tmp)
 
 
 if __name__ == "__main__":

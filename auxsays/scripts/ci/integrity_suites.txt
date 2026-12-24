@@ -441,6 +441,9 @@ auxsays/scripts/tests/test_patch_decision_authority.py = 217
 # from the projection through the gate to the shipped page template, and no other verdict does (G66-S1..S4).
 # 156 unchanged (G94, AUX-131): G3-L1 now asserts a second lifecycle entry is kept, never refused for being a
 # second, and mutant X13 restores the one-entry cap (it was "a second entry is accepted").
+# 156 unchanged, same check names, same output (run time only): main run 51542263820 timed this suite out at the
+# 900 s cap after CI runs of 529-891 s. QA's two shipped-file reads are kept per exact file content, the feed
+# renderer parses each include and template once per ruby process, and the two builder runs start before [D].
 auxsays/scripts/tests/test_growth3_verdict_policy.py = 156
 # G94 (AUX-131): every official withdrawal is kept. The one-entry cap refused any second lifecycle entry, the
 # refused file supported nothing, so a second withdrawal took KB5079391's AVOID off both pages and QA blocked
