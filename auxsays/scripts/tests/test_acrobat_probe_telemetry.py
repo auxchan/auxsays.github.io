@@ -478,7 +478,7 @@ def part_t(tmp: Path) -> None:
         _c, results_b, lines_b = h.collect(P)
     lb = lines_b[0] if lines_b else {}
     check("T5 an unreadable rejection ledger sets probe_error and leaves the results unchanged (telemetry never "
-          "fails the collection)", bool(lb.get("probe_error")) and results_b == events[P][1]
+          "fails the collection)", bool(lb.get("probe_error")) and _no_wallclock(results_b) == _no_wallclock(events[P][1])
           and lb.get("records_attempted") == 3, str({k: lb.get(k) for k in ("probe_error", "records_attempted")}))
     # Write mode: the seen sets are read before the record's own rows are written.
     ev_w, lg_w = write_fixtures(tmp, "w")
@@ -510,13 +510,18 @@ def _scenario(module, tmp: Path, tag: str) -> dict:
             out["coverage"].append(collector.last_coverage)
     out["log"] = list(transport.log)
     out["evidence_after"] = ev.read_bytes()
-    # Wall-clock milliseconds are the one field two identical runs never share.
-    out["results"] = copy.deepcopy(out["results"])
-    for results in out["results"]:
-        for result in results:
-            for row in result.get("method_health") or ():
-                row.pop("duration_ms", None)
+    out["results"] = [_no_wallclock(results) for results in out["results"]]
     return out
+
+
+def _no_wallclock(results: list) -> list:
+    """The results without method_health duration_ms: wall-clock milliseconds are the one field two
+    identical runs never share, so a comparison that keeps it fails whenever the clock ticks over."""
+    results = copy.deepcopy(results)
+    for result in results:
+        for row in result.get("method_health") or ():
+            row.pop("duration_ms", None)
+    return results
 
 
 def _without_probe(event: dict) -> dict:
@@ -574,7 +579,7 @@ def part_d(tmp: Path) -> None:
             transport = Transport()
             with Harness(ac, tmp, ev, lg, transport, records=big) as h:
                 collector, results, _lines = h.collect(P)
-            runs[cadence] = (transport.log, results, collector.last_coverage)
+            runs[cadence] = (transport.log, _no_wallclock(results), collector.last_coverage)
     finally:
         rot.DELIVERED_RUNS_PER_DAY = saved
     fields = ("revisit_bound_days_at_delivered_cadence", "warning")
