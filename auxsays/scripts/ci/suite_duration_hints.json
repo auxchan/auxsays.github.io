@@ -7,7 +7,7 @@
     "Refresh from a recent ci-integrity log ('[ i/N] PASS <path> ... (S.Ss)'); stale values only",
     "unbalance the shards, they cannot change any outcome."
   ],
-  "source": "max observed per suite over ci-integrity runs 48272165552, 48291943108, 48299773612, 48313352151, 48324534480 (both attempts), 48347671799 (attempt 1), raised where higher by shard 3/5 of runs 51368011480, 51407079353 and 51407071180 (the last cancelled; the suite then running had not passed its earlier time); a suite still running when a shard was cancelled counts its elapsed time; test_acrobat_parse_once is an estimate (about twice a local run) until a CI run measures it, and test_acrobat_installer_listing keeps its 1.0 s estimate above the 0.2 s CI measured",
+  "source": "max observed per suite over ci-integrity runs 48272165552, 48291943108, 48299773612, 48313352151, 48324534480 (both attempts), 48347671799 (attempt 1), raised where higher by shard 3/5 of runs 51368011480, 51407079353 and 51407071180 (the last cancelled; the suite then running had not passed its earlier time); a suite still running when a shard was cancelled counts its elapsed time; test_acrobat_parse_once is an estimate (about twice a local run) until a CI run measures it, test_acrobat_installer_listing keeps its 1.0 s estimate above the 0.2 s CI measured, and test_growth3_verdict_policy is its first CI time after its speed-up (run 51631839816, 201.9 s)",
   "default_seconds": 15.0,
   "seconds": {
     "auxsays/scripts/tests/test_acquisition_holds.py": 3.7,
@@ -81,7 +81,7 @@
     "auxsays/scripts/tests/test_freshness_notice_currency.py": 0.4,
     "auxsays/scripts/tests/test_frontmatter_roundtrip.py": 0.4,
     "auxsays/scripts/tests/test_github_api_transport.py": 41.9,
-    "auxsays/scripts/tests/test_growth3_verdict_policy.py": 740.0,
+    "auxsays/scripts/tests/test_growth3_verdict_policy.py": 202.0,
     "auxsays/scripts/tests/test_guarded_merge.py": 0.1,
     "auxsays/scripts/tests/test_guarded_merge_lockbox.py": 6.2,
     "auxsays/scripts/tests/test_guarded_merge_writer_guard.py": 0.3,
