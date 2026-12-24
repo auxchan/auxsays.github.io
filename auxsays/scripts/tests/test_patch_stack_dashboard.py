@@ -19,7 +19,9 @@ SHIPPED page with Liquid and checks the half that Jekyll owns:
       build-awareness, and the payload still carries no release-note prose.
   [AD] the product chooser outlives the first pick: the shipped script runs over the rendered page
       under node, and a reader with products watched can still add and drop any tracked product,
-      with keyboard focus kept on the tag they used. Both lists come from one helper.
+      with keyboard focus kept on the tag they used, that tag kept where it was on screen, the list
+      brought into view when it moves panels, and the change announced. Both lists come from one
+      helper and are drawn once.
 
 The client rendering (cards appear, unwatch removes one immediately) is proven on the deployed
 site during delivery; the watchlist storage contract it reuses is proven by
@@ -93,7 +95,10 @@ print tpl.render!('site' => payload['site'])
 # can see. So the probe parses the RENDERED page into a small DOM (elements, attributes, `hidden`,
 # selectors made of tags, classes and attributes with descendant combinators) and runs the shipped
 # watchlist + installed-versions + My Patch Stack code over it, unchanged. A click is what a browser
-# does for a button: focus it, then dispatch `click` to the document listeners.
+# does for a button: focus it (Chrome; Safari does not, which `*-nofocus` models), then dispatch
+# `click` to the document listeners. Layout is a deliberately crude model that keeps one property a
+# real page has: every visible card is 200px tall, so a card added ABOVE an element moves it down by
+# 200px; window.scrollBy moves the viewport, and scrollIntoView is recorded.
 _STACK_DOM_PROBE = r"""
 const fs = require('fs');
 const input = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
@@ -160,6 +165,26 @@ class El {
     return null;
   }
   focus() { if (this.offsetParent !== null) this.doc.activeElement = this; }
+  getBoundingClientRect() {
+    // Pre-order walk: everything visited before this element (and not its ancestor) is above it.
+    let y = 0;
+    let done = false;
+    const self = this;
+    if (this.offsetParent !== null) {
+      walk(this.doc, (n) => {
+        if (done) return;
+        if (n === self) { done = true; return; }
+        if (!n.contains(self) && n.offsetParent !== null) y += 'data-stack-card' in n.attrs ? 200 : 1;
+      });
+    }
+    const top = y - this.doc.scrollY;
+    return { top, bottom: top + 1, left: 0, right: 0, width: 0, height: 1 };
+  }
+  scrollIntoView() {
+    const host = this.closest('[data-stack-chooser-tags], [data-stack-add-tags]');
+    this.doc.scrolledIntoView.push((this.dataset.watchProduct || '?') + '@'
+      + (host ? (host.hasAttribute('data-stack-add-tags') ? 'add' : 'empty') : 'other'));
+  }
   matches(sel) { return matchList(this, sel); }
   closest(sel) { for (let n = this; n && n.nodeType === 1; n = n.parentNode) if (matchList(n, sel)) return n; return null; }
   querySelectorAll(sel) { const out = []; walk(this, (n) => { if (matchList(n, sel)) out.push(n); }); return out; }
@@ -256,11 +281,14 @@ const makeDoc = (html) => {
   doc.addEventListener = (type, fn) => { (listeners[type] = listeners[type] || []).push(fn); };
   doc.dispatchEvent = (evt) => { (listeners[evt.type] || []).slice().forEach((fn) => fn(evt)); return true; };
   doc.getElementById = (id) => doc.querySelector('#' + id);
+  doc.scrollY = 0;
+  doc.scrolledIntoView = [];
   return doc;
 };
 class CustomEvent { constructor(t, o) { this.type = t; this.detail = o && o.detail; } }
 
-const snapshot = (doc, store) => {
+let lastMark = 0;
+const snapshot = (doc, store, track) => {
   const tags = (sel) => doc.querySelectorAll(sel + ' [data-watch-product]')
     .map((b) => [b.dataset.watchProduct, b.getAttribute('aria-pressed'), b.textContent, b.classList.contains('is-watching')]);
   const visible = (sel) => { const n = doc.querySelector(sel); return !!n && n.offsetParent !== null; };
@@ -269,8 +297,31 @@ const snapshot = (doc, store) => {
   const count = doc.querySelector('[data-stack-count-watched]');
   let stored = null;
   try { stored = JSON.parse(store['auxsays.patchWatchlist.v1'] || 'null'); } catch (e) { stored = 'unparseable'; }
+  const live = doc.querySelector('[data-stack-live]');
+  // Where the tracked product's VISIBLE tag sits in the viewport (null when no visible tag).
+  const tracked = track ? doc.querySelectorAll('[data-watch-product]')
+    .find((b) => b.dataset.watchProduct === track && b.offsetParent !== null
+      && b.closest('[data-stack-chooser-tags], [data-stack-add-tags]')) : null;
+  // The list's order judged with the SAME collation the page uses (String#localeCompare under
+  // node's ICU), not Python's: products with a patch page first, then by name.
+  let catalogue = [];
+  try { catalogue = JSON.parse(doc.getElementById('patch-stack-data').textContent || '[]'); } catch (e) { catalogue = []; }
+  const byId = new Map(catalogue.map((p) => [String(p.id), p]));
+  const ordered = (sel) => {
+    const list = doc.querySelectorAll(sel + ' [data-watch-product]').map((b) => byId.get(b.dataset.watchProduct) || {});
+    return list.length > 1 && list.every((p, i) => i === 0 || (() => {
+      const a = list[i - 1];
+      const ra = a.href ? 0 : 1; const rb = p.href ? 0 : 1;
+      return ra < rb || (ra === rb && String(a.name || '').localeCompare(String(p.name || '')) <= 0);
+    })());
+  };
   return {
     stored,
+    live: live ? live.textContent : null,
+    scrollY: doc.scrollY,
+    scrolledIntoView: doc.scrolledIntoView.slice(),
+    trackedTop: tracked ? tracked.getBoundingClientRect().top : null,
+    orderOk: { empty: ordered('[data-stack-chooser-tags]'), add: ordered('[data-stack-add-tags]') },
     count: count ? count.textContent : null,
     emptyVisible: visible('[data-stack-empty]'),
     bodyVisible: visible('[data-stack-body]'),
@@ -281,6 +332,7 @@ const snapshot = (doc, store) => {
     cards: doc.querySelectorAll('[data-stack-all-grid] [data-stack-card]').map((c) => c.dataset.stackCard),
     focus: {
       product: active && active.dataset ? (active.dataset.watchProduct || '') : '',
+      same: !!(active && active.probeMark && active.probeMark === lastMark),
       where: host ? (host.hasAttribute('data-stack-add-tags') ? 'add' : 'empty') : (active === doc.body ? 'body' : 'other'),
       attached: doc.body.contains(active),
       visible: !!active && active.offsetParent !== null,
@@ -291,22 +343,38 @@ const snapshot = (doc, store) => {
 const results = input.scenarios.map((sc) => {
   const store = {};
   if (sc.watch) store['auxsays.patchWatchlist.v1'] = JSON.stringify(sc.watch);
+  const doc = makeDoc(input.html);
   const win = {
     localStorage: { getItem: (k) => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } },
     addEventListener() {},
+    scrollBy: (x, y) => { doc.scrollY += Number(y) || 0; },
   };
-  const doc = makeDoc(input.html);
   const out = { states: [], error: '' };
+  const tagFor = (where, id) => {
+    const sel = where === 'add' ? '[data-stack-add-tags]' : '[data-stack-chooser-tags]';
+    const btn = doc.querySelectorAll(sel + ' [data-watch-product]').find((b) => b.dataset.watchProduct === id);
+    if (!btn) throw new Error(`no ${where} tag for ${id}`);
+    return btn;
+  };
   try {
     (new Function('window', 'document', 'CustomEvent', input.code))(win, doc, CustomEvent);
-    out.states.push(snapshot(doc, store));
-    (sc.clicks || []).forEach(([where, id]) => {
-      const sel = where === 'add' ? '[data-stack-add-tags]' : '[data-stack-chooser-tags]';
-      const btn = doc.querySelectorAll(sel + ' [data-watch-product]').find((b) => b.dataset.watchProduct === id);
-      if (!btn) throw new Error(`no ${where} tag for ${id}`);
-      btn.focus();
-      doc.dispatchEvent({ type: 'click', target: btn, preventDefault() {}, stopPropagation() {} });
-      out.states.push(snapshot(doc, store));
+    out.states.push(snapshot(doc, store, sc.track));
+    (sc.steps || []).forEach(([action, where, id]) => {
+      if (action === 'click' || action === 'click-nofocus') {
+        const btn = tagFor(where, id);
+        // Marks the element itself, so a check can tell "focus is on THIS tag" from "on a copy".
+        lastMark += 1; btn.probeMark = lastMark;
+        if (action === 'click') btn.focus();
+        doc.dispatchEvent({ type: 'click', target: btn, preventDefault() {}, stopPropagation() {} });
+      } else if (action === 'focus') {
+        const btn = tagFor(where, id);
+        lastMark += 1; btn.probeMark = lastMark;
+        btn.focus();
+      } else if (action === 'installed') {
+        // What a saved-version change, or another tab's storage event, does to this page.
+        doc.dispatchEvent(new CustomEvent('auxsays:installed-change', { detail: { id: '' } }));
+      } else throw new Error('unknown step ' + action);
+      out.states.push(snapshot(doc, store, sc.track));
     });
   } catch (e) {
     out.error = String((e && e.stack) || e);
@@ -1380,23 +1448,31 @@ def run() -> int:
     # reader's browser would do, not what a slice of helpers returns.
     print("\n[AD] the chooser outlives the first pick")
     cat_ids = [e["id"] for e in entries if e.get("id")]
-    first, second = (cat_ids + ["", ""])[:2]
+    first, second, third = (cat_ids + ["", "", ""])[:3]
+    names = {e["id"]: str(e.get("name") or e["id"]) for e in entries if e.get("id")}
     ad = None
     ad_error = ""
     try:
         ad = run_stack_dom(html, [
-            # 0: one watched; add a second, then drop it again
-            {"watch": [first], "clicks": [["add", second], ["add", second]]},
+            # 0: one watched; add a second from the panel, then drop it again (keyboard: focus moves)
+            {"watch": [first], "track": second,
+             "steps": [["click", "add", second], ["click", "add", second]]},
             # 1: nothing watched; first pick from the empty state, then drop it from the add panel
-            {"watch": [], "clicks": [["empty", second], ["add", second]]},
+            {"watch": [], "track": second,
+             "steps": [["click", "empty", second], ["click", "add", second]]},
+            # 2: Safari pointer: a click does not focus the button. First pick, then a second add.
+            {"watch": [], "track": third,
+             "steps": [["click-nofocus", "empty", second], ["click-nofocus", "add", third]]},
+            # 3: focus on an add tag, then a render that is not about the tags (a saved version)
+            {"watch": [first], "track": second,
+             "steps": [["focus", "add", second], ["installed", "", ""]]},
         ])
     except AssertionError as exc:
         ad_error = str(exc)
     errors = [r.get("error") for r in (ad or []) if r.get("error")]
     check("AD0 the shipped script runs over the rendered page under node",
-          ad is not None and not errors and len(cat_ids) >= 2,
+          ad is not None and not errors and len(cat_ids) >= 3,
           (ad_error or "; ".join(errors) or "node not on PATH")[:500])
-    ok_ad = ad is not None and not errors
 
     # Per scenario and step: a scenario that stops early (its tag was missing) still reports the
     # states it reached, so one broken path does not hide whether the others work.
@@ -1410,13 +1486,17 @@ def run() -> int:
     def pressed(tags) -> list:
         return [t[0] for t in tags or [] if t[1] == "true" and t[3]]
 
+    def brief(state: dict) -> str:
+        return json.dumps({k: (len(v) if isinstance(v, list) and k.endswith("Tags") else v)
+                           for k, v in state.items()})[:400]
+
+    on_tag = lambda where: {"product": second, "same": True, "where": where, "attached": True, "visible": True}  # noqa: E731
     one = st(0, 0)
     check("AD1 with one product watched the add panel is visible and lists every tracked product",
           one.get("addVisible") is True and one.get("addTagsVisible") is True
           and sorted(tag_ids(one.get("addTags"))) == sorted(cat_ids)
           and len(tag_ids(one.get("addTags"))) == len(set(tag_ids(one.get("addTags"))))
-          and one.get("emptyVisible") is False,
-          json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in one.items()})[:400])
+          and one.get("emptyVisible") is False, brief(one))
     check("AD2 the watched product's tag reads as pressed (aria-pressed and the watched style), and only it",
           pressed(one.get("addTags")) == [first], str(pressed(one.get("addTags"))))
     added = st(0, 1)
@@ -1424,82 +1504,153 @@ def run() -> int:
           added.get("stored") == sorted([first, second]) and added.get("count") == "2"
           and sorted(added.get("cards") or []) == sorted([first, second])
           and added.get("addVisible") is True and sorted(tag_ids(added.get("addTags"))) == sorted(cat_ids)
-          and sorted(pressed(added.get("addTags"))) == sorted([first, second]),
-          json.dumps({k: (len(v) if isinstance(v, list) and k.endswith("Tags") else v) for k, v in added.items()})[:400])
-    check("AD4 keyboard focus stays on the same product's tag after the panel redraws",
-          added.get("focus") == {"product": second, "where": "add", "attached": True, "visible": True},
-          str(added.get("focus")))
+          and sorted(pressed(added.get("addTags"))) == sorted([first, second]), brief(added))
+    check("AD4 keyboard focus stays on the very tag the reader used (it is repainted, never replaced)",
+          added.get("focus") == on_tag("add"), str(added.get("focus")))
     dropped = st(0, 2)
     check("AD5 selecting a pressed tag removes it: back to 1, the panel and the focus stay",
           dropped.get("stored") == [first] and dropped.get("count") == "1"
           and dropped.get("cards") == [first] and dropped.get("addVisible") is True
-          and pressed(dropped.get("addTags")) == [first]
-          and dropped.get("focus") == {"product": second, "where": "add", "attached": True, "visible": True},
-          json.dumps({k: (len(v) if isinstance(v, list) and k.endswith("Tags") else v) for k, v in dropped.items()})[:400])
+          and pressed(dropped.get("addTags")) == [first] and dropped.get("focus") == on_tag("add"),
+          brief(dropped))
     zero = st(1, 0)
     check("AD6 with nothing watched the empty-state chooser lists every product and the add panel is not shown",
           zero.get("emptyVisible") is True and sorted(tag_ids(zero.get("emptyTags"))) == sorted(cat_ids)
-          and zero.get("addVisible") is False and not pressed(zero.get("emptyTags")),
-          json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in zero.items()})[:400])
+          and zero.get("addVisible") is False and not pressed(zero.get("emptyTags")), brief(zero))
     picked = st(1, 1)
-    check("AD7 the first pick from the empty state watches it, opens the stack and keeps focus on that product",
+    moved_focus = {"product": second, "same": False, "where": "add", "attached": True, "visible": True}
+    check("AD7 the first pick from the empty state watches it, opens the stack and moves focus to that product's add tag",
           picked.get("stored") == [second] and picked.get("count") == "1" and picked.get("emptyVisible") is False
           and picked.get("addVisible") is True and sorted(tag_ids(picked.get("addTags"))) == sorted(cat_ids)
-          and picked.get("focus") == {"product": second, "where": "add", "attached": True, "visible": True},
-          json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in picked.items()})[:400])
+          and picked.get("focus") == moved_focus, brief(picked))
     emptied = st(1, 2)
     check("AD8 dropping the last product returns to the empty state with focus on that product's tag there",
           emptied.get("stored") == [] and emptied.get("emptyVisible") is True and emptied.get("addVisible") is False
           and sorted(tag_ids(emptied.get("emptyTags"))) == sorted(cat_ids)
-          and emptied.get("focus") == {"product": second, "where": "empty", "attached": True, "visible": True},
-          str(emptied.get("focus")))
-    names = {e["id"]: e for e in entries if e.get("id")}
-    expected_order = [e["id"] for e in sorted(names.values(), key=lambda e: (0 if e.get("href") else 1,
-                                                                               str(e.get("name") or "").casefold()))]
-    check("AD9 both lists are the same list: same products, labels and order (patches first, then by name)",
+          and emptied.get("focus") == dict(moved_focus, where="empty"), str(emptied.get("focus")))
+    # The order is judged in node with String#localeCompare -- the page's own collation -- so a
+    # catalogue name with accents or punctuation cannot turn this red while the code is right.
+    check("AD9 both lists are the same list (products, labels, order), ordered patches first, then by name",
           bool(zero.get("emptyTags")) and [t[:1] + t[2:3] for t in zero.get("emptyTags") or []]
           == [t[:1] + t[2:3] for t in one.get("addTags") or []]
-          and tag_ids(one.get("addTags")) == expected_order,
-          str(tag_ids(one.get("addTags"))[:6]) + " vs " + str(expected_order[:6]))
+          and (zero.get("orderOk") or {}).get("empty") is True and (one.get("orderOk") or {}).get("add") is True,
+          str(tag_ids(one.get("addTags"))[:6]) + " " + str(one.get("orderOk")))
     render_body = js.split("    const renderStack = () => {", 1)[1].split("    // Since your last visit", 1)[0]
     stack_js = js.split("const stackNode = document.getElementById('patch-stack-data')", 1)[1] \
         .split("// THE PAGED FEED'S CATALOGUE", 1)[0]
     tpl = PAGE.read_text(encoding="utf-8")
-    body_part = tpl.split("data-stack-body", 1)[1] if "data-stack-body" in tpl else ""
-    check("AD10 one helper draws both lists, and the add panel sits inside the stack after Everything you watch",
-          "chooserTags.innerHTML = chooserHtml(catalogue, watchedIds)" in render_body
-          and "addTags.innerHTML = chooserHtml(catalogue, watchedIds)" in render_body
+    # The stack body section itself, by balanced <section> tags: a panel after its </section> is out.
+    stack_body = ""
+    body_open = re.search(r"<section[^>]*\bdata-stack-body\b[^>]*>", tpl)
+    if body_open:
+        depth, pos = 1, body_open.end()
+        for tag_m in re.finditer(r"<section\b|</section>", tpl[pos:]):
+            depth += 1 if tag_m.group(0) == "<section" else -1
+            if depth == 0:
+                stack_body = tpl[pos:pos + tag_m.start()]
+                break
+    check("AD10 one helper draws both lists, and the add panel sits inside the stack body after Everything you watch",
+          "chooserTags.innerHTML = chooserHtml(catalogue)" in render_body
+          and "addTags.innerHTML = chooserHtml(catalogue)" in render_body
           and 'class="patch-watch-tag' not in render_body
           and len(re.findall(r'<button[^`]*class="patch-watch-tag[$"]', stack_js)) == 1
-          and "data-stack-all-grid" in body_part and "data-stack-add-tags" in body_part
-          and body_part.index("data-stack-all-grid") < body_part.index("data-stack-add-tags"),
-          render_body[:200])
+          and "data-stack-all-grid" in stack_body and "data-stack-add-tags" in stack_body
+          and stack_body.index("data-stack-all-grid") < stack_body.index("data-stack-add-tags"),
+          stack_body[-300:] or "no data-stack-body section")
 
     # Pressed must read as pressed in every theme. The watched look is the existing tag style; the
-    # filled mark is its non-colour-alone cue, so it needs 3:1 against the theme's panel ground.
-    def _lum(hex_colour: str) -> float:
-        rgb = [int(hex_colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
-        lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+    # filled mark is its non-colour-alone cue, so it needs 3:1 against the panel it sits on: the
+    # theme's card colour, a translucent one composited over every colour of the page ground.
+    def _rgb(text: str) -> tuple:
+        text = text.strip()
+        if text.startswith("#"):
+            return tuple(int(text[i:i + 2], 16) for i in (1, 3, 5)) + (1.0,)
+        parts = [x.strip() for x in text[text.index("(") + 1:text.rindex(")")].split(",")]
+        return (int(parts[0]), int(parts[1]), int(parts[2]), float(parts[3]) if len(parts) > 3 else 1.0)
+
+    def _over(top: tuple, under: tuple) -> tuple:
+        a = top[3]
+        return tuple(top[i] * a + under[i] * (1 - a) for i in range(3)) + (1.0,)
+
+    def _lum(c: tuple) -> float:
+        lin = [(v / 255) / 12.92 if v / 255 <= 0.03928 else (((v / 255) + 0.055) / 1.055) ** 2.4 for v in c[:3]]
         return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
 
+    def _contrast(a: tuple, b: tuple) -> float:
+        hi, lo = sorted((_lum(a), _lum(b)), reverse=True)
+        return (hi + 0.05) / (lo + 0.05)
+
+    colour_re = r"#[0-9a-fA-F]{6}\b|rgba?\([^)]*\)"
     themes_css = (AUX / "assets" / "css" / "aux-themes.css").read_text(encoding="utf-8")
-    weak = []
-    for theme in ("dune", "aurora", "tide", "manga-dark", "manga"):
-        block = themes_css.split(f'html[data-theme="{theme}"] {{', 1)
-        block = block[1].split("}", 1)[0] if len(block) == 2 else ""
+    root_block = css.split(":root {", 1)[1].split("}", 1)[0] if ":root {" in css else ""
+    panel_rule = re.search(r"\n\.panel \{([^}]*)\}", css)
+    weak, measured = [], {}
+    for theme in ("default", "dune", "aurora", "tide", "manga-dark", "manga"):
+        if theme == "default":
+            block = root_block
+        else:
+            parts = themes_css.split(f'html[data-theme="{theme}"] {{', 1)
+            block = parts[1].split("}", 1)[0] if len(parts) == 2 else ""
         acc = re.search(r"--accent-1:\s*(#[0-9a-fA-F]{6})", block)
-        bg = re.search(r"--bg-1:\s*(#[0-9a-fA-F]{6})", block)
-        if not (acc and bg and "--gold-rgb:" in block):
+        bg0 = re.search(r"--bg-0:\s*(#[0-9a-fA-F]{6})", block)
+        if theme == "default":
+            deep2 = re.search(r"--deep2-rgb:\s*([0-9, ]+);", block)
+            card_src = (panel_rule.group(1) if panel_rule else "").replace(
+                "var(--deep2-rgb)", deep2.group(1) if deep2 else "x")
+            card_src = card_src.split("background:", 1)[1].split(";", 1)[0] if "background:" in card_src else ""
+            ground_src = ""
+        else:
+            card_m = re.search(r"--t-card:\s*([^;]+);", block)
+            ground_m = re.search(r"--t-ground:\s*([^;]+);", block)
+            card_src = card_m.group(1) if card_m else ""
+            ground_src = ground_m.group(1) if ground_m else ""
+        if not (acc and bg0 and card_src and "--gold-rgb:" in (block if theme != "default" else root_block)):
             weak.append(f"{theme}: tokens missing")
             continue
-        hi, lo = sorted((_lum(acc.group(1)), _lum(bg.group(1))), reverse=True)
-        ratio = (hi + 0.05) / (lo + 0.05)
-        if ratio < 3:
-            weak.append(f"{theme}: {ratio:.2f}")
-    check("AD11 a pressed tag is styled, and its filled mark clears 3:1 in all five themes",
+        base = _rgb(bg0.group(1))
+        grounds = [base] + [_over(_rgb(c), base) for c in re.findall(colour_re, ground_src)]
+        cards = [_rgb(c) for c in re.findall(colour_re, card_src)]
+        if not cards:
+            weak.append(f"{theme}: no card colour")
+            continue
+        worst = min(_contrast(_rgb(acc.group(1)), _over(card, g)) for card in cards for g in grounds)
+        measured[theme] = round(worst, 2)
+        if worst < 3:
+            weak.append(f"{theme}: {worst:.2f}")
+    check("AD11 a pressed tag is styled, and its filled mark clears 3:1 on the panel in the default and all five themes",
           re.search(r"\.patch-watch-tag\.is-watching\s*\{[^}]*background", css) is not None
           and re.search(r"\.patch-watch-tag\.is-watching \.patch-watch-tag__mark\s*\{[^}]*background:\s*var\(--accent-1\)", css)
-          is not None and not weak, str(weak))
+          is not None and not weak and len(measured) == 6, str(weak or measured))
+
+    # The owner's real flow is several picks in a row. Each add puts a card ABOVE the add panel.
+    check("AD12 adding or dropping from the add panel leaves that tag where it was on screen",
+          one.get("trackedTop") is not None
+          and added.get("trackedTop") == one.get("trackedTop") == dropped.get("trackedTop")
+          and (added.get("scrollY") or 0) >= 200 and dropped.get("scrollY") == 0,
+          f"tops {one.get('trackedTop')}/{added.get('trackedTop')}/{dropped.get('trackedTop')}"
+          f" scroll {added.get('scrollY')}/{dropped.get('scrollY')}")
+    check("AD13 the first pick and the last drop bring that product's visible tag into view",
+          picked.get("scrolledIntoView") == [f"{second}@add"]
+          and emptied.get("scrolledIntoView") == [f"{second}@add", f"{second}@empty"],
+          f"{picked.get('scrolledIntoView')} / {emptied.get('scrolledIntoView')}")
+    sp0, sp1, sp2 = st(2, 0), st(2, 1), st(2, 2)
+    check("AD14 a pointer pick that does not focus the tag (Safari) still keeps the list in view and steals no focus",
+          sp1.get("stored") == [second] and sp1.get("scrolledIntoView") == [f"{second}@add"]
+          and sp2.get("stored") == sorted([second, third]) and sp2.get("count") == "2"
+          and sp2.get("trackedTop") == sp1.get("trackedTop") is not None and (sp2.get("scrollY") or 0) >= 200
+          and all((x.get("focus") or {}).get("where") == "body" for x in (sp0, sp1, sp2)),
+          f"{brief(sp1)} || {brief(sp2)}")
+    iv0, iv_focused, iv_rendered = st(3, 0), st(3, 1), st(3, 2)
+    check("AD15 a render that is not about the tags (a saved-version change) leaves focus on the same tag",
+          iv_focused.get("focus") == on_tag("add") and iv_rendered.get("focus") == on_tag("add"),
+          str(iv_rendered.get("focus")))
+    check("AD16 the live region names the product added or removed",
+          added.get("live") == f"{names.get(second)} added to your stack."
+          and dropped.get("live") == f"{names.get(second)} removed from your stack."
+          and picked.get("live") == f"{names.get(second)} added to your stack."
+          and emptied.get("live") == f"{names.get(second)} removed from your stack."
+          and iv0.get("live") == "" and iv_rendered.get("live") == "",
+          f"{added.get('live')!r} / {dropped.get('live')!r} / {iv_rendered.get('live')!r}")
 
     print()
     print("=" * 78)
