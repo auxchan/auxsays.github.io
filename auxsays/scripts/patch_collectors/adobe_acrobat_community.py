@@ -65,6 +65,38 @@ _REQUEST_CEILING: int | None = None
 # True from the end of a record that sent an Adobe request until the next record starts, which then pauses
 # first. Process-wide on purpose: the first Reader record waits after the last Pro record too.
 _PAUSE_DUE = False
+# THE ZERO-REQUEST PROBE (lib/acrobat_probe). What the primary search of the record in progress returned:
+# each query's `nbHits`, the distinct topic ids received and the ids sent to getTopics. Filled from
+# responses already in hand, read and cleared by the collector after the record. It never sends a
+# request and never changes an order, a cut or a gate. Every line that feeds it ends in
+# `# probe-telemetry`; the tests strip exactly those lines and require the same requests, in the same
+# order, with the same bodies, and the same results.
+_PROBE: dict[str, Any] | None = None
+
+
+def _probe_reset() -> None:
+    global _PROBE
+    _PROBE = None
+
+
+def _probe_begin() -> None:
+    global _PROBE
+    _PROBE = {"nbhits": [], "found": [], "fetched": []}
+
+
+def _probe_query(data: Any) -> None:
+    """One Algolia query's `nbHits` (None for a failed query or a response that does not state it)."""
+    try:
+        if _PROBE is not None:
+            from lib.acrobat_probe import nbhits_of  # noqa: PLC0415
+            _PROBE["nbhits"].append(nbhits_of(data))
+    except Exception:  # noqa: BLE001 -- telemetry must never fail the collection
+        pass
+
+
+def _probe_ids(found: list[int], fetched: list[int]) -> None:
+    if _PROBE is not None:
+        _PROBE["found"], _PROBE["fetched"] = list(found), list(fetched)
 
 
 def acrobat_version_aliases(version: str) -> tuple[str, ...]:
@@ -940,7 +972,9 @@ def _algolia_search(creds: dict[str, str], query: str, errors: list[dict[str, An
         data = _request_json(url, headers=headers, data=body)
     except Exception as exc:  # noqa: BLE001
         errors.append({"source_url": url, "reason": f"adobe_algolia_search_failed:{getattr(exc, 'reason', type(exc).__name__)}"})
+        _probe_query(None)  # probe-telemetry
         return []
+    _probe_query(data)  # probe-telemetry
     hits = data.get("hits") if isinstance(data, dict) else None
     return [h for h in hits if isinstance(h, dict)] if isinstance(hits, list) else []
 
@@ -1021,6 +1055,7 @@ def adobe_community_algolia_search_candidates(
     (e.g. 26.001.21529, released May 1, whose May 12/15 Pro reports are >45 days old). Reports
     dated before the release date are still rejected -- both here and, authoritatively, by the
     source_date gate in row_from_candidate."""
+    _probe_begin()  # probe-telemetry
     creds = _algolia_credentials(errors)
     if not creds:
         return []
@@ -1044,6 +1079,7 @@ def adobe_community_algolia_search_candidates(
                 seen_ids.add(tid)
                 (opening if _opening_post_matched(hit) else other).append(tid)
     topic_ids = (opening + other)[:MAX_TOPICS_PER_RECORD]
+    _probe_ids(opening + other, topic_ids)  # probe-telemetry
     if not topic_ids:
         return []
     candidates: list[dict[str, Any]] = []
@@ -1490,9 +1526,49 @@ class AdobeAcrobatCollector(ProductCollector):
                                 revisit_bound_days=days, freshness_window_days=thresholds.max_age_days)
             except Exception as exc:  # noqa: BLE001 -- telemetry must never fail the collection
                 event["coverage_state_error"] = type(exc).__name__
+        event.update(self._probe_fields())  # probe-telemetry
         rb.emit("acrobat_coverage", product_id=self.product_id, **event)
         self.last_coverage = event
         return event
+
+    # --- the zero-request probe (lib/acrobat_probe) ------------------------------------------------
+    def _probe_seen(self, record: PatchRecord) -> tuple[frozenset[int], frozenset[int]]:
+        """Topic ids already read for this record's identity: (stored evidence rows, counted or not;
+        rejection-ledger entries). The evidence index is built once per run, at the first record that
+        needs it, before that record writes anything; the ledger is written only after the collectors."""
+        from lib import acrobat_probe as ap  # noqa: PLC0415
+        from lib import rejection_ledger  # noqa: PLC0415
+        from .base import load_evidence  # noqa: PLC0415
+        if getattr(self, "_probe_evidence_index", None) is None:
+            self._probe_evidence_index = ap.ids_from_file(EVIDENCE_PATH, ACROBAT_PRODUCT_IDS, load_evidence)
+        ledger = ap.ids_from_file(rejection_ledger.LEDGER_PATH, ACROBAT_PRODUCT_IDS, rejection_ledger.load)
+        key = (self.product_id, str(record.update_version or "").strip())
+        return self._probe_evidence_index.get(key, frozenset()), ledger.get(key, frozenset())
+
+    def _probe_record(self, record: PatchRecord) -> None:
+        """Turn what the record's primary search returned into its probe row. Never raises."""
+        global _PROBE
+        probe, _PROBE = _PROBE, None
+        if probe is None:
+            return
+        try:
+            from lib import acrobat_probe as ap  # noqa: PLC0415
+            found, fetched = probe.get("found") or [], probe.get("fetched") or []
+            evidence, ledger = self._probe_seen(record) if (found or fetched) else (frozenset(), frozenset())
+            self._probes.append(ap.record_probe(record.update_version, probe.get("nbhits") or [], found, fetched,
+                                                evidence, ledger))
+        except Exception as exc:  # noqa: BLE001 -- telemetry must never fail the collection
+            self._probe_error = type(exc).__name__
+
+    def _probe_fields(self) -> dict[str, Any]:
+        try:
+            from lib import acrobat_probe as ap  # noqa: PLC0415
+            fields = ap.run_fields(list(getattr(self, "_probes", None) or ()), MAX_ALGOLIA_HITS_PER_QUERY)
+        except Exception as exc:  # noqa: BLE001 -- telemetry must never fail the collection
+            return {"probe_error": type(exc).__name__}
+        if getattr(self, "_probe_error", None):
+            fields["probe_error"] = self._probe_error
+        return fields
 
     def _collect_records(self, records: Any, context: CollectorContext, captured_at: str, budget: Any,
                          results: list[dict[str, Any]], *, cap: int | None = None,
@@ -1500,6 +1576,7 @@ class AdobeAcrobatCollector(ProductCollector):
         global _PAUSE_DUE
         from lib import acrobat_rotation as rot  # noqa: PLC0415
         self._stop_reason, self._pauses, self._paused_seconds = "complete", 0, 0.0
+        self._probes, self._probe_error, self._probe_evidence_index = [], None, None  # probe-telemetry
         # One tracked-build list for the whole run, read when the first candidate needs it.
         tracked_versions = TrackedVersionsForRun()
         for record in records:
@@ -1542,12 +1619,15 @@ class AdobeAcrobatCollector(ProductCollector):
                 self._paused_seconds += _pause_between_records(pause, budget)
                 self._pauses += 1
                 _PAUSE_DUE = False
+            _probe_reset()  # probe-telemetry
             try:
                 accepted, rejected, method_health = self.collect_for_record(
                     record, context, captured_at, tracked_versions=tracked_versions)
             finally:
                 # A record that reached Adobe makes the next one wait, whichever product it belongs to.
                 _PAUSE_DUE = _adobe_requests_sent() > sent
+            # Before this record's own evidence is written, so its new rows never read as "seen".
+            self._probe_record(record)  # probe-telemetry
             result: dict[str, Any] = {
                 "product_id": self.product_id,
                 "version": record.update_version,

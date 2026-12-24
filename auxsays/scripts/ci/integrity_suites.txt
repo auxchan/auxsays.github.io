@@ -1222,8 +1222,16 @@ auxsays/scripts/tests/test_acrobat_parse_once.py = 32
 # Reader too), never after the last or a record that sent nothing, never past the budget; a recording
 # sleeps for real and a replay does not; other hosts' requests are not counted as Adobe's; a ceiling set
 # below one record's cost still lets one record through; the ceiling is cleared after every collect.
-# Fourteen source mutants each fail their guard.
-auxsays/scripts/tests/test_acrobat_request_ceiling.py = 35
+# Fourteen source mutants each fail their guard. The zero-request probe: with every probe line stripped
+# the collector sends the same requests (host, URL, body, order) with the same pauses and stops.
+auxsays/scripts/tests/test_acrobat_request_ceiling.py = 37
+# --- Acrobat: the zero-request probe on the coverage line ----------------------------------------------
+# From responses already received: each query's nbHits, distinct topic ids per record, fetched ids already
+# read for the identity (stored evidence, counted or not, or the rejection ledger) and unseen ids, for Pro
+# and Reader; a probe-free control sends the same requests and returns the same results; a broken store
+# never fails the run; DELIVERED_RUNS_PER_DAY is read only by the coverage line and changes nothing else.
+# Six probe mutants each fail their guard; the checkout's _data is untouched.
+auxsays/scripts/tests/test_acrobat_probe_telemetry.py = 25
 
 # --- Acrobat build roles, multi-build attribution, collection-gate misses ----------------
 # A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a
@@ -1385,8 +1393,9 @@ auxsays/scripts/tests/test_lockbox_disclosure_scan.py = 97
 # itself past 270 job minutes, prints only status lines and seconds, writes one summary line and deletes
 # the recording even when it fails; the workflow keeps it report-only, capped at its budget plus five
 # minutes inside the job's cap, scheduled-only, skipped on a cancelled run, uncached, unuploaded, with no
-# lockbox environment or secret in any scheduled workflow.
-auxsays/scripts/tests/test_lockbox_capture_replay.py = 50
+# lockbox environment or secret in any scheduled workflow. The Acrobat zero-request probe: the run with the
+# probe stripped sends the same requests (URL, body, order) and writes the same files.
+auxsays/scripts/tests/test_lockbox_capture_replay.py = 53
 # --- one off switch per forum source ----------------------------------------------------------------
 # Setting AUXSAYS_SOURCE_OFF_MICROSOFT_LEARN_QNA, _ADOBE_COMMUNITY or _TECH_COMMUNITY to "true" (any
 # case, trimmed; nothing else) stops that source alone at the next run. Under an offline recording

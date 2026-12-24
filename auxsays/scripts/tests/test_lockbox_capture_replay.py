@@ -27,6 +27,9 @@ The network is refused at the socket in every child.
      not depend on it, run without one).
   J  the step skips itself once the job has used 270 minutes, or without a job start time or a
      complete recording, and prints only the allowed lines; one summary line per run.
+  Z  the Acrobat zero-request probe: the run with every `# probe-telemetry` line stripped from the collector
+     sends the same requests (URL, body, order), prints the same summary and writes the same files; only
+     the probed run states the probe, on both editions' coverage lines.
   L  the workflow: the collect job's cap is 314; the replay step is report-only (continue-on-error),
      capped at 35 minutes (the replay budget plus five, ending inside the job's cap even when it starts at
      the skip), skipped past 270 job minutes, routine cycles only and not on a cancelled run,
@@ -144,7 +147,7 @@ from patch_collectors import runtime_budget as rb
 from lib import rejection_ledger
 
 REAL = {"datetime": datetime, "time": time, "clock": time.monotonic}
-SEEN = {"requests": 0, "headers": [], "originals": True, "sessions": 0, "sleeps": []}
+SEEN = {"requests": 0, "headers": [], "originals": True, "sessions": 0, "sleeps": [], "sequence": []}
 _short_sleep = time.sleep
 
 
@@ -179,6 +182,7 @@ class _Resp:
 
 def _fake_request(url, *, budget, endpoint_family="", headers=None, data=None, method=None, max_bytes=0):
     SEEN["requests"] += 1
+    SEEN["sequence"].append([url, hashlib.sha256(data or b"").hexdigest()])
     SEEN["headers"].extend(str(v) for v in (headers or {}).values())
     if mode.startswith("inert"):  # the products must see the original transport and clocks
         SEEN["originals"] = SEEN["originals"] and rb.bounded_request is _fake_request \
@@ -242,7 +246,8 @@ try:
 finally:
     with open(report, "w", encoding="utf-8") as handle:
         json.dump({"requests": SEEN["requests"], "connects": len(CONNECTS), "headers": SEEN["headers"],
-                   "originals": SEEN["originals"], "sessions": SEEN["sessions"], "sleeps": SEEN["sleeps"]}, handle)
+                   "originals": SEEN["originals"], "sessions": SEEN["sessions"], "sleeps": SEEN["sleeps"],
+                   "sequence": SEEN["sequence"]}, handle)
 sys.exit(rc)
 '''.replace("#<yaml memo>\n", YAML_MEMO)
 
@@ -390,6 +395,22 @@ def strip_hooks(source: str) -> tuple[str, int]:
     return "\n".join(out), removed
 
 
+PROBE_HOOKS = 8
+
+
+def strip_probe(source: str) -> tuple[str, int]:
+    """The Acrobat collector with every `# probe-telemetry` line replaced by `pass` at the same indent."""
+    out, n = [], 0
+    for line in source.splitlines(keepends=True):
+        body = line.rstrip("\r\n")
+        if body.rstrip().endswith("# probe-telemetry"):
+            out.append(body[: len(body) - len(body.lstrip())] + "pass\n")
+            n += 1
+        else:
+            out.append(line)
+    return "".join(out), n
+
+
 def build_tree(root: Path) -> Path:
     from patch_collectors import base  # noqa: PLC0415
     from lib import rejection_ledger  # noqa: PLC0415
@@ -434,6 +455,16 @@ def build_tree(root: Path) -> Path:
     runner.write_bytes(text.encode("utf-8"))
     git(root, "commit", "-qam", "no hooks")
     git(root, "checkout", "-q", "main")
+    # The same tree with the Acrobat collector's zero-request probe stripped, on a branch of its own.
+    collector = aux / "scripts" / "patch_collectors" / "adobe_acrobat_community.py"
+    probe_free, hooks = strip_probe(ps.source_of("patch_collectors/adobe_acrobat_community.py"))
+    git(root, "checkout", "-q", "-b", "noprobe")
+    collector.write_bytes(probe_free.encode("utf-8"))
+    git(root, "commit", "-qam", "no probe")
+    git(root, "checkout", "-q", "main")
+    check(f"S2 the probe-free collector differs from the collector only by its {PROBE_HOOKS} probe lines",
+          hooks == PROBE_HOOKS and not any(line.rstrip().endswith("# probe-telemetry")
+                                           for line in probe_free.splitlines()), str(hooks))
     check("S1 the hook-free runner differs from the runner only by its 5 hook pieces, and names no capture",
           removed == 5 and "capture" not in text and text != source, str(removed))
     return aux
@@ -548,6 +579,7 @@ def collection_runs(work: Path, root: Path, pool: concurrent.futures.Executor) -
         "blank": ("main", "inert_frozen", ""),
         "blank3": ("main", "inert_frozen", "   "),
         "rec_frozen": ("main", "record_frozen", str(work / "capture-frozen")),
+        "noprobe": ("noprobe", "inert_frozen", None),
     }
     trees = {"rec": root}
     for i, name in enumerate(n for n in plan if n != "rec"):
@@ -610,6 +642,34 @@ def inert_checks(runs: dict) -> Run:
               f"{lc.compare_bundles(control.bundle, blank.bundle)} {blank.report}")
     check("I5 the network was never reached", control.report.get("connects") == 0 == unset.report.get("connects"))
     return control
+
+
+def _coverage_lines(stderr: bytes) -> dict[str, dict]:
+    out = {}
+    for line in stderr.decode("utf-8", errors="replace").splitlines():
+        if '"event": "acrobat_coverage"' in line and "[auxsays:runtime] " in line:
+            event = json.loads(line.split("[auxsays:runtime] ", 1)[1])
+            out[event.get("product_id")] = event
+    return out
+
+
+def probe_checks(runs: dict) -> None:
+    section("Z  the Acrobat zero-request probe adds no request")
+    probed, stripped = runs["unset"].result(), runs["noprobe"].result()
+    same_files = [part for part in probed.bundle if part[0] != "stderr"] == \
+        [part for part in stripped.bundle if part[0] != "stderr"]
+    check("Z1 without the probe lines the run sends the same requests (URL, body, order), exits the same, prints "
+          "the same summary and writes the same files",
+          stripped.rc == probed.rc == 0 and probed.report.get("sequence") == stripped.report.get("sequence")
+          and len(probed.report.get("sequence") or []) == probed.report.get("requests", 0) > 0 and same_files,
+          f"{probed.report.get('requests')} vs {stripped.report.get('requests')} files={same_files}")
+    on, off = _coverage_lines(probed.stderr), _coverage_lines(stripped.stderr)
+    check("Z2 the probed run states the probe on both editions' coverage lines (one per record attempted); the "
+          "stripped run on neither",
+          set(on) == set(off) == {PRO, READER}
+          and all(e.get("probe_records") == e.get("records_attempted") > 0 for e in on.values())
+          and all("probe_records" not in e for e in off.values()),
+          str({p: (e.get("probe_records"), e.get("records_attempted")) for p, e in on.items()}))
 
 
 def record_checks(work: Path, root: Path, control: Run, runs: dict, head: str, status_before: str,
@@ -962,6 +1022,7 @@ def main() -> int:
             time.sleep(1.1)  # the replays run at a later second than the recording: an unfrozen clock would show
             replays = start_replays(work, root, work / "capture", pool)
             control = inert_checks(runs)
+            probe_checks(runs)
             capture = record_checks(work, root, control, runs, head, status_before, replays)
             fault_checks(replays)
             harness_checks(work, root, capture, replays)

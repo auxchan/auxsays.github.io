@@ -22,6 +22,10 @@ for these collectors is a slow, polite rate, raised only with their approval (30
   P  the pause: between records and not after the last; 60 s each; also between the last Pro record and the
      first Reader record; not after a record that never reached Adobe; never slept past the budget (the walk
      ends instead); a recording sleeps for real and a replay does not.
+  T  the zero-request probe (lib/acrobat_probe): the collector with every `# probe-telemetry` line stripped
+     sends the same requests (count, host, URL, body, order) with the same pauses and stops for the same
+     reasons, Pro then Reader, rotation and targeted, for 5-, 4- and 1-request records and the retired
+     methods; only the probed run states the probe.
   M  mutants: each change that would break one of the above fails its check.
 
 Offline: synthetic records, a stub transport, no file written outside a temporary directory, no real sleep.
@@ -50,6 +54,7 @@ if str(_SCRIPTS) not in sys.path:
 
 from lib import acrobat_rotation as rot  # noqa: E402
 from lib import lockbox_capture as lc  # noqa: E402
+from lib import rejection_ledger  # noqa: E402
 from lib.production_sources import source_of  # noqa: E402
 from patch_collectors import adobe_acrobat_community as ac  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
@@ -63,6 +68,7 @@ NOW = datetime(2026, 12, 16, 12, 0, tzinfo=timezone.utc)
 CAPTURED = "2026-12-16T12:00:00Z"
 CEILING = 40
 LOG: list[tuple[str, object]] = []  # ("req", host) / ("sleep", seconds) / ("record", version), in order
+FULL: list[tuple[str, str]] = []  # every request's URL and body, in order (part T)
 COST: dict[str, str] = {}  # version -> "hits" (5 requests) / "nohits" (4) / "badtoken" (1)
 CURRENT = {"version": ""}
 REAL_SLEEP = time.sleep
@@ -122,6 +128,7 @@ class _Resp:
 
 def _transport(url, *, budget, endpoint_family="", headers=None, data=None, method=None, max_bytes=0):
     LOG.append(("req", urllib.parse.urlsplit(url).netloc))
+    FULL.append((url, data.decode() if isinstance(data, bytes) else str(data)))
     cost = COST.get(CURRENT["version"], "hits")
     if "searchToken" in url:
         if cost == "badtoken":
@@ -199,6 +206,7 @@ class Harness:
         self._set(m, "EVIDENCE_PATH", self.tmp / "no-evidence.yml")
         self._set(m, "TIER2_PATH", self.tmp / "no-t2.yml")
         self._set(m, "TIER3_PATH", self.tmp / "no-t3.yml")
+        self._set(rejection_ledger, "LEDGER_PATH", self.tmp / "no-ledger.yml")
         if self.fake_time:
             self._set(m, "time", _Time())
         real_for_record = m.AdobeAcrobatCollector.collect_for_record
@@ -520,6 +528,68 @@ def part_l(tmp: Path, module=ac, capture=lc) -> dict:
     return out
 
 
+# ============================================================================ T. the probe adds no request
+def _strip_probe(source: str) -> tuple[str, int]:
+    out, n = [], 0
+    for line in source.splitlines(keepends=True):
+        body = line.rstrip("\r\n")
+        if body.rstrip().endswith("# probe-telemetry"):
+            out.append(body[: len(body) - len(body.lstrip())] + "pass\n")
+            n += 1
+        else:
+            out.append(line)
+    return "".join(out), n
+
+
+def _probe_walks(module, tmp: Path) -> dict:
+    """The ceiling's walks, one after another: every request (host, URL, body), pause and record, in order."""
+    LOG.clear()
+    FULL.clear()
+    stops = []
+    rng = random.Random(20261223)
+    plan = [(synthetic(P, 30, "hits"), P, None), (synthetic(R, 30, "nohits"), R, None)]
+    for _ in range(8):
+        records = synthetic(P, 12, "hits")
+        for r in records:
+            COST[r.update_version] = rng.choice(("hits", "hits", "nohits", "badtoken"))
+        plan.append((records, P, None))
+    targeted = synthetic(R, 12, "hits")
+    plan.append((targeted, R, {r.update_version for r in targeted}))
+    for records, pid, target in plan:
+        with Harness(module, records, tmp=tmp) as h:
+            collector, _results = h.collect(pid, _Ctx(target_versions=target))
+        event = collector.last_coverage
+        stops.append((event["stop_reason"], event["adobe_requests_total"], event["records_attempted"],
+                      event.get("probe_records")))
+    os.environ["AUXSAYS_ACROBAT_RETIRED_METHODS"] = "1"
+    try:
+        with Harness(module, synthetic(P, 30, "hits"), tmp=tmp) as h:
+            collector, _results = h.collect(P)
+        stops.append((collector.last_coverage["stop_reason"], collector.last_coverage["adobe_requests_total"],
+                      collector.last_coverage["records_attempted"], collector.last_coverage.get("probe_records")))
+    finally:
+        os.environ.pop("AUXSAYS_ACROBAT_RETIRED_METHODS", None)
+    return {"log": list(LOG), "full": list(FULL), "stops": stops}
+
+
+def part_t(tmp: Path) -> None:
+    print("\n-- T. the zero-request probe adds no request --")
+    stripped, hooks = _strip_probe(source_of("patch_collectors/adobe_acrobat_community.py"))
+    control = _load_variant("patch_collectors._ceiling_noprobe", stripped)
+    on, off = _probe_walks(ac, tmp), _probe_walks(control, tmp)
+    check(f"T1 with its {hooks} probe lines stripped the collector sends the same requests (count, host, URL, body, "
+          f"order: {len(on['full'])}) with the same pauses, under the ceiling, for 5-, 4- and 1-request records, the "
+          "retired methods, Pro then Reader, rotation and targeted",
+          hooks == 8 and on["log"] == off["log"] and on["full"] == off["full"] and len(on["full"]) > 0
+          and all(sent <= CEILING for _r, sent, _n, _p in on["stops"]),
+          f"{len(on['full'])} vs {len(off['full'])}")
+    check("T2 ...and every walk stops for the same reason after the same records and Adobe requests, while only the "
+          "probed collector states the probe (one probe per record attempted)",
+          [s[:3] for s in on["stops"]] == [s[:3] for s in off["stops"]]
+          and all(p == n for _r, _s, n, p in on["stops"]) and all(p is None for *_x, p in off["stops"]),
+          f"{on['stops'][:3]} {off['stops'][:3]}")
+
+
 # ============================================================================ M. mutants
 def part_m(tmp: Path) -> None:
     print("\n-- M. mutants each fail their check --")
@@ -621,6 +691,7 @@ def run() -> int:
         part_q(tmp)
         part_p(tmp)
         part_l(tmp)
+        part_t(tmp)
         part_m(tmp)
     print(f"\n({time.monotonic() - started:.1f} s)")
     total = _PASS + _FAIL
