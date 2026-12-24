@@ -18,8 +18,8 @@ update_version: Claude Sonnet 5.6 and Claude Opus 5.6 now available in AI Gatewa
 update_logo_text: NET
 update_published_at: '2026-12-21T00:00:00Z'
 update_last_checked: '2026-12-21T22:26:20Z'
-source_last_checked: '2026-12-24T07:41:07Z'
-official_body_last_checked: '2026-12-24T07:41:07Z'
+source_last_checked: '2026-12-24T11:46:19Z'
+official_body_last_checked: '2026-12-24T11:46:19Z'
 record_last_updated: '2026-12-22T03:21:10Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -72,11 +72,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-23T04:31:01Z'
-  url: https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-23T10:12:45Z'
   url: https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/
   status: captured-from-official-html
@@ -93,6 +88,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-24T07:41:07Z'
+  url: https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-24T11:46:19Z'
   url: https://www.netlify.com/changelog/claude-sonnet-5-6-opus-5-6-ai-gateway-agent-runners/
   status: captured-from-official-html
   body_captured: true
