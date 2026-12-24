@@ -1228,10 +1228,12 @@ auxsays/scripts/tests/test_acrobat_request_ceiling.py = 37
 # --- Acrobat: the zero-request probe on the coverage line ----------------------------------------------
 # From responses already received: each query's nbHits, distinct topic ids per record, fetched ids already
 # read for the identity (stored evidence, counted or not, or the rejection ledger) and unseen ids, for Pro
-# and Reader; a probe-free control sends the same requests and returns the same results; a broken store
-# never fails the run; DELIVERED_RUNS_PER_DAY is read only by the coverage line and changes nothing else.
-# Six probe mutants each fail their guard; the checkout's _data is untouched.
-auxsays/scripts/tests/test_acrobat_probe_telemetry.py = 25
+# and Reader; fetched ids dropped before any gate (pre-release, no usable topic) are stated and never read
+# as new; a version probed twice keeps both entries; a probe-free control sends the same requests and
+# returns the same results; a broken store never fails the run; DELIVERED_RUNS_PER_DAY is read only by the
+# coverage line and changes nothing else. Nine probe mutants each fail their guard; the checkout's _data
+# is untouched.
+auxsays/scripts/tests/test_acrobat_probe_telemetry.py = 30
 
 # --- Acrobat build roles, multi-build attribution, collection-gate misses ----------------
 # A report named 26.001.21691 as the build that WORKED (spelled 26.1.21691) and counted against it; a

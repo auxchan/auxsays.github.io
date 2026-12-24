@@ -580,7 +580,7 @@ def part_t(tmp: Path) -> None:
     check(f"T1 with its {hooks} probe lines stripped the collector sends the same requests (count, host, URL, body, "
           f"order: {len(on['full'])}) with the same pauses, under the ceiling, for 5-, 4- and 1-request records, the "
           "retired methods, Pro then Reader, rotation and targeted",
-          hooks == 8 and on["log"] == off["log"] and on["full"] == off["full"] and len(on["full"]) > 0
+          hooks == 10 and on["log"] == off["log"] and on["full"] == off["full"] and len(on["full"]) > 0
           and all(sent <= CEILING for _r, sent, _n, _p in on["stops"]),
           f"{len(on['full'])} vs {len(off['full'])}")
     check("T2 ...and every walk stops for the same reason after the same records and Adobe requests, while only the "

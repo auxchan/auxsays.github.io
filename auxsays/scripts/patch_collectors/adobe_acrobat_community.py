@@ -81,7 +81,7 @@ def _probe_reset() -> None:
 
 def _probe_begin() -> None:
     global _PROBE
-    _PROBE = {"nbhits": [], "found": [], "fetched": []}
+    _PROBE = {"nbhits": [], "found": [], "fetched": [], "evaluated": [], "prerelease": []}
 
 
 def _probe_query(data: Any) -> None:
@@ -97,6 +97,19 @@ def _probe_query(data: Any) -> None:
 def _probe_ids(found: list[int], fetched: list[int]) -> None:
     if _PROBE is not None:
         _PROBE["found"], _PROBE["fetched"] = list(found), list(fetched)
+
+
+def _probe_topic(topic: Any, kind: str) -> None:
+    """One fetched topic's fate before acceptance: "evaluated" (handed to the gates) or "prerelease" (its
+    opening post predates the release, dropped here). A fetched id in neither had no usable topic."""
+    try:
+        if _PROBE is not None:
+            from lib.acrobat_probe import topic_id_of  # noqa: PLC0415
+            tid = topic_id_of(topic)
+            if tid is not None:
+                _PROBE[kind].append(tid)
+    except Exception:  # noqa: BLE001 -- telemetry must never fail the collection
+        pass
 
 
 def acrobat_version_aliases(version: str) -> tuple[str, ...]:
@@ -1096,7 +1109,9 @@ def adobe_community_algolia_search_candidates(
         # candidates are dropped here to avoid processing them; the same rule is re-applied
         # authoritatively by the source_date gate in row_from_candidate.
         if release_lower_bound and candidate.get("source_date") and date_part(candidate["source_date"]) < release_lower_bound:
+            _probe_topic(topic, "prerelease")  # probe-telemetry
             continue
+        _probe_topic(topic, "evaluated")  # probe-telemetry
         candidates.append(candidate)
     return candidates
 
@@ -1556,7 +1571,8 @@ class AdobeAcrobatCollector(ProductCollector):
             found, fetched = probe.get("found") or [], probe.get("fetched") or []
             evidence, ledger = self._probe_seen(record) if (found or fetched) else (frozenset(), frozenset())
             self._probes.append(ap.record_probe(record.update_version, probe.get("nbhits") or [], found, fetched,
-                                                evidence, ledger))
+                                                evidence, ledger, evaluated=probe.get("evaluated") or [],
+                                                prerelease=probe.get("prerelease") or []))
         except Exception as exc:  # noqa: BLE001 -- telemetry must never fail the collection
             self._probe_error = type(exc).__name__
 

@@ -20,6 +20,21 @@ it sends nothing, changes no order, no cap and no gate. Per record:
                           (counted or not) or a rejection_ledger.yml entry for the same identity
   unseen_ids_available    ids in the hits received that are in neither store
   unseen_ids_fetched      fetched ids that are in neither store
+  fetched_ids_dropped_prerelease  fetched ids whose opening post predates the release: dropped before any
+                          gate, so never an evidence row or a ledger entry, and re-fetched on every visit
+  fetched_ids_without_topic       fetched ids that reached no gate otherwise: getTopics returned nothing for
+                          them (or failed), the topic had no URL or text, or its URL repeated another's
+  unseen_ids_fetched_evaluated    unseen fetched ids that were handed to the gates: the new reports a visit
+                          actually reads
+  known_ids_in_fetched    fetched ids already seen OR dropped as pre-release (an opening-post date never
+                          moves, so such an id can never be a report for this record)
+
+READING IT (the B2 GO/STOP test). "Fetched ids already read" is `known_ids_in_fetched_total` over
+`probe_fetched_ids_total`, not `seen_ids_in_fetched_total`: a reply-only match on an old thread is fetched
+on every visit, dropped before the gates and stored nowhere, so `unseen_ids_fetched` counts it as new every
+time. The unseen ids a visit really reads are `unseen_ids_fetched_evaluated`. `unseen_ids_available` covers
+ids past the fetch cut too, whose topics were never fetched, so it cannot leave out their pre-release drops:
+read it as an upper bound.
 
 A topic id is the trailing number of the inSided topic URL (community.adobe.com/questions-9/<slug>-1561796),
 the same id the search returns as `id` and getTopics answers with as `id` + `url`.
@@ -99,6 +114,18 @@ def ids_from_file(path: Path, product_ids: Iterable[str], loader: Any) -> dict[t
     return _FILE_CACHE[key]
 
 
+def topic_id_of(topic: Any) -> int | None:
+    """The id of one getTopics record: its `id` (int or digit string), else the id in its `url`."""
+    if not isinstance(topic, Mapping):
+        return None
+    raw = topic.get("id")
+    if isinstance(raw, int) and not isinstance(raw, bool):
+        return raw
+    if isinstance(raw, str) and raw.isdigit():
+        return int(raw)
+    return topic_id_from_url(topic.get("url"))
+
+
 def nbhits_of(data: Any) -> int | None:
     """Algolia's `nbHits` from one query response, or None when it is absent or not a count."""
     if not isinstance(data, Mapping):
@@ -110,11 +137,14 @@ def nbhits_of(data: Any) -> int | None:
 
 
 def record_probe(version: str, nbhits: Sequence[int | None], found: Sequence[int], fetched: Sequence[int],
-                 evidence_seen: frozenset[int] | set[int], ledger_seen: frozenset[int] | set[int]) -> dict[str, Any]:
-    """One record's probe, from what its search returned and the two seen sets for its identity."""
+                 evidence_seen: frozenset[int] | set[int], ledger_seen: frozenset[int] | set[int], *,
+                 evaluated: Iterable[int] = (), prerelease: Iterable[int] = ()) -> dict[str, Any]:
+    """One record's probe, from what its search returned, what became of each fetched topic (handed to the
+    gates, or dropped as pre-release) and the two seen sets for its identity."""
     found_u = list(dict.fromkeys(found))
     fetched_u = list(dict.fromkeys(fetched))
     seen = set(evidence_seen) | set(ledger_seen)
+    evaluated_s, prerelease_s = set(evaluated), set(prerelease) - set(evaluated)
     return {
         "version": str(version),
         "nbhits": [n if isinstance(n, int) and not isinstance(n, bool) else None for n in nbhits],
@@ -125,21 +155,31 @@ def record_probe(version: str, nbhits: Sequence[int | None], found: Sequence[int
         "seen_ids_in_fetched_ledger_only": sum(1 for t in fetched_u if t in ledger_seen and t not in evidence_seen),
         "unseen_ids_available": sum(1 for t in found_u if t not in seen),
         "unseen_ids_fetched": sum(1 for t in fetched_u if t not in seen),
+        "fetched_ids_dropped_prerelease": sum(1 for t in fetched_u if t in prerelease_s),
+        "fetched_ids_without_topic": sum(1 for t in fetched_u if t not in evaluated_s and t not in prerelease_s),
+        "unseen_ids_fetched_evaluated": sum(1 for t in fetched_u if t not in seen and t in evaluated_s),
+        "known_ids_in_fetched": sum(1 for t in fetched_u if t in seen or t in prerelease_s),
     }
 
 
 def run_fields(probes: Sequence[Mapping[str, Any]], hits_per_page: int) -> dict[str, Any]:
     """The run-level fields for the `acrobat_coverage` line. Every value is a scalar or a flat
-    {str: int} map, the only shapes runtime_budget.emit logs."""
+    {str: int} map, the only shapes runtime_budget.emit logs. Per-record maps are keyed by version; a
+    version probed twice in one edition-run keeps both entries (the second as `<version>~2`)."""
     by_query: dict[str, int] = {}
     per_record: dict[str, dict[str, int]] = {name: {} for name in (
         "probe_unique_ids", "probe_fetched_ids", "seen_ids_in_fetched", "unseen_ids_available",
-        "unseen_ids_fetched")}
+        "unseen_ids_fetched", "fetched_ids_dropped_prerelease", "fetched_ids_without_topic",
+        "known_ids_in_fetched")}
+    visits: dict[str, int] = {}
     stated: list[int] = []
     missing = 0
     over_page = 0
     for probe in probes:
         version = str(probe.get("version") or "")
+        visits[version] = visits.get(version, 0) + 1
+        if visits[version] > 1:
+            version = f"{version}~{visits[version]}"
         values = list(probe.get("nbhits") or ())
         for i, n in enumerate(values, start=1):
             if n is None:
@@ -151,7 +191,8 @@ def run_fields(probes: Sequence[Mapping[str, Any]], hits_per_page: int) -> dict[
             over_page += 1
         per_record["probe_unique_ids"][version] = int(probe.get("unique_ids") or 0)
         per_record["probe_fetched_ids"][version] = int(probe.get("fetched_ids") or 0)
-        for name in ("seen_ids_in_fetched", "unseen_ids_available", "unseen_ids_fetched"):
+        for name in ("seen_ids_in_fetched", "unseen_ids_available", "unseen_ids_fetched",
+                     "fetched_ids_dropped_prerelease", "fetched_ids_without_topic", "known_ids_in_fetched"):
             per_record[name][version] = int(probe.get(name) or 0)
     fields: dict[str, Any] = {
         "probe_records": len(probes),
@@ -163,7 +204,9 @@ def run_fields(probes: Sequence[Mapping[str, Any]], hits_per_page: int) -> dict[
         **per_record,
     }
     for name in ("unique_ids", "fetched_ids", "seen_ids_in_fetched", "seen_ids_in_fetched_evidence",
-                 "seen_ids_in_fetched_ledger_only", "unseen_ids_available", "unseen_ids_fetched"):
+                 "seen_ids_in_fetched_ledger_only", "unseen_ids_available", "unseen_ids_fetched",
+                 "fetched_ids_dropped_prerelease", "fetched_ids_without_topic", "unseen_ids_fetched_evaluated",
+                 "known_ids_in_fetched"):
         total = sum(int(p.get(name) or 0) for p in probes)
-        fields[f"{name}_total" if name.startswith(("seen", "unseen")) else f"probe_{name}_total"] = total
+        fields[f"probe_{name}_total" if name in ("unique_ids", "fetched_ids") else f"{name}_total"] = total
     return fields

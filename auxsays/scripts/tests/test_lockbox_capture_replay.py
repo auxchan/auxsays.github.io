@@ -395,7 +395,7 @@ def strip_hooks(source: str) -> tuple[str, int]:
     return "\n".join(out), removed
 
 
-PROBE_HOOKS = 8
+PROBE_HOOKS = 10
 
 
 def strip_probe(source: str) -> tuple[str, int]:

@@ -467,12 +467,12 @@ def part_s() -> None:
           all(isinstance(rot.revisit_bound_runs(199, c), int) for c in range(1, 11))
           and [rot.revisit_bound_runs(199, c) for c in (1, 2, 3, 10)] == [199, 195, 195, 25])
     # The stated design limit, on synthetic sizes (never the live corpus, which grows).
-    # At the delivered cadence (3.7 runs a day since 2026-12-23; it was 2.0, which put the limit at 237).
+    # At the delivered cadence (3.6 runs a day since 2026-12-23; it was 2.0, which put the limit at 237).
     d199 = rot.revisit_bound_days(rot.revisit_bound_runs(199, 10), rot.DELIVERED_RUNS_PER_DAY)
     d450 = rot.revisit_bound_days(rot.revisit_bound_runs(450, 10), rot.DELIVERED_RUNS_PER_DAY)
     check(f"S9 design limit: 199 records -> {d199} days, inside 14; 450 records -> {d450} days, outside",
           d199 < 14 < d450)
-    # 400 records at the walk the 40-request ceiling allows (8 a run): 66 runs, about 17.8 days.
+    # 400 records at the walk the 40-request ceiling allows (8 a run): 66 runs, about 18.3 days.
     big = synthetic(P, 400)
     with _Patched(ac__generated_records=lambda pid, tv=None, include_archived=False: list(big),
                   ac__load_method_health=lambda path=None: [], ac___now=lambda: NOW,

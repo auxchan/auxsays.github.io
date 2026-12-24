@@ -4,15 +4,17 @@
 On the `acrobat_coverage` line each edition-run now states, from responses the collector already received:
 each query's Algolia `nbHits`, the distinct topic ids per record, the ids fetched, how many fetched ids were
 already read for that (product_id, version) -- a stored evidence row, counted or not, or a rejection-ledger
-entry -- and how many ids in the hits received are unseen. It sends nothing and changes nothing else.
+entry -- how many ids in the hits received are unseen, and how many fetched ids never reached a gate
+(dropped as pre-release, or no usable topic). It sends nothing and changes nothing else.
 
   U  the pure helpers (lib/acrobat_probe): topic id from an inSided URL (never a /t5 or foreign URL);
      ids grouped by identity; one record's numbers; run fields are only the shapes the log keeps; a file
-     is parsed once per state and again after it changes.
+     is parsed once per state and again after it changes; a version probed twice keeps both entries.
   T  the collector, Pro and Reader: the logged line carries the probe with the exact numbers the stub's
      hits and the two seen stores imply; another product's or version's rows and /t5 URLs are not "seen";
      a response with no nbHits and a failed query are stated as such; a broken store sets `probe_error`
-     and the run's results are unchanged.
+     and the run's results are unchanged; a fetched topic dropped as pre-release or with no usable topic
+     is stated as such and is "known" (pre-release) or not, never "evaluated".
   Q  the probe adds no request: the collector with every `# probe-telemetry` line stripped sends the same
      requests (count, URL, body, order), pauses the same and returns the same results, Pro then Reader,
      rotation and targeted, dry and write.
@@ -72,7 +74,7 @@ P, R = ac.PRO_ID, ac.READER_ID
 NOW = datetime(2026, 12, 23, 12, 0, tzinfo=timezone.utc)
 CAPTURED = "2026-12-23T12:00:00Z"
 MARK = "# probe-telemetry"
-HOOKS = 8
+HOOKS = 10
 PROBE_KEYS = ("probe_records", "probe_nbhits_by_query", "seen_ids_in_fetched", "unseen_ids_available",
               "probe_unique_ids", "probe_fetched_ids", "seen_ids_in_fetched_total", "unseen_ids_available_total")
 
@@ -166,9 +168,14 @@ class _Resp:
 class Transport:
     """Logs every request (URL and body, in order) and answers like the inSided/Algolia endpoints."""
 
-    def __init__(self, *, fail_query: tuple[str, int] | None = None, topics: bool = False) -> None:
+    def __init__(self, *, fail_query: tuple[str, int] | None = None, topics: bool = False,
+                 prerelease: frozenset[int] = frozenset(), missing: frozenset[int] = frozenset(),
+                 unusable: frozenset[int] = frozenset()) -> None:
         self.log: list[tuple[str, str]] = []
         self.fail_query, self.topics = fail_query, topics
+        # getTopics: ids whose opening post predates every release, ids it does not answer for, ids it
+        # answers with no URL.
+        self.prerelease, self.missing, self.unusable = prerelease, missing, unusable
 
     def __call__(self, url, *, budget, endpoint_family="", headers=None, data=None, method=None, max_bytes=0):
         self.log.append((url, data.decode() if isinstance(data, bytes) else str(data)))
@@ -194,11 +201,14 @@ class Transport:
             ids = [int(v) for k, v in urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query) if k == "topicIds[]"]
             out = []
             for i in ids:
+                if i in self.missing:
+                    continue
                 version = next(v for v in PRO_VERSIONS + READER_VERSIONS if base_id(v) < i <= base_id(v) + 24)
                 edition = "Acrobat Pro" if version in PRO_VERSIONS else "Acrobat Reader"
-                out.append({"id": i, "url": url_for(i), "title": f"{edition} crash",
+                when = "2025-06-01T00:00:00Z" if i in self.prerelease else "2026-12-01T00:00:00Z"
+                out.append({"id": i, "url": "" if i in self.unusable else url_for(i), "title": f"{edition} crash",
                             "firstPost": {"content": f"<p>Adobe {edition} {version} crashes on launch after the "
-                                                     "update.</p>", "creationDate": "2026-12-01T00:00:00Z"}})
+                                                     "update.</p>", "creationDate": when}})
             return _Resp(out)
         raise AssertionError(f"unexpected url {url}")
 
@@ -262,7 +272,9 @@ def expected(pid: str, version: str) -> dict:
               if u.startswith("https://community.adobe.com/questions-")}
     lg_ids = {int(u.rsplit("-", 1)[1]) for u in lg}
     seen = ev_ids | lg_ids
+    # The T1 stub's getTopics answers nothing: every fetched id reached no gate.
     return {"unique_ids": len(found), "fetched_ids": len(fetched),
+            "fetched_ids_without_topic": len(fetched), "known_ids_in_fetched": sum(t in seen for t in fetched),
             "seen_ids_in_fetched": sum(t in seen for t in fetched),
             "seen_ids_in_fetched_evidence": sum(t in ev_ids for t in fetched),
             "seen_ids_in_fetched_ledger_only": sum(t in lg_ids and t not in ev_ids for t in fetched),
@@ -376,12 +388,16 @@ def part_u(tmp: Path) -> None:
     b0, b1 = base_id(v0), base_id(v1)
     check("U2 ids are grouped by (product_id, version), counted or not, for the named products only",
           idx == {(P, v0): frozenset({b0 + 1, b0 + 2, b0 + 21}), (P, v1): frozenset({b0 + 4, b1 + 10})}, str(idx))
-    one = ap.record_probe(v0, [25, None, 8], list(range(1, 11)) + [3], list(range(1, 7)), {1, 2}, {2, 3, 9})
+    one = ap.record_probe(v0, [25, None, 8], list(range(1, 11)) + [3], list(range(1, 7)), {1, 2}, {2, 3, 9},
+                          evaluated=[1, 2, 3, 4], prerelease=[5])
     check("U3 one record: fetched 1-6 with evidence {1,2} and ledger {2,3,9} -> seen 3 (evidence 2, ledger only 1), "
-          "unseen 6 of the 10 distinct ids received, 3 of the fetched",
+          "unseen 6 of the 10 distinct ids received, 3 of the fetched; 1-4 evaluated, 5 pre-release, 6 no topic "
+          "-> 1 unseen evaluated, 4 known",
           one == {"version": v0, "nbhits": [25, None, 8], "unique_ids": 10, "fetched_ids": 6,
                   "seen_ids_in_fetched": 3, "seen_ids_in_fetched_evidence": 2, "seen_ids_in_fetched_ledger_only": 1,
-                  "unseen_ids_available": 6, "unseen_ids_fetched": 3}, str(one))
+                  "unseen_ids_available": 6, "unseen_ids_fetched": 3, "fetched_ids_dropped_prerelease": 1,
+                  "fetched_ids_without_topic": 1, "unseen_ids_fetched_evaluated": 1, "known_ids_in_fetched": 4},
+          str(one))
     two = ap.record_probe(v1, [3, 2, 1], [7], [7], set(), set())
     fields = ap.run_fields([one, two], 8)
     shapes_ok = all(isinstance(v, (str, int, float, bool)) or v is None
@@ -401,7 +417,17 @@ def part_u(tmp: Path) -> None:
           and fields["seen_ids_in_fetched"] == {v0: 3, v1: 0} and fields["unseen_ids_available"] == {v0: 6, v1: 1}
           and fields["seen_ids_in_fetched_total"] == 3 and fields["unseen_ids_fetched_total"] == 4
           and fields["probe_fetched_ids_total"] == 7 and fields["probe_unique_ids_total"] == 11
-          and fields["seen_ids_in_fetched_ledger_only_total"] == 1, json.dumps(fields)[:600])
+          and fields["seen_ids_in_fetched_ledger_only_total"] == 1
+          and fields["fetched_ids_dropped_prerelease"] == {v0: 1, v1: 0}
+          and fields["fetched_ids_without_topic"] == {v0: 1, v1: 1} and fields["known_ids_in_fetched"] == {v0: 4, v1: 0}
+          and fields["fetched_ids_dropped_prerelease_total"] == 1 and fields["fetched_ids_without_topic_total"] == 2
+          and fields["unseen_ids_fetched_evaluated_total"] == 1 and fields["known_ids_in_fetched_total"] == 4,
+          json.dumps(fields)[:600])
+    twice = ap.run_fields([one, ap.record_probe(v0, [9, 9, 9], [1, 2], [1, 2], set(), set())], 8)
+    check("U6 a version probed twice in one edition-run keeps both entries (the second as <version>~2)",
+          twice["probe_fetched_ids"] == {v0: 6, f"{v0}~2": 2}
+          and twice["probe_nbhits_by_query"].get(f"{v0}~2#1") == 9 and twice["probe_nbhits_by_query"].get(f"{v0}#1") == 25
+          and twice["probe_records"] == 2 and twice["probe_fetched_ids_total"] == 8, json.dumps(twice)[:400])
     calls = []
 
     def loader(path):
@@ -435,7 +461,10 @@ def part_t(tmp: Path) -> None:
         stated = [n for n in NBHITS[pid] if n is not None]
         ok = (line.get("probe_records") == len(versions) == len(results)
               and all(line.get(k) == {v: want[v][k] for v in versions}
-                      for k in ("seen_ids_in_fetched", "unseen_ids_available", "unseen_ids_fetched"))
+                      for k in ("seen_ids_in_fetched", "unseen_ids_available", "unseen_ids_fetched",
+                                "fetched_ids_without_topic", "known_ids_in_fetched"))
+              and line.get("fetched_ids_dropped_prerelease") == {v: 0 for v in versions}
+              and line.get("unseen_ids_fetched_evaluated_total") == 0
               and line.get("probe_unique_ids") == {v: 24 for v in versions}
               and line.get("probe_fetched_ids") == {v: 20 for v in versions}
               and line.get("probe_nbhits_by_query") == {f"{v}#{q}": n for v in versions
@@ -491,6 +520,30 @@ def part_t(tmp: Path) -> None:
           and lw.get("seen_ids_in_fetched") == line.get("seen_ids_in_fetched")
           and lw.get("unseen_ids_available") == line.get("unseen_ids_available"),
           f"added={added} {lw.get('seen_ids_in_fetched')} {line.get('seen_ids_in_fetched')}")
+    t7 = _t7(tmp, ac)
+    check("T7 fetched ids dropped before any gate are stated, never read as new: Pro v0 fetches 20 -- 2 pre-release "
+          "(known), 1 not answered + 1 with no URL (no topic), 16 evaluated, of them 13 unseen; 5 known; the other "
+          "records are all evaluated", t7 == T7_WANT, json.dumps(t7))
+
+
+T7_WANT = {"fetched_ids_dropped_prerelease": {PRO_VERSIONS[0]: 2, PRO_VERSIONS[1]: 0, PRO_VERSIONS[2]: 0},
+           "fetched_ids_without_topic": {PRO_VERSIONS[0]: 2, PRO_VERSIONS[1]: 0, PRO_VERSIONS[2]: 0},
+           "known_ids_in_fetched": {PRO_VERSIONS[0]: 5, PRO_VERSIONS[1]: 2, PRO_VERSIONS[2]: 0},
+           "unseen_ids_fetched": {PRO_VERSIONS[0]: 17, PRO_VERSIONS[1]: 18, PRO_VERSIONS[2]: 20},
+           "unseen_ids_fetched_evaluated_total": 13 + 18 + 20, "known_ids_in_fetched_total": 7,
+           "fetched_ids_dropped_prerelease_total": 2, "fetched_ids_without_topic_total": 2}
+
+
+def _t7(tmp: Path, module) -> dict:
+    """Pro, dry: v0's getTopics drops b0+3 and b0+8 as pre-release, leaves out b0+9 and has no URL for b0+10."""
+    b0 = base_id(PRO_VERSIONS[0])
+    ev, lg = write_fixtures(tmp, f"t7-{id(module)}")
+    transport = Transport(topics=True, prerelease=frozenset({b0 + 3, b0 + 8}), missing=frozenset({b0 + 9}),
+                          unusable=frozenset({b0 + 10}))
+    with Harness(module, tmp, ev, lg, transport) as h:
+        _c, _r, lines = h.collect(P)
+    line = lines[0] if lines else {}
+    return {k: line.get(k) for k in T7_WANT}
 
 
 # ============================================================================ Q. no request added
@@ -591,8 +644,8 @@ def part_d(tmp: Path) -> None:
           != runs[saved][2].get("revisit_bound_days_at_delivered_cadence"))
     event = runs[saved][2]
     check(f"D3 at the delivered cadence ({saved}/day, measured 2026-12-23) a 223-record edition at the 40-request "
-          "ceiling (37 runs) states 10.0 days and does not warn; at the old 2.0 it said 18.5 and warned",
-          event.get("revisit_bound_runs") == 37 and event.get("revisit_bound_days_at_delivered_cadence") == 10.0
+          "ceiling (37 runs) states 10.3 days and does not warn; at the old 2.0 it said 18.5 and warned",
+          event.get("revisit_bound_runs") == 37 and event.get("revisit_bound_days_at_delivered_cadence") == 10.3
           and "warning" not in event and runs[2.0][2].get("warning") == "revisit_bound_exceeds_freshness_window"
           and runs[2.0][2].get("revisit_bound_days_at_delivered_cadence") == 18.5,
           str({k: event.get(k) for k in ("revisit_bound_runs", "revisit_bound_days_at_delivered_cadence", "warning")}))
@@ -656,6 +709,23 @@ def part_m(tmp: Path) -> None:
         ok6 = bool(lines) and lines[0].get("seen_ids_in_fetched") != good.get("seen_ids_in_fetched")
     check("M6 the probe read after the record's own rows are written: caught by T6 (its own new rows read as seen)",
           ok6)
+    m7 = mutant("patch_collectors/adobe_acrobat_community.py", "patch_collectors",
+                '            _probe_topic(topic, "prerelease")  # probe-telemetry\n', "")
+    t7 = _t7(tmp, m7) if m7 else T7_WANT
+    check("M7 pre-release drops not recorded: caught by T7 (v0 pre-release 2 -> 0, no topic 2 -> 4, known 5 -> 3)",
+          m7 is not None and t7["fetched_ids_dropped_prerelease"][PRO_VERSIONS[0]] == 0
+          and t7["fetched_ids_without_topic"][PRO_VERSIONS[0]] == 4 and t7["known_ids_in_fetched"][PRO_VERSIONS[0]] == 3)
+    m8 = mutant("patch_collectors/adobe_acrobat_community.py", "patch_collectors",
+                '        _probe_topic(topic, "evaluated")  # probe-telemetry\n', "")
+    t7 = _t7(tmp, m8) if m8 else T7_WANT
+    check("M8 evaluated topics not recorded: caught by T7 (every non-pre-release fetched id reads as no topic, "
+          "0 unseen evaluated)", m8 is not None and t7["unseen_ids_fetched_evaluated_total"] == 0
+          and t7["fetched_ids_without_topic"][PRO_VERSIONS[1]] == 20)
+    m9 = mutant("lib/acrobat_probe.py", "lib", '            version = f"{version}~{visits[version]}"\n', "            pass\n")
+    twice = (m9.run_fields([m9.record_probe("1", [], [1], [1], set(), set()),
+                            m9.record_probe("1", [], [2, 3], [2, 3], set(), set())], 8) if m9 else {})
+    check("M9 a version probed twice overwrites its own entry: caught by U6", m9 is not None
+          and twice.get("probe_fetched_ids") == {"1": 2})
 
 
 def _data_state() -> dict[str, str]:
