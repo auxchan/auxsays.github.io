@@ -1,15 +1,16 @@
 """Vendor action notices on GitHub changelog pages (lib/vendor_action_notice + the patch layout).
 
-WHAT WAS MISSING. GitHub's changelog announces deprecations, retirements, removals and breaking changes
-as ordinary entries ("Claude Sonnet 4 deprecated", "GitHub Actions: macOS 14 runner image retirement").
+WHAT WAS MISSING. GitHub's changelog announces deprecations, retirements, removals, breaking changes and
+dated required changes as ordinary entries ("Claude Sonnet 4 deprecated", "GitHub Actions: macOS 14 runner image retirement").
 AUXSAYS stores each as an official-only page, and the page said nothing a reader who has to act would
 notice. The page now carries a short notice, in our words, linking the vendor's entry.
 
 WHAT IS PINNED HERE.
   [G] the grammar's positive forms: every title shape it was written from is flagged with its kind;
   [N] the negative guards: titles that use the words WITHOUT announcing an action are never flagged
-      (undeprecate, "no longer deprecated", a retirement postponed or cancelled, "deprecated API now
-      faster", feature headlines about deprecations, questions), and words left out on purpose stay out;
+      (undeprecate, "no longer deprecated", "isn't being retired", "will not happen", a retirement
+      postponed, cancelled or called off, a limit or banner lifted, "deprecated API now faster", feature
+      headlines about deprecations, questions), and words left out on purpose (an undated mandate) stay out;
   [P] the projection: GitHub only, the vendor's own changelog link only, one row per permalink, every
       missing piece fails closed to no row; over the committed corpus the invariants hold (no live count
       is pinned, so a data push cannot turn this suite red);
@@ -95,6 +96,11 @@ FLAGGED = [
     ("GitHub Models is no longer available to new customers", van.REMOVAL),
     ("Node 20 is no longer available in GitHub Actions", van.REMOVAL),
     ("Upcoming breaking changes for npm v12", van.BREAKING),
+    ("pull_request_target blocked by default December 2", van.REQUIRED),
+    ("pull_request_target enforcement begins December 2", van.REQUIRED),
+    ("Push protection enforced by default starting January 5, 2027", van.REQUIRED),
+    ("Rate limits enforced by default January 5", van.REQUIRED),  # G5 does not refuse a required change
+    ("Copilot coding agent deprecated", van.DEPRECATION),  # "agent" is not an n't contraction
     ("  Grok Code Fast 1   deprecated. ", van.DEPRECATION),  # whitespace and one trailing period
 ]
 
@@ -114,6 +120,34 @@ INVERSE = [
     "GitHub Classroom no longer deprecated",
     "Node 20 will not be retired",
     "Copilot models are not being deprecated",
+    "Copilot Free isn't being retired",
+    "GitHub Classroom isn't deprecated",
+    "Copilot Chat in GitHub Mobile wasn't retired",
+    "Node 20 aren't being deprecated",
+    "Node 20 hasn't been deprecated",
+    "Selected models haven't been retired",
+    "Node 20 weren\u2019t retired",
+    "Deprecation of GPT-4.1 will not happen",
+    "Retirement of macOS 14 images no longer planned",
+    "Deprecation of SHA-1 is no longer happening",
+    "Retirement of X won't happen",
+    "Retirement of macOS 14 images called off",
+    "Planned deprecation of GitHub Classroom scrapped",
+    "Deprecation of Classic Projects reconsidered",
+    "Removal of the 100-repository limit for Copilot code review",
+    "Removal of rate limits on the GraphQL API",
+    "Retiring the deprecation banner for Actions",
+    "pull_request_target not blocked by default December 2",
+    "pull_request_target won't be blocked by default December 2",
+    "pull_request_target blocked by default December 2 postponed",
+    "pull_request_target enforcement begins December 2 delayed",
+    "pull_request_target no longer blocked by default",
+    "pull_request_target blocked by default",
+    "Workflow approvals required by default may break builds",
+    "Secret scanning blocks Anthropic keys by default",
+    "GitHub Actions: Minimum version enforcement timeline for self-hosted runners",
+    "Dependabot self-hosted runners will require Docker 23+",
+    "GitHub Actions: Upcoming image migrations",
     "Deprecation warnings now shown in Actions logs",
     "Dependabot now flags deprecated packages",
     "Dependabot now supports npm deprecation",
@@ -132,7 +166,6 @@ INVERSE = [
     "Improved detection for withdrawn Dependabot alerts",
     "Bulk migrate branch protections to rulesets for a repository",
     "Enforce GitHub Advanced Security configurations",
-    "pull_request_target blocked by default December 2",
     "New GitHub Apps and OAuth apps require expiring user tokens",
     "Deprecated",
     "",
@@ -155,11 +188,12 @@ def section_g_grammar() -> None:
     wrong = [(t, k, van.classify(t)) for t, k in FLAGGED if van.classify(t)[0] != k]
     check(f"G1 all {len(FLAGGED)} frozen action titles are flagged with the right kind", not wrong, repr(wrong[:4]))
     forms = {van.classify(t)[1] for t, _k in FLAGGED}
-    check("G2 every positive form P1..P7 is exercised by a frozen title",
+    check("G2 every positive form P1..P9 is exercised by a frozen title",
           forms == {f for f, _rx in van.POSITIVE}, repr(sorted(forms)))
     check("G3 the kind label is our own words for each kind",
           van.LABELS == {van.DEPRECATION: "a deprecation", van.RETIREMENT: "a retirement",
-                         van.REMOVAL: "a removal", van.BREAKING: "a breaking change"})
+                         van.REMOVAL: "a removal", van.BREAKING: "a breaking change",
+                         van.REQUIRED: "a required change"})
     check("G4 matching is case-insensitive",
           van.classify("UPCOMING DEPRECATION OF GPT-4.1")[0] == van.DEPRECATION
           and van.classify("claude sonnet 4 DEPRECATED")[0] == van.DEPRECATION)
@@ -176,12 +210,25 @@ def section_n_negative() -> None:
     # Each guard is load-bearing on its own: the probe matches a positive form, and only the guard refuses it.
     guarded = {
         "G1": ["GitHub Classroom no longer deprecated", "Node 20 will not be retired",
-               "Copilot models are not being deprecated"],
+               "Copilot models are not being deprecated", "Copilot Free isn't being retired",
+               "GitHub Classroom isn't deprecated", "Copilot Chat in GitHub Mobile wasn't retired",
+               "Node 20 aren't being deprecated", "Node 20 hasn't been deprecated",
+               "Selected models haven't been retired", "Node 20 weren\u2019t retired",
+               "Deprecation of GPT-4.1 will not happen", "Retirement of macOS 14 images no longer planned",
+               "Deprecation of SHA-1 is no longer happening", "Retirement of X won't happen",
+               "pull_request_target not blocked by default December 2",
+               "pull_request_target won't be blocked by default December 2"],
         "G2": ["Retirement of the macOS 13 runner image postponed", "Retirement of GitHub Classroom cancelled",
                "Deprecation of GPT-4.1 canceled", "Upcoming deprecation of Grok Code Fast 1 delayed",
-               "Sunset of SHA-1 in HTTPS paused", "Deprecation of Node 20 reversed"],
+               "Sunset of SHA-1 in HTTPS paused", "Deprecation of Node 20 reversed",
+               "Retirement of macOS 14 images called off", "Planned deprecation of GitHub Classroom scrapped",
+               "Deprecation of Classic Projects reconsidered",
+               "Postponed: pull_request_target blocked by default December 2",
+               "Delayed: pull_request_target enforcement begins December 2"],
         "G3": ["Upcoming deprecation of Node 20?"],
         "G4": ["Dependabot now supports npm deprecation", "Improved API deprecation"],
+        "G5": ["Removal of the 100-repository limit for Copilot code review",
+               "Removal of rate limits on the GraphQL API", "Retiring the deprecation banner for Actions"],
     }
     bad = [(gid, t, van.positive(t), van.classify(t)) for gid, ts in guarded.items() for t in ts
            if not (van.positive(t)[0] and van.classify(t) == ("", gid))]
@@ -197,11 +244,20 @@ def section_n_negative() -> None:
           repr([(t, van.positive(t)) for t in structural if van.positive(t) != ("", "")]))
     out_of_grammar = ["Bulk migrate branch protections to rulesets for a repository",
                       "Enforce GitHub Advanced Security configurations",
-                      "pull_request_target blocked by default December 2"]
-    check("N4 require / enforce / migrate / blocked are not in the grammar (fail closed)",
-          all(van.positive(t) == ("", "") for t in out_of_grammar))
+                      "pull_request_target blocked by default",
+                      "Workflow approvals required by default may break builds",
+                      "GitHub Actions: Minimum version enforcement timeline for self-hosted runners",
+                      "Dependabot self-hosted runners will require Docker 23+",
+                      "GitHub Actions: Upcoming image migrations"]
+    check("N4 require / enforce / migrate, and a mandate without a strict date, are not in the grammar "
+          "(fail closed)", all(van.positive(t) == ("", "") for t in out_of_grammar),
+          repr([(t, van.positive(t)) for t in out_of_grammar if van.positive(t) != ("", "")]))
     check("N5 the undeprecate guard does not depend on word boundaries inside the word",
           van.classify("Legacy search API undeprecated") == ("", "G1"))
+    check("N6 G5 (a limit or warning lifted) refuses only the taking-away kinds, never a required change",
+          van.guard("Rate limits enforced by default January 5", van.REQUIRED) == ""
+          and van.guard("Removal of rate limits on the GraphQL API", van.REMOVAL) == "G5"
+          and van.GUARD_KINDS == {"G5": van.TAKING_AWAY} and van.REQUIRED not in van.TAKING_AWAY)
 
 
 def section_p_projection() -> None:
@@ -288,9 +344,10 @@ def section_b_builder() -> None:
                                "--root", str(broken), "--output", str(out2)],
                               cwd=_REPO, capture_output=True, text=True, env=env, timeout=120)
         doc2 = yaml.safe_load(out2.read_text(encoding="utf-8")) if out2.exists() else {}
-        check("B3 a failure writes an EMPTY projection carrying the error, warns, and exits 0",
+        check("B3 a failure writes an EMPTY projection carrying the error, warns naming the file, and exits 0",
               run2.returncode == 0 and (doc2 or {}).get("pages") == {} and (doc2 or {}).get("error")
-              and "::warning::" in run2.stdout, (run2.stdout + run2.stderr)[-400:])
+              and "::warning::" in run2.stdout and "2026-12-01-broken.md" in run2.stdout,
+              (run2.stdout + run2.stderr)[-400:])
 
 
 def _imports(script_rel: str) -> set[str]:
@@ -442,10 +499,10 @@ def section_r_render() -> None:
           not errors and all(a == b for a, b in pairs),
           errors[:1] or next((f"{a[-300:]!r} != {b[-300:]!r}" for a, b in pairs if a != b), ""))
     loud, loud_before = out[2 * len(quiet)], out[2 * len(quiet) + 1]
-    expected = ('<p><strong>Vendor action notice.</strong> GitHub announced a deprecation on 2026-11-30: '
+    expected = ("<p><strong>Vendor action notice.</strong> GitHub's changelog announces a deprecation: "
                 '<a href="https://github.blog/changelog/2026-11-30-claude-sonnet-4-deprecated">Claude Sonnet 4 '
-                'deprecated ↗</a>. Check whether it affects your setup. Official vendor context; not a community '
-                'report and not part of the verdict.</p>')
+                'deprecated ↗</a> (posted Nov 30, 2026). Check whether it affects your setup. Official vendor '
+                'context; not a community report and not part of the verdict.</p>')
     check("R2 a flagged GitHub page prints the notice, in our words, with the vendor's link and title",
           expected in loud and 'class="update-evidence-freshness-notice update-vendor-action-notice"' in loud,
           loud[-700:])
@@ -456,7 +513,8 @@ def section_r_render() -> None:
     nasty_out = out[-1]
     check("R4 the vendor title is escaped, and a row without a date states none",
           "&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt; &amp; API deprecated" in nasty_out
-          and "<script>" not in nasty_out and "announced a deprecation:" in nasty_out, nasty_out[-500:])
+          and "<script>" not in nasty_out and "announces a deprecation:" in nasty_out
+          and "(posted" not in nasty_out, nasty_out[-500:])
     check("R5 the notice says it is not a community report and not part of the verdict",
           "not a community report and not part of the verdict" in loud and "report count" not in loud.lower())
 

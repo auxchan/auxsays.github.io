@@ -2,7 +2,7 @@
 """Write the vendor action notice projection for the patch page, at deploy time.
 
 `_layouts/aux-update.html` prints a GitHub changelog page's vendor action notice (a deprecation,
-retirement, removal or breaking change the vendor's entry title announces) only from the row this
+retirement, removal, breaking change or dated required change the vendor's entry title announces) only from the row this
 script writes to `_data/vendor_action_notices.yml` under the page's permalink. See
 lib/vendor_action_notice for the title grammar and its contract.
 
@@ -43,7 +43,10 @@ AUX = Path(__file__).resolve().parents[1]
 def load_records(root: Path) -> list[dict]:
     records = []
     for path in sorted((root / "updates" / "generated").glob("*.md")):
-        data, _body = load_front_matter_and_body(path)
+        try:
+            data, _body = load_front_matter_and_body(path)
+        except Exception as exc:  # noqa: BLE001 - re-raised with the file named, so the warning says which
+            raise RuntimeError(f"{path.name}: {type(exc).__name__}: {exc}") from exc
         if isinstance(data, dict) and data.get("update_entry") is True:
             records.append(data)
     return records

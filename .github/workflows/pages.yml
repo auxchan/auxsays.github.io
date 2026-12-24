@@ -187,7 +187,7 @@ jobs:
           --summary "$GITHUB_STEP_SUMMARY"
 
       # Also BEFORE `jekyll build`: the patch layout prints a GitHub changelog page's vendor action notice
-      # (the entry title announces a deprecation, retirement, removal or breaking change;
+      # (the entry title announces a deprecation, retirement, removal, breaking change or dated required change;
       # lib/vendor_action_notice) only from this file. It reads stored titles and links, never a verdict,
       # count or evidence file, and nothing but that notice reads it. On any failure it writes an empty
       # projection and exits 0 with a ::warning::, so no page prints a notice.

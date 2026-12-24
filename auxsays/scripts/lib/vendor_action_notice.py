@@ -13,13 +13,15 @@ lib/verdict_projection or lib/evidence_overview imports this module. In this rel
 GitHub product only (`APPLIES_TO`); every other product gets no row, so its pages are byte-identical.
 
 THE GRAMMAR (whole title, case-insensitive, whitespace collapsed, one trailing period dropped).
-A title is flagged only if it matches one POSITIVE form and no NEGATIVE guard. Kinds, and the only
-words that carry them:
+A title is flagged only if it matches one POSITIVE form and no NEGATIVE guard that applies to its kind.
+Kinds, and the only words that carry them:
     deprecation      deprecation / deprecating / deprecated
     retirement       retirement / retiring / retired / sunset / sunsetting / closing down / shutting down
     removal          removal / "no longer available" / "no longer supported"
     breaking change  breaking change(s)
-POSITIVE forms (P1..P7), with the stored titles they were written from:
+    required change  blocked / enforced / required / disabled "by default" + a DATE, or
+                     "enforcement begins|starts|takes effect" + a DATE (a dated mandate; nothing undated)
+POSITIVE forms (P1..P9), with the stored titles they were written from:
     P1 lead noun      [upcoming|planned|scheduled] <noun> of <X>        "Upcoming deprecation of GPT-4.1",
                                                                          "Removal of code_scanning_upload field ..."
     P2 notice label   <noun> notice: <X>                                  "Deprecation notice: All-platform CodeQL bundle"
@@ -35,25 +37,45 @@ POSITIVE forms (P1..P7), with the stored titles they were written from:
     P6 no longer      <X> is|are no longer available|supported [to|in|for|on <Y>]
                                                                          "Node 20 is no longer available in GitHub Actions"
     P7 breaking       [upcoming|planned] breaking change(s) to|in|for <X> "Upcoming breaking changes for npm v12"
+    P8 dated default  <X> blocked|enforced|required|disabled by default [on|from|starting|beginning|effective]
+                      <strict date>                                     "pull_request_target blocked by default December 2"
+    P9 dated enforcement <X> enforcement begins|starts|takes effect [on] <strict date>
+                                                                         "pull_request_target enforcement begins December 2"
 A <date phrase> is on|by|in|as of|starting|beginning|effective|after + a month name, a digit, or
-early/mid/late + a month name. Nothing else may follow a tail participle or noun: "deprecated API now
-faster" is not P4 (the word must END the title) and not P1 (a participle is not the lead noun).
-NEGATIVE guards (G1..G4), each a title that uses the words WITHOUT announcing an action:
-    G1 inverse        undeprecate; no longer / not / never / will not be + the participle
-                      ("X no longer deprecated", "X will not be retired")
+early/mid/late + a month name. A <strict date> (P8, P9) is a month name, then optionally a day and a
+year, and then the END of the title: "<X> required by default may break builds" is not a date.
+Nothing else may follow a tail participle or noun: "deprecated API now faster" is not P4 (the word must
+END the title) and not P1 (a participle is not the lead noun).
+NEGATIVE guards (G1..G5), each a title that uses the words WITHOUT announcing an action:
+    G1 inverse        undeprecate; no longer / not / never / will not / won't / any n't contraction (isn't,
+                      aren't, wasn't, weren't, hasn't, haven't, doesn't ...), then optionally be / been /
+                      being, then a participle of the grammar (deprecated, retired, removed, sunset,
+                      blocked, enforced, required, disabled) or a word that says the action is off
+                      (happen..., planned, proceed..., going ahead, moving forward)
+                      ("X no longer deprecated", "X isn't being retired", "Deprecation of X will not happen",
+                      "Retirement of X no longer planned")
     G2 rescheduled    postponed, cancelled, canceled, delayed, paused, reversed, reverted, rolled back,
-                      rescinded, withdrawn, extended, on hold ("Retirement of X postponed")
+                      rescinded, withdrawn, extended, on hold, called off, scrapped, abandoned, dropped,
+                      reconsidered, deferred, rescheduled, halted, suspended ("Retirement of X postponed")
     G3 a question     a title ending in "?" ("Upcoming deprecation of Node 20?")
     G4 feature        a feature headline ABOUT deprecations: a third-person verb (supports, adds, shows,
                       displays, detects, flags, surfaces, highlights, tracks, warns, introduces, improves)
                       or a lead improved / better / faster / enhanced / new
                       ("Dependabot now supports npm deprecation", "Improved API deprecation")
-Words NOT in the grammar, on purpose (fail closed): require / enforcement / migrate / migration /
-blocked / disable / removed. Among the stored GitHub titles they mostly name new FEATURES ("Enforce
-GitHub Advanced Security configurations", "Bulk migrate branch protections to rulesets", "Block users
-from comments"), and a title alone cannot tell a mandate from an opt-in; "<X> removed" is as often a
-limit lifted as a feature taken away. "Removing" is excluded as a lead gerund for the same reason
-("Removing friction from ..." is a feature headline).
+    G5 lifted         a limit, restriction, requirement, banner, warning, cap or quota is what goes away:
+                      the reader gains something and has nothing to do ("Removal of rate limits on the
+                      GraphQL API", "Retiring the deprecation banner for Actions"). Applies to the four
+                      taking-away kinds, NOT to a required change ("Rate limits enforced by default
+                      January 5" is a mandate the reader must act on).
+Words NOT in the grammar, on purpose (fail closed): require(s) / migrate / migration / enforce / block /
+removed, and blocked / enforced / required / disabled / enforcement outside P8 and P9. Among the stored
+GitHub titles they mostly name new FEATURES ("Enforce GitHub Advanced Security configurations", "Bulk
+migrate branch protections to rulesets", "Block users from comments"), and a title alone cannot tell a
+mandate from an opt-in unless it carries a date ("New GitHub Apps and OAuth apps require expiring user
+tokens", "Dependabot self-hosted runners will require Docker 23+", "GitHub Actions: Upcoming image
+migrations" stay out: no date, or a feature lead). "<X> removed" is as often a limit lifted as a feature
+taken away. "Removing" is excluded as a lead gerund for the same reason ("Removing friction from ..." is
+a feature headline).
 
 Pure: no I/O, no clock, no network. The deploy-time builder (build_vendor_action_projection.py) reads
 the records and writes the projection the patch layout renders from.
@@ -66,7 +88,7 @@ from typing import Any, Iterable, Mapping
 from urllib.parse import urlparse
 
 SCHEMA_VERSION = 1
-RULE_VERSION = "vendor-action-title-grammar-v1"
+RULE_VERSION = "vendor-action-title-grammar-v2"
 PROJECTION_NAME = "vendor_action_notices.yml"
 
 # Products whose changelog titles this grammar was written from and proven against. Nothing else.
@@ -79,8 +101,11 @@ DEPRECATION = "deprecation"
 RETIREMENT = "retirement"
 REMOVAL = "removal"
 BREAKING = "breaking_change"
+REQUIRED = "required_change"
 LABELS = {DEPRECATION: "a deprecation", RETIREMENT: "a retirement", REMOVAL: "a removal",
-          BREAKING: "a breaking change"}
+          BREAKING: "a breaking change", REQUIRED: "a required change"}
+# The kinds that take something away from the reader; G5 (a limit or warning lifted) refuses only these.
+TAKING_AWAY = frozenset({DEPRECATION, RETIREMENT, REMOVAL, BREAKING})
 
 _NOUN_KIND = {"deprecation": DEPRECATION, "retirement": RETIREMENT, "sunset": RETIREMENT,
               "removal": REMOVAL}
@@ -92,6 +117,9 @@ _MONTH = (r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|
           r"sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)")
 _DATE_TAIL = (rf"(?:\s+(?:on|by|in|as\s+of|starting|beginning|effective|after)\s+"
               rf"(?:(?:early|mid|late)-?\s*)?(?:{_MONTH}\b|\d)[^?]*)?")
+# P8/P9: a month name, optionally a day and a year, and then the END of the title (no free text after it).
+_STRICT_DATE = (r"(?:(?:early|mid|late)-?\s*)?" + _MONTH
+                + r"(?:\s+\d{1,2}(?:st|nd|rd|th)?)?(?:,?\s+\d{4})?")
 _AUX = r"(?:(?:is|are|has\s+been|have\s+been|is\s+being|are\s+being|is\s+now|are\s+now|now|will\s+be)\s+)?"
 
 POSITIVE = (
@@ -106,17 +134,26 @@ POSITIVE = (
     ("P6", re.compile(r"^\S.*?\s+(?:is|are)\s+no\s+longer\s+(?:available|supported)"
                       r"(?:\s+(?:to|in|for|on)\s+[^?]+)?$", re.I)),
     ("P7", re.compile(r"^(?:(?:upcoming|planned)\s+)?breaking\s+changes?\s+(?:to|in|for)\s+\S", re.I)),
+    ("P8", re.compile(r"^\S.*?\s+(?:blocked|enforced|required|disabled)\s+by\s+default\s+"
+                      r"(?:(?:on|from|starting|beginning|effective)\s+)?" + _STRICT_DATE + r"$", re.I)),
+    ("P9", re.compile(r"^\S.*?\s+enforcement\s+(?:begins|starts|takes\s+effect)\s+(?:on\s+)?"
+                      + _STRICT_DATE + r"$", re.I)),
 )
 
 NEGATIVE = (
-    ("G1", re.compile(r"\bun-?deprecat|\b(?:no\s+longer|not|never|will\s+not\s+be|won'?t\s+be)\s+(?:be\s+)?"
-                      r"(?:being\s+)?(?:deprecated|retired|removed|sunset)\b", re.I)),
+    ("G1", re.compile(r"\bun-?deprecat|\b(?:no\s+longer|not|never|will\s+not|won['\u2019]?t|\w+n['\u2019]t)\s+"
+                      r"(?:be\s+|been\s+)?(?:being\s+)?(?:deprecated|retired|removed|sunset|blocked|enforced|"
+                      r"required|disabled|happen\w*|planned|proceed\w*|going\s+ahead|moving\s+forward)\b", re.I)),
     ("G2", re.compile(r"\b(?:postpon\w*|cancel+ed|cancel+ing|cancel+ation|delay(?:ed|s)?|paused|revers(?:ed|al)|"
-                      r"reverted|rolled\s+back|rescind\w*|withdrawn|extended|on\s+hold)\b", re.I)),
+                      r"reverted|rolled\s+back|rescind\w*|withdrawn|extended|on\s+hold|called\s+off|scrapped|"
+                      r"abandoned|dropped|reconsidered|deferred|rescheduled|halted|suspended)\b", re.I)),
     ("G3", re.compile(r"\?\s*$")),
     ("G4", re.compile(r"\b(?:supports|adds|shows|displays|detects|flags|surfaces|highlights|tracks|warns|"
                       r"introduces|improves)\b|^(?:improved|better|faster|enhanced|new)\b", re.I)),
+    ("G5", re.compile(r"\b(?:limits?|restrictions?|requirements?|banners?|warnings?|caps?|quotas?)\b", re.I)),
 )
+# A guard listed here refuses only titles of these kinds; every other guard refuses every kind.
+GUARD_KINDS = {"G5": TAKING_AWAY}
 
 
 def normalise(title: Any) -> str:
@@ -124,10 +161,12 @@ def normalise(title: Any) -> str:
     return text[:-1].rstrip() if text.endswith(".") else text
 
 
-def guard(title: Any) -> str:
-    """The id of the first NEGATIVE guard the title trips, or ''."""
+def guard(title: Any, kind: str = "") -> str:
+    """The id of the first NEGATIVE guard the title trips for this kind ('' = every guard), or ''."""
     text = normalise(title)
     for gid, rx in NEGATIVE:
+        if kind and gid in GUARD_KINDS and kind not in GUARD_KINDS[gid]:
+            continue
         if rx.search(text):
             return gid
     return ""
@@ -140,10 +179,11 @@ def classify(title: Any) -> tuple[str, str]:
     text = normalise(title)
     if not text:
         return "", ""
-    hit = guard(text)
+    kind, form = positive(text)
+    hit = guard(text, kind)
     if hit:
         return "", hit
-    return positive(text)
+    return kind, form
 
 
 def positive(title: Any) -> tuple[str, str]:
@@ -166,6 +206,8 @@ def positive(title: Any) -> tuple[str, str]:
             return REMOVAL, form
         if form == "P7":
             return BREAKING, form
+        if form in ("P8", "P9"):
+            return REQUIRED, form
     return "", ""
 
 
