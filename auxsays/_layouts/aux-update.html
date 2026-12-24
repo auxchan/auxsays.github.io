@@ -1252,7 +1252,9 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         {%- assign t2_build = page.target_build | default: '' -%}
         {%- if page.product_id contains 'acrobat' -%}{%- assign t2_build = page.update_version -%}{%- endif -%}
         {%- capture t2_key %}{{ page.product_id }}|{{ page.update_version }}|{{ t2_build }}{% endcapture -%}
-        {%- assign t2_rows = t2_all | where: "associated_patch_key", t2_key -%}
+        {%- comment -%} Both the key AND the class: a row that is not update_linked never renders here,
+          even if it still carries a patch key. {%- endcomment -%}
+        {%- assign t2_rows = t2_all | where: "associated_patch_key", t2_key | where: "classification", "update_linked" -%}
         {%- assign t2_count = t2_rows | size -%}
         {% if t2_count > 0 %}
         <section class="update-linked-card" aria-label="Update-linked user reports">

@@ -171,7 +171,11 @@ auxsays/scripts/tests/test_davinci_refused_methods_disabled.py = 46
 auxsays/scripts/tests/test_powerpoint_hydration_cap_telemetry.py = 20
 # The PowerPoint open-web lane asks each question once a run and fetches each page once a run (per-query
 # and per-URL run caches); every record's outcome equals an empty-cache run, refusals are replayed.
-auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py = 23
+auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py = 24
+# The Stack Exchange keyless quota: a throttle answer, quota 0 or an exhausted retry ladder stops the run's
+# Stack Exchange calls (a first 429/503 and a bad-parameter 400 do not); backoff honoured; the stop lasts one
+# run; stopped calls are not counted as sent; a blocked lane names its rate limit.
+auxsays/scripts/tests/test_stack_exchange_quota_stop.py = 26
 
 # The two repairs AUX-027 made after a targeted collector dispatch was used to clear the AUX-026
 # health backlog. That was the wrong mechanism -- a full collector dispatch DISCOVERS EVIDENCE --
@@ -186,6 +190,10 @@ auxsays/scripts/tests/test_powerpoint_open_web_request_dedup.py = 23
 # AST, because the module docstring legitimately names the things it must not do.
 auxsays/scripts/tests/test_acrobat_edition_and_health_migration.py = 59
 auxsays/scripts/tests/test_update_linked_tier2.py = 243
+# A Tier-2 row that is not update_linked carries no linkage field: merge_tier2_rows strips the held
+# row's patch key when a re-capture comes back unresolved, write_tier2 strips before writing, and both
+# templates render only update_linked rows. Liquid-gem render of the shipped slices; sockets refused.
+auxsays/scripts/tests/test_tier2_linkage_invariant.py = 40
 # AUX-078: ONE canonical Microsoft Learn Q&A report identity (question id + anchored segment, never the
 # title slug) at every dedup site -- the durable append guard and its write-authority twin, the RSS run
 # dedup, Windows ids and cross-patch claims, Teams fetch/candidate dedup, PowerPoint seen/exclusivity,
@@ -871,7 +879,7 @@ auxsays/scripts/tests/test_acquisition_method_registry.py = 45
 # histories through the real graph and requires identical accepted evidence; test_method_reprobe
 # drives the probe against a simulated source and proves a closed source is never asked;
 # test_vendor_onboarding_playbook drives every playbook step to a failure.
-auxsays/scripts/tests/test_adaptive_method_routing.py = 55
+auxsays/scripts/tests/test_adaptive_method_routing.py = 56
 auxsays/scripts/tests/test_method_reprobe.py = 140
 auxsays/scripts/tests/test_vendor_onboarding_playbook.py = 56
 auxsays/scripts/tests/test_teams_record_cleanup.py = 9
@@ -1405,7 +1413,7 @@ auxsays/scripts/tests/test_adobe_photoshop_adapter.py = 63
 auxsays/scripts/tests/test_adobe_release_notes_adapter.py = 8
 auxsays/scripts/tests/test_blackmagic_support_downloads.py = 19
 auxsays/scripts/tests/test_css_design_tokens.py = 22
-auxsays/scripts/tests/test_davinci_creative_cow_source.py = 23
+auxsays/scripts/tests/test_davinci_creative_cow_source.py = 27
 auxsays/scripts/tests/test_davinci_reddit_source.py = 27
 auxsays/scripts/tests/test_elgato_help_center_adapter.py = 111
 auxsays/scripts/tests/test_failsoft_collection.py = 25

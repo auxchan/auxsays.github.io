@@ -285,6 +285,8 @@ def run() -> int:
             errors=errors, max_requests=4)
     finally:
         se.request_json, se.time.sleep = saved_request, saved_sleep
+        # The storm latches the run-wide stop; clear it so no later check depends on running first.
+        se.reset_stop()
     check("S4.7 a 429 storm cannot exceed the declared request budget",
           len(attempts) <= 4, f"{len(attempts)} attempts against budget 4")
 

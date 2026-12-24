@@ -141,6 +141,16 @@ def search_stack_exchange(query: str) -> list[str]:
 
     urls: list[str] = []
     for site in ("superuser", "stackoverflow"):
+        # The run-wide Stack Exchange stop is checked BEFORE _pace(), which counts a sent request:
+        # a call the stop refuses sends nothing, so it must not appear in "Sent this record".
+        stop = se.stop_state()
+        if stop:
+            # Super User's answer can be the one that set the stop (quota 0): its hits are good
+            # data, so they are kept and only the Stack Overflow call is skipped.
+            if urls:
+                return urls
+            raise se.StackExchangeError(str(stop.get("reason") or "rate_limited"),
+                                        status=stop.get("status"), stopped=True)
         _pace()
         payload = se.request_json(se.search_advanced_url(site, query=query))
         for item in (payload.get("items") or []):
@@ -249,6 +259,7 @@ def build_queries(*, version: str = "", build: str = "", max_queries: int = 12) 
 def discover_urls(queries: list[str], *, errors: list[dict[str, Any]],
                   max_requests: int = 14,
                   cache: dict[tuple[str, str], tuple[str, Any]] | None = None,
+                  skip: set[tuple[str, str]] | None = None,
                   ) -> tuple[list[dict[str, str]], dict[str, Any]]:
     """Run the query set across providers and return canonical, de-duplicated candidate URLs.
 
@@ -264,6 +275,11 @@ def discover_urls(queries: list[str], *, errors: list[dict[str, Any]],
     slots the record used, as before) and its candidate list are exactly what a fresh run would
     produce, and a refusal is replayed into the record's own errors, so its health status still says
     the query was refused. `network_requests` is what was actually sent; `reused` the answered slots.
+
+    `skip` holds (provider, query) pairs the caller does not want asked at all. A skipped pair is not
+    a slot: it uses none of the request budget, sends nothing and records no error. The PowerPoint
+    lane uses it to keep its build/version questions off Stack Exchange, which its own
+    stack_exchange_search lane already asks on the same keyless quota.
     """
     found: dict[str, dict[str, str]] = {}
     telemetry = {"queries": 0, "requests": 0, "raw_results": 0,
@@ -278,6 +294,8 @@ def discover_urls(queries: list[str], *, errors: list[dict[str, Any]],
             break
         telemetry["queries"] += 1
         for provider_name, provider in PROVIDERS:
+            if skip and (provider_name, query) in skip:
+                continue
             if requests_made >= max_requests:
                 break
             requests_made += 1

@@ -972,7 +972,8 @@ SITE = {
     "data": {
         "evidence_method_health": {"methods": []},
         "update_linked_evidence": {"reports": [{
-            "associated_patch_key": KEY, "report_title": "Embed iframes stopped loading",
+            "associated_patch_key": KEY, "classification": "update_linked",
+            "report_title": "Embed iframes stopped loading",
             "source_url": "https://example.test/q/1", "source_family": "Microsoft Q&A",
             "report_date": "2026-08-22", "update_link_reason": "began after an Office update",
             "exact_build_known": False}]},

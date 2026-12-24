@@ -53,6 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[0]))
 import yaml  # noqa: E402
 
 from lib import fail_soft  # noqa: E402
+from lib import tier2_evidence as t2  # noqa: E402
 from lib.patch_identity import patch_key  # noqa: E402
 from lib.source_segments import report_url_key  # noqa: E402
 from patch_collectors import adobe_acrobat_community as acrobat  # noqa: E402
@@ -164,9 +165,13 @@ def load_tier_file(path: Path) -> tuple[dict[str, Any], list[dict[str, Any]]]:
 
 
 def dump_tier_file(doc: dict[str, Any], rows: list[dict[str, Any]]) -> str:
-    """The file as its own writers produce it: header keys first, rows key-sorted, width 100."""
+    """The file as its own writers produce it: header keys first, rows key-sorted, width 100.
+
+    Each kept row goes through the same strip as `write_tier2`, so a row that is not update_linked
+    is written without any linked-only field. This writer only removes rows, so it cannot plant
+    linkage itself; the strip means a rewrite never carries a defective row forward unchanged."""
     payload = {k: v for k, v in doc.items() if k != "reports"}
-    payload["reports"] = [dict(sorted(r.items())) for r in rows]
+    payload["reports"] = [dict(sorted(t2.strip_linkage(r).items())) for r in rows]
     return yaml.safe_dump(payload, sort_keys=False, allow_unicode=True, width=100)
 
 

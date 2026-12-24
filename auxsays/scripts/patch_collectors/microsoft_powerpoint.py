@@ -928,6 +928,8 @@ def reset_symptom_cache() -> None:
     _SYMPTOM_CACHE.clear()
     _OPEN_WEB_QUERY_CACHE.clear()
     _OPEN_WEB_PAGE_CACHE.clear()
+    # The run-wide Stack Exchange stop lasts exactly one run, like these caches.
+    stack_exchange_source.reset_stop()
 
 
 def cached_product_candidates(namespace: str, key_parts: list[str], produce):
@@ -1234,12 +1236,20 @@ def qna_tag_method_status(candidates: list[dict[str, Any]], accepted: list[dict[
 
 def qna_lane_blocked_reason(status: str, errors: list[dict[str, Any]]) -> str | None:
     """blocked_reason for the tag and open-web lanes: a same-origin refusal is named whenever one
-    happened (even beside accepted reports, where the status is partial); otherwise the first error
-    of a blocked lane, exactly as before."""
+    happened (even beside accepted reports, where the status is partial); otherwise, for a blocked
+    lane, its first rate_limited error, or its first error when none was a rate limit."""
     refused = learn_fetch_policy.first_refusal(errors)
     if refused:
         return refused
-    return errors[0].get("reason") if status == "blocked" and errors else None
+    if status != "blocked" or not errors:
+        return None
+    # A lane blocked by a rate limit names the rate limit, even when another error came first (an
+    # http_400 beside the throttle read as a broken request rather than a used-up quota).
+    for error in errors:
+        reason = str(error.get("reason") or "")
+        if "rate_limited" in reason:
+            return reason
+    return errors[0].get("reason")
 
 
 def qna_tag_admitted(enumerated: list[dict[str, Any]], since: str) -> list[dict[str, Any]]:
@@ -1493,8 +1503,17 @@ def run_open_web_method(record: PatchRecord, target: dict[str, Any], context: Co
     # record still walks its own query list, under its own budget, and hydrates its own first
     # OPEN_WEB_MAX_HYDRATIONS URLs, so its candidate list is the one a fresh run would build. A
     # cached refusal is replayed into this record's errors: the status still reports it.
+    #
+    # The build/version questions are NOT sent to Stack Exchange from here: the stack_exchange_search
+    # lane already asks that API for this record's build and version, on the same keyless quota of
+    # about 300 calls a day. Sending near-duplicates from both lanes used the quota up part-way
+    # through a run, and the newest releases (walked last) lost Stack Exchange entirely. Learn is
+    # still asked every question; the product-level questions still go to both providers.
+    identity_skip = {("stack_exchange_search", q) for q in queries
+                     if (build and build in q) or (version and version in q)}
     rows, telemetry = open_web_source.discover_urls(
-        queries, errors=ow_errors, max_requests=OPEN_WEB_MAX_REQUESTS, cache=_OPEN_WEB_QUERY_CACHE)
+        queries, errors=ow_errors, max_requests=OPEN_WEB_MAX_REQUESTS, cache=_OPEN_WEB_QUERY_CACHE,
+        skip=identity_skip)
     telemetry = telemetry or {}
     candidates: list[dict[str, Any]] = []
     pages_fetched = pages_reused = 0
@@ -1507,6 +1526,8 @@ def run_open_web_method(record: PatchRecord, target: dict[str, Any], context: Co
                 outcome = ("page", hydrate_discovered_url(row))
             except Exception as exc:  # noqa: BLE001 - recorded for method health
                 outcome = ("refused", open_web_source.error_reason(exc))
+                if getattr(exc, "stopped", False):
+                    pages_fetched -= 1      # the run-wide Stack Exchange stop sent nothing
             _OPEN_WEB_PAGE_CACHE[url] = outcome
         else:
             pages_reused += 1
