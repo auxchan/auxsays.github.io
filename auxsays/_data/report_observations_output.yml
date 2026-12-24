@@ -4,7 +4,2263 @@
 schema_version: 1
 rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-10T03:22:50Z'
-source_commit: 5d0f0cabfc75a422de8899b0752f280ff8d731b4
-vocabulary: {}
-observations: []
+generated_at: '2026-12-24T05:42:31Z'
+source_commit: 271b1acc85a4f85be942eaaa9fbe91ee6736eeaf
+vocabulary:
+  boot_failure: boot failures or blue-screen stop errors
+  crash: crashes
+  hang_freeze: freezing or hanging
+  install_failure: the installation or update failing
+observations:
+- page: adobe-acrobat-pro|15.008.20082|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.008.20082
+    id: acrobat-15-008-20082-adobe-community-bug-report-https-community-adobe-com-questions-617-error-installing-acrobatpro-dc-with-os-x-10-10-5-479044
+    fp: sha256:ba14b610cd2db083e652c621f09aa119583dd17babc19d4a993d986d5b9cff53
+  - product_id: adobe-acrobat-pro
+    update_version: 15.008.20082
+    id: acrobat-15-008-20082-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-installation-failed-windows-10-1241280
+    fp: sha256:f4eedae963db0c8d316b83c65992bfe4ea0176d3b435fe6cc567cc7616e1ed20
+- page: adobe-acrobat-pro|15.009.20069|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.009.20069
+    id: acrobat-15-009-20069-adobe-community-bug-report-https-community-adobe-com-questions-617-i-can-t-install-the-program-acrobat-dc-in-creative-cloud
+    fp: sha256:c8113feae32f6aa1a0844a8d68c118d1b4da9cc1e23392f04d1e0c817bf0c709
+  - product_id: adobe-acrobat-pro
+    update_version: 15.009.20069
+    id: acrobat-15-009-20069-adobe-community-bug-report-https-community-adobe-com-questions-624-acrobat-dc-fails-to-install-as-part-of-cc-design-tools-2
+    fp: sha256:b190fb2669b5bd8aeda285af6bef55e595607f1cd6ae909d7af470265f90ef89
+- page: adobe-acrobat-pro|15.010.20056|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.010.20056
+    id: acrobat-15-010-20056-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-fails-to-install-from-both-the-cloud-app-and-dire
+    fp: sha256:525782b684f6aa654b78068a2049618cafa9cc5b4be3180560944de7c49404be
+  - product_id: adobe-acrobat-pro
+    update_version: 15.010.20056
+    id: acrobat-15-010-20056-adobe-community-bug-report-https-community-adobe-com-questions-18-installation-acrobat-dc-failed-on-el-capitan-10-11-3-5943
+    fp: sha256:f7d25d40be1978ee9b9211cc55afc36696f441361f683f77b154cd868a360ed2
+  - product_id: adobe-acrobat-pro
+    update_version: 15.010.20056
+    id: acrobat-15-010-20056-adobe-community-bug-report-https-community-adobe-com-questions-617-cannot-install-adobe-acrobat-dc-for-mac-467906
+    fp: sha256:6f5d855959e1414e97e34c299fc224e6896945eb56dba3b8420155144a728fcc
+- page: adobe-acrobat-pro|15.016.20039|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.016.20039
+    id: acrobat-15-016-20039-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-dc-not-installable-on-mac-el-capitan-601019
+    fp: sha256:e382fe31295964c5e665f36c1acfbda4bb722d6fcb54b9757d0a5090628da927
+  - product_id: adobe-acrobat-pro
+    update_version: 15.016.20039
+    id: acrobat-15-016-20039-adobe-community-bug-report-https-community-adobe-com-questions-18-fatal-errors-acrobat-dc-600867
+    fp: sha256:5ad6ea4f75f0983875d74bc83ca1b9729c5147fac8a43abfc8f0e3cd48dbb2df
+- page: adobe-acrobat-pro|15.016.20045|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.016.20045
+    id: acrobat-15-016-20045-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-crashes-when-creating-multi-pdf-s-608223
+    fp: sha256:bf07ae80922bb32e34869b5586206a210dc2de602acdd66c03eb0d0bb712d14a
+  - product_id: adobe-acrobat-pro
+    update_version: 15.016.20045
+    id: acrobat-15-016-20045-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-pro-dc-printing-causes-crashes-and-other-issues-6
+    fp: sha256:44f74365bd36286961239c5366121b81653989addfc16ba4b3f8f95560e3d283
+- page: adobe-acrobat-pro|15.016.20045|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.016.20045
+    id: acrobat-15-016-20045-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-pro-dc-printing-causes-crashes-and-other-issues-6
+    fp: sha256:44f74365bd36286961239c5366121b81653989addfc16ba4b3f8f95560e3d283
+  - product_id: adobe-acrobat-pro
+    update_version: 15.016.20045
+    id: acrobat-15-016-20045-adobe-community-bug-report-https-community-adobe-com-questions-18-freezing-when-highlighting-pdfs-595574
+    fp: sha256:6431088c27ed22e33eddb4573f6de962647fb4c058c328221738a8b5a2e8c768
+- page: adobe-acrobat-pro|15.017.20053|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.017.20053
+    id: acrobat-15-017-20053-adobe-community-bug-report-https-community-adobe-com-questions-18-acrobat-dc-crash-when-open-tracker-598255
+    fp: sha256:4d4e2ac4f6a0b4573ac2be08ea4bcad01ee6b843bc4047924df3d826a3efc96f
+  - product_id: adobe-acrobat-pro
+    update_version: 15.017.20053
+    id: acrobat-15-017-20053-adobe-community-bug-report-https-community-adobe-com-questions-18-out-of-memory-errors-when-creating-pdf-from-entire-websit
+    fp: sha256:e30b491294303425374ae72229abfba997807d956f590905f00db30b48eea722
+- page: adobe-acrobat-pro|15.023.20053|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 15.023.20053
+    id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-617-cannot-install-acrobat-pro-dc-windows-10-545456
+    fp: sha256:a61e63ca827020c4c5f5ed39fa9a6a7d072f6e5db15329695ed3149e25f092b6
+  - product_id: adobe-acrobat-pro
+    update_version: 15.023.20053
+    id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-installation-failure-1299267
+    fp: sha256:60fc24a56f358bbdabbb68046da0827bda5fbc7c5aa45ab16750984d9a09dfab
+  - product_id: adobe-acrobat-pro
+    update_version: 15.023.20053
+    id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-9-i-am-installing-acrobat-pro-dc-on-my-mac-and-when-extracti
+    fp: sha256:e3b0528e387b70772aa38875dcb5005d421f9efc8cb78f0158ae881901eaf27e
+- page: adobe-acrobat-pro|17.009.20044|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20044
+    id: acrobat-17-009-20044-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-reinstall-fails-1304351
+    fp: sha256:01b8582fd420ff4e82178527e554b9ee7f67bcc415e9ded35fa78c828a4d2404
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20044
+    id: acrobat-17-009-20044-adobe-community-bug-report-https-community-adobe-com-questions-9-installation-error-acrobat-dc-pro-new-purchase-fix-or-stan
+    fp: sha256:90d8f5ec14a67f80a05ba4848d21e5b2d03c6effdd8a924268b9759a3ae12186
+- page: adobe-acrobat-pro|17.009.20058|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20058
+    id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-mac-2017-009-20058-constant-crash-corrupted-edi
+    fp: sha256:1cc0cb7ec05f676660274b156d6b4ba74abbcd6a0f9d351867cb34a989d24176
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20058
+    id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-crashes-on-macos-10-12-1308755
+    fp: sha256:198b77f312b4cc09f88af7ad424b20c9ac749a7a4bde8d8b9127b30f6fdd8414
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20058
+    id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-crashing-1310422
+    fp: sha256:d1ed07a15f74147e7e3e98ad8a6786e5c641f45fa5cc6b64c850a007e53633cd
+- page: adobe-acrobat-pro|17.009.20058|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20058
+    id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-anyone-knows-how-to-fix-acrobat-cc-install-1310836
+    fp: sha256:f7005ea8280beb61bb86ec5bfe50ae04db3aedeb2d039fb8a84c88cd056910cf
+  - product_id: adobe-acrobat-pro
+    update_version: 17.009.20058
+    id: acrobat-17-009-20058-adobe-community-bug-report-https-community-adobe-com-questions-9-install-of-acrobat-dc-from-cc-menu-fails-1309404
+    fp: sha256:0dc6138c3667567d095b5490be533bf6fed402ad545623b3ddded8504158119d
+- page: adobe-acrobat-pro|17.012.20098|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 17.012.20098
+    id: acrobat-17-012-20098-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-constantly-crashing-on-mac-1312391
+    fp: sha256:168ebd64ab951445063a82aecb27a3480bc7ad8f9b8fe6530de158334f09f789
+  - product_id: adobe-acrobat-pro
+    update_version: 17.012.20098
+    id: acrobat-17-012-20098-adobe-community-bug-report-https-community-adobe-com-questions-9-document-comparison-issue-acrobat-pro-dc-2017-012-20098-13
+    fp: sha256:660ad082cc2e54e3695deb1daec0f55c43f205364586d98cc22a77c45731ea4f
+- page: adobe-acrobat-pro|18.011.20055|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 18.011.20055
+    id: acrobat-18-011-20055-adobe-community-bug-report-https-community-adobe-com-questions-617-creative-cloud-app-install-error-after-suffering-from-wi
+    fp: sha256:d3ce8350a11ea41951323b415f5737039e4116b01068ad2a4490132a75c79e1a
+  - product_id: adobe-acrobat-pro
+    update_version: 18.011.20055
+    id: acrobat-18-011-20055-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-installation-failure-1303160
+    fp: sha256:e837034f835108c52d0aa040391c6dd14094779b4ef4418581e7d3ae86e4fb51
+  - product_id: adobe-acrobat-pro
+    update_version: 18.011.20055
+    id: acrobat-18-011-20055-adobe-community-bug-report-https-community-adobe-com-questions-9-installation-failed-error-dw071-1229542
+    fp: sha256:2c911d02788b0d761e1ec138eb665018596532d708c7ba37df499a6e315fb491
+- page: adobe-acrobat-pro|19.008.20080|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 19.008.20080
+    id: acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crash-when-moving-between-2-monitors-mac-os-x-moja
+    fp: sha256:584085d1dc62649fc17030b9e7eff5a34be43f63d61838ff56ec1b49073f6d4f
+  - product_id: adobe-acrobat-pro
+    update_version: 19.008.20080
+    id: acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-crashes-when-opening-multiple-files-1233177
+    fp: sha256:cd0884800a8b726cefe47a2580ff1ffd75d5bc45d060555f57982ef890dd25e0
+- page: adobe-acrobat-pro|19.010.20064|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 19.010.20064
+    id: acrobat-19-010-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-pro-freezing-and-crashing-1234048
+    fp: sha256:175cce95384cbe78cd88f11b4bb88fa59de6677bc0e2e8de6fcd436c893eca16
+  - product_id: adobe-acrobat-pro
+    update_version: 19.010.20064
+    id: acrobat-19-010-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-crashes-every-time-i-create-a-new-doc
+    fp: sha256:463b5932eed791438f5b2b22987061ec29504dbc8a57125decf45c825a5b873b
+- page: adobe-acrobat-pro|19.010.20064|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 19.010.20064
+    id: acrobat-19-010-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-19-010-20064-not-responding-1233321
+    fp: sha256:5655d7f98770827d31eed710a9079f2ecda213413a04987417fc72f422270bc7
+  - product_id: adobe-acrobat-pro
+    update_version: 19.010.20064
+    id: acrobat-19-010-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-pro-freezing-and-crashing-1234048
+    fp: sha256:175cce95384cbe78cd88f11b4bb88fa59de6677bc0e2e8de6fcd436c893eca16
+- page: adobe-acrobat-pro|19.012.20034|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 19.012.20034
+    id: acrobat-19-012-20034-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-not-responding-afp-file-share-1237820
+    fp: sha256:2e6eb5cdf328f247282ab7c4f4a9f403817a3f1ff903a525b80c31136af397cc
+  - product_id: adobe-acrobat-pro
+    update_version: 19.012.20034
+    id: acrobat-19-012-20034-adobe-community-bug-report-https-community-adobe-com-questions-9-mac-monterey-adobeacrobat-crash-1278118
+    fp: sha256:2cfa909f95f894a787b200ce3dcc9d74eba1290583790f63292bdfb02661081a
+- page: adobe-acrobat-pro|20.001.30018|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.001.30018
+    id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-crashes-when-saving-with-signature
+    fp: sha256:c53deb758b7ba66a568524fc9f22f2dd702a310a14e3b7b36ffdd079c2af304d
+  - product_id: adobe-acrobat-pro
+    update_version: 20.001.30018
+    id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-crashes-upon-save-after-signature-insertion-1254993
+    fp: sha256:ef7d4e3d76c6f86ef265d246e118ff2a95518efec48106c52f479e1aadf369f3
+- page: adobe-acrobat-pro|20.001.30018|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.001.30018
+    id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-crashes-when-saving-with-signature
+    fp: sha256:c53deb758b7ba66a568524fc9f22f2dd702a310a14e3b7b36ffdd079c2af304d
+  - product_id: adobe-acrobat-pro
+    update_version: 20.001.30018
+    id: acrobat-20-001-30018-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-freezes-completely-when-clicking-on
+    fp: sha256:f53cf50e5d5fc4f3de338ff42ef1db05e5d6f9528b0bd4d4ed7fdd71d6b9893b
+- page: adobe-acrobat-pro|20.001.30020|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.001.30020
+    id: acrobat-20-001-30020-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-2020-crashes-windows-10-by-exhausting-vi
+    fp: sha256:bb67732babb2ae4816856f7d92cb1d0401ba53f64be4c4d9e56cb75ee0d174ff
+  - product_id: adobe-acrobat-pro
+    update_version: 20.001.30020
+    id: acrobat-20-001-30020-adobe-community-bug-report-https-community-adobe-com-questions-9-mac-acrobat-pro-2020-crashes-when-saving-after-signature-1
+    fp: sha256:ea69fe58fd6d33c65e07fa556047053a67b4fcb4b3739729ea226f607ee90630
+- page: adobe-acrobat-pro|20.005.30574|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.005.30574
+    id: acrobat-20-005-30574-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-2020-crash-after-changing-font-or-text-size-12
+    fp: sha256:a7bbf24a0d3e02b2f4e6e63ead2767860b792794ae74900924a64851f75ba112
+  - product_id: adobe-acrobat-pro
+    update_version: 20.005.30574
+    id: acrobat-20-005-30574-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-crashes-when-attempting-to-change-font-1290427
+    fp: sha256:0310ba8400a49c219016194d6c24f8a36c4782e4ab24187a1c0ab5a7b4cef0cd
+- page: adobe-acrobat-pro|20.006.20042|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.006.20042
+    id: acrobat-20-006-20042-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-crashing-when-scanning-document-from-brother-mfc-890
+    fp: sha256:35c786ccebf3e2168562150f3849c427eaf9e1f8aabc0478ec08ae5f71d4f38a
+  - product_id: adobe-acrobat-pro
+    update_version: 20.006.20042
+    id: acrobat-20-006-20042-adobe-community-bug-report-https-community-adobe-com-questions-9-segmentation-fault-i-can-not-open-acrobat-dc-crashes-right
+    fp: sha256:6e7b8b9d2f92cc1db4fd01c0731cede113256e19680a4893b6818748ee9a351a
+- page: adobe-acrobat-pro|20.012.20041|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.012.20041
+    id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-extremely-slow-after-recent-update-1250448
+    fp: sha256:87ea8b009cdcbab3be70350578887bca09966fe19150e4bf5892f087aabd2a18
+  - product_id: adobe-acrobat-pro
+    update_version: 20.012.20041
+    id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-popup-freezes-the-program-1250462
+    fp: sha256:7b995608e8fc58296308eb668249c118a8e59215c2cc7dd88beadd5866f5b63a
+- page: adobe-acrobat-pro|20.012.20043|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.012.20043
+    id: acrobat-20-012-20043-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-dc-continuous-release-version-2020-012-20043-c
+    fp: sha256:009c7cc32543801efb30c41a0965d9ab6f2c112eb1c0ac7f4a138b55fae09140
+  - product_id: adobe-acrobat-pro
+    update_version: 20.012.20043
+    id: acrobat-20-012-20043-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-dc-for-mac-crashes-after-update-to-version-2
+    fp: sha256:59642d0696f1931de6c896c4be567fc4b3009bfc9592d014fbe9a2fb27f53940
+- page: adobe-acrobat-pro|20.013.20064|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.013.20064
+    id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-application-crashes-on-using-split-1254051
+    fp: sha256:80c90bd99ecf81e1fae24cffe8ea2fdffd657611de1260ce7319d1e4d9e88f84
+  - product_id: adobe-acrobat-pro
+    update_version: 20.013.20064
+    id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-latest-upgrade-of-acrobat-pro-makes-internet-explorer-cras
+    fp: sha256:047b34cf642c1b220276bd3ba15fc63ac31e7f95576e93df7cc82719eccae6b6
+- page: adobe-acrobat-pro|20.013.20074|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 20.013.20074
+    id: acrobat-20-013-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-freezes-during-creating-comments-1255710
+    fp: sha256:4eaa920ef2f9b4b1b0427ea6fc11ea5c0720f3e2b9fbc89d03095db9427935e0
+  - product_id: adobe-acrobat-pro
+    update_version: 20.013.20074
+    id: acrobat-20-013-20074-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-pops-up-a-screen-and-freezes-1255179
+    fp: sha256:3732305d24f7bd15b9ad5a9204f67c0b0a3dbdccd2f6bfe10a022f5ba6cbe0c0
+- page: adobe-acrobat-pro|21.001.20155|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 21.001.20155
+    id: acrobat-21-001-20155-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-pro-dc-version-2021-001-20155-crashing-in-macos-big
+    fp: sha256:6e282156bc258e3ca4027b5ebeec14b469788c2839a5abaf127104094915fbef
+  - product_id: adobe-acrobat-pro
+    update_version: 21.001.20155
+    id: acrobat-21-001-20155-adobe-community-bug-report-https-community-adobe-com-questions-9-windows-explorer-crashes-when-selecting-combine-files-in-a
+    fp: sha256:c2f69b250ab059f0af9672d668c4022ee7ed5fa5a958f9109991de0eec2dfb9b
+- page: adobe-acrobat-pro|21.011.20039|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 21.011.20039
+    id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-pro-crashing-on-terminal-server-1268368
+    fp: sha256:5babaaf5b3e493430d73e77939157eff2b93ad0263dc2f78a23582e9eb78a24f
+  - product_id: adobe-acrobat-pro
+    update_version: 21.011.20039
+    id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-standard-64-crashing-2021-011-20039-1266965
+    fp: sha256:091633e12571c9239def2a25cd6fed37992808275180f81df6a7172612197e16
+  - product_id: adobe-acrobat-pro
+    update_version: 21.011.20039
+    id: acrobat-21-011-20039-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-2021-011-20039-crashing-randomly-1268
+    fp: sha256:b32fee05b36e0d2d093e38d86d6a6c23d2b40b41773711259dd1bf2ff9bdb513
+- page: adobe-acrobat-pro|22.001.20085|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 22.001.20085
+    id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-on-launch-mac-m1-max-1269733
+    fp: sha256:86d3a5490b4d075ca675b6192c16b93c671816b18ff5591e3d489ed4ed752a2c
+  - product_id: adobe-acrobat-pro
+    update_version: 22.001.20085
+    id: acrobat-22-001-20085-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-22-001-20085-crashes-when-sending-print-jobs-1
+    fp: sha256:a69f41ec46ed11034a58a44b6936702033919f137382c82dd03cd942fa7e627d
+- page: adobe-acrobat-pro|22.002.20212|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 22.002.20212
+    id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-freezes-when-filling-out-form-1275088
+    fp: sha256:f7191e0a04b4aed66e58bfe9735490c0a588e20bedf4494eddb579ae82b713be
+  - product_id: adobe-acrobat-pro
+    update_version: 22.002.20212
+    id: acrobat-22-002-20212-adobe-community-bug-report-https-community-adobe-com-questions-9-creating-adobe-pdf-progress-bar-freezes-at-70-with-no-erro
+    fp: sha256:997f7bc0164e9804ef95b68faf47417e3e1ec931c116a044ec34adf29565aa0d
+- page: adobe-acrobat-pro|22.003.20258|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 22.003.20258
+    id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-22-003-20258-osx-keeps-crashing-on-start-up-127641
+    fp: sha256:694001c0698707bd27f69e106de22e729f94a97ea3b8347fe3f32ba1b67308f8
+  - product_id: adobe-acrobat-pro
+    update_version: 22.003.20258
+    id: acrobat-22-003-20258-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-com-plug-in-crashing-outlook-1275578
+    fp: sha256:f8d01e87f3671ad46a4a78c80cc8a16f0b03763735ca8ebcefb32d461a3432a0
+- page: adobe-acrobat-pro|23.001.20143|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.001.20143
+    id: acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-23-001-20143-freezes-when-converting-a-jpg-v
+    fp: sha256:f2b946f0851e82e43da13424863ae25aa701fa977a2b3731f1701e0d55881a92
+  - product_id: adobe-acrobat-pro
+    update_version: 23.001.20143
+    id: acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-tools-freeze-when-outlook-is-open-1281610
+    fp: sha256:b1111453e32f51342952eec33d9ad08a248568781723f82c854091f9defb2c8f
+  - product_id: adobe-acrobat-pro
+    update_version: 23.001.20143
+    id: acrobat-23-001-20143-adobe-community-bug-report-https-community-adobe-com-questions-9-application-hangs-when-hovering-over-user-profile-in-acrob
+    fp: sha256:c207b80b57594d0f3d9c20beccc5a7843966156f1b0212488dc0817caf11ca52
+- page: adobe-acrobat-pro|23.003.20201|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.003.20201
+    id: acrobat-23-003-20201-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-64-bit-23-003-20201-keeps-crashing-wh
+    fp: sha256:7fc45f83a9bd0ae83be1ba5d238234cb0648b8f6d283f1d3f2902469bea3e23f
+  - product_id: adobe-acrobat-pro
+    update_version: 23.003.20201
+    id: acrobat-23-003-20201-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-crashes-when-clicking-pdf-links-to-download-other-pd
+    fp: sha256:e48ebf71cb79728207c89c0b1855e980b86430519f8be428af484e6ff9346173
+- page: adobe-acrobat-pro|23.006.20320|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.006.20320
+    id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-closes-crashes-when-ocr-optimize-starts-1285
+    fp: sha256:8121fa9c7d730a9b25c45671886fd0d3e37e52bbb8c23ef532f397815c27dc24
+  - product_id: adobe-acrobat-pro
+    update_version: 23.006.20320
+    id: acrobat-23-006-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-crashes-before-app-can-open-mac-ventura-13-6
+    fp: sha256:c1229b45516820e0dc682bc29da82a330f177cd6aad4e4c29f19d31e15bb3dea
+- page: adobe-acrobat-pro|23.006.20360|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.006.20360
+    id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-crashing-when-exiting-application-1504645
+    fp: sha256:f205d62ed87d8f55b3f73017430278442d6e947cd524520460f2068c0cc6c941
+  - product_id: adobe-acrobat-pro
+    update_version: 23.006.20360
+    id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-18-crashing-of-adobe-acrobat-on-sonoma-14-1-1-609923
+    fp: sha256:92b148db1b99daff7e38ddec6c22e3ad2ede4ff408479fb18886c4a3656489d3
+- page: adobe-acrobat-pro|23.006.20360|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.006.20360
+    id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-12-find-function-doesn-t-work-with-acrobat-23-006-20360-1504
+    fp: sha256:b7f01fd29f0837e6c68aae9061b2c403bb6df02cd8d0cf183cc55e8932ae7cea
+  - product_id: adobe-acrobat-pro
+    update_version: 23.006.20360
+    id: acrobat-23-006-20360-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-v-2023-006-20360-on-macbook-pro-2019-very-lagg
+    fp: sha256:e345d7a2e1d6314313fa81560eca61eb29ba8c22deccefa940b71e877ed208f9
+- page: adobe-acrobat-pro|23.008.20458|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.008.20458
+    id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-ver-2023-008-20458-64-bit-crashes-closes
+    fp: sha256:b466606c0c40852c00b08118c4bfc5b951762d1ea835b212f50247e211e2fc79
+  - product_id: adobe-acrobat-pro
+    update_version: 23.008.20458
+    id: acrobat-23-008-20458-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-crashes-when-printing-on-new-mac-1289299
+    fp: sha256:bf933c3e1824343dc623a08f81c78a9a1303eb17db2046af56a2bcab2c498aa2
+- page: adobe-acrobat-pro|23.008.20533|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 23.008.20533
+    id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-issues-with-opening-adobe-acrobat-dc-and-reader-and-pdfs-o
+    fp: sha256:1f4c7bbc0aa65bd0f1746fe29fd2eba1d2122693bc67ad10f6040ef55387c065
+  - product_id: adobe-acrobat-pro
+    update_version: 23.008.20533
+    id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-9-update-for-generative-ai-beta-will-not-install-constant-me
+    fp: sha256:8a2eb6656d5446bdcf5861524ef16c4de61c0db175f6cdc8b1ecbff766f8c8de
+- page: adobe-acrobat-pro|24.002.20895|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 24.002.20895
+    id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-9-access-violation-crash-when-using-stamps-1294671
+    fp: sha256:b553eadf8a5219434d1da1d4b7295265b90ab16d04be532a14cd1902156e0a33
+  - product_id: adobe-acrobat-pro
+    update_version: 24.002.20895
+    id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-crashes-seconds-after-opening-pdf-1294862
+    fp: sha256:5bfe7b2520089726d438f78de1c5cfe4e1b2fce8cee0eeb516357d9793095651
+  - product_id: adobe-acrobat-pro
+    update_version: 24.002.20895
+    id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-9-highlighting-in-a-large-file-causes-lagging-crash-1294520
+    fp: sha256:d1a307c40354488bd951237e25dbda6224a1c0c4c7fed49a9e30d663654dfadb
+- page: adobe-acrobat-pro|24.002.20933|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 24.002.20933
+    id: acrobat-24-002-20933-adobe-community-bug-report-https-community-adobe-com-questions-35-adobe-sign-crashes-on-macos-14-5-sonoma-20217
+    fp: sha256:c4673ee0d036a15074bf34bab55641df67c83ef2c2658f4946f97b82483993ac
+  - product_id: adobe-acrobat-pro
+    update_version: 24.002.20933
+    id: acrobat-24-002-20933-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-when-i-open-a-pdf-in-the-fill-sign-tool-12
+    fp: sha256:d89ae2aa9168f8cd8fd9dca9cf6ff696134df97869ac2adc91ab024c04ac96ec
+- page: adobe-acrobat-pro|24.003.20180|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 24.003.20180
+    id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-upon-start-up-on-mac-1299185
+    fp: sha256:aa97ff9f988011bf6887579182f04fe3a2d138ae50e93608af8a2753e88660de
+  - product_id: adobe-acrobat-pro
+    update_version: 24.003.20180
+    id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-crashing-when-using-redacting-tool-1298383
+    fp: sha256:9a920a9d7918236f0351d2225e8570d30895eb2861e8a817dd8e8ba1a976fe0d
+  - product_id: adobe-acrobat-pro
+    update_version: 24.003.20180
+    id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-pro-keeps-crashing-when-opening-some-pdfs-1297503
+    fp: sha256:c35b7ed586c65c9fa2288c30b1e63b55b249a717e42ff08d2b49bae02337e69b
+- page: adobe-acrobat-pro|24.004.20272|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 24.004.20272
+    id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-crashes-while-trying-to-open-an-invoice-in-pdf-129
+    fp: sha256:c35f64d87a14382859b724ce64b0788533d7b1c4cd24aa08e0b898e770b88abd
+  - product_id: adobe-acrobat-pro
+    update_version: 24.004.20272
+    id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-crash-and-freezes-1298875
+    fp: sha256:0e1a81e003a2273612c50a064082191cbc20f6b56e8ca94e7b5d062b61b1bd86
+  - product_id: adobe-acrobat-pro
+    update_version: 24.004.20272
+    id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-crashing-when-separating-pdf-tabs-1298869
+    fp: sha256:0a035efd679a22a2d33bc2b9f4087c47a429dc941a09dca4a779526001a58217
+- page: adobe-acrobat-pro|25.001.20577|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20577
+    id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-x64-crashing-when-opening-pdfs-after-25
+    fp: sha256:bb66a4131cd5cdd568a53750fd5e845be565e39b08ecd81170ae65e3254ebd5b
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20577
+    id: acrobat-25-001-20577-adobe-community-bug-report-https-community-adobe-com-questions-9-how-to-troubleshoot-acrobat-not-responding-or-freezing-130
+    fp: sha256:f53637e2693ec99a8a87b08849af65958aa29748e758cc4f4516a49e80147491
+- page: adobe-acrobat-pro|25.001.20630|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20630
+    id: acrobat-25-001-20630-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-64-bit-25-001-20630-keeps-crashing-1304132
+    fp: sha256:380e8be4fd4f9b8a64c469c1adf9d60b091c6233cfd14d9ba0382305792f5219
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20630
+    id: acrobat-25-001-20630-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-distiller-crashes-with-joboptions-containing
+    fp: sha256:e33b7e8ff91648d0a9a2b4a807969905dca7e9d15aa778d94ef6f1aaf1760fbc
+- page: adobe-acrobat-pro|25.001.20997|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20997
+    id: acrobat-25-001-20997-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-crashes-on-launch-on-macos-26-2-apple-silicon
+    fp: sha256:f0a56d97c5006995fa56867b5ec80953883f2435fd4cc91fcf0f022784e654d5
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20997
+    id: acrobat-25-001-20997-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-not-responding-crashing-1620742
+    fp: sha256:3a3f91208e7264d13093022a398ad593a16f0ead4f868eee7c15139e7fbdf821
+  - product_id: adobe-acrobat-pro
+    update_version: 25.001.20997
+    id: acrobat-25-001-20997-adobe-community-bug-report-https-community-adobe-com-questions-9-update-25-001-20997-constantly-crashes-1620723
+    fp: sha256:49b69ed43562b0484acbe444efb7f76735b0789b382b2b7e2df34596a6cda1eb
+- page: adobe-acrobat-pro|26.001.21529|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 26.001.21529
+    id: acrobat-26-001-21529-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-dc-26-001-21529-crashing-with-esignatures-1560885
+    fp: sha256:8951c687c82a35ae1b7cc4774fcada0e393960920dad778b6bb98abdd74e8e00
+  - product_id: adobe-acrobat-pro
+    update_version: 26.001.21529
+    id: acrobat-26-001-21529-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-crashing-when-using-the-fill-sign-option-software-is
+    fp: sha256:72805c5bd7371608ae2800e20fbfe7f70d023512807bad32b301b9dfd5f067f5
+  - product_id: adobe-acrobat-pro
+    update_version: 26.001.21529
+    id: acrobat-26-001-21529-adobe-community-bug-report-https-community-adobe-com-questions-9-e-sign-acrobat-pro-desktop-crashes-every-time-i-try-to-add
+    fp: sha256:2723600e0781521339244f750b5e956594de60a0d4ce64774bd4ce6815d856d6
+- page: adobe-acrobat-pro|26.001.21771|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 26.001.21771
+    id: acrobat-26-001-21771-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-26-001-21771-crashes-access-violation-when-opening
+    fp: sha256:9da9b9522fbdae372ffb62177a07f31b4e9ec55ed4173dcdd3727d2fc5ec2c77
+  - product_id: adobe-acrobat-pro
+    update_version: 26.001.21771
+    id: acrobat-26-001-21771-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-26-001-21771-consistently-crashes-on-mac-os
+    fp: sha256:6a1b8c6f9bf943c298f082a26761df428d87c2f64ced7e3d7cf8444155a639ea
+- page: adobe-acrobat-pro|26.002.21931|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 26.002.21931
+    id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-26-002-21931-64-bit-creates-10-000-user-objects-12
+    fp: sha256:703a4e82d341d99989fbc6a056372d6d62b45bf4ae6c33a55ba15ef08b3e07fa
+  - product_id: adobe-acrobat-pro
+    update_version: 26.002.21931
+    id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-intermittently-hangs-during-wia-network-scanning-o
+    fp: sha256:a9faa070795c556071aed6897427e0601c69c61e3898f27e447422113475b6ed
+  - product_id: adobe-acrobat-pro
+    update_version: 26.002.21931
+    id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-recent-adobe-acrobat-pro-crashes-freezes-infecting-multipl
+    fp: sha256:862600363359dd71585367b79997427d32d2dbb05a9ed9fbfaae828b041c4d31
+  - product_id: adobe-acrobat-pro
+    update_version: 26.002.21931
+    id: acrobat-26-002-21931-adobe-community-bug-report-https-community-adobe-com-questions-9-since-last-week-acrobat-freezes-when-i-close-a-pdf-documen
+    fp: sha256:42964427ca5a4baaad9dd499fe2a5316ba4f4c3bd109d0476ad21936dd95845b
+- page: adobe-acrobat-pro|26.002.22031|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 26.002.22031
+    id: acrobat-26-002-22031-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-26-002-22031-crashes-font-capture-errors-and-print
+    fp: sha256:93d64a7aed06bbff9343c1ebc7d81082e412faf92a91bd65d75171df3236187b
+  - product_id: adobe-acrobat-pro
+    update_version: 26.002.22031
+    id: acrobat-26-002-22031-adobe-community-bug-report-https-community-adobe-com-questions-9-acrocef-exe-constantly-crashing-while-acrobat-is-open-on-s
+    fp: sha256:cd754b3c36e3d8dc784da0d4dad6ff2001f77d313b79ce24910a2fb26ead2114
+- page: adobe-acrobat-pro|26.003.22110|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 26.003.22110
+    id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-pdfmaker-addin-crashes-when-dragging-office-documents-to-a
+    fp: sha256:3378a41b01d4949bb47062b3a764f157ec4625ca29eddec8cf873a40f47a16b5
+  - product_id: adobe-acrobat-pro
+    update_version: 26.003.22110
+    id: acrobat-26-003-22110-adobe-community-bug-report-https-community-adobe-com-questions-9-word-crashes-when-using-pdfmaker-to-convert-to-pdf-1659842
+    fp: sha256:a455be8338854be3f4302cdebed8b87550d886babce1e79cfe54e2d517fc9256
+- page: adobe-acrobat-pro|26.003.22210|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-pro
+    update_version: 26.003.22210
+    id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-26-003-22210-helper-process-crashes-on-launch-on-m
+    fp: sha256:6b6b61161fd5a18cb6432aad6df81ecc6f23d97ec6527a30174b1d09e5de714b
+  - product_id: adobe-acrobat-pro
+    update_version: 26.003.22210
+    id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-says-acrobat-unexpectedly-quit-when-it-did-not-error-messa
+    fp: sha256:912725aeee4d4aef07aeb7d3080d045201f48baebc3742e8435947ea1ea4e011
+- page: adobe-acrobat-reader|15.023.20053|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 15.023.20053
+    id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-adobe-acrobat-reader-has-stopped-workin
+    fp: sha256:bf4e44ec6f6f579f77385b1c4302fa05362c8cfffb86c737c18ac30aa4a1e90f
+  - product_id: adobe-acrobat-reader
+    update_version: 15.023.20053
+    id: acrobat-15-023-20053-adobe-community-bug-report-https-community-adobe-com-questions-12-widows-7-adobe-dc-has-stopped-working-1508052
+    fp: sha256:b077d4d01eb3466f977b07c6ba8260ec0eab285201a28b94ed6df3e50f0808ad
+- page: adobe-acrobat-reader|17.012.20093|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 17.012.20093
+    id: acrobat-17-012-20093-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-crashing-when-opening-july-2017-i
+    fp: sha256:387234a15e346fa3934a7ed65b3212daafdf93978ba5fdb99b07c59defeb5e15
+  - product_id: adobe-acrobat-reader
+    update_version: 17.012.20093
+    id: acrobat-17-012-20093-adobe-community-bug-report-https-community-adobe-com-questions-12-xfa-forms-problem-after-update-of-acrobat-reader-from-8-8
+    fp: sha256:a8d595c10f240782714aafaeb02cb5c67e7781b0f2d0a13f8a5a40e6e4e06e2e
+- page: adobe-acrobat-reader|19.008.20080|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 19.008.20080
+    id: acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-dc-reader-version-19-008-20080-causing-ie-to-crash
+    fp: sha256:af1499182b5b9507cac4dbb185b8f30b1538898ce3c04d3fd958d17aca844e50
+  - product_id: adobe-acrobat-reader
+    update_version: 19.008.20080
+    id: acrobat-19-008-20080-adobe-community-bug-report-https-community-adobe-com-questions-12-crashes-adobe-acrobat-reader-19-008-20080-1515714
+    fp: sha256:860d5e2a33cae115a8372b07181381dc33ea974828d5217460adf406341cd108
+- page: adobe-acrobat-reader|19.010.20098|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 19.010.20098
+    id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-dc-reader-freezes-when-scrolling-and-printing-2019
+    fp: sha256:5171d32927845f14157b3bdc168a1d7944dc6ee70a17131e501fe69f6d4b5814
+  - product_id: adobe-acrobat-reader
+    update_version: 19.010.20098
+    id: acrobat-19-010-20098-adobe-community-bug-report-https-community-adobe-com-questions-624-adobe-reader-dc-2019-010-20098-us-en-welcome-pdf-freezes
+    fp: sha256:62b984ce621e513dbc78470a0c28b2a02165ca9f4337253ffed7d48a71dd5d82
+- page: adobe-acrobat-reader|20.012.20041|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20041
+    id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-is-crashed-after-upgraded-to-2020-012-2
+    fp: sha256:1f6c7a255c9f7ce581966f15e6531ccb9cab16765c664e10ab451b4b58175dfe
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20041
+    id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-dc-crashing-when-right-click-print-o
+    fp: sha256:8a402f3c4d92d9c6e8435963e7d1a7ef54419e9ce0cfe4eb05883805ed3083fd
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20041
+    id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-2020-012-20041-crash-when-opening-signed-files-152
+    fp: sha256:bd10dba4e9689a6520589f44a40eded8cd7aef761a480ae21b0062e32f239f40
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20041
+    id: acrobat-20-012-20041-adobe-community-bug-report-https-community-adobe-com-questions-12-update-to-2020-012-20041-crashing-opening-certain-pdfs-15
+    fp: sha256:e4096b5685027244fb276976064c1c33519332e94e69ef072179ed63b63438ae
+- page: adobe-acrobat-reader|20.012.20048|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20048
+    id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-12-internet-explorer-freezes-when-viewing-embedded-pdfs-foll
+    fp: sha256:398b28c707f13ff804f7f56fcf1af21bb35ec6afe825122bfcc4a4bd3a8e99e1
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20048
+    id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-can-t-sign-or-create-signature-acrobat-freezes-and-the-scr
+    fp: sha256:0cc42e9f6c826c8ebc145c8c8340e11ade1a1855b3666b4fe88d58013bce62fe
+  - product_id: adobe-acrobat-reader
+    update_version: 20.012.20048
+    id: acrobat-20-012-20048-adobe-community-bug-report-https-community-adobe-com-questions-9-updated-os-and-acrobat-reader-dc-1252849
+    fp: sha256:e4916f6202ff23f8794967cbdb5f33f20bce0b5de22485ec4ee318f5a6c5785e
+- page: adobe-acrobat-reader|20.013.20064|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 20.013.20064
+    id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-has-stopped-working-1522025
+    fp: sha256:d23f4c157180a3b3988e47021a014d63dcd8172de6cd73902e2b4cc353fc173a
+  - product_id: adobe-acrobat-reader
+    update_version: 20.013.20064
+    id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-pdf-quick-print-via-outlook-crashes-if-adobe-reader
+    fp: sha256:0b25ecc5677ecdcd0b29d7c957b999d7aad1a0096e839422e02025a3c8e85f6a
+  - product_id: adobe-acrobat-reader
+    update_version: 20.013.20064
+    id: acrobat-20-013-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-quick-print-acrobat-reader-dc-version-2020-013-20064-cras
+    fp: sha256:fe4476171e8e35a0309d933a13ed9211fa45cb5550644a69111cee75407d8cc1
+- page: adobe-acrobat-reader|22.001.20142|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 22.001.20142
+    id: acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-4gb-memory-leak-in-adobe-reader-dc-1526104
+    fp: sha256:1e1692ba2596bd2496a25f4cd2cb9d31e1e44ab039cc853e8d18e53ff5bd90a6
+  - product_id: adobe-acrobat-reader
+    update_version: 22.001.20142
+    id: acrobat-22-001-20142-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-22-001-20142-not-responding-issue-1526047
+    fp: sha256:7e4417735db145b0213bed6432eef3fbd237d6a7d6ce31722f5d2e16f8f8f745
+- page: adobe-acrobat-reader|23.008.20533|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 23.008.20533
+    id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-crashes-when-trying-to-edit-a-fillable-form-pdf-1
+    fp: sha256:506d911f16e155bb38c79327a7025b013802296d8f374969a92b2ccc832ce3bc
+  - product_id: adobe-acrobat-reader
+    update_version: 23.008.20533
+    id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-acrordrdc-2300820533-mu-i-crash-with-sonom
+    fp: sha256:4f37f2f86ef15f3229a028ec84ed4e4c3fa5aa1c2f6c2ad081b31ffe8607bec5
+  - product_id: adobe-acrobat-reader
+    update_version: 23.008.20533
+    id: acrobat-23-008-20533-adobe-community-bug-report-https-community-adobe-com-questions-12-mac-os-12-7-3-adobe-reader-version-2023-008-20533-crash-1
+    fp: sha256:592924204797c7ad2eaa88ddc7cd389b9c49862151f79bd2d48dee732e66149e
+- page: adobe-acrobat-reader|24.002.20895|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 24.002.20895
+    id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-12-after-update-to-24-002-20895-the-reader-crashes-to-deskto
+    fp: sha256:2f1d426507054cead56c98721e0d434131459e3776eaf106360370d3931111d8
+  - product_id: adobe-acrobat-reader
+    update_version: 24.002.20895
+    id: acrobat-24-002-20895-adobe-community-bug-report-https-community-adobe-com-questions-12-help-this-page-crashes-acrobat-reader-1505756
+    fp: sha256:d008d5f8c10fb5625a902fe770e646cb1a269611eb8c34329fb545b4bd560bc7
+- page: adobe-acrobat-reader|24.003.20180|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 24.003.20180
+    id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-freezing-constantly-1506152
+    fp: sha256:afa18ed530c505f1a9b84dac5e707f6705a010831f87e0ee48171ca152441dad
+  - product_id: adobe-acrobat-reader
+    update_version: 24.003.20180
+    id: acrobat-24-003-20180-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-reader-freezing-when-opening-drawings-windo
+    fp: sha256:a4c52c646bc01413df1a020f643abd1a84c4dcfe17414ffe04ef582d4c2a4c50
+- page: adobe-premiere-pro|26.2.2|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-bug-premiere-pro-26-2-2-program-monitor-frozen-during
+    fp: sha256:348ca795e02b48b05cfbf4b78bacf971f2077f35d4964333569a3bfeb9eba6e9
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-in-26-2-2-the-app-would-freeze-whenever-i-needed-to-op
+    fp: sha256:683764665d70a394ea0e571b20f03170ad147480fb62a1eaaf8e52196a6415b0
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-in-version-26-2-2-auto-save-is-causing-premier-to-cras
+    fp: sha256:15c5903592e7e0f85f459eb1496089618ed32ec3d61e7432a0abbcea9b56d9eb
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-p-properties-panel-freezes-on-any-interaction-text-cap
+    fp: sha256:f9a5f1fca9f0bf907fe10a9d140d45ea53858e7315671605e8567e7361376e71
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-26-2-2-still-freezes-1560320
+    fp: sha256:f11794a44ce47c2b0b184378f6dfbd2d55469f8ad43e2da5d713680e7c8dd36e
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-26-2-2-unstable-1624607
+    fp: sha256:fc5e6b0cb375edd4b1762aa0e6fc5d49fcb702bad6a65bac7b6410a74f170f35
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-2-2-hangs-indefinitely-on-startup-init
+    fp: sha256:ffe8f74a1e40466508a19d54764783708f2f3aec030705aafb6e4fe1094f0ae6
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-2-26-2-2-severe-ui-lag-and-freezing-on
+    fp: sha256:6794b2645a5edc94181e03aa6e0616ca73de5176019918eb3f6ec71bb062647f
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-x-freezes-at-15-when-loading-heavy-mog
+    fp: sha256:a3ac35502ac4d8e9fb1162032327948c24cae63cf1bc13913754f0ab5680ce24
+  - product_id: adobe-premiere-pro
+    update_version: 26.2.2
+    id: adobe-premiere-pro-26-2-2-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-export-workspace-turns-black-and-freezes
+    fp: sha256:9e053b06cbc29cff8083be74f9d2d465c3e88fda7a6373d79e6f1c8e68786190
+- page: adobe-premiere-pro|26.3|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-premiere-pro
+    update_version: '26.3'
+    id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-dji-hevc-10-bit-4-2-0-footage-freezes-from-the-first-f
+    fp: sha256:fe846d694eb0d207d2c951e6c08c299daf1103e0fbfaf505a624f19e7adb87e2
+  - product_id: adobe-premiere-pro
+    update_version: '26.3'
+    id: adobe-premiere-pro-26-3-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-26-3-freezes-white-screens-on-repeated-ti
+    fp: sha256:ce83d9fa47e209519bbf0a2d25e88108163e967c0db5defd6e3ba4b8f04d7b28
+- page: adobe-premiere-pro|27.0|
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: adobe-premiere-pro
+    update_version: '27.0'
+    id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-jumps-to-120-gb-of-memory-use-on-a-s
+    fp: sha256:7b2d3204f863ce24b5b78572cb8d95a21f523d9f50c683d3b29cd5c7982678cd
+  - product_id: adobe-premiere-pro
+    update_version: '27.0'
+    id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-video-village-mirage-persistent-crashes-in-premiere-pr
+    fp: sha256:e179234581660555aa0fb7e65d6aed317eeaf6ddb1d41388e786d66548d5ed88
+- page: adobe-premiere-pro|27.0|
+  kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: adobe-premiere-pro
+    update_version: '27.0'
+    id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-15-second-home-screen-freeze-in-premiere-pro-stable-26
+    fp: sha256:06e58bfbd5ce3d062efd52cceae3da53db98d7933f1ca588fcc3a3cde5d70c4c
+  - product_id: adobe-premiere-pro
+    update_version: '27.0'
+    id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-critical-premiere-pro-27-0-native-hevc-importer-exhaus
+    fp: sha256:1362c1807654ccbc28a904e7c35e32e5e96784cfe48344bddaa48a71bdb0c8b2
+  - product_id: adobe-premiere-pro
+    update_version: '27.0'
+    id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-27-0-25-6-3-on-apple-m5-hevc-video-freezes-du
+    fp: sha256:c3cb75716372814a2b95c5b4ff036a8e9341b1d5b62d01b498556eb0104e9259
+  - product_id: adobe-premiere-pro
+    update_version: '27.0'
+    id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-premiere-pro-27-0-macos-startup-freezes-90-s-with-a-la
+    fp: sha256:a7c20cc06c9f5d864c69d1748851cca0c866217a55419d56b43432f6a91c2f0c
+- page: microsoft-windows-11|24H2|26100.7462
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5674460-how-do-i-fix-install-error-0xc000009c
+    fp: sha256:4a603177d759b88af5984d1946f324adb03eced14a225b5087d2be7f3f144763
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5680348-windows-update-failed-always-since-3-m
+    fp: sha256:591c7892a5189b50ccbedd17632600dcb8eab2ae964132efb69296920075c36a
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5822474-security-update-kb5072033-wont-install
+    fp: sha256:ec853a346a6f52a3c880df78d59f23721b764d315eb41047981b8ba120fbdf9a
+- page: microsoft-windows-11|24H2|26100.7623
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5737335-2026-01-security-update-kb5074109-2610
+    fp: sha256:5c5cbd785d85b2b91af3342039340750028dff172110cc27f40fc3e04db8a12c
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5761941-update-solution-for-kb5074109-26100-76
+    fp: sha256:ba3ab30d5035f33d3ec04a9e81c73c8ff78bef19029fd4bac862df8b55ad3267
+- page: microsoft-windows-11|24H2|26100.7840
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5776152-2026-02-security-update-kb5077181-2610
+    fp: sha256:9f815b49dc0ae922985c64c81ff5a28c738bea3974a98d19967ee3372294906b
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5811116-installation-failure-windows-failed-to
+    fp: sha256:8a0328d9107783015331b1a4718bc2ed227ec7c4144d94e53c8d7f246ed0eaea
+  - product_id: microsoft-windows-11
+    update_version: 24H2
+    id: microsoft-windows-11-24h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5812294-kb5077181-install-error-0x800f0983
+    fp: sha256:66939a4fbee28cef60ab35758033bd39d348f264f2c3e7add4e5421e5c69f5e9
+- page: microsoft-windows-11|25H2|26200.7309
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5645362-why-doesnt-the-recent-windows-update-i
+    fp: sha256:7897eee2e69b075db900adf3c8e071cc235e6a998ad8c32cc82463f67baf0071
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5645459-windows-update-error-install-error-0x8
+    fp: sha256:043e177f8a4209749563a1d2905bd2daa159fb006c6691746d58b86f229c6ea8
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5645879-how-to-fix-2025-11-update-error-kb5070
+    fp: sha256:b2cc07c7cf8529ffe2ddebc64759a02bbd281722ba1186a60c7661ef5813a365
+- page: microsoft-windows-11|25H2|26200.7462
+  kind: identifier
+  label: '0x80073712'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5659272-cant-install-update-error-code-0x80073
+    fp: sha256:432b1d4b2f105c05076a7a0d0fef8a9d1d8814a02afdb4ba5cb8232dd5935aaa
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5682912-windows-failed-to-install-the-followin
+    fp: sha256:836f6f37bffae962dbf8b6461b7d71ad9ba02568a14fcc31f3cbd91c6344d9d6
+- page: microsoft-windows-11|25H2|26200.7462
+  kind: identifier
+  label: '0x800F0983'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5655533-2025-12-security-update-kb5072033-2620
+    fp: sha256:e240ee3e124df54196641cb889f42015c7259907dfe6c077497d57fdcacd2afe
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5661434-how-to-fix-2025-12-security-update-kb5
+    fp: sha256:070b97c24dd88511b998e8802a604b0e44cf2d7435e4854abccfb2257670e49b
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5673127-windows-update-kb5072033-26200-7462-fa
+    fp: sha256:618bd9fc58ee493739128a52a78099c405d19c3df08396ddab7062b018c9eb0d
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5677089-how-to-fix-2025-12-security-update-kb5
+    fp: sha256:230286c235f4871c8a2382a05a8044f41890f077d83453c68fb44306880497b4
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5683482-2025-12-security-update-kb5072033-2620
+    fp: sha256:8141c24b90ccfc1834a10c6f817a2a06dacd6eb734a7aa435b0fc78d8dca95fd
+- page: microsoft-windows-11|25H2|26200.7462
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5669835-how-to-fix-windows-11-udate-error
+    fp: sha256:be96b8db6e1888fa5be3addf4a6af8fc569991303a964aca640dceaa831cb76f
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5691620-how-do-i-fix-failed-to-install-update
+    fp: sha256:01540d0b2e46001571e1fa917b5b2641f7dbaeae1a07bce44e1b41ab244134ef
+- page: microsoft-windows-11|25H2|26200.7462
+  kind: identifier
+  label: '0x800f0991'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5661333-how-to-fix-update-error-0x800f0991-for
+    fp: sha256:fcb8e8305b4da9b4c0d1f41c7dc7d87ebff58242956c2d6e48eb61f25c8eb4f4
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5673820-install-error-0x800f0991-while-install
+    fp: sha256:1be6fba86a06bb9c9f7328a052e7e196566e6479f3bc1b078149e2610de857ef
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5683026-win-11-security-updates-failing-to-ins
+    fp: sha256:03a2ab20ffcd4ae8cf90106d07f63fc6f379750821567011f8a34ff7f83d9dd7
+- page: microsoft-windows-11|25H2|26200.7462
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5654178-2025-12-security-update-kb5072033-2620
+    fp: sha256:dbae8e569f413fe115169f85b996b7091f92f04da1da70cf89b6e4f1de5d4d42
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5655533-2025-12-security-update-kb5072033-2620
+    fp: sha256:e240ee3e124df54196641cb889f42015c7259907dfe6c077497d57fdcacd2afe
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5659272-cant-install-update-error-code-0x80073
+    fp: sha256:432b1d4b2f105c05076a7a0d0fef8a9d1d8814a02afdb4ba5cb8232dd5935aaa
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5660239-2025-12-security-update-kb5072033-2620
+    fp: sha256:155741911896318b76fc54d7e08d4937ea8f407244e5fd7114fca4aba3b7cda7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5660825-how-to-update-the-security-patch-kb507
+    fp: sha256:fee97b73d8a0873d66fcdab5d18dac339353d79c81e2936c95bd3f639b949b05
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5660938-what-is-the-window-bt-folder
+    fp: sha256:c6e1dd78fa68fe05feeecf9d1787f58fa64ed7ff89846a5fad74e9d83c2602f3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5661216-the-security-update-kb5072033-26200-74
+    fp: sha256:05bac78d97b520f0cb9e01a99ebfdca9d44ae13a2767b7ecd36a8c9473265064
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5661333-how-to-fix-update-error-0x800f0991-for
+    fp: sha256:fcb8e8305b4da9b4c0d1f41c7dc7d87ebff58242956c2d6e48eb61f25c8eb4f4
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5661434-how-to-fix-2025-12-security-update-kb5
+    fp: sha256:070b97c24dd88511b998e8802a604b0e44cf2d7435e4854abccfb2257670e49b
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5661694-what-is-windows-11-version-24h2-fixed
+    fp: sha256:0089875524dbe90906d976c38b855075e7ca24b282c634482c14c35f00d3d3f1
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5669835-how-to-fix-windows-11-udate-error
+    fp: sha256:be96b8db6e1888fa5be3addf4a6af8fc569991303a964aca640dceaa831cb76f
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5673127-windows-update-kb5072033-26200-7462-fa
+    fp: sha256:618bd9fc58ee493739128a52a78099c405d19c3df08396ddab7062b018c9eb0d
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5673820-install-error-0x800f0991-while-install
+    fp: sha256:1be6fba86a06bb9c9f7328a052e7e196566e6479f3bc1b078149e2610de857ef
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5674298-2025-12-security-update-kb5072033-2620
+    fp: sha256:f713b1a38252ce881d9bd4509169bf9d6f403ec0a2e742edbe6f55fa763fd1c8
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5675650-how-to-fix-2025-12-security-update-kb5
+    fp: sha256:36801a65a3f1d0cd15cdc2de4c1920aaab2fc75e3139b66e80ed3b88cb2b8998
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5677075-2025-12-security-update-kb5072033-2620
+    fp: sha256:4b916ab9f191fc52ed72fda53802f2e88cf437829f21bc621d67e9f43c90f54a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5677089-how-to-fix-2025-12-security-update-kb5
+    fp: sha256:230286c235f4871c8a2382a05a8044f41890f077d83453c68fb44306880497b4
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5678598-windows-updates-are-failing-to-install
+    fp: sha256:480e33fec9febec417bf33407d0a1d30eeedebb0833e5e79b82d1a8b1fa6f766
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5680393-2025-12-security-update-kb5072033-2620
+    fp: sha256:f33ba20a89da727aff76b3cb151ffcfb899c7be440db0043c6c41f6ec2c63839
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5680901-why-will-2025-12-security-update-kb507
+    fp: sha256:4c06e0222f7d7ebc03da90b0e5c4d9503c4d3fe4e809268c810eb1f5e31d21bc
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5682912-windows-failed-to-install-the-followin
+    fp: sha256:836f6f37bffae962dbf8b6461b7d71ad9ba02568a14fcc31f3cbd91c6344d9d6
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5683026-win-11-security-updates-failing-to-ins
+    fp: sha256:03a2ab20ffcd4ae8cf90106d07f63fc6f379750821567011f8a34ff7f83d9dd7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5683482-2025-12-security-update-kb5072033-2620
+    fp: sha256:8141c24b90ccfc1834a10c6f817a2a06dacd6eb734a7aa435b0fc78d8dca95fd
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5691620-how-do-i-fix-failed-to-install-update
+    fp: sha256:01540d0b2e46001571e1fa917b5b2641f7dbaeae1a07bce44e1b41ab244134ef
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5692016-windows-security-update-kb5072033-will
+    fp: sha256:7b1664c97fddf8ac21d4409f42c8afae7aca8c8ddfb85af7b95ee4149eb2427a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5702555-how-to-deal-with-a-failure-to-install
+    fp: sha256:1104818c542afb8545e77f1c9ac17e65809ee903457d8e8cbac473f8a3abf6fb
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5703689-how-to-fix-2025-12-security-update-kb5
+    fp: sha256:ace08dc87c894b46ba58a4fe65b3cd6b300f7edb73568d3a9ee100b95f04af8e
+- page: microsoft-windows-11|25H2|26200.7623
+  kind: identifier
+  label: '0x80070306'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5708079-security-updates-are-not-installing
+    fp: sha256:c69f3baeb0c25aaa20f28010c09da05b24fa2978521c461254f4c903c61db3b3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5722560-unable-to-install-security-update-kb50
+    fp: sha256:cec76b1f3ef7a5e530181d4098339078cd905d3c3a9b1ab2424b54060c1668f7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5733881-how-do-i-fix-error-0x80070306-when-ins
+    fp: sha256:db9d0e26bcd5f9ca32d9a1a5459800c853d9e83b4a25d808ebf0212e714d4c56
+- page: microsoft-windows-11|25H2|26200.7623
+  kind: identifier
+  label: '0x80073712'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5709171-windows-update-2026-01-security-update
+    fp: sha256:75176e4718b52abd3fb2c9ad44b4610cfe080f7bb432167818283b91464941ee
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5723241-2026-01-security-update-kb5074109-2620
+    fp: sha256:6b962e779a7ab06d9938316a1a827a99c0f304f55325a6407ca165072962883a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-installation-failure-of-kb5074109-on-win
+    fp: sha256:04fea691a4b159687073a65743138284dacffa8842625c3a6ee526ab800196fb
+- page: microsoft-windows-11|25H2|26200.7623
+  kind: identifier
+  label: '0x800f0991'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5722012-windows-11security-update-will-not-ins
+    fp: sha256:3380fd0b122086f3979dcc153840a0ca33c04eaafaca2ce8ffb478fe691fcd91
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5735026-how-to-fix-install-error-0x800f0991-20
+    fp: sha256:ae5bdf4e03530a7416cb021549c36984c62c3179c02b5700f66b0ddb4397a18e
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5736128-2026-01-security-update-kb5074109-2620
+    fp: sha256:8d02a221b6acee374ac1b028c861ff876f40775cf374652f02ee16b9bef904a2
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5742411-install-error-0x800f0991
+    fp: sha256:e4e44bb87db003c6860569358eb20c8944f90f2bbb82e445131c55a6377fbe3a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5758771-cant-install-kb5074109-26200-7623
+    fp: sha256:03499b551c4e89eb39cad3bc04da0754198e54bb531d7da6556d2b5b4ffa5de1
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5760883-2026-01-security-update-kb5074109-2620
+    fp: sha256:22e584d9208a6afd5613243aff59e0bf5aec14e00b28433cb1cc5cfdf802d209
+- page: microsoft-windows-11|25H2|26200.7623
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5708599-windows-11-pro-security-update-kb50741
+    fp: sha256:12740b2688ed653596a716a432d9c1aefa525914872ae1ef60a52378471ee7e3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5722787-computer-crashing-after-a-recent-windo
+    fp: sha256:d8d55862f39cc0e021364ecd322c76d5dad2ed04ffae833d668786cf1d648767
+- page: microsoft-windows-11|25H2|26200.7623
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5708079-security-updates-are-not-installing
+    fp: sha256:c69f3baeb0c25aaa20f28010c09da05b24fa2978521c461254f4c903c61db3b3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5709441-windows-11-unable-to-install-2026-01-s
+    fp: sha256:585637b0d1b079ce7d6c3a31bab6e1c477466fe4106a59459c9013e39fe08b04
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5722012-windows-11security-update-will-not-ins
+    fp: sha256:3380fd0b122086f3979dcc153840a0ca33c04eaafaca2ce8ffb478fe691fcd91
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5722560-unable-to-install-security-update-kb50
+    fp: sha256:cec76b1f3ef7a5e530181d4098339078cd905d3c3a9b1ab2424b54060c1668f7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5723964-i-cant-update-windows
+    fp: sha256:00a50587794faa1ddc9b678e89984eaf11568e0ac76ebf7b01d702a5fbeb1ff4
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5726557-2026-01-security-update-wont-install-t
+    fp: sha256:08dd0377d7c1cc4a05b4abbc89ce6475a6cc8e1bb158661bbcd6c0612eefae08
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5733881-how-do-i-fix-error-0x80070306-when-ins
+    fp: sha256:db9d0e26bcd5f9ca32d9a1a5459800c853d9e83b4a25d808ebf0212e714d4c56
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5734450-2026-01-security-update-kb5074109-2620
+    fp: sha256:e5a6e1d006c491034aa2b764492ac642f1e5357111b8ada9950e28b3f886d927
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5735026-how-to-fix-install-error-0x800f0991-20
+    fp: sha256:ae5bdf4e03530a7416cb021549c36984c62c3179c02b5700f66b0ddb4397a18e
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5736128-2026-01-security-update-kb5074109-2620
+    fp: sha256:8d02a221b6acee374ac1b028c861ff876f40775cf374652f02ee16b9bef904a2
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5736606-security-update-failed
+    fp: sha256:a773e09dae926ec83ab133964433a6fb3c93314052b876f80db585b1c79bde94
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5742411-install-error-0x800f0991
+    fp: sha256:e4e44bb87db003c6860569358eb20c8944f90f2bbb82e445131c55a6377fbe3a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5748081-2026-01-security-update-kb5074109-2620
+    fp: sha256:4574d404ae1a89d59bfc9e250659b26f3fdb00a17dcfbf6a55192832794112c3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5758771-cant-install-kb5074109-26200-7623
+    fp: sha256:03499b551c4e89eb39cad3bc04da0754198e54bb531d7da6556d2b5b4ffa5de1
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5760883-2026-01-security-update-kb5074109-2620
+    fp: sha256:22e584d9208a6afd5613243aff59e0bf5aec14e00b28433cb1cc5cfdf802d209
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5766563-2026-01-security-update-kb5074109-2620
+    fp: sha256:4a6f94766d1df8bcb4df663d77675492e1f8d5df27fd3c63a5b9bdcb0082ec8a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5769005-i-tried-to-install-2026-01-security-up
+    fp: sha256:b6625c1c36837ba75666288de7242ee6c82eebecd0f5289d8c8a802c1ccd1a0f
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5783576-getting-error-0x80070005-while-downloa
+    fp: sha256:94779452877f52a47ee43978010ae6ca646db37c6a3b3614f7f2a6f37992f511
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-installation-failure-of-kb5074109-on-win
+    fp: sha256:04fea691a4b159687073a65743138284dacffa8842625c3a6ee526ab800196fb
+- page: microsoft-windows-11|25H2|26200.7840
+  kind: identifier
+  label: '0x800f0983'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5770656-2026-02-security-update-kb5077181-2620
+    fp: sha256:4818f217547fa7862983c179923a01be5d86b296996ff5b2358abfea98a5e7b7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5775526-2026-02-beveiligingsupdate-kb5077181-2
+    fp: sha256:47737e0d15fba957cdc611b6f43254ca1cd684268706e4a02f6624ce7c24fc73
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5775856-install-error-0x800f0983-2026-02-secur
+    fp: sha256:cc7d05c14b6a2aaedf7fe0f0436321c3cd9e7c41f70d788bcb0c1f5a735982b3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5792583-security-update-kb5077181-26200-7840-e
+    fp: sha256:d44a55fbd38d0b57970466aa378c6cfd9ac4140ed3d6d72484a13fc2be3952f2
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5804809-windows-update
+    fp: sha256:581d9f961040f34d38dfa1bd410fcb4e3b1227b68ed638822d871110aa2d0cac
+- page: microsoft-windows-11|25H2|26200.7840
+  kind: identifier
+  label: '0x800f0991'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5771853-2026-02-security-update-kb5077181-2620
+    fp: sha256:f2c055e0a4fc3ffb0efbf8d89f7ba31a6bd5a93ef959d5bab32de07a4daae021
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5775714-2026-02-security-update-kb5077181-2620
+    fp: sha256:16900db91a39144e456a3893016a45fb9a134778004acd7d76a08a6171729ced
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5776590-how-to-fix-windows-11-update-error-0x8
+    fp: sha256:32a61ad7ad1380ad102e0407e1c8f837d5e3dcc0b037684ba171d19abdc66311
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5779827-2026-02-security-update-kb5077181-2620
+    fp: sha256:80e1de740b531280fdefe04276c395f6872cd979bd3bc0a9174065846a07d827
+- page: microsoft-windows-11|25H2|26200.7840
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5770588-2026-02-security-update-kb5077181-2620
+    fp: sha256:d80faf58d6c54a8fb372ddaa80f35175c692164bd2cc088496f546c9153ffd57
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5770656-2026-02-security-update-kb5077181-2620
+    fp: sha256:4818f217547fa7862983c179923a01be5d86b296996ff5b2358abfea98a5e7b7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5773386-windows-update
+    fp: sha256:07720a1319685ae9e8e6f5746def90a67d3de0023f2d3c56e4d3ef5cdc04016e
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5775714-2026-02-security-update-kb5077181-2620
+    fp: sha256:16900db91a39144e456a3893016a45fb9a134778004acd7d76a08a6171729ced
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5775818-cant-install-update-2026-02-correctif
+    fp: sha256:2e348a871be8336fa5ee3878fc1e7b250a9401d3bb3686f439733a2bdc99f447
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5775856-install-error-0x800f0983-2026-02-secur
+    fp: sha256:cc7d05c14b6a2aaedf7fe0f0436321c3cd9e7c41f70d788bcb0c1f5a735982b3
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5776590-how-to-fix-windows-11-update-error-0x8
+    fp: sha256:32a61ad7ad1380ad102e0407e1c8f837d5e3dcc0b037684ba171d19abdc66311
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5779827-2026-02-security-update-kb5077181-2620
+    fp: sha256:80e1de740b531280fdefe04276c395f6872cd979bd3bc0a9174065846a07d827
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5783604-i-couldnt-install-the-update-kb5077181
+    fp: sha256:76f88a746d207072f7a408c9fbb0969360db0e21ccd04a36e9b3d550c45de760
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5784474-security-update-not-installing
+    fp: sha256:701ea3fc40947d99fc7f98da26315f51ac6148333655a793a7ef0431f600006a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5792583-security-update-kb5077181-26200-7840-e
+    fp: sha256:d44a55fbd38d0b57970466aa378c6cfd9ac4140ed3d6d72484a13fc2be3952f2
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5804809-windows-update
+    fp: sha256:581d9f961040f34d38dfa1bd410fcb4e3b1227b68ed638822d871110aa2d0cac
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5814590-windows-update-kb5077181-26200-7840-ke
+    fp: sha256:dd3e6bd06c3e18256fa45ca488fcb61b3b1cb9b95597bea309fbdba0fef5ff95
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5815007-update-kb5077181-26200-7840-fails-to-i
+    fp: sha256:b8f482ea56e8079a26cde2ce06e9a90a6d5c3f436bd2256729d9adfc07d3366a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5833892-windows-update-on-x1-yoga-error
+    fp: sha256:0911faae930eb6fab8e4fb3f3ebdab15f1098ffce18a82c0e2255de5fd9c3819
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-unable-to-download-kb5077181-4496435
+    fp: sha256:e03f2b64b73f18738b3deace86d85c9c85098470f6cb65b0bdba1ba9029c2f27
+- page: microsoft-windows-11|25H2|26200.7922
+  kind: identifier
+  label: '0x800f0991'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5792609-kb5077241-26200-7922-install-error-0x8
+    fp: sha256:2acced38255c56b6a32644b94069f467932687fe8cd38fd2bb4776c8ee18c219
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5820464-2026-02-preview-update-kb5077241-26200
+    fp: sha256:39dd3872e50bd066200ed846ed4b69bd53195230b4e8c853bf0b00a367fef043
+- page: microsoft-windows-11|25H2|26200.7922
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5790749-windows-update
+    fp: sha256:91427025b6ab3acde1ed0b78d1bb83916a30aa7b61370d2b9b1c158fecdc19ee
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5791250-how-to-fix-an-windows-update-that-will
+    fp: sha256:5096ebf4372d2592c122ff7de41ae1dd849b6cb91b418945d48aa0eb90b56b5b
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5791600-windows-update-failed-to-install-on-2
+    fp: sha256:dc0ae80cc420bcd2f5229c894af87217e6bbf28cb6d28cd38a2f7ffd706de63f
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5792609-kb5077241-26200-7922-install-error-0x8
+    fp: sha256:2acced38255c56b6a32644b94069f467932687fe8cd38fd2bb4776c8ee18c219
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5820464-2026-02-preview-update-kb5077241-26200
+    fp: sha256:39dd3872e50bd066200ed846ed4b69bd53195230b4e8c853bf0b00a367fef043
+- page: microsoft-windows-11|25H2|26200.8037
+  kind: identifier
+  label: '0x80070306'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5821295-2026-03-security-update-kb5079473-2620
+    fp: sha256:d1ee1a4006c66829e869da6ae387c20bb88e25a760dd6920237f61e6aedda566
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5823301-2026-03-security-update-kb5079473-2620
+    fp: sha256:b5d0f49601d335b00a6776405a66f7e954c8dec7c8fb515b37c8e34021aeb692
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5829410-security-update-kb5079473-26200-8037-i
+    fp: sha256:28106aab1f0824c2c64f8aa84933984195094f3b6ac079e9a54d1fed3abddb42
+- page: microsoft-windows-11|25H2|26200.8037
+  kind: identifier
+  label: '0x800f0983'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5820361-2026-03-security-update-kb5079473-2620
+    fp: sha256:c508145924c448f9f98968bd8206e9e9a841dedec2357e12a97157b11ebe97b9
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5830921-2026-03-security-update-kb5079473-2620
+    fp: sha256:8dd231ab322ac6915b19d2b68e504695a8d907a23a100b9b73ab4e5ba1000d99
+- page: microsoft-windows-11|25H2|26200.8037
+  kind: identifier
+  label: '0x800f0991'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5816878-latest-security-update-kb5079473-26200
+    fp: sha256:91a96eefab7bf0b0e962373e691a5710d3a05a4c3945d61c20cf27d2f1cd6616
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5819118-kb5079473-on-build-26200-8037-fails-to
+    fp: sha256:b515993c5a22e8578e744cd808cd7de94a51c57ecb3ed86994ca518388a026a9
+- page: microsoft-windows-11|25H2|26200.8037
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5816878-latest-security-update-kb5079473-26200
+    fp: sha256:91a96eefab7bf0b0e962373e691a5710d3a05a4c3945d61c20cf27d2f1cd6616
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5818989-2026-03-security-update-kb5079473-2620
+    fp: sha256:0805af42e5b24e955ed033d5fe4341d6cb035986a5cf050d0774e6662700e7fd
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5819118-kb5079473-on-build-26200-8037-fails-to
+    fp: sha256:b515993c5a22e8578e744cd808cd7de94a51c57ecb3ed86994ca518388a026a9
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5820361-2026-03-security-update-kb5079473-2620
+    fp: sha256:c508145924c448f9f98968bd8206e9e9a841dedec2357e12a97157b11ebe97b9
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5823301-2026-03-security-update-kb5079473-2620
+    fp: sha256:b5d0f49601d335b00a6776405a66f7e954c8dec7c8fb515b37c8e34021aeb692
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5826363-failure-to-install-kb5079473-26200-803
+    fp: sha256:f2119a4a0d0ee4253961bafef09045e442d75e4ee259d7f283e5d3301ebd2330
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5829410-security-update-kb5079473-26200-8037-i
+    fp: sha256:28106aab1f0824c2c64f8aa84933984195094f3b6ac079e9a54d1fed3abddb42
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5830832-security-update-fails-to-install
+    fp: sha256:7e3529fb807165a7cef81109edfa9579e058c562f73d00c019b094347a943da8
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5830921-2026-03-security-update-kb5079473-2620
+    fp: sha256:8dd231ab322ac6915b19d2b68e504695a8d907a23a100b9b73ab4e5ba1000d99
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5831699-cumulative-update-kb5079473-fails-to-i
+    fp: sha256:75f8cf2504f2e70da4ec6e39327fd51f0ca6e745be0faf63efd30f01c79f1ac6
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5839099-unable-to-update-win-11-pro-25h2-dell
+    fp: sha256:a8c6273fb93ebe38bddaea580106dc720299b2acda9c789b1204fd861cebba4f
+- page: microsoft-windows-11|25H2|26200.8039
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5831978-install-error-0x800f0922
+    fp: sha256:53d6e984960e8bb7221d53f6ff76601aebdc2c3130c576b6e4a085f3e5b6185f
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5836797-kb5085516-on-build-26200-7922-fails-to
+    fp: sha256:b2edf47a0f1ca4fe2309fabf987b7f80b304aa4b82e98e539123907f4fcfd837
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5842858-windows-11-2026-03-update-kb5085516-26
+    fp: sha256:1d846dddd0a7512c280136bfc72ff8463a12ccca171542c7d4c1881da7130d42
+- page: microsoft-windows-11|25H2|26200.8246
+  kind: symptom
+  label: boot_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5862058-2026-04-security-update-kb5083769-2620
+    fp: sha256:e9e20f77cf2b30bca5d1a759f3c34620ca2c04bb5ff456ac04426030977c682f
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5877227-i-fixed-my-windows-11-boot-loops-and-c
+    fp: sha256:964d7708335416f21235f1232d7fee28578a1cab98e6f833fae20b3c416a12b2
+- page: microsoft-windows-11|25H2|26200.8246
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5863488-2026-04-security-update-kb5083769-2620
+    fp: sha256:cb00559a9ae6a3661a7245c34a6484aa97f557f2136f2c10937f3dabe6731ace
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5864124-windows-11-update-2026-04-security-upd
+    fp: sha256:9241cb74e2d7d9d44ce73386fbb50c81be097a271066017506d2b502cb1f41b5
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5865571-install-error-0x800f0845-possibly-rela
+    fp: sha256:67d94ea566c83768de86c4973dc40db89c9972276ec5ff8fa80b2745ab6624a9
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5869907-windows-11-25h2-windows-update-fail
+    fp: sha256:ab0de7029a082696ce7c31f4d8bcb6fac4ffbb2991136b40da9f8c72ee33b941
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5871274-2026-04-security-update-kb5083769-2620
+    fp: sha256:bdd80789812123cd664705e79a896e80b757f72044df23ec94dd49604f302b81
+- page: microsoft-windows-11|25H2|26200.8328
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5885327-install-error-0x800f09912026-04-previe
+    fp: sha256:b8e62b475f3aef0db510734db3c92d8d51177c7da0d8842881cb03a0847025c2
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5886887-windows-11-kb5083631-persistent-0x800f
+    fp: sha256:17f638a56b89d278df27fe862d13d9f3ccde0d01ba6ed36404c8e50b05c38b01
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5887578-2026-04-preview-update-kb5083631-26200
+    fp: sha256:83f68e79f1e71fabdbe0876b3dfe8d84a98e54fa61244bdc0bc2704108ceb35b
+- page: microsoft-windows-11|25H2|26200.8457
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5892435-windows-update-fails-to-complete-fed-u
+    fp: sha256:334b798df20e68a7881a2fca786f05e398c8bb66df8bb5f2aed5b2b9d3df0344
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5892916-latest-security-update-fails-to-instal
+    fp: sha256:03c78a600bdc2720b398581a1b0255c690789f1af9bb2204a194ac1bebff88d7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5895130-kb5089549-install-error-0x800f0845
+    fp: sha256:03e78689e240ccc9d502aa8ee7b18967360963024d0716f02f0ffe85548966af
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5901031-windows-11-security-update-installatio
+    fp: sha256:7344eb008c716c3e013ff00ea8cca9457176e4cfd930553ec7328d18a202eb69
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5901563-2026-05-security-update-kb5089549-2620
+    fp: sha256:1233bbf47b852d5b33dc6e934f300f417ef3097b4c880f416dc5a6b397d4f9f9
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5905348-cant-download-latest-may-security-upda
+    fp: sha256:14576a38a7b81e251c00093f10ef55f22417ba9ca8a60dbb48ab231b24ecd169
+- page: microsoft-windows-11|25H2|26200.8524
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5908593-laptop-crashes-after-kb5089573-26200-8
+    fp: sha256:de60eec496daa72ca81a3483e78e4370c1b683f95ecbeaa4b7b6a629a8887490
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5910839-2026-05-preview-update-appears-to-brea
+    fp: sha256:4e16d910f8e1631b169fa34f8ef54e7d25bd93f1cce26f4751d67678d1418ca0
+- page: microsoft-windows-11|25H2|26200.8655
+  kind: symptom
+  label: boot_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5923815-repeated-video-dxgkrnl-fatal-error-0x1
+    fp: sha256:1768f4a79fdb0fecd3249903de1c156f9d2949310121d4456a6fa475dedbba75
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5936317-kb5094126-causes-recurring-0x1a-memory
+    fp: sha256:bda51722f68c8607dfdbe9c1eb9d6f0eed579c280965487e83dcf04c7d814a6c
+- page: microsoft-windows-11|25H2|26200.8655
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5918840-install-error-0x800f0900
+    fp: sha256:d4e6451a33dddd52397b265d7d1d21ac736a1c7015425c3c3d3df71b0c7c22f8
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5936146-sicherheitsupdate-kb5094126-26200-8655
+    fp: sha256:9235db51d063604fa4803aa2fa7ced1f32fa893879f85464a6e48458215ec633
+- page: microsoft-windows-11|25H2|26200.8737
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5938732-windows-update-not-functioning
+    fp: sha256:c05660e57dece8e762a9de03c050904fdf9a1c38d5e6040ad41910138b3c80bd
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5939606-2026-06-preview-update-failed-to-insta
+    fp: sha256:44e93ab6508040a061ede0e0cbb1ff3cbf803419fc40d39b79601e0115711424
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5943592-2026-06-update-kb5095093-26200-8737-wi
+    fp: sha256:c57cda958805a9f0408bf6fd7d8ec4d3ee97c8bbc9cd444aa4ecd6f2b7d7ca58
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5945620-2026-06-update-kb5095093-26200-8737-wi
+    fp: sha256:95e8b066294d98769f39050ff5d5e2047b30a23c8d7cd641fc69ecd8d980618e
+- page: microsoft-windows-11|25H2|26200.8875
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5950126-kb5101650-os-builds-26200-8875-and-261
+    fp: sha256:bd45345bcf5511f10b3c6d32a3c1ca6a043062e274aa46845b2e0944f13f5942
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5962150-2026-07-security-update-kb5101650-2620
+    fp: sha256:9d04b3818c7cb14a5fab279cac9ebf2c0cc1edc320bd2abd6df1eb295123b110
+- page: microsoft-windows-11|25H2|26200.9168
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5976594-windows-update-not-installing
+    fp: sha256:3c0f19ff639fabe6e8ace63c718e65bffa97e657885a02992a216ede4f9a9762
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5984873-2026-08-security-update-kb5121003-2620
+    fp: sha256:2ef6c0c93e2bd5436775873a409dbdcd9074be6df2ab7a7db883964512493679
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5986842-how-to-fix-update-failure-for-updates
+    fp: sha256:ba199ecc0af74e19a3dd0f41356571abeffda0cb59d23c1099a4775298f43ce2
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5987544-windows-update-failed-to-install
+    fp: sha256:d060e1787752fc1e5cf7921cbb23fec2af6e9e9ba9f96146b27ea76fd0f7a0fe
+- page: microsoft-windows-11|25H2|26200.9457
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6005452-update-problem
+    fp: sha256:df47806ca2c21463578d17abfcf5096ec6f2e954cbd6e85e568b77b410714ed7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6005470-unable-to-install-windows-security-upd
+    fp: sha256:d958179ec59dca729ecbf19db21bee8fbe1534bef30d85555d35ead4d4fe0e46
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6005726-2026-09-security-updates-failures
+    fp: sha256:d986ee7c75ab62184408c0cd32a005ea08e047eb5625816fff9f757003e3f0fb
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6017194-aggiornamento-della-sicurezza-kb512919
+    fp: sha256:5034fba5e8ff283b85a8c9ddd944b24ac0fa2f21f2e9510d3bdfaad1c498f6fd
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6022472-2026-09-security-update-kb5129195-2620
+    fp: sha256:29d8ceec8109ae0d11d73e9bb7598df6449891c7c93060043885c5b0f5902a65
+- page: microsoft-windows-11|25H2|26200.9550
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6012230-windows-update-installation-error-0x80
+    fp: sha256:1050db543fa5511432afdfb69623d37426cdaa817ed59e2beda3850edd94c760
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6029471-windows-update-install-error-0x800736b
+    fp: sha256:a0e59bc4a08f89971af9cf4aca5b417e127f2d784a7b5e07c6d9a61d008bbdfe
+- page: microsoft-windows-11|25H2|26200.9711
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6041112-update-fails-to-install
+    fp: sha256:90405c1ed80fcd7bdc64815ba2ce093258de2e211af9aa0cc6d8545efd9fe7c0
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6065278-question-6065278
+    fp: sha256:35ff351b47e694cb52879d54bbd6decc88df96f84c50d813fb92f91b9734719e
+- page: microsoft-windows-11|25H2|26200.9974
+  kind: symptom
+  label: boot_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6069097-question-6069097
+    fp: sha256:7595f5c72939f427f8456d7d74c010d004c6d4ae3624f8772dea6123279a40e7
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6072035-question-6072035
+    fp: sha256:2a951edc017152fa1a8e0fbc0075381b119e197bc21a4747a34e48e9e2bbcd8d
+- page: microsoft-windows-11|25H2|26200.9974
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windows11-kb5132061-failed-to-install-10-times-wit
+    fp: sha256:aafb4901c6c33411c0630b01431f83b14f3ef0e5c21978a8cfdaedfec9f39680
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6069109-question-6069109
+    fp: sha256:34168a26b8ac782fc75e51b69140c29f45138f7ab7c988ca4f66db1c527ad6df
+- page: microsoft-windows-11|26H2|26300.10075
+  kind: identifier
+  label: '0x800F0993'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6079310-question-6079310
+    fp: sha256:ca684d1b8aab02b041cf87768d29b70ad6a3477861ab18dd19c6ed34e904fdf0
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085594-question-6085594
+    fp: sha256:89f870b38c17dd5d40038fd7540c4992c116c088a332323ac37f3fc337a0a11e
+- page: microsoft-windows-11|26H2|26300.10075
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6081719-question-6081719
+    fp: sha256:04621c03fc68912164b3cdc8c542ffbdb2ac382202a26bdef3b16f0f28aad413
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6084851-question-6084851
+    fp: sha256:b11cc82e0d9198da8b05514338335d9532556b150323e029d208c19ec7abde21
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085099-question-6085099
+    fp: sha256:d58bc1fdedd5ab8fa81355a84d71a0b9fc8545bc3a63d4000fe9390530b6cd58
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6088872-question-6088872
+    fp: sha256:2f9ae14fdf4aaa29c161de2db26b562ba54c605e0e4008d07460e177eec13306
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6095098-question-6095098
+    fp: sha256:9be5be0b8ae6ee511e71455424a3d4978c4c0e3ffa97d74e5b504729615039b8
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6095887-question-6095887
+    fp: sha256:03e33aae7fdea9bbd59381810fef43c5756b5776b14c46d3502d19750d2c7969
+- page: microsoft-windows-11|26H2|26300.10075
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6077949-question-6077949
+    fp: sha256:b6cbdd170c87e418dbb7fb8f4d0413e80cb3fff652669a7259c925b585019b7c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6079310-question-6079310
+    fp: sha256:ca684d1b8aab02b041cf87768d29b70ad6a3477861ab18dd19c6ed34e904fdf0
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6079496-question-6079496
+    fp: sha256:23f2ea7d059348c9d4892bc49e241170e0baafcdd1566fbc126140e17189af1c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6081719-question-6081719
+    fp: sha256:04621c03fc68912164b3cdc8c542ffbdb2ac382202a26bdef3b16f0f28aad413
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6083884-question-6083884
+    fp: sha256:a5ba96324f6562a52e17e951d84e9b4e28836ceb9c617abe3a0276a7d18254b4
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6084851-question-6084851
+    fp: sha256:b11cc82e0d9198da8b05514338335d9532556b150323e029d208c19ec7abde21
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085099-question-6085099
+    fp: sha256:d58bc1fdedd5ab8fa81355a84d71a0b9fc8545bc3a63d4000fe9390530b6cd58
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6085594-question-6085594
+    fp: sha256:89f870b38c17dd5d40038fd7540c4992c116c088a332323ac37f3fc337a0a11e
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6088872-question-6088872
+    fp: sha256:2f9ae14fdf4aaa29c161de2db26b562ba54c605e0e4008d07460e177eec13306
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6093945-question-6093945
+    fp: sha256:8426f545cfb36b230e1e92713e9fe46a168913e0000a2783a3f5764a53995339
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6095098-question-6095098
+    fp: sha256:9be5be0b8ae6ee511e71455424a3d4978c4c0e3ffa97d74e5b504729615039b8
+- page: microsoft-windows-11|26H2|26300.10248
+  kind: identifier
+  label: '0x800736b3'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097379-question-6097379
+    fp: sha256:71a0405cc616a924b9ea8138f9b1cb1227ced6b76ca602bd81072c07630a8fa2
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099972-question-6099972
+    fp: sha256:f787a13a942794b76e6cb48315f89f49400ff3ec38fed87c5fe08f4b8e20681d
+- page: microsoft-windows-11|26H2|26300.10248
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097225-question-6097225
+    fp: sha256:fa4b52dc2726d3713ad6cc8589417f704f70bd86da73592a576694d5d89b0dbc
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097244-question-6097244
+    fp: sha256:0168dd1e062bdc05c0dcbfd331d70291011635cd80bd0a74b27c4f44f659082c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097577-question-6097577
+    fp: sha256:9691cc420bc17f7de8bd760ffa9cbbb54cc3a1e37c703d51160f99b548fb43eb
+- page: microsoft-windows-11|26H2|26300.10248
+  kind: identifier
+  label: '0x800f0915'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099555-question-6099555
+    fp: sha256:4e0352b55cb35fc2f8537872f2ac2182fb51fd29bf87415e88584eab152ac8fc
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099972-question-6099972
+    fp: sha256:f787a13a942794b76e6cb48315f89f49400ff3ec38fed87c5fe08f4b8e20681d
+- page: microsoft-windows-11|26H2|26300.10248
+  kind: identifier
+  label: '0x800f0989'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097316-question-6097316
+    fp: sha256:f27563ccc89c338f81da5617f88883138d8190e541bcd5eb2c9ed168d5c35546
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098583-question-6098583
+    fp: sha256:dd19fa8d1975e612ec6e39b65cd2d64ab5e822e2874ee9aa8f66617ef0aa4ed6
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099972-question-6099972
+    fp: sha256:f787a13a942794b76e6cb48315f89f49400ff3ec38fed87c5fe08f4b8e20681d
+- page: microsoft-windows-11|26H2|26300.10248
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097225-question-6097225
+    fp: sha256:fa4b52dc2726d3713ad6cc8589417f704f70bd86da73592a576694d5d89b0dbc
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097244-question-6097244
+    fp: sha256:0168dd1e062bdc05c0dcbfd331d70291011635cd80bd0a74b27c4f44f659082c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6097561-question-6097561
+    fp: sha256:fc5dd67fe2803eb87a86dc5dcebbcef7c5ad4f9ff0bd6138c5a20642cf0e422e
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098583-question-6098583
+    fp: sha256:dd19fa8d1975e612ec6e39b65cd2d64ab5e822e2874ee9aa8f66617ef0aa4ed6
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099972-question-6099972
+    fp: sha256:f787a13a942794b76e6cb48315f89f49400ff3ec38fed87c5fe08f4b8e20681d
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100954-question-6100954
+    fp: sha256:7e0eae6544cfa1a6a4647444b1f3feb06fa1e35a9f836ef293aed76187213903
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100972-question-6100972
+    fp: sha256:2eb4b81cf9267b9f42f21b185dc933abcbe5909fceba8c36568d89243937e9da
+- page: microsoft-windows-11|26H2|26300.10251
+  kind: identifier
+  label: '0x800736b3'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098522-question-6098522
+    fp: sha256:03c1c9ea9ddcae9e82403abd250ff2224d869f387dee98ede5f64bdbd7d81a05
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099632-question-6099632
+    fp: sha256:85f33e2cb7b6a79f3dc0a994a6976409056cd9b19d563372cb7e1b11a874850b
+- page: microsoft-windows-11|26H2|26300.10251
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099745-question-6099745
+    fp: sha256:e5ce06520c1fc6ed659956a6fb420cf330847f0a7ba39ff36ab3379d6a86d92c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099824-question-6099824
+    fp: sha256:dfdf313fc30bec34d59fdb9ee518930424a955d52f2b66b6434c87c574eab57c
+- page: microsoft-windows-11|26H2|26300.10251
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6098522-question-6098522
+    fp: sha256:03c1c9ea9ddcae9e82403abd250ff2224d869f387dee98ede5f64bdbd7d81a05
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099632-question-6099632
+    fp: sha256:85f33e2cb7b6a79f3dc0a994a6976409056cd9b19d563372cb7e1b11a874850b
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099678-question-6099678
+    fp: sha256:6266f5cad2dc91b8e7c4249157a1027432af067c8a99cd4fda17ae91ec3f9cdb
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099745-question-6099745
+    fp: sha256:e5ce06520c1fc6ed659956a6fb420cf330847f0a7ba39ff36ab3379d6a86d92c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099824-question-6099824
+    fp: sha256:dfdf313fc30bec34d59fdb9ee518930424a955d52f2b66b6434c87c574eab57c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099834-question-6099834
+    fp: sha256:633413a558f329106644c9a125f79f4af5f79191f70ff241370c3d8633655609
+- page: microsoft-windows-11|26H2|26300.10253
+  kind: identifier
+  label: '0x80070005'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102654-question-6102654
+    fp: sha256:d2183e9e19115eb8d17d7589fa9e9c0913653cfb1fd9df23b1763634aead37ac
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104170-question-6104170
+    fp: sha256:5b7b456c80800bf84bdcc05398a631144d016c1f2a5e09ab38d7888ecdc16e94
+- page: microsoft-windows-11|26H2|26300.10253
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101581-question-6101581
+    fp: sha256:58686307646870057d85329620753f6e8304b6f57b5d5230cd7411e5adbd23f8
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104662-question-6104662
+    fp: sha256:7a1e88bd2355d436a3505a1e90d4a87c90c91d17b7a567d8c137e9d8c13814be
+- page: microsoft-windows-11|26H2|26300.10253
+  kind: identifier
+  label: '0x800f0831'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100350-question-6100350
+    fp: sha256:0ebebef5c2b65a42e7be99b39b558d8e4ea6efc4fb12e2e0ce223e9258bd5456
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101635-question-6101635
+    fp: sha256:ab838bdd584beaedd67c68e293d457c2d43718dd343e8eb00001e887d4cfc6f8
+- page: microsoft-windows-11|26H2|26300.10253
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6100350-question-6100350
+    fp: sha256:0ebebef5c2b65a42e7be99b39b558d8e4ea6efc4fb12e2e0ce223e9258bd5456
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6101581-question-6101581
+    fp: sha256:58686307646870057d85329620753f6e8304b6f57b5d5230cd7411e5adbd23f8
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6102654-question-6102654
+    fp: sha256:d2183e9e19115eb8d17d7589fa9e9c0913653cfb1fd9df23b1763634aead37ac
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103043-question-6103043
+    fp: sha256:87fef0d09e3ddcd8956bde61c790fc664047db785f20587237589af107a8e3ed
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104170-question-6104170
+    fp: sha256:5b7b456c80800bf84bdcc05398a631144d016c1f2a5e09ab38d7888ecdc16e94
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104400-question-6104400
+    fp: sha256:35552139601e8a5d24aaaa4c8678532170d834b7b91c73c0cf291f2d22d34de9
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104662-question-6104662
+    fp: sha256:7a1e88bd2355d436a3505a1e90d4a87c90c91d17b7a567d8c137e9d8c13814be
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6105634-question-6105634
+    fp: sha256:e5f1ec2f5cc840e42c68425f59e773c242994683607d50245c4af2733e099fff
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6109242-question-6109242
+    fp: sha256:2aba95c0946395765d95e5b7e4490441062fff9803a2f3811a494fe220b68418
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110694-question-6110694
+    fp: sha256:f4bae4d51f00235d9a93996faa944001d25624f66ba49fb49136d8b5a5715f65
+- page: microsoft-windows-11|26H2|26300.9818
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6056779-windows-update-2026-10-preview-update
+    fp: sha256:910979251079878f1a8f451ddaee31f2b56cdbe961ebb50052c76f12d1440ee3
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6063904-question-6063904
+    fp: sha256:9c1d04291981b957a606a55cbb66fd58f194ce709dd8b9927305ebcc11b7a863
+- page: microsoft-windows-11|26H2|26300.9818
+  kind: symptom
+  label: boot_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6063511-question-6063511
+    fp: sha256:e3e8a3ab9838b0449fe3e5e1d623faabbab936b38e6aeb26b0593d6cf034ce2c
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6065914-question-6065914
+    fp: sha256:d0734aa6f583e47dfa554981b50c11656d2a2343a41130d2174f90a9afec511e
+- page: microsoft-windows-11|26H2|26300.9818
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6056779-windows-update-2026-10-preview-update
+    fp: sha256:910979251079878f1a8f451ddaee31f2b56cdbe961ebb50052c76f12d1440ee3
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6063904-question-6063904
+    fp: sha256:9c1d04291981b957a606a55cbb66fd58f194ce709dd8b9927305ebcc11b7a863
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6076716-question-6076716
+    fp: sha256:09e040288fe3a3dd794ca7a7218a269520120e2970f833ee68d25eb4134bebb8
+- page: microsoft-windows-11|26H2|26300.9974
+  kind: identifier
+  label: '0x800F0922'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6068707-question-6068707
+    fp: sha256:f8a194063004677e0e66765fcde33d553aee685a88f4b9125844e1778d4983f9
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6073541-question-6073541
+    fp: sha256:f9fa1f72b3376322a65d0142bf05b28bcddb1d249a1c6ac5fb3ada4b1ab109f8
+- page: microsoft-windows-11|26H2|26300.9974
+  kind: identifier
+  label: '0x800f081f'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072218-question-6072218
+    fp: sha256:8c35f6fd05c208f4caef4ae741dae11552a8a158a5cbe8334769aa48b55f2927
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6083828-question-6083828
+    fp: sha256:3657d54df26142fddd04c9cd0de223066b3ff65207155580eec569b194a6488f
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6083831-question-6083831
+    fp: sha256:a85d2e6940f73ba106a6890166143e0cfac66c839c295a18b5dec881bdd30a8a
+- page: microsoft-windows-11|26H2|26300.9974
+  kind: identifier
+  label: '0x800f0993'
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067328-question-6067328
+    fp: sha256:8ae87c2d8358ea26e8bccde55b3caf6328f882a5709ec7a1ffc0d4d43854b8a0
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067564-question-6067564
+    fp: sha256:3eb4ab42eed362fc55c98e75dd2dc0fc754634571b948baa14ca0aab735809ba
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067961-question-6067961
+    fp: sha256:d18040d85477076eda0f268863186632769bba1f6f3ba44060a2ac4e9f9cd1a0
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6068248-question-6068248
+    fp: sha256:4a72ae3e56767e652d18bf5d7e8ec45c6808c5cb030a7b099c1c06b65a492a84
+- page: microsoft-windows-11|26H2|26300.9974
+  kind: symptom
+  label: boot_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6068782-question-6068782
+    fp: sha256:6041e53ed6d786d293eef42f5522d528609c4d8aed9841c8b88b9303f6e8a01f
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072271-question-6072271
+    fp: sha256:f3e32099bdc56420352b7429a4e703f4e02a9cea54abdd87e6121759ec0bdc1e
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6073541-question-6073541
+    fp: sha256:f9fa1f72b3376322a65d0142bf05b28bcddb1d249a1c6ac5fb3ada4b1ab109f8
+- page: microsoft-windows-11|26H2|26300.9974
+  kind: symptom
+  label: crash
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6073729-question-6073729
+    fp: sha256:44ea906b71bf3662d0ca90ef453f101476f203c29993c9bdf256882c8796e875
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6074869-question-6074869
+    fp: sha256:592c9d91feb873a334fefb73d362dde5eef8d96b157e9df5680564dce2d1ab34
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6075715-question-6075715
+    fp: sha256:68c2f580f69028f0fe5f9032dafd0dc3a1475f73881f03168fc3ac8ab20a11f6
+- page: microsoft-windows-11|26H2|26300.9974
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067187-question-6067187
+    fp: sha256:6aa76a2a6752441ca8dd094239118d8c46d19aaaf7703f3ed922343972f3a14a
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067328-question-6067328
+    fp: sha256:8ae87c2d8358ea26e8bccde55b3caf6328f882a5709ec7a1ffc0d4d43854b8a0
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067564-question-6067564
+    fp: sha256:3eb4ab42eed362fc55c98e75dd2dc0fc754634571b948baa14ca0aab735809ba
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6067961-question-6067961
+    fp: sha256:d18040d85477076eda0f268863186632769bba1f6f3ba44060a2ac4e9f9cd1a0
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6068248-question-6068248
+    fp: sha256:4a72ae3e56767e652d18bf5d7e8ec45c6808c5cb030a7b099c1c06b65a492a84
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072040-question-6072040
+    fp: sha256:5016270210059ae19ca40bc8dbb079efecd0a8028dd56bdafac97b0ace43c761
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6072218-question-6072218
+    fp: sha256:8c35f6fd05c208f4caef4ae741dae11552a8a158a5cbe8334769aa48b55f2927
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6074137-question-6074137
+    fp: sha256:c85108c16df98cc4eb4b39eb7a70ac183c8546c4655080233133ac87aad4dcc7
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6083828-question-6083828
+    fp: sha256:3657d54df26142fddd04c9cd0de223066b3ff65207155580eec569b194a6488f
