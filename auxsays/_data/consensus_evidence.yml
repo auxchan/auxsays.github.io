@@ -176309,3 +176309,102 @@ evidence:
   title_dedup_sha256: 6e4b35cd153e7923314143f8c595316ed261898d4a99be81dce14dfcedcfcfd1
   issue_bucket: browser/plugin handoff failure
   facts_rule_version: v1
+- id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-stylize-pdf-crashes-and-exhausts-usage-limit-16614
+  product_id: adobe-acrobat-pro
+  update_version: 26.003.22210
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-stylize-pdf-crashes-and-exhausts-usage-limit-1661446
+  parent_title: Acrobat Stylize PDF Crashes and Exhausts Usage Limit
+  report_title: Acrobat Stylize PDF Crashes and Exhausts Usage Limit
+  report_text_excerpt: '...who can escalate this issue. System Information: Platform: macOS Adobe Acrobat Version: 2026.003.22210 Update Status: Adobe confirms the application is current. Date of Issue: December 24, 2026 Description of the Problem: This morning, I attempted approximately 10–15...'
+  captured_at: '2026-12-24T13:47:11Z'
+  source_date: '2026-12-24'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2026.003.22210
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 874edad8e5cf654ea55357e8eb00c85da68b289f3da1a874e75c38770cce98cf
+  title_dedup_sha256: 4c132a046794e37c5d6f3d5487544b5b5e0879f15aaa9bf829b4546cd9ccec30
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6111257-question-6111257
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6111257/install-error-0x800736b3-update-2026-12-kb5143899
+  parent_title: Install error - 0x800736b3 Update 2026-12 (KB5143899) (26300.10253) - Microsoft Q&A
+  report_title: Install error - 0x800736b3 Update 2026-12 (KB5143899) (26300.10253) - Microsoft Q&A
+  report_text_excerpt: 'Install error - 0x800736b3 Update 2026-12 (KB5143899) (26300.10253) - Microsoft Q&A Afterwards, also DISM failed: Error 0x800f0915'
+  captured_at: '2026-12-24T14:50:11Z'
+  source_date: '2026-12-23'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f225fb7dcd80e822e628591acd53f6bd498f4666cb863c5a25e6218b1a1a8ee0
+  title_dedup_sha256: 8cec9d98beeaf9fcb2588aa6f960ff1e70f11e91a1bf904cfffbf497383c6c02
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6111559-question-6111559
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6111559/windows-11-enterprise-evaluation-offline-activatio
+  parent_title: Windows 11 Enterprise Evaluation offline activation – Error 0xC004F009 - Microsoft Q&A
+  report_title: Windows 11 Enterprise Evaluation offline activation – Error 0xC004F009 - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 Enterprise Evaluation offline activation – Error 0xC004F009 - Microsoft Q&A Hello, I recently installed Windows 11 Enterprise Evaluation (26H2) in an isolated virtual machine for software development and security testing. My configuration: Oracle VirtualBox 7.2.22...'
+  captured_at: '2026-12-24T14:59:45Z'
+  source_date: '2026-12-23'
+  target_release_date: '2026-09-29'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9457'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9457'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9457'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 45e7fffa7e1aa65f6486129dca9a45323125842889d6db18c5694a730d30a017
+  title_dedup_sha256: 11c8f28a822202dfda0714b304bd2d806ae81d79fba57064ad37013af66b2fc7
+  issue_bucket: update/install failure
+  facts_rule_version: v1
