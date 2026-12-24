@@ -59,7 +59,7 @@ if str(_SCRIPTS) not in sys.path:
 from lib import acrobat_probe as ap  # noqa: E402
 from lib import acrobat_rotation as rot  # noqa: E402
 from lib import rejection_ledger  # noqa: E402
-from lib.production_sources import source_of  # noqa: E402
+from lib.production_sources import iter_production_sources, source_of  # noqa: E402
 from patch_collectors import adobe_acrobat_community as ac  # noqa: E402
 from patch_collectors import base  # noqa: E402
 from patch_collectors import runtime_budget as rb  # noqa: E402
@@ -555,19 +555,19 @@ def part_q(tmp: Path) -> None:
 def part_d(tmp: Path) -> None:
     print("\n-- D. DELIVERED_RUNS_PER_DAY is reporting only --")
     readers = []
-    for path in sorted(_SCRIPTS.rglob("*.py")):
-        if "tests" in path.relative_to(_SCRIPTS).parts:
-            continue
-        for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+    scanned = iter_production_sources(
+        "**/*.py", expect=["lib/acrobat_rotation.py", "patch_collectors/adobe_acrobat_community.py"])
+    for source in scanned:
+        for line in source.text.splitlines():
             if "DELIVERED_RUNS_PER_DAY" in line and not line.lstrip().startswith("#"):
-                readers.append((path.relative_to(_SCRIPTS).as_posix(), line.strip()))
+                readers.append((source.rel.split("auxsays/scripts/", 1)[-1], line.strip()))
     workflows = [p.name for p in (_REPO / ".github" / "workflows").glob("*.y*ml")
                  if "DELIVERED_RUNS_PER_DAY" in p.read_text(encoding="utf-8")]
     check("D1 outside the tests the constant is defined once and read once, by the coverage line's stated days",
           readers == [("lib/acrobat_rotation.py", f"DELIVERED_RUNS_PER_DAY = {rot.DELIVERED_RUNS_PER_DAY}"),
                       ("patch_collectors/adobe_acrobat_community.py",
                        'days = rot.revisit_bound_days(event["revisit_bound_runs"], rot.DELIVERED_RUNS_PER_DAY)')]
-          and not workflows, str(readers + workflows))
+          and not workflows and len(scanned) > 100, f"{readers + workflows} scanned={len(scanned)}")
     start = datetime(2020, 1, 5, tzinfo=timezone.utc)
     big = [rec(P, f"2{i // 100}.00{1 + (i // 10) % 9}.{20000 + i}", start + timedelta(days=7 * i)) for i in range(223)]
     ev, lg = write_fixtures(tmp, "d", evidence=[], ledger=[])
