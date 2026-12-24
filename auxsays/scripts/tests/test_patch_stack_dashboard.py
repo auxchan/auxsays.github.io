@@ -96,9 +96,11 @@ print tpl.render!('site' => payload['site'])
 # selectors made of tags, classes and attributes with descendant combinators) and runs the shipped
 # watchlist + installed-versions + My Patch Stack code over it, unchanged. A click is what a browser
 # does for a button: focus it (Chrome; Safari does not, which `*-nofocus` models), then dispatch
-# `click` to the document listeners. Layout is a deliberately crude model that keeps one property a
+# `click` to the document listeners. Layout is a deliberately crude model that keeps two properties a
 # real page has: every visible card is 200px tall, so a card added ABOVE an element moves it down by
-# 200px; window.scrollBy moves the viewport, and scrollIntoView is recorded.
+# 200px; and a repaint can move things too (a pressed control counts 5px rather than 1px, as in Edge
+# a card's "Watching" -> "Watch product" relabel moved the tag below it by 25px before any listener
+# ran). window.scrollTo/scrollBy move the viewport, and scrollIntoView is recorded.
 _STACK_DOM_PROBE = r"""
 const fs = require('fs');
 const input = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
@@ -174,16 +176,19 @@ class El {
       walk(this.doc, (n) => {
         if (done) return;
         if (n === self) { done = true; return; }
-        if (!n.contains(self) && n.offsetParent !== null) y += 'data-stack-card' in n.attrs ? 200 : 1;
+        if (!n.contains(self) && n.offsetParent !== null) {
+          y += 'data-stack-card' in n.attrs ? 200 : (n.classList.contains('is-watching') ? 5 : 1);
+        }
       });
     }
     const top = y - this.doc.scrollY;
     return { top, bottom: top + 1, left: 0, right: 0, width: 0, height: 1 };
   }
-  scrollIntoView() {
+  scrollIntoView(opts) {
     const host = this.closest('[data-stack-chooser-tags], [data-stack-add-tags]');
     this.doc.scrolledIntoView.push((this.dataset.watchProduct || '?') + '@'
-      + (host ? (host.hasAttribute('data-stack-add-tags') ? 'add' : 'empty') : 'other'));
+      + (host ? (host.hasAttribute('data-stack-add-tags') ? 'add' : 'empty') : 'other')
+      + ':' + ((opts && opts.block) || 'start'));
   }
   matches(sel) { return matchList(this, sel); }
   closest(sel) { for (let n = this; n && n.nodeType === 1; n = n.parentNode) if (matchList(n, sel)) return n; return null; }
@@ -349,6 +354,9 @@ const results = input.scenarios.map((sc) => {
     localStorage: { getItem: (k) => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } },
     addEventListener() {},
     scrollBy: (x, y) => { doc.scrollY += Number(y) || 0; },
+    scrollTo: (x, y) => { doc.scrollY = Number(y) || 0; },
+    scrollX: 0,
+    get scrollY() { return doc.scrollY; },
   };
   const out = { states: [], error: '' };
   const tagFor = (where, id) => {
@@ -1640,13 +1648,14 @@ def run() -> int:
           and (added.get("scrollY") or 0) >= 200 and dropped.get("scrollY") == 0,
           f"tops {one.get('trackedTop')}/{added.get('trackedTop')}/{dropped.get('trackedTop')}"
           f" scroll {added.get('scrollY')}/{dropped.get('scrollY')}")
-    check("AD13 the first pick and the last drop bring that product's visible tag into view",
-          picked.get("scrolledIntoView") == [f"{second}@add"]
-          and emptied.get("scrolledIntoView") == [f"{second}@add", f"{second}@empty"],
+    # Centred: measured in Edge, 'nearest' left the tag flush on the bottom edge, the list below the fold.
+    check("AD13 the first pick and the last drop bring that product's visible tag into view, centred",
+          picked.get("scrolledIntoView") == [f"{second}@add:center"]
+          and emptied.get("scrolledIntoView") == [f"{second}@add:center", f"{second}@empty:center"],
           f"{picked.get('scrolledIntoView')} / {emptied.get('scrolledIntoView')}")
     sp0, sp1, sp2 = st(2, 0), st(2, 1), st(2, 2)
     check("AD14 a pointer pick that does not focus the tag (Safari) still keeps the list in view and steals no focus",
-          sp1.get("stored") == [second] and sp1.get("scrolledIntoView") == [f"{second}@add"]
+          sp1.get("stored") == [second] and sp1.get("scrolledIntoView") == [f"{second}@add:center"]
           and sp2.get("stored") == sorted([second, third]) and sp2.get("count") == "2"
           and sp2.get("trackedTop") == sp1.get("trackedTop") is not None and (sp2.get("scrollY") or 0) >= 200
           and all((x.get("focus") or {}).get("where") == "body" for x in (sp0, sp1, sp2)),
@@ -1662,6 +1671,15 @@ def run() -> int:
           and emptied.get("live") == f"{names.get(second)} removed from your stack."
           and iv0.get("live") == "" and iv_rendered.get("live") == "",
           f"{added.get('live')!r} / {dropped.get('live')!r} / {iv_rendered.get('live')!r}")
+    # Every pick now writes to the live region, so it must really be screen-reader-only: its class
+    # (`visually-hidden`) had no rule anywhere, and in Edge each status printed in the hero.
+    live_rule = re.search(r"\.patch-stack-live\s*\{([^}]*)\}", css)
+    live_decl = live_rule.group(1) if live_rule else ""
+    check("AD18 the live region is hidden from sight but not from screen readers",
+          'class="patch-stack-live' in tpl and "position: absolute" in live_decl and "overflow: hidden" in live_decl
+          and "clip" in live_decl and "width: 1px" in live_decl and "height: 1px" in live_decl
+          and "display: none" not in live_decl and "visibility: hidden" not in live_decl,
+          live_decl[:200] or "no .patch-stack-live rule")
     card_focus, card_after = st(4, 1), st(4, 2)
     check("AD17 a pick on a tag that re-renders the card focus was on still rescues that focus to a heading",
           (card_focus.get("focus") or {}).get("where") == "other" and (card_focus.get("focus") or {}).get("same") is True

@@ -228,12 +228,18 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // `source` is the control the reader activated, when there is one (a storage event from another
-  // tab has none). Listeners that redraw around it -- My Patch Stack keeps that control in view --
-  // read it from the event; nothing else does.
-  const syncWatchControls = (source) => {
+  // tab has none), and `sourceTop` where it sat on screen at that moment, measured before anything
+  // repainted. Listeners that redraw around it -- My Patch Stack keeps that control where it was --
+  // read them from the event; nothing else does.
+  const syncWatchControls = (source, sourceTop) => {
     paintWatchControls();
-    document.dispatchEvent(new CustomEvent('auxsays:watchlist-change',
-      { detail: { size: readWatchlist().size, source: source || null } }));
+    document.dispatchEvent(new CustomEvent('auxsays:watchlist-change', {
+      detail: {
+        size: readWatchlist().size,
+        source: source || null,
+        sourceTop: typeof sourceTop === 'number' ? sourceTop : null,
+      },
+    }));
   };
 
   document.addEventListener('click', (event) => {
@@ -243,8 +249,11 @@ document.addEventListener('DOMContentLoaded', () => {
     event.preventDefault();
     event.stopPropagation();
     const id = button.dataset.watchProduct;
+    // Measured BEFORE the repaint: repainting relabels other controls ("Watching" -> "Watch
+    // product" on a card above), which can move this one before any listener could measure it.
+    const top = button.getBoundingClientRect().top;
     setWatched(id, !isWatched(id));
-    syncWatchControls(button);
+    syncWatchControls(button, top);
   });
 
   // Another tab changed the list: reflect it here rather than showing two different truths.
@@ -1478,29 +1487,38 @@ document.addEventListener('DOMContentLoaded', () => {
       // focus is on (another tab's change). Tags are never redrawn, so it is still in the page.
       const inChooser = (node) => !!(node && node.closest
         && node.closest('[data-stack-chooser-tags], [data-stack-add-tags]'));
-      const source = event && event.detail ? event.detail.source : null;
+      const detail = (event && event.detail) || {};
+      const source = detail.source || null;
       const tag = inChooser(source) ? source : (inChooser(hadFocus) ? hadFocus : null);
-      const before = tag && tag.offsetParent !== null ? tag.getBoundingClientRect().top : null;
+      // Where the reader saw the tag: for their own pick, where it was when they used it.
+      let before = null;
+      if (tag && tag === source && typeof detail.sourceTop === 'number') before = detail.sourceTop;
+      else if (tag && tag.offsetParent !== null) before = tag.getBoundingClientRect().top;
       renderStack();
       paintWatchControls();
       if (tag && tag.offsetParent !== null) {
         // Same panel. Adding or dropping a product adds or removes a card ABOVE "Watch more
         // products", which pushes the tag the reader is using out from under the pointer (and
-        // Safari has no scroll anchoring to hold it). Scroll by exactly what it moved.
-        const moved = before === null ? 0 : tag.getBoundingClientRect().top - before;
-        if (Math.abs(moved) >= 1) window.scrollBy(0, moved);
+        // Safari has no scroll anchoring to hold it; measured in Edge, Chromium's did not hold it
+        // either). Scroll by exactly what it moved.
+        if (before !== null) {
+          const moved = tag.getBoundingClientRect().top - before;
+          if (Math.abs(moved) >= 1) window.scrollBy(0, moved);
+        }
       } else if (tag) {
         // The first pick hides the empty state and shows the list as "Watch more products" at the
         // foot of the stack; the last unwatch moves it back. The tag the reader used is now hidden,
         // so bring the visible one for the same product into view -- otherwise the next Space or
         // click lands on a tag they cannot see -- and move focus there if it was on the old one.
+        // Centred, not 'nearest': measured in Edge, 'nearest' left it flush on the viewport's
+        // bottom edge with the rest of the list below the fold.
         const id = String(tag.dataset.watchProduct || '');
         const twin = Array.from(document.querySelectorAll(
           '[data-stack-chooser-tags] [data-watch-product], [data-stack-add-tags] [data-watch-product]'))
           .find((el) => el.dataset.watchProduct === id && el.offsetParent !== null);
         if (twin) {
           if (hadFocus === tag) twin.focus({ preventScroll: true });
-          twin.scrollIntoView({ block: 'nearest' });
+          twin.scrollIntoView({ block: 'center' });
         }
       }
       // Separate from the tag cases: in Safari a pointer pick on a tag leaves focus where it was,
