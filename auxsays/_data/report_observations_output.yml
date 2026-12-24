@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-24T05:42:31Z'
-source_commit: 271b1acc85a4f85be942eaaa9fbe91ee6736eeaf
+generated_at: '2026-12-24T18:59:34Z'
+source_commit: 50d8a7ed4e067b508e5ef0764ba433037bc951d5
 vocabulary:
   boot_failure: boot failures or blue-screen stop errors
   crash: crashes
@@ -546,6 +546,10 @@ observations:
     fp: sha256:c35f64d87a14382859b724ce64b0788533d7b1c4cd24aa08e0b898e770b88abd
   - product_id: adobe-acrobat-pro
     update_version: 24.004.20272
+    id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-macos-crashing-when-launching-since-latest-upd
+    fp: sha256:d383ffd2d7fe5e5fee46e473c5aebea036a087b4fd80641584002d435638905a
+  - product_id: adobe-acrobat-pro
+    update_version: 24.004.20272
     id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-crash-and-freezes-1298875
     fp: sha256:0e1a81e003a2273612c50a064082191cbc20f6b56e8ca94e7b5d062b61b1bd86
   - product_id: adobe-acrobat-pro
@@ -674,6 +678,10 @@ observations:
     fp: sha256:6b6b61161fd5a18cb6432aad6df81ecc6f23d97ec6527a30174b1d09e5de714b
   - product_id: adobe-acrobat-pro
     update_version: 26.003.22210
+    id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-stylize-pdf-crashes-and-exhausts-usage-limit-16614
+    fp: sha256:cbb021f05940b20c7c5c9b6559fee9fb617ee46be032363374823a65de3c1bad
+  - product_id: adobe-acrobat-pro
+    update_version: 26.003.22210
     id: acrobat-26-003-22210-adobe-community-bug-report-https-community-adobe-com-questions-9-says-acrobat-unexpectedly-quit-when-it-did-not-error-messa
     fp: sha256:912725aeee4d4aef07aeb7d3080d045201f48baebc3742e8435947ea1ea4e011
 - page: adobe-acrobat-reader|15.023.20053|
@@ -700,6 +708,18 @@ observations:
     update_version: 17.012.20093
     id: acrobat-17-012-20093-adobe-community-bug-report-https-community-adobe-com-questions-12-xfa-forms-problem-after-update-of-acrobat-reader-from-8-8
     fp: sha256:a8d595c10f240782714aafaeb02cb5c67e7781b0f2d0a13f8a5a40e6e4e06e2e
+- page: adobe-acrobat-reader|18.011.20040|
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: adobe-acrobat-reader
+    update_version: 18.011.20040
+    id: acrobat-18-011-20040-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-dc-installation-error-a-program-run-as-part
+    fp: sha256:da024b4712ae2aa082bdde89d847ba07b0fd27fe021146a62a0d291ac9aa01e6
+  - product_id: adobe-acrobat-reader
+    update_version: 18.011.20040
+    id: acrobat-18-011-20040-adobe-community-bug-report-https-community-adobe-com-questions-624-adobe-reader-dc-2018-011-20040-won-t-install-via-gpo-to
+    fp: sha256:bc2f101b40936168e87366720dd95c6e2a31a71e9eec44c92e7aabccf8af3ecd
 - page: adobe-acrobat-reader|19.008.20080|
   kind: symptom
   label: crash
@@ -2104,6 +2124,10 @@ observations:
     update_version: 26H2
     id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6110694-question-6110694
     fp: sha256:f4bae4d51f00235d9a93996faa944001d25624f66ba49fb49136d8b5a5715f65
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6111257-question-6111257
+    fp: sha256:909cdc53641747249992b9d2c62547edb8c22b53e7dea13972d1abde076e8e99
 - page: microsoft-windows-11|26H2|26300.9818
   kind: identifier
   label: '0x800f081f'
