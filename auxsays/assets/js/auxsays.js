@@ -765,6 +765,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const attentionNone = document.querySelector('[data-stack-attention-none]');
     const allGrid = document.querySelector('[data-stack-all-grid]');
     const chooserTags = document.querySelector('[data-stack-chooser-tags]');
+    const addTags = document.querySelector('[data-stack-add-tags]');
 
     // An elevated signal is something the record ALREADY says. Nothing here invents a verdict or
     // promotes negative sentiment into one: rank 0-2 is AVOID / WAIT / TEST FIRST as the shared
@@ -805,6 +806,25 @@ document.addEventListener('DOMContentLoaded', () => {
       const url = String(value == null ? '' : value).trim();
       return url.startsWith('/') && !url.startsWith('//') ? url : '';
     };
+
+    // THE PRODUCT CHOOSER: every tracked product as a watch tag. ONE helper feeds both places it
+    // appears -- the empty state and the "Watch more products" panel under a non-empty stack -- so
+    // the two lists cannot drift. A product with no record yet is still watchable (the card has a
+    // branch for it), so every product is listed, leading with the ones that have patches. The tags
+    // carry `data-watch-product`, so the delegated watch handler toggles them and
+    // paintWatchControls keeps aria-pressed in step; the initial state is printed here as well so a
+    // freshly rendered tag never flashes as unwatched.
+    const chooserHtml = (products, watchedIds) => (Array.isArray(products) ? products : [])
+      .filter((p) => p && p.id)
+      .sort((a, b) => (a.href ? 0 : 1) - (b.href ? 0 : 1)
+        || String(a.name || '').localeCompare(String(b.name || '')))
+      .map((p) => {
+        const on = !!(watchedIds && watchedIds.has(String(p.id).toLowerCase()));
+        return `<button type="button" class="patch-watch-tag${on ? ' is-watching' : ''}" data-watch-product="${esc(p.id)}"`
+          + ` data-watch-label="${esc(p.name)}" aria-pressed="${on ? 'true' : 'false'}">`
+          + `<span class="patch-watch-tag__mark" aria-hidden="true"></span>${esc(p.name)}</button>`;
+      })
+      .join('');
 
     // SINCE YOUR LAST VISIT (R3-RET) -- BEGIN pure functions. scripts/tests/test_since_last_visit.py
     // runs this region as shipped under node, so nothing in it touches the DOM or storage.
@@ -1274,21 +1294,17 @@ document.addEventListener('DOMContentLoaded', () => {
       if (strip) strip.hidden = isEmpty;
       renderSince(watched);
 
+      // The chooser is drawn on EVERY render, empty or not. It used to be drawn only for an empty
+      // stack, inside the empty-state panel that hides once one product is watched, so after the
+      // first pick the reader had no way left on this page to add a second product.
+      const watchedIds = new Set(watched.map((entry) => String(entry.id).toLowerCase()));
       if (isEmpty) {
-        if (chooserTags && !chooserTags.childElementCount) {
-          chooserTags.innerHTML = catalogue
-            .filter((p) => p && p.id)
-            // A product with no record yet is still watchable -- the card has a branch for it --
-            // so the chooser lists all of them and simply leads with the ones that have patches.
-            .sort((a, b) => (a.href ? 0 : 1) - (b.href ? 0 : 1)
-              || String(a.name || '').localeCompare(String(b.name || '')))
-            .map((p) => `<button type="button" class="patch-watch-tag" data-watch-product="${esc(p.id)}"`
-              + ` data-watch-label="${esc(p.name)}" aria-pressed="false">`
-              + `<span class="patch-watch-tag__mark" aria-hidden="true"></span>${esc(p.name)}</button>`)
-            .join('');
-        }
+        if (chooserTags) chooserTags.innerHTML = chooserHtml(catalogue, watchedIds);
+        if (addTags) addTags.innerHTML = '';
         return;
       }
+      if (chooserTags) chooserTags.innerHTML = '';
+      if (addTags) addTags.innerHTML = chooserHtml(catalogue, watchedIds);
 
       const flagged = watched.map((entry) => [entry, attentionOf(entry)]).filter(([, reason]) => reason);
       const withEvidence = watched.filter((entry) => (Number(entry.n) || 0) > 0);
@@ -1456,9 +1472,20 @@ document.addEventListener('DOMContentLoaded', () => {
       // merely scrolling.
       const hadFocus = document.activeElement;
       const wasOnACard = !!(hadFocus && hadFocus.closest && hadFocus.closest('[data-stack-card]'));
+      // A chooser tag is redrawn on every render, and the first pick moves the list from the empty
+      // state into the "Watch more products" panel (the last unwatch moves it back). Either way the
+      // tag the reader activated is gone, so focus goes to the visible tag for the same product.
+      const tagId = hadFocus && hadFocus.closest && hadFocus.dataset
+        && hadFocus.closest('[data-stack-chooser-tags], [data-stack-add-tags]')
+        ? String(hadFocus.dataset.watchProduct || '') : '';
       renderStack();
       paintWatchControls();
-      if (wasOnACard && !document.body.contains(hadFocus)) {
+      if (tagId && (!document.body.contains(hadFocus) || hadFocus.offsetParent === null)) {
+        const tag = Array.from(document.querySelectorAll(
+          '[data-stack-chooser-tags] [data-watch-product], [data-stack-add-tags] [data-watch-product]'))
+          .find((el) => el.dataset.watchProduct === tagId && el.offsetParent !== null);
+        if (tag) tag.focus({ preventScroll: true });
+      } else if (wasOnACard && !document.body.contains(hadFocus)) {
         // The empty state replaces the grid when the last product goes, and `querySelector` finds
         // headings inside a `hidden` section quite happily -- focusing one is a silent no-op that
         // drops the reader at the top of the document.

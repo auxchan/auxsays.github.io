@@ -334,5 +334,20 @@ permalink: /updates/my-stack/
       </div>
       <div class="patch-stack-grid" data-stack-all-grid></div>
     </section>
+
+    {%- comment -%}
+      ADD SOFTWARE. The same chooser the empty state carries, drawn by the same helper in auxsays.js,
+      so a reader who already watches something can still add (or drop) any tracked product here.
+      Without it the only chooser sat in the empty state, which hides after the first pick.
+    {%- endcomment %}
+    <section class="panel patch-stack-add" data-stack-add aria-labelledby="stack-add-title">
+      <div class="section-head">
+        <div class="eyebrow">Add software</div>
+        <h2 id="stack-add-title">Watch more products</h2>
+      </div>
+      <p class="patch-stack-add__hint">Select a product to add it to your stack. Products you already
+        watch are marked; select one again to stop watching it.</p>
+      <div class="patch-stack-chooser-tags" data-stack-add-tags></div>
+    </section>
   </section>
 </section>
