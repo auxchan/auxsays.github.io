@@ -59,9 +59,20 @@ RECENT_WINDOW = 4
 RECENT_SLOTS = 2
 DEFAULT_MAX_RECORDS_PER_RUN = 10
 MAX_RECORDS_ENV = "AUXSAYS_ACROBAT_MAX_RECORDS_PER_RUN"
-# Scheduled runs GitHub actually delivered: 20 in 9.4 days (2026-11-17..26) = 2.1/day against a 4/day
-# cron; rounded down. Used only to state the revisit bound in days against the freshness window.
-DELIVERED_RUNS_PER_DAY = 2.0
+# Collection runs that actually walked Acrobat, measured 2026-12-23 from the rotation cursor itself (the
+# distinct `last_run` stamps on the adobe_community_algolia_search rows in _data/evidence_method_health.yml,
+# Pro and Reader alike): from 2026-12-13T00:00Z, 39 stamps in 10.43 days = 3.64/day; from 2026-12-17T00:00Z,
+# 26-27 stamps in 6.57 days = 3.8-4.0/day; the Patch Evidence Collection run list, 23 runs in 5.96 days =
+# 3.86/day. Scheduled runs plus the missed-run recovery dispatches, which walk the same rotation. The rate
+# depends on the window, so this is the lowest of them rounded down: 3.6. Was 2.0 (20 scheduled runs in
+# 9.4 days, 2026-11-17..26), which made every run warn `revisit_bound_exceeds_freshness_window` once an
+# edition passed 172 records (the walk reaches 8 records a run at the 40-request ceiling): at 223 records
+# it stated 37 runs = 18.5 days, where the delivered cadence gives 10.3. Records still stale from the
+# slower weeks before 2026-12-17 are reported on the same line as `stale_remaining` /
+# `oldest_last_checked`, which this constant does not touch.
+# Used ONLY to state the revisit bound in days against the freshness window on the `acrobat_coverage`
+# line (adobe_acrobat_community._emit_coverage): it feeds no order, no cap, no ceiling and no schedule.
+DELIVERED_RUNS_PER_DAY = 3.6
 # Requests one record can cost the primary method: 1 searchToken + up to MAX_ALGOLIA_QUERIES (3)
 # Algolia queries + 1 getTopics batch. Stated here for the ceiling arithmetic; the collector's own
 # constants are what bound it, and the replay test pins that the two agree.
