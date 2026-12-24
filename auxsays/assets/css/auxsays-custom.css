@@ -5326,6 +5326,10 @@ th[aria-sort="descending"] .patch-sort-btn { color: var(--text-0); }
   font-size: .86rem; color: var(--text-1);
 }
 .patch-stack-strip[hidden] { display: none !important; }
+/* The page's status line for screen readers. It carried `visually-hidden` with no rule behind that
+   class, so every status it announced also printed in the hero and pushed the page down. */
+.patch-stack-live { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 .patch-stack-strip strong { color: var(--text-0); font-size: 1.05rem; margin-right: .3rem; }
 
 .patch-stack-empty { padding: 1.7rem 1.5rem; display: grid; gap: .7rem; }
@@ -5367,6 +5371,10 @@ th[aria-sort="descending"] .patch-sort-btn { color: var(--text-0); }
 .patch-stack-body { display: grid; gap: 1.35rem; }
 .patch-stack-body[hidden] { display: none !important; }
 .patch-stack-attention, .patch-stack-all { padding: 1.45rem 1.5rem; }
+/* Add software: the chooser under a non-empty stack. Pressed tags use the existing .is-watching look. */
+.patch-stack-add { padding: 1.45rem 1.5rem; display: grid; gap: .75rem; }
+.patch-stack-add .section-head h2 { margin: 0; }
+.patch-stack-add__hint { margin: 0; color: var(--text-1); font-size: .86rem; }
 .patch-stack-none { margin: 0; color: var(--text-1); font-size: .9rem; }
 .patch-stack-none[hidden] { display: none !important; }
 
@@ -5422,7 +5430,7 @@ th[aria-sort="descending"] .patch-sort-btn { color: var(--text-0); }
 
 @media (max-width: 640px) {
   .patch-stack-grid { grid-template-columns: 1fr; }
-  .patch-stack-attention, .patch-stack-all, .patch-stack-empty, .patch-stack-since { padding: 1.2rem 1.05rem; }
+  .patch-stack-attention, .patch-stack-all, .patch-stack-empty, .patch-stack-since, .patch-stack-add { padding: 1.2rem 1.05rem; }
   .patch-stack-card__head { flex-direction: column; gap: .4rem; }
   .patch-stack-unwatch { margin-left: 0; }
 }

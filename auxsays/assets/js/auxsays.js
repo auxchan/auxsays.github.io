@@ -227,10 +227,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
-  const syncWatchControls = () => {
+  // `source` is the control the reader activated, when there is one (a storage event from another
+  // tab has none), and `sourceTop` where it sat on screen at that moment, measured before anything
+  // repainted. Listeners that redraw around it -- My Patch Stack keeps that control where it was --
+  // read them from the event; nothing else does.
+  const syncWatchControls = (source, sourceTop) => {
     paintWatchControls();
-    document.dispatchEvent(new CustomEvent('auxsays:watchlist-change',
-      { detail: { size: readWatchlist().size } }));
+    document.dispatchEvent(new CustomEvent('auxsays:watchlist-change', {
+      detail: {
+        size: readWatchlist().size,
+        source: source || null,
+        sourceTop: typeof sourceTop === 'number' ? sourceTop : null,
+      },
+    }));
   };
 
   document.addEventListener('click', (event) => {
@@ -240,8 +249,11 @@ document.addEventListener('DOMContentLoaded', () => {
     event.preventDefault();
     event.stopPropagation();
     const id = button.dataset.watchProduct;
+    // Measured BEFORE the repaint: repainting relabels other controls ("Watching" -> "Watch
+    // product" on a card above), which can move this one before any listener could measure it.
+    const top = button.getBoundingClientRect().top;
     setWatched(id, !isWatched(id));
-    syncWatchControls();
+    syncWatchControls(button, top);
   });
 
   // Another tab changed the list: reflect it here rather than showing two different truths.
@@ -765,6 +777,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const attentionNone = document.querySelector('[data-stack-attention-none]');
     const allGrid = document.querySelector('[data-stack-all-grid]');
     const chooserTags = document.querySelector('[data-stack-chooser-tags]');
+    const addTags = document.querySelector('[data-stack-add-tags]');
 
     // An elevated signal is something the record ALREADY says. Nothing here invents a verdict or
     // promotes negative sentiment into one: rank 0-2 is AVOID / WAIT / TEST FIRST as the shared
@@ -805,6 +818,23 @@ document.addEventListener('DOMContentLoaded', () => {
       const url = String(value == null ? '' : value).trim();
       return url.startsWith('/') && !url.startsWith('//') ? url : '';
     };
+
+    // THE PRODUCT CHOOSER: every tracked product as a watch tag. ONE helper feeds both places it
+    // appears -- the empty state and the "Watch more products" panel under a non-empty stack -- so
+    // the two lists cannot drift. A product with no record yet is still watchable (the card has a
+    // branch for it), so every product is listed, leading with the ones that have patches. The tags
+    // carry `data-watch-product`, so the delegated watch handler toggles them and
+    // paintWatchControls -- which every renderStack() call is followed by, synchronously, before
+    // anything paints -- sets aria-pressed and the pressed look. The lists are drawn ONCE (see
+    // renderStack) and only repainted after that, so a tag the reader is on is never replaced.
+    const chooserHtml = (products) => (Array.isArray(products) ? products : [])
+      .filter((p) => p && p.id)
+      .sort((a, b) => (a.href ? 0 : 1) - (b.href ? 0 : 1)
+        || String(a.name || '').localeCompare(String(b.name || '')))
+      .map((p) => `<button type="button" class="patch-watch-tag" data-watch-product="${esc(p.id)}"`
+        + ` data-watch-label="${esc(p.name)}" aria-pressed="false">`
+        + `<span class="patch-watch-tag__mark" aria-hidden="true"></span>${esc(p.name)}</button>`)
+      .join('');
 
     // SINCE YOUR LAST VISIT (R3-RET) -- BEGIN pure functions. scripts/tests/test_since_last_visit.py
     // runs this region as shipped under node, so nothing in it touches the DOM or storage.
@@ -1274,21 +1304,17 @@ document.addEventListener('DOMContentLoaded', () => {
       if (strip) strip.hidden = isEmpty;
       renderSince(watched);
 
-      if (isEmpty) {
-        if (chooserTags && !chooserTags.childElementCount) {
-          chooserTags.innerHTML = catalogue
-            .filter((p) => p && p.id)
-            // A product with no record yet is still watchable -- the card has a branch for it --
-            // so the chooser lists all of them and simply leads with the ones that have patches.
-            .sort((a, b) => (a.href ? 0 : 1) - (b.href ? 0 : 1)
-              || String(a.name || '').localeCompare(String(b.name || '')))
-            .map((p) => `<button type="button" class="patch-watch-tag" data-watch-product="${esc(p.id)}"`
-              + ` data-watch-label="${esc(p.name)}" aria-pressed="false">`
-              + `<span class="patch-watch-tag__mark" aria-hidden="true"></span>${esc(p.name)}</button>`)
-            .join('');
-        }
-        return;
-      }
+      // The chooser exists whether the stack is empty or not: in the empty state, and as "Watch
+      // more products" under a non-empty stack. It used to be drawn only for an empty stack,
+      // inside the empty-state panel that hides once one product is watched, so after the first
+      // pick the reader had no way left on this page to add a second product. Each list is drawn
+      // once (the catalogue never changes on a page) and the hidden panel hides its copy; after
+      // that paintWatchControls only repaints the pressed state. Redrawing here would replace the
+      // tag under the reader's focus on every render -- including an installed-version change or
+      // another tab's storage event, which have nothing to do with the tags.
+      if (chooserTags && !chooserTags.childElementCount) chooserTags.innerHTML = chooserHtml(catalogue);
+      if (addTags && !addTags.childElementCount) addTags.innerHTML = chooserHtml(catalogue);
+      if (isEmpty) return;
 
       const flagged = watched.map((entry) => [entry, attentionOf(entry)]).filter(([, reason]) => reason);
       const withEvidence = watched.filter((entry) => (Number(entry.n) || 0) > 0);
@@ -1450,14 +1476,53 @@ document.addEventListener('DOMContentLoaded', () => {
 
     renderStack();
     paintWatchControls();
-    document.addEventListener('auxsays:watchlist-change', () => {
+    document.addEventListener('auxsays:watchlist-change', (event) => {
       // Only rescue focus this re-render actually destroyed. Treating "focus is on <body>" as
       // lost would let a background tab's storage event yank the caret away from someone who was
       // merely scrolling.
       const hadFocus = document.activeElement;
       const wasOnACard = !!(hadFocus && hadFocus.closest && hadFocus.closest('[data-stack-card]'));
+      // THE CHOOSER TAG THIS CHANGE IS ABOUT: the one the reader activated (pointer or keyboard;
+      // Safari does not focus a clicked button, so focus alone cannot say which), else the one
+      // focus is on (another tab's change). Tags are never redrawn, so it is still in the page.
+      const inChooser = (node) => !!(node && node.closest
+        && node.closest('[data-stack-chooser-tags], [data-stack-add-tags]'));
+      const detail = (event && event.detail) || {};
+      const source = detail.source || null;
+      const tag = inChooser(source) ? source : (inChooser(hadFocus) ? hadFocus : null);
+      // Where the reader saw the tag: for their own pick, where it was when they used it.
+      let before = null;
+      if (tag && tag === source && typeof detail.sourceTop === 'number') before = detail.sourceTop;
+      else if (tag && tag.offsetParent !== null) before = tag.getBoundingClientRect().top;
       renderStack();
       paintWatchControls();
+      if (tag && tag.offsetParent !== null) {
+        // Same panel. Adding or dropping a product adds or removes a card ABOVE "Watch more
+        // products", which pushes the tag the reader is using out from under the pointer (and
+        // Safari has no scroll anchoring to hold it; measured in Edge, Chromium's did not hold it
+        // either). Scroll by exactly what it moved.
+        if (before !== null) {
+          const moved = tag.getBoundingClientRect().top - before;
+          if (Math.abs(moved) >= 1) window.scrollBy(0, moved);
+        }
+      } else if (tag) {
+        // The first pick hides the empty state and shows the list as "Watch more products" at the
+        // foot of the stack; the last unwatch moves it back. The tag the reader used is now hidden,
+        // so bring the visible one for the same product into view -- otherwise the next Space or
+        // click lands on a tag they cannot see -- and move focus there if it was on the old one.
+        // Centred, not 'nearest': measured in Edge, 'nearest' left it flush on the viewport's
+        // bottom edge with the rest of the list below the fold.
+        const id = String(tag.dataset.watchProduct || '');
+        const twin = Array.from(document.querySelectorAll(
+          '[data-stack-chooser-tags] [data-watch-product], [data-stack-add-tags] [data-watch-product]'))
+          .find((el) => el.dataset.watchProduct === id && el.offsetParent !== null);
+        if (twin) {
+          if (hadFocus === tag) twin.focus({ preventScroll: true });
+          twin.scrollIntoView({ block: 'center' });
+        }
+      }
+      // Separate from the tag cases: in Safari a pointer pick on a tag leaves focus where it was,
+      // which can be a card control that this render replaced.
       if (wasOnACard && !document.body.contains(hadFocus)) {
         // The empty state replaces the grid when the last product goes, and `querySelector` finds
         // headings inside a `hidden` section quite happily -- focusing one is a silent no-op that
@@ -1469,6 +1534,14 @@ document.addEventListener('DOMContentLoaded', () => {
           heading.setAttribute('tabindex', '-1');
           heading.focus({ preventScroll: true });
         }
+      }
+      // The new card appears above, usually off screen, and the tag only changes its pressed state:
+      // say what happened in the page's live region. Only for the reader's own pick on a tag.
+      const live = document.querySelector('[data-stack-live]');
+      if (live && inChooser(source)) {
+        const name = source.dataset.watchLabel || source.dataset.watchProduct || 'This product';
+        live.textContent = isWatched(source.dataset.watchProduct)
+          ? name + ' added to your stack.' : name + ' removed from your stack.';
       }
     });
   }
