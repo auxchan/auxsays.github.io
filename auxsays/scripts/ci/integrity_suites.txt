@@ -63,12 +63,12 @@ auxsays/scripts/tests/test_deploy_verification_and_lost_race.py = 222
 # per event, and pins no count of the live store.
 auxsays/scripts/tests/test_evidence_loss_guard.py = 80
 auxsays/scripts/tests/test_ci_integrity_runner.py = 39
-# CI runs these suites as five parallel shards plus one `integrity` aggregate (AUX-070). Splitting a
+# CI runs these suites as six parallel shards plus one `integrity` aggregate (AUX-070). Splitting a
 # job creates ways for green to hide something the serial job could not: a suite in no shard, a
 # failed or cancelled shard outvoted by clean receipts, a receipt from another commit. This suite
 # drives the real partitioner, runner (child processes over a scratch repo), aggregator and
 # workflow (parsed, its run: scalars executed), with a negative case for every refusal code.
-auxsays/scripts/tests/test_ci_integrity_sharding.py = 193
+auxsays/scripts/tests/test_ci_integrity_sharding.py = 196
 
 # A published theme may not contradict the reporter. `issue_theme` is printed on the patch page as
 # "Current reports mention ...", and it was produced by a first-match substring scan: a disk label
@@ -658,6 +658,10 @@ auxsays/scripts/tests/test_nvidia_forum_evidence.py = 229
 auxsays/scripts/tests/test_powerpoint_multibuild_ingestion.py = 167
 auxsays/scripts/tests/test_powerpoint_realpath_identity.py = 40
 auxsays/scripts/tests/test_powerpoint_write_path_safety.py = 68
+# A changelog entry the vendor retitles keeps its entry URL: the writer refreshes the existing record
+# (rss-feed / html-changelog only, same product, never the listing URL, only a URL one record holds on the same
+# publication day) instead of a second page.
+auxsays/scripts/tests/test_entry_url_retitle_identity.py = 7
 # AUX-068: the PowerPoint Learn Q&A collection budget (attempted vs max, successful, run-wide distinct
 # and eligible threads, exhaustion) is written into the context-resolution health note, and survives
 # the real writer. Offline: the thread transport is injected.
@@ -819,8 +823,9 @@ auxsays/scripts/tests/test_known_issue_applicability.py = 30
 # (telemetry only, keyed on the line's own branch). Adapter, writer and page explanation, offline.
 auxsays/scripts/tests/test_release_health_rows_beyond_cap.py = 45
 # The patch page prints its Official Patch Notes summary once, and its official-source line reads the product page's
-# status authority (never "checked" for a refused source); in-suite mutants. Needs ruby + liquid.
-auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 9
+# status authority (never "checked" for a refused source); in-suite mutants. A short body captured from a feed is
+# headed a feed summary with the full notes at the source link, never vendor release notes. Needs ruby + liquid.
+auxsays/scripts/tests/test_patch_page_notes_and_source_status.py = 14
 # A release that a later release on its own track supersedes keeps its verdict, scope, rule and counts byte-identical;
 # only its closing instruction takes a historical form (Python and the Liquid gate one sentence), under any build
 # clock. An install-code group that is part of a larger group prints inside it, never as a second problem (the
@@ -847,7 +852,7 @@ auxsays/scripts/tests/test_premiere_method_routing.py = 48
 # green and then broke Pages. scan_update_layout_public_copy() is the only part of that gate
 # which reads a template, and it is pure, so the suite calls it directly against the shipped
 # layout.
-auxsays/scripts/tests/test_qa_patch_records.py = 34
+auxsays/scripts/tests/test_qa_patch_records.py = 41
 # A record built from one platform's release notes says whose notes they are, read from the
 # article TITLE only, on create AND refresh, without moving identity; and no per-platform vendor
 # may count community reports until acceptance can respect the label (AUX-049).
@@ -1151,7 +1156,7 @@ auxsays/scripts/tests/test_coverage_aware_zero_report.py = 26
 # is), the deploy check on seeded contradictions (and on vendor record titles, which must never block),
 # real Liquid renders of the product, company and latest-signals templates, and the daily assessment's
 # flags, missing-capability reasons, detection latency and no-false-alarm cases.
-auxsays/scripts/tests/test_coverage_governance.py = 101
+auxsays/scripts/tests/test_coverage_governance.py = 105
 # Product-level issue signals, first pilot: Elgato's own Help Center issue notices for its four apps,
 # shown on the product page but never counted and never a verdict input. Pins the classification on 20
 # real articles (other products, standing troubleshooting pages, release notes and app-less titles stay

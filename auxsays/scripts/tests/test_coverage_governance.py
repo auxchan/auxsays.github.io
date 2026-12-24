@@ -233,6 +233,19 @@ def section_a() -> None:
     check("A17 a method's NEWEST row decides: an old success superseded by a fresh refusal -> impaired",
           cs([method("z", "forum", "success", 200, "1.0"), method("z", "forum", "blocked", 2, "1.1")])
           == "impaired")
+    # One run writes one row per version with the same last_run: a tie is file order, not chronology.
+    check("A17b a tied run (partial first, then no_results) -> operating: the healthy row of the run decides",
+          cs([method("z", "forum", "partial", 2, "1.0"), method("z", "forum", "no_results", 2, "1.1")])
+          == "operating")
+    check("A17c a tied run (no_results first, then partial) -> operating: file order does not matter",
+          cs([method("z", "forum", "no_results", 2, "1.0"), method("z", "forum", "partial", 2, "1.1")])
+          == "operating")
+    check("A17d a tied run with only degraded rows (partial, partial) -> still impaired",
+          cs([method("z", "forum", "partial", 2, "1.0"), method("z", "forum", "partial", 2, "1.1")])
+          == "impaired")
+    check("A17e a tied `disabled` row is not displaced by a healthy row of the same last_run -> absent",
+          cs([method("z", "forum", "disabled", 2, "1.0"), method("z", "forum", "no_results", 2, "1.1")])
+          == "absent")
 
     check("A18 the label vocabulary is exactly the five plain-language labels",
           tuple(cov.COVERAGE_LABELS.values()) == PLAIN_LABELS, list(cov.COVERAGE_LABELS.values()))

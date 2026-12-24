@@ -1,10 +1,14 @@
-"""Two patch-page presentation guarantees of the shipped layout (_layouts/aux-update.html), rendered with the liquid gem.
+"""Three patch-page presentation guarantees of the shipped layout (_layouts/aux-update.html), rendered with the liquid gem.
 
   [N] The "Official Patch Notes" summary paragraph repeats nothing and hides nothing: most records' summary IS the
       notes' opening with the markdown flattened, and the section printed both. Nothing the notes already say is
       printed again, and every summary sentence the notes do not say (a differing date, a closing sentence) is
       printed. Checked with the suite's own markdown flattening on fixtures and on every Windows, Acrobat, DaVinci,
       OBS, ComfyUI and Teams record of this tree (non-vacuous: counts and branches asserted).
+  [F] The notes heading names a short body captured from a feed (under 160 characters, capture status
+      captured-from-rss-feed) a feed summary from the official changelog with the full notes at the source link,
+      never "vendor release notes captured from the official source". Fixtures plus every Figma and GitHub
+      (rss-feed) record of this tree.
   [S] The Technical Details official-source line reads the same status authority as the product page
       (site.data.monitoring_state): "Official source checked" only when that status is healthy; otherwise the
       status label with the date as the last collection attempt, so a source that refuses checks never reads as
@@ -71,6 +75,11 @@ PREFIX_SUMMARY = ("      {% assign summary_in_body = false %}{% if official_body
                   "%}<p>{{ summary_text }}</p>{% endif %}")
 NOTES_MUTANT = _NEW_SUMMARY.sub(lambda _m: OLD_SUMMARY, NOTES_TPL)
 NOTES_PREFIX_MUTANT = _NEW_SUMMARY.sub(lambda _m: PREFIX_SUMMARY, NOTES_TPL)
+# [F] the notes heading: the teaser flag is assigned just before the <details> element, so this slice starts there.
+FEED_TPL = ("{% assign src_url_clean = 'x' %}" + BODY_ASSIGNS + "\n" + SUMMARY_ASSIGN + "\n"
+            + between(LAYOUT, "{% assign official_body_is_feed_teaser = false %}", "</details>"))
+FEED_LABEL = "feed summary from the official changelog; full notes at the source link"
+NOTES_LABEL = "vendor release notes captured from the official source"
 TECH = between(LAYOUT, "{%- comment -%} The official-source line", "</dd></div>{% endif %}")
 TECH_TPL = ("{% assign source_checked_at = page.source_last_checked | default: '' %}{% assign source_checked_label = "
             "source_checked_at | date: \"%b %-d, %Y\" %}" + TECH)
@@ -212,6 +221,56 @@ def run() -> int:
           any(x.startswith("repeat") for x in pre_md) and any(x.startswith("hidden") for x in pre_dated)
           and any("/obs-studio/" in str(u) for u in pre_bad) and any("/comfyui/" in str(u) for u in pre_bad)
           and any("/microsoft-teams/" in str(u) for u in pre_bad), (pre_md, pre_dated, pre_bad[:6]))
+
+    print("\n[F] a one-line feed teaser is named a feed summary, never the vendor's release notes")
+    teaser = "Starting today, you can export frames at a new quality setting."
+    long_body = ("We've added a new export quality setting to give you more control over the file size and quality "
+                 "of exported frames. It is available in the export panel for every plan, on desktop and in browser.")
+    fx = [{"official_patch_notes_body": teaser, "official_patch_notes_capture_status": "captured-from-rss-feed"},
+          {"official_patch_notes_body": long_body, "official_patch_notes_capture_status": "captured-from-rss-feed"},
+          {"official_patch_notes_body": teaser, "official_patch_notes_capture_status": "captured-from-official-html"},
+          {"official_patch_notes_capture_status": "captured-from-rss-feed"}]
+    figma = [r for r in records({"figma"}) if str(r.get("official_patch_notes_body") or "").strip()]
+    github = [r for r in records({"github"}) if str(r.get("official_patch_notes_body") or "").strip()]
+    f_out = render_many([{"template": FEED_TPL, "page": p, "site": SITE, "includes": inc}
+                         for p in fx + figma + github]) or ["ruby not found"] * (len(fx) + len(figma) + len(github))
+
+    def heading(h: str) -> str:
+        m = re.search(r"<summary>(.*?)</summary>", h or "", re.S)
+        return flat(m.group(1)).strip() if m else ""
+    heads = [heading(h) for h in f_out]
+    check("F0 the teaser slice was found in the shipped layout and renders",
+          FEED_TPL.count("official_body_is_feed_teaser") >= 2 and "RENDER-ERROR" not in "".join(f_out), heads[:4])
+    check("F1 a short body captured from a feed is headed 'feed summary from the official changelog; full notes at "
+          "the source link', not as vendor release notes",
+          heads[0].endswith(FEED_LABEL) and NOTES_LABEL not in heads[0], heads[0])
+    check("F2 a full-length feed body, and a short body that is not from a feed, keep 'vendor release notes captured "
+          "from the official source'; no body still reads 'not captured'",
+          heads[1].endswith(NOTES_LABEL) and heads[2].endswith(NOTES_LABEL) and heads[3].endswith("not captured"),
+          heads[1:4])
+    def teaser_expected(pages: list[dict]) -> list[bool]:
+        return [len(str(p["official_patch_notes_body"]).strip()) < 160
+                and p.get("official_patch_notes_capture_status") == "captured-from-rss-feed" for p in pages]
+    expect = teaser_expected(figma)
+    got = [h.endswith(FEED_LABEL) for h in heads[len(fx):len(fx) + len(figma)]]
+    check("F3 this tree's Figma pages: exactly the short feed bodies are headed as feed summaries (non-vacuous: "
+          "150+ teasers and 30+ full bodies rendered)",
+          got == expect and sum(expect) >= 150 and len(expect) - sum(expect) >= 30,
+          (sum(expect), len(expect), [p.get("permalink") for p, e, g in zip(figma, expect, got) if e != g][:4]))
+    gh_expect = teaser_expected(github)
+    gh_got = [h.endswith(FEED_LABEL) for h in heads[len(fx) + len(figma):]]
+    # The other rss-feed product: its 550 bodies are all full entries today (none under 160 characters), so the
+    # relabel must leave every one of them as it was -- vendor release notes, or "not captured" where the body is
+    # not renderable (17 today) -- and a future short body is still held to the same rule as Figma's.
+    gh_heads = heads[len(fx) + len(figma):]
+    check("F4 this tree's GitHub feed pages: exactly the short feed bodies are headed as feed summaries and every "
+          "other page keeps its notes heading (non-vacuous: 500+ feed bodies headed 'vendor release notes')",
+          gh_got == gh_expect and len(gh_got) == len(github)
+          and all(h.endswith(NOTES_LABEL) or h.endswith("not captured")
+                  for h, e in zip(gh_heads, gh_expect) if not e)
+          and sum(h.endswith(NOTES_LABEL) for h in gh_heads) >= 500,
+          (sum(gh_expect), len(gh_expect),
+           [p.get("permalink") for p, e, g in zip(github, gh_expect, gh_got) if e != g][:4]))
 
     print("\n[S] the official-source line reads the product page's status authority")
     page = {"product_id": "adobe-premiere-pro", "source_last_checked": "2026-12-08T10:00:00Z"}

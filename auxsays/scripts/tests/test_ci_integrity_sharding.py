@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Sharded CI must be the serial run, split -- never a smaller one.
 
-ci-integrity.yml runs the governed suites as five parallel shard jobs and accepts the run only through
-one `integrity` job that aggregates their receipts (AUX-070). Splitting one job into six creates new
+ci-integrity.yml runs the governed suites as six parallel shard jobs and accepts the run only through
+one `integrity` job that aggregates their receipts (AUX-070). Splitting one job into seven creates new
 ways for a green run to hide something the serial job could not: a suite that lands in no shard, a
 shard whose failure is outvoted, a cancelled job that reads as passing, a receipt from another
 commit. Each is asserted here against the real partitioner, the real runner (in real child
@@ -40,10 +40,18 @@ RUNNER = CI / "run_integrity_tests.py"
 AGGREGATOR = CI / "aggregate_integrity_receipts.py"
 GATE = CI / "guarded_merge.py"
 WORKFLOW = REPO / ".github" / "workflows" / "ci-integrity.yml"
+LOCKBOX_WORKFLOW = REPO / ".github" / "workflows" / "lockbox-validation.yml"
 # The shard count ci-integrity.yml runs. W8 requires the matrix to be exactly 1..this, the W checks
 # derive the --shard argument, artifact names and --shards from that matrix, and P10 requires the
 # shipped hints to balance this many shards.
-WORKFLOW_SHARDS = 5
+WORKFLOW_SHARDS = 6
+# How much slower than its duration hint a shard has run on a slow runner. Shard 3 ran 1.27x and
+# 1.29x its hints in total on runs 51407079353 and 51407071180 and was cancelled at the 45-minute cap
+# both times (single suites ranged from about 1.0x to 4x). The hints have since been raised to the
+# slowest time those runs observed, so for the suites they measured this margin is partly counted
+# twice. P10.1 requires the heaviest shard's prediction, scaled by this, to fit the shard job's
+# timeout-minutes.
+RUNNER_SLOWDOWN = 1.3
 
 PASS = FAIL = 0
 FAILURES: list[str] = []
@@ -106,7 +114,7 @@ def section_partition(runner) -> None:
     hints, default_ms = runner.load_duration_hints()
     check("P1 the shipped duration-hint table loads", isinstance(hints, dict) and default_ms > 0)
 
-    for shards in (1, 2, 3, 4, 5, 7):
+    for shards in sorted({1, 2, 3, 4, 5, WORKFLOW_SHARDS, WORKFLOW_SHARDS + 1}):
         buckets = runner.partition_suites(population, shards, hints, default_ms)
         flat = [n for b in buckets for n in b]
         check(f"P2 {shards} shard(s): disjoint and exhaustive over all {len(population)} suites",
@@ -149,6 +157,18 @@ def section_partition(runner) -> None:
           max(loads) - min(loads) <= heaviest, f"loads(ms)={loads}")
     print(f"        balance: {[round(x / 1000, 1) for x in loads]} s, "
           f"{[len(x) for x in shipped]} suites")
+    # Balance is not capacity: five shards balanced to within 0.1 s, and one was still cancelled at
+    # the cap on a slow runner. The budget is read from the workflow, so raising the cap is visible
+    # here rather than a way around this check.
+    import yaml
+    shard_job = ((yaml.safe_load(WORKFLOW.read_text(encoding="utf-8")) or {}).get("jobs") or {}).get("shard") or {}
+    cap_s = shard_job.get("timeout-minutes")
+    worst_s = max(loads) / 1000 * RUNNER_SLOWDOWN
+    check(f"P10.1 the heaviest of {WORKFLOW_SHARDS} shards, at {RUNNER_SLOWDOWN}x its hints, fits the "
+          f"shard timeout", isinstance(cap_s, int) and worst_s <= cap_s * 60,
+          f"heaviest {max(loads) / 1000:.0f}s x {RUNNER_SLOWDOWN} = {worst_s:.0f}s vs cap {cap_s} min")
+    print(f"        capacity: heaviest shard {max(loads) / 1000:.0f} s predicted, {worst_s:.0f} s at "
+          f"{RUNNER_SLOWDOWN}x, cap {cap_s} min")
 
     for bad in (0, -1, True, 2.0, "4"):
         try:
@@ -1000,6 +1020,26 @@ def section_workflow(runner, aggregator, gate) -> None:
         check("W32 executed for real: a missing shard artifact is rejected",
               rc == 1 and "MISSING_ARTIFACT" in out, f"rc={rc}")
 
+    # The protected lockbox validator runs the same population in an identical shard job, and
+    # carries the count in the same four places. Nothing else ties it to this workflow, so a count
+    # change here could leave it behind silently -- and it runs only from main, when something is
+    # keyed, so its first failure would come long after the change that caused it.
+    lwf = yaml.safe_load(LOCKBOX_WORKFLOW.read_text(encoding="utf-8")) or {}
+    ljobs = lwf.get("jobs") or {}
+    lshard = ljobs.get("shard") or {}
+    lvalues = ((lshard.get("strategy") or {}).get("matrix") or {}).get("shard") or []
+    lart = [eval_expr(str(((s.get("with") or {}).get("name", ""))), {"matrix": {"shard": i}})
+            for s in lshard.get("steps", []) if s.get("name") == "Upload the shard receipt"
+            for i in lvalues]
+    lruns = [str(s.get("run", "")) for job in ljobs.values() for s in (job.get("steps") or [])]
+    shard_args = [int(m) for r in lruns for m in re.findall(r'--shard "\$SHARD/(\d+)"', r)]
+    shards_args = [int(m) for r in lruns for m in re.findall(r"--shards (\d+)", r)]
+    check(f"W34 the lockbox validator shards exactly as this workflow does ({WORKFLOW_SHARDS})",
+          lvalues == list(range(1, WORKFLOW_SHARDS + 1))
+          and lart == [f"lockbox-receipt-shard-{i}-of-{WORKFLOW_SHARDS}" for i in lvalues]
+          and shard_args == [WORKFLOW_SHARDS] and shards_args == [WORKFLOW_SHARDS],
+          f"matrix={lvalues} artifacts={lart} --shard={shard_args} --shards={shards_args}")
+
 
 # ==================================================================================================
 # [G] the merge authority
@@ -1036,7 +1076,26 @@ def section_gate(gate) -> None:
     check("G7 a green that is not this PR's pull_request run is refused", not v.allowed, v.render())
 
 
+def refuse_network() -> None:
+    """Offline by construction: an in-process lookup or connection raises instead of reaching out.
+
+    Child processes are not covered; the ones this suite starts are offline by construction."""
+    import socket
+    import urllib.request
+
+    def refused(*_a, **_k):
+        raise RuntimeError("test_ci_integrity_sharding is offline: a network call was attempted")
+
+    socket.socket.connect = refused
+    socket.socket.connect_ex = refused
+    socket.socket.sendto = refused
+    socket.create_connection = refused
+    socket.getaddrinfo = refused
+    urllib.request.urlopen = refused
+
+
 def main() -> int:
+    refuse_network()
     runner = fresh_runner()
     aggregator = load(AGGREGATOR, "ci_aggregator_under_test")
     gate = load(GATE, "ci_guarded_merge_under_test")

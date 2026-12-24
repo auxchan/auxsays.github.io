@@ -374,16 +374,78 @@ def _matching_existing_path(output_dir: Path, record: dict[str, Any]) -> Path | 
 
     build_aware = is_build_aware(product_id)
     incoming_build = identity_build(record, product_id)
+    incoming_url = _incoming_entry_url(record)
+    url_holders: list[tuple[Path, dict[str, Any]]] = []
+    # One pass serves both matches: a version match returns at once; the entry-URL candidates are
+    # only consulted when no record of this product carries the version.
     for path in sorted(output_dir.glob("*.md")):
         front, _ = _front_matter(path)
         if str(front.get("product_id") or "").strip() != product_id:
             continue
-        if str(front.get("update_version") or "").strip() != version:
-            continue
-        if build_aware and identity_build(front, product_id) != incoming_build:
-            continue  # a sibling build is a DIFFERENT patch, never this record
-        return path
-    return None
+        if str(front.get("update_version") or "").strip() == version:
+            if build_aware and identity_build(front, product_id) != incoming_build:
+                continue  # a sibling build is a DIFFERENT patch, never this record
+            return path
+        if incoming_url and incoming_url in _record_entry_urls(front):
+            url_holders.append((path, front))
+    return _matching_entry_url_path(record, url_holders)
+
+
+# Adapters whose `version` IS the vendor's entry title, and whose `source_url` is the entry's own
+# page (one URL per entry). Only these may be matched by URL: a retitled entry keeps its URL.
+ENTRY_URL_SOURCE_TYPES = frozenset({"rss-feed", "html-changelog"})
+
+
+def _entry_url_key(value: Any) -> str:
+    return str(value or "").strip().rstrip("/")
+
+
+def _record_entry_urls(front: dict[str, Any]) -> set[str]:
+    return {_entry_url_key(front.get("official_patch_notes_source_url")),
+            _entry_url_key(front.get("update_source_url"))} - {""}
+
+
+def _incoming_entry_url(record: dict[str, Any]) -> str:
+    """The incoming record's own entry URL when it may identify the entry, else ''.
+
+    Gated narrowly, because a shared URL would merge DIFFERENT patches: only the per-entry adapters
+    (ENTRY_URL_SOURCE_TYPES), and never when the incoming URL is the product's listing URL
+    (`official_url`) -- an rss item with no link falls back to it, and Microsoft 365 Apps /
+    PowerPoint records all cite one shared release-notes page. Those types are never rss-feed or
+    html-changelog, and the listing-URL guard refuses the shared page regardless."""
+    source_type = str(record.get("official_source_type") or record.get("source_type") or "").strip()
+    if source_type not in ENTRY_URL_SOURCE_TYPES:
+        return ""
+    incoming = _entry_url_key(record.get("source_url"))
+    if not incoming or incoming == _entry_url_key(record.get("official_url")):
+        return ""
+    return incoming
+
+
+def _day(value: Any) -> str:
+    return str(value or "").strip()[:10]
+
+
+def _matching_entry_url_path(record: dict[str, Any], url_holders: list[tuple[Path, dict[str, Any]]]) -> Path | None:
+    """The existing record of the SAME product whose source URL is the incoming entry's own URL.
+
+    For changelog feeds the record identity is the vendor's headline, so when a vendor edits a
+    headline the version scan finds nothing and the same entry was written a second time under the
+    new title. The entry URL does not change with the headline, so it identifies the entry -- but
+    only while it really is one entry's URL. The generic html_changelog adapter keeps any same-host
+    /changelog/, /release-notes/ or /releases/ link, so a stable alias (/releases/latest) can stand
+    in for every entry; matching on it would make each new version overwrite the previous record.
+    Two guards keep a URL match to a retitle:
+      * exactly ONE record of the product holds the URL (two holders mean the URL is not unique);
+      * that record's publication DAY equals the incoming entry's day (a retitle keeps its date; a
+        new entry behind an alias does not)."""
+    if len(url_holders) != 1:
+        return None
+    path, front = url_holders[0]
+    incoming_day = _day(record.get("published_at"))
+    if not incoming_day or _day(front.get("update_published_at")) != incoming_day:
+        return None
+    return path
 
 
 def existing_record_versions(output_dir: Path, product_id: str) -> set[str]:

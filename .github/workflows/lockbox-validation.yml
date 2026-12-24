@@ -101,7 +101,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5]
+        shard: [1, 2, 3, 4, 5, 6]
     steps:
       - name: Check out the candidate
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
@@ -148,7 +148,7 @@ jobs:
           SHARD: ${{ matrix.shard }}
         run: |
           set +e
-          python candidate/auxsays/scripts/ci/run_integrity_tests.py --suite all --shard "$SHARD/5" \
+          python candidate/auxsays/scripts/ci/run_integrity_tests.py --suite all --shard "$SHARD/6" \
             --lockbox protected --receipt "$RUNNER_TEMP/lockbox-receipt/receipt.json"
           suites=$?
           python main/auxsays/scripts/ci/lockbox_validation.py scan-files \
@@ -169,7 +169,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: lockbox-receipt-shard-${{ matrix.shard }}-of-5
+          name: lockbox-receipt-shard-${{ matrix.shard }}-of-6
           path: ${{ runner.temp }}/lockbox-receipt/receipt.json
           if-no-files-found: error
           retention-days: 7
@@ -317,7 +317,7 @@ jobs:
           WANT: ${{ inputs.sha || github.sha }}
         run: |
           python main/auxsays/scripts/ci/aggregate_integrity_receipts.py \
-            --receipts "$RUNNER_TEMP/lockbox-receipts" --shards 5 --needs-result "$SHARD_RESULT" \
+            --receipts "$RUNNER_TEMP/lockbox-receipts" --shards 6 --needs-result "$SHARD_RESULT" \
             --expected-commit "$WANT" --run-id "$GITHUB_RUN_ID" --lockbox-mode protected \
             --candidate-tree candidate
 
