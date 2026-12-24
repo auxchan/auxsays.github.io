@@ -1398,8 +1398,11 @@ def run() -> int:
           (ad_error or "; ".join(errors) or "node not on PATH")[:500])
     ok_ad = ad is not None and not errors
 
+    # Per scenario and step: a scenario that stops early (its tag was missing) still reports the
+    # states it reached, so one broken path does not hide whether the others work.
     def st(scenario: int, step: int) -> dict:
-        return ad[scenario]["states"][step] if ok_ad else {}
+        states = ad[scenario]["states"] if ad is not None and scenario < len(ad) else []
+        return states[step] if step < len(states) else {}
 
     def tag_ids(tags) -> list:
         return [t[0] for t in tags or []]
@@ -1454,7 +1457,7 @@ def run() -> int:
     expected_order = [e["id"] for e in sorted(names.values(), key=lambda e: (0 if e.get("href") else 1,
                                                                                str(e.get("name") or "").casefold()))]
     check("AD9 both lists are the same list: same products, labels and order (patches first, then by name)",
-          ok_ad and [t[:1] + t[2:3] for t in zero.get("emptyTags") or []]
+          bool(zero.get("emptyTags")) and [t[:1] + t[2:3] for t in zero.get("emptyTags") or []]
           == [t[:1] + t[2:3] for t in one.get("addTags") or []]
           and tag_ids(one.get("addTags")) == expected_order,
           str(tag_ids(one.get("addTags"))[:6]) + " vs " + str(expected_order[:6]))
