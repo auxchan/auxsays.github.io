@@ -514,7 +514,8 @@ def _result_for_group(pid: str, ver: str, rows: list[dict[str, Any]], *, is_cand
     if gate_eval["would_write"]:
         proposed_fields = _proposed_record_fields(pid, ver, included, record, evidence_last_checked,
                                                   build=build, record_maturity=group_maturity,
-                                                  line_overlaps=line_overlaps, method_health=method_health)
+                                                  line_overlaps=line_overlaps, method_health=method_health,
+                                                  policy_record=front)
         if front is not None:
             effective_write_plan = _public_write_plan(front, proposed_fields)
 
@@ -930,7 +931,8 @@ def _public_source_item(pid: str, ver: str, row: dict[str, Any]) -> dict[str, An
     }
 
 
-def _proposed_record_fields(pid: str, ver: str, rows: list[dict[str, Any]], record: dict[str, Any] | None, evidence_last_checked: str, *, build: str, record_maturity: maturity.Maturity | None = None, line_overlaps: dict[str, int] | None = None, method_health: MethodHealthTable | None = None) -> dict[str, Any]:
+def _proposed_record_fields(pid: str, ver: str, rows: list[dict[str, Any]], record: dict[str, Any] | None, evidence_last_checked: str, *, build: str, record_maturity: maturity.Maturity | None = None, line_overlaps: dict[str, int] | None = None, method_health: MethodHealthTable | None = None,
+                            policy_record: dict[str, Any] | None = None) -> dict[str, Any]:
     count = len(rows)
     if record_maturity is None:
         record_maturity = maturity.record_maturity(record, rows)
@@ -951,7 +953,12 @@ def _proposed_record_fields(pid: str, ver: str, rows: list[dict[str, Any]], reco
     # GROWTH-3: the policy reads facts, never the sentiment label or the count: an official withdrawal
     # (AVOID), Microsoft's monthly security classification (SECURITY UPDATE), or a reviewed reason
     # entry that THIS group's counted rows still support (WAIT / TEST FIRST); else INSUFFICIENT DATA.
-    policy, facts = _policy_decision(pid, ver, build, rows, record)
+    #
+    # The decision reads the record's FULL front matter (`policy_record`), as the verdict projection the page
+    # prints does. The index entry is a summary that leaves out the vendor's known-issue facts (Windows Release
+    # Health's roll-up, official_notes_known_issue): deciding on it, this writer stored INSUFFICIENT DATA on a
+    # page that printed the vendor-confirmed volume WAIT, and the stored line disagreed with the page.
+    policy, facts = _policy_decision(pid, ver, build, rows, policy_record or record)
     decision = policy.verdict
     facts = _with_identity_scope(pid, ver, count, record, facts)
     body = patch_decision.public_body(policy, facts, count)

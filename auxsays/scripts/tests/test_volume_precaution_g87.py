@@ -758,6 +758,38 @@ def check_call_sites(tmp: Path) -> None:
           f"{a_warn} {l_warn} {l_err}")
 
 
+    # S7: the record writer decides on the record's FULL front matter, as the projection does. Its index entry is a
+    # summary without the vendor's known-issue facts; a forum-only population whose vendor documents a known issue is
+    # the vendor-confirmed volume WAIT on the page, and the writer stored INSUFFICIENT DATA beside it.
+    fv = "67.0.0"
+    forum = rows(30, version=fv, source_type="adobe_community_bug_report")
+    full = rec(fv, official_notes_known_issue="declared")
+    page = pd.decide(dict(full), counted_rows=forum)
+    rec_path = tmp / "s7" / "x.md"
+    rec_path.parent.mkdir(parents=True, exist_ok=True)
+    acr._write_front_matter_and_body(rec_path, dict(full), "")
+    slim = {"path": "updates/generated/x.md", "abs_path": rec_path, "product_id": OBS, "update_version": fv,
+            "update_product": "OBS Studio", "current_report_count": 3, "evidence_state": "pilot_sample",
+            "update_status": "current", "target_build": ""}
+    acr.METHOD_HEALTH_PATH = Path(__file__).with_name("no-such-method-health.yml")
+    try:
+        result = acr._result_for_group(OBS, fv, forum, is_candidate_mode=False,
+                                       records_index={acr.patch_key(OBS, fv, ""): slim})
+        alone = acr._proposed_record_fields(OBS, fv, forum, dict(slim), "2026-11-01T00:00:00Z", build="")
+    finally:
+        acr.METHOD_HEALTH_PATH = saved_mh
+    written = result.get("proposed_fields_if_written") or {}
+    check("S7 the record writer decides on the record's full front matter: 30 forum-only reports on a release whose "
+          "vendor documents a known issue are the volume WAIT on the page AND in the stored label and summary; the "
+          "index entry alone (no known-issue facts) would have stored INSUFFICIENT DATA",
+          page.volume and pd.volume_problems(full, forum) == [pd.FORUM_ONLY_LIMIT] and result.get("would_write")
+          and written.get("update_decision_label") == "WAIT"
+          and str(written.get("update_consensus_summary") or "").startswith(f"WAIT {LABEL}: ")
+          and alone.get("update_decision_label") == "INSUFFICIENT DATA",
+          str({k: str(written.get(k))[:50] for k in ("update_decision_label", "update_consensus_summary")})
+          + f" alone={alone.get('update_decision_label')}")
+
+
 # ------------------------------------------------------------------------------------------------ [A]
 
 def check_assessment() -> None:
@@ -963,7 +995,10 @@ def check_corpus_and_surfaces() -> None:
         post[key] = pd.decide(r, valid_reasons=valid.get(ident, []), lifecycle=lifecycle, counted_rows=groups.get(ident, []))
     changed = {k for k in by_key if (pre[k].verdict, pre[k].qualifier) != (post[k].verdict, post[k].qualifier)}
     later = changed - MEASURED
-    later_ok = all(post[k].volume and not pd.volume_problems(by_key[k], groups.get(vr.record_identity(by_key[k]), []))
+    # Eligible exactly as decide judges it: a vendor-documented known issue lifts the forum-only limit (forum_limit).
+    later_ok = all(post[k].volume and not pd.forum_limit(
+                       tuple(pd.volume_problems(by_key[k], groups.get(vr.record_identity(by_key[k]), []))),
+                       pd.vendor_known_issue(by_key[k]))
                    for k in later)
     same = all((pre[k].verdict, pre[k].scope, pre[k].rule, [e.get("id") for e in pre[k].reasons])
                == (post[k].verdict, post[k].scope, post[k].rule, [e.get("id") for e in post[k].reasons])
