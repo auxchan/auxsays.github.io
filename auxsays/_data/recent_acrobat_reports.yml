@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2026-12-23T13:42:28Z'
+  captured_at: '2026-12-24T03:44:52Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -364,6 +364,26 @@ reports:
   window_end: '2026-06-05'
   window_start: '2026-05-18'
   window_version: 26.001.21563
+- attribution_state: not_established
+  captured_at: '2026-12-24T03:44:52Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|25.001.21151|25.001.21151
+  report_date: '2026-02-04'
+  report_excerpt: Importing a PDF page into Illustrator corrupts original PDF file Dear all, yesterday
+    I launched Illustrator, then pressed Cmd-O, selected a PDF, selected a specific page to Open and everything
+    looked fine. I saved this as an .ai file and worked on it for a while, moving the...
+  report_id: adobe-acrobat-pro:02edcc4ad23a9a63
+  report_title: Importing a PDF page into Illustrator corrupts original PDF file
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/importing-a-pdf-page-into-illustrator-corrupts-original-pdf-file-1548672
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 25.001.21151
+  window_end: '2026-02-06'
+  window_start: '2026-02-02'
+  window_version: 25.001.21151
 - attribution_state: not_established
   captured_at: '2026-12-16T08:44:22Z'
   classification: recent_report
@@ -1742,7 +1762,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-17T19:30:31Z'
+  captured_at: '2026-12-24T04:01:59Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2825,7 +2845,7 @@ reports:
   window_start: '2018-07-10'
   window_version: 18.011.20055
 - attribution_state: not_established
-  captured_at: '2026-12-08T17:33:53Z'
+  captured_at: '2026-12-24T04:01:59Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

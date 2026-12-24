@@ -17333,6 +17333,96 @@ rejections:
   first_seen: '2026-12-18'
   last_seen: '2026-12-18'
 - product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-64-bit-ads-in-email-email-converted-to-plain-text-instead-of-html-1505338
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acroservicesupdater2-x86-exe-problem-1291809
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/dropdown-and-some-content-disappearing-after-requesting-e-signature-in-pdf-form-1291838
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-can-i-change-default-font-for-acrobat-dc-pro-fill-and-sign-1291727
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-have-a-problem-with-a-pdf-sheared-file-for-comments-1291751
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/the-search-tool-cannot-find-text-even-though-i-can-see-it-1291824
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/welcome-message-shows-on-launch-every-time-blocking-activity-until-clicked-through-1291691
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/dynamic-stamp-the-pdf-file-in-application-support-does-not-appear-1291785
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-have-a-problem-with-a-pdf-sheared-file-for-comments-1291751
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
   update_version: 24.001.20643
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -19217,11 +19307,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-freezing-when-opening-drawings-windows-11-pro-1506144
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-pro-24-003-20180-slow-load-times-after-upgrading-to-windows-11-24h2-1297488
   reason: not_a_real_issue_report
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.003.20180
   target_build: ''
@@ -19231,7 +19331,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.003.20180
   target_build: ''
@@ -19241,7 +19341,57 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/ai-assistant-something-went-wrong-please-try-again-1298297
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/can-no-longer-filter-by-comment-status-completed-rejected-etc-with-new-acrobat-ui-1297637
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/cannot-convert-a-pdf-to-black-and-white-using-the-print-function-1298090
+  reason: acrobat_standard_edition_not_tracked
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/copying-and-pasting-text-into-file-name-when-printing-to-pdf-1297496
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/disable-marked-set-by-1298039
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.003.20180
   target_build: ''
@@ -19251,7 +19401,7 @@ rejections:
   reason: version_named_but_working
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.003.20180
   target_build: ''
@@ -19261,7 +19411,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/search-replace-text-containing-dashes-1297584
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.003.20180
   target_build: ''
@@ -19271,7 +19431,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47657260926-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.003.20180
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/very-slow-launch-in-win-11-24h2-1297327
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -19587,11 +19757,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-version-2024-004-20272-1506254
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-652/problems-placing-pdf-in-illustrator-814294
   reason: not_a_real_issue_report
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20272
   target_build: ''
@@ -19601,7 +19781,27 @@ rejections:
   reason: wrong_product
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-update-fails-on-mac-while-installing-25-001-2047x-optional-update-1302866
+  reason: version_named_but_reference_only
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-update-fails-on-macos-while-installing-25-001-2047x-optional-update-apr-28-2025-1302625
+  reason: version_named_but_reference_only
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20272
   target_build: ''
@@ -19611,7 +19811,17 @@ rejections:
   reason: wrong_product
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/create-pdf-from-screen-or-selection-copies-background-not-screen-or-selection-1299996
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20272
   target_build: ''
@@ -19631,7 +19841,47 @@ rejections:
   reason: wrong_product
   run_id: 47622862266-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-am-having-difficulty-flattening-a-pdf-using-version-2024-004-20272-on-mac-1304193
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/problem-calculating-a-final-score-on-a-form-using-radio-buttons-as-values-1301752
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/search-terms-not-highlighted-in-adobe-acrobat-pro-1302438
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/version-2024-004-20272-can-t-add-e-signature-block-1299647
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 24.005.20307
   target_build: ''
@@ -22993,6 +23243,46 @@ rejections:
   first_seen: '2026-12-03'
   last_seen: '2026-12-16'
 - product_id: adobe-acrobat-pro
+  update_version: 25.001.21145
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-dc-mac-still-not-open-password-protected-pdf-with-hyphen-1548352
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21145
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/disabling-ai-generated-content-in-adobe-acrobat-on-a-mac-1548589
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21145
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/importing-a-pdf-page-into-illustrator-corrupts-original-pdf-file-1548672
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
+  update_version: 25.001.21151
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/2025-001-21151-continuous-release-how-to-add-a-tab-with-the-same-document-1548726
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-pro
   update_version: 25.001.21151
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -23001,7 +23291,7 @@ rejections:
   reason: wrong_product
   run_id: 47697708234-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21151
   target_build: ''
@@ -23011,7 +23301,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47697708234-1
   first_seen: '2026-12-06'
-  last_seen: '2026-12-06'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21184
   target_build: ''
@@ -25261,7 +25551,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -25421,7 +25711,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 49980583869-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22210
   target_build: ''
@@ -25441,7 +25731,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22210
   target_build: ''
@@ -25471,7 +25761,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22210
   target_build: ''
@@ -29277,11 +29567,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/customize-quick-tools-not-found-1514190
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/destinations-1513993
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29291,7 +29591,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29301,7 +29601,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/flash-content-not-working-reader-2018-011-20040-and-npapi-29-0-0-171-1514052
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29311,7 +29621,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29321,7 +29631,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29331,7 +29641,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29341,7 +29651,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29351,7 +29661,17 @@ rejections:
   reason: wrong_product
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-keyboard-shortcuts-not-working-1229327
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29361,7 +29681,17 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/clicking-tags-stopped-selecting-text-and-navigating-to-it-s-location-1229393
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29371,17 +29701,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/how-do-i-disable-or-get-rid-of-the-signature-function-in-adobe-acrobat-dc-18-011-20040-1227751
-  reason: not_a_real_issue_report
-  run_id: 48115286512-1
+  reason: wrong_product
+  run_id: 51502911336-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20040
   target_build: ''
@@ -29391,7 +29721,27 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20040
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/since-06-18-18-i-can-t-open-any-pdf-file-on-my-acrobat-pro-dc-version-2018-011-20040-1228671
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-on-mac-an-error-has-occurred-that-may-be-fixed-by-installing-the-latest-version-of-the-traditional-chinese-language-support-package-1514486
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20055
   target_build: ''
@@ -29411,7 +29761,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20055
   target_build: ''
@@ -29431,7 +29781,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20055
   target_build: ''
@@ -29461,7 +29811,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20055
   target_build: ''
@@ -29477,21 +29827,101 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/update-acrobat-reader-11-0-0-to-version-2018-011-20055-675291
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-dc-installation-failure-1303160
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-pdf-s-are-not-opening-in-acrobat-1229704
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-version-2018-011-20055-insufficient-data-for-an-image-1229840
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/booklet-printing-a4-landscape-to-a5-booklet-inverts-every-other-page-1230198
   reason: missing_exact_patch_version_match
   run_id: 48115286512-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/installation-failed-error-dw071-1229542
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20055
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/problem-installing-adobe-acrobat-dc-1230668
-  reason: not_a_real_issue_report
-  run_id: 48115286512-1
+  reason: wrong_product
+  run_id: 51502911336-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/reduce-size-pdf-not-an-option-1229848
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/select-tool-as-default-in-acrobat-pro-dc-1229548
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/surface-pro-4-plus-surface-pen-plus-acrobat-pro-dc-version-2018-011-20055-on-windows-10-1229843
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 18.011.20058
   target_build: ''
@@ -44323,6 +44753,166 @@ rejections:
   first_seen: '2026-12-19'
   last_seen: '2026-12-19'
 - product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-save-as-overwrite-changes-the-file-name-to-random-characters-1505340
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-reader-dc-64-bit-ads-in-email-email-converted-to-plain-text-instead-of-html-1505338
+  reason: not_a_real_issue_report
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-memory-could-not-be-read-0x00000000-1506149
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-617/acrobat-reader-compatible-with-macos-sequoia-565286
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acroservicesupdater2-x86-exe-problem-1291809
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/dropdown-and-some-content-disappearing-after-requesting-e-signature-in-pdf-form-1291838
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/how-can-i-change-default-font-for-acrobat-dc-pro-fill-and-sign-1291727
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-have-a-problem-with-a-pdf-sheared-file-for-comments-1291751
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/the-search-tool-cannot-find-text-even-though-i-can-see-it-1291824
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20629
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/welcome-message-shows-on-launch-every-time-blocking-activity-until-clicked-through-1291691
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/acrobat-save-as-overwrite-changes-the-file-name-to-random-characters-1505340
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/adobe-reader-memory-could-not-be-read-0x00000000-1506149
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/after-closing-adobe-reader-comes-not-responding-1505391
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-617/acrobat-reader-compatible-with-macos-sequoia-565286
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/dynamic-stamp-the-pdf-file-in-application-support-does-not-appear-1291785
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 24.001.20631
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-have-a-problem-with-a-pdf-sheared-file-for-comments-1291751
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
   update_version: 24.001.20643
   target_build: ''
   method_id: adobe_community_algolia_search
@@ -49661,7 +50251,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
@@ -49671,7 +50261,17 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/issues-in-both-pro-and-reader-where-content-is-missing-in-pdf-forms-when-printing-1506910
+  reason: missing_product_attribution
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
@@ -49681,7 +50281,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
@@ -49691,7 +50291,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
@@ -49701,7 +50301,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
@@ -49711,7 +50311,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
@@ -49721,17 +50321,27 @@ rejections:
   reason: missing_product_attribution
   run_id: 47966012367-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20744
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/cannot-access-sharepoint-from-latest-version-of-adobe-acrobat-dc-again-1304780
-  reason: multiple_builds_named_target_not_blamed
-  run_id: 47966012367-1
+  reason: wrong_product
+  run_id: 51502911336-1
   first_seen: '2026-12-08'
-  last_seen: '2026-12-08'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 25.001.20744
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/i-ve-got-a-question-about-adobe-acrobat-25-001-20744-1304877
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20756
   target_build: ''
@@ -52757,11 +53367,41 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-2026-003-x-64-bit-does-not-detect-scanner-1660750
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-crashes-on-launch-since-macos-27-reproducible-stack-overflow-involving-adobeagm-on-macbook-air-m3-1661223
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-on-macos-sequoia-unable-to-open-multiple-documents-due-to-permission-errors-1652212
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-pro-su-mac-impossibile-aggiornare-riga-indirizzo-1-nei-suggerimenti-di-compila-e-firma-1652087
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22031
   target_build: ''
@@ -52777,6 +53417,36 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrocef-exe-constantly-crashing-while-acrobat-is-open-on-server-2025-1653071
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-previously-valid-pades-signatures-now-reported-as-invalid-error-codes-2013-and-4000-1657126
+  reason: missing_exact_patch_version_match
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bookmarks-are-missing-after-splitting-pdf-files-in-adobe-acrobat-1652118
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/both-acrobat-unified-and-reader-unified-have-identical-plist-metadata-and-preinstall-scripts-how-can-we-reliably-differentiate-them-to-deploy-the-correct-update-installer-for-each-1654558
   reason: not_a_real_issue_report
   run_id: 47185598235-1
@@ -52787,21 +53457,71 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/bug-report-acrobat-pro-pdf-optimizer-shifts-text-in-pdfs-generated-by-modern-browsers-1652707
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/change-of-behavior-between-acrobat-versions-using-addfield-type-button-1658194
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/incorrect-swedish-terminology-when-validating-electronic-signatures-in-adobe-acrobat-reader-1651437
   reason: missing_exact_patch_version_match
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/issue-with-adobe-shared-review-with-sharepoint-1656957
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22031
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/latest-update-26-003-22110-breaks-acrobat-from-opening-1657002
-  reason: multiple_builds_named_target_not_blamed
-  run_id: 47185598235-1
+  reason: wrong_product
+  run_id: 51502911336-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-03'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/pddom-plug-in-issue-adobe-acrobat-pro-dc-64-bit-version-2026-003-22110-1657837
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22031
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/recent-problem-with-pdf-forms-being-corrupted-1658180
+  reason: wrong_product
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -53641,7 +54361,7 @@ rejections:
   reason: wrong_product
   run_id: 49980583869-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -53651,7 +54371,7 @@ rejections:
   reason: wrong_product
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -53721,7 +54441,7 @@ rejections:
   reason: wrong_product
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-24'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -57894,6 +58614,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -58204,6 +58934,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -58514,6 +59254,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7652'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -58824,6 +59574,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7654'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -59134,6 +59894,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -59444,6 +60214,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7714'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -59754,6 +60534,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 23H2
   target_build: '22631.7783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -60062,6 +60852,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -60374,6 +61174,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -60684,6 +61494,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -60942,6 +61762,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -67584,6 +68414,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -67892,6 +68732,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -68204,6 +69054,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -68512,6 +69372,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -68824,6 +69694,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -69134,6 +70014,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 24H2
   target_build: '26100.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -69442,6 +70332,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -69752,6 +70652,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -70064,6 +70974,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -70374,6 +71294,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -70684,6 +71614,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -70942,6 +71882,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -77584,6 +78534,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -77892,6 +78852,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -78204,6 +79174,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -78512,6 +79492,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9550'
@@ -78804,6 +79794,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -79114,6 +80114,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -79424,6 +80434,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 25H2
   target_build: '26200.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -79732,6 +80752,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -80022,6 +81052,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1575'
@@ -83644,6 +84684,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -83954,6 +85004,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -84264,6 +85324,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.2954'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -84574,6 +85644,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.2956'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -84884,6 +85964,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3086'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -85194,6 +86284,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3231'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -85504,6 +86604,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3237'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -85814,6 +86924,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3365'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -86124,6 +87244,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3501'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -86434,6 +87564,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3620'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -86742,6 +87882,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -87054,6 +88204,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H1
   target_build: '28000.3782'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -87362,6 +88522,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -87622,6 +88792,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -87934,6 +89114,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H2
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -88244,6 +89434,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H2
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -88552,6 +89752,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10253'
@@ -89112,6 +90322,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -89422,6 +90642,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -89724,6 +90954,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H2
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -90034,6 +91274,16 @@ rejections:
   last_seen: '2026-12-18'
 - product_id: microsoft-windows-11
   update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
+- product_id: microsoft-windows-11
+  update_version: 26H2
   target_build: '26300.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
@@ -90342,6 +91592,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -90642,6 +91902,16 @@ rejections:
   run_id: 48879884662-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51502911336-1
+  first_seen: '2026-12-24'
+  last_seen: '2026-12-24'
 - product_id: obs-studio
   update_version: 31.1.2
   target_build: ''

@@ -174792,3 +174792,1396 @@ evidence:
   title_dedup_sha256: 5035abf5217e17bd0fd62f7a8475b6255c0402fda4b5b6a4a6b0f962324cce41
   issue_bucket: printing regression
   facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-problems-scanning-into-acrobat-from-canon-pixma-tr8620-ima
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/problems-scanning-into-acrobat-from-canon-pixma-tr8620-imac-1300844
+  parent_title: Problems scanning into Acrobat from Canon PIXMA TR8620 iMac
+  report_title: Problems scanning into Acrobat from Canon PIXMA TR8620 iMac
+  report_text_excerpt: Problems scanning into Acrobat from Canon PIXMA TR8620 iMac iMac Catalina 10.15.7 Acrobat Pro 2024.004.20272 Canon PIXMA TR8620 wireless printer/scanner/fax I'm getting all kinds of messages when trying to create a PDF from scanner. I will go to "Create" from scanner and click...
+  captured_at: '2026-12-24T03:44:52Z'
+  source_date: '2025-03-08'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.004.20272
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fd9acbc8c8925a84f7c4d2cc91de2144694144f1e937927203a73429a811744d
+  title_dedup_sha256: 80e2d99cafb480842f5569d89836b39d8134d8d5521d9a7a32a36c0f26fdd957
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-24-004-20272-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-macos-crashing-when-launching-since-latest-upd
+  product_id: adobe-acrobat-pro
+  update_version: 24.004.20272
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-macos-crashing-when-launching-since-latest-update-2024-004-20272-1298745
+  parent_title: Acrobat Pro - MacOS crashing when launching since latest update 2024.004.20272
+  report_title: Acrobat Pro - MacOS crashing when launching since latest update 2024.004.20272
+  report_text_excerpt: Acrobat Pro - MacOS crashing when launching since latest update 2024.004.20272 Acrobat Pro is crashing when launcing on Mac devices since the latest update 2024.004.20272. The MacOS ranges from 14.6.1, 15.1 and 15.1.1. Acrobat has been uninstalled/reinstalled but still the...
+  captured_at: '2026-12-24T03:44:52Z'
+  source_date: '2024-12-03'
+  target_release_date: '2024-11-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.004.20272
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c0a5c6efa7f4c1e4a450eb9e87a585a4795901711c311288d583aa4301fd1a36
+  title_dedup_sha256: 697c710cf5b782b6849423be49d69cb837073c7fa5d82e6a84f163d458e27117
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20055-adobe-community-bug-report-https-community-adobe-com-questions-12-reader-dc-3d-pdf-new-nvidia-drivers-it-doesn-t-work-15146
+  product_id: adobe-acrobat-reader
+  update_version: 18.011.20055
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/reader-dc-3d-pdf-new-nvidia-drivers-it-doesn-t-work-1514600
+  parent_title: 'Reader DC - 3D PDF - New nVidia drivers: it doesn''t work!'
+  report_title: 'Reader DC - 3D PDF - New nVidia drivers: it doesn''t work!'
+  report_text_excerpt: 'Reader DC - 3D PDF - New nVidia drivers: it doesn''t work! Hi folks, We recently proceed to a new OS deployment in our company. We deployed Windows 10 v1803 with Adobe Reader 2018.011.20055. We encountered problems with 3D PDF files on the following computers: Motherboard:...'
+  captured_at: '2026-12-24T04:01:59Z'
+  source_date: '2018-08-02'
+  target_release_date: '2018-07-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2018.011.20055
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 638dc48377192921e4e17d8277a26589a23d7664026b21c85b46b0d318ade8e3
+  title_dedup_sha256: b63464e0fc4bd678ac0407b4ec95c9502d9468f55712cede1c4f14c60b72aecf
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-18-011-20040-adobe-community-bug-report-https-community-adobe-com-questions-624-adobe-reader-dc-2018-011-20040-won-t-install-via-gpo-to
+  product_id: adobe-acrobat-reader
+  update_version: 18.011.20040
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-624/adobe-reader-dc-2018-011-20040-won-t-install-via-gpo-to-windows-10-1709-675208
+  parent_title: Adobe Reader DC 2018.011.20040 won't install via GPO to Windows 10 1709
+  report_title: Adobe Reader DC 2018.011.20040 won't install via GPO to Windows 10 1709
+  report_text_excerpt: Adobe Reader DC 2018.011.20040 won't install via GPO to Windows 10 1709 Adobe Reader has a massive security flaw in it which we have been trying to patch for well over a month now. Turns out that it will not install via GPO to computers running Windows 10 1709 but will install...
+  captured_at: '2026-12-24T04:01:59Z'
+  source_date: '2018-07-05'
+  target_release_date: '2018-05-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2018.011.20040
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 239d0bc85c168c8503a609a7070b266b07bdfed9b4dd11ca7e94a4f9afce0ae1
+  title_dedup_sha256: 00772201e53982ef9368a864700e3da994a485a6abac383ce8726a7535e6b602
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-routing-for-pstn-calls-what-are-the
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/routing-for-pstn-calls---what-are-the-default-inbound-call-routing-settings-mc70/4050996
+  parent_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_title: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501)
+  report_text_excerpt: Routing for PSTN calls - What are the &quot;default inbound call routing settings&quot; (MC708501) Hi folks,With https://admin.microsoft.com/Adminportal/Home?ref=MessageCenter/:/messages/MC708501 MS announced:End users will now be able to change their external call routing...
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2024-02-07'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: meeting join / connection failure
+  workflow_area: meetings
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: b428663f110344956340f9fc48a6912e051ae456057347381d7dfc1cbcb53738
+  title_dedup_sha256: e332e2c7fced8fd9ba78f6ab0b641533c86c571b8a0d99b429f664a6d3b17e1d
+  issue_bucket: meeting join / connection failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-chat-messages-not-showing-up
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-chat-messages-not-showing-up/1442366
+  parent_title: Teams Chat messages not showing up
+  report_title: Teams Chat messages not showing up
+  report_text_excerpt: Teams Chat messages not showing up After the latest windows update Microsoft Team&apos;s chat area not showing up the messages. I tried re-installing teams but no luck. Can anyone help me out&amp;nbsp;Thanks,Gnaniyar
+  captured_at: '2026-12-24T04:40:56Z'
+  source_date: '2020-06-05'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: chat or notification problem
+  workflow_area: chat and notifications
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 76cb381b3cbf3336b49428423fbabe07634a659624c796871a5753c1f3478935
+  title_dedup_sha256: a23b59d8d1b52b4a3c5e590c7190a024df68bfe922ded933be99adffffbbcec3
+  issue_bucket: chat or notification problem
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-https-techcommunity-microsoft-com-discussions-windowsinsiderprogram-windows-insider-experimental
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  parent_title: Windows Insider Experimental Build 26300.10253 – Snipping Tool installation fails with 0x80073CF9
+  report_title: Windows Insider Experimental Build 26300.10253 – Snipping Tool installation fails with 0x80073CF9
+  report_text_excerpt: Windows Insider Experimental Build 26300.10253 – Snipping Tool installation fails with 0x80073CF9 Das Snipping Tool fehlt im Startmenü. Die Installation aus dem Microsoft Store scheitert mit 0x80073CF9, auch in einem neuen lokalen Windows-Konto. Die manuelle Registrierung von...
+  captured_at: '2026-12-24T04:56:07Z'
+  source_date: '2026-12-22'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: techcommunity_windows_sitemap
+  excerpt_norm_sha256: 7be146aa3718f328c50cc32503996e3a5f23c569b54b7481cae1702c070e8169
+  title_dedup_sha256: 2162def816c936020cbd01b6f0ea891dd2920043bf0aa236ddc8de5cd1b00b8b
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639818
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639818
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal at the same moment. Audio keeps playing and the PC stays on, but the picture never comes back and I have to...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-22T22:08:29Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...l monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal at the same...'
+  excerpt_norm_sha256: 2e0fd0a7dec7016b90bf1230f3365101d24414622c1e69155f5f742a9a92a0cf
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639983
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...d to hard reset. That is incident 17 since Dec 20, now on four driver versions: 621.47, 621.14, 617.42 and 610.88. For this run I had also removed the software suspe...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639821
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639821
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 23: it also happens on Vulkan, so this is not limited to the DirectX 12 path. I switched Path of Exile 2 from DirectX 12 to Vulkan (driver 621.47, PoE 2 profile update in place). 22 seconds after entering the first map, all monitors lost signal again and I had to...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-22T22:19:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...DirectX 12 path. I switched Path of Exile 2 from DirectX 12 to Vulkan (driver 621.47, PoE 2 profile update in place). 22 seconds after entering the first map, all m...'
+  excerpt_norm_sha256: 1219c7850066c4229cb79c50b34575d36975ce59c083bdfe1fa69a518d609a99
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-14-nvidia-forum-comment-3639818
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639818
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal at the same moment. Audio keeps playing and the PC stays on, but the picture never comes back and I have to...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-22T22:08:29Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...TX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal...'
+  excerpt_norm_sha256: 2e0fd0a7dec7016b90bf1230f3365101d24414622c1e69155f5f742a9a92a0cf
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-14-nvidia-forum-comment-3639983
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...d reset. That is incident 17 since Dec 20, now on four driver versions: 621.47, 621.14, 617.42 and 610.88. For this run I had also removed the software suspects: - N...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639983
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...That is incident 17 since Dec 20, now on four driver versions: 621.47, 621.14, 617.42 and 610.88. For this run I had also removed the software suspects: - NVIDIA ov...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639950
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639950
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 617.42 also crashed. I'l replace my gpu power cable to see if helps any.
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-23T18:16:00Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: 617.42 also crashed. I'l replace my gpu power cable to see if helps any.
+  excerpt_norm_sha256: 5d5c11060df48e48e5407e9d4673c6947df27a6b41c26fa956c60ad0afeb132a
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3639947
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639947
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: I rolled back to 617.42 and trying it. No crashes since for a few hours of poe 2 session.
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-23T17:49:57Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: I rolled back to 617.42 and trying it. No crashes since for a few hours of poe 2 session.
+  excerpt_norm_sha256: d9b675bf0a2a788f434105842a5805ed1ffc410871c43361cab6d80e45066927
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3639983
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3639933
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639933
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: rollback to 610.88 and try?
+  captured_at: '2026-12-24T05:17:57Z'
+  source_date: '2026-12-23T16:02:41Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: rollback to 610.88 and try?
+  excerpt_norm_sha256: b175996658531f6b9010c3f6e35cf9834e303066a8848b13fff7cea23a001c49
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639818
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639818
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal at the same moment. Audio keeps playing and the PC stays on, but the picture never comes back and I have to...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-22T22:08:29Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...l monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal at the same...'
+  excerpt_norm_sha256: 2e0fd0a7dec7016b90bf1230f3365101d24414622c1e69155f5f742a9a92a0cf
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639983
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...d to hard reset. That is incident 17 since Dec 20, now on four driver versions: 621.47, 621.14, 617.42 and 610.88. For this run I had also removed the software suspe...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639821
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639821
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 23: it also happens on Vulkan, so this is not limited to the DirectX 12 path. I switched Path of Exile 2 from DirectX 12 to Vulkan (driver 621.47, PoE 2 profile update in place). 22 seconds after entering the first map, all monitors lost signal again and I had to...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-22T22:19:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...DirectX 12 path. I switched Path of Exile 2 from DirectX 12 to Vulkan (driver 621.47, PoE 2 profile update in place). 22 seconds after entering the first map, all m...'
+  excerpt_norm_sha256: 1219c7850066c4229cb79c50b34575d36975ce59c083bdfe1fa69a518d609a99
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-14-nvidia-forum-comment-3639818
+  product_id: nvidia-studio-driver
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639818
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal at the same moment. Audio keeps playing and the PC stays on, but the picture never comes back and I have to...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-22T22:08:29Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...TX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 Summary In Path of Exile 2 (DirectX 12) all my monitors lose signal...'
+  excerpt_norm_sha256: 2e0fd0a7dec7016b90bf1230f3365101d24414622c1e69155f5f742a9a92a0cf
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-14-nvidia-forum-comment-3639983
+  product_id: nvidia-studio-driver
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...d reset. That is incident 17 since Dec 20, now on four driver versions: 621.47, 621.14, 617.42 and 610.88. For this run I had also removed the software suspects: - N...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639983
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...That is incident 17 since Dec 20, now on four driver versions: 621.47, 621.14, 617.42 and 610.88. For this run I had also removed the software suspects: - NVIDIA ov...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639950
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639950
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 617.42 also crashed. I'l replace my gpu power cable to see if helps any.
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-23T18:16:00Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: 617.42 also crashed. I'l replace my gpu power cable to see if helps any.
+  excerpt_norm_sha256: 5d5c11060df48e48e5407e9d4673c6947df27a6b41c26fa956c60ad0afeb132a
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3639947
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639947
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: I rolled back to 617.42 and trying it. No crashes since for a few hours of poe 2 session.
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-23T17:49:57Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: I rolled back to 617.42 and trying it. No crashes since for a few hours of poe 2 session.
+  excerpt_norm_sha256: d9b675bf0a2a788f434105842a5805ed1ffc410871c43361cab6d80e45066927
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3639983
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639983
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and played Path of Exile 2 (DX12). 45 minutes later all monitors lost signal again, in a boss fight, and I had to hard reset. That is incident 17 since Dec 20, now on four driver...'
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-24T00:04:34Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: 'Update, Dec 24: 610.88 also black-screened. [name], thanks for the suggestion. I installed 610.88 and...'
+  excerpt_norm_sha256: a23d494f10d0fe8c06d73796d8adfa3d9d939d558dac7fa7af6ae392743f0278
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3639933
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3639933
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: rollback to 610.88 and try?
+  captured_at: '2026-12-24T05:19:51Z'
+  source_date: '2026-12-23T16:02:41Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: rollback to 610.88 and try?
+  excerpt_norm_sha256: b175996658531f6b9010c3f6e35cf9834e303066a8848b13fff7cea23a001c49
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
