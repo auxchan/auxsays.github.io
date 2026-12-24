@@ -174544,3 +174544,251 @@ evidence:
   title_dedup_sha256: 03f2b4d233fd1e194dd6544f4842c20899bc7d7a051bbeebdb4e1bc52e6bff02
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-25-001-20428-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-save-as-reduced-file-size-1300879
+  product_id: adobe-acrobat-pro
+  update_version: 25.001.20428
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cannot-save-as-reduced-file-size-1300879
+  parent_title: Cannot save as reduced file size
+  report_title: Cannot save as reduced file size
+  report_text_excerpt: Cannot save as reduced file size I am trying to save some files as reduced file size and keep running into "An error was encountered while processing images". I am using Adobe Acrobat Pro Contintuous Release Version 2025.001.20428. I have tried to flatten the layers yet it...
+  captured_at: '2026-12-23T22:53:29Z'
+  source_date: '2025-03-10'
+  target_release_date: '2025-03-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20428
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 656721724b34f50c104b0fd972ce001f3ac7bf77a8ec0fd01b67b7607181b234
+  title_dedup_sha256: 78556d0728bb31d3b6e37a1c05b6674d1c48afb367602eaac258df6781bc1d6c
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-24-005-20421-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-sign-in-button-not-working-1300625
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20421
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-sign-in-button-not-working-1300625
+  parent_title: Adobe Acrobat Pro Sign In Button Not Working
+  report_title: Adobe Acrobat Pro Sign In Button Not Working
+  report_text_excerpt: Adobe Acrobat Pro Sign In Button Not Working Hi all, I am having an issue with the 'Sign In' button on Adobe Acrobat Pro continuous release ver 2024.005.20421 on Windows 10. The text of the button changes from black to blue when I hover the mouse cursor over that area, but it...
+  captured_at: '2026-12-23T22:53:29Z'
+  source_date: '2025-02-27'
+  target_release_date: '2025-02-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20421
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 756f0d449dada29c3320bf48ed6007342bdc83f0193bbc95d4ab4628de95a15c
+  title_dedup_sha256: 280964fed10e959133e6905721ee8d2f0b0804c24581ab1bb91ac2a71ccd0b6f
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-24-005-20414-adobe-community-bug-report-https-community-adobe-com-questions-9-out-of-memory-error-when-try-to-access-acrobat-pro-plug-in
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20414
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/out-of-memory-error-when-try-to-access-acrobat-pro-plug-in-settings-mac-m4-sequoia-15-3-1-1300640
+  parent_title: Out of Memory error when try to access Acrobat Pro Plug-in Settings (Mac M4 Sequoia 15.3.1)
+  report_title: Out of Memory error when try to access Acrobat Pro Plug-in Settings (Mac M4 Sequoia 15.3.1)
+  report_text_excerpt: Out of Memory error when try to access Acrobat Pro Plug-in Settings (Mac M4 Sequoia 15.3.1) Just staged a new MacMini M4 running Sequoia 15.3.1, and installed some proprietary plug-ins in Acrobat Pro (2024.005.20414). The plug-ins set their preferences through a Acrobat >...
+  captured_at: '2026-12-23T22:53:29Z'
+  source_date: '2025-02-27'
+  target_release_date: '2025-02-18'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20414
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: browser/plugin handoff failure
+  workflow_area: browser integration
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 10eab252f110e2c59f4219c2160a8b55402a4914376528b640333a40c9e260ad
+  title_dedup_sha256: c8378b011d83b18b8e9483eb82ae0b4c0d7602a85cf89187b147347c4b041d86
+  issue_bucket: browser/plugin handoff failure
+  facts_rule_version: v1
+- id: acrobat-24-005-20320-adobe-community-bug-report-https-community-adobe-com-questions-9-can-t-print-receive-error-message-distiller-launches-12995
+  product_id: adobe-acrobat-pro
+  update_version: 24.005.20320
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/can-t-print-receive-error-message-distiller-launches-1299548
+  parent_title: Can't print — receive error message & Distiller launches
+  report_title: Can't print — receive error message & Distiller launches
+  report_text_excerpt: 'Can''t print — receive error message & Distiller launches Mac Os: Sonoma 14.5 Acrobat Pro, v. 2024.005.20320 I have been unable to print from Acrobat for a very, very long time. I have located several posts from 2023 reporting this issue. Responses from Adobe employees...'
+  captured_at: '2026-12-23T22:53:29Z'
+  source_date: '2025-01-15'
+  target_release_date: '2024-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2024.005.20320
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: b8dc2c33090247c29c51de3a33da53e4a603f3a43f0b3dbe1a5ad49fe4f17e73
+  title_dedup_sha256: 071ef0bd8e8b588890821ae72125d91b163f330906efc9ea3255986eec80a401
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-15-010-20059-adobe-community-bug-report-https-community-adobe-com-questions-18-adobe-acrobat-reader-dc-version-2015-010-20059-not-respon
+  product_id: adobe-acrobat-reader
+  update_version: 15.010.20059
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/adobe-acrobat-reader-dc-version-2015-010-20059-not-responding-604675
+  parent_title: Adobe Acrobat Reader DC (Version 2015.010.20059) "not responding"
+  report_title: Adobe Acrobat Reader DC (Version 2015.010.20059) "not responding"
+  report_text_excerpt: Adobe Acrobat Reader DC (Version 2015.010.20059) "not responding" I run OS X El Capitan 10.11.3 on a MacBook Pro. For the last many months, Acrobat Reader regularly freezes and I have to Force Quit and relaunch. I have sent the diagnostic report on numerous occasions. Can I...
+  captured_at: '2026-12-23T23:11:16Z'
+  source_date: '2016-03-04'
+  target_release_date: '2016-02-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.010.20059
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5b4fa6ea254fb46557b6da44d9de9fb3368e21ee38ca43a5f175d7f57b8d60b8
+  title_dedup_sha256: f07b868861d54f35251699efb0bbf835ab45b503c8548a5aa9a69a058b6a51c7
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-15-009-20079-adobe-community-bug-report-https-community-adobe-com-questions-611-my-pc-frozen-when-adobe-reader-starts-402333
+  product_id: adobe-acrobat-reader
+  update_version: 15.009.20079
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-611/my-pc-frozen-when-adobe-reader-starts-402333
+  parent_title: My PC frozen when adobe reader starts
+  report_title: My PC frozen when adobe reader starts
+  report_text_excerpt: My PC frozen when adobe reader starts I have installed Windows 10 and Adobe Acrobat Reader DC Version 2015.009.20079 Whenever I open a pdf document, my PC is frozen for some time. Please help.
+  captured_at: '2026-12-23T23:11:16Z'
+  source_date: '2015-12-04'
+  target_release_date: '2015-11-25'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.009.20079
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: c1725f9d080f0894962a6f0ae28b8e207f6cd6e9c21fc4ff42c32dc7759d7e87
+  title_dedup_sha256: 80c33453e0459726cdcf3dc0adf4d1c57637acc6d9212fea0a8a38f60204ecb8
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-25-001-20756-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-acrobat-not-opening-pdf-files-after-password-encryp
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20756
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-acrobat-not-opening-pdf-files-after-password-encrypted-file-1506940
+  parent_title: adobe acrobat not opening pdf files after password encrypted file
+  report_title: adobe acrobat not opening pdf files after password encrypted file
+  report_text_excerpt: 'adobe acrobat not opening pdf files after password encrypted file hello, in company we have adobe acrobat version 2025.001.20756 and windows 11 24h2 problem: 1. when users opening password protected pdf file and click cancel on prompting password then user cant open any more...'
+  captured_at: '2026-12-23T23:11:16Z'
+  source_date: '2025-10-14'
+  target_release_date: '2025-10-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20756
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 38582d9b7bfe1e37aeb9422e2c2a893fd18b041fb7567bf75302dbc4f3520c4f
+  title_dedup_sha256: c58abf88ef4ecd62916352ca50ae83a267db312b319b9e3d9dcff43a5d2e322a
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-25-001-20756-adobe-community-bug-report-https-community-adobe-com-questions-750-error-generating-pdf-after-latest-acrobat-update-1446487
+  product_id: adobe-acrobat-reader
+  update_version: 25.001.20756
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-750/error-generating-pdf-after-latest-acrobat-update-1446487
+  parent_title: Error generating PDF after latest Acrobat update
+  report_title: Error generating PDF after latest Acrobat update
+  report_text_excerpt: '...version in case there was a mismatch. Versions: Adobe Robohelp: 2022.6.34 Adoboe Acrobat: 2025.001.20756 Java: Version 8 Update 461 (build 1.8.0_461-b11) Command failed: java -jar -Djava.awt.headless=true -XX:+UseG1GC -XX:MaxGCPauseMillis=1000 "C:/Program Files/Adobe/Adobe...'
+  captured_at: '2026-12-23T23:11:16Z'
+  source_date: '2025-10-13'
+  target_release_date: '2025-10-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2025.001.20756
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 114260627fdea6a8c773fe4456034aa50e6528a36fcd4eca45f0c66b91bf0f39
+  title_dedup_sha256: 5035abf5217e17bd0fd62f7a8475b6255c0402fda4b5b6a4a6b0f962324cce41
+  issue_bucket: printing regression
+  facts_rule_version: v1
