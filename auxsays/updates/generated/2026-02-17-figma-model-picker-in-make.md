@@ -17,8 +17,8 @@ update_version: Model picker in Make
 update_logo_text: FIG
 update_published_at: '2026-02-17T00:00:00.000Z'
 update_last_checked: '2026-07-28T20:25:17Z'
-source_last_checked: '2026-11-10T22:36:35Z'
-official_body_last_checked: '2026-11-10T22:36:35Z'
+source_last_checked: '2026-12-24T02:39:58Z'
+official_body_last_checked: '2026-12-24T02:39:58Z'
 record_last_updated: '2026-07-28T20:25:17Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -85,6 +85,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-10T22:36:35Z'
+  url: https://www.figma.com/release-notes/?title=model-picker-in-make
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-24T02:39:58Z'
   url: https://www.figma.com/release-notes/?title=model-picker-in-make
   status: captured-from-rss-feed
   body_captured: true
