@@ -884,7 +884,19 @@ or a sibling's telemetry decides this build's freshness notice. {%- endcomment -
         <p><strong>Vendor warning identified.</strong> The official release notes for this version identify a known issue. Review the details before installing.{% if notes_warning_url != '' %} <a href="{{ notes_warning_url | escape }}">Official release notes ↗</a>{% endif %}</p>
       </aside>
       {%- endif %}
-
+{% comment %}
+        VENDOR ACTION NOTICE (GitHub changelog pages). When the vendor's changelog entry TITLE announces a
+        deprecation, retirement, removal, breaking change or dated required change (lib/vendor_action_notice,
+        a small fail-closed grammar), the deploy-time projection _data/vendor_action_notices.yml (build_vendor_action_projection.py)
+        holds a row under this page's permalink, and the page says so here, in our words, linking the
+        vendor's own entry. A vendor fact: never a community report, never counted, not part of the verdict.
+        GitHub pages only. WHITESPACE IS LOAD-BEARING: this block starts at column 0 and uses no
+        whitespace-stripping tags, so with no row (every other page, or no projection file) it outputs
+        nothing and the page is byte-identical to the page without this block.
+{% endcomment %}{% assign van_row = site.data.vendor_action_notices.pages[page.permalink] %}{% if page.product_id == 'github' and van_row.kind and van_row.label and van_row.url and van_row.url != '' and van_row.title and van_row.title != '' %}
+      <aside class="update-evidence-freshness-notice update-vendor-action-notice" role="note" aria-label="Vendor action notice from the official changelog">
+        <p><strong>Vendor action notice.</strong> {{ van_row.vendor | default: 'The vendor' | escape }}'s changelog announces {{ van_row.label | escape }}: <a href="{{ van_row.url | escape }}">{{ van_row.title | escape }} ↗</a>{% if van_row.announced and van_row.announced != '' %} (posted {{ van_row.announced | date: "%b %-d, %Y" | escape }}){% endif %}. Check whether it affects your setup. Official vendor context; not a community report and not part of the verdict.</p>
+      </aside>{% endif %}
 
     </div>
   </section>

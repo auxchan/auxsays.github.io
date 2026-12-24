@@ -20,6 +20,9 @@ auxsays/_data/verdict_projection.yml
 # Generated at deploy by build_evidence_overview_projection.py (G82-A, AUX-123): each patch page's
 # evidence overview and newer-release note. Absent, no page prints either (fail closed).
 auxsays/_data/evidence_overview_projection.yml
+# Generated at deploy by build_vendor_action_projection.py: the GitHub changelog pages whose entry title
+# announces a deprecation, retirement, removal, breaking change or dated required change. Absent, no page prints a notice.
+auxsays/_data/vendor_action_notices.yml
 # Generated at deploy by build_verdict_projection.py (lib/verdict_reason_producer, G35-04): the
 # reason producer's candidates, refusals and TEMPORARY review queue. No page renders from it.
 auxsays/_data/verdict_reason_candidates.yml
