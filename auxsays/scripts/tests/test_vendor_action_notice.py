@@ -45,6 +45,7 @@ if str(_SCRIPTS) not in sys.path:
 import yaml  # noqa: E402
 
 from lib import vendor_action_notice as van  # noqa: E402
+from lib.production_sources import source_of  # noqa: E402
 from patch_collectors.base import load_front_matter_and_body  # noqa: E402
 
 _PASS = 0
@@ -292,8 +293,8 @@ def section_b_builder() -> None:
               and "::warning::" in run2.stdout, (run2.stdout + run2.stderr)[-400:])
 
 
-def _imports(path: Path) -> set[str]:
-    tree = ast.parse(path.read_text(encoding="utf-8"))
+def _imports(script_rel: str) -> set[str]:
+    tree = ast.parse(source_of(script_rel))
     names: set[str] = set()
     for node in ast.walk(tree):
         if isinstance(node, ast.Import):
@@ -328,11 +329,9 @@ def section_s_seam() -> None:
                    "lib/evidence_overview.py", "lib/live_eligibility.py", "lib/maturity.py",
                    "build_verdict_projection.py", "build_evidence_overview_projection.py",
                    "build_live_eligibility_projection.py", "qa_patch_records.py"]
-    leaks = [a for a in authorities if (_SCRIPTS / a).exists()
-             and any("vendor_action_notice" in n for n in _imports(_SCRIPTS / a))]
-    missing = [a for a in authorities if not (_SCRIPTS / a).exists()]
-    check("S5 no verdict, count, live or evidence authority imports the grammar", not leaks and not missing,
-          repr((leaks, missing)))
+    # source_of raises when a named module is absent, so this check can never run against nothing.
+    leaks = [a for a in authorities if any("vendor_action_notice" in n for n in _imports(a))]
+    check("S5 no verdict, count, live or evidence authority imports the grammar", not leaks, repr(leaks))
     layout = LAYOUT_PATH.read_text(encoding="utf-8")
     check("S6 the layout reads the projection in exactly one place, and the notice variable nowhere else",
           layout.count("site.data.vendor_action_notices") == 1 == BLOCK.count("site.data.vendor_action_notices")
