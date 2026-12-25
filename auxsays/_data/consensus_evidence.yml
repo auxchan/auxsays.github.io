@@ -176408,3 +176408,686 @@ evidence:
   title_dedup_sha256: 11c8f28a822202dfda0714b304bd2d806ae81d79fba57064ad37013af66b2fc7
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-15-009-20071-adobe-community-bug-report-https-community-adobe-com-questions-9-why-does-acrobat-pro-dc-freeze-when-highlighting-1242831
+  product_id: adobe-acrobat-pro
+  update_version: 15.009.20071
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/why-does-acrobat-pro-dc-freeze-when-highlighting-1242831
+  parent_title: Why does Acrobat Pro DC freeze when highlighting?
+  report_title: Why does Acrobat Pro DC freeze when highlighting?
+  report_text_excerpt: Why does Acrobat Pro DC freeze when highlighting? I have the latest (2015.009.20071) version of Adobe Acrobat Pro DC. I often use the highlight tool for making notes. However, I've noticed that, in this version, there is a pause after highlighting and the app freezes for about...
+  captured_at: '2026-12-24T22:50:12Z'
+  source_date: '2015-10-24'
+  target_release_date: '2015-10-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.009.20071
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ef755df910c15eb887425c0a405accdcf43c4350f751986a645377ed626d3522
+  title_dedup_sha256: 45d8907b449150052755726bfd0d895899d1438a596fe9c9beda7d865a77f22c
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639968
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639968
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Still experiencing intermittent grey screen flashes with vertical blue lines on driver 621.47. Setup: ASUS TUF RTX 5090 OC, 9800X3D, MSI A1000G 1000W PSU, MSI 321URX (4K/240Hz) and Alienware AW3423DW (3440x1440/120Hz), both at 10-bit RGB over DisplayPort. The flashes only...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-23T20:55:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...xperiencing intermittent grey screen flashes with vertical blue lines on driver 621.47. Setup: ASUS TUF RTX 5090 OC, 9800X3D, MSI A1000G 1000W PSU, MSI 321URX (4K/24...'
+  excerpt_norm_sha256: 84a2a33d7a6c1598e9c4a0bfa2d23f7b72f9adf00774a019ae3e92d2ce69f3c4
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640077
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640077
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'NVIDIA Driver Bug Report: RTX 3080 DisplayPort black screen on Windows startup GPU: NVIDIA GeForce RTX 3080 CPU: AMD Ryzen 7 5800X3D Monitor: BenQ XL2730Z, 2560 x 1440, DisplayPort, 144Hz Operating system: Windows 11 Suspected affected driver: December 2026 Game Ready driver...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-24T21:16:18Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...system: Windows 11 Suspected affected driver: December 2026 Game Ready driver (621.47) Last confirmed working driver: 610.88 Issue: After installing the December NV...'
+  excerpt_norm_sha256: 2aaa8faa585d10898e03340b56bb7874ea5312eac659dd0dc4d6be8924d35ebe
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639985
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639985
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Second monitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASUS VG27AQ1A (DisplayPort, 2560x1440, 144 Hz) and Samsung S27R35x (HDMI, 1920x1080) OS: Windows 11 Home, build 26300 Driver regression:...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-24T00:42:30Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Second monitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASU...'
+  excerpt_norm_sha256: 5c853809fd99225a40c8191b7f1a36131fbd7d61aac857c03c419ce51883d3ce
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639872
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639872
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: I moved the same card to a second PC and the issue reproduced on the first cold boot. Second PC: i5-10400, ASUS PRIME B460M-A, different RAM/PSU/Windows install, PCIe Gen3, same driver 621.47. - 19 s after power-on (PC off for 10 h): nvlddmkm 13 "Graphics FECS...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-23T08:04:46Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '..., ASUS PRIME B460M-A, different RAM/PSU/Windows install, PCIe Gen3, same driver 621.47. - 19 s after power-on (PC off for 10 h): nvlddmkm 13 "Graphics FECS Exception:...'
+  excerpt_norm_sha256: d76f7dfb1cad8e1936ce8c355cde42f4b99c559e09dfae156955045fd977af5e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3639923
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639923
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '@user MSI RTX 4070 VENTUS 2X OC Driver 621.47 The BSOD is almost always `VIDEO_TDR_FAILURE` (0x116), though on rare occasions it is `DPC_WATCHDOG_VIOLATION` (0x133). The situation has been severe since a few versions back; it’s possible that the entire 600 series is affected.'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-23T15:13:20Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_version_environment_only
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '@user MSI RTX 4070 VENTUS 2X OC Driver 621.47 The BSOD is almost always `VIDEO_TDR_FAILURE` (0x116), though on rare occasion...'
+  excerpt_norm_sha256: 13e88737df8737934ce3b4b7bc47a47729eab3a768a7169afb3a9546e874ba00
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640028
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640028
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: I’ve stuck with the reliable 617.42; anything newer is just a headache—black screens, error 153, games crashing—it’s a total disaster. If you’re running into the same issues, go back to 617.42 after using DDU, and your problems will disappear.
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-24T12:12:01Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: I’ve stuck with the reliable 617.42; anything newer is just a headache—black screens, error 153, games crashing—it’...
+  excerpt_norm_sha256: fd0c42b667b4296c8a6731629fee23b4dff88477249a4618b63cea9e8b9c4a56
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640077
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640077
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'NVIDIA Driver Bug Report: RTX 3080 DisplayPort black screen on Windows startup GPU: NVIDIA GeForce RTX 3080 CPU: AMD Ryzen 7 5800X3D Monitor: BenQ XL2730Z, 2560 x 1440, DisplayPort, 144Hz Operating system: Windows 11 Suspected affected driver: December 2026 Game Ready driver...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-24T21:16:18Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: version_role_rollback_target
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...driver: December 2026 Game Ready driver (621.47) Last confirmed working driver: 610.88 Issue: After installing the December NVIDIA Game Ready driver and configuring...'
+  excerpt_norm_sha256: 2aaa8faa585d10898e03340b56bb7874ea5312eac659dd0dc4d6be8924d35ebe
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640025
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640025
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: updated from 596.49 to 610.88 because windows 26h2 was giving low performance and its the recommended driver but i hope we get some good driver for christmas with improvements for the gta 6 vodka port
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-24T11:27:27Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: updated from 596.49 to 610.88 because windows 26h2 was giving low performance and its the recommended driver...
+  excerpt_norm_sha256: 49c0ac51abf9ca8ea3f35297a18a9a3a29936e18a3c6c23cb2b0acb320151952
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3639985
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639985
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Second monitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASUS VG27AQ1A (DisplayPort, 2560x1440, 144 Hz) and Samsung S27R35x (HDMI, 1920x1080) OS: Windows 11 Home, build 26300 Driver regression:...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-24T00:42:30Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: version_role_rollback_target
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...onitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASUS VG27AQ1A (DisplayPort, 2560x144...'
+  excerpt_norm_sha256: 5c853809fd99225a40c8191b7f1a36131fbd7d61aac857c03c419ce51883d3ce
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-47-nvidia-forum-comment-3639872
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639872
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: I moved the same card to a second PC and the issue reproduced on the first cold boot. Second PC: i5-10400, ASUS PRIME B460M-A, different RAM/PSU/Windows install, PCIe Gen3, same driver 621.47. - 19 s after power-on (PC off for 10 h): nvlddmkm 13 "Graphics FECS...'
+  captured_at: '2026-12-25T00:12:13Z'
+  source_date: '2026-12-23T08:04:46Z'
+  target_release_date: '2026-05-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.47'
+  matched_field: report_text
+  matched_context: '...CS + GpuRcReset + PF FLR pattern as on the first PC on Dec 18. Next I will test 610.47. @user staff I can send the dumps and event logs if useful.'
+  excerpt_norm_sha256: d76f7dfb1cad8e1936ce8c355cde42f4b99c559e09dfae156955045fd977af5e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640077
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640077
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'NVIDIA Driver Bug Report: RTX 3080 DisplayPort black screen on Windows startup GPU: NVIDIA GeForce RTX 3080 CPU: AMD Ryzen 7 5800X3D Monitor: BenQ XL2730Z, 2560 x 1440, DisplayPort, 144Hz Operating system: Windows 11 Suspected affected driver: December 2026 Game Ready driver...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-24T21:16:18Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...system: Windows 11 Suspected affected driver: December 2026 Game Ready driver (621.47) Last confirmed working driver: 610.88 Issue: After installing the December NV...'
+  excerpt_norm_sha256: 2aaa8faa585d10898e03340b56bb7874ea5312eac659dd0dc4d6be8924d35ebe
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639985
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639985
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Second monitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASUS VG27AQ1A (DisplayPort, 2560x1440, 144 Hz) and Samsung S27R35x (HDMI, 1920x1080) OS: Windows 11 Home, build 26300 Driver regression:...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-24T00:42:30Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Second monitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASU...'
+  excerpt_norm_sha256: 5c853809fd99225a40c8191b7f1a36131fbd7d61aac857c03c419ce51883d3ce
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639968
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639968
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Still experiencing intermittent grey screen flashes with vertical blue lines on driver 621.47. Setup: ASUS TUF RTX 5090 OC, 9800X3D, MSI A1000G 1000W PSU, MSI 321URX (4K/240Hz) and Alienware AW3423DW (3440x1440/120Hz), both at 10-bit RGB over DisplayPort. The flashes only...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-23T20:55:07Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...xperiencing intermittent grey screen flashes with vertical blue lines on driver 621.47. Setup: ASUS TUF RTX 5090 OC, 9800X3D, MSI A1000G 1000W PSU, MSI 321URX (4K/24...'
+  excerpt_norm_sha256: 84a2a33d7a6c1598e9c4a0bfa2d23f7b72f9adf00774a019ae3e92d2ce69f3c4
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639872
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639872
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: I moved the same card to a second PC and the issue reproduced on the first cold boot. Second PC: i5-10400, ASUS PRIME B460M-A, different RAM/PSU/Windows install, PCIe Gen3, same driver 621.47. - 19 s after power-on (PC off for 10 h): nvlddmkm 13 "Graphics FECS...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-23T08:04:46Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '..., ASUS PRIME B460M-A, different RAM/PSU/Windows install, PCIe Gen3, same driver 621.47. - 19 s after power-on (PC off for 10 h): nvlddmkm 13 "Graphics FECS Exception:...'
+  excerpt_norm_sha256: d76f7dfb1cad8e1936ce8c355cde42f4b99c559e09dfae156955045fd977af5e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3639923
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639923
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '@user MSI RTX 4070 VENTUS 2X OC Driver 621.47 The BSOD is almost always `VIDEO_TDR_FAILURE` (0x116), though on rare occasions it is `DPC_WATCHDOG_VIOLATION` (0x133). The situation has been severe since a few versions back; it’s possible that the entire 600 series is affected.'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-23T15:13:20Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '@user MSI RTX 4070 VENTUS 2X OC Driver 621.47 The BSOD is almost always `VIDEO_TDR_FAILURE` (0x116), though on rare occasion...'
+  excerpt_norm_sha256: 13e88737df8737934ce3b4b7bc47a47729eab3a768a7169afb3a9546e874ba00
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640028
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640028
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: I’ve stuck with the reliable 617.42; anything newer is just a headache—black screens, error 153, games crashing—it’s a total disaster. If you’re running into the same issues, go back to 617.42 after using DDU, and your problems will disappear.
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-24T12:12:01Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: I’ve stuck with the reliable 617.42; anything newer is just a headache—black screens, error 153, games crashing—it’...
+  excerpt_norm_sha256: fd0c42b667b4296c8a6731629fee23b4dff88477249a4618b63cea9e8b9c4a56
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640077
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640077
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'NVIDIA Driver Bug Report: RTX 3080 DisplayPort black screen on Windows startup GPU: NVIDIA GeForce RTX 3080 CPU: AMD Ryzen 7 5800X3D Monitor: BenQ XL2730Z, 2560 x 1440, DisplayPort, 144Hz Operating system: Windows 11 Suspected affected driver: December 2026 Game Ready driver...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-24T21:16:18Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...driver: December 2026 Game Ready driver (621.47) Last confirmed working driver: 610.88 Issue: After installing the December NVIDIA Game Ready driver and configuring...'
+  excerpt_norm_sha256: 2aaa8faa585d10898e03340b56bb7874ea5312eac659dd0dc4d6be8924d35ebe
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640025
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640025
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: updated from 596.49 to 610.88 because windows 26h2 was giving low performance and its the recommended driver but i hope we get some good driver for christmas with improvements for the gta 6 vodka port
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-24T11:27:27Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: updated from 596.49 to 610.88 because windows 26h2 was giving low performance and its the recommended driver...
+  excerpt_norm_sha256: 49c0ac51abf9ca8ea3f35297a18a9a3a29936e18a3c6c23cb2b0acb320151952
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3639985
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639985
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Second monitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASUS VG27AQ1A (DisplayPort, 2560x1440, 144 Hz) and Samsung S27R35x (HDMI, 1920x1080) OS: Windows 11 Home, build 26300 Driver regression:...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-24T00:42:30Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...onitor (HDMI) completely lost after installing 621.47, fixed by rolling back to 610.88 GPU: NVIDIA GeForce RTX 4060 Ti Displays: ASUS VG27AQ1A (DisplayPort, 2560x144...'
+  excerpt_norm_sha256: 5c853809fd99225a40c8191b7f1a36131fbd7d61aac857c03c419ce51883d3ce
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-47-nvidia-forum-comment-3639872
+  product_id: nvidia-studio-driver
+  update_version: '610.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3639872
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update: I moved the same card to a second PC and the issue reproduced on the first cold boot. Second PC: i5-10400, ASUS PRIME B460M-A, different RAM/PSU/Windows install, PCIe Gen3, same driver 621.47. - 19 s after power-on (PC off for 10 h): nvlddmkm 13 "Graphics FECS...'
+  captured_at: '2026-12-25T00:14:15Z'
+  source_date: '2026-12-23T08:04:46Z'
+  target_release_date: '2026-05-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.47'
+  matched_field: report_text
+  matched_context: '...CS + GpuRcReset + PF FLR pattern as on the first PC on Dec 18. Next I will test 610.47. @user staff I can send the dumps and event logs if useful.'
+  excerpt_norm_sha256: d76f7dfb1cad8e1936ce8c355cde42f4b99c559e09dfae156955045fd977af5e
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197235
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/facecam-pixelation-during-high-motion-gameplay-after-updating-to-obs-33-0-3.197235/
+  parent_title: Facecam pixelation during high motion gameplay after updating to OBS 33.0.3
+  report_title: Facecam pixelation during high motion gameplay after updating to OBS 33.0.3
+  report_text_excerpt: IDIA driver 621.47 Logitech MX Brio at 1080p60 WARRKY USB 3.0 capture card at 1080p60 OBS 33.0.3 Aitum Multistream 1.1.0 Aitum Vertical 1.6.9 (recently updated) I'm streaming simultaneously to three platforms. Twitch – Enhanced Broadcasting, 1080p60, H.264 at 7500 Kbps Kick – 108
+  captured_at: '2026-12-25T00:18:59Z'
+  source_date: '2026-12-24'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 1ce66472ad6d3cc4a7152d1f2205fb915f7d5e16e32e1dca41f6172b73218fd1
+  title_dedup_sha256: 65346010df882c01820e8dce0e1172e41b64dcc772940ecdd02daa275763ae77
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

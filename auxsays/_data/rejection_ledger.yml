@@ -151,7 +151,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -161,7 +161,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -171,7 +171,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -181,7 +181,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -191,7 +191,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -201,7 +201,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -211,7 +211,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -221,7 +221,7 @@ rejections:
   reason: wrong_product
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -231,7 +231,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -241,7 +241,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -251,7 +251,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -261,7 +261,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20069
   target_build: ''
@@ -271,7 +271,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48251726500-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20071
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/como-se-abren-dos-pdf-en-ventanas-distintas-1507116
+  reason: missing_product_attribution
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20071
   target_build: ''
@@ -281,7 +291,27 @@ rejections:
   reason: missing_product_attribution
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20071
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-professional-dc-freezing-while-highlighting-1229361
+  reason: missing_exact_patch_version_match
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20071
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/powerpoint-to-pdf-loss-of-image-quality-samples-provided-1242719
+  reason: missing_exact_patch_version_match
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20077
   target_build: ''
@@ -291,7 +321,17 @@ rejections:
   reason: wrong_product
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20077
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/acrobat-pro-dc-crashing-adding-headers-596293
+  reason: missing_exact_patch_version_match
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20077
   target_build: ''
@@ -301,7 +341,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20077
   target_build: ''
@@ -311,7 +351,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20077
   target_build: ''
@@ -321,7 +361,27 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20077
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-this-feature-is-not-included-in-your-current-acrobat-license-dialog-selecting-create-pdf-1243164
+  reason: missing_exact_patch_version_match
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20077
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-update-problem-1294687
+  reason: not_a_real_issue_report
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20077
   target_build: ''
@@ -331,7 +391,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20077
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/garbled-output-from-pdf-to-excel-export-1282018
+  reason: missing_product_attribution
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20077
   target_build: ''
@@ -341,7 +411,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20079
   target_build: ''
@@ -351,7 +421,17 @@ rejections:
   reason: wrong_product
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20079
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/stop-automatically-opening-adobe-reader-dc-when-downloading-a-pdf-file-1507158
+  reason: wrong_product
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20079
   target_build: ''
@@ -371,7 +451,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48189720397-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20079
   target_build: ''
@@ -387,11 +467,31 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-611/my-pc-frozen-when-adobe-reader-starts-402333
+  reason: wrong_product
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20079
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-pro-dc-crashes-when-zooming-on-a-mac-1244103
   reason: missing_exact_patch_version_match
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: adobe-acrobat-pro
+  update_version: 15.009.20079
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrocef-consumes-all-memory-and-cpu-resources-whenever-acrobat-dc-is-launched-what-is-this-process-and-how-can-it-be-turned-off-1243256
+  reason: missing_exact_patch_version_match
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 15.009.20079
   target_build: ''
@@ -3741,7 +3841,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3751,7 +3851,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3761,7 +3861,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3771,7 +3871,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3781,7 +3881,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3791,7 +3891,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3801,7 +3901,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3811,7 +3911,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3821,7 +3921,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3831,7 +3931,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3841,7 +3941,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3851,7 +3951,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3861,7 +3961,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3871,7 +3971,7 @@ rejections:
   reason: wrong_product
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3881,7 +3981,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3891,7 +3991,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20040
   target_build: ''
@@ -3901,7 +4001,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3911,7 +4011,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3921,7 +4021,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3931,7 +4031,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3941,7 +4041,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3951,7 +4051,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3961,7 +4061,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3971,7 +4071,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3981,7 +4081,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -3991,7 +4091,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -4001,7 +4101,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -4011,7 +4111,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20055
   target_build: ''
@@ -4021,7 +4121,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-09'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 18.011.20058
   target_build: ''
@@ -25861,7 +25961,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -25891,7 +25991,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -25961,7 +26061,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -25971,7 +26071,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -26011,7 +26111,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -26071,7 +26171,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -26081,7 +26181,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -26121,7 +26221,7 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -26211,7 +26311,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -26231,7 +26331,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -26241,7 +26341,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -27161,7 +27261,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27181,7 +27281,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27191,7 +27291,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27201,7 +27301,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27211,7 +27311,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27221,7 +27321,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27231,7 +27331,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27241,7 +27341,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27251,7 +27351,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27261,7 +27361,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27271,7 +27371,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20056
   target_build: ''
@@ -27281,7 +27381,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.010.20059
   target_build: ''
@@ -27631,7 +27731,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27641,7 +27741,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27651,7 +27751,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27661,7 +27761,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27671,7 +27771,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27681,7 +27781,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27691,7 +27791,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27701,7 +27801,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27711,7 +27811,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27721,7 +27821,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27731,7 +27831,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20039
   target_build: ''
@@ -27741,7 +27841,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.016.20041
   target_build: ''
@@ -28661,7 +28761,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28671,7 +28771,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28681,7 +28781,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28691,7 +28791,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28701,7 +28801,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28711,7 +28811,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28721,7 +28821,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28731,7 +28831,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28741,7 +28841,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-reader
+  update_version: 15.023.20053
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-617/cannot-install-acrobat-pro-dc-windows-10-545456
+  reason: wrong_product
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28751,7 +28861,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28761,7 +28871,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28781,7 +28891,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28791,7 +28901,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28801,7 +28911,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28811,7 +28921,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20053
   target_build: ''
@@ -28821,7 +28931,7 @@ rejections:
   reason: wrong_product
   run_id: 48623862863-1
   first_seen: '2026-12-10'
-  last_seen: '2026-12-10'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 15.023.20056
   target_build: ''
@@ -31971,7 +32081,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -31981,7 +32091,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -31991,7 +32101,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32001,7 +32111,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32011,7 +32121,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32021,7 +32131,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32031,7 +32141,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
+- product_id: adobe-acrobat-reader
+  update_version: 19.010.20064
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-18/pddocopen-api-throws-exception-bad-parameter-with-acrobat-reader-dc-2019-latest-patch-2019-010-20064-591765
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32041,7 +32161,7 @@ rejections:
   reason: wrong_product
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32051,7 +32171,7 @@ rejections:
   reason: wrong_product
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32071,7 +32191,7 @@ rejections:
   reason: wrong_product
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32081,7 +32201,7 @@ rejections:
   reason: wrong_product
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20064
   target_build: ''
@@ -32091,7 +32211,7 @@ rejections:
   reason: wrong_product
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20069
   target_build: ''
@@ -32471,7 +32591,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32481,7 +32601,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32491,7 +32611,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32501,7 +32621,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32511,7 +32631,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32521,7 +32641,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32531,7 +32651,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32541,7 +32661,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32551,7 +32671,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32561,7 +32681,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32571,7 +32691,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32581,7 +32701,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20098
   target_build: ''
@@ -32591,7 +32711,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.010.20099
   target_build: ''
@@ -32961,7 +33081,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -32971,7 +33091,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -32981,7 +33101,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -32991,7 +33111,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33001,7 +33121,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33011,7 +33131,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33021,7 +33141,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33031,7 +33151,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33041,7 +33161,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33051,7 +33171,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33061,7 +33181,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33071,7 +33191,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33081,7 +33201,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20034
   target_build: ''
@@ -33091,7 +33211,7 @@ rejections:
   reason: wrong_product
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-11'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 19.012.20035
   target_build: ''
@@ -54581,7 +54701,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -54671,7 +54791,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -54681,7 +54801,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -54711,7 +54831,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -54721,7 +54841,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -54801,7 +54921,7 @@ rejections:
   reason: wrong_product
   run_id: 47384040491-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -59301,7 +59421,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7376'
@@ -59621,7 +59741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7517'
@@ -59941,7 +60061,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7582'
@@ -60261,7 +60381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7584'
@@ -60581,7 +60701,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7652'
@@ -60901,7 +61021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7654'
@@ -61221,7 +61341,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7711'
@@ -61541,7 +61661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -61861,7 +61981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -62181,7 +62301,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -62221,7 +62341,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62231,7 +62351,7 @@ rejections:
   reason: generic_support_request
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62251,7 +62371,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62261,7 +62381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62281,7 +62401,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62291,7 +62411,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62301,7 +62421,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62411,7 +62531,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62421,7 +62541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62471,7 +62591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62491,7 +62611,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -62501,7 +62621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -67911,7 +68031,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -67921,7 +68041,7 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -67941,7 +68061,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -67971,7 +68091,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -67981,7 +68101,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -67991,7 +68111,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -68071,7 +68191,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50046905491-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -68087,11 +68207,21 @@ rejections:
   target_build: '26100.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26h2-build-26300-10251-severe-cpu-power-throttling-and-incorrect-804-/4581637
+  reason: wrong_kb_for_current_patch
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -68101,7 +68231,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -68151,7 +68281,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -68171,7 +68301,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8737'
@@ -68181,7 +68311,17 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8875'
@@ -68491,7 +68631,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8875'
@@ -68811,7 +68951,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -69131,7 +69271,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8973'
@@ -69451,7 +69591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9168'
@@ -69771,7 +69911,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9278'
@@ -70091,7 +70231,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -70411,7 +70551,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -70731,7 +70871,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -71051,7 +71191,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9711'
@@ -71371,7 +71511,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -71691,7 +71831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -72011,7 +72151,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -72331,7 +72471,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -72371,7 +72511,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72381,7 +72521,7 @@ rejections:
   reason: generic_support_request
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72401,7 +72541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72411,7 +72551,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72431,7 +72571,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72441,7 +72581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72451,7 +72591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72561,7 +72701,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72571,7 +72711,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72621,7 +72761,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72641,7 +72781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -72651,7 +72791,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -77761,7 +77901,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77771,7 +77911,7 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77791,7 +77931,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77821,7 +77961,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77831,7 +77971,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77841,7 +77981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77921,7 +78061,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50046905491-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77937,11 +78077,21 @@ rejections:
   target_build: '26200.8655'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26h2-build-26300-10251-severe-cpu-power-throttling-and-incorrect-804-/4581637
+  reason: wrong_kb_for_current_patch
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -77951,7 +78101,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -78001,7 +78151,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -78021,7 +78171,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8655'
@@ -78031,7 +78181,17 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8737'
@@ -78341,7 +78501,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8737'
@@ -78661,7 +78821,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8875'
@@ -78981,7 +79141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -79301,7 +79461,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8973'
@@ -79621,7 +79781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9168'
@@ -79941,7 +80101,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -80261,7 +80421,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -80581,7 +80741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -80881,7 +81041,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9550'
@@ -81201,7 +81361,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9711'
@@ -81521,7 +81681,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9725'
@@ -81841,7 +82001,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -82141,7 +82301,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -84581,7 +84741,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84591,7 +84751,7 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84611,7 +84771,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84641,7 +84801,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84651,7 +84811,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84661,7 +84821,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84741,7 +84901,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50046905491-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84757,11 +84917,21 @@ rejections:
   target_build: '28000.2269'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-26h2-build-26300-10251-severe-cpu-power-throttling-and-incorrect-804-/4581637
+  reason: wrong_kb_for_current_patch
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/windows-11-insider-preview-quality-update-26320-10022-update-fails-with-install-/4576953
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84771,7 +84941,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84821,7 +84991,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84841,7 +85011,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -84851,7 +85021,17 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 51681219650-1
+  first_seen: '2026-12-25'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2340'
@@ -85161,7 +85341,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2340'
@@ -85481,7 +85661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -85801,7 +85981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2608'
@@ -86121,7 +86301,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2704'
@@ -86441,7 +86621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2804'
@@ -86761,7 +86941,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2954'
@@ -87081,7 +87261,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2956'
@@ -87401,7 +87581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3086'
@@ -87721,7 +87901,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3231'
@@ -88041,7 +88221,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3237'
@@ -88361,7 +88541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3365'
@@ -88681,7 +88861,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3501'
@@ -89001,7 +89181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -89321,7 +89501,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -89361,7 +89541,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89371,7 +89551,7 @@ rejections:
   reason: generic_support_request
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89391,7 +89571,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89401,7 +89581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89421,7 +89601,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89431,7 +89611,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89441,7 +89621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89551,7 +89731,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89561,7 +89741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89611,7 +89791,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89631,7 +89811,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -89641,7 +89821,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -90231,7 +90411,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -90551,7 +90731,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -90591,7 +90771,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90601,7 +90781,7 @@ rejections:
   reason: generic_support_request
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90621,7 +90801,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90631,7 +90811,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90651,7 +90831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90661,7 +90841,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90671,7 +90851,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90781,7 +90961,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90791,7 +90971,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90841,7 +91021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90861,7 +91041,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -90871,7 +91051,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -91441,7 +91621,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -91761,7 +91941,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -92071,7 +92251,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -92391,7 +92571,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9725'
@@ -92711,7 +92891,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9818'
@@ -93021,7 +93201,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -93041,7 +93221,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 32.0.4
   target_build: ''
@@ -93531,7 +93711,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.0
   target_build: ''
@@ -93541,7 +93721,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.0
   target_build: ''
@@ -93551,7 +93731,7 @@ rejections:
   reason: missing_exact_version
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.0
   target_build: ''
@@ -93581,7 +93761,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.0
   target_build: ''
@@ -93591,7 +93771,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.1
   target_build: ''
@@ -93841,7 +94021,7 @@ rejections:
   reason: missing_exact_version
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.1
   target_build: ''
@@ -93931,7 +94111,7 @@ rejections:
   reason: missing_exact_version
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.3
   target_build: ''
@@ -94021,7 +94201,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47284853051-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-25'
 - product_id: obs-studio
   update_version: 33.0.3
   target_build: ''
