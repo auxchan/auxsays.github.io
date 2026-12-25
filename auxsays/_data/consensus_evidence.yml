@@ -177091,3 +177091,96 @@ evidence:
   title_dedup_sha256: 65346010df882c01820e8dce0e1172e41b64dcc772940ecdd02daa275763ae77
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-23-008-20421-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-won-t-install-installation-failed-1289135
+  product_id: adobe-acrobat-pro
+  update_version: 23.008.20421
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-won-t-install-installation-failed-1289135
+  parent_title: Adobe Acrobat won't install (installation failed)
+  report_title: Adobe Acrobat won't install (installation failed)
+  report_text_excerpt: '...- 0 fatal error(s), 2 error(s) ----------- Payload: Adobe Acrobat 23.8.20421.0 Adobe Acrobat\Setup.exe_23.008.20421 ----------- ERROR: DW071: ERROR: DW003: Third party payload installer Adobe Acrobat\Setup.exe failed with exit code: 1603...'
+  captured_at: '2026-12-25T05:55:43Z'
+  source_date: '2024-01-11'
+  target_release_date: '2023-12-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20421
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 31628fd68c422dc9d106de16e6ebe1d9eafc40afde8eb49850a0081c1d5f84a3
+  title_dedup_sha256: 3b663aefb2cdef428be638f79b0aa542a807aadbd5bb1c25dec7e847a07e1eb5
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20421-adobe-community-bug-report-https-community-adobe-com-questions-12-adobe-reader-x64-2023-008-20421-crashes-when-entering-for
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20421
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/adobe-reader-x64-2023-008-20421-crashes-when-entering-form-data-1504930
+  parent_title: Adobe Reader x64 2023.008.20421 Crashes when entering form data
+  report_title: Adobe Reader x64 2023.008.20421 Crashes when entering form data
+  report_text_excerpt: Adobe Reader x64 2023.008.20421 Crashes when entering form data Adobe Reader 2023.008.20421 64-bit on Windows 10 Pro I have removed and re-installed. Also rebooted. Multiple users Multiple workstations Multiple documents But not every user or document Open a form document that...
+  captured_at: '2026-12-25T06:08:49Z'
+  source_date: '2024-01-05'
+  target_release_date: '2023-12-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.008.20421
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e51f5ba09f7baea22ea27f9d33bb84799ba6baf62b7c3d6e2e00e969bc44d007
+  title_dedup_sha256: b1b2b1a2f56f9c03584e429508f41c83e707b1c0f1696256a887f2d78e9cad38
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-008-20421-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-reader-dc-32-bit-crash-0xc0000005-when-updated-to-de
+  product_id: adobe-acrobat-reader
+  update_version: 23.008.20421
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-reader-dc-32-bit-crash-0xc0000005-when-updated-to-december-23-008-2042x-planned-update-1288816
+  parent_title: Adobe Reader DC (32-bit) Crash (0xc0000005) when updated to December 23.008.2042x Planned update
+  report_title: Adobe Reader DC (32-bit) Crash (0xc0000005) when updated to December 23.008.2042x Planned update
+  report_text_excerpt: '...DC (32-bit)? Our organization has recently updated Adobe Reader DC (32-bit) to version ( 23.008.20421) and now we''re seeing wide spread crashes when accessing PDF forms over UNC shares. Fortunately, the 64-bit version of Reader or the Pro version(s) do not seem to be...'
+  captured_at: '2026-12-25T06:08:49Z'
+  source_date: '2023-12-29'
+  target_release_date: '2023-12-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.008.20421
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: e5eabfb4f070d488ce511b2cd4df9d5bae89abef6b8dbcdaf3a5e34c4c9eca8f
+  title_dedup_sha256: 02657b1b504a3fc52a3d10a90df80ee00b5efc04183901fb10d9d8cae2dd8278
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
