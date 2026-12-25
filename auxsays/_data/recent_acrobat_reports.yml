@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-24T22:50:12Z'
+  captured_at: '2026-12-25T12:59:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-24T22:50:12Z'
+  captured_at: '2026-12-25T12:59:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1404,7 +1404,7 @@ reports:
   window_start: '2018-10-22'
   window_version: 19.008.20080
 - attribution_state: not_established
-  captured_at: '2026-12-11T04:42:45Z'
+  captured_at: '2026-12-25T12:59:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1424,7 +1424,7 @@ reports:
   window_start: '2018-10-02'
   window_version: 19.008.20071
 - attribution_state: not_established
-  captured_at: '2026-12-11T04:42:45Z'
+  captured_at: '2026-12-25T12:59:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1583,7 +1583,7 @@ reports:
   window_start: '2017-08-29'
   window_version: 17.012.20098
 - attribution_state: not_established
-  captured_at: '2026-12-11T21:31:19Z'
+  captured_at: '2026-12-25T12:59:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1603,7 +1603,7 @@ reports:
   window_start: '2017-04-11'
   window_version: 17.009.20044
 - attribution_state: not_established
-  captured_at: '2026-12-24T08:08:34Z'
+  captured_at: '2026-12-25T12:59:08Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2705,7 +2705,7 @@ reports:
   window_start: '2020-08-11'
   window_version: 20.012.20041
 - attribution_state: not_established
-  captured_at: '2026-12-12T11:51:29Z'
+  captured_at: '2026-12-25T13:17:08Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2865,7 +2865,7 @@ reports:
   window_start: '2018-10-08'
   window_version: 19.008.20074
 - attribution_state: not_established
-  captured_at: '2026-12-12T06:13:22Z'
+  captured_at: '2026-12-25T13:17:08Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2966,7 +2966,7 @@ reports:
   window_start: '2017-11-29'
   window_version: 18.009.20050
 - attribution_state: not_established
-  captured_at: '2026-12-12T06:13:22Z'
+  captured_at: '2026-12-25T13:17:08Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

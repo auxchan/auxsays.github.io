@@ -177184,3 +177184,37 @@ evidence:
   title_dedup_sha256: 02657b1b504a3fc52a3d10a90df80ee00b5efc04183901fb10d9d8cae2dd8278
   issue_bucket: crash or launch failure
   facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6112134-question-6112134
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6112134/error-message-install-error-0xc1900130
+  parent_title: 'Error Message: Install error – 0xC1900130 - Microsoft Q&A'
+  report_title: 'Error Message: Install error – 0xC1900130 - Microsoft Q&A'
+  report_text_excerpt: 'Error Message: Install error – 0xC1900130 - Microsoft Q&A HP Laptop – Complete Technical Problem & Troubleshooting Report Report Date: 24 December 2026 Device Brand: HP Main Issue: Windows 11 Update Failure and System Component Repair Problems Laptop Hardware and Windows...'
+  captured_at: '2026-12-25T14:04:39Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: KB5143579
+  match_basis: exact_kb_feature_train
+  matched_kb: KB5143579
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f30932c13a8b662ebb20e0b2bf2063ed365026ea05e5df60de633bc860e9ee40
+  title_dedup_sha256: c9ad3b8eb893b9c682e981992c9f2492717c7b2fbc60a824311f873378372317
+  issue_bucket: update/install failure
+  facts_rule_version: v1
