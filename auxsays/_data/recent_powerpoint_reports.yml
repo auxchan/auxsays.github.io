@@ -4,7 +4,7 @@ note: Concrete PowerPoint problems reported while a release was current. These a
   and these rows are excluded from every consensus calculation.
 reports:
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -24,7 +24,7 @@ reports:
   window_start: '2026-12-21'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -44,7 +44,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -64,7 +64,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -106,7 +106,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -127,7 +127,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -147,7 +147,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -168,7 +168,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -188,7 +188,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -208,7 +208,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -228,7 +228,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -249,7 +249,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -270,7 +270,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -290,7 +290,7 @@ reports:
   window_start: '2026-12-15'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -705,7 +705,7 @@ reports:
   window_start: '2026-11-23'
   window_version: '2611'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1198,7 +1198,7 @@ reports:
   window_start: '2026-09-08'
   window_version: '2608'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1640,7 +1640,7 @@ reports:
   window_start: '2025-07-22'
   window_version: '2506'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1683,7 +1683,7 @@ reports:
   window_start: '2025-01-30'
   window_version: '2501'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1704,7 +1704,7 @@ reports:
   window_start: '2024-12-05'
   window_version: '2411'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1768,7 +1768,7 @@ reports:
   window_start: '2024-11-12'
   window_version: '2410'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
@@ -1789,7 +1789,7 @@ reports:
   window_start: '2024-05-14'
   window_version: '2404'
 - attribution_state: not_established
-  captured_at: '2026-12-24T16:50:58Z'
+  captured_at: '2026-12-25T01:54:04Z'
   classification: recent_report
   product_id: microsoft-powerpoint
   promotion_eligible: true
