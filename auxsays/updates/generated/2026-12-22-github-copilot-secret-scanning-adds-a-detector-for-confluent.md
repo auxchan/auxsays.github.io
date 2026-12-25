@@ -17,8 +17,8 @@ update_version: Secret scanning adds a detector for Confluent
 update_logo_text: GIT
 update_published_at: '2026-12-22T17:07:53Z'
 update_last_checked: '2026-12-23T00:10:36Z'
-source_last_checked: '2026-12-24T17:17:12Z'
-official_body_last_checked: '2026-12-24T17:17:12Z'
+source_last_checked: '2026-12-25T02:21:37Z'
+official_body_last_checked: '2026-12-25T02:21:37Z'
 record_last_updated: '2026-12-23T00:10:36Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -79,11 +79,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-23T16:59:33Z'
-  url: https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/
-  status: captured-from-rss-feed
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-24T02:40:32Z'
   url: https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/
   status: captured-from-rss-feed
@@ -100,6 +95,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-24T17:17:12Z'
+  url: https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-25T02:21:37Z'
   url: https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/
   status: captured-from-rss-feed
   body_captured: true
