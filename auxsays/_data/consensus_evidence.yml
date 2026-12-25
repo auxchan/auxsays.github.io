@@ -177218,3 +177218,132 @@ evidence:
   title_dedup_sha256: c9ad3b8eb893b9c682e981992c9f2492717c7b2fbc60a824311f873378372317
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: acrobat-15-008-20082-adobe-community-bug-report-https-community-adobe-com-questions-18-unable-to-locate-the-paper-capture-recognition-service-yo
+  product_id: adobe-acrobat-pro
+  update_version: 15.008.20082
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/unable-to-locate-the-paper-capture-recognition-service-your-installation-may-be-corrupt-adobe-acrobat-2015-2015-008-20082-anyone-had-the-same-issue-on-this-version-when-converting-exporting-pdf-to-ms-word-2010-592545
+  parent_title: '''Unable to locate the paper capture recognition service. Your installation may be corrupt'' - Adobe Acrobat 2015  (2015.008.20082) anyone had the same issue on this version when converting/exporting .pdf to MS Word 2010?'
+  report_title: '''Unable to locate the paper capture recognition service. Your installation may be corrupt'' - Adobe Acrobat 2015  (2015.008.20082) anyone had the same issue on this version when converting/exporting .pdf to MS Word 2010?'
+  report_text_excerpt: '''Unable to locate the paper capture recognition service. Your installation may be corrupt'' - Adobe Acrobat 2015 (2015.008.20082) anyone had the same issue on this version when converting/exporting .pdf to MS Word 2010? Hi all, I''ve seen this same error appear around the web...'
+  captured_at: '2026-12-25T20:16:47Z'
+  source_date: '2016-02-18'
+  target_release_date: '2015-07-14'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2015.008.20082
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: caef6b512775e942e9dd56e1981869812094f8a1270856db8501a0be4dd314be
+  title_dedup_sha256: f74709f69d7af4e52da49c741511392c5555db961896c810d8c714ac7e85982a
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18682
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18682
+  parent_title: Krea 2 samples ~2x faster only when total tokens are just under 4096 (GTX 1080 Ti)
+  report_title: Krea 2 samples ~2x faster only when total tokens are just under 4096 (GTX 1080 Ti)
+  report_text_excerpt: 'Krea 2 samples ~2x faster only when total tokens are just under 4096 (GTX 1080 Ti) ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-25T20:52:19Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...rlier session with the same settings but different seeds. ### Other - ComfyUI 0.50.0 (Desktop), PyTorch 2.12.1+cu126, Python 3.13.12, Windows - GTX 1080 Ti 11 GB, 3...'
+  excerpt_norm_sha256: 34d1df5da36d9d02d6be5e206f4eb68c70942e955c084b4dcef1ea9fafaac147
+  title_dedup_sha256: 2fc1f2ec14046eff971d46853a6848b218cb8a30c3fe98121b44d11b7c0378b1
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18679
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18679
+  parent_title: on macOS (MPS), single-frame decoding with WanVAE produces a purple/red gradient
+  report_title: on macOS (MPS), single-frame decoding with WanVAE produces a purple/red gradient
+  report_text_excerpt: on macOS (MPS), single-frame decoding with WanVAE produces a purple/red gradient on macOS (MPS), single-frame decoding with WanVAE produces a purple/red gradient <img width="77" height="115" alt="margo_00099_" src="https://github.com/user-...
+  captured_at: '2026-12-25T20:52:19Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: ''
+  workflow_area: ''
+  platform: macos
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...om/user-attachments/assets/cce7c049-88cf-4818-95d2-20f5e562c59a" /> starting in 0.50.0 (likely tied to the "Single-frame causal convolutions: Fall back to conv2d" cha...'
+  excerpt_norm_sha256: 7c5db7af35fb901ab8be0921d8b79875359c97a76a2184f88428970414e5b5d6
+  title_dedup_sha256: de7f0806ec1670a91e71bfc9a30cef5c74854f10a0f2e1e5cad20e1e9aba9b63
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-5850483-question-5850483
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/5850483/0x800f0805-windows-11-update-error
+  parent_title: 0x800f0805 windows 11 update error - Microsoft Q&A
+  report_title: 0x800f0805 windows 11 update error - Microsoft Q&A
+  report_text_excerpt: 0x800f0805 windows 11 update error - Microsoft Q&A Hello, I’ve encountered a problem with updating Windows 11. I’m getting error 0x800f0805 for update KB5086672 (26200.8117). I tried checking the system using sfc /scannow DISM /Online /Cleanup-Image /RestoreHealth but no...
+  captured_at: '2026-12-25T21:19:27Z'
+  source_date: '2026-12-24'
+  target_release_date: '2026-03-31'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.8117'
+  match_basis: exact_os_build
+  matched_kb: KB5086672
+  matched_os_build: '26200.8117'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.8117'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: f3fd4f83c71345fcd204fa5662dced1ba5e82cf4258a495b8525f50786b8e9c5
+  title_dedup_sha256: 8ce0b412d40da5fd33c48e12c477648886211d0608d9ae525b9a0a16a3554ab4
+  issue_bucket: update/install failure
+  facts_rule_version: v1

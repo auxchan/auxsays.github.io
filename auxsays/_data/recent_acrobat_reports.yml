@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2026-12-25T05:55:43Z'
+  captured_at: '2026-12-25T20:16:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2545,7 +2545,7 @@ reports:
   window_start: '2022-08-09'
   window_version: 22.002.20191
 - attribution_state: not_established
-  captured_at: '2026-12-13T03:42:09Z'
+  captured_at: '2026-12-25T20:30:21Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
