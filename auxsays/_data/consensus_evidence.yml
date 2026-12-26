@@ -178153,3 +178153,94 @@ evidence:
   title_dedup_sha256: 4e4f0a16c880ed8381c707ae08935818524e6378d47c4553ba6ad3c473200de8
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18685
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18685
+  parent_title: '[Bug] Qwen Image 2.1 dynamic prefix cache: K/V mismatches on reuse, missing offload stream wait in PrefixCache.layer'
+  report_title: '[Bug] Qwen Image 2.1 dynamic prefix cache: K/V mismatches on reuse, missing offload stream wait in PrefixCache.layer'
+  report_text_excerpt: '[Bug] Qwen Image 2.1 dynamic prefix cache: K/V mismatches on reuse, missing offload stream wait in PrefixCache.layer ### Summary This is a code-level follow-up to #18469 and #18470. On ComfyUI 0.50.0 (`908b255d84823bcd8449ce149bdd1ef3706a6490`), I found that **sampled K/V...'
+  captured_at: '2026-12-26T09:37:57Z'
+  source_date: '2026-12-26'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...er ### Summary This is a code-level follow-up to #18469 and #18470. On ComfyUI 0.50.0 (`908b255d84823bcd8449ce149bdd1ef3706a6490`), I found that **sampled K/V values...'
+  excerpt_norm_sha256: 5cfa1655458120df60fb7ecd6061eba520fe08693ade7f8d142580161bdc1a62
+  title_dedup_sha256: 35a8a9f15090d6dd7856132603887a98b4a8c8368462a8fe10d5cce2e597ffc1
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: comfyui-0-48-0-github-issue-18685
+  product_id: comfyui
+  update_version: 0.48.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18685
+  parent_title: '[Bug] Qwen Image 2.1 dynamic prefix cache: K/V mismatches on reuse, missing offload stream wait in PrefixCache.layer'
+  report_title: '[Bug] Qwen Image 2.1 dynamic prefix cache: K/V mismatches on reuse, missing offload stream wait in PrefixCache.layer'
+  report_text_excerpt: '[Bug] Qwen Image 2.1 dynamic prefix cache: K/V mismatches on reuse, missing offload stream wait in PrefixCache.layer ### Summary This is a code-level follow-up to #18469 and #18470. On ComfyUI 0.50.0 (`908b255d84823bcd8449ce149bdd1ef3706a6490`), I found that **sampled K/V...'
+  captured_at: '2026-12-26T09:37:57Z'
+  source_date: '2026-12-26'
+  target_release_date: '2026-12-09'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: wrong or corrupted output
+  workflow_area: generation output
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.48.0
+  matched_field: report_text
+  matched_context: '...ion is added. In a separate comparison using the same older Python environment, 0.48.0 rendered correctly, 0.49.3 reproduced the corruption, and replacing only the Qw...'
+  excerpt_norm_sha256: 5cfa1655458120df60fb7ecd6061eba520fe08693ade7f8d142580161bdc1a62
+  title_dedup_sha256: 35a8a9f15090d6dd7856132603887a98b4a8c8368462a8fe10d5cce2e597ffc1
+  issue_bucket: wrong or corrupted output
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14381
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14381
+  parent_title: OBS silently crashes after a short period of time recording
+  report_title: OBS silently crashes after a short period of time recording
+  report_text_excerpt: '11 ### Other OS _No response_ ### OBS Studio Version Other ### OBS Studio Version (Other) 33.0.3 ### OBS Studio Log URL https://obsproject.com/logs/TOt8biOxQO7w7mks ### OBS Studio Crash Log URL There is no crash log available. The last crash log that was taken was from 2026-09-29'
+  captured_at: '2026-12-26T10:15:17Z'
+  source_date: '2026-12-26'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 21871ae33f5e3ff0123b77569ce712e540779a7121031445ffd97f1f7f49a015
+  title_dedup_sha256: cd3ef25dbd546a514a2ed4859e56efba0cd4f51cdff0feb7f7cc282772a0556f
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
