@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-25T18:52:30Z'
-source_commit: da776a0de3ddcf07d2bd7b811eba49e62a9ef58d
+generated_at: '2026-12-26T06:16:14Z'
+source_commit: 8a5561520d92433cceff932ff0eeb047b14fc60a
 vocabulary:
   boot_failure: boot failures or blue-screen stop errors
   crash: crashes
@@ -1588,6 +1588,18 @@ observations:
     update_version: 25H2
     id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5842858-windows-11-2026-03-update-kb5085516-26
     fp: sha256:1d846dddd0a7512c280136bfc72ff8463a12ccca171542c7d4c1881da7130d42
+- page: microsoft-windows-11|25H2|26200.8117
+  kind: symptom
+  label: install_failure
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-5848282-how-to-fix-error-installing-kb-5086672
+    fp: sha256:c0e5c92e627c5a4ae9aaba778f7aec262369749b0b6781364ac16b8bf65ac21a
+  - product_id: microsoft-windows-11
+    update_version: 25H2
+    id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-5850483-question-5850483
+    fp: sha256:367ade87a405f19d2c1e712c50289d9dfd0f5105ac19837544d9e08696210115
 - page: microsoft-windows-11|25H2|26200.8246
   kind: symptom
   label: boot_failure
