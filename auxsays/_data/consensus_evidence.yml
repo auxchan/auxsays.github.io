@@ -178434,3 +178434,67 @@ evidence:
   title_dedup_sha256: d30409d0779a66280e21bdb099b6425f00a45e440a4d97cce8fbe4e575b0749c
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18693
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18693
+  parent_title: 'RX 6900 XT (gfx1030) on Windows: MiniMax H3 INT8 crash and very slow attention (related to #17659)'
+  report_title: 'RX 6900 XT (gfx1030) on Windows: MiniMax H3 INT8 crash and very slow attention (related to #17659)'
+  report_text_excerpt: 'RX 6900 XT (gfx1030) on Windows: MiniMax H3 INT8 crash and very slow attention (related to #17659) ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-26T21:14:36Z'
+  source_date: '2026-12-26'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...ComfyUI-ModelJutsu). **Setup:** RX 6900 XT 16 GB, 64 GB RAM, Windows, ComfyUI 0.50.0. **Workaround from #17659** ([comment](https://github.com/Comfy-Org/ComfyUI/i...'
+  excerpt_norm_sha256: 737b4062ac6d26c74038dccf4e85b2772a0ce4dd863e85bf34f8b0b8513603c7
+  title_dedup_sha256: 0ae05f28e85b2a346a30445541f9d6f73f3dcce18f2468c1cb152efea46ee270
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18689
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18689
+  parent_title: Grow Mask fails with --gpu-only and --fp16-intermediates
+  report_title: Grow Mask fails with --gpu-only and --fp16-intermediates
+  report_text_excerpt: 'Grow Mask fails with --gpu-only and --fp16-intermediates ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists ### Expected Behavior Grow Mask works with `--gpu-only` and `--fp16-intermediates`, with the same result as without them. ###...'
+  captured_at: '2026-12-26T21:14:36Z'
+  source_date: '2026-12-26'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...: 3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ] [INFO] ComfyUI version: 0.50.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.45 [INFO] c...'
+  excerpt_norm_sha256: 5253fe4f58c58d1b91520d2471edd8e22e1500451ed789fd62b37df3a0d6fe07
+  title_dedup_sha256: f57869449a4b49415083f92fffb401c425129a1f3212635ec0b9a2e0e178ceab
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

@@ -26,11 +26,11 @@ reports:
   update_link_evidence: After the new update
   update_link_reason: update_named_as_cause
   update_link_signal: explicit_update_attribution
-- associated_patch_key: adobe-acrobat-pro|23.001.20143|23.001.20143
-  associated_target_build: 23.001.20143
-  associated_update_version: 23.001.20143
+- associated_patch_key: adobe-acrobat-pro|23.001.20177|23.001.20177
+  associated_target_build: 23.001.20177
+  associated_update_version: 23.001.20177
   association_basis: release_window_containment
-  captured_at: '2026-12-17T00:04:59Z'
+  captured_at: '2026-12-26T20:27:50Z'
   classification: update_linked
   confirmation_state: not_confirmed
   product_id: adobe-acrobat-pro
