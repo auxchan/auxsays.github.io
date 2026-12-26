@@ -17,8 +17,8 @@ update_version: See your organization’s AI credits usage history
 update_logo_text: FIG
 update_published_at: '2026-01-12T00:00:00.000Z'
 update_last_checked: '2026-08-01T14:12:00Z'
-source_last_checked: '2026-11-15T00:49:02Z'
-official_body_last_checked: '2026-11-15T00:49:02Z'
+source_last_checked: '2026-12-26T11:53:56Z'
+official_body_last_checked: '2026-12-26T11:53:56Z'
 record_last_updated: '2026-08-01T14:12:00Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-15T00:49:02Z'
+  url: https://www.figma.com/release-notes/?title=ai-credit-usage-history
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-26T11:53:56Z'
   url: https://www.figma.com/release-notes/?title=ai-credit-usage-history
   status: captured-from-rss-feed
   body_captured: true
