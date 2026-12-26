@@ -177347,3 +177347,809 @@ evidence:
   title_dedup_sha256: 8ce0b412d40da5fd33c48e12c477648886211d0608d9ae525b9a0a16a3554ab4
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18683
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18683
+  parent_title: SamplerCustomAdvanced hit a bug in its own code
+  report_title: SamplerCustomAdvanced hit a bug in its own code
+  report_text_excerpt: 'SamplerCustomAdvanced hit a bug in its own code ### Custom Node Testing - [ ] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-custom-nodes-disabled)...'
+  captured_at: '2026-12-26T03:06:44Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...rn forward_call(*args, **kwargs) ## System Information - **ComfyUI Version:** 0.50.0 - **Arguments:** main.py --listen 0.0.0.0 --port 8188 --enable-manager - **OS:*...'
+  excerpt_norm_sha256: a55a7786f2434f49a69e797fbee91e48b1c428fdcbe91f1764ba9e85b2c22d9b
+  title_dedup_sha256: c5e700a45b2c1ade81729891f312f2c111567364c7853acde8264f6fb89999d8
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640156
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640156
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition CPU: AMD Ryzen 7 9800X3D Display Configuration - ROG Swift OLED PG27AQWP-W (1440p@540hz, using DP 2.1, DSC off, HDR off, GSync On) Operation system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T14:54:39Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...ensors. I had one random crash like this when opening Brave after booting with 621.47 too and trying to update the ASTRAL BIOS leads to the whole system slowing down...'
+  excerpt_norm_sha256: 6c2ed7637de3f002b3dbc81bc0e9140d5fda7802419b4da03ab028ca3cfff598
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640196
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...n games after turning the steam performance monitor on. The other crashes under 621.47 are however unrelated to this.'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640120
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640120
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: RTX 5080 CPU: AMD 9800X3D system Displays: Alienware AW3926QWW (via DisplayPort) and LG C4 OLED TV (via HDMI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T11:01:59Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...MI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom h...'
+  excerpt_norm_sha256: 4b0114858073798c88d4ef5b088be5327ac6abe61a7bff780b8ec0856d71901b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640156
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640156
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition CPU: AMD Ryzen 7 9800X3D Display Configuration - ROG Swift OLED PG27AQWP-W (1440p@540hz, using DP 2.1, DSC off, HDR off, GSync On) Operation system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T14:54:39Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...e even log from above. I downgraded through several drivers using DDU including 617.42 but only 610.88 seems stable.'
+  excerpt_norm_sha256: 6c2ed7637de3f002b3dbc81bc0e9140d5fda7802419b4da03ab028ca3cfff598
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640120
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640120
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: RTX 5080 CPU: AMD 9800X3D system Displays: Alienware AW3926QWW (via DisplayPort) and LG C4 OLED TV (via HDMI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T11:01:59Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ely and intermittently. - Started after the October driver update. - 621.47 and 617.42 both exhibited the problem. - Returning to 617.14 restored stability, with G-SY...'
+  excerpt_norm_sha256: 4b0114858073798c88d4ef5b088be5327ac6abe61a7bff780b8ec0856d71901b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-14-nvidia-forum-comment-3640200
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640200
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: GeForce RTX 4070 CPU: Intel i-5 13600K Display Configuration: LG Ultragear 3440x1440 via DisplayPort, MSI Optix G27C2 1920x1080 via DisplayPort, Samsung TV 3840x2160 via HDMI Operating System: Windows 11 Driver Regression - Is this issue new to the current driver version?...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T20:22:57Z'
+  target_release_date: '2026-09-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.14'
+  matched_field: report_text
+  matched_context: '...n? If so, please provide the last driver version where the issue did not occur: 617.14 Issue Description: HDMI produces no output for me on this driver. No amount of...'
+  excerpt_norm_sha256: 10846b13ac7a61237fbcc61c3d096878ad654803144d21cae9d2f7016bfec02d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-14-nvidia-forum-comment-3640120
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640120
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: RTX 5080 CPU: AMD 9800X3D system Displays: Alienware AW3926QWW (via DisplayPort) and LG C4 OLED TV (via HDMI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T11:01:59Z'
+  target_release_date: '2026-09-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.14'
+  matched_field: report_text
+  matched_context: '...Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom half of screen flashes grey,...'
+  excerpt_norm_sha256: 4b0114858073798c88d4ef5b088be5327ac6abe61a7bff780b8ec0856d71901b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-92-nvidia-forum-comment-3640196
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...released in August, the last driver I tested before falling back to 610.88 was 616.92. It''s true that some other component I updated might interfere but I only reall...'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-616-56-nvidia-forum-comment-3640196
+  product_id: nvidia-geforce-game-ready
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: '...December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested before falling back to 610.88...'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640078
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3640078
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 25: 21 black screens now. During the last two I could still reach the PC remotely, so I have live data from inside the hang. The card drops off the bus and only a full reboot brings it back. What I saw live (driver 610.88, Path of Exile 2, DX12): - nvidia-smi:...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-24T21:29:56Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ops off the bus and only a full reboot brings it back. What I saw live (driver 610.88, Path of Exile 2, DX12): - nvidia-smi: "Unable to determine the device handle f...'
+  excerpt_norm_sha256: 8bbfd68dd993f4992d6fdc2288b5504f4bd3118d1c4d4185989e04d24ed51c9b
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640156
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640156
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition CPU: AMD Ryzen 7 9800X3D Display Configuration - ROG Swift OLED PG27AQWP-W (1440p@540hz, using DP 2.1, DSC off, HDR off, GSync On) Operation system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after...'
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T14:54:39Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ion system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after 610.88 Issue Description - After turning on the Steam Performance Monitor (Full Detail...'
+  excerpt_norm_sha256: 6c2ed7637de3f002b3dbc81bc0e9140d5fda7802419b4da03ab028ca3cfff598
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640196
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...sh being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested before falling back...'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640132
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640132
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: they did with 610.88 when they fixed the shader bug in path of exile 2 the only thing that improves performance of recomps is optimizing shaders their performance and load times to prevent hiccups and spikes its neccessary even for the latest titles that take too long to...
+  captured_at: '2026-12-26T03:39:06Z'
+  source_date: '2026-12-25T12:20:40Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: they did with 610.88 when they fixed the shader bug in path of exile 2 the only thing that improves...
+  excerpt_norm_sha256: a9197316d21a724d78a739adfa62c8fadef7a306a71c851b32db8eb05854b29f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640156
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640156
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition CPU: AMD Ryzen 7 9800X3D Display Configuration - ROG Swift OLED PG27AQWP-W (1440p@540hz, using DP 2.1, DSC off, HDR off, GSync On) Operation system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after...'
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T14:54:39Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...ensors. I had one random crash like this when opening Brave after booting with 621.47 too and trying to update the ASTRAL BIOS leads to the whole system slowing down...'
+  excerpt_norm_sha256: 6c2ed7637de3f002b3dbc81bc0e9140d5fda7802419b4da03ab028ca3cfff598
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640196
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...n games after turning the steam performance monitor on. The other crashes under 621.47 are however unrelated to this.'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640120
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640120
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: RTX 5080 CPU: AMD 9800X3D system Displays: Alienware AW3926QWW (via DisplayPort) and LG C4 OLED TV (via HDMI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom...'
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T11:01:59Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...MI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom h...'
+  excerpt_norm_sha256: 4b0114858073798c88d4ef5b088be5327ac6abe61a7bff780b8ec0856d71901b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640156
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640156
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition CPU: AMD Ryzen 7 9800X3D Display Configuration - ROG Swift OLED PG27AQWP-W (1440p@540hz, using DP 2.1, DSC off, HDR off, GSync On) Operation system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after...'
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T14:54:39Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...e even log from above. I downgraded through several drivers using DDU including 617.42 but only 610.88 seems stable.'
+  excerpt_norm_sha256: 6c2ed7637de3f002b3dbc81bc0e9140d5fda7802419b4da03ab028ca3cfff598
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640120
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640120
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: RTX 5080 CPU: AMD 9800X3D system Displays: Alienware AW3926QWW (via DisplayPort) and LG C4 OLED TV (via HDMI) OS: Windows 11 Pro 26H2 Driver Regression - Issue with previous and current 621.47. Have to go back to 617.14. Affected: Windows desktop use Description: Bottom...'
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T11:01:59Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ely and intermittently. - Started after the October driver update. - 621.47 and 617.42 both exhibited the problem. - Returning to 617.14 restored stability, with G-SY...'
+  excerpt_norm_sha256: 4b0114858073798c88d4ef5b088be5327ac6abe61a7bff780b8ec0856d71901b
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-92-nvidia-forum-comment-3640196
+  product_id: nvidia-studio-driver
+  update_version: '616.92'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-09-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.92'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.92'
+  matched_field: report_text
+  matched_context: '...released in August, the last driver I tested before falling back to 610.88 was 616.92. It''s true that some other component I updated might interfere but I only reall...'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-616-56-nvidia-forum-comment-3640196
+  product_id: nvidia-studio-driver
+  update_version: '616.56'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-08-26'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '616.56'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '616.56'
+  matched_field: report_text
+  matched_context: '...December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested before falling back to 610.88...'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640078
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3640078
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 25: 21 black screens now. During the last two I could still reach the PC remotely, so I have live data from inside the hang. The card drops off the bus and only a full reboot brings it back. What I saw live (driver 610.88, Path of Exile 2, DX12): - nvidia-smi:...'
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-24T21:29:56Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ops off the bus and only a full reboot brings it back. What I saw live (driver 610.88, Path of Exile 2, DX12): - nvidia-smi: "Unable to determine the device handle f...'
+  excerpt_norm_sha256: 8bbfd68dd993f4992d6fdc2288b5504f4bd3118d1c4d4185989e04d24ed51c9b
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640156
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640156
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition CPU: AMD Ryzen 7 9800X3D Display Configuration - ROG Swift OLED PG27AQWP-W (1440p@540hz, using DP 2.1, DSC off, HDR off, GSync On) Operation system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after...'
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T14:54:39Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ion system: Windows 11 Pro 26H2 OS Build: 26300.10251 Driver - any driver after 610.88 Issue Description - After turning on the Steam Performance Monitor (Full Detail...'
+  excerpt_norm_sha256: 6c2ed7637de3f002b3dbc81bc0e9140d5fda7802419b4da03ab028ca3cfff598
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640196
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640196
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: looking at the event viewer that goes back till July I only had two crashes with the same code in October with every other crash being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested...
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T19:39:56Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...sh being in December, three of them yesterday alone. The follow up driver after 610.88 was 616.56 and released in August, the last driver I tested before falling back...'
+  excerpt_norm_sha256: fc051641fe3711be81f02d5a67974651c3f9e7837d86acc2c0b19e677dffd480
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640132
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640132
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: they did with 610.88 when they fixed the shader bug in path of exile 2 the only thing that improves performance of recomps is optimizing shaders their performance and load times to prevent hiccups and spikes its neccessary even for the latest titles that take too long to...
+  captured_at: '2026-12-26T03:40:17Z'
+  source_date: '2026-12-25T12:20:40Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: they did with 610.88 when they fixed the shader bug in path of exile 2 the only thing that improves...
+  excerpt_norm_sha256: a9197316d21a724d78a739adfa62c8fadef7a306a71c851b32db8eb05854b29f
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197241
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/obs-cannot-initialize-nvenc-on-rtx-3050-%E2%80%93-outdated_driver-despite-installing-driver-621-47.197241/
+  parent_title: OBS cannot initialize NVENC on RTX 3050 – outdated_driver despite installing driver 621.47
+  report_title: OBS cannot initialize NVENC on RTX 3050 – outdated_driver despite installing driver 621.47
+  report_text_excerpt: '3050 6GB CPU: Intel Core i7-3770 RAM: 16GB OS: Windows 10 22H2 (Build 19045) OBS Studio: 33.0.3 NVIDIA driver: 621.47 What I''ve tried: Updated the NVIDIA driver from 610.88 to 621.47 using NVIDIA App. Performed a clean driver installation. Restarted the PC. Verified the installe'
+  captured_at: '2026-12-26T03:44:16Z'
+  source_date: '2026-12-25'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 36872251aa4da6a881626d22ab8d4781668925af7f889e5007b6d703ee37ac4a
+  title_dedup_sha256: 4e4f0a16c880ed8381c707ae08935818524e6378d47c4553ba6ad3c473200de8
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
