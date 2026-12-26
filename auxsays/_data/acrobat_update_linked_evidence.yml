@@ -143,7 +143,7 @@ reports:
   associated_target_build: 25.001.21078
   associated_update_version: 25.001.21078
   association_basis: release_window_containment
-  captured_at: '2026-12-16T10:54:13Z'
+  captured_at: '2026-12-26T13:11:51Z'
   classification: update_linked
   confirmation_state: not_confirmed
   product_id: adobe-acrobat-reader

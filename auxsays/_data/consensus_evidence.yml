@@ -178244,3 +178244,193 @@ evidence:
   title_dedup_sha256: cd3ef25dbd546a514a2ed4859e56efba0cd4f51cdff0feb7f7cc282772a0556f
   issue_bucket: crash or stability problems
   facts_rule_version: v1
+- id: acrobat-23-001-20177-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-freezing-may-2023-1282318
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20177
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-freezing-may-2023-1282318
+  parent_title: Adobe Acrobat freezing - May 2023
+  report_title: Adobe Acrobat freezing - May 2023
+  report_text_excerpt: '...when opening the application without any files. This issue is particularly inconvenient, as I use the application on a daily basis. I am currently using the latest version available, which I downloaded yesterday from my Creative Cloud account (version 2023.001.20177). Are...'
+  captured_at: '2026-12-26T12:57:16Z'
+  source_date: '2023-05-30'
+  target_release_date: '2023-05-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.001.20177
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 0fdafc1a407d39e81d211ce0995e6653f5de18e8918a3b744c2c962bff92bf9f
+  title_dedup_sha256: 947d9d0cc734feb537de071fe2c83003cdb36806958b393ddb39a1b062036c6e
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20174-adobe-community-bug-report-https-community-adobe-com-questions-18-excel-vba-610014
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20174
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-18/excel-vba-610014
+  parent_title: Excel VBA
+  report_title: Excel VBA
+  report_text_excerpt: Excel VBA I'm having trouble getting commands that relate to the Adobe Acrobat 10.0 Type Library to run in Excel VBA. In my code I'm just trying to open two PDFs and merge them into one. I have Adobe Acrobat Pro (Version 23.001.20174.0) installed and I have Adobe Acrobat 10.0...
+  captured_at: '2026-12-26T12:57:16Z'
+  source_date: '2024-04-10'
+  target_release_date: '2023-05-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20174.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 408db6285564b51ba30403a05a390c331c3d0fcee1d6bfa12c76e080c1559fbd
+  title_dedup_sha256: f9cf9d3cd7fc45f8cecebda882296a5cc1e080ef5f6789a3ac46c929e4c3ad00
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-001-20174-adobe-community-bug-report-https-community-adobe-com-questions-9-excel-vba-1292141
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20174
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/excel-vba-1292141
+  parent_title: Excel VBA
+  report_title: Excel VBA
+  report_text_excerpt: Excel VBA I'm having trouble getting commands that relate to the Adobe Acrobat 10.0 Type Library to run in Excel VBA. In my code I'm just trying to open two PDFs and merge them into one. I have Adobe Acrobat Pro (Version 23.001.20174.0) installed and I have Adobe Acrobat 10.0...
+  captured_at: '2026-12-26T12:57:16Z'
+  source_date: '2024-04-11'
+  target_release_date: '2023-05-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20174.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 408db6285564b51ba30403a05a390c331c3d0fcee1d6bfa12c76e080c1559fbd
+  title_dedup_sha256: f9cf9d3cd7fc45f8cecebda882296a5cc1e080ef5f6789a3ac46c929e4c3ad00
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-23-001-20174-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-version-2023-001-20174-64-bits-1283379
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20174
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-version-2023-001-20174-64-bits-1283379
+  parent_title: Adobe acrobat pro Version 2023.001.20174 64 Bits
+  report_title: Adobe acrobat pro Version 2023.001.20174 64 Bits
+  report_text_excerpt: Adobe acrobat pro Version 2023.001.20174 64 Bits Hi Support team and Adobe community, Here is my issue, I have a user who zoom in and out of more than 15 different files *. PDF at the same times, the reason is pretty simple, he is doing this rectification of project plan that...
+  captured_at: '2026-12-26T12:57:16Z'
+  source_date: '2023-07-04'
+  target_release_date: '2023-05-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.001.20174
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: fc20ee9a5235b2c29ffd6e8f6fda5bf2ac69069fd94eac9d0425035ab9307f29
+  title_dedup_sha256: ccd263346cf2e326028c41f83de457a072531c54edc50784316082f75e220e00
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20174-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-dc-will-not-open-on-windows-7-pc-1504059
+  product_id: adobe-acrobat-reader
+  update_version: 23.001.20174
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-dc-will-not-open-on-windows-7-pc-1504059
+  parent_title: Acrobat Reader DC will not open on Windows 7 PC
+  report_title: Acrobat Reader DC will not open on Windows 7 PC
+  report_text_excerpt: Acrobat Reader DC will not open on Windows 7 PC I have version 23.001.20174 installed. I have repaired the app & uninstalled & installed again. I get same messages as shown in the 2-attachments. I had all Avast Shieds disabled & then tried to open & get same 2-messages. What...
+  captured_at: '2026-12-26T13:11:51Z'
+  source_date: '2023-05-31'
+  target_release_date: '2023-05-09'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20174
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 98210cd911c5e5eda4b2fb7acb87ab49fd3095d698cbc6e4fa7b59c787935095
+  title_dedup_sha256: a01e838d33f3d9d924f1e89f7aa5088da81626367325125726485e6d02c17369
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6112564-question-6112564
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6112564/windows-11-26h2-kb5143579-fails-with-0x800f081f-an
+  parent_title: Windows 11 26H2 – KB5143579 fails with 0x800f081f and component store corruption returns after successful DISM repair - Microsoft Q&A
+  report_title: Windows 11 26H2 – KB5143579 fails with 0x800f081f and component store corruption returns after successful DISM repair - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 26H2 – KB5143579 fails with 0x800f081f and component store corruption returns after successful DISM repair - Microsoft Q&A I am experiencing a persistent Windows Update failure on Windows 11 Pro 26H2, build 26300.10075, Polish x64 edition. ffected updates: KB5143579...'
+  captured_at: '2026-12-26T13:51:31Z'
+  source_date: '2026-12-26'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 9fb398f37f717429e28118f7e8120f40048ed3b04f3403504317e36a815948c0
+  title_dedup_sha256: d30409d0779a66280e21bdb099b6425f00a45e440a4d97cce8fbe4e575b0749c
+  issue_bucket: update/install failure
+  facts_rule_version: v1

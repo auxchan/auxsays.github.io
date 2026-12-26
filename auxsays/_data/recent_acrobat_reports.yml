@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-26T02:31:57Z'
+  captured_at: '2026-12-26T12:57:16Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-26T02:31:57Z'
+  captured_at: '2026-12-26T12:57:16Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -445,7 +445,7 @@ reports:
   window_start: '2025-11-13'
   window_version: 25.001.20918
 - attribution_state: not_established
-  captured_at: '2026-12-16T20:20:12Z'
+  captured_at: '2026-12-26T12:57:16Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -766,6 +766,26 @@ reports:
   window_end: '2023-07-11'
   window_start: '2023-06-21'
   window_version: 23.003.20215
+- attribution_state: not_established
+  captured_at: '2026-12-26T12:57:16Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|23.001.20177|23.001.20177
+  report_date: '2023-05-12'
+  report_excerpt: Acrobat Pro Installation Broken I have Windows 11 and Acrobat Pro was working fine.
+    Suddenly one day I went to export to a PDF file to a TIFF image and got the error "Creation of rasterizer
+    port failed". Now I am unable to see any tools and if I do anything in Pro I get the...
+  report_id: adobe-acrobat-pro:eceae3f0f5fca919
+  report_title: Acrobat Pro Installation Broken
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-installation-broken-1281856
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.001.20177
+  window_end: '2023-06-06'
+  window_start: '2023-05-09'
+  window_version: 23.001.20177
 - attribution_state: not_established
   captured_at: '2026-12-08T23:46:01Z'
   classification: recent_report
@@ -2044,7 +2064,7 @@ reports:
   window_start: '2026-02-12'
   window_version: 25.001.21208
 - attribution_state: not_established
-  captured_at: '2026-12-17T00:18:08Z'
+  captured_at: '2026-12-26T13:11:51Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2645,7 +2665,7 @@ reports:
   window_start: '2021-06-23'
   window_version: 21.005.20054
 - attribution_state: not_established
-  captured_at: '2026-12-16T04:21:41Z'
+  captured_at: '2026-12-26T13:11:51Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2665,7 +2685,7 @@ reports:
   window_start: '2021-06-08'
   window_version: 21.005.20048
 - attribution_state: not_established
-  captured_at: '2026-12-16T10:54:13Z'
+  captured_at: '2026-12-26T13:11:51Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
