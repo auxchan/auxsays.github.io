@@ -18,8 +18,8 @@ update_version: Secret scanning adds CrowdStrike and GoDaddy detectors
 update_logo_text: GIT
 update_published_at: '2026-12-23T18:35:45Z'
 update_last_checked: '2026-12-24T02:40:32Z'
-source_last_checked: '2026-12-26T16:10:32Z'
-official_body_last_checked: '2026-12-26T16:10:32Z'
+source_last_checked: '2026-12-27T00:04:02Z'
+official_body_last_checked: '2026-12-27T00:04:02Z'
 record_last_updated: '2026-12-24T02:40:32Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -83,11 +83,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-25T16:31:02Z'
-  url: https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/
-  status: captured-from-rss-feed
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-25T23:11:42Z'
   url: https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/
   status: captured-from-rss-feed
@@ -104,6 +99,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-26T16:10:32Z'
+  url: https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-27T00:04:02Z'
   url: https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/
   status: captured-from-rss-feed
   body_captured: true
