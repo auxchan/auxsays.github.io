@@ -18,8 +18,8 @@ update_version: Automations cron trigger and more in Copilot for JetBrains
 update_logo_text: GIT
 update_published_at: '2026-12-24T19:35:18Z'
 update_last_checked: '2026-12-25T02:21:37Z'
-source_last_checked: '2026-12-27T09:11:41Z'
-official_body_last_checked: '2026-12-27T09:11:41Z'
+source_last_checked: '2026-12-27T15:06:15Z'
+official_body_last_checked: '2026-12-27T15:06:15Z'
 record_last_updated: '2026-12-25T02:21:37Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -99,11 +99,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-26T05:13:42Z'
-  url: https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
-  status: captured-from-rss-feed
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-26T11:54:22Z'
   url: https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
   status: captured-from-rss-feed
@@ -120,6 +115,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-27T09:11:41Z'
+  url: https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-27T15:06:15Z'
   url: https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/
   status: captured-from-rss-feed
   body_captured: true
