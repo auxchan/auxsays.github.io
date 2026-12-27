@@ -178498,3 +178498,189 @@ evidence:
   title_dedup_sha256: f57869449a4b49415083f92fffb401c425129a1f3212635ec0b9a2e0e178ceab
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: acrobat-23-001-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-crashing-randomly-1282215
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-crashing-randomly-1282215
+  parent_title: Adobe Acrobat Crashing Randomly
+  report_title: Adobe Acrobat Crashing Randomly
+  report_text_excerpt: 'Adobe Acrobat Crashing Randomly A lot of our users are having issues with Adobe crashing in our Citrix VDI enviroment. In most cases crashes are occuring when opening files when Adobe is already open or when combining files. Adobe Version: 23.001.20064.0 <crash...'
+  captured_at: '2026-12-27T05:39:49Z'
+  source_date: '2023-05-23'
+  target_release_date: '2023-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20064.0
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 80071827a7a8c3b035f607e264183d64920126f0427755320b014db79c655002
+  title_dedup_sha256: 5c573bbd1abf648fee28987fbfca3c2157f4a3e404840c267067e4e7b543ea41
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-error-report-when-linking-pdfs-1282025
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-error-report-when-linking-pdfs-1282025
+  parent_title: Adobe Error report When Linking PDFs
+  report_title: Adobe Error report When Linking PDFs
+  report_text_excerpt: '...clientVersion="4.8.0.6" applicationName="Adobe Acrobat" applicationVersion="23.001.20064" build="0" source="Windows-Client" crashType="n/a"> <time year="2023" month="5" day="18" hour="13" minute="55" second="30" timeoffset="-360" timezone="Central Daylight...'
+  captured_at: '2026-12-27T05:39:49Z'
+  source_date: '2023-05-18'
+  target_release_date: '2023-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 2a96d89b43daeeaf22efc3c9dd8647c9f05fdd60a1c597b1dd306398ecdf0268
+  title_dedup_sha256: 42ec8fc6e24efffbf22223c38e39c2d2c88c3ff822dbc95aab0cf5de52219e95
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20064-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-pro-v2023-001-20064-running-very-slow-1280417
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-pro-v2023-001-20064-running-very-slow-1280417
+  parent_title: Acrobat Pro v2023.001.20064 running very slow
+  report_title: Acrobat Pro v2023.001.20064 running very slow
+  report_text_excerpt: Acrobat Pro v2023.001.20064 running very slow I have Windows 10 OS on a Dell laptop. PDF docs are marked up and edited for revisions. Docs are 5,000+ pages. I first checked for updates, they were current. I then did an uninstall and reinstall of Acrobat Pro. No change in...
+  captured_at: '2026-12-27T05:39:49Z'
+  source_date: '2023-03-28'
+  target_release_date: '2023-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.001.20064
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: performance regression
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 06aa66c597f55931d99bae1e438879cb7578d2616baf85c8f0bab4e225fa6e4d
+  title_dedup_sha256: 0824c623006277a9845cef93a73919aef98b1ef804d6aac824fb98ef3b560969
+  issue_bucket: performance regression
+  facts_rule_version: v1
+- id: acrobat-23-001-20063-adobe-community-bug-report-https-community-adobe-com-questions-9-acrobat-keeps-crashing-when-trying-to-reduce-file-size-gli
+  product_id: adobe-acrobat-pro
+  update_version: 23.001.20063
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/acrobat-keeps-crashing-when-trying-to-reduce-file-size-glitches-when-making-changes-to-files-1280159
+  parent_title: Acrobat keeps crashing when trying to reduce file size & glitches when making changes to files
+  report_title: Acrobat keeps crashing when trying to reduce file size & glitches when making changes to files
+  report_text_excerpt: Acrobat keeps crashing when trying to reduce file size & glitches when making changes to files I am on Mac OS Monterrey & just updated acrobat to version 2023.001.20063. When I try to reduce the file size, it freezes and then crashes. It also glitches out super badly when I...
+  captured_at: '2026-12-27T05:39:49Z'
+  source_date: '2023-03-20'
+  target_release_date: '2023-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.001.20063
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 81b01ebb4a39987aa7fb857e5f5e2c4a546f602286e72e213751b235cf76c5a1
+  title_dedup_sha256: 0f7768a22cf8ae2beb14583f05aa86d85432795b2501939289729e8c73a81c94
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-23-001-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-cannot-save-document-settings-preferences-1527399
+  product_id: adobe-acrobat-reader
+  update_version: 23.001.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/cannot-save-document-settings-preferences-1527399
+  parent_title: Cannot save document settings preferences
+  report_title: Cannot save document settings preferences
+  report_text_excerpt: Cannot save document settings preferences I'm using adobe reader v 2023.001.20064. I'd like to save my preferences, for example permanently closing the left toolbar and not auto-opening the bookmarks bar, but even by checking the options on the preferences menu (see attached...
+  captured_at: '2026-12-27T05:55:57Z'
+  source_date: '2023-04-09'
+  target_release_date: '2023-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2023.001.20064
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 3b5874388965361d9a8a71740dda24bdf05f73b2fe95fe8d468805c025649dbd
+  title_dedup_sha256: 0ce11fd31ce3c1272e135bbc8b46312ee9b40e3762806db0c693e45af6629954
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-23-001-20064-adobe-community-bug-report-https-community-adobe-com-questions-12-acrobat-reader-does-not-start-1504051
+  product_id: adobe-acrobat-reader
+  update_version: 23.001.20064
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/acrobat-reader-does-not-start-1504051
+  parent_title: acrobat reader does not start
+  report_title: acrobat reader does not start
+  report_text_excerpt: acrobat reader does not start Adobe acrobat (64 bit) does not start adobe version 23.001.20064 it has always worked fine until windows 10 has been updated few days ago I have windows 10 - 22H2 build 19045.3031 I have tried many times to uninstall and install again adobe reader...
+  captured_at: '2026-12-27T05:55:57Z'
+  source_date: '2023-05-30'
+  target_release_date: '2023-03-07'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 23.001.20064
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 9c18e63d1b80a89084ab6eb6641dc2ebc5cd753c4cca6ffd0b8bcf308f7f17a7
+  title_dedup_sha256: 4a55c744c015fe31188efc1e430ed284082f84b3065b880213f0faf851fe3b2c
+  issue_bucket: install/update failure
+  facts_rule_version: v1

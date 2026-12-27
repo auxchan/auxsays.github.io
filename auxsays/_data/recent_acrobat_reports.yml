@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-26T12:57:16Z'
+  captured_at: '2026-12-27T05:39:49Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-26T12:57:16Z'
+  captured_at: '2026-12-27T05:39:49Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -786,6 +786,26 @@ reports:
   window_end: '2023-06-06'
   window_start: '2023-05-09'
   window_version: 23.001.20177
+- attribution_state: not_established
+  captured_at: '2026-12-27T05:39:49Z'
+  classification: recent_report
+  product_id: adobe-acrobat-pro
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-pro|23.001.20064|23.001.20064
+  report_date: '2023-03-13'
+  report_excerpt: 'Acrobat does not save scanned document if it is not the foreground application I recently
+    installed Acrobat Pro DC: When scanning documents, if I leave Acrobat Pro as the foreground window,
+    I can scan a documents and Acrobat shows the finished scanned document on screen....'
+  report_id: adobe-acrobat-pro:9f11fb6a5b0c46b5
+  report_title: Acrobat does not save scanned document if it is not the foreground application
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/acrobat-does-not-save-scanned-document-if-it-is-not-the-foreground-application-1279905
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.001.20064
+  window_end: '2023-03-22'
+  window_start: '2023-03-07'
+  window_version: 23.001.20064
 - attribution_state: not_established
   captured_at: '2026-12-08T23:46:01Z'
   classification: recent_report
@@ -2044,7 +2064,7 @@ reports:
   window_start: '2026-05-18'
   window_version: 26.001.21563
 - attribution_state: not_established
-  captured_at: '2026-12-17T00:18:08Z'
+  captured_at: '2026-12-27T05:55:57Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2483,6 +2503,26 @@ reports:
   window_end: '2023-08-08'
   window_start: '2023-07-11'
   window_version: 23.003.20244
+- attribution_state: not_established
+  captured_at: '2026-12-27T05:55:57Z'
+  classification: recent_report
+  product_id: adobe-acrobat-reader
+  promotion_eligible: true
+  release_window_key: adobe-acrobat-reader|23.001.20064|23.001.20064
+  report_date: '2023-03-09'
+  report_excerpt: Adobe Acrobat keeps crashing after startup (also Acrobat Reader) - Mac Os Ventura 13.2.1
+    Hi, as stated in the subject, my Adobe Acrobat keeps crashing some seconds after the application is
+    being launched. I'm on a Mac M1 mini, Mac OS Ventura 13.2.1 Just some seconds after...
+  report_id: adobe-acrobat-reader:3e49ac639690afa9
+  report_title: Adobe Acrobat keeps crashing after startup (also Acrobat Reader) - Mac Os Ventura 13.2.1
+  source_family: adobe community bug report
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-keeps-crashing-after-startup-also-acrobat-reader-mac-os-ventura-13-2-1-1279770
+  strict_exclusion_reason: missing_exact_patch_version_match
+  window_build: 23.001.20064
+  window_end: '2023-03-22'
+  window_start: '2023-03-07'
+  window_version: 23.001.20064
 - attribution_state: not_established
   captured_at: '2026-12-22T14:10:20Z'
   classification: recent_report
