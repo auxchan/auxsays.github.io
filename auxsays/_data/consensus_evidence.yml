@@ -178684,3 +178684,162 @@ evidence:
   title_dedup_sha256: 4a55c744c015fe31188efc1e430ed284082f84b3065b880213f0faf851fe3b2c
   issue_bucket: install/update failure
   facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6113010-question-6113010
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113010/windows-11-kb5143579-fails-with-0x800736b3-dism-0x
+  parent_title: Windows 11 KB5143579 fails with 0x800736b3, DISM 0x800f0915 - Microsoft Q&A
+  report_title: Windows 11 KB5143579 fails with 0x800736b3, DISM 0x800f0915 - Microsoft Q&A
+  report_text_excerpt: 'Windows 11 KB5143579 fails with 0x800736b3, DISM 0x800f0915 - Microsoft Q&A Hello, I have had a Windows 11 update problem for about a month. Current version: 10.0.26300.10075 KB5143579 (26300.10251) failed with error 0x800736b3. Updates have also become stuck during restart,...'
+  captured_at: '2026-12-27T12:56:24Z'
+  source_date: '2026-12-26'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 34493355e35a58320cb902eae598779855e805147f3b124049d0145ba23f8dc1
+  title_dedup_sha256: 4cd9a31ef4018c800f0314c3509ffa076dbdda2952cd914150681193fc6e6dbf
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640301
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640301
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: i started having PC restarts without BSOD... then i found that 621.47 have stability issues.... this is very sad Nvidia.... let destroyt consumer market and focus on AI. why do even bother to release new drivers and graphics cards at all... and do not provide even hot fix.......
+  captured_at: '2026-12-27T13:16:09Z'
+  source_date: '2026-12-26T22:19:59Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: i started having PC restarts without BSOD... then i found that 621.47 have stability issues.... this is very sad Nvidia.... let destroyt consumer mar...
+  excerpt_norm_sha256: fbe8f6121fff50ad9be4db51b834fc0282c1c94bdf5a3deb1df1aead32591535
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3640301
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640301
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: i started having PC restarts without BSOD... then i found that 621.47 have stability issues.... this is very sad Nvidia.... let destroyt consumer market and focus on AI. why do even bother to release new drivers and graphics cards at all... and do not provide even hot fix.......
+  captured_at: '2026-12-27T13:16:09Z'
+  source_date: '2026-12-26T22:19:59Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...l via the NVIDIA installer on Dec 25; crashed again on Dec 26). I rollbacked to 621.40 but at this moment is working. Monitors: LG at 144 Hz with G-Sync via HDMI, sec...'
+  excerpt_norm_sha256: fbe8f6121fff50ad9be4db51b834fc0282c1c94bdf5a3deb1df1aead32591535
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640301
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640301
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: i started having PC restarts without BSOD... then i found that 621.47 have stability issues.... this is very sad Nvidia.... let destroyt consumer market and focus on AI. why do even bother to release new drivers and graphics cards at all... and do not provide even hot fix.......
+  captured_at: '2026-12-27T13:17:15Z'
+  source_date: '2026-12-26T22:19:59Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: i started having PC restarts without BSOD... then i found that 621.47 have stability issues.... this is very sad Nvidia.... let destroyt consumer mar...
+  excerpt_norm_sha256: fbe8f6121fff50ad9be4db51b834fc0282c1c94bdf5a3deb1df1aead32591535
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3640301
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640301
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: i started having PC restarts without BSOD... then i found that 621.47 have stability issues.... this is very sad Nvidia.... let destroyt consumer market and focus on AI. why do even bother to release new drivers and graphics cards at all... and do not provide even hot fix.......
+  captured_at: '2026-12-27T13:17:15Z'
+  source_date: '2026-12-26T22:19:59Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...l via the NVIDIA installer on Dec 25; crashed again on Dec 26). I rollbacked to 621.40 but at this moment is working. Monitors: LG at 144 Hz with G-Sync via HDMI, sec...'
+  excerpt_norm_sha256: fbe8f6121fff50ad9be4db51b834fc0282c1c94bdf5a3deb1df1aead32591535
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1

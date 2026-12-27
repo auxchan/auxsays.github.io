@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2026-12-26T20:27:50Z'
+  captured_at: '2026-12-27T12:06:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -506,11 +506,11 @@ reports:
   window_start: '2025-06-10'
   window_version: 25.001.20531
 - attribution_state: not_established
-  captured_at: '2026-12-17T03:46:44Z'
+  captured_at: '2026-12-27T12:06:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|25.001.20458|25.001.20458
+  release_window_key: adobe-acrobat-pro|25.001.20476|25.001.20476
   report_date: '2025-05-08'
   report_excerpt: Adobe 2020 not responding after trying to merge files I am having trouble combining
     files in Acrobat. When attempting to combine files, Acrobat freezes up and says not responding. I
@@ -521,10 +521,10 @@ reports:
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/adobe-2020-not-responding-after-trying-to-merge-files-1302262
   strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 25.001.20458
+  window_build: 25.001.20476
   window_end: '2025-06-02'
-  window_start: '2025-04-15'
-  window_version: 25.001.20458
+  window_start: '2025-04-28'
+  window_version: 25.001.20476
 - attribution_state: not_established
   captured_at: '2026-12-23T22:53:29Z'
   classification: recent_report
@@ -586,11 +586,11 @@ reports:
   window_start: '2024-11-06'
   window_version: 24.004.20243
 - attribution_state: not_established
-  captured_at: '2026-12-17T03:46:44Z'
+  captured_at: '2026-12-27T12:06:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
-  release_window_key: adobe-acrobat-pro|20.005.30730|20.005.30730
+  release_window_key: adobe-acrobat-pro|24.004.20220|24.004.20220
   report_date: '2024-10-29'
   report_excerpt: 'Acrobat 2020: Activation error (Script error) Hi there, I get an error when trying
     to activate Acrobat 2020. The browser opens and I can log in, it tells me everything is done, but
@@ -601,12 +601,12 @@ reports:
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/acrobat-2020-activation-error-script-error-1297951
   strict_exclusion_reason: missing_exact_patch_version_match
-  window_build: 20.005.30730
+  window_build: 24.004.20220
   window_end: '2024-11-06'
-  window_start: '2024-10-08'
-  window_version: 20.005.30730
+  window_start: '2024-10-28'
+  window_version: 24.004.20220
 - attribution_state: not_established
-  captured_at: '2026-12-23T07:24:07Z'
+  captured_at: '2026-12-27T12:06:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1167,7 +1167,7 @@ reports:
   window_start: '2020-11-23'
   window_version: 20.013.20066
 - attribution_state: not_established
-  captured_at: '2026-12-17T05:04:32Z'
+  captured_at: '2026-12-27T12:06:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1187,7 +1187,7 @@ reports:
   window_start: '2020-08-11'
   window_version: 20.012.20041
 - attribution_state: not_established
-  captured_at: '2026-12-17T05:04:32Z'
+  captured_at: '2026-12-27T12:06:47Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2084,7 +2084,7 @@ reports:
   window_start: '2026-02-12'
   window_version: 25.001.21208
 - attribution_state: not_established
-  captured_at: '2026-12-26T13:11:51Z'
+  captured_at: '2026-12-27T12:20:12Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
