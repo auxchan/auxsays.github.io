@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-28T06:18:50Z'
+  captured_at: '2026-12-28T19:20:54Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-28T06:18:50Z'
+  captured_at: '2026-12-28T19:20:54Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -305,7 +305,7 @@ reports:
   window_start: '2026-06-09'
   window_version: 26.001.21662
 - attribution_state: not_established
-  captured_at: '2026-12-18T12:38:51Z'
+  captured_at: '2026-12-28T19:20:54Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2244,7 +2244,7 @@ reports:
   window_start: '2025-04-15'
   window_version: 25.001.20458
 - attribution_state: not_established
-  captured_at: '2026-12-18T12:51:01Z'
+  captured_at: '2026-12-28T19:38:17Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2260,11 +2260,11 @@ reports:
   source_url: https://community.adobe.com/questions-12/adobe-reader-won-t-load-data-1506549
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 25.001.20432
-  window_end: '2025-04-15'
+  window_end: '2025-03-19'
   window_start: '2025-03-11'
   window_version: 25.001.20432
 - attribution_state: not_established
-  captured_at: '2026-12-18T12:51:01Z'
+  captured_at: '2026-12-28T19:38:17Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true

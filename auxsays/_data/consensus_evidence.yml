@@ -180678,3 +180678,35 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18717
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18717
+  parent_title: Concatenate Audio fails when one input has more than 2 channels and the other is mono or stereo
+  report_title: Concatenate Audio fails when one input has more than 2 channels and the other is mono or stereo
+  report_text_excerpt: 'Concatenate Audio fails when one input has more than 2 channels and the other is mono or stereo ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-...'
+  captured_at: '2026-12-28T20:08:32Z'
+  source_date: '2026-12-28'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: core_version_untagged_build
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...128, Apr 8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] [INFO] ComfyUI version: 0.50.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.45 [INFO] c...'
+  excerpt_norm_sha256: b4fb57d322a0324178fe9b332e8096d87e2e1637089167d9e4152c2f88091d94
+  title_dedup_sha256: dc45c634d354df95ce9994e33cbffcbfa47ea019b9b05106de4780eca3849ae9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1

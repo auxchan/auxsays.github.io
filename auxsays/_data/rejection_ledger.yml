@@ -25581,7 +25581,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21651
   target_build: ''
@@ -25591,7 +25591,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21651
   target_build: ''
@@ -25601,7 +25601,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21651
   target_build: ''
@@ -25611,7 +25611,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25621,7 +25621,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25631,7 +25631,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25641,7 +25641,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25651,7 +25651,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25661,7 +25661,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25671,7 +25671,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25681,7 +25681,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25691,7 +25691,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25701,7 +25701,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21662
   target_build: ''
@@ -25711,7 +25711,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25721,7 +25721,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25731,7 +25731,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25741,7 +25741,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25751,7 +25751,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25761,7 +25761,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25771,7 +25771,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21677
   target_build: ''
@@ -25781,7 +25781,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25791,7 +25791,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25801,7 +25801,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25811,7 +25811,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25821,7 +25821,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25831,7 +25831,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25841,7 +25841,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25851,7 +25851,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25861,7 +25861,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25871,7 +25871,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21691
   target_build: ''
@@ -25881,7 +25881,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21745
   target_build: ''
@@ -25891,7 +25891,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21745
   target_build: ''
@@ -25901,7 +25901,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21745
   target_build: ''
@@ -25911,7 +25911,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25921,7 +25921,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25931,7 +25931,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25941,7 +25941,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25951,7 +25951,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25961,7 +25961,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25971,7 +25971,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25981,7 +25981,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21771
   target_build: ''
@@ -25991,7 +25991,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21789
   target_build: ''
@@ -37791,7 +37791,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30763
   target_build: ''
@@ -37801,7 +37801,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30763
   target_build: ''
@@ -37811,7 +37811,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30763
   target_build: ''
@@ -37821,7 +37821,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30763
   target_build: ''
@@ -37831,7 +37831,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30774
   target_build: ''
@@ -50888,10 +50888,10 @@ rejections:
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-12/stop-the-top-part-of-a-page-from-moving-when-zooming-in-on-print-preview-1506495
-  reason: not_a_real_issue_report
-  run_id: 50375623419-1
+  reason: multiple_builds_named_target_not_blamed
+  run_id: 52367340535-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50901,7 +50901,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50911,7 +50911,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50921,7 +50921,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50931,7 +50931,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50941,7 +50941,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50951,7 +50951,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50961,7 +50961,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50971,7 +50971,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20414
   target_build: ''
@@ -50981,7 +50981,7 @@ rejections:
   reason: wrong_product
   run_id: 50375623419-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -50991,7 +50991,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51001,7 +51001,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51011,7 +51011,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51021,7 +51021,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51031,7 +51031,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51041,7 +51041,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51051,7 +51051,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51061,7 +51061,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51071,7 +51071,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51081,7 +51081,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 24.005.20421
   target_build: ''
@@ -51091,7 +51091,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51101,7 +51101,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51111,7 +51111,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51121,7 +51121,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51131,7 +51131,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51141,7 +51141,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51151,7 +51151,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51161,7 +51161,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51171,7 +51171,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20428
   target_build: ''
@@ -51181,7 +51181,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51191,7 +51191,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51201,7 +51201,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51211,7 +51211,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51221,7 +51221,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51231,7 +51231,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51241,7 +51241,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51251,7 +51251,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51261,7 +51261,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51271,7 +51271,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51281,7 +51281,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51291,7 +51291,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51301,7 +51301,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51311,7 +51311,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51321,7 +51321,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51331,7 +51331,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51341,7 +51341,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51351,7 +51351,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51361,7 +51361,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20432
   target_build: ''
@@ -51371,7 +51371,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20435
   target_build: ''
@@ -51631,7 +51631,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51641,7 +51641,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51651,7 +51651,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51661,7 +51661,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51671,7 +51671,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51681,7 +51681,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51691,7 +51691,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51701,7 +51701,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20458
   target_build: ''
@@ -51711,7 +51711,7 @@ rejections:
   reason: wrong_product
   run_id: 50296890307-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 25.001.20474
   target_build: ''
@@ -61137,6 +61137,16 @@ rejections:
   target_build: '22631.7376'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -61467,6 +61477,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -61797,6 +61817,16 @@ rejections:
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -62127,6 +62157,16 @@ rejections:
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -62457,6 +62497,16 @@ rejections:
   target_build: '22631.7652'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -62787,6 +62837,16 @@ rejections:
   target_build: '22631.7654'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -63117,6 +63177,16 @@ rejections:
   target_build: '22631.7711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -63447,6 +63517,16 @@ rejections:
   target_build: '22631.7714'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
@@ -63777,6 +63857,16 @@ rejections:
   target_build: '22631.7783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
@@ -64102,6 +64192,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -64437,6 +64537,16 @@ rejections:
   target_build: '26100.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -64732,6 +64842,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -70797,6 +70917,16 @@ rejections:
   target_build: '26100.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -71122,6 +71252,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -71457,6 +71597,16 @@ rejections:
   target_build: '26100.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -71782,6 +71932,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9168'
@@ -72117,6 +72277,16 @@ rejections:
   target_build: '26100.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -72447,6 +72617,16 @@ rejections:
   target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -72772,6 +72952,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -73107,6 +73297,16 @@ rejections:
   target_build: '26100.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -73437,6 +73637,16 @@ rejections:
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_feature_train_for_kb
   run_id: 47185598235-1
@@ -73762,6 +73972,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -74097,6 +74317,16 @@ rejections:
   target_build: '26100.9974'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -74422,6 +74652,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -74757,6 +74997,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -75087,6 +75337,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -75382,6 +75642,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -81457,6 +81727,16 @@ rejections:
   target_build: '26200.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -81782,6 +82062,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -82117,6 +82407,16 @@ rejections:
   target_build: '26200.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -82447,6 +82747,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -82772,6 +83082,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -83107,6 +83427,16 @@ rejections:
   target_build: '26200.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -83432,6 +83762,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -83747,6 +84087,16 @@ rejections:
   target_build: '26200.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -84072,6 +84422,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9711'
@@ -84407,6 +84767,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -84737,6 +85107,16 @@ rejections:
   target_build: '26200.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -85042,6 +85422,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -88317,6 +88707,16 @@ rejections:
   target_build: '28000.2340'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -88642,6 +89042,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -88977,6 +89387,16 @@ rejections:
   target_build: '28000.2608'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -89307,6 +89727,16 @@ rejections:
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -89637,6 +90067,16 @@ rejections:
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -89967,6 +90407,16 @@ rejections:
   target_build: '28000.2954'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -90297,6 +90747,16 @@ rejections:
   target_build: '28000.2956'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -90627,6 +91087,16 @@ rejections:
   target_build: '28000.3086'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -90957,6 +91427,16 @@ rejections:
   target_build: '28000.3231'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -91287,6 +91767,16 @@ rejections:
   target_build: '28000.3237'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -91617,6 +92107,16 @@ rejections:
   target_build: '28000.3365'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -91947,6 +92447,16 @@ rejections:
   target_build: '28000.3501'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -92272,6 +92782,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -92602,6 +93122,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-09'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -92932,6 +93462,16 @@ rejections:
   run_id: 48715184661-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-11'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -93232,6 +93772,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -93542,6 +94092,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -93877,6 +94437,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -94207,6 +94777,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -94507,6 +95087,16 @@ rejections:
   target_build: '26300.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 49060470429-1
@@ -94792,6 +95382,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -95127,6 +95727,16 @@ rejections:
   target_build: '26300.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -95442,6 +96052,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -95777,6 +96397,16 @@ rejections:
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -96107,6 +96737,16 @@ rejections:
   target_build: '26300.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/usb-audio-class-1-0-code-10no-audio-issue-fully-resolved-in-kb5127648-and-window/4565854
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -96422,6 +97062,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-10'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/the-kb5124010-file-history-update-still-seems-a-bit-off-the-problem-with-kb51016/4585584
+  reason: official_note_not_user_report
+  run_id: 52367340535-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -97460,6 +98110,16 @@ rejections:
   source_url: https://github.com/obsproject/obs-studio/issues/14391
   reason: generic_or_no_concrete_issue
   run_id: 52319327692-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
+- product_id: obs-studio
+  update_version: 33.0.1
+  target_build: ''
+  method_id: github_issues
+  source_type: github_issue
+  source_url: https://github.com/obsproject/obs-studio/issues/14392
+  reason: generic_or_no_concrete_issue
+  run_id: 52367340535-1
   first_seen: '2026-12-28'
   last_seen: '2026-12-28'
 - product_id: obs-studio
