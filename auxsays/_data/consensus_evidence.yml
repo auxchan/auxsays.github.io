@@ -178870,3 +178870,154 @@ evidence:
   title_dedup_sha256: b97f09def139d828561bf2a7c53f054feda162eec4532b5d7255edeebe0919d2
   issue_bucket: capture-source issues
   facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640382
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3640382
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 27: 26 black screens now, and some A/B results. Short version: the core reads 60 to 68 C, but the hot spot peaks at 103 to 109 C, and the temperature-limit headroom in nvidia-smi is at zero or below right before the card drops. Quiet period: from Dec 25 01:40 to...'
+  captured_at: '2026-12-28T03:58:05Z'
+  source_date: '2026-12-27T18:39:45Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...is back at factory. On Dec 27 I undid the changes one at a time: 1. Installed 621.47 and let the fans run on the default automatic curve: black screen within half a...'
+  excerpt_norm_sha256: 3df05c16b87a38334c9460747f3674c0ff9fe2e2b6fd5d68826355dbf188e28f
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640382
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3640382
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 27: 26 black screens now, and some A/B results. Short version: the core reads 60 to 68 C, but the hot spot peaks at 103 to 109 C, and the temperature-limit headroom in nvidia-smi is at zero or below right before the card drops. Quiet period: from Dec 25 01:40 to...'
+  captured_at: '2026-12-28T03:58:05Z'
+  source_date: '2026-12-27T18:39:45Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...68+ maps) with no black screen. Three things were different from before: driver 610.88, a much steeper fan curve (50 C = 1,500 rpm, 54 C = 2,400 rpm, 58 C = 3,000 rpm...'
+  excerpt_norm_sha256: 3df05c16b87a38334c9460747f3674c0ff9fe2e2b6fd5d68826355dbf188e28f
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640382
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3640382
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 27: 26 black screens now, and some A/B results. Short version: the core reads 60 to 68 C, but the hot spot peaks at 103 to 109 C, and the temperature-limit headroom in nvidia-smi is at zero or below right before the card drops. Quiet period: from Dec 25 01:40 to...'
+  captured_at: '2026-12-28T03:59:16Z'
+  source_date: '2026-12-27T18:39:45Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...is back at factory. On Dec 27 I undid the changes one at a time: 1. Installed 621.47 and let the fans run on the default automatic curve: black screen within half a...'
+  excerpt_norm_sha256: 3df05c16b87a38334c9460747f3674c0ff9fe2e2b6fd5d68826355dbf188e28f
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640382
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/594616/rtx-5090-all-monitors-lose-signal-in-path-of-exile-2-dx12-gpurcreset-tdr-on-62114-and-62147/?comment=3640382
+  parent_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_title: 'RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47'
+  report_text_excerpt: 'Update, Dec 27: 26 black screens now, and some A/B results. Short version: the core reads 60 to 68 C, but the hot spot peaks at 103 to 109 C, and the temperature-limit headroom in nvidia-smi is at zero or below right before the card drops. Quiet period: from Dec 25 01:40 to...'
+  captured_at: '2026-12-28T03:59:16Z'
+  source_date: '2026-12-27T18:39:45Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...68+ maps) with no black screen. Three things were different from before: driver 610.88, a much steeper fan curve (50 C = 1,500 rpm, 54 C = 2,400 rpm, 58 C = 3,000 rpm...'
+  excerpt_norm_sha256: 3df05c16b87a38334c9460747f3674c0ff9fe2e2b6fd5d68826355dbf188e28f
+  title_dedup_sha256: 93ecc315ef9f04b6bcd9745d1d31356a2088c95b7e5c18d4c86951ac9f31565f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: obs-studio-32-2-2-github-issue-14389
+  product_id: obs-studio
+  update_version: 32.2.2
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14389
+  parent_title: OBS 33.0.3 - Elgato Cam Link 4K Black Screen (Works in OBS 32.2.2)
+  report_title: OBS 33.0.3 - Elgato Cam Link 4K Black Screen (Works in OBS 32.2.2)
+  report_text_excerpt: 'n both Preview and Program. The same hardware configuration works correctly in OBS Studio 32.2.2 and in the Windows Camera application. ### Current Behavior OBS Studio 33.0.3 detects the Elgato Cam Link 4K and receives audio, but the video remains completely black in Preview, Pro'
+  captured_at: '2026-12-28T04:12:09Z'
+  source_date: '2026-12-27'
+  patch_version_matched: true
+  matched_version: 32.2.2
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: camera/source regression
+  workflow_area: camera source workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 56c2c9cb770bb20b9b1e0703c9e2fc2e70d0404286205b3f194ecca9726e6956
+  title_dedup_sha256: b97f09def139d828561bf2a7c53f054feda162eec4532b5d7255edeebe0919d2
+  issue_bucket: capture-source issues
+  facts_rule_version: v1

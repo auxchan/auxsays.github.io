@@ -1,6 +1,6 @@
 {
   "last_cycle": {
-    "at": "2026-12-27T13:15:33Z",
+    "at": "2026-12-28T03:57:29Z",
     "outcome": "ok",
     "requests": 10
   },
@@ -237,6 +237,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1788183673,
+      "deferred": {
+        "first_deferred_at": "2026-12-28T03:57:29Z",
+        "queued_at": "2026-12-28T03:57:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:43Z",
       "gap_reasons": [],
       "last_activity": 1794576341,
@@ -328,7 +334,7 @@
         "first_deferred_at": "2026-12-27T13:15:33Z",
         "queued_at": "2026-12-27T13:15:33Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
@@ -452,7 +458,7 @@
         "first_deferred_at": "2026-12-27T13:15:33Z",
         "queued_at": "2026-12-27T13:15:33Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
@@ -534,6 +540,12 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
+      "deferred": {
+        "first_deferred_at": "2026-12-28T03:57:29Z",
+        "queued_at": "2026-12-28T03:57:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1797543441,
@@ -688,6 +700,12 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-28T03:57:29Z",
+        "queued_at": "2026-12-28T03:57:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1797473960,
@@ -813,7 +831,7 @@
         "first_deferred_at": "2026-12-27T13:15:33Z",
         "queued_at": "2026-12-27T13:15:33Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
@@ -989,12 +1007,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-27T13:15:33Z",
-        "queued_at": "2026-12-27T13:15:33Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1275,12 +1287,6 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-27T13:15:33Z",
-        "queued_at": "2026-12-27T13:15:33Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1797842147,
@@ -1426,12 +1432,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1795824263,
-      "deferred": {
-        "first_deferred_at": "2026-12-26T21:51:32Z",
-        "queued_at": "2026-12-26T21:51:32Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
       "last_activity": 1795824618,
@@ -1457,6 +1457,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-28T03:57:29Z",
+        "queued_at": "2026-12-28T03:57:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1798330159,
@@ -1601,12 +1607,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796523560,
-      "deferred": {
-        "first_deferred_at": "2026-12-26T21:51:32Z",
-        "queued_at": "2026-12-26T21:51:32Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
       "last_activity": 1796523560,
@@ -1658,6 +1658,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
+      "deferred": {
+        "first_deferred_at": "2026-12-28T03:57:29Z",
+        "queued_at": "2026-12-28T03:57:29Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
@@ -1692,24 +1698,22 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1797977309,
-      "deferred": {
-        "first_deferred_at": "2026-12-26T21:51:32Z",
-        "queued_at": "2026-12-26T21:51:32Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-24T05:17:57Z",
       "gap_reasons": [],
-      "last_activity": 1798147796,
-      "last_read_at": "2026-12-26T03:38:58Z",
+      "last_activity": 1798396785,
+      "last_read_at": "2026-12-28T03:57:57Z",
       "staff": false,
       "title": "RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47",
       "title_versions": [
         "621.14",
         "621.47"
       ],
-      "total_rows": 8,
+      "total_rows": 9,
       "window": [
+        [
+          3640382,
+          1798396785
+        ],
         [
           3640078,
           1798147796
