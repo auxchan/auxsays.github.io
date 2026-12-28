@@ -414,7 +414,7 @@
   category_key: dev-web
   source_url: https://www.netlify.com/changelog/
   source_label: Netlify changelog
-  documented_update_count: 31
+  documented_update_count: 32
   coverage_state: documented
   backfill_status: complete
 - product_id: notion

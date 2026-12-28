@@ -17,9 +17,9 @@ update_version: Team login protection for individual routes
 update_logo_text: NET
 update_published_at: '2026-12-21T00:00:00Z'
 update_last_checked: '2026-12-22T03:21:10Z'
-source_last_checked: '2026-12-28T05:44:02Z'
-official_body_last_checked: '2026-12-28T05:44:02Z'
-record_last_updated: '2026-12-23T00:11:02Z'
+source_last_checked: '2026-12-28T09:27:37Z'
+official_body_last_checked: '2026-12-28T09:27:37Z'
+record_last_updated: '2026-12-28T09:27:37Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-27T00:04:19Z'
-  url: https://www.netlify.com/changelog/2026-12-21-team-login-protection-for-individual-routes/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-27T09:11:41Z'
   url: https://www.netlify.com/changelog/2026-12-21-team-login-protection-for-individual-routes/
   status: captured-from-official-html
@@ -96,6 +91,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-28T09:27:37Z'
+  url: https://www.netlify.com/changelog/2026-12-21-team-login-protection-for-individual-routes/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 21, 2026 Team login protection for individual routes security\
   \ functions edge functions cli announcement Team login protection no longer has to cover your whole site. Your Netlify Functions,\
   \ Edge Functions, and Netlify Server code can now require team login on just the routes you choose, such as an admin area\
@@ -112,9 +112,10 @@ official_patch_notes_body: "← All changelog entries December 21, 2026 Team log
   \ so your check runs on every request.\n\n\n To try it locally, run netlify dev with Netlify CLI 27.33.0 or later. It shows\
   \ a local sign-in page where you choose who context.user is.\n\n\n Learn more in the Netlify documentation:\n\n\n\n Team\
   \ login for routes\n context.user in Netlify Functions\n context.user in Edge Functions\n user in Netlify Server\n\n Previous:\
-  \ December 21, 2026 Claude Sonnet 5.6 and Claude Opus 5.6 now available in AI Gateway and Agent Runners Follow the changelog\
-  \ Email\n\n The Netlify newsletter: a recap of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign\
-  \ UTM Content UTM Medium UTM Source UTM Term"
+  \ December 21, 2026 Claude Sonnet 5.6 and Claude Opus 5.6 now available in AI Gateway and Agent Runners Next: December 28,\
+  \ 2026 Send prompts while Agent Runners is still working Follow the changelog Email\n\n The Netlify newsletter: a recap\
+  \ of the latest releases, AI updates, and community projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source UTM\
+  \ Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
