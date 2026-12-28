@@ -179021,3 +179021,32 @@ evidence:
   title_dedup_sha256: b97f09def139d828561bf2a7c53f054feda162eec4532b5d7255edeebe0919d2
   issue_bucket: capture-source issues
   facts_rule_version: v1
+- id: adobe-premiere-pro-27-0-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-text-box-selection-and-mask-selection-is-not-showing-o
+  product_id: adobe-premiere-pro
+  update_version: '27.0'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/text-box-selection-and-mask-selection-is-not-showing-on-premiere-pro-bug-1661684
+  parent_title: Text box selection and Mask selection is not showing on Premiere Pro  bug
+  report_title: Text box selection and Mask selection is not showing on Premiere Pro  bug
+  report_text_excerpt: '...completo) File Standard Caminho do arquivo: C:\Users\Public\Documents\Adobe\Premiere Pro\27.0\Sample Media\Sample Media Clip 9.mp4 Tipo: Filme MPEG Tamanho do arquivo: 5,46 MB Tamanho da imagem: 1920 x 1080 Tipo de campo: Sem campos (Progressive Scan) Taxa de quadros:...'
+  captured_at: '2026-12-28T06:49:54Z'
+  source_date: '2026-12-28'
+  target_release_date: '2026-11-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '27.0'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: media decode or audio/video issue
+  workflow_area: media playback
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 327d89a2239334dbe03bd6b3100a53e6deced828e4c93db9179c3866ebe4a467
+  title_dedup_sha256: 28b6d6a02fad1f8cbcf91bcda33bc51dfd15ba7d5ebc7e81d6335264c4d3774c
+  issue_bucket: media decode or audio/video issue
+  facts_rule_version: v1

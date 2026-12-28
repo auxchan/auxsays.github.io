@@ -24981,7 +24981,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -24991,7 +24991,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25001,7 +25001,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25011,7 +25011,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25021,7 +25021,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25031,7 +25031,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25041,7 +25041,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25051,7 +25051,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25061,7 +25061,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21223
   target_build: ''
@@ -25071,7 +25071,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21265
   target_build: ''
@@ -25081,7 +25081,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21265
   target_build: ''
@@ -25091,7 +25091,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21265
   target_build: ''
@@ -25101,7 +25101,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25111,7 +25111,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25121,7 +25121,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25131,7 +25131,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25141,7 +25141,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25151,7 +25151,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25161,7 +25161,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25171,7 +25171,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 25.001.21288
   target_build: ''
@@ -25181,7 +25181,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21346
   target_build: ''
@@ -25191,7 +25191,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21346
   target_build: ''
@@ -25201,7 +25201,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.001.21367
   target_build: ''
@@ -26141,7 +26141,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26151,7 +26151,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26161,7 +26161,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26171,7 +26171,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26181,7 +26181,7 @@ rejections:
   reason: wrong_product
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26201,7 +26201,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26211,7 +26211,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26221,7 +26221,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26231,7 +26231,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26241,7 +26241,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26251,7 +26251,17 @@ rejections:
   reason: wrong_product
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
+- product_id: adobe-acrobat-pro
+  update_version: 26.002.21901
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/disable-edit-pdf-popup-in-acrobat-pro-for-macos-1641711
+  reason: not_a_real_issue_report
+  run_id: 52238263294-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26261,7 +26271,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26271,7 +26281,7 @@ rejections:
   reason: wrong_product
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26281,7 +26291,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26291,7 +26301,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21901
   target_build: ''
@@ -26301,7 +26311,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.002.21931
   target_build: ''
@@ -26771,7 +26781,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -26841,7 +26851,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -26851,7 +26861,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -27011,7 +27021,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50880192549-1
   first_seen: '2026-12-21'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -55101,7 +55111,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21677
   target_build: ''
@@ -55111,7 +55121,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21677
   target_build: ''
@@ -55121,7 +55131,7 @@ rejections:
   reason: wrong_product
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21677
   target_build: ''
@@ -55131,7 +55141,7 @@ rejections:
   reason: wrong_product
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21677
   target_build: ''
@@ -55141,7 +55151,7 @@ rejections:
   reason: wrong_product
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21677
   target_build: ''
@@ -55151,7 +55161,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21677
   target_build: ''
@@ -55161,7 +55171,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50253903268-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55171,7 +55181,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55181,7 +55191,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55191,7 +55201,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55201,7 +55211,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55211,7 +55221,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55221,7 +55231,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55231,7 +55241,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55241,7 +55251,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55251,7 +55261,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55261,7 +55271,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55271,7 +55281,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55281,7 +55291,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55291,7 +55301,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55301,7 +55311,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21691
   target_build: ''
@@ -55311,7 +55321,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21745
   target_build: ''
@@ -55321,7 +55331,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21745
   target_build: ''
@@ -55331,7 +55341,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21745
   target_build: ''
@@ -55341,7 +55351,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21745
   target_build: ''
@@ -55351,7 +55361,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55361,7 +55371,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55371,7 +55381,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55381,7 +55391,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55391,7 +55401,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55401,7 +55411,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55411,7 +55421,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55421,7 +55431,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21771
   target_build: ''
@@ -55431,7 +55441,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55441,7 +55451,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55451,7 +55461,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
+- product_id: adobe-acrobat-reader
+  update_version: 26.001.21789
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/problemas-com-win11-e-adobe-v26-0001-assinatura-digital-1636897
+  reason: missing_product_attribution
+  run_id: 52238263294-1
+  first_seen: '2026-12-28'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55461,7 +55481,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55471,7 +55491,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55481,7 +55501,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55491,7 +55511,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55501,7 +55521,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55511,7 +55531,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55521,7 +55541,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55531,7 +55551,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.001.21789
   target_build: ''
@@ -55541,7 +55561,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.21869
   target_build: ''
@@ -55551,7 +55571,7 @@ rejections:
   reason: wrong_product
   run_id: 50202950492-1
   first_seen: '2026-12-18'
-  last_seen: '2026-12-18'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.21900
   target_build: ''
@@ -56341,7 +56361,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -56391,7 +56411,7 @@ rejections:
   reason: wrong_product
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -56411,7 +56431,7 @@ rejections:
   reason: wrong_product
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -56431,7 +56451,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -56491,7 +56511,7 @@ rejections:
   reason: wrong_product
   run_id: 49237548668-1
   first_seen: '2026-12-14'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -56551,7 +56571,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -56601,7 +56621,7 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -56691,7 +56711,7 @@ rejections:
   reason: wrong_product
   run_id: 50880192549-1
   first_seen: '2026-12-21'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -56741,7 +56761,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-21'
+  last_seen: '2026-12-28'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
