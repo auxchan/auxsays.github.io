@@ -179050,3 +179050,1631 @@ evidence:
   title_dedup_sha256: 28b6d6a02fad1f8cbcf91bcda33bc51dfd15ba7d5ebc7e81d6335264c4d3774c
   issue_bucket: media decode or audio/video issue
   facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: I cannot access Teams outside school - Microsoft Q&A
+  report_text_excerpt: I cannot access Teams outside school I receive connection errors when trying to access Teams from my home networks. The issue affects both desktop and mobile devices. I need to do my assignment.
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: d581550f3ddcd00061a4e7b4f630406e7b23a83fb24c617b4053ce137ee81b5d
+  title_dedup_sha256: 69cc5bda3bbfa0c93212dda83170d49759a524713fabaf1341a3fff49e30c98b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6113353-i-cannot-access-teams-outside-school-a
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113353/i-cannot-access-teams-outside-school#answer-13110541
+  parent_title: I cannot access Teams outside school - Microsoft Q&A
+  report_title: ''
+  report_text_excerpt: Dear Mia Susan, If Microsoft Teams works at school but shows connection errors on both your desktop and mobile devices at home, the issue may be related to your school's network access restrictions, your home internet connection, or your school account settings. First of all,...
+  captured_at: '2026-12-28T15:31:25Z'
+  source_date: '2026-12-27T15:26:01.8433333+00:00'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: reply_segment_not_counted_v1
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 58953acd6c555171893859a2c77c02b139b85fb5e8cf75cd610cbd793092dbb2
+  title_dedup_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6113169-question-6113169
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113169/request-to-review-a-deleted-answer
+  parent_title: Request to review a deleted answer - Microsoft Q&A
+  report_title: Request to review a deleted answer - Microsoft Q&A
+  report_text_excerpt: Request to review a deleted answer - Microsoft Q&A Hello, My answer was removed for a Code of Conduct violation, but the notice does not identify the specific issue. Could a moderator please review it and explain what needs to be corrected? The answer described a repair...
+  captured_at: '2026-12-28T15:42:46Z'
+  source_date: '2026-12-27'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 1be336bd29fbaf47e7c5c2ccbfb5c238c0b65fe5e3e8defbbfcea2f7afd32bb3
+  title_dedup_sha256: cc4300b7d86f6a4394ccfdac5522cc398063a8134c368f905017421f5e8d4088
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6113414-question-6113414
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113414/windows-11-26300-10253-dism-error-0x800f0915-smbdi
+  parent_title: 'Windows 11 26300.10253: DISM error 0x800f0915, smbdirect.sys payload missing - Microsoft Q&A'
+  report_title: 'Windows 11 26300.10253: DISM error 0x800f0915, smbdirect.sys payload missing - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11 26300.10253: DISM error 0x800f0915, smbdirect.sys payload missing - Microsoft Q&A Hello, I''m on Windows 11, OS build 26300.10253 (DISM version 10.0.26100.10068). DISM /Online /Cleanup-Image /RestoreHealth fails with error 0x800f0915. CBS.log shows: (p) CSI Payload...'
+  captured_at: '2026-12-28T15:42:46Z'
+  source_date: '2026-12-28'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 4e212d3735a9b6527bd81a86cdcca2a7767e4615030d6be03dd6ff5677257ad0
+  title_dedup_sha256: cab061d1756e1c9155f5992860c473f914669059c2e532e4f14d0e2b786f9553
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6113354-question-6113354
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113354/how-can-unreal-engine-generate-and-immediately-loa
+  parent_title: How can Unreal Engine generate and immediately load local build DLLs with Windows 11 Smart App Control enabled? - Microsoft Q&A
+  report_title: How can Unreal Engine generate and immediately load local build DLLs with Windows 11 Smart App Control enabled? - Microsoft Q&A
+  report_text_excerpt: How can Unreal Engine generate and immediately load local build DLLs with Windows 11 Smart App Control enabled? - Microsoft Q&A We are developing a Win64 C++ game using Unreal Engine 5.9.0 on Windows 11 (build 26300.10251 at the time of the first failures). Smart App Control...
+  captured_at: '2026-12-28T15:43:35Z'
+  source_date: '2026-12-28'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 935ede1d37d484c57d8bed0bf0f2e48c3c485048586ace01a537ef929c6d408d
+  title_dedup_sha256: b93c19a47c187dbf00bb3a5dc1f425ed4560a3a7b373169791b0bd6726e9cbba
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640428
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640428
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 3060 Laptop GPU idle stuck P0 at 32-35W, memory clock maxed 7001 MHz, graphics 1027-1425 MHz, 0 percent utilization, 0 MiB GPU memory used, no compute apps, display inactive, Idle Active in nvidia-smi, driver 621.47, ASUS TUF Dash F15, Standard GPU mode, Balanced power....
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-28T07:32:37Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...mory used, no compute apps, display inactive, Idle Active in nvidia-smi, driver 621.47, ASUS TUF Dash F15, Standard GPU mode, Balanced power. Fans ramp at desktop idl...'
+  excerpt_norm_sha256: 983a54927fd30860d6db098abc08e9fb7a3660bd27ac87de96cb359d003ffe10
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640411
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640411
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: who know the new christmas driver when coming?621.47 is terrible
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-28T04:13:48Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: who know the new christmas driver when coming?621.47 is terrible
+  excerpt_norm_sha256: 423b19b04f3016784d242dce93e8ca15de6cffa9828abd6fa872bce75b78c38a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640410
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640410
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: 4060Ti, 8GB RAM, Windows 11. After updating to 621.47 I get intermittent black screen flashes (screen goes black for ~1 second then recovers) in Diablo IV and Path of Exile 2, plus random stuttering. No Display/nvlddmkm events in Event Viewer. Roll back to 621.40...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-28T03:40:32Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'GPU: 4060Ti, 8GB RAM, Windows 11. After updating to 621.47 I get intermittent black screen flashes (screen goes black for ~1 second then r...'
+  excerpt_norm_sha256: 9dd01c987c917bc81a5b0d530817fbfb16816a8aef1c09358c4803764a2059e6
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640370
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640370
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 5090 – Black screens, system restarts and VIDEO_TDR_TIMEOUT_DETECTED after updating to driver 621.47 I’ve been experiencing similar stability issues with my RTX 5090 and wanted to share my experience. My PC is relatively new and was built in October 2026. From October...
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T17:30:21Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_conflicts_with_thread
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...creens, system restarts and VIDEO_TDR_TIMEOUT_DETECTED after updating to driver 621.47 I’ve been experiencing similar stability issues with my RTX 5090 and wanted to...'
+  excerpt_norm_sha256: 8e70ae124f7ee96e8c47c3bd6df7eb958d91f9022f2481f94239c718e7673cb3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640363
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640363
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Forza Horizon 4 has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060. Windows 11, CPU, AMD Ryzen 5600x, HDMI display at 1440p
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:57:58Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: Forza Horizon 4 has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060...
+  excerpt_norm_sha256: e01a6d2d3db866fbcce5947edc50db935896fab2427b9bfd719f4fce9bc37c90
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640362
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...10251 (hardware-accelerated GPU scheduling on) * Driver Regression: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3640410
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640410
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: 4060Ti, 8GB RAM, Windows 11. After updating to 621.47 I get intermittent black screen flashes (screen goes black for ~1 second then recovers) in Diablo IV and Path of Exile 2, plus random stuttering. No Display/nvlddmkm events in Event Viewer. Roll back to 621.40...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-28T03:40:32Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...lus random stuttering. No Display/nvlddmkm events in Event Viewer. Roll back to 621.40 completely fixed all issues. Please address in the next release.'
+  excerpt_norm_sha256: 9dd01c987c917bc81a5b0d530817fbfb16816a8aef1c09358c4803764a2059e6
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-14-nvidia-forum-comment-3640362
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version. * Affected Applications/Games: Neit...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3640468
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640468
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: COD MW 4 stuttering on Asus 5090 , 9800x3d Rollback to 621.01 no issues.
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-28T14:48:48Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: COD MW 4 stuttering on Asus 5090 , 9800x3d Rollback to 621.01 no issues.
+  excerpt_norm_sha256: 678385ec1d99d5d0c38c6ffd8629a0fb25e1c52c5a521379aa2b2dff68428390
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3640362
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version. * Affected Applications/...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640370
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640370
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 5090 – Black screens, system restarts and VIDEO_TDR_TIMEOUT_DETECTED after updating to driver 621.47 I’ve been experiencing similar stability issues with my RTX 5090 and wanted to share my experience. My PC is relatively new and was built in October 2026. From October...
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T17:30:21Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...moved the NVIDIA driver using DDU in Safe Mode and rolled back to Studio Driver 617.42. Results after rolling back: System stability improved noticeably. I was able...'
+  excerpt_norm_sha256: 8e70ae124f7ee96e8c47c3bd6df7eb958d91f9022f2481f94239c718e7673cb3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640363
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640363
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Forza Horizon 4 has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060. Windows 11, CPU, AMD Ryzen 5600x, HDMI display at 1440p
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:57:58Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060. Windows 11, CPU, AMD R...'
+  excerpt_norm_sha256: e01a6d2d3db866fbcce5947edc50db935896fab2427b9bfd719f4fce9bc37c90
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640362
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ession: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version. * Affected Appli...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-14-nvidia-forum-comment-3640362
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-09-22'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.14'
+  matched_field: report_text
+  matched_context: '...ver Regression: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version. * Affect...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640355
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640355
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: This is a known problem that many people have had for months now. I have the exact same issue and rolling back to 610.88 fixes it. For you its benq, for me its my spectrum 4k 144 hz monitor. It works on other monitors, but i still get TDR errors everytime windows comes back...
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T13:42:52Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...people have had for months now. I have the exact same issue and rolling back to 610.88 fixes it. For you its benq, for me its my spectrum 4k 144 hz monitor. It works...'
+  excerpt_norm_sha256: 42f6969299d47e64343f0cb2efdfabb9ed7078c8f79ee4040967e3de0ab86848
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-62-nvidia-forum-comment-3640362
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:03:53Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: '...) * Driver Regression: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version....'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640428
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640428
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 3060 Laptop GPU idle stuck P0 at 32-35W, memory clock maxed 7001 MHz, graphics 1027-1425 MHz, 0 percent utilization, 0 MiB GPU memory used, no compute apps, display inactive, Idle Active in nvidia-smi, driver 621.47, ASUS TUF Dash F15, Standard GPU mode, Balanced power....
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-28T07:32:37Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...mory used, no compute apps, display inactive, Idle Active in nvidia-smi, driver 621.47, ASUS TUF Dash F15, Standard GPU mode, Balanced power. Fans ramp at desktop idl...'
+  excerpt_norm_sha256: 983a54927fd30860d6db098abc08e9fb7a3660bd27ac87de96cb359d003ffe10
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640411
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640411
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: who know the new christmas driver when coming?621.47 is terrible
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-28T04:13:48Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: who know the new christmas driver when coming?621.47 is terrible
+  excerpt_norm_sha256: 423b19b04f3016784d242dce93e8ca15de6cffa9828abd6fa872bce75b78c38a
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640410
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640410
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: 4060Ti, 8GB RAM, Windows 11. After updating to 621.47 I get intermittent black screen flashes (screen goes black for ~1 second then recovers) in Diablo IV and Path of Exile 2, plus random stuttering. No Display/nvlddmkm events in Event Viewer. Roll back to 621.40...'
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-28T03:40:32Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'GPU: 4060Ti, 8GB RAM, Windows 11. After updating to 621.47 I get intermittent black screen flashes (screen goes black for ~1 second then r...'
+  excerpt_norm_sha256: 9dd01c987c917bc81a5b0d530817fbfb16816a8aef1c09358c4803764a2059e6
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640370
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640370
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 5090 – Black screens, system restarts and VIDEO_TDR_TIMEOUT_DETECTED after updating to driver 621.47 I’ve been experiencing similar stability issues with my RTX 5090 and wanted to share my experience. My PC is relatively new and was built in October 2026. From October...
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T17:30:21Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_conflicts_with_thread
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...creens, system restarts and VIDEO_TDR_TIMEOUT_DETECTED after updating to driver 621.47 I’ve been experiencing similar stability issues with my RTX 5090 and wanted to...'
+  excerpt_norm_sha256: 8e70ae124f7ee96e8c47c3bd6df7eb958d91f9022f2481f94239c718e7673cb3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640363
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640363
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Forza Horizon 4 has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060. Windows 11, CPU, AMD Ryzen 5600x, HDMI display at 1440p
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T15:57:58Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: Forza Horizon 4 has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060...
+  excerpt_norm_sha256: e01a6d2d3db866fbcce5947edc50db935896fab2427b9bfd719f4fce9bc37c90
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640362
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...10251 (hardware-accelerated GPU scheduling on) * Driver Regression: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3640410
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640410
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'GPU: 4060Ti, 8GB RAM, Windows 11. After updating to 621.47 I get intermittent black screen flashes (screen goes black for ~1 second then recovers) in Diablo IV and Path of Exile 2, plus random stuttering. No Display/nvlddmkm events in Event Viewer. Roll back to 621.40...'
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-28T03:40:32Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...lus random stuttering. No Display/nvlddmkm events in Event Viewer. Roll back to 621.40 completely fixed all issues. Please address in the next release.'
+  excerpt_norm_sha256: 9dd01c987c917bc81a5b0d530817fbfb16816a8aef1c09358c4803764a2059e6
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-14-nvidia-forum-comment-3640362
+  product_id: nvidia-studio-driver
+  update_version: '621.14'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-11-04'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.14'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.14'
+  matched_field: report_text
+  matched_context: '...621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version. * Affected Applications/Games: Neit...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640370
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640370
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: RTX 5090 – Black screens, system restarts and VIDEO_TDR_TIMEOUT_DETECTED after updating to driver 621.47 I’ve been experiencing similar stability issues with my RTX 5090 and wanted to share my experience. My PC is relatively new and was built in October 2026. From October...
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T17:30:21Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...moved the NVIDIA driver using DDU in Safe Mode and rolled back to Studio Driver 617.42. Results after rolling back: System stability improved noticeably. I was able...'
+  excerpt_norm_sha256: 8e70ae124f7ee96e8c47c3bd6df7eb958d91f9022f2481f94239c718e7673cb3
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640363
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640363
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: Forza Horizon 4 has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060. Windows 11, CPU, AMD Ryzen 5600x, HDMI display at 1440p
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T15:57:58Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: black screen or display loss
+  workflow_area: display output
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...has black screen and glitches when trying to play with 621.47. Rolled back to 617.42 Working ok at the moment on that driver. Using RTX 3060. Windows 11, CPU, AMD R...'
+  excerpt_norm_sha256: e01a6d2d3db866fbcce5947edc50db935896fab2427b9bfd719f4fce9bc37c90
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: black screen or display loss
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640362
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ession: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version. * Affected Appli...'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640355
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640355
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: This is a known problem that many people have had for months now. I have the exact same issue and rolling back to 610.88 fixes it. For you its benq, for me its my spectrum 4k 144 hz monitor. It works on other monitors, but i still get TDR errors everytime windows comes back...
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T13:42:52Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...people have had for months now. I have the exact same issue and rolling back to 610.88 fixes it. For you its benq, for me its my spectrum 4k 144 hz monitor. It works...'
+  excerpt_norm_sha256: 42f6969299d47e64343f0cb2efdfabb9ed7078c8f79ee4040967e3de0ab86848
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-62-nvidia-forum-comment-3640362
+  product_id: nvidia-studio-driver
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640362
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '* GPU: ASUS GeForce RTX 5090 * CPU: AMD Ryzen 7 9800X3D (64 GB RAM, ASUS TUF GAMING X870-PLUS WIFI, BIOS 1805) * Display Configuration: - Innoview monitor, 2560x1600 at 60 Hz, HDMI - LG TV [model], HDMI - Pimax Dream Air VR headset, 90 Hz, 3120x2620 per eye, [DisplayPort?] *...'
+  captured_at: '2026-12-28T16:05:04Z'
+  source_date: '2026-12-27T15:45:55Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: '...) * Driver Regression: Not new to 621.47. The same bluescreen also happened on 610.62, 617.14, 617.42, 621.01 and 621.14. I don''t have a known good driver version....'
+  excerpt_norm_sha256: 82adf254dfa03d4905980c57905597d4d296d9b1c06b964294afee63f7c2b8a1
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
