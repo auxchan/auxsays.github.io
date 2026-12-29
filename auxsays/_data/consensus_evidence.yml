@@ -180804,3 +180804,662 @@ evidence:
   title_dedup_sha256: b87d93f69df8239a2b440415c0a70c3f6d0b462330d2552bfc991f6acfeeb77f
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: acrobat-21-001-20150-adobe-community-bug-report-https-community-adobe-com-questions-9-cannot-open-pdf-s-from-the-command-line-if-the-filepath-is
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20150
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/cannot-open-pdf-s-from-the-command-line-if-the-filepath-is-an-url-1263777
+  parent_title: Cannot open PDF's from the command line if the filepath is an URL
+  report_title: Cannot open PDF's from the command line if the filepath is an URL
+  report_text_excerpt: '...seems like the CLI-argument way does not operate the same as the File > Open... menu. Is there some argument I''m missing or is it simply not possible to open an URL with Acrobat from the CLI? We''re using Adobe Acrobat Pro DC | Continuous Release version 2021.001.20150'
+  captured_at: '2026-12-29T19:16:14Z'
+  source_date: '2021-09-27'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20150
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: unknown
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 106083d09ccbb204403479cfdc4b49143c1e24e9711839c32b06ab1c20a8c00b
+  title_dedup_sha256: 2f16c6b731fe76b86dbdba0e4814d805684b32c659f0d745280e5355e1d3d7a2
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: acrobat-21-001-20150-adobe-community-bug-report-https-community-adobe-com-questions-9-adobe-acrobat-pro-dc-latest-update-1258997
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20150
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-pro-dc-latest-update-1258997
+  parent_title: Adobe Acrobat Pro DC  Latest update
+  report_title: Adobe Acrobat Pro DC  Latest update
+  report_text_excerpt: Adobe Acrobat Pro DC Latest update Having applied the latest update downloaded a few minutes ago, (2021.001.20150) I find that when I try to recognize text I receive an error message which starts:- The procedure entry point ?SetDeskewOptions@CPageRecognition@IDRS... could not...
+  captured_at: '2026-12-29T19:16:14Z'
+  source_date: '2021-04-22'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20150
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat pro
+  applicability: adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: install/update failure
+  workflow_area: deployment
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 6d52073dd99638543fda2c8201f943f92be75eda5c3f3706eddffceaad3ec728
+  title_dedup_sha256: b4fae52490be868f50d2c5ddb21f034141b2a17af691aede13b5fb4939b41442
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20149-adobe-community-bug-report-https-community-adobe-com-questions-9-prep-forms-crashes-adobe-dc-1258946
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20149
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/prep-forms-crashes-adobe-dc-1258946
+  parent_title: Prep Forms Crashes Adobe DC
+  report_title: Prep Forms Crashes Adobe DC
+  report_text_excerpt: '...clientVersion="4.7.0" applicationName="Adobe Acrobat" applicationVersion="21.001.20149" build="0" source="Windows-Client" crashType="n/a"> <time year="2021" month="4" day="21" hour="11" minute="30" second="32" timeoffset="-420" timezone="Mountain Daylight...'
+  captured_at: '2026-12-29T19:16:14Z'
+  source_date: '2021-04-21'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20149
+  match_basis: exact_version_text
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or launch failure
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: ec5a39ebf62edd967fe91d9313c2b890c3d36bca97d4df2f120fa6e4e1120f25
+  title_dedup_sha256: 3ee72aed19a6e90a277adb83ca3323b46ea8f1d60dcd7e672aa15de8616f11ba
+  issue_bucket: crash or launch failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20149-adobe-community-bug-report-https-community-adobe-com-questions-9-unable-to-create-pdf-from-scanner-1258821
+  product_id: adobe-acrobat-pro
+  update_version: 21.001.20149
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/unable-to-create-pdf-from-scanner-1258821
+  parent_title: Unable to create PDF from scanner
+  report_title: Unable to create PDF from scanner
+  report_text_excerpt: '...from Help > Repare installation but it didn''t fix the issue. My printer works nice so the issue comes from Adobe Acrobat. I''m running version 2021.001.20149 (last one available) and yes my printer is well connected to my computer and is turned on. Can you please help me fix...'
+  captured_at: '2026-12-29T19:16:14Z'
+  source_date: '2021-04-18'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20149
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat (shared DC build)
+  applicability: adobe-acrobat-reader,adobe-acrobat-pro
+  counted: true
+  exclusion_reason: null
+  issue_theme: printing regression
+  workflow_area: printing
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 83a6ddce3d9ec1268687bc373a21c90da9d252bb505b93494489b76ad1b4a9b0
+  title_dedup_sha256: bb9e8343878fe991cd4568022a5d901baf9ce7b45bd94d257c56b907232cb035
+  issue_bucket: printing regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20150-adobe-community-bug-report-https-community-adobe-com-questions-12-failed-to-sign-documents-in-adobe-reader-dc-using-digital
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20150
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/failed-to-sign-documents-in-adobe-reader-dc-using-digital-certificate-1523622
+  parent_title: Failed to sign documents in Adobe Reader DC using digital certificate.
+  report_title: Failed to sign documents in Adobe Reader DC using digital certificate.
+  report_text_excerpt: '...document (from the 2nd doctor) was correctly digitally signed even without put her token. What could have happened? These are the versions of my ARDC: Continuous release version: 2021.001.20150 File version: 21.001.20150.39313 AGM version: 4.030.00106 CoolType version:...'
+  captured_at: '2026-12-29T19:30:47Z'
+  source_date: '2021-05-04'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 2021.001.20150
+  match_basis: exact_version_alias
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: signing/certificate failure
+  workflow_area: e-signatures
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4e18405ae123dfa8d55e68911f5bec6b271e8069ef314d6d24bbcfe9b0333c08
+  title_dedup_sha256: 410638f436a0c9030f357fb649a0afedfbbca658b18dda402e93afd01359ce53
+  issue_bucket: signing/certificate failure
+  facts_rule_version: v1
+- id: acrobat-21-001-20149-adobe-community-bug-report-https-community-adobe-com-questions-9-garbled-text-on-pdfs-1258964
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20149
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-9/garbled-text-on-pdfs-1258964
+  parent_title: Garbled Text on PDFs
+  report_title: Garbled Text on PDFs
+  report_text_excerpt: Garbled Text on PDFs Hi Guys, We have an issue with a couple of our computers, that we can't seem to replicate on other PCs with the same version of Adobe Reader DC (21.001.20149). When opening some files, we have completely garbled text. We are able to open the same PDFs in...
+  captured_at: '2026-12-29T19:30:47Z'
+  source_date: '2021-04-22'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20149
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: PDF rendering regression
+  workflow_area: PDF rendering
+  platform: unknown
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 4a2d0ab1b065377860a6aac7cbdeaa687330df395cebae404599db07d9d36528
+  title_dedup_sha256: eb1faed404b51c8c521be56baf810b11bb3d983e5bcc4afa8aa14944b709d9c7
+  issue_bucket: pdf rendering regression
+  facts_rule_version: v1
+- id: acrobat-21-001-20149-adobe-community-bug-report-https-community-adobe-com-questions-12-problems-with-adobe-acrobat-reader-dc-21-001-20149-update
+  product_id: adobe-acrobat-reader
+  update_version: 21.001.20149
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community
+  source_url: https://community.adobe.com/questions-12/problems-with-adobe-acrobat-reader-dc-21-001-20149-update-patch-1523520
+  parent_title: Problems with Adobe Acrobat Reader DC (21.001.20149) update / patch
+  report_title: Problems with Adobe Acrobat Reader DC (21.001.20149) update / patch
+  report_text_excerpt: Problems with Adobe Acrobat Reader DC (21.001.20149) update / patch In the version of Adobe Acrobat Reader DC (2021.1.20135) can be activated at Adobe his account yet. This no longer works with Adobe Acrobat Reader DC (21.001.20149) and other updates by Adobe Acrobat Reader DC...
+  captured_at: '2026-12-29T19:30:47Z'
+  source_date: '2021-04-22'
+  target_release_date: '2021-04-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 21.001.20149
+  match_basis: exact_version_text
+  matched_product_alias: acrobat reader
+  applicability: adobe-acrobat-reader
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified Acrobat issue
+  workflow_area: Acrobat workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 5931cc5109d650d2e2fb4fd936db91cb507fbe288283eca9155646518b57a31b
+  title_dedup_sha256: 3799c863c3d7648e73fe9e03a5182f5831cd328da4b7c9f12c210ced318df26d
+  issue_bucket: unspecified acrobat issue
+  facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18744
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18744
+  parent_title: Audio that starts after the first video frame is played too early
+  report_title: Audio that starts after the first video frame is played too early
+  report_text_excerpt: 'Audio that starts after the first video frame is played too early ### Custom Node Testing - [x] I have tried disabling custom nodes and the issue persists (see [how to disable custom nodes](https://docs.comfy.org/troubleshooting/custom-node-issues#step-1%3A-test-with-all-...'
+  captured_at: '2026-12-29T19:56:21Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)] [INFO] ComfyUI version: 0.50.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.45 [INFO] S...'
+  excerpt_norm_sha256: 837c84f4a144cd581b8326289aa3cd0b525345851394ca361d8db18cb1a7fddd
+  title_dedup_sha256: 80b46221ebd73c973690ecdc83aec3618f6f3e898fa80407de2a20e57d9629fd
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6114100-question-6114100
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6114100/critical-windows-11-file-history-silently-fails-wh
+  parent_title: 'CRITICAL: Windows 11 File History silently fails while reporting successful backups. Microsoft acknowledged backup issues in September. It is now the end of December 2026. - Microsoft Q&A'
+  report_title: 'CRITICAL: Windows 11 File History silently fails while reporting successful backups. Microsoft acknowledged backup issues in September. It is now the end of December 2026. - Microsoft Q&A'
+  report_text_excerpt: 'CRITICAL: Windows 11 File History silently fails while reporting successful backups. Microsoft acknowledged backup issues in September. It is now the end of December 2026. - Microsoft Q&A It is December 28, 2026, and I am still experiencing a serious File History failure...'
+  captured_at: '2026-12-29T20:09:32Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: e956012c12d87344a2ea9af26adc8ad12e7f53657875cdc9dedfd03877f87688
+  title_dedup_sha256: 260aff504c1c189052ba6fa75c45a23228a8db41f7b8e71d402046bc7d6fc8ba
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6114242-question-6114242
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6114242/windows-11-26h2-windows-backup-shows-settings-part
+  parent_title: 'Windows 11 26H2: Windows Backup shows "Settings partially backed up" – UserSettingsBackup-Orchestrator error 0x800704C7 - Microsoft Q&A'
+  report_title: 'Windows 11 26H2: Windows Backup shows "Settings partially backed up" – UserSettingsBackup-Orchestrator error 0x800704C7 - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11 26H2: Windows Backup shows "Settings partially backed up" – UserSettingsBackup-Orchestrator error 0x800704C7 - Microsoft Q&A Hello, I am experiencing a persistent issue with Windows Backup on Windows 11 Pro 26H2. Windows Backup reports "Settings partially backed up"...'
+  captured_at: '2026-12-29T20:09:32Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 75a1ec1c0cde1ad5ff9d3a122f4ff225ca2db0bb4267fc255b618f793b16ad13
+  title_dedup_sha256: 6e2e61e319b85cf7f1b958c9d3fb1aceec6bbf1a81f737758becc4d201652454
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6113781-question-6113781
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6113781/windows-10-11-update-file-history-issue
+  parent_title: Windows 10/11 Update File History issue - Microsoft Q&A
+  report_title: Windows 10/11 Update File History issue - Microsoft Q&A
+  report_text_excerpt: 'Windows 10/11 Update File History issue - Microsoft Q&A Desktop System Specifications: Device: Aspire M1935, Windows 10 Home CPU: Intel(R) Core(TM) i5-3350P CPU @ 3.10GHz 3.10 GHz OS Build: 19045.7943 and 19044.7943 Laptop System Specifications: Device: Acer Nitro 5...'
+  captured_at: '2026-12-29T20:14:17Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-10-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.9818'
+  match_basis: exact_os_build
+  matched_os_build: '26300.9818'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: display regression
+  workflow_area: display / graphics
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.9818'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 15c468fd8847e0fbfe27a610a756b8c1779c7ab9420b135a3f29b6fa27988b7b
+  title_dedup_sha256: b919b49675c30c9aab4a3878939225b28155a1cf2294705106cb2aaed16bbe56
+  issue_bucket: display regression
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640590
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640590
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Laptop Model: Lenovo Legion Pro 5 16IAX10 GPU: NVIDIA GeForce RTX 5070 Laptop GPU Driver Version: 621.47 OS: Windows 11 pro Issue Description: While gaming (specifically in Call of Duty or Roblox), the framerate runs smoothly at high FPS, but every few minutes it suddenly...'
+  captured_at: '2026-12-29T20:30:20Z'
+  source_date: '2026-12-29T18:59:56Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...vo Legion Pro 5 16IAX10 GPU: NVIDIA GeForce RTX 5070 Laptop GPU Driver Version: 621.47 OS: Windows 11 pro Issue Description: While gaming (specifically in Call of Du...'
+  excerpt_norm_sha256: eda50825fee5aedd43933659b2953f7794f888ca66c5b20ca867d6c647c2f2a4
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640510
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:30:20Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: notebook_driver_not_tracked
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: nvidia_forum_default_views
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...ix. SYSTEM Lenovo Legion 83F5, Core Ultra 9 275HX, RTX 5080 Laptop GPU, driver 621.47, Windows 11 26H2 (26300.10253). Samsung Odyssey G40B, 1080p 240 Hz, DisplayPort...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3640510
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:30:20Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-24-nvidia-forum-comment-3640510
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:30:20Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...t streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3640510
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:30:20Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...ung Odyssey G40B, 1080p 240 Hz, DisplayPort over USB-C. Also on 621.40, 621.24, 621.01 and every driver since the laptop was new. The same monitor and cable were fine...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640590
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640590
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Laptop Model: Lenovo Legion Pro 5 16IAX10 GPU: NVIDIA GeForce RTX 5070 Laptop GPU Driver Version: 621.47 OS: Windows 11 pro Issue Description: While gaming (specifically in Call of Duty or Roblox), the framerate runs smoothly at high FPS, but every few minutes it suddenly...'
+  captured_at: '2026-12-29T20:31:35Z'
+  source_date: '2026-12-29T18:59:56Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: performance or stutter
+  workflow_area: performance
+  platform: windows
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...vo Legion Pro 5 16IAX10 GPU: NVIDIA GeForce RTX 5070 Laptop GPU Driver Version: 621.47 OS: Windows 11 pro Issue Description: While gaming (specifically in Call of Du...'
+  excerpt_norm_sha256: eda50825fee5aedd43933659b2953f7794f888ca66c5b20ca867d6c647c2f2a4
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: performance or stutter
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640510
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:31:35Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...ix. SYSTEM Lenovo Legion 83F5, Core Ultra 9 275HX, RTX 5080 Laptop GPU, driver 621.47, Windows 11 26H2 (26300.10253). Samsung Odyssey G40B, 1080p 240 Hz, DisplayPort...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3640510
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:31:35Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-24-nvidia-forum-comment-3640510
+  product_id: nvidia-studio-driver
+  update_version: '621.24'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640510
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Update to my earlier posts about streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets stuck, and I have a workaround. PROBLEM While a D3D11 game runs fullscreen or...'
+  captured_at: '2026-12-29T20:31:35Z'
+  source_date: '2026-12-29T00:09:25Z'
+  target_release_date: '2026-11-12'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.24'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.24'
+  matched_field: report_text
+  matched_context: '...t streams flashing with old frames: 621.40 thread, with an NVIDIA reply: [link] 621.24 thread: [link] I can now reproduce it without a game, I know exactly what gets...'
+  excerpt_norm_sha256: 2946448da251d0a75690feef150d35d057ed3a3801653efc2e1cfcc919641b48
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-obs-forum-thread-197264
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/twitch-bitrate-drops-and-obs-reports-many-dropped-frames.197264/
+  parent_title: Twitch bitrate drops and OBS reports many dropped frames
+  report_title: Twitch bitrate drops and OBS reports many dropped frames
+  report_text_excerpt: Hello, I'm using OBS Studio 33.0.3 on Windows to stream to Twitch. My encoder is NVIDIA NVENC H.264 (CBR, 2-second keyframes). The stream starts near 6000 kbps, then drops to 500-1000 kbps after 10-15 seconds. OBS repo
+  captured_at: '2026-12-29T20:36:03Z'
+  source_date: '2026-12-29'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: a18f353938184fcdfcb1a9fd810fb3694d82f54f12542721023e73dcb9f8fafe
+  title_dedup_sha256: 9f21edfcc5febbcfa917a7039a455c95bd2a3113dcb90838d5f231dd53f94ff5
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
