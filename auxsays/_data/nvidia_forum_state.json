@@ -1,6 +1,6 @@
 {
   "last_cycle": {
-    "at": "2026-12-28T16:03:13Z",
+    "at": "2026-12-29T04:16:04Z",
     "outcome": "ok",
     "requests": 11
   },
@@ -232,38 +232,6 @@
         ]
       ]
     },
-    "590188": {
-      "community_id": 39,
-      "community_slug": "studio-drivers",
-      "coverage": [],
-      "created": 1788183673,
-      "deferred": {
-        "first_deferred_at": "2026-12-28T03:57:29Z",
-        "queued_at": "2026-12-28T03:57:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
-      "first_read_at": "2026-11-22T20:46:43Z",
-      "gap_reasons": [],
-      "last_activity": 1794576341,
-      "last_read_at": "2026-11-22T20:46:43Z",
-      "staff": false,
-      "title": "RTX 50-series + HAGS + Remote Desktop = black screen, dxgkrnl 0x193 LiveKernelEvent (driver 616.56)",
-      "title_versions": [
-        "616.56"
-      ],
-      "total_rows": 2,
-      "window": [
-        [
-          3633707,
-          1794576341
-        ],
-        [
-          3623379,
-          1788342093
-        ]
-      ]
-    },
     "590228": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -330,6 +298,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-29T04:16:04Z",
+        "queued_at": "2026-12-29T04:16:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -448,6 +422,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-29T04:16:04Z",
+        "queued_at": "2026-12-29T04:16:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -528,16 +508,10 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
-      "deferred": {
-        "first_deferred_at": "2026-12-28T03:57:29Z",
-        "queued_at": "2026-12-28T03:57:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
-      "last_activity": 1797543441,
-      "last_read_at": "2026-12-18T02:57:07Z",
+      "last_activity": 1798386262,
+      "last_read_at": "2026-12-29T04:16:32Z",
       "staff": true,
       "title": "GeForce GRD 617.42 Feedback Thread (Released 10/6/26)",
       "title_versions": [
@@ -688,6 +662,12 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-29T04:16:04Z",
+        "queued_at": "2026-12-29T04:16:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1797473960,
@@ -809,6 +789,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2026-12-29T04:16:04Z",
+        "queued_at": "2026-12-29T04:16:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -983,12 +969,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-28T16:03:13Z",
-        "queued_at": "2026-12-28T16:03:13Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1269,16 +1249,10 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-28T16:03:13Z",
-        "queued_at": "2026-12-28T16:03:13Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
-      "last_activity": 1797842147,
-      "last_read_at": "2026-12-21T14:37:31Z",
+      "last_activity": 1798503028,
+      "last_read_at": "2026-12-29T04:16:40Z",
       "staff": true,
       "title": "GeForce GRD 621.40 Feedback Thread (Released 11/24/26)",
       "title_versions": [
@@ -1424,7 +1398,7 @@
         "first_deferred_at": "2026-12-28T16:03:13Z",
         "queued_at": "2026-12-28T16:03:13Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1451,6 +1425,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2026-12-29T04:16:04Z",
+        "queued_at": "2026-12-29T04:16:04Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1798473804,
@@ -1599,7 +1579,7 @@
         "first_deferred_at": "2026-12-28T16:03:13Z",
         "queued_at": "2026-12-28T16:03:13Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1652,12 +1632,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
-      "deferred": {
-        "first_deferred_at": "2026-12-28T03:57:29Z",
-        "queued_at": "2026-12-28T03:57:29Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
@@ -1696,7 +1670,7 @@
         "first_deferred_at": "2026-12-28T16:03:13Z",
         "queued_at": "2026-12-28T16:03:13Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-24T05:17:57Z",
       "gap_reasons": [],

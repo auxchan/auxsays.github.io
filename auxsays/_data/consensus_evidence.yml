@@ -180710,3 +180710,97 @@ evidence:
   title_dedup_sha256: dc45c634d354df95ce9994e33cbffcbfa47ea019b9b05106de4780eca3849ae9
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: comfyui-0-49-0-github-issue-18726
+  product_id: comfyui
+  update_version: 0.49.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18726
+  parent_title: MiniMax H3 keyframe conditioning crashes or silently misaligns after latent resizing (MiniMaxH3LatentUpscaleWithModel)
+  report_title: MiniMax H3 keyframe conditioning crashes or silently misaligns after latent resizing (MiniMaxH3LatentUpscaleWithModel)
+  report_text_excerpt: 'MiniMax H3 keyframe conditioning crashes or silently misaligns after latent resizing (MiniMaxH3LatentUpscaleWithModel) ### Expected Behavior Either reusing keyframe conditioning (`first_frame` / `last_frame` from `MiniMaxH3ImageToVideo` or image guides from...'
+  captured_at: '2026-12-29T03:43:50Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: version_not_core_identity
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.49.0
+  matched_field: report_text
+  matched_context: '...ate grid, silently corrupting spatial alignment. ### Root Cause Verified on `v0.49.0` (`81ede543`) and current `master` (`cf82f2ac98`): - `comfy_extras/nodes_minim...'
+  excerpt_norm_sha256: 4b77267c0c1395fc50ce258db469a9122f3f3ef81005f5636ba442db81e5141f
+  title_dedup_sha256: 87b634b72a33f0919ab1e102b49de1fed63f3887d6f3f5155b594f21c4ec813c
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640361
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/?comment=3640361
+  parent_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_text_excerpt: 'Same crash here on an RTX 5090, and it still happens on 621.47: 0x139, Arg1 = 3, 0x139_3_CORRUPT_LIST_ENTRY_nvlddmkm. - 621.47: nt!ExInterlockedRemoveHeadList+0x9e'
+  captured_at: '2026-12-29T04:16:44Z'
+  source_date: '2026-12-27T15:44:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Same crash here on an RTX 5090, and it still happens on 621.47: 0x139, Arg1 = 3, 0x139_3_CORRUPT_LIST_ENTRY_nvlddmkm. - 621.47: nt!ExInterloc...'
+  excerpt_norm_sha256: 3b55cce26683a20b1b94d5b0c6ccb9b7e27a4744b8ab21531379cdf0a5c5ed65
+  title_dedup_sha256: b87d93f69df8239a2b440415c0a70c3f6d0b462330d2552bfc991f6acfeeb77f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640361
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/591391/geforce-grd-61742-feedback-thread-released-10626/?comment=3640361
+  parent_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_title: GeForce GRD 617.42 Feedback Thread (Released 10/6/26)
+  report_text_excerpt: 'Same crash here on an RTX 5090, and it still happens on 621.47: 0x139, Arg1 = 3, 0x139_3_CORRUPT_LIST_ENTRY_nvlddmkm. - 621.47: nt!ExInterlockedRemoveHeadList+0x9e'
+  captured_at: '2026-12-29T04:17:40Z'
+  source_date: '2026-12-27T15:44:22Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: 'Same crash here on an RTX 5090, and it still happens on 621.47: 0x139, Arg1 = 3, 0x139_3_CORRUPT_LIST_ENTRY_nvlddmkm. - 621.47: nt!ExInterloc...'
+  excerpt_norm_sha256: 3b55cce26683a20b1b94d5b0c6ccb9b7e27a4744b8ab21531379cdf0a5c5ed65
+  title_dedup_sha256: b87d93f69df8239a2b440415c0a70c3f6d0b462330d2552bfc991f6acfeeb77f
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
