@@ -17,8 +17,8 @@ update_version: Test experimental AI models in Figma Make, starting with Gemini 
 update_logo_text: FIG
 update_published_at: '2025-11-18T00:00:00.000Z'
 update_last_checked: '2026-08-03T23:56:32Z'
-source_last_checked: '2026-11-20T10:02:19Z'
-official_body_last_checked: '2026-11-20T10:02:19Z'
+source_last_checked: '2026-12-29T22:25:42Z'
+official_body_last_checked: '2026-12-29T22:25:42Z'
 record_last_updated: '2026-08-03T23:56:32Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -85,6 +85,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-20T10:02:19Z'
+  url: https://www.figma.com/release-notes/?title=test-experimentail-ai-models
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-29T22:25:42Z'
   url: https://www.figma.com/release-notes/?title=test-experimentail-ai-models
   status: captured-from-rss-feed
   body_captured: true
