@@ -17,8 +17,8 @@ update_version: '621.47'
 update_logo_text: GRD
 update_published_at: '2026-12-01T00:00:00Z'
 update_last_checked: '2026-12-02T05:45:45Z'
-source_last_checked: '2026-12-29T06:04:15Z'
-official_body_last_checked: '2026-12-29T06:04:15Z'
+source_last_checked: '2026-12-29T10:00:59Z'
+official_body_last_checked: '2026-12-29T10:00:59Z'
 record_last_updated: '2026-12-26T04:10:36.560657Z'
 patch_file_size: 1.04 GB
 patch_file_size_note: Installer size as NVIDIA lists it for the Windows desktop DCH package.
@@ -109,11 +109,6 @@ official_sources:
   trust_level: official
   extraction_status: linked_not_captured
 official_source_attempts:
-- at: '2026-12-28T05:43:50Z'
-  url: https://www.nvidia.com/en-us/drivers/details/288950/
-  status: captured-from-official-nvidia-driver-listing
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-28T09:27:26Z'
   url: https://www.nvidia.com/en-us/drivers/details/288950/
   status: captured-from-official-nvidia-driver-listing
@@ -130,6 +125,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-29T06:04:15Z'
+  url: https://www.nvidia.com/en-us/drivers/details/288950/
+  status: captured-from-official-nvidia-driver-listing
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-29T10:00:59Z'
   url: https://www.nvidia.com/en-us/drivers/details/288950/
   status: captured-from-official-nvidia-driver-listing
   body_captured: true
