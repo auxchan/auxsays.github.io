@@ -9341,7 +9341,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30539
   target_build: ''
@@ -9351,7 +9351,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30539
   target_build: ''
@@ -9361,7 +9361,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30539
   target_build: ''
@@ -9371,7 +9371,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30539
   target_build: ''
@@ -9381,7 +9381,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30539
   target_build: ''
@@ -9391,7 +9391,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30539
   target_build: ''
@@ -9401,7 +9401,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30574
   target_build: ''
@@ -9411,7 +9411,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30574
   target_build: ''
@@ -9421,7 +9421,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30574
   target_build: ''
@@ -9431,7 +9431,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30574
   target_build: ''
@@ -9441,7 +9441,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30574
   target_build: ''
@@ -9451,7 +9451,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30655
   target_build: ''
@@ -17601,7 +17601,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17611,7 +17611,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17621,7 +17621,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17631,7 +17631,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17641,7 +17641,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17651,7 +17651,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17661,7 +17661,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17671,7 +17671,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17681,7 +17681,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17691,7 +17691,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17701,7 +17701,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17711,7 +17711,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17721,7 +17721,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17731,7 +17731,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17741,7 +17741,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.006.20380
   target_build: ''
@@ -17751,7 +17751,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20421
   target_build: ''
@@ -17961,7 +17961,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -17971,7 +17971,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -17981,7 +17981,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -17991,7 +17991,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18001,7 +18001,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18011,7 +18011,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18021,7 +18021,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18031,7 +18031,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18041,7 +18041,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18051,7 +18051,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18061,7 +18061,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18071,7 +18071,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20458
   target_build: ''
@@ -18081,7 +18081,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18091,7 +18091,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18101,7 +18101,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18111,7 +18111,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18121,7 +18121,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18131,7 +18131,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18141,7 +18141,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18151,7 +18151,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18161,7 +18161,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18171,7 +18171,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18181,7 +18181,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18191,7 +18191,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18201,7 +18201,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18211,7 +18211,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18221,7 +18221,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18231,7 +18231,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18241,7 +18241,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20470
   target_build: ''
@@ -18251,7 +18251,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18261,7 +18261,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18271,7 +18271,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18281,7 +18281,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18291,7 +18291,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18301,7 +18301,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18311,7 +18311,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18321,7 +18321,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18331,7 +18331,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18341,7 +18341,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18351,7 +18351,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18361,7 +18361,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18371,7 +18371,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18381,7 +18381,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18391,7 +18391,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20533
   target_build: ''
@@ -18401,7 +18401,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 23.008.20555
   target_build: ''
@@ -26811,7 +26811,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 51169714210-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22075
   target_build: ''
@@ -27001,7 +27001,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 51169714210-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22110
   target_build: ''
@@ -27161,7 +27161,7 @@ rejections:
   reason: wrong_product
   run_id: 47242221379-1
   first_seen: '2026-12-04'
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -37611,7 +37611,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30680
   target_build: ''
@@ -37621,7 +37621,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30680
   target_build: ''
@@ -37631,7 +37631,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30680
   target_build: ''
@@ -37641,7 +37641,17 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
+- product_id: adobe-acrobat-reader
+  update_version: 20.005.30710
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/cannot-digitally-sign-pdfs-1506513
+  reason: missing_exact_patch_version_match
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30710
   target_build: ''
@@ -37651,7 +37661,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30710
   target_build: ''
@@ -37661,7 +37671,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30710
   target_build: ''
@@ -37671,7 +37681,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30730
   target_build: ''
@@ -49311,7 +49321,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49321,7 +49331,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49331,7 +49341,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49341,7 +49351,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49351,7 +49361,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49361,7 +49371,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49371,7 +49381,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49381,7 +49391,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49391,7 +49401,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49401,7 +49411,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49411,7 +49421,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49421,7 +49431,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49431,7 +49441,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20054
   target_build: ''
@@ -49441,7 +49451,7 @@ rejections:
   reason: wrong_product
   run_id: 50463634599-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49451,7 +49461,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49461,7 +49471,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49471,7 +49481,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49481,7 +49491,7 @@ rejections:
   reason: version_named_but_rollback_target
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49491,7 +49501,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49501,7 +49511,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49511,7 +49521,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49521,7 +49531,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49531,7 +49541,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49541,7 +49551,7 @@ rejections:
   reason: version_named_but_fixed_in_target
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49551,7 +49561,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49561,7 +49571,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49571,7 +49581,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49581,7 +49591,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49591,7 +49601,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20112
   target_build: ''
@@ -49601,7 +49611,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49611,7 +49621,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49621,7 +49631,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49631,7 +49641,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49641,7 +49651,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49651,7 +49661,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49661,7 +49671,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49671,7 +49681,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49681,7 +49691,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49691,7 +49701,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49701,7 +49711,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49711,7 +49721,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20121
   target_build: ''
@@ -49721,7 +49731,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49731,7 +49741,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49741,7 +49751,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49751,7 +49761,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49761,7 +49771,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49771,7 +49781,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49781,7 +49791,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49791,7 +49801,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49801,7 +49811,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49811,7 +49821,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49821,7 +49831,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49831,7 +49841,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49841,7 +49851,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49851,7 +49861,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49861,7 +49871,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49871,7 +49881,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.003.20180
   target_build: ''
@@ -49881,7 +49891,7 @@ rejections:
   reason: wrong_product
   run_id: 50430928618-1
   first_seen: '2026-12-19'
-  last_seen: '2026-12-19'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -56461,7 +56471,7 @@ rejections:
   reason: wrong_product
   run_id: 51169714210-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22075
   target_build: ''
@@ -56691,7 +56701,7 @@ rejections:
   reason: wrong_product
   run_id: 51169714210-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -56901,7 +56911,7 @@ rejections:
   reason: wrong_product
   run_id: 48366934780-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-29'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22110
   target_build: ''
@@ -60647,6 +60657,16 @@ rejections:
   target_build: '22631.7079'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7079'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -60987,6 +61007,16 @@ rejections:
   target_build: '22631.7219'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7219'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -61322,6 +61352,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7376'
@@ -61667,6 +61707,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -62007,6 +62057,16 @@ rejections:
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -62347,6 +62407,16 @@ rejections:
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -62687,6 +62757,16 @@ rejections:
   target_build: '22631.7652'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -63027,6 +63107,16 @@ rejections:
   target_build: '22631.7654'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -63367,6 +63457,16 @@ rejections:
   target_build: '22631.7711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -63707,6 +63807,16 @@ rejections:
   target_build: '22631.7714'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48251726500-1
@@ -64042,6 +64152,16 @@ rejections:
   run_id: 48366934780-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-16'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -64387,6 +64507,16 @@ rejections:
   target_build: '26100.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -64727,6 +64857,16 @@ rejections:
   target_build: '26100.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -65012,6 +65152,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -69217,6 +69367,16 @@ rejections:
   target_build: '26100.8246'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -69557,6 +69717,16 @@ rejections:
   target_build: '26100.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -69892,6 +70062,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8457'
@@ -70237,6 +70417,16 @@ rejections:
   target_build: '26100.8524'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -70572,6 +70762,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8655'
@@ -70917,6 +71117,16 @@ rejections:
   target_build: '26100.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -71257,6 +71467,16 @@ rejections:
   target_build: '26100.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -71592,6 +71812,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -71937,6 +72167,16 @@ rejections:
   target_build: '26100.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -72272,6 +72512,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9168'
@@ -72617,6 +72867,16 @@ rejections:
   target_build: '26100.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -72957,6 +73217,16 @@ rejections:
   target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -73292,6 +73562,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -73637,6 +73917,16 @@ rejections:
   target_build: '26100.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -73977,6 +74267,16 @@ rejections:
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -74312,6 +74612,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -74652,6 +74962,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -74997,6 +75317,16 @@ rejections:
   target_build: '26200.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -75337,6 +75667,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -75677,6 +76017,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -75962,6 +76312,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -80187,6 +80547,16 @@ rejections:
   target_build: '26200.8246'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -80527,6 +80897,16 @@ rejections:
   target_build: '26200.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -80862,6 +81242,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8457'
@@ -81202,6 +81592,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8524'
@@ -81547,6 +81947,16 @@ rejections:
   target_build: '26200.8655'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -81887,6 +82297,16 @@ rejections:
   target_build: '26200.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -82227,6 +82647,16 @@ rejections:
   target_build: '26200.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -82562,6 +82992,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -82907,6 +83347,16 @@ rejections:
   target_build: '26200.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -83247,6 +83697,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -83582,6 +84042,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -84262,6 +84732,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -84587,6 +85067,16 @@ rejections:
   target_build: '26200.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -84927,6 +85417,16 @@ rejections:
   target_build: '26200.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -85267,6 +85767,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -85602,6 +86112,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -85922,6 +86442,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -87627,6 +88157,16 @@ rejections:
   target_build: '28000.1836'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1836'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -87967,6 +88507,16 @@ rejections:
   target_build: '28000.1896'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1896'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -88302,6 +88852,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2113'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2113'
@@ -88642,6 +89202,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2179'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2179'
@@ -88982,6 +89552,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -89322,6 +89902,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2340'
@@ -89662,6 +90252,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -90007,6 +90607,16 @@ rejections:
   target_build: '28000.2608'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -90347,6 +90957,16 @@ rejections:
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -90687,6 +91307,16 @@ rejections:
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -91027,6 +91657,16 @@ rejections:
   target_build: '28000.2954'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -91367,6 +92007,16 @@ rejections:
   target_build: '28000.2956'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -91707,6 +92357,16 @@ rejections:
   target_build: '28000.3086'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -92047,6 +92707,16 @@ rejections:
   target_build: '28000.3231'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -92387,6 +93057,16 @@ rejections:
   target_build: '28000.3237'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -92727,6 +93407,16 @@ rejections:
   target_build: '28000.3365'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -93067,6 +93757,16 @@ rejections:
   target_build: '28000.3501'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -93402,6 +94102,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -93742,6 +94452,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-16'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -94082,6 +94802,16 @@ rejections:
   run_id: 48715184661-1
   first_seen: '2026-12-11'
   last_seen: '2026-12-18'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -94372,6 +95102,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -94717,6 +95457,16 @@ rejections:
   target_build: '26300.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -95057,6 +95807,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48189720397-1
@@ -95397,6 +96157,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 48715184661-1
@@ -95672,6 +96442,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10253'
@@ -96002,6 +96782,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -96342,6 +97132,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -96677,6 +97477,16 @@ rejections:
   target_build: '26300.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -97012,6 +97822,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9725'
@@ -97357,6 +98177,16 @@ rejections:
   target_build: '26300.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -97682,6 +98512,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52468912462-1
+  first_seen: '2026-12-29'
+  last_seen: '2026-12-29'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
