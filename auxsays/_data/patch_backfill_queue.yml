@@ -154,9 +154,7 @@
   source_label: Acrobat Enterprise release notes
   documented_update_count: 233
   coverage_state: documented
-  backfill_status: queued
-  backfill_executor: official_ingest_lane
-  backfill_blocker: records_deferred
+  backfill_status: complete
 - product_id: adobe-acrobat-pro
   company_id: adobe
   product_name: Acrobat Pro
@@ -167,9 +165,7 @@
   source_label: Acrobat Enterprise release notes
   documented_update_count: 233
   coverage_state: documented
-  backfill_status: queued
-  backfill_executor: official_ingest_lane
-  backfill_blocker: records_deferred
+  backfill_status: complete
 - product_id: adobe-after-effects
   company_id: adobe
   product_name: After Effects
