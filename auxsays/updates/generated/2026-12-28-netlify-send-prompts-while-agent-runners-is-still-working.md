@@ -17,9 +17,9 @@ update_version: Send prompts while Agent Runners is still working
 update_logo_text: NET
 update_published_at: '2026-12-28T00:00:00Z'
 update_last_checked: '2026-12-28T09:27:37Z'
-source_last_checked: '2026-12-30T10:52:28Z'
-official_body_last_checked: '2026-12-30T10:52:28Z'
-record_last_updated: '2026-12-28T09:27:37Z'
+source_last_checked: '2026-12-30T16:12:35Z'
+official_body_last_checked: '2026-12-30T16:12:35Z'
+record_last_updated: '2026-12-30T16:12:35Z'
 patch_file_size: ''
 patch_file_size_note: ''
 patch_file_size_status: pending_adapter_support
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-29T06:04:17Z'
-  url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-29T10:01:10Z'
   url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
   status: captured-from-official-html
@@ -96,6 +91,11 @@ official_source_attempts:
   status: captured-from-official-html
   body_captured: true
   checksums_captured: false
+- at: '2026-12-30T16:12:35Z'
+  url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
 official_patch_notes_body: "← All changelog entries December 28, 2026 Send prompts while Agent Runners is still working agent\
   \ runners ai workflow You can now send Agent Runners a prompt while it’s still working. Change direction without starting\
   \ over, or line up what comes next.\n\n\n View larger\n\n\n\n Steer the current task: When the agent is heading the wrong\
@@ -105,9 +105,9 @@ official_patch_notes_body: "← All changelog entries December 28, 2026 Send pro
   \ to three, and they start in order, even if you close the tab.\n\n If a queued follow-up can’t wait, select Send now next\
   \ to it to steer with it.\n\n\n Steering and queuing work in the new Netlify experience, except during a new project’s first\
   \ run.\n\n\n Learn how to steer and queue prompts\n\n Close\n Related documentation Agent Runners overview Previous: December\
-  \ 21, 2026 Team login protection for individual routes Follow the changelog Email\n\n The Netlify newsletter: a recap of\
-  \ the latest releases, AI updates, and community projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source UTM\
-  \ Term"
+  \ 21, 2026 Team login protection for individual routes Next: December 30, 2026 Kimi K3.2 Flash now available in AI Gateway\
+  \ and Agent Runners Follow the changelog Email\n\n The Netlify newsletter: a recap of the latest releases, AI updates, and\
+  \ community projects.\n\n Email UTM Campaign UTM Content UTM Medium UTM Source UTM Term"
 official_checksums_body: ''
 official_checksums_capture_status: not-present
 ---
