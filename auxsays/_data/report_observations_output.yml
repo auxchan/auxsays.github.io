@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-27T22:29:39Z'
-source_commit: a98217403b10488e245e4aa582af0c19ec20d092
+generated_at: '2026-12-30T19:45:35Z'
+source_commit: 3ce0d374f8e7f2fb7df764e2f37fb579f670fb1f
 vocabulary:
   boot_failure: boot failures or blue-screen stop errors
   crash: crashes
@@ -2096,6 +2096,10 @@ observations:
     update_version: 26H2
     id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6104662-question-6104662
     fp: sha256:7a1e88bd2355d436a3505a1e90d4a87c90c91d17b7a567d8c137e9d8c13814be
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115047-question-6115047
+    fp: sha256:9bb32736910f2433bc07a5388463d02f5c0620714d660dc530f1a9648ccb03b6
 - page: microsoft-windows-11|26H2|26300.10253
   kind: identifier
   label: '0x800f0831'
@@ -2156,6 +2160,10 @@ observations:
     update_version: 26H2
     id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6111257-question-6111257
     fp: sha256:909cdc53641747249992b9d2c62547edb8c22b53e7dea13972d1abde076e8e99
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115047-question-6115047
+    fp: sha256:9bb32736910f2433bc07a5388463d02f5c0620714d660dc530f1a9648ccb03b6
 - page: microsoft-windows-11|26H2|26300.9818
   kind: identifier
   label: '0x800f081f'
