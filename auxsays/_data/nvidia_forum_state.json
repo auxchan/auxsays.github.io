@@ -1,6 +1,6 @@
 {
   "last_cycle": {
-    "at": "2026-12-30T08:48:11Z",
+    "at": "2026-12-30T21:13:52Z",
     "outcome": "ok",
     "requests": 9
   },
@@ -298,6 +298,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2026-12-30T21:13:52Z",
+        "queued_at": "2026-12-30T21:13:52Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -416,6 +422,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2026-12-30T21:13:52Z",
+        "queued_at": "2026-12-30T21:13:52Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -496,12 +508,6 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
-      "deferred": {
-        "first_deferred_at": "2026-12-29T20:29:48Z",
-        "queued_at": "2026-12-29T20:29:48Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1798386262,
@@ -656,6 +662,12 @@
         "older_comments_outside_window"
       ],
       "created": 1792587602,
+      "deferred": {
+        "first_deferred_at": "2026-12-30T21:13:52Z",
+        "queued_at": "2026-12-30T21:13:52Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
       "last_activity": 1797473960,
@@ -777,12 +789,6 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
-      "deferred": {
-        "first_deferred_at": "2026-12-30T08:48:11Z",
-        "queued_at": "2026-12-30T08:48:11Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -957,6 +963,12 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
+      "deferred": {
+        "first_deferred_at": "2026-12-30T21:13:52Z",
+        "queued_at": "2026-12-30T21:13:52Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1237,6 +1249,12 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
+      "deferred": {
+        "first_deferred_at": "2026-12-30T21:13:52Z",
+        "queued_at": "2026-12-30T21:13:52Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1798503028,
@@ -1386,7 +1404,7 @@
         "first_deferred_at": "2026-12-30T08:48:11Z",
         "queued_at": "2026-12-30T08:48:11Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1412,23 +1430,37 @@
         "older_comments_outside_window"
       ],
       "created": 1796133662,
-      "deferred": {
-        "first_deferred_at": "2026-12-30T08:48:11Z",
-        "queued_at": "2026-12-30T08:48:11Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
-      "last_activity": 1798572538,
-      "last_read_at": "2026-12-29T20:30:16Z",
+      "last_activity": 1798649285,
+      "last_read_at": "2026-12-30T21:14:20Z",
       "staff": true,
       "title": "GeForce GRD 621.47 Feedback Thread (Released 12/1/26)",
       "title_versions": [
         "621.47"
       ],
-      "total_rows": 195,
+      "total_rows": 200,
       "window": [
+        [
+          3640678,
+          1798648549
+        ],
+        [
+          3640651,
+          1798630502
+        ],
+        [
+          3640649,
+          1798629581
+        ],
+        [
+          3640603,
+          1798584747
+        ],
+        [
+          3640600,
+          1798580381
+        ],
         [
           3640593,
           1798572538
@@ -1508,26 +1540,6 @@
         [
           3640206,
           1798233919
-        ],
-        [
-          3640200,
-          1798230177
-        ],
-        [
-          3640156,
-          1798210479
-        ],
-        [
-          3640120,
-          1798196519
-        ],
-        [
-          3640077,
-          1798146978
-        ],
-        [
-          3640039,
-          1798120407
         ]
       ]
     },
@@ -1566,7 +1578,7 @@
         "first_deferred_at": "2026-12-30T08:48:11Z",
         "queued_at": "2026-12-30T08:48:11Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1619,12 +1631,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
-      "deferred": {
-        "first_deferred_at": "2026-12-29T20:29:48Z",
-        "queued_at": "2026-12-29T20:29:48Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
@@ -1659,12 +1665,6 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1797977309,
-      "deferred": {
-        "first_deferred_at": "2026-12-30T08:48:11Z",
-        "queued_at": "2026-12-30T08:48:11Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-12-24T05:17:57Z",
       "gap_reasons": [],
       "last_activity": 1798396785,
@@ -1714,6 +1714,24 @@
           1797977962
         ]
       ]
+    },
+    "594986": {
+      "community_id": 13,
+      "community_slug": "game-ready-drivers",
+      "created": 1798641908,
+      "deferred": {
+        "first_deferred_at": "2026-12-30T21:13:52Z",
+        "queued_at": "2026-12-30T21:13:52Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
+      "last_activity": null,
+      "staff": false,
+      "title": "RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero",
+      "title_versions": [
+        "621.47"
+      ],
+      "window": []
     }
   }
 }

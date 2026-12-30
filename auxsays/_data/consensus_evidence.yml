@@ -182325,3 +182325,283 @@ evidence:
   title_dedup_sha256: 2343a87bbbf2dc891bb5141137e73c837e258ef00afd77a843b7eef5f559d946
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18769
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18769
+  parent_title: '[Windows ROCm][gfx1151] Wan2.2 5B sampling followed by GPU timeout (0x117) with DynamicVRAM enabled'
+  report_title: '[Windows ROCm][gfx1151] Wan2.2 5B sampling followed by GPU timeout (0x117) with DynamicVRAM enabled'
+  report_text_excerpt: '[Windows ROCm][gfx1151] Wan2.2 5B sampling followed by GPU timeout (0x117) with DynamicVRAM enabled ### Expected Behavior Complete sampling or return a recoverable error while keeping the desktop responsive. ### Actual Behavior The screen went black and the system became...'
+  captured_at: '2026-12-30T20:37:50Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: crash or freeze
+  workflow_area: application stability
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...H2 (26300.10253), Adrenalin 26.12.1 (32.0.32031.5009). - Windows native ComfyUI 0.50.0, comfy-aimdo 0.6.2, Python 3.13.12, torch 2.12.0+rocm7.14.0. The active environ...'
+  excerpt_norm_sha256: 48ac7b228e76a142bb22a77aedd7e6f59143e6891057b0802e7de5b3c7ebfa9c
+  title_dedup_sha256: 6783410fd1bc4afe94dfc377e46cdcc283b539741a417c8dcc540a162eb01c76
+  issue_bucket: crash or freeze
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640678
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640678
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Report Type: Pass / Stability Feedback (no TDR, no HDMI blackouts, no SSD write regression) Driver: GeForce GRD 621.47 (Clean install via official NVIDIA installer with NVIDIA App, no hotfix) GPU: MSI GeForce RTX 4060 Ti 8GB Ventus 2X CPU / Motherboard: AMD Ryzen 7 5700X / MSI...'
+  captured_at: '2026-12-30T21:14:24Z'
+  source_date: '2026-12-30T16:35:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_module_crash_without_regression_evidence
+  issue_theme: excessive disk writes
+  workflow_area: storage
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...dback (no TDR, no HDMI blackouts, no SSD write regression) Driver: GeForce GRD 621.47 (Clean install via official NVIDIA installer with NVIDIA App, no hotfix) GPU: M...'
+  excerpt_norm_sha256: 6a78e022a6a773620c8ca33584653eb0d22f9b88a57692404bb4d98093758dd5
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: excessive disk writes
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640600
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640600
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Screen freezes in browsers on driver 621.47 (RTX 5070 Ti) Hi, The picture freezes in my web browser, both when watching videos (the audio keeps playing) and when typing text. My games run without any freeze. System: - GPU: RTX 5070 Ti - CPU: AMD Ryzen 7 9800X3D - Driver:...'
+  captured_at: '2026-12-30T21:14:24Z'
+  source_date: '2026-12-29T21:39:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: not_a_real_issue_report
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: Screen freezes in browsers on driver 621.47 (RTX 5070 Ti) Hi, The picture freezes in my web browser, both when watching v...
+  excerpt_norm_sha256: 3bed54b7849e26c9e20c9d1e8ca00a91163cbe5df6cdaca219ae20bb9a582764
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3640680
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640680
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: I'm having the same exact issues with a 5070 ti. I tried everything including reseating my gpu and power connector, rolled back to 621.40, and it's working well again as long as I do not have the NVIDIA app open.
+  captured_at: '2026-12-30T21:14:24Z'
+  source_date: '2026-12-30T16:48:05Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...tried everything including reseating my gpu and power connector, rolled back to 621.40, and it''s working well again as long as I do not have the NVIDIA app open.'
+  excerpt_norm_sha256: 7d39ba5fe17885e0ea3dbbc128c40929cae4e7941d6bc2890f3aea014a96f490
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640600
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640600
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Screen freezes in browsers on driver 621.47 (RTX 5070 Ti) Hi, The picture freezes in my web browser, both when watching videos (the audio keeps playing) and when typing text. My games run without any freeze. System: - GPU: RTX 5070 Ti - CPU: AMD Ryzen 7 9800X3D - Driver:...'
+  captured_at: '2026-12-30T21:14:24Z'
+  source_date: '2026-12-29T21:39:41Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...Setting Chrome''s ANGLE backend to D3D11 WARP I have not tried rolling back to 617.42 yet. Is this a known issue, and is a fix planned? Thank you.'
+  excerpt_norm_sha256: 3bed54b7849e26c9e20c9d1e8ca00a91163cbe5df6cdaca219ae20bb9a582764
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640678
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640678
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Report Type: Pass / Stability Feedback (no TDR, no HDMI blackouts, no SSD write regression) Driver: GeForce GRD 621.47 (Clean install via official NVIDIA installer with NVIDIA App, no hotfix) GPU: MSI GeForce RTX 4060 Ti 8GB Ventus 2X CPU / Motherboard: AMD Ryzen 7 5700X / MSI...'
+  captured_at: '2026-12-30T21:16:01Z'
+  source_date: '2026-12-30T16:35:49Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: excessive disk writes
+  workflow_area: storage
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...dback (no TDR, no HDMI blackouts, no SSD write regression) Driver: GeForce GRD 621.47 (Clean install via official NVIDIA installer with NVIDIA App, no hotfix) GPU: M...'
+  excerpt_norm_sha256: 6a78e022a6a773620c8ca33584653eb0d22f9b88a57692404bb4d98093758dd5
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: excessive disk writes
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640600
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640600
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Screen freezes in browsers on driver 621.47 (RTX 5070 Ti) Hi, The picture freezes in my web browser, both when watching videos (the audio keeps playing) and when typing text. My games run without any freeze. System: - GPU: RTX 5070 Ti - CPU: AMD Ryzen 7 9800X3D - Driver:...'
+  captured_at: '2026-12-30T21:16:01Z'
+  source_date: '2026-12-29T21:39:41Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: Screen freezes in browsers on driver 621.47 (RTX 5070 Ti) Hi, The picture freezes in my web browser, both when watching v...
+  excerpt_norm_sha256: 3bed54b7849e26c9e20c9d1e8ca00a91163cbe5df6cdaca219ae20bb9a582764
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3640680
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640680
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: I'm having the same exact issues with a 5070 ti. I tried everything including reseating my gpu and power connector, rolled back to 621.40, and it's working well again as long as I do not have the NVIDIA app open.
+  captured_at: '2026-12-30T21:16:01Z'
+  source_date: '2026-12-30T16:48:05Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: '...tried everything including reseating my gpu and power connector, rolled back to 621.40, and it''s working well again as long as I do not have the NVIDIA app open.'
+  excerpt_norm_sha256: 7d39ba5fe17885e0ea3dbbc128c40929cae4e7941d6bc2890f3aea014a96f490
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640600
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640600
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Screen freezes in browsers on driver 621.47 (RTX 5070 Ti) Hi, The picture freezes in my web browser, both when watching videos (the audio keeps playing) and when typing text. My games run without any freeze. System: - GPU: RTX 5070 Ti - CPU: AMD Ryzen 7 9800X3D - Driver:...'
+  captured_at: '2026-12-30T21:16:01Z'
+  source_date: '2026-12-29T21:39:41Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...Setting Chrome''s ANGLE backend to D3D11 WARP I have not tried rolling back to 617.42 yet. Is this a known issue, and is a fix planned? Thank you.'
+  excerpt_norm_sha256: 3bed54b7849e26c9e20c9d1e8ca00a91163cbe5df6cdaca219ae20bb9a582764
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
