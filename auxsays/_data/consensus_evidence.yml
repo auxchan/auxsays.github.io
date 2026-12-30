@@ -182194,3 +182194,134 @@ evidence:
   title_dedup_sha256: 01e414b2ce49d366f5901520e5441e7885fc3f257d33fbd57e5fedb75836d748
   issue_bucket: crash or stability problems
   facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115192-microsoft-outlook-appears-to-have-upda
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115192/microsoft-outlook-appears-to-have-updated-this-mor
+  parent_title: Microsoft outlook appears to have updated this morning and now will not open - Microsoft Q&A
+  report_title: Microsoft outlook appears to have updated this morning and now will not open - Microsoft Q&A
+  report_text_excerpt: Microsoft outlook appears to have updated this morning and now will not open Hi My outlook wont open. Ive tried restarting, clearing caches, and using the repair tool and nothing has worked. I have Edge installed as my browser. I am not at all tech savvy. i can use the...
+  captured_at: '2026-12-30T13:52:18Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: launch / open failure
+  workflow_area: startup
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 23afdf2de77b2e3c614ea51dd599536d238c3bdefe3c0323690128ddcedf026d
+  title_dedup_sha256: a6c573a8e2cf6bb62b042b088c8f8696c5b4da4d80036e5e79202aa01f532fdd
+  issue_bucket: launch / open failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115047-question-6115047
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115047/update-kb5143899-26300-10253-failed-to-install-on
+  parent_title: Update (KB5143899) (26300.10253) Failed to install on ‎12/‎29/‎2026 - 0x800f081f (But my system show I Got it on 12/17/2026 already) - Microsoft Q&A
+  report_title: Update (KB5143899) (26300.10253) Failed to install on ‎12/‎29/‎2026 - 0x800f081f (But my system show I Got it on 12/17/2026 already) - Microsoft Q&A
+  report_text_excerpt: Update (KB5143899) (26300.10253) Failed to install on ‎12/‎29/‎2026 - 0x800f081f (But my system show I Got it on 12/17/2026 already) - Microsoft Q&A When MS update 2026-12 Update (KB5143899) (26300.10253) show it Failed to install on ‎12/‎29/‎2026 - 0x800f081f Do I need to do...
+  captured_at: '2026-12-30T14:04:03Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 3f924eb8ca05a8e74627409b3dfce65a3885027ada10783f870c665ec1785428
+  title_dedup_sha256: a3e3d20c6b9121701161390b0bec99707972ff3bf105c8db04fd62addd3d7544
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6114471-question-6114471
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6114471/smbdirect-sys-content-missing-repair-issue-with-di
+  parent_title: Smbdirect.sys content missing repair issue with DISM - Microsoft Q&A
+  report_title: Smbdirect.sys content missing repair issue with DISM - Microsoft Q&A
+  report_text_excerpt: Smbdirect.sys content missing repair issue with DISM - Microsoft Q&A Hi Microsoft Support, I'm running Windows 11 Home 26H2, OS Build 26300.10253. DISM /RestoreHealth repeatedly fails with error 0x800f0915 (CBS_E_REPAIR_CONTENT_MISSING). My CBS logs identify the following...
+  captured_at: '2026-12-30T14:04:03Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 3a73aea4f9e98b52b13fe08f9eceb1e1d551db9206dc6926bac7587881856b71
+  title_dedup_sha256: 602daf68f14907207439993244fd4bb125ff81788ea16a95ca0de6864baec55d
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-25h2-microsoft-learn-qna-learn-6115144-question-6115144
+  product_id: microsoft-windows-11
+  update_version: 25H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115144/windows-11-pro-update-failure-and-can-not-update-s
+  parent_title: windows 11 pro update failure and can not update system reserve partition - Microsoft Q&A
+  report_title: windows 11 pro update failure and can not update system reserve partition - Microsoft Q&A
+  report_text_excerpt: windows 11 pro update failure and can not update system reserve partition - Microsoft Q&A 2026-12 Update (KB5143899) (26200.10253) (2) Failed to install on ‎12/‎29/‎2026 - 0xc1900200 Attempts to reinstall Windows 11 Pro failure Couldn't update system reserve partition EFI...
+  captured_at: '2026-12-30T14:04:28Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26200.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26200.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26200.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 014d92cae20870a5c8fe679b772e677e828a7c2b98c83f8481593dcd269bada6
+  title_dedup_sha256: 2343a87bbbf2dc891bb5141137e73c837e258ef00afd77a843b7eef5f559d946
+  issue_bucket: update/install failure
+  facts_rule_version: v1
