@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-29T07:00:23Z'
+  captured_at: '2026-12-30T00:50:14Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-29T07:00:23Z'
+  captured_at: '2026-12-30T00:50:14Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -747,7 +747,7 @@ reports:
   window_start: '2023-11-14'
   window_version: 23.006.20380
 - attribution_state: not_established
-  captured_at: '2026-12-19T14:21:21Z'
+  captured_at: '2026-12-30T00:50:14Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true

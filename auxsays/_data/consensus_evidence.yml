@@ -181463,3 +181463,64 @@ evidence:
   title_dedup_sha256: 9f21edfcc5febbcfa917a7039a455c95bd2a3113dcb90838d5f231dd53f94ff5
   issue_bucket: general workflow reports
   facts_rule_version: v1
+- id: adobe-premiere-pro-26-5-adobe-community-bug-report-https-community-adobe-com-bug-reports-728-random-visual-glitch-artifacts-1651079
+  product_id: adobe-premiere-pro
+  update_version: '26.5'
+  source_type: adobe_community_bug_report
+  source_name: Adobe Community Bug Report
+  source_url: https://community.adobe.com/bug-reports-728/random-visual-glitch-artifacts-1651079
+  parent_title: Random visual glitch artifacts
+  report_title: Random visual glitch artifacts
+  report_text_excerpt: '...on subsequent exports of the exact same timeline. Premiere Version: Premiere Pro 26.5 / Adobe Media Encoder 26.5 Operating System: Windows 11 Pro 24H2 GPU Driver: NVIDIA: Studio Driver 616.92 (RTX 4070 Ti) Intel: Arc Graphics Driver 32.0.101.8993 (Arc A380) Video...'
+  captured_at: '2026-12-30T01:24:48Z'
+  source_date: '2026-09-12'
+  target_release_date: '2026-09-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26.5'
+  match_basis: exact_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: export/render failure
+  workflow_area: export/render
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: adobe_community_algolia_search
+  excerpt_norm_sha256: 048540993df36ecc94356d0d93b13cb8d9b28034e68e5eb747b21904c49d71ec
+  title_dedup_sha256: 4f1754608b8e9e3d3d131b13857faa98e7d38331cbc7da9ccf5b9132230e43cc
+  issue_bucket: export/render failure
+  facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18751
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18751
+  parent_title: 'Text encoder stays in VRAM because the inference estimate is too low: Z-Image hires pass (1536²) OOMs on 24 GB, works with the text encoder on CPU'
+  report_title: 'Text encoder stays in VRAM because the inference estimate is too low: Z-Image hires pass (1536²) OOMs on 24 GB, works with the text encoder on CPU'
+  report_text_excerpt: 'Text encoder stays in VRAM because the inference estimate is too low: Z-Image hires pass (1536²) OOMs on 24 GB, works with the text encoder on CPU ### Expected Behavior When the next sampling step needs more memory than is free, `load_models_gpu()` unloads the text encoder,...'
+  captured_at: '2026-12-30T01:36:09Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: out of memory
+  workflow_area: GPU and system memory
+  platform: linux
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...he memory left for sampling that is too small. Log of the failing run (ComfyUI 0.50.0, fresh start, nothing else on the card): ``` Requested to load ZImageTEModel_...'
+  excerpt_norm_sha256: 18c3a6c7c1841800331eac7b9eb256b2e3e811bca1d117ac4a5fd32957c9db18
+  title_dedup_sha256: cca48aaaf85075ec54148f2042978685c3d252f706aae4aafcd14429d552a8e9
+  issue_bucket: out of memory
+  facts_rule_version: v1
