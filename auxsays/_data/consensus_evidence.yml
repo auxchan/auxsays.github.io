@@ -181524,3 +181524,673 @@ evidence:
   title_dedup_sha256: cca48aaaf85075ec54148f2042978685c3d252f706aae4aafcd14429d552a8e9
   issue_bucket: out of memory
   facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-android-app-e2-80-9
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-android-app-%e2%80%93-unable-to-play-any-videos-something-went-wrong-err/4585396
+  parent_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_title: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error)
+  report_text_excerpt: Microsoft Teams Android App – Unable to Play Any Videos (Something Went Wrong Error) Hello Microsoft Community,I&apos;m facing a persistent video playback issue in the Microsoft Teams Android application, and I&apos;m looking for technical assistance.Description of the...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2026-12-25'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 9813bb20e7add358a7ab8ff45982929dd4b01562ffb9071344d413c2ed63c535
+  title_dedup_sha256: 975c49d034ec214b8289872e367966e7e9b3bcc9d22e0625e60f6a885408e670
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-how-to-completely-delete-unistall-t
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/how-to-completely-delete--unistall-teams/3952438
+  parent_title: How to COMPLETELY delete / unistall Teams
+  report_title: How to COMPLETELY delete / unistall Teams
+  report_text_excerpt: How to COMPLETELY delete / unistall Teams I have an issue with the New Teams. In the old Teams I had access to a guest account and could easily switch. After updating to New Teams - the account that get shown has a combination of the guest org and my own org. I have no way to...
+  captured_at: '2026-12-30T08:14:22Z'
+  source_date: '2023-10-11'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: install/update failure
+  workflow_area: update
+  platform: unknown
+  severity: medium
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 85fc5440e3559f6b48241775a8cfd471601dd9344a7cd78ce795cd9bc65d852c
+  title_dedup_sha256: c01e9f2c72b944063e3169c327c0be740ed0179518ecd2e10e94065cae2e3f54
+  issue_bucket: install/update failure
+  facts_rule_version: v1
+- id: obs-studio-33-1-0-github-issue-14397
+  product_id: obs-studio
+  update_version: 33.1.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14397
+  parent_title: Crash on exit (c0000005) in obs-websocket EventHandler destructor during obs_module_unload / obs_shutdown — 33.0.3 and 33.1.0
+  report_title: Crash on exit (c0000005) in obs-websocket EventHandler destructor during obs_module_unload / obs_shutdown — 33.0.3 and 33.1.0
+  report_text_excerpt: '10.0 build 26200, release 25H2, 64-bit) ### Other OS _No response_ ### OBS Studio Version 33.1.0 (also reproduced on 33.0.3) ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL Crash dumps (5, full text): https://gist.github.com/robertpelloni/62eb9151806eac3a33fd6'
+  captured_at: '2026-12-30T08:55:00Z'
+  source_date: '2026-12-30'
+  patch_version_matched: true
+  matched_version: 33.1.0
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: a713bb7bcd9f5fef4d0f8ad22c71a4a765257e6aff2f548a1a226a0b592b4d5c
+  title_dedup_sha256: 01e414b2ce49d366f5901520e5441e7885fc3f257d33fbd57e5fedb75836d748
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
+- id: obs-studio-33-0-3-github-issue-14397
+  product_id: obs-studio
+  update_version: 33.0.3
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14397
+  parent_title: Crash on exit (c0000005) in obs-websocket EventHandler destructor during obs_module_unload / obs_shutdown — 33.0.3 and 33.1.0
+  report_title: Crash on exit (c0000005) in obs-websocket EventHandler destructor during obs_module_unload / obs_shutdown — 33.0.3 and 33.1.0
+  report_text_excerpt: '5H2, 64-bit) ### Other OS _No response_ ### OBS Studio Version 33.1.0 (also reproduced on 33.0.3) ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL Crash dumps (5, full text): https://gist.github.com/robertpelloni/62eb9151806eac3a33fd6f31556a8a15 ### OBS Studio'
+  captured_at: '2026-12-30T08:58:13Z'
+  source_date: '2026-12-30'
+  patch_version_matched: true
+  matched_version: 33.0.3
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: c122bcf0c4f492988db5e6d9bff78fac4fd7bd388b28d3dc9264ef2bf9efb38c
+  title_dedup_sha256: 01e414b2ce49d366f5901520e5441e7885fc3f257d33fbd57e5fedb75836d748
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
