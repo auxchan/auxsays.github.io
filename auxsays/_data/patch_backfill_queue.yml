@@ -237,7 +237,7 @@
   category_key: streaming
   source_url: https://github.com/obsproject/obs-studio/releases
   source_label: OBS GitHub releases
-  documented_update_count: 20
+  documented_update_count: 21
   coverage_state: documented
   backfill_status: complete
 - product_id: twitch
