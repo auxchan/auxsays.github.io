@@ -182664,3 +182664,1097 @@ evidence:
   title_dedup_sha256: c2824354fd48302c7c8a134b6ec06589bcb4c9823ab6ab6909c95bbf2cd19836
   issue_bucket: crash or stability problems
   facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115837-error-0x807800c5-occurs-during-windows
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115837/error-0x807800c5-occurs-during-windows-server-back
+  parent_title: Error 0x807800C5 Occurs During Windows Server Backup - Microsoft Q&A
+  report_title: Error 0x807800C5 Occurs During Windows Server Backup - Microsoft Q&A
+  report_text_excerpt: Error 0x807800C5 Occurs During Windows Server Backup The nightly Windows Server Backup (WSB) job to a USB disk has started failing with error 0x807800C5 , indicating a failure while preparing the backup image of one of the volumes. On Windows Server 2016 Standard (domain...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 93c394c84a7fece38420dfd4e45bde89abb9ceb892665cd9bcf1a9f9cd467e80
+  title_dedup_sha256: b2316dabda66ebde3c5a4600cb5b960bc8155344e5c06bbbf454ff427a0b57c0
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-learn-qna-https-learn-microsoft-com-en-us-answers-questions-6115480-dial-in-phone-number-missing-from-my-t
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115480/dial-in-phone-number-missing-from-my-teams-meeting
+  parent_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_title: Dial-in phone number missing from my Teams meeting invitations - Microsoft Q&A
+  report_text_excerpt: Dial-in phone number missing from my Teams meeting invitations My colleagues can schedule Teams meetings that include a phone number and conference ID. When I schedule a meeting, the invitation only contains the Teams meeting link. This is becoming inconvenient because some of...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: acd1ec13f7024a1ed1d3b3a1c1068ebe312da8c88902a8a7c2068a658b3a8cce
+  title_dedup_sha256: afaea12b64ddec308faffe94282457d6e50e9a3331dcd852f20c4d418a0330ac
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-simple-ways-to-stay-organized-in-mi
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/simple-ways-to-stay-organized-in-microsoft-teams/4586530
+  parent_title: Simple ways to stay organized in Microsoft Teams
+  report_title: Simple ways to stay organized in Microsoft Teams
+  report_text_excerpt: Simple ways to stay organized in Microsoft Teams Simple ways to stay organized in Microsoft TeamsWhen working across multiple projects, keeping track of conversations and shared files can become challenging.A few useful features worth exploring are:Muting unnecessary...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: aa7bf95da25c41b43e4eace1cb9607a99a9a8695fc85cbbd039b34ec25eb7925
+  title_dedup_sha256: 506e30c125116105ebd7b552f95fe7b13c30f75c2f21442be571cdb56cff1c99
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-room-resource-accou
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-room-resource-account/4586355
+  parent_title: Microsoft Teams Room Resource Account
+  report_title: Microsoft Teams Room Resource Account
+  report_text_excerpt: Microsoft Teams Room Resource Account I&apos;m currently looking into converting our Teams Rooms accounts into Resource Accounts specifically for the chat access removal and file access removal after a call ends. It isn&apos;t mentioned anywhere in the documentation, but are...
+  captured_at: '2026-12-31T14:20:35Z'
+  source_date: '2026-12-29'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: fe0d37e7c7d36b8b1aad924cc451e8973a71eb18962621de70b7b42c40bfd333
+  title_dedup_sha256: f1e6003740940c891978420706e6de2b307faf3bc95083a25596d811459c5931
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115634-question-6115634
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115634/microsoft-photos-legacy-fails-to-launch-photosinte
+  parent_title: 'Microsoft Photos Legacy fails to launch: PhotosInternalError: AppServiceUnavailable (Windows 11 Pro 26H2) - Microsoft Q&A'
+  report_title: 'Microsoft Photos Legacy fails to launch: PhotosInternalError: AppServiceUnavailable (Windows 11 Pro 26H2) - Microsoft Q&A'
+  report_text_excerpt: 'Microsoft Photos Legacy fails to launch: PhotosInternalError: AppServiceUnavailable (Windows 11 Pro 26H2) - Microsoft Q&A Hello, I am experiencing a persistent issue with Microsoft Photos Legacy. The application initially crashed repeatedly during normal use. After resetting...'
+  captured_at: '2026-12-31T14:33:50Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 7223ed4d0715a658331a916f858ca956b9efd6549efb4264e1722bacb0319215
+  title_dedup_sha256: aa2425681098d7176065644e303db5aeeb53a560d181f653f949adbb81d99192
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115534-question-6115534
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115534/i-cant-install-an-update-2026-12-update-kb5143899
+  parent_title: I can't install an update  2026-12 Update (KB5143899) (26300.10253) error code 0x80242008 - Microsoft Q&A
+  report_title: I can't install an update  2026-12 Update (KB5143899) (26300.10253) error code 0x80242008 - Microsoft Q&A
+  report_text_excerpt: I can't install an update 2026-12 Update (KB5143899) (26300.10253) error code 0x80242008 - Microsoft Q&A I can't install an update 2026-12 Update (KB5143899) (26300.10253), an error code 0x80242008 appears. It stops to "Pending restart" and after a many reboots and shut downs...
+  captured_at: '2026-12-31T14:33:50Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-11'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10253'
+  match_basis: exact_os_build
+  matched_kb: KB5143899
+  matched_os_build: '26300.10253'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10253'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 48189171ce2c950d280ec870592f094c1390f0b8079f70bded78a1d99b7fb8db
+  title_dedup_sha256: 4958d47bb03edd099c5e3ff00f7a964512d97dbf975184b50b8a24641b7c2ae8
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-24h2-microsoft-learn-qna-learn-6115829-question-6115829
+  product_id: microsoft-windows-11
+  update_version: 24H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115829/windows-11-remote-desktop-reconnecting-to-an-exist
+  parent_title: 'Windows 11 Remote Desktop: Reconnecting to an existing session opens a new session after the December 2026 update - Microsoft Q&A'
+  report_title: 'Windows 11 Remote Desktop: Reconnecting to an existing session opens a new session after the December 2026 update - Microsoft Q&A'
+  report_text_excerpt: 'Windows 11 Remote Desktop: Reconnecting to an existing session opens a new session after the December 2026 update - Microsoft Q&A How can I make RDP reconnect to the user''s existing session again on Windows 11? Since the December 2026 cumulative update, every connection opens...'
+  captured_at: '2026-12-31T14:35:48Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26100.10251'
+  match_basis: exact_os_build
+  matched_kb: KB5143579
+  matched_os_build: '26100.10251'
+  matched_feature_version: 24H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26100.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 6f0a0aa02bfb7c7886345081f118868aa148d09d230ed4f7f7cb130bf92abf7a
+  title_dedup_sha256: 1d759590bf43817487fd5d38b62f6f2c01147c37a129c325958aa5a2f553d4c0
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115824-question-6115824
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6115824/system-hang-during-modern-standby-exit-after-insta
+  parent_title: System Hang During Modern Standby Exit After Installing KB5135566. - Microsoft Q&A
+  report_title: System Hang During Modern Standby Exit After Installing KB5135566. - Microsoft Q&A
+  report_text_excerpt: System Hang During Modern Standby Exit After Installing KB5135566. - Microsoft Q&A KB5135566 (Build 26300.10248) Causes System Freezes When Exiting Modern Standby and Prevents Hardware Deep Sleep Uninstalling KB5135566 appears to resolve the issue. Switching the power mode...
+  captured_at: '2026-12-31T14:36:06Z'
+  source_date: '2026-12-30'
+  target_release_date: '2026-12-08'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10248'
+  match_basis: exact_os_build
+  matched_kb: KB5135566
+  matched_os_build: '26300.10248'
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10248'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: cca40d64936e719295768829279829f8761396ea2f5fa94a307585e3cb2a3020
+  title_dedup_sha256: 07da5ec1040d1905abb67ce8caa05f0c8100939e2acbea989dd57291a8522532
+  issue_bucket: update/install failure
+  facts_rule_version: v1
