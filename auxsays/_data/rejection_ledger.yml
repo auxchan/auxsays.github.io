@@ -8471,7 +8471,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8481,7 +8481,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8491,7 +8491,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8501,7 +8501,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8511,7 +8511,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8521,7 +8521,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8531,7 +8531,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8541,7 +8541,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8551,7 +8551,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8561,7 +8561,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8571,7 +8571,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30020
   target_build: ''
@@ -8581,7 +8581,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30314
   target_build: ''
@@ -8591,7 +8591,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30314
   target_build: ''
@@ -8601,7 +8601,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8611,7 +8611,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8621,7 +8621,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8631,7 +8631,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8641,7 +8641,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8651,7 +8651,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8661,7 +8661,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8671,7 +8671,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8681,7 +8681,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8691,7 +8691,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8701,7 +8701,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8711,7 +8711,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30334
   target_build: ''
@@ -8721,7 +8721,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 20.005.30362
   target_build: ''
@@ -13821,7 +13821,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13831,7 +13831,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13841,7 +13841,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13851,7 +13851,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13861,7 +13861,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13871,7 +13871,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13881,7 +13881,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13891,7 +13891,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13901,7 +13901,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13911,7 +13911,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13921,7 +13921,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13931,7 +13931,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13941,7 +13941,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13951,7 +13951,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13961,7 +13961,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13971,7 +13971,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13981,7 +13981,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -13991,7 +13991,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.007.20099
   target_build: ''
@@ -14001,7 +14001,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14011,7 +14011,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14021,7 +14021,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14031,7 +14031,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14041,7 +14041,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14051,7 +14051,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14061,7 +14061,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14071,7 +14071,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14081,7 +14081,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14091,7 +14091,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14101,7 +14101,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14111,7 +14111,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 21.011.20039
   target_build: ''
@@ -14121,7 +14121,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14131,7 +14131,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14141,7 +14141,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14151,7 +14151,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14161,7 +14161,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14171,7 +14171,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14181,7 +14181,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14191,7 +14191,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14201,7 +14201,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14211,7 +14211,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14221,7 +14221,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14231,7 +14231,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14241,7 +14241,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14251,7 +14251,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20085
   target_build: ''
@@ -14261,7 +14261,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 22.001.20117
   target_build: ''
@@ -27561,7 +27561,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22182
   target_build: ''
@@ -27761,7 +27761,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22210
   target_build: ''
@@ -27791,7 +27791,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-pro
   update_version: 26.003.22210
   target_build: ''
@@ -37161,7 +37161,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37171,7 +37171,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37181,7 +37181,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37191,7 +37191,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37201,7 +37201,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37211,7 +37211,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37221,7 +37221,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30407
   target_build: ''
@@ -37231,7 +37231,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37241,7 +37241,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37251,7 +37251,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37261,7 +37261,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37271,7 +37271,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37281,7 +37281,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37291,7 +37291,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30418
   target_build: ''
@@ -37301,7 +37301,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 20.005.30436
   target_build: ''
@@ -43511,7 +43511,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43521,7 +43521,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43531,7 +43531,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43541,7 +43541,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43551,7 +43551,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43561,7 +43561,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43571,7 +43571,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43581,7 +43581,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43591,7 +43591,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43601,7 +43601,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43611,7 +43611,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43621,7 +43621,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43631,7 +43631,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43641,7 +43641,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43651,7 +43651,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43661,7 +43661,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.002.20212
   target_build: ''
@@ -43671,7 +43671,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43681,7 +43681,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43691,7 +43691,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43701,7 +43701,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43711,7 +43711,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43721,7 +43721,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43731,7 +43731,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43741,7 +43741,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43751,7 +43751,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43761,7 +43761,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43771,7 +43771,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43781,7 +43781,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43791,7 +43791,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43801,7 +43801,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43811,7 +43811,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43821,7 +43821,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43831,7 +43831,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43841,7 +43841,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20258
   target_build: ''
@@ -43851,7 +43851,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43861,7 +43861,7 @@ rejections:
   reason: source_url_not_specific_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43871,7 +43871,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43881,7 +43881,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43891,7 +43891,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43901,7 +43901,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43911,7 +43911,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43921,7 +43921,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43931,7 +43931,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43941,7 +43941,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43951,7 +43951,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43961,7 +43961,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43971,7 +43971,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43981,7 +43981,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -43991,7 +43991,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -44001,7 +44001,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20263
   target_build: ''
@@ -44011,7 +44011,7 @@ rejections:
   reason: wrong_product
   run_id: 50672696482-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44021,7 +44021,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44031,7 +44031,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44041,7 +44041,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44051,7 +44051,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44061,7 +44061,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44071,7 +44071,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44081,7 +44081,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44091,7 +44091,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44101,7 +44101,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44111,7 +44111,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44121,7 +44121,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44131,7 +44131,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44141,7 +44141,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44151,7 +44151,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44161,7 +44161,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44171,7 +44171,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44181,7 +44181,7 @@ rejections:
   reason: wrong_product
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20282
   target_build: ''
@@ -44191,7 +44191,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50647753439-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 22.003.20310
   target_build: ''
@@ -57831,7 +57831,7 @@ rejections:
   reason: wrong_product
   run_id: 49980583869-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -57841,7 +57841,7 @@ rejections:
   reason: wrong_product
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -57881,7 +57881,7 @@ rejections:
   reason: wrong_product
   run_id: 51597762044-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -57921,7 +57921,7 @@ rejections:
   reason: wrong_product
   run_id: 50136366255-1
   first_seen: '2026-12-17'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: adobe-acrobat-reader
   update_version: 26.003.22210
   target_build: ''
@@ -59691,7 +59691,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59701,7 +59701,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59711,7 +59711,7 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59731,7 +59731,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59741,7 +59741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59781,7 +59781,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59851,7 +59851,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59881,7 +59881,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59902,6 +59902,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6495'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6495'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59941,7 +59961,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59961,7 +59981,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-17'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6495'
@@ -59971,7 +59991,17 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6495'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -59991,7 +60021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -60151,7 +60181,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -60212,6 +60242,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6649'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6649'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -60281,7 +60331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6649'
@@ -60311,7 +60361,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6783'
@@ -60557,6 +60607,26 @@ rejections:
   target_build: '22631.6783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -60701,7 +60771,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6936'
@@ -60892,6 +60962,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6936'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.6936'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.6936'
@@ -61232,6 +61322,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7079'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7079'
@@ -61582,6 +61682,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7219'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7219'
@@ -61932,6 +62042,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7376'
@@ -62021,7 +62141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7517'
@@ -62287,6 +62407,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -62371,7 +62501,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7582'
@@ -62637,6 +62767,16 @@ rejections:
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -62721,7 +62861,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7584'
@@ -62987,6 +63127,16 @@ rejections:
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -63071,7 +63221,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7652'
@@ -63337,6 +63487,16 @@ rejections:
   target_build: '22631.7652'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -63421,7 +63581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7654'
@@ -63687,6 +63847,16 @@ rejections:
   target_build: '22631.7654'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -63771,7 +63941,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7711'
@@ -64037,6 +64207,16 @@ rejections:
   target_build: '22631.7711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -64121,7 +64301,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -64387,6 +64567,16 @@ rejections:
   target_build: '22631.7714'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -64471,7 +64661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -64737,6 +64927,16 @@ rejections:
   target_build: '22631.7783'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -64821,7 +65021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -65087,6 +65287,16 @@ rejections:
   target_build: '26100.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -65171,7 +65381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10251'
@@ -65437,6 +65647,16 @@ rejections:
   target_build: '26100.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -65521,7 +65741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -65737,6 +65957,16 @@ rejections:
   target_build: '26100.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -65821,7 +66051,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7309'
@@ -67041,7 +67271,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7628'
@@ -67091,7 +67321,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7628'
@@ -67201,7 +67431,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7628'
@@ -67267,6 +67497,26 @@ rejections:
   target_build: '26100.7628'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7628'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7628'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -67331,7 +67581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7628'
@@ -67361,7 +67611,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -67411,7 +67661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -67521,7 +67771,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -67582,6 +67832,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7705'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7705'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -67651,7 +67921,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7705'
@@ -67681,7 +67951,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7840'
@@ -67841,7 +68111,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7840'
@@ -67902,6 +68172,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7840'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7840'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7840'
@@ -68001,7 +68291,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.7922'
@@ -68247,6 +68537,26 @@ rejections:
   target_build: '26100.7922'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7922'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.7922'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -68341,7 +68651,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8037'
@@ -68587,6 +68897,26 @@ rejections:
   target_build: '26100.8037'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8037'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8037'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -68681,7 +69011,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8039'
@@ -68927,6 +69257,26 @@ rejections:
   target_build: '26100.8039'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8039'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8039'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -69021,7 +69371,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8116'
@@ -69262,6 +69612,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8116'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8116'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8116'
@@ -69607,6 +69977,26 @@ rejections:
   target_build: '26100.8117'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8117'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8117'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -69751,7 +70141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8246'
@@ -69942,6 +70332,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8246'
@@ -70297,6 +70697,16 @@ rejections:
   target_build: '26100.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -70642,6 +71052,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8457'
@@ -70997,6 +71417,16 @@ rejections:
   target_build: '26100.8524'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -71342,6 +71772,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8655'
@@ -71697,6 +72137,16 @@ rejections:
   target_build: '26100.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -72047,6 +72497,16 @@ rejections:
   target_build: '26100.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -72131,7 +72591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -72392,6 +72852,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8894'
@@ -72481,7 +72951,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8973'
@@ -72742,6 +73212,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.8973'
@@ -72831,7 +73311,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9168'
@@ -73097,6 +73577,16 @@ rejections:
   target_build: '26100.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -73181,7 +73671,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9278'
@@ -73447,6 +73937,16 @@ rejections:
   target_build: '26100.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -73531,7 +74031,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -73797,6 +74297,16 @@ rejections:
   target_build: '26100.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -73881,7 +74391,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9457'
@@ -74147,6 +74657,16 @@ rejections:
   target_build: '26100.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -74231,7 +74751,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -74497,6 +75017,16 @@ rejections:
   target_build: '26100.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -74581,7 +75111,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9711'
@@ -74847,6 +75377,16 @@ rejections:
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -74931,7 +75471,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9725'
@@ -75197,6 +75737,16 @@ rejections:
   target_build: '26100.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -75281,7 +75831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -75547,6 +76097,16 @@ rejections:
   target_build: '26100.9974'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -75631,7 +76191,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -75897,6 +76457,16 @@ rejections:
   target_build: '26200.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -75981,7 +76551,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10248'
@@ -76247,6 +76817,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -76331,7 +76911,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10251'
@@ -76597,6 +77177,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -76681,7 +77271,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -76897,6 +77487,16 @@ rejections:
   target_build: '26200.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -76981,7 +77581,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7309'
@@ -77901,7 +78501,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -77911,7 +78511,7 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -77921,7 +78521,7 @@ rejections:
   reason: generic_support_request
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -77941,7 +78541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -77951,7 +78551,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -77991,7 +78591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -78061,7 +78661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -78091,7 +78691,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -78112,6 +78712,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7627'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7627'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -78151,7 +78771,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -78171,7 +78791,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7627'
@@ -78181,7 +78801,17 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7627'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-insider-experimental-build-26300-10253-%e2%80%93-snipping-tool-installation-fail/4584474
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -78201,7 +78831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -78251,7 +78881,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48751864867-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -78361,7 +78991,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -78427,6 +79057,26 @@ rejections:
   target_build: '26200.7628'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7628'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7628'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -78491,7 +79141,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7628'
@@ -78521,7 +79171,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7705'
@@ -78681,7 +79331,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48968720037-1
   first_seen: '2026-12-12'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7705'
@@ -78742,6 +79392,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7705'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7705'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7705'
@@ -78811,7 +79481,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48879884662-1
   first_seen: '2026-12-11'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7705'
@@ -78841,7 +79511,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7840'
@@ -79087,6 +79757,26 @@ rejections:
   target_build: '26200.7840'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7840'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7840'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -79181,7 +79871,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.7922'
@@ -79427,6 +80117,26 @@ rejections:
   target_build: '26200.7922'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7922'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.7922'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -79521,7 +80231,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8037'
@@ -79762,6 +80472,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8037'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8037'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8037'
@@ -79861,7 +80591,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8039'
@@ -80102,6 +80832,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8039'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8039'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8039'
@@ -80442,6 +81192,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8116'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8116'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8116'
@@ -80787,6 +81557,26 @@ rejections:
   target_build: '26200.8117'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8117'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8117'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -80931,7 +81721,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 48411952839-1
   first_seen: '2026-12-09'
-  last_seen: '2026-12-23'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8246'
@@ -81122,6 +81912,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8246'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8246'
@@ -81477,6 +82277,16 @@ rejections:
   target_build: '26200.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -81822,6 +82632,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8457'
@@ -82172,6 +82992,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8524'
@@ -82527,6 +83357,16 @@ rejections:
   target_build: '26200.8655'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -82877,6 +83717,16 @@ rejections:
   target_build: '26200.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -82961,7 +83811,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51597762044-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8875'
@@ -83227,6 +84077,16 @@ rejections:
   target_build: '26200.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -83311,7 +84171,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8894'
@@ -83577,6 +84437,16 @@ rejections:
   target_build: '26200.8894'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -83661,7 +84531,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8973'
@@ -83927,6 +84797,16 @@ rejections:
   target_build: '26200.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -84011,7 +84891,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9168'
@@ -84277,6 +85157,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -84361,7 +85251,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9278'
@@ -84627,6 +85517,16 @@ rejections:
   target_build: '26200.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -84711,7 +85611,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -84977,6 +85877,16 @@ rejections:
   target_build: '26200.9445'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -85051,7 +85961,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -85317,6 +86227,16 @@ rejections:
   target_build: '26200.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -85401,7 +86321,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9550'
@@ -85647,6 +86567,16 @@ rejections:
   target_build: '26200.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -85731,7 +86661,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9711'
@@ -85997,6 +86927,16 @@ rejections:
   target_build: '26200.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -86081,7 +87021,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9725'
@@ -86347,6 +87287,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -86431,7 +87381,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9818'
@@ -86697,6 +87647,16 @@ rejections:
   target_build: '26200.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -86781,7 +87741,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -87027,6 +87987,16 @@ rejections:
   target_build: '26200.9974'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -87111,7 +88081,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1575'
@@ -87131,7 +88101,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1575'
@@ -87377,6 +88347,26 @@ rejections:
   target_build: '28000.1575'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1575'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1575'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -87471,7 +88461,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1643'
@@ -87717,6 +88707,26 @@ rejections:
   target_build: '28000.1643'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1643'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1643'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -87811,7 +88821,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 50616120777-1
   first_seen: '2026-12-20'
-  last_seen: '2026-12-20'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1719'
@@ -88052,6 +89062,26 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1719'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1719'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.1719'
@@ -88397,6 +89427,26 @@ rejections:
   target_build: '28000.1764'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1764'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1764'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/stuck-at-build-27754-1000-in-canary-channel/4565651
   reason: wrong_kb_for_current_patch
   run_id: 47185598235-1
@@ -88737,6 +89787,16 @@ rejections:
   target_build: '28000.1836'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1836'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -89087,6 +90147,16 @@ rejections:
   target_build: '28000.1896'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1896'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -89432,6 +90502,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2113'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2113'
@@ -89782,6 +90862,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2179'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2179'
@@ -90132,6 +91222,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2269'
@@ -90487,6 +91587,16 @@ rejections:
   target_build: '28000.2340'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -90571,7 +91681,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51597762044-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -90832,6 +91942,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-17'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -90921,7 +92041,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51542317708-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2608'
@@ -91187,6 +92307,16 @@ rejections:
   target_build: '28000.2608'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -91271,7 +92401,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2704'
@@ -91537,6 +92667,16 @@ rejections:
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -91621,7 +92761,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2804'
@@ -91887,6 +93027,16 @@ rejections:
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -91971,7 +93121,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2954'
@@ -92237,6 +93387,16 @@ rejections:
   target_build: '28000.2954'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -92321,7 +93481,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2956'
@@ -92587,6 +93747,16 @@ rejections:
   target_build: '28000.2956'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -92671,7 +93841,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3086'
@@ -92937,6 +94107,16 @@ rejections:
   target_build: '28000.3086'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -93021,7 +94201,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3231'
@@ -93287,6 +94467,16 @@ rejections:
   target_build: '28000.3231'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -93371,7 +94561,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3237'
@@ -93637,6 +94827,16 @@ rejections:
   target_build: '28000.3237'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -93721,7 +94921,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3365'
@@ -93987,6 +95187,16 @@ rejections:
   target_build: '28000.3365'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -94071,7 +95281,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3501'
@@ -94337,6 +95547,16 @@ rejections:
   target_build: '28000.3501'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -94421,7 +95641,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -94687,6 +95907,16 @@ rejections:
   target_build: '28000.3620'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -94771,7 +96001,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -95037,6 +96267,16 @@ rejections:
   target_build: '28000.3779'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -95121,7 +96361,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3782'
@@ -95387,6 +96627,16 @@ rejections:
   target_build: '28000.3782'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -95471,7 +96721,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -95682,6 +96932,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -95771,7 +97031,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -96037,6 +97297,16 @@ rejections:
   target_build: '26300.10075'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -96121,7 +97391,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10248'
@@ -96387,6 +97657,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -96471,7 +97751,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10251'
@@ -96737,6 +98017,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -96821,7 +98111,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10253'
@@ -97022,6 +98312,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-20'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10253'
@@ -97367,6 +98667,16 @@ rejections:
   target_build: '26300.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -97451,7 +98761,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -97717,6 +99027,16 @@ rejections:
   target_build: '26300.9550'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -97801,7 +99121,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -98057,6 +99377,16 @@ rejections:
   target_build: '26300.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -98141,7 +99471,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9725'
@@ -98407,6 +99737,16 @@ rejections:
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -98491,7 +99831,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9818'
@@ -98757,6 +100097,16 @@ rejections:
   target_build: '26300.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -98841,7 +100191,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
@@ -99097,6 +100447,16 @@ rejections:
   target_build: '26300.9974'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/eft--battleye-bedaisy-sys-launch-hang-on-windows-11-insider-build-29728-1002/4586545
+  reason: wrong_kb_for_current_patch
+  run_id: 52938051792-1
+  first_seen: '2026-12-31'
+  last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/file-history-problems-after-installing-kb5124008-kb5126052kb5126146-kb5122878-an/4554623
   reason: wrong_kb_for_current_patch
   run_id: 52468912462-1
@@ -99181,7 +100541,7 @@ rejections:
   reason: wrong_kb_for_current_patch
   run_id: 51502911336-1
   first_seen: '2026-12-24'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 31.1.2
   target_build: ''
@@ -99221,7 +100581,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.1.2
   target_build: ''
@@ -99251,7 +100611,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.1.2
   target_build: ''
@@ -99261,7 +100621,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.1.2
   target_build: ''
@@ -99271,7 +100631,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.1.2
   target_build: ''
@@ -99281,7 +100641,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.2.1
   target_build: ''
@@ -99291,7 +100651,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.2.1
   target_build: ''
@@ -99301,7 +100661,7 @@ rejections:
   reason: generic_or_no_concrete_issue
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-24'
+  last_seen: '2026-12-31'
 - product_id: obs-studio
   update_version: 32.2.2
   target_build: ''

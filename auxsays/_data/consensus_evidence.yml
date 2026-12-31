@@ -182605,3 +182605,62 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18779
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18779
+  parent_title: SAM3DBody_FaceExpression maps several ARKit blendshapes to the wrong MHR channels (blink does not close the eyes)
+  report_title: SAM3DBody_FaceExpression maps several ARKit blendshapes to the wrong MHR channels (blink does not close the eyes)
+  report_text_excerpt: 'SAM3DBody_FaceExpression maps several ARKit blendshapes to the wrong MHR channels (blink does not close the eyes) ### Custom Node Testing Not tried with custom nodes disabled. The server has some installed (see the startup log); the workflow uses core nodes only, and the...'
+  captured_at: '2026-12-31T09:49:23Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_declaration
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...sion: 3.12.3 (main, Jan 8 2026, 11:30:50) [GCC 13.3.0] [INFO] ComfyUI version: 0.50.0 [INFO] comfy-aimdo version: 0.6.2 [INFO] comfy-kitchen version: 0.2.45 [WARNING...'
+  excerpt_norm_sha256: 94e30dd84ef7ec1b09db8b6f30f4c0f24f36711de908d23e45349d3486cf16c6
+  title_dedup_sha256: f3150e733a46f89a99f66a82ed38d00acf8e1487adf6f07fc871d0c937857e12
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-1-0-github-issue-14402
+  product_id: obs-studio
+  update_version: 33.1.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14402
+  parent_title: Apple Silicon M3 Pro Crashes Upon opening the app on Mac
+  report_title: Apple Silicon M3 Pro Crashes Upon opening the app on Mac
+  report_text_excerpt: '### Operating System Info macOS 27 ### Other OS _No response_ ### OBS Studio Version 33.1.0 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL cannot provide since I can''t open the app to run. ### OBS Studio Crash Log URL _No response_ ### Expected Behavior'
+  captured_at: '2026-12-31T10:25:19Z'
+  source_date: '2026-12-31'
+  patch_version_matched: true
+  matched_version: 33.1.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: freeze / hang
+  workflow_area: application stability
+  platform: macos
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 5e8e49bbf7b8dc851eaa844dd37af7554ab6e4bc648852564f51949802c0ef40
+  title_dedup_sha256: c2824354fd48302c7c8a134b6ec06589bcb4c9823ab6ab6909c95bbf2cd19836
+  issue_bucket: crash or stability problems
+  facts_rule_version: v1
