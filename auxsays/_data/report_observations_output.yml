@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-30T19:45:35Z'
-source_commit: 3ce0d374f8e7f2fb7df764e2f37fb579f670fb1f
+generated_at: '2026-12-31T19:08:23Z'
+source_commit: 44779e1044e92e1044b299ec1d571c60f1a2c30d
 vocabulary:
   boot_failure: boot failures or blue-screen stop errors
   crash: crashes
@@ -1986,6 +1986,18 @@ observations:
     fp: sha256:f787a13a942794b76e6cb48315f89f49400ff3ec38fed87c5fe08f4b8e20681d
 - page: microsoft-windows-11|26H2|26300.10248
   kind: symptom
+  label: hang_freeze
+  rows:
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6103611-question-6103611
+    fp: sha256:6ab5b1c36058acbed2fec9dfcf4436e12c77ea198c2e17131249b38002203f4e
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115824-question-6115824
+    fp: sha256:8f8b7acd2398d75b098c19958111b74a93f775d3e999471a9a8433a416ac6a64
+- page: microsoft-windows-11|26H2|26300.10248
+  kind: symptom
   label: install_failure
   rows:
   - product_id: microsoft-windows-11
@@ -2164,6 +2176,10 @@ observations:
     update_version: 26H2
     id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115047-question-6115047
     fp: sha256:9bb32736910f2433bc07a5388463d02f5c0620714d660dc530f1a9648ccb03b6
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6115534-question-6115534
+    fp: sha256:fb7f3e98899cb631e1a98e1f3bd1f4701ec0d1ed50639ce3d7096461aaaf6b49
 - page: microsoft-windows-11|26H2|26300.9818
   kind: identifier
   label: '0x800f081f'
