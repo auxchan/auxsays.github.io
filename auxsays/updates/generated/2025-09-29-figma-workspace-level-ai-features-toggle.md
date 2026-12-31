@@ -17,8 +17,8 @@ update_version: Workspace-level AI features toggle
 update_logo_text: FIG
 update_published_at: '2025-09-29T00:00:00.000Z'
 update_last_checked: '2026-08-05T12:51:49Z'
-source_last_checked: '2026-11-23T11:03:10Z'
-official_body_last_checked: '2026-11-23T11:03:10Z'
+source_last_checked: '2026-12-31T12:06:17Z'
+official_body_last_checked: '2026-12-31T12:06:17Z'
 record_last_updated: '2026-08-05T12:51:49Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-23T11:03:10Z'
+  url: https://www.figma.com/release-notes/?title=workspace-level-ai-settings
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-31T12:06:17Z'
   url: https://www.figma.com/release-notes/?title=workspace-level-ai-settings
   status: captured-from-rss-feed
   body_captured: true

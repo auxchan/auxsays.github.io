@@ -18,8 +18,8 @@ update_version: Kimi K3.2 Flash now available in AI Gateway and Agent Runners
 update_logo_text: NET
 update_published_at: '2026-12-30T00:00:00Z'
 update_last_checked: '2026-12-30T16:12:35Z'
-source_last_checked: '2026-12-31T04:20:56Z'
-official_body_last_checked: '2026-12-31T04:20:56Z'
+source_last_checked: '2026-12-31T12:06:40Z'
+official_body_last_checked: '2026-12-31T12:06:40Z'
 record_last_updated: '2026-12-30T16:12:35Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -83,6 +83,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-12-31T04:20:56Z'
+  url: https://www.netlify.com/changelog/2026-12-30-kimi-k3-2-flash-agent-runners/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2026-12-31T12:06:40Z'
   url: https://www.netlify.com/changelog/2026-12-30-kimi-k3-2-flash-agent-runners/
   status: captured-from-official-html
   body_captured: true
