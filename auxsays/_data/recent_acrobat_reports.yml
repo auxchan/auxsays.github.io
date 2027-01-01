@@ -65,7 +65,7 @@ reports:
   window_start: '2026-11-16'
   window_version: 26.003.22110
 - attribution_state: not_established
-  captured_at: '2026-12-31T13:29:48Z'
+  captured_at: '2027-01-01T03:20:10Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -85,7 +85,7 @@ reports:
   window_start: '2026-11-02'
   window_version: 26.003.22075
 - attribution_state: not_established
-  captured_at: '2026-12-31T13:29:48Z'
+  captured_at: '2027-01-01T03:20:10Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -425,7 +425,7 @@ reports:
   window_start: '2025-11-20'
   window_version: 25.001.20937
 - attribution_state: not_established
-  captured_at: '2026-12-23T07:24:07Z'
+  captured_at: '2027-01-01T03:20:10Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1086,7 +1086,7 @@ reports:
   window_start: '2021-07-28'
   window_version: 21.005.20060
 - attribution_state: not_established
-  captured_at: '2026-12-21T13:32:58Z'
+  captured_at: '2027-01-01T03:20:10Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1102,11 +1102,11 @@ reports:
   source_url: https://community.adobe.com/questions-9/cannot-save-a-document-after-it-has-been-signed-1258000
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 21.001.20145
-  window_end: '2021-05-11'
+  window_end: '2021-04-16'
   window_start: '2021-03-10'
   window_version: 21.001.20145
 - attribution_state: not_established
-  captured_at: '2026-12-21T19:26:30Z'
+  captured_at: '2027-01-01T03:20:10Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2645,7 +2645,7 @@ reports:
   window_start: '2022-01-11'
   window_version: 21.011.20039
 - attribution_state: not_established
-  captured_at: '2026-12-21T19:39:17Z'
+  captured_at: '2027-01-01T03:33:24Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
