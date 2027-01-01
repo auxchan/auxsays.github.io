@@ -184108,3 +184108,30 @@ evidence:
   title_dedup_sha256: f3870d84b9fc741f637e2bd03933a6e3633da00041470cd7bb5da68374ceba56
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: obs-studio-33-1-0-github-issue-14414
+  product_id: obs-studio
+  update_version: 33.1.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14414
+  parent_title: 'obs-vst3: OBS 33.1.0 hangs on quit on macOS because the VST3 scanner blocks on a full stderr pipe'
+  report_title: 'obs-vst3: OBS 33.1.0 hangs on quit on macOS because the VST3 scanner blocks on a full stderr pipe'
+  report_text_excerpt: '### Operating System Info macOS 26 ### Other OS _No response_ ### OBS Studio Version 33.1.0 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL https://obsproject.com/logs/turYbAOjqJW9A0nF ### OBS Studio Crash Log URL _No response_ ### Expected Behavior The b'
+  captured_at: '2027-01-01T21:09:28Z'
+  source_date: '2027-01-01'
+  patch_version_matched: true
+  matched_version: 33.1.0
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 26844d1dacffad8cc9b9dd444d49187d2102a571ba966067bb0e41bfedb48797
+  title_dedup_sha256: 35dbbeaf865ff3dad6989e0ac9e3333ebbc7d1aebbdff3c54ea1177206b6a99e
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1
