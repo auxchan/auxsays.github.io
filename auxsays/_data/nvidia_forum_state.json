@@ -1,8 +1,8 @@
 {
   "last_cycle": {
-    "at": "2026-12-31T23:56:53Z",
+    "at": "2027-01-01T15:10:45Z",
     "outcome": "ok",
-    "requests": 12
+    "requests": 10
   },
   "provenance": {
     "collection_authorization": "owner risk acceptance; NVIDIA permission not established",
@@ -298,6 +298,12 @@
         "replies_not_embedded"
       ],
       "created": 1788958802,
+      "deferred": {
+        "first_deferred_at": "2027-01-01T15:10:45Z",
+        "queued_at": "2027-01-01T15:10:45Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-20T21:29:33Z",
       "gap_reasons": [],
       "last_activity": 1795144982,
@@ -416,6 +422,12 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1789060987,
+      "deferred": {
+        "first_deferred_at": "2027-01-01T15:10:45Z",
+        "queued_at": "2027-01-01T15:10:45Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-22T20:46:19Z",
       "gap_reasons": [],
       "last_activity": 1795379979,
@@ -496,12 +508,6 @@
         "replies_not_embedded"
       ],
       "created": 1791291602,
-      "deferred": {
-        "first_deferred_at": "2026-12-31T10:20:00Z",
-        "queued_at": "2026-12-31T10:20:00Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-05T09:02:07Z",
       "gap_reasons": [],
       "last_activity": 1798386262,
@@ -660,7 +666,7 @@
         "first_deferred_at": "2026-12-31T23:56:53Z",
         "queued_at": "2026-12-31T23:56:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-20T21:29:25Z",
       "gap_reasons": [],
@@ -783,6 +789,12 @@
         "replies_not_embedded"
       ],
       "created": 1793800802,
+      "deferred": {
+        "first_deferred_at": "2027-01-01T15:10:45Z",
+        "queued_at": "2027-01-01T15:10:45Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-11-19T21:42:45Z",
       "gap_reasons": [],
       "last_activity": 1796065076,
@@ -957,12 +969,6 @@
         "older_comments_outside_window"
       ],
       "created": 1794493802,
-      "deferred": {
-        "first_deferred_at": "2026-12-31T23:56:53Z",
-        "queued_at": "2026-12-31T23:56:53Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-19T21:42:37Z",
       "gap_reasons": [],
       "last_activity": 1796929260,
@@ -1180,28 +1186,6 @@
         ]
       ]
     },
-    "592933": {
-      "community_id": 13,
-      "community_slug": "game-ready-drivers",
-      "coverage": [],
-      "created": 1794652816,
-      "first_read_at": "2026-11-19T21:43:09Z",
-      "gap_reasons": [],
-      "last_activity": 1794908985,
-      "last_read_at": "2026-11-19T21:43:09Z",
-      "staff": false,
-      "title": "NVIDIA Driver 621.24 – Samsung QE55Q6FNATXXH TV no longer detected via HDMI (RTX 5070)",
-      "title_versions": [
-        "621.24"
-      ],
-      "total_rows": 1,
-      "window": [
-        [
-          3633888,
-          1794670680
-        ]
-      ]
-    },
     "593067": {
       "community_id": 13,
       "community_slug": "game-ready-drivers",
@@ -1243,12 +1227,6 @@
         "older_comments_outside_window"
       ],
       "created": 1795528802,
-      "deferred": {
-        "first_deferred_at": "2026-12-31T23:56:53Z",
-        "queued_at": "2026-12-31T23:56:53Z",
-        "reason": "thread_cap",
-        "times_deferred": 1
-      },
       "first_read_at": "2026-11-26T22:37:09Z",
       "gap_reasons": [],
       "last_activity": 1798503028,
@@ -1398,7 +1376,7 @@
         "first_deferred_at": "2026-12-31T23:56:53Z",
         "queued_at": "2026-12-31T23:56:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-11-29T15:58:19Z",
       "gap_reasons": [],
@@ -1425,6 +1403,12 @@
         "replies_not_embedded"
       ],
       "created": 1796133662,
+      "deferred": {
+        "first_deferred_at": "2027-01-01T15:10:45Z",
+        "queued_at": "2027-01-01T15:10:45Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-03T20:55:49Z",
       "gap_reasons": [],
       "last_activity": 1798748169,
@@ -1573,7 +1557,7 @@
         "first_deferred_at": "2026-12-31T23:56:53Z",
         "queued_at": "2026-12-31T23:56:53Z",
         "reason": "thread_cap",
-        "times_deferred": 1
+        "times_deferred": 2
       },
       "first_read_at": "2026-12-07T17:38:12Z",
       "gap_reasons": [],
@@ -1626,12 +1610,6 @@
       "community_slug": "studio-drivers",
       "coverage": [],
       "created": 1796977059,
-      "deferred": {
-        "first_deferred_at": "2026-12-31T10:20:00Z",
-        "queued_at": "2026-12-31T10:20:00Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-13T21:59:58Z",
       "gap_reasons": [],
       "last_activity": 1796977059,
@@ -1666,24 +1644,22 @@
       "community_slug": "game-ready-drivers",
       "coverage": [],
       "created": 1797977309,
-      "deferred": {
-        "first_deferred_at": "2026-12-31T10:20:00Z",
-        "queued_at": "2026-12-31T10:20:00Z",
-        "reason": "thread_cap",
-        "times_deferred": 2
-      },
       "first_read_at": "2026-12-24T05:17:57Z",
       "gap_reasons": [],
-      "last_activity": 1798396785,
-      "last_read_at": "2026-12-28T03:57:57Z",
+      "last_activity": 1798807411,
+      "last_read_at": "2027-01-01T15:11:17Z",
       "staff": false,
       "title": "RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47",
       "title_versions": [
         "621.14",
         "621.47"
       ],
-      "total_rows": 9,
+      "total_rows": 10,
       "window": [
+        [
+          3640850,
+          1798807411
+        ],
         [
           3640382,
           1798396785
@@ -1727,6 +1703,12 @@
       "community_slug": "geforce-graphics-cards",
       "coverage": [],
       "created": 1798641908,
+      "deferred": {
+        "first_deferred_at": "2027-01-01T15:10:45Z",
+        "queued_at": "2027-01-01T15:10:45Z",
+        "reason": "thread_cap",
+        "times_deferred": 1
+      },
       "first_read_at": "2026-12-31T23:57:25Z",
       "gap_reasons": [],
       "last_activity": 1798647299,

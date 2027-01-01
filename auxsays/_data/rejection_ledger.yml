@@ -7711,7 +7711,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7721,7 +7721,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7731,7 +7731,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7741,7 +7741,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7751,7 +7751,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7761,7 +7761,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7771,7 +7771,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7781,7 +7781,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30005
   target_build: ''
@@ -7791,7 +7791,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30010
   target_build: ''
@@ -8021,7 +8021,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30025
   target_build: ''
@@ -8031,7 +8031,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30025
   target_build: ''
@@ -8041,7 +8041,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30025
   target_build: ''
@@ -8051,7 +8051,17 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-2025-001-20458-keeps-crashing-1301880
+  reason: missing_exact_patch_version_match
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30025
   target_build: ''
@@ -8061,7 +8071,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.001.30025
   target_build: ''
@@ -8077,11 +8087,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/adobe-acrobat-reader-crashes-after-startup-in-windows-1303277
+  reason: wrong_product
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: adobe-acrobat-pro
+  update_version: 20.001.30025
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-9/how-to-get-acrobat-pro-2020-activated-on-macos-ventura-1279662
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.004.30005
   target_build: ''
@@ -10841,7 +10861,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10851,7 +10871,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10861,7 +10881,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10871,7 +10891,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10881,7 +10901,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10891,7 +10911,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10901,7 +10921,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10911,7 +10931,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10921,7 +10941,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10931,7 +10951,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10941,7 +10961,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10951,7 +10971,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10961,7 +10981,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20041
   target_build: ''
@@ -10971,7 +10991,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 20.012.20043
   target_build: ''
@@ -12781,7 +12801,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12791,7 +12811,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12801,7 +12821,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12811,7 +12831,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12821,7 +12841,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12831,7 +12851,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12841,7 +12861,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12851,7 +12871,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12861,7 +12881,7 @@ rejections:
   reason: acrobat_standard_edition_not_tracked
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12871,7 +12891,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12881,7 +12901,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12891,7 +12911,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12901,7 +12921,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12911,7 +12931,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12921,7 +12941,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12931,7 +12951,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12941,7 +12961,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.001.20155
   target_build: ''
@@ -12951,7 +12971,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 21.005.20048
   target_build: ''
@@ -21277,11 +21297,21 @@ rejections:
   target_build: ''
   method_id: adobe_community_algolia_search
   source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-624/acrobat-pro-mac-package-installs-sequoia-682395
+  reason: missing_exact_patch_version_match
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: adobe-acrobat-pro
+  update_version: 24.004.20219
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
   source_url: https://community.adobe.com/questions-652/problems-placing-pdf-in-illustrator-814294
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -21291,7 +21321,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -21301,7 +21331,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -21311,7 +21341,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -21321,7 +21351,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -21331,7 +21361,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20219
   target_build: ''
@@ -21341,7 +21371,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21351,7 +21381,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21361,7 +21391,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21371,7 +21401,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21381,7 +21411,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21391,7 +21421,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21401,7 +21431,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21411,7 +21441,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21421,7 +21451,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21431,7 +21461,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21441,7 +21471,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21451,7 +21481,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21461,7 +21491,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21471,7 +21501,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20220
   target_build: ''
@@ -21481,7 +21511,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-pro
   update_version: 24.004.20243
   target_build: ''
@@ -40541,7 +40571,7 @@ rejections:
   reason: source_url_not_specific_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40551,7 +40581,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40561,7 +40591,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40571,7 +40601,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40581,7 +40611,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40591,7 +40621,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40601,7 +40631,7 @@ rejections:
   reason: version_named_but_rollback_target
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40611,7 +40641,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40621,7 +40651,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40631,7 +40661,7 @@ rejections:
   reason: version_named_but_rollback_target
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40641,7 +40671,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20140
   target_build: ''
@@ -40651,7 +40681,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40661,7 +40691,7 @@ rejections:
   reason: source_url_not_specific_report
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40671,7 +40701,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40681,7 +40711,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40691,7 +40721,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40701,7 +40731,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40711,7 +40741,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40721,7 +40751,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40731,7 +40761,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40741,7 +40771,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40751,7 +40781,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40761,7 +40791,7 @@ rejections:
   reason: missing_product_attribution
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40771,7 +40801,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40781,7 +40811,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40791,7 +40821,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20142
   target_build: ''
@@ -40801,7 +40831,7 @@ rejections:
   reason: wrong_product
   run_id: 50935429137-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 21.001.20145
   target_build: ''
@@ -50511,7 +50541,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50521,7 +50551,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50531,7 +50561,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50541,7 +50571,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50551,7 +50581,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50561,7 +50591,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50571,7 +50601,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20219
   target_build: ''
@@ -50581,7 +50611,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50591,7 +50621,7 @@ rejections:
   reason: version_named_but_working
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50601,7 +50631,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50611,7 +50641,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50621,7 +50651,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50631,7 +50661,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50641,7 +50671,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50651,7 +50681,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50661,7 +50691,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50671,7 +50701,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50681,7 +50711,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50691,7 +50721,7 @@ rejections:
   reason: wrong_product
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20220
   target_build: ''
@@ -50701,7 +50731,7 @@ rejections:
   reason: not_a_real_issue_report
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 24.004.20243
   target_build: ''
@@ -56671,7 +56701,7 @@ rejections:
   reason: multiple_builds_named_target_not_blamed
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.21996
   target_build: ''
@@ -56701,7 +56731,17 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-12/official-acrobat-reader-windows-8-1-download-downloads-setup-not-compatible-with-win-8-1-1656674
+  reason: missing_exact_patch_version_match
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -56721,7 +56761,7 @@ rejections:
   reason: missing_exact_patch_version_match
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -56741,7 +56781,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -56751,7 +56791,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -56761,7 +56801,17 @@ rejections:
   reason: missing_product_attribution
   run_id: 50995176857-1
   first_seen: '2026-12-22'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
+- product_id: adobe-acrobat-reader
+  update_version: 26.002.22008
+  target_build: ''
+  method_id: adobe_community_algolia_search
+  source_type: adobe_community_bug_report
+  source_url: https://community.adobe.com/questions-9/my-adobe-acrobat-program-reports-a-crash-when-i-attempt-to-open-a-file-is-there-a-fix-1658818
+  reason: wrong_product
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22008
   target_build: ''
@@ -56791,7 +56841,7 @@ rejections:
   reason: wrong_product
   run_id: 47185598235-1
   first_seen: '2026-12-03'
-  last_seen: '2026-12-22'
+  last_seen: '2027-01-01'
 - product_id: adobe-acrobat-reader
   update_version: 26.002.22031
   target_build: ''
@@ -61127,6 +61177,16 @@ rejections:
   target_build: '22631.7079'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7079'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -61481,6 +61541,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7219'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
@@ -61842,6 +61912,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7376'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7376'
@@ -62207,6 +62287,16 @@ rejections:
   target_build: '22631.7517'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7517'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -62567,6 +62657,16 @@ rejections:
   target_build: '22631.7582'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7582'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -62927,6 +63027,16 @@ rejections:
   target_build: '22631.7584'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7584'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -63282,6 +63392,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7652'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7652'
@@ -63642,6 +63762,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7654'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7654'
@@ -64002,6 +64132,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7711'
@@ -64362,6 +64502,16 @@ rejections:
   run_id: 48251726500-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-30'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7714'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7714'
@@ -64722,6 +64872,16 @@ rejections:
   run_id: 48251726500-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-30'
+- product_id: microsoft-windows-11
+  update_version: 23H2
+  target_build: '22631.7783'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 23H2
   target_build: '22631.7783'
@@ -65082,6 +65242,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-30'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10248'
@@ -65441,6 +65611,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
@@ -65792,6 +65972,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-27'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.10253'
@@ -70857,6 +71047,16 @@ rejections:
   target_build: '26100.8457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -71217,6 +71417,16 @@ rejections:
   target_build: '26100.8524'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -71577,6 +71787,16 @@ rejections:
   target_build: '26100.8655'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -71931,6 +72151,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
@@ -72297,6 +72527,16 @@ rejections:
   target_build: '26100.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -72657,6 +72897,16 @@ rejections:
   target_build: '26100.8894'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -73017,6 +73267,16 @@ rejections:
   target_build: '26100.8973'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_feature_train_for_kb
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -73377,6 +73637,16 @@ rejections:
   target_build: '26100.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -73737,6 +74007,16 @@ rejections:
   target_build: '26100.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -74092,6 +74372,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9445'
@@ -74457,6 +74747,16 @@ rejections:
   target_build: '26100.9457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -74812,6 +75112,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_feature_train_for_kb
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9550'
@@ -75177,6 +75487,16 @@ rejections:
   target_build: '26100.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -75537,6 +75857,16 @@ rejections:
   target_build: '26100.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -75892,6 +76222,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 24H2
+  target_build: '26100.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 24H2
   target_build: '26100.9974'
@@ -76252,6 +76592,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10075'
@@ -76617,6 +76967,16 @@ rejections:
   target_build: '26200.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 48189720397-1
@@ -76977,6 +77337,16 @@ rejections:
   target_build: '26200.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 48715184661-1
@@ -77322,6 +77692,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-27'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.10253'
@@ -82077,6 +82457,16 @@ rejections:
   target_build: '26200.8328'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8328'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -82437,6 +82827,16 @@ rejections:
   target_build: '26200.8457'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -82791,6 +83191,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8524'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
@@ -83151,6 +83561,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8655'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
@@ -83517,6 +83937,16 @@ rejections:
   target_build: '26200.8737'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8737'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -83877,6 +84307,16 @@ rejections:
   target_build: '26200.8875'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8875'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -84237,6 +84677,16 @@ rejections:
   target_build: '26200.8894'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8894'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -84592,6 +85042,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.8973'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: cross_patch_duplicate
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.8973'
@@ -84957,6 +85417,16 @@ rejections:
   target_build: '26200.9168'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9168'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -85317,6 +85787,16 @@ rejections:
   target_build: '26200.9278'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9278'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -85672,6 +86152,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9445'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9445'
@@ -86022,6 +86512,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9457'
@@ -86727,6 +87227,16 @@ rejections:
   target_build: '26200.9711'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -87087,6 +87597,16 @@ rejections:
   target_build: '26200.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -87447,6 +87967,16 @@ rejections:
   target_build: '26200.9818'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: identity_not_the_subject
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -87802,6 +88332,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 25H2
+  target_build: '26200.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 25H2
   target_build: '26200.9974'
@@ -89947,6 +90487,16 @@ rejections:
   target_build: '28000.1896'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.1896'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -90307,6 +90857,16 @@ rejections:
   target_build: '28000.2113'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2113'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -90661,6 +91221,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2179'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
@@ -91021,6 +91591,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 47185598235-1
   first_seen: '2026-12-03'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2269'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
@@ -91382,6 +91962,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2340'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2340'
@@ -91742,6 +92332,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2525'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2525'
@@ -92107,6 +92707,16 @@ rejections:
   target_build: '28000.2608'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2608'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -92467,6 +93077,16 @@ rejections:
   target_build: '28000.2704'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2704'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -92827,6 +93447,16 @@ rejections:
   target_build: '28000.2804'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2804'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -93182,6 +93812,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2954'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2954'
@@ -93542,6 +94182,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.2956'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.2956'
@@ -93902,6 +94552,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3086'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3086'
@@ -94262,6 +94922,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3231'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3231'
@@ -94622,6 +95292,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3237'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3237'
@@ -94982,6 +95662,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3365'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3365'
@@ -95342,6 +96032,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3501'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3501'
@@ -95702,6 +96402,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3620'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3620'
@@ -96062,6 +96772,16 @@ rejections:
   run_id: 48189720397-1
   first_seen: '2026-12-09'
   last_seen: '2026-12-30'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3779'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3779'
@@ -96421,6 +97141,16 @@ rejections:
   reason: account_backend_issue_not_patch
   run_id: 48715184661-1
   first_seen: '2026-12-11'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3782'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
   last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
@@ -96772,6 +97502,16 @@ rejections:
   run_id: 49060470429-1
   first_seen: '2026-12-13'
   last_seen: '2026-12-27'
+- product_id: microsoft-windows-11
+  update_version: 26H1
+  target_build: '28000.3784'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H1
   target_build: '28000.3784'
@@ -97092,6 +97832,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10075'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.10075'
@@ -97457,6 +98207,16 @@ rejections:
   target_build: '26300.10248'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10248'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 48189720397-1
@@ -97817,6 +98577,16 @@ rejections:
   target_build: '26300.10251'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10251'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 48715184661-1
@@ -98167,6 +98937,16 @@ rejections:
   target_build: '26300.10253'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.10253'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 49060470429-1
@@ -98462,6 +99242,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9457'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9457'
@@ -98822,6 +99612,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9550'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_feature_train_for_kb
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9550'
@@ -99182,6 +99982,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9711'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9711'
@@ -99537,6 +100347,16 @@ rejections:
   target_build: '26300.9725'
   method_id: techcommunity_windows_sitemap
   source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9725'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
   source_url: https://techcommunity.microsoft.com/discussions/windows11/does-kb5132057-fix-the-issue-with-file-history/4575224
   reason: generic_support_request
   run_id: 47185598235-1
@@ -99892,6 +100712,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9818'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: identity_not_the_subject
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9818'
@@ -100252,6 +101082,16 @@ rejections:
   run_id: 47185598235-1
   first_seen: '2026-12-03'
   last_seen: '2026-12-31'
+- product_id: microsoft-windows-11
+  update_version: 26H2
+  target_build: '26300.9974'
+  method_id: techcommunity_windows_sitemap
+  source_type: microsoft_tech_community
+  source_url: https://techcommunity.microsoft.com/discussions/windows11/action-needed-windows-1011-file-history-bug-kb5101684--kb5120249-%e2%80%93-kb5124010-%e2%80%93-p/4586818
+  reason: wrong_kb_for_current_patch
+  run_id: 53148326957-1
+  first_seen: '2027-01-01'
+  last_seen: '2027-01-01'
 - product_id: microsoft-windows-11
   update_version: 26H2
   target_build: '26300.9974'
