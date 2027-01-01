@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2026-12-31T22:45:18Z'
+  captured_at: '2027-01-01T06:47:18Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1066,7 +1066,7 @@ reports:
   window_start: '2022-03-09'
   window_version: 20.005.30314
 - attribution_state: not_established
-  captured_at: '2026-12-22T00:30:02Z'
+  captured_at: '2027-01-01T06:47:18Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2524,7 +2524,7 @@ reports:
   window_start: '2023-03-07'
   window_version: 23.001.20064
 - attribution_state: not_established
-  captured_at: '2026-12-22T14:10:20Z'
+  captured_at: '2027-01-01T07:00:42Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2541,7 +2541,7 @@ reports:
   source_url: https://community.adobe.com/questions-9/interactive-pdf-acrobat-reader-error-you-cannot-save-a-completed-copy-of-this-form-on-your-computer-1279457
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 22.003.20322
-  window_end: '2023-03-22'
+  window_end: '2023-03-07'
   window_start: '2023-02-16'
   window_version: 22.003.20322
 - attribution_state: not_established
@@ -2685,7 +2685,7 @@ reports:
   window_start: '2021-09-14'
   window_version: 21.007.20091
 - attribution_state: not_established
-  captured_at: '2026-12-22T00:42:53Z'
+  captured_at: '2027-01-01T07:00:42Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
