@@ -4,8 +4,8 @@
 schema_version: 1
 rule_version: report-observations-4
 fingerprint_rule: report-row-inputs-1
-generated_at: '2026-12-31T19:08:23Z'
-source_commit: 44779e1044e92e1044b299ec1d571c60f1a2c30d
+generated_at: '2027-01-01T20:06:21Z'
+source_commit: bd3ddd9be932843f7da2f0687ce4934eacbe32b2
 vocabulary:
   boot_failure: boot failures or blue-screen stop errors
   crash: crashes
@@ -2084,6 +2084,10 @@ observations:
     update_version: 26H2
     id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6099834-question-6099834
     fp: sha256:633413a558f329106644c9a125f79f4af5f79191f70ff241370c3d8633655609
+  - product_id: microsoft-windows-11
+    update_version: 26H2
+    id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6116287-question-6116287
+    fp: sha256:1d29e622c28b97192348cc6f47d8cf4e888e153f3182792c92aaa4413e373a10
 - page: microsoft-windows-11|26H2|26300.10253
   kind: identifier
   label: '0x80070005'
