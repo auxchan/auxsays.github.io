@@ -17,8 +17,8 @@ update_version: Enhanced Contrast Mode
 update_logo_text: FIG
 update_published_at: '2025-09-17T00:00:00.000Z'
 update_last_checked: '2026-08-11T08:51:47Z'
-source_last_checked: '2026-11-26T01:34:47Z'
-official_body_last_checked: '2026-11-26T01:34:47Z'
+source_last_checked: '2027-01-01T09:35:19Z'
+official_body_last_checked: '2027-01-01T09:35:19Z'
 record_last_updated: '2026-08-11T08:51:47Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-26T01:34:47Z'
+  url: https://www.figma.com/release-notes/?title=enhanced-contrast-mode
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2027-01-01T09:35:19Z'
   url: https://www.figma.com/release-notes/?title=enhanced-contrast-mode
   status: captured-from-rss-feed
   body_captured: true

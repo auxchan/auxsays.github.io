@@ -17,8 +17,8 @@ update_version: Send prompts while Agent Runners is still working
 update_logo_text: NET
 update_published_at: '2026-12-28T00:00:00Z'
 update_last_checked: '2026-12-28T09:27:37Z'
-source_last_checked: '2027-01-01T06:05:26Z'
-official_body_last_checked: '2027-01-01T06:05:26Z'
+source_last_checked: '2027-01-01T09:35:40Z'
+official_body_last_checked: '2027-01-01T09:35:40Z'
 record_last_updated: '2026-12-30T16:12:35Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -71,11 +71,6 @@ official_source_classification_note: Official vendor sources are classified befo
   fixed issues, and vendor announcements are not mislabeled.
 official_sources: []
 official_source_attempts:
-- at: '2026-12-31T04:20:56Z'
-  url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
-  status: captured-from-official-html
-  body_captured: true
-  checksums_captured: false
 - at: '2026-12-31T12:06:40Z'
   url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
   status: captured-from-official-html
@@ -92,6 +87,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2027-01-01T06:05:26Z'
+  url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
+  status: captured-from-official-html
+  body_captured: true
+  checksums_captured: false
+- at: '2027-01-01T09:35:40Z'
   url: https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/
   status: captured-from-official-html
   body_captured: true
