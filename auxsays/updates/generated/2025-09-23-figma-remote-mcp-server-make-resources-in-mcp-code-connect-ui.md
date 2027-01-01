@@ -17,8 +17,8 @@ update_version: Remote MCP Server, Make Resources in MCP & Code Connect UI
 update_logo_text: FIG
 update_published_at: '2025-09-23T00:00:00.000Z'
 update_last_checked: '2026-08-10T20:31:19Z'
-source_last_checked: '2026-11-24T12:51:25Z'
-official_body_last_checked: '2026-11-24T12:51:25Z'
+source_last_checked: '2027-01-01T01:55:37Z'
+official_body_last_checked: '2027-01-01T01:55:37Z'
 record_last_updated: '2026-08-10T20:31:19Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -85,6 +85,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-24T12:51:25Z'
+  url: https://www.figma.com/release-notes/?title=remote-mcp-server
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2027-01-01T01:55:37Z'
   url: https://www.figma.com/release-notes/?title=remote-mcp-server
   status: captured-from-rss-feed
   body_captured: true
