@@ -183758,3 +183758,216 @@ evidence:
   title_dedup_sha256: 07da5ec1040d1905abb67ce8caa05f0c8100939e2acbea989dd57291a8522532
   issue_bucket: update/install failure
   facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640664
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594986/rtx-5090-laptop-62147-hdmi-blackout-nvlddmkm0x76571f-divide-by-zero/?comment=3640664
+  parent_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_text_excerpt: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero Please escalate to the Windows display driver team. My Lenovo Legion Pro 7i (83F5, BIOS Q7CN83WW) twice lost external video, froze and rebooted during sustained local Qwen4 inference. The second incident...
+  captured_at: '2026-12-31T23:57:37Z'
+  source_date: '2026-12-30T14:45:08Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero Please escalate to the Window...
+  excerpt_norm_sha256: 1b56001c17674af7b9e52151f143d2b19ddf24e248f2df117e8ba7733ccb7e58
+  title_dedup_sha256: af2fabc442dfb0937b3fe9f1779d8cbba274dcdfd1de81dbb9054f065db2bfa2
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640676
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594986/rtx-5090-laptop-62147-hdmi-blackout-nvlddmkm0x76571f-divide-by-zero/?comment=3640676
+  parent_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_text_excerpt: Try a clean installation using the same NVIDIA installer—you can do this via the NVIDIA app or by installing just the driver. If that doesn't work, try uninstalling using DDU while in Windows Safe Mode. And if it still doesn't work, install driver version 617.42, or go all the...
+  captured_at: '2026-12-31T23:57:37Z'
+  source_date: '2026-12-30T16:14:59Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...hile in Windows Safe Mode. And if it still doesn''t work, install driver version 617.42, or go all the way back to version 610.62.'
+  excerpt_norm_sha256: bb2a0e8f346f34814c0d95110113722cd6d68faa1fa7305809c48cbcc591d3ee
+  title_dedup_sha256: af2fabc442dfb0937b3fe9f1779d8cbba274dcdfd1de81dbb9054f065db2bfa2
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-62-nvidia-forum-comment-3640676
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594986/rtx-5090-laptop-62147-hdmi-blackout-nvlddmkm0x76571f-divide-by-zero/?comment=3640676
+  parent_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_text_excerpt: Try a clean installation using the same NVIDIA installer—you can do this via the NVIDIA app or by installing just the driver. If that doesn't work, try uninstalling using DDU while in Windows Safe Mode. And if it still doesn't work, install driver version 617.42, or go all the...
+  captured_at: '2026-12-31T23:57:37Z'
+  source_date: '2026-12-30T16:14:59Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: '...doesn''t work, install driver version 617.42, or go all the way back to version 610.62.'
+  excerpt_norm_sha256: bb2a0e8f346f34814c0d95110113722cd6d68faa1fa7305809c48cbcc591d3ee
+  title_dedup_sha256: af2fabc442dfb0937b3fe9f1779d8cbba274dcdfd1de81dbb9054f065db2bfa2
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640664
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594986/rtx-5090-laptop-62147-hdmi-blackout-nvlddmkm0x76571f-divide-by-zero/?comment=3640664
+  parent_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_text_excerpt: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero Please escalate to the Windows display driver team. My Lenovo Legion Pro 7i (83F5, BIOS Q7CN83WW) twice lost external video, froze and rebooted during sustained local Qwen4 inference. The second incident...
+  captured_at: '2026-12-31T23:58:49Z'
+  source_date: '2026-12-30T14:45:08Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero Please escalate to the Window...
+  excerpt_norm_sha256: 1b56001c17674af7b9e52151f143d2b19ddf24e248f2df117e8ba7733ccb7e58
+  title_dedup_sha256: af2fabc442dfb0937b3fe9f1779d8cbba274dcdfd1de81dbb9054f065db2bfa2
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640676
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594986/rtx-5090-laptop-62147-hdmi-blackout-nvlddmkm0x76571f-divide-by-zero/?comment=3640676
+  parent_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_text_excerpt: Try a clean installation using the same NVIDIA installer—you can do this via the NVIDIA app or by installing just the driver. If that doesn't work, try uninstalling using DDU while in Windows Safe Mode. And if it still doesn't work, install driver version 617.42, or go all the...
+  captured_at: '2026-12-31T23:58:49Z'
+  source_date: '2026-12-30T16:14:59Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...hile in Windows Safe Mode. And if it still doesn''t work, install driver version 617.42, or go all the way back to version 610.62.'
+  excerpt_norm_sha256: bb2a0e8f346f34814c0d95110113722cd6d68faa1fa7305809c48cbcc591d3ee
+  title_dedup_sha256: af2fabc442dfb0937b3fe9f1779d8cbba274dcdfd1de81dbb9054f065db2bfa2
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-62-nvidia-forum-comment-3640676
+  product_id: nvidia-studio-driver
+  update_version: '610.62'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/geforce-graphics-cards/5/594986/rtx-5090-laptop-62147-hdmi-blackout-nvlddmkm0x76571f-divide-by-zero/?comment=3640676
+  parent_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_title: RTX 5090 Laptop 621.47 | HDMI blackout, nvlddmkm+0x76571F divide by zero
+  report_text_excerpt: Try a clean installation using the same NVIDIA installer—you can do this via the NVIDIA app or by installing just the driver. If that doesn't work, try uninstalling using DDU while in Windows Safe Mode. And if it still doesn't work, install driver version 617.42, or go all the...
+  captured_at: '2026-12-31T23:58:49Z'
+  source_date: '2026-12-30T16:14:59Z'
+  target_release_date: '2026-06-16'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.62'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: unknown
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.62'
+  matched_field: report_text
+  matched_context: '...doesn''t work, install driver version 617.42, or go all the way back to version 610.62.'
+  excerpt_norm_sha256: bb2a0e8f346f34814c0d95110113722cd6d68faa1fa7305809c48cbcc591d3ee
+  title_dedup_sha256: af2fabc442dfb0937b3fe9f1779d8cbba274dcdfd1de81dbb9054f065db2bfa2
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: obs-studio-33-1-0-github-issue-14406
+  product_id: obs-studio
+  update_version: 33.1.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14406
+  parent_title: SPYWARE activity in OBS Studio from the new OBS VST3 scanner obs-vst3-scanner.exe file
+  report_title: SPYWARE activity in OBS Studio from the new OBS VST3 scanner obs-vst3-scanner.exe file
+  report_text_excerpt: '### Operating System Info Windows 11 ### Other OS _No response_ ### OBS Studio Version 33.1.0 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL irrelevant ### OBS Studio Crash Log URL _No response_ ### Expected Behavior Please remove the SPYWARE activity in O'
+  captured_at: '2027-01-01T00:03:33Z'
+  source_date: '2026-12-31'
+  patch_version_matched: true
+  matched_version: 33.1.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: b1e89a01a7f5344b0afaa2563fc69c4bb57b6605a8c1f09a285e29560cf51123
+  title_dedup_sha256: d8d8c4988592fe87575cbdb68535cdb2a1a7e643ae912380ec94a773ad6ca87b
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
