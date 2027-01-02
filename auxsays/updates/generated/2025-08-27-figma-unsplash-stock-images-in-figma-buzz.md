@@ -17,8 +17,8 @@ update_version: Unsplash stock images in Figma Buzz
 update_logo_text: FIG
 update_published_at: '2025-08-27T00:00:00.000Z'
 update_last_checked: '2026-08-12T09:12:47Z'
-source_last_checked: '2026-11-28T00:39:36Z'
-official_body_last_checked: '2026-11-28T00:39:36Z'
+source_last_checked: '2027-01-02T16:01:25Z'
+official_body_last_checked: '2027-01-02T16:01:25Z'
 record_last_updated: '2026-08-12T09:12:47Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -85,6 +85,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-28T00:39:36Z'
+  url: https://www.figma.com/release-notes/?title=unsplash-stock-images
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2027-01-02T16:01:25Z'
   url: https://www.figma.com/release-notes/?title=unsplash-stock-images
   status: captured-from-rss-feed
   body_captured: true
