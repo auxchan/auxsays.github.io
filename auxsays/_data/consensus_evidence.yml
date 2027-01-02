@@ -184602,3 +184602,1659 @@ evidence:
   title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
   issue_bucket: crash or driver reset
   facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-18'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26334-1708-5530-6563-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-11-meeting-notes-keep-getting-lost
+  product_id: microsoft-teams
+  update_version: 26334.1708.5530.6563
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/11-meeting-notes-keep-getting-lost-i-need-a-better-system/4530428
+  parent_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_text_excerpt: 1:1 meeting notes keep getting lost. I need a better system So we have about 40 managers who are supposed to do weekly 1:1s with their reports. Most of them take notes in random OneNote notebooks and Ive even seen some use Teams chat as some pseudo-notebook. Is there anything...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-12-18'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a3bf3c1357a4c2fc2579dcd5a1c32f1a0e375739982572491c4b61b48e54bf1c
+  title_dedup_sha256: 86b97286835fa47252ef4ba31dab1e00de195103594a31127314c28f01c65152
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-12-04'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1215-5447-8183-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-11-meeting-notes-keep-getting-lost
+  product_id: microsoft-teams
+  update_version: 26304.1215.5447.8183
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/11-meeting-notes-keep-getting-lost-i-need-a-better-system/4530428
+  parent_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_text_excerpt: 1:1 meeting notes keep getting lost. I need a better system So we have about 40 managers who are supposed to do weekly 1:1s with their reports. Most of them take notes in random OneNote notebooks and Ive even seen some use Teams chat as some pseudo-notebook. Is there anything...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-12-04'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a3bf3c1357a4c2fc2579dcd5a1c32f1a0e375739982572491c4b61b48e54bf1c
+  title_dedup_sha256: 86b97286835fa47252ef4ba31dab1e00de195103594a31127314c28f01c65152
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-11-23'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26304-1207-5384-858-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-11-meeting-notes-keep-getting-lost
+  product_id: microsoft-teams
+  update_version: 26304.1207.5384.858
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/11-meeting-notes-keep-getting-lost-i-need-a-better-system/4530428
+  parent_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_text_excerpt: 1:1 meeting notes keep getting lost. I need a better system So we have about 40 managers who are supposed to do weekly 1:1s with their reports. Most of them take notes in random OneNote notebooks and Ive even seen some use Teams chat as some pseudo-notebook. Is there anything...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-11-23'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a3bf3c1357a4c2fc2579dcd5a1c32f1a0e375739982572491c4b61b48e54bf1c
+  title_dedup_sha256: 86b97286835fa47252ef4ba31dab1e00de195103594a31127314c28f01c65152
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-11-05'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26288-2004-5269-3420-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-11-meeting-notes-keep-getting-lost
+  product_id: microsoft-teams
+  update_version: 26288.2004.5269.3420
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/11-meeting-notes-keep-getting-lost-i-need-a-better-system/4530428
+  parent_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_text_excerpt: 1:1 meeting notes keep getting lost. I need a better system So we have about 40 managers who are supposed to do weekly 1:1s with their reports. Most of them take notes in random OneNote notebooks and Ive even seen some use Teams chat as some pseudo-notebook. Is there anything...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-11-05'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a3bf3c1357a4c2fc2579dcd5a1c32f1a0e375739982572491c4b61b48e54bf1c
+  title_dedup_sha256: 86b97286835fa47252ef4ba31dab1e00de195103594a31127314c28f01c65152
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-22'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26276-513-5241-9675-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-11-meeting-notes-keep-getting-lost
+  product_id: microsoft-teams
+  update_version: 26276.513.5241.9675
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/11-meeting-notes-keep-getting-lost-i-need-a-better-system/4530428
+  parent_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_title: 1:1 meeting notes keep getting lost. I need a better system
+  report_text_excerpt: 1:1 meeting notes keep getting lost. I need a better system So we have about 40 managers who are supposed to do weekly 1:1s with their reports. Most of them take notes in random OneNote notebooks and Ive even seen some use Teams chat as some pseudo-notebook. Is there anything...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-06-23'
+  target_release_date: '2026-10-22'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: a3bf3c1357a4c2fc2579dcd5a1c32f1a0e375739982572491c4b61b48e54bf1c
+  title_dedup_sha256: 86b97286835fa47252ef4ba31dab1e00de195103594a31127314c28f01c65152
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-15'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1717-5229-7049-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26260.1717.5229.7049
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-10-15'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-10-01'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-auto-saving-transcription-files-in
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/auto-saving-transcription-files-in-a-folder/4499413
+  parent_title: Auto-saving transcription files in a folder?
+  report_title: Auto-saving transcription files in a folder?
+  report_text_excerpt: Auto-saving transcription files in a folder? I&apos;m currently working in a project which requires the usage of meeting transcription files (not recordings!), and I couldn&apos;t find a foulder at OneDrive, or Sharepoint that contains the transcription files (.vtt), I know I...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-03-04'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: e1f18babb09057d42fa58089f4dada9d40980bea1da4880c6d18a6b099b55620
+  title_dedup_sha256: 33087434555db984682bb8ba9620981c45392757edcd3bf3068ee49ee80845cc
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26260-1701-5139-3736-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26260.1701.5139.3736
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-10-01'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-09-24'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26246-1604-5133-838-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26246.1604.5133.838
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-09-24'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-09-08'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26225-1806-5074-1452-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26225.1806.5074.1452
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-09-08'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-08-20'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26213-1006-5014-9784-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26213.1006.5014.9784
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-08-20'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-ms-teams-work-paid-issue-4587179
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/ms-teams-work-paid-issue/4587179
+  parent_title: Ms Teams Work (Paid) issue
+  report_title: Ms Teams Work (Paid) issue
+  report_text_excerpt: Ms Teams Work (Paid) issue We use teams work.I have teams work on my iPhone my iPad and my PC.I use the activity tab on all devices.On the PC the Activity tab is always up to dateOn the iPhone the Activity tab is 90% up to date and 10% of the time I have to clear the cache to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 91baf242587a062dbca72b358a0c7f6ec1ad774f5d3eee1ec5d3d9b46bfcde1d
+  title_dedup_sha256: 15c5f476ec9a89b41e0752419fa4d66ff4b3e117853971e16e690ff71ca28371
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-teams-causes-complete-win-11-freeze
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/teams-causes-complete-win-11-freeze-and-black-screen-%e2%80%93-intel-arc-graphics-32-0-1/4587141
+  parent_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_title: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507)
+  report_text_excerpt: Teams Causes Complete Win 11 Freeze and Black Screen – Intel Arc Graphics 32.0.101.6987 (TM1134507) Hi everyone,I&apos;m experiencing a recurring and serious stability issue with Microsoft Teams Desktop on Windows 11. During extended video calls, the application appears to...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 0e9582e24efb72632ca898967c86166e2cb5ccfa66560e057df7684f85a88c22
+  title_dedup_sha256: d284df0946579ef114561a4fc2c776e942965f3efe8bc1df6ca4cddf92863152
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-microsoft-teams-freezes-windows-11
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/microsoft-teams-freezes-windows-11-during-video-calls-%e2%80%93-intel-arc-graphics/4587142
+  parent_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_title: Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics
+  report_text_excerpt: 'Microsoft Teams freezes Windows 11 during video calls – Intel Arc Graphics a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; }Hi everyone,I&apos;m experiencing a recurring issue with Microsoft Teams...'
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-12-31'
+  target_release_date: '2026-08-03'
+  source_date_pass: true
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: crash or hang
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 8a46e7da5b98c097535bafaa12d77f1f572e9fad0e00a677245bd9e475e8aec0
+  title_dedup_sha256: d12340cb265e783c5bf8b591c7a5e3c639c7fabc5d91d4a1f5beed8ff1f69e6a
+  issue_bucket: crash or hang
+  facts_rule_version: v1
+- id: microsoft-teams-26198-304-4946-9672-microsoft-tech-community-https-techcommunity-microsoft-com-discussions-microsoftteams-struggling-to-keep-11-meeting-notes
+  product_id: microsoft-teams
+  update_version: 26198.304.4946.9672
+  source_type: microsoft_tech_community
+  source_name: Microsoft Tech Community
+  source_url: https://techcommunity.microsoft.com/discussions/microsoftteams/struggling-to-keep-11-meeting-notes-organized-across-weeks-in-teams/4510219
+  parent_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_title: Struggling to keep 1:1 meeting notes organized across weeks in Teams
+  report_text_excerpt: Struggling to keep 1:1 meeting notes organized across weeks in Teams I have 8 direct reports and we do weekly 1:1s. Right now I&apos;m keeping notes in OneNote but theres no easy way to carry over action items from last week or see what we talked about 3 months ago without...
+  captured_at: '2027-01-02T13:34:44Z'
+  source_date: '2026-04-10'
+  target_release_date: '2026-08-03'
+  source_date_pass: false
+  patch_version_matched: false
+  matched_version: ''
+  match_basis: ''
+  counted: false
+  exclusion_reason: missing_exact_patch_version_match
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  excerpt_norm_sha256: 2a71e964c9330b0a11dc7bc9f8e7d2b815143cf66166cd06ac0ade130b015f40
+  title_dedup_sha256: 5ea8e64852a8bd06bc29d5455fd90f630a52eb61a47f2065c47e32c9d680f5e9
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: microsoft-windows-11-26h2-microsoft-learn-qna-learn-6116532-question-6116532
+  product_id: microsoft-windows-11
+  update_version: 26H2
+  source_type: microsoft_learn_qna
+  source_name: Microsoft Learn Q&A
+  source_url: https://learn.microsoft.com/en-us/answers/questions/6116532/valid-local-password-rejected-when-switching-to-a
+  parent_title: Valid local password rejected when switching to a Microsoft account - Microsoft Q&A
+  report_title: Valid local password rejected when switching to a Microsoft account - Microsoft Q&A
+  report_text_excerpt: 'Valid local password rejected when switching to a Microsoft account - Microsoft Q&A I''m unable to switch my Windows 11 local account back to my Microsoft account after changing my Microsoft password. System: Windows 11 26H2, OS Build 26300.10251 Error: "The password you...'
+  captured_at: '2027-01-02T13:46:11Z'
+  source_date: '2027-01-01'
+  target_release_date: '2026-12-10'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '26300.10251'
+  match_basis: exact_os_build
+  matched_os_build: '26300.10251'
+  matched_feature_version: 26H2
+  evidence_valid_for_current_patch: true
+  stale_due_to_patch_rollover: false
+  counted: true
+  exclusion_reason: null
+  issue_theme: update/install failure
+  workflow_area: windows update
+  platform: windows
+  severity: high
+  sentiment: negative
+  source_weight: 1
+  target_build: '26300.10251'
+  discovery_method_id: learn_qna_search_rss
+  excerpt_norm_sha256: 58466a7f1f5ac615a02391f64d4ad0f1f218d5fb86a379e831fac4b117be7158
+  title_dedup_sha256: 569981bd9cedb8271d65fbb135369777effa8362dbb9167f242b159bf2ff35b4
+  issue_bucket: update/install failure
+  facts_rule_version: v1
+- id: obs-studio-33-1-0-github-issue-14419
+  product_id: obs-studio
+  update_version: 33.1.0
+  source_type: github_issue
+  source_name: obsproject/obs-studio
+  source_url: https://github.com/obsproject/obs-studio/issues/14419
+  parent_title: Having RIST Inputs as Media Sources causes high CPU usage
+  report_title: Having RIST Inputs as Media Sources causes high CPU usage
+  report_text_excerpt: '### Operating System Info Windows 11 ### Other OS _No response_ ### OBS Studio Version 33.1.0 ### OBS Studio Version (Other) _No response_ ### OBS Studio Log URL There''s IP addresses and private info, but its easily reproducible, please see below. ### OBS Studio Crash Log URL'
+  captured_at: '2027-01-02T14:11:47Z'
+  source_date: '2027-01-02'
+  patch_version_matched: true
+  matched_version: 33.1.0
+  match_basis: body
+  counted: true
+  exclusion_reason: null
+  issue_theme: unspecified issue
+  workflow_area: general OBS workflow
+  platform: windows
+  severity: medium
+  sentiment: moderate
+  source_weight: 1
+  discovery_method_id: github_issues
+  excerpt_norm_sha256: 05e114ceaca3978ea76a321dac6101f1693ace372131f6b4e5df1c3a8d57a3f3
+  title_dedup_sha256: ff620fdc6b1088ccad774ceb1da252bedd378a06ebe97bf36fd356e260006018
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: obs-studio-33-1-0-obs-forum-thread-197300
+  product_id: obs-studio
+  update_version: 33.1.0
+  source_type: obs_forum_thread
+  source_name: OBS Project Support Forum
+  source_url: https://obsproject.com/forum/threads/macos-15-obs-33-1-0-obs-vst3-scanner-crashes-on-startup-with-sigkill-code-signature-invalid-on-pace-ilok-vst3-plugins-request-for-scan-toggle.197300/
+  parent_title: '[macOS 15 / OBS 33.1.0] obs-vst3-scanner crashes on startup with SIGKILL (Code Signature Invalid) on PACE/iLok VST3 plugins + Request for scan toggle'
+  report_title: '[macOS 15 / OBS 33.1.0] obs-vst3-scanner crashes on startup with SIGKILL (Code Signature Invalid) on PACE/iLok VST3 plugins + Request for scan toggle'
+  report_text_excerpt: Hi OBS team, After updating to OBS 33.1.0 on macOS, launching OBS briefly spawns a second OBS icon in the Dock (obs-vst3-scanner), which immediately crashes in the background. While the main OBS application stays open and wor
+  captured_at: '2027-01-02T14:11:18Z'
+  source_date: '2027-01-02'
+  patch_version_matched: true
+  matched_version: 33.1.0
+  match_basis: title
+  counted: true
+  exclusion_reason: null
+  issue_theme: plugin compatibility
+  workflow_area: plugins
+  platform: macos
+  severity: medium
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: obs_forum
+  excerpt_norm_sha256: 0bd7847ce87e95b344e1dd707ff468a0028849a3e5bc9221b71752850a19c67a
+  title_dedup_sha256: a39479c3a2e0a1f1c68590d333569b808d7205b0a58a9648f2feb4c0f7f73a52
+  issue_bucket: plugin or setup compatibility
+  facts_rule_version: v1

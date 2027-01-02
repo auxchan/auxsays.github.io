@@ -23,7 +23,7 @@ reports:
   window_start: '2026-12-08'
   window_version: 26.003.22210
 - attribution_state: not_established
-  captured_at: '2027-01-01T19:48:16Z'
+  captured_at: '2027-01-02T12:51:49Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -405,7 +405,7 @@ reports:
   window_start: '2026-01-20'
   window_version: 25.001.21111
 - attribution_state: not_established
-  captured_at: '2026-12-23T01:18:25Z'
+  captured_at: '2027-01-02T12:51:49Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -425,7 +425,7 @@ reports:
   window_start: '2025-11-20'
   window_version: 25.001.20937
 - attribution_state: not_established
-  captured_at: '2027-01-01T13:58:12Z'
+  captured_at: '2027-01-02T12:51:49Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -1424,7 +1424,7 @@ reports:
   window_start: '2019-02-21'
   window_version: 19.010.20098
 - attribution_state: not_established
-  captured_at: '2026-12-22T21:06:31Z'
+  captured_at: '2027-01-02T12:51:49Z'
   classification: recent_report
   product_id: adobe-acrobat-pro
   promotion_eligible: true
@@ -2404,7 +2404,7 @@ reports:
   window_start: '2024-08-05'
   window_version: 24.002.20991
 - attribution_state: not_established
-  captured_at: '2026-12-23T01:33:20Z'
+  captured_at: '2027-01-02T13:07:14Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
@@ -2420,7 +2420,7 @@ reports:
   source_url: https://community.adobe.com/questions-12/the-fill-and-sign-tool-is-crashing-adobe-acrobat-reader-1505794
   strict_exclusion_reason: missing_exact_patch_version_match
   window_build: 24.002.20933
-  window_end: '2024-08-05'
+  window_end: '2024-07-24'
   window_start: '2024-07-15'
   window_version: 24.002.20933
 - attribution_state: not_established
@@ -2745,7 +2745,7 @@ reports:
   window_start: '2021-05-11'
   window_version: 21.001.20155
 - attribution_state: not_established
-  captured_at: '2026-12-22T21:19:49Z'
+  captured_at: '2027-01-02T13:07:14Z'
   classification: recent_report
   product_id: adobe-acrobat-reader
   promotion_eligible: true
