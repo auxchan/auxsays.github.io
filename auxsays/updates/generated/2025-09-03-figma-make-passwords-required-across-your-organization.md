@@ -17,8 +17,8 @@ update_version: Make passwords required across your organization
 update_logo_text: FIG
 update_published_at: '2025-09-03T00:00:00.000Z'
 update_last_checked: '2026-08-12T09:12:47Z'
-source_last_checked: '2026-11-27T11:08:42Z'
-official_body_last_checked: '2026-11-27T11:08:42Z'
+source_last_checked: '2027-01-02T08:39:58Z'
+official_body_last_checked: '2027-01-02T08:39:58Z'
 record_last_updated: '2026-08-12T09:12:47Z'
 patch_file_size: ''
 patch_file_size_note: ''
@@ -86,6 +86,11 @@ official_source_attempts:
   body_captured: true
   checksums_captured: false
 - at: '2026-11-27T11:08:42Z'
+  url: https://www.figma.com/release-notes/?title=make-passwords-required-across-your-organization
+  status: captured-from-rss-feed
+  body_captured: true
+  checksums_captured: false
+- at: '2027-01-02T08:39:58Z'
   url: https://www.figma.com/release-notes/?title=make-passwords-required-across-your-organization
   status: captured-from-rss-feed
   body_captured: true
