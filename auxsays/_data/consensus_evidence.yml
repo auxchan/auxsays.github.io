@@ -184135,3 +184135,470 @@ evidence:
   title_dedup_sha256: 35dbbeaf865ff3dad6989e0ac9e3333ebbc7d1aebbdff3c54ea1177206b6a99e
   issue_bucket: plugin or setup compatibility
   facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18811
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18811
+  parent_title: '[Bug] 启动参数 --disabled-nodes-config / --extra-model-paths-config 指向缺失或格式错误的 YAML 时直接抛 Python 堆栈'
+  report_title: '[Bug] 启动参数 --disabled-nodes-config / --extra-model-paths-config 指向缺失或格式错误的 YAML 时直接抛 Python 堆栈'
+  report_text_excerpt: '[Bug] 启动参数 --disabled-nodes-config / --extra-model-paths-config 指向缺失或格式错误的 YAML 时直接抛 Python 堆栈 ### 自定义节点确认 - [x] 已尝试禁用自定义节点后复现（复现命令均带 `--disable-all-custom-nodes --disable-partner-nodes`），问题仍然存在，与自定义节点无关。 ### 期望行为 `--disabled-nodes-config PATH` 和 `--extra-model-paths-config...'
+  captured_at: '2027-01-02T06:36:56Z'
+  source_date: '2027-01-02'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: true
+  exclusion_reason: null
+  issue_theme: ''
+  workflow_area: ''
+  platform: windows
+  severity: ''
+  sentiment: negative
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...用，问题只出在配置文件错误的处理上。 ### 复现步骤 在 Windows 11 Pro 10.0.22631、Python 3.14.3、ComfyUI 0.50.0（`master` @ `756a14f`）下实测；复现时使用了隔离的 `HOME`/`USERPROFILE`/`APPDATA`/`LOCALAPPDATA...'
+  excerpt_norm_sha256: 44ebfc00536fb8b9d97f73a1fcfa1d534be4040115f8e5fb979e050da2b650d4
+  title_dedup_sha256: b7c59a8896f7d3aca1e7625315e5d06ae85a1056bf18f6ddfe624dd671d5d399
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: comfyui-0-50-0-github-issue-18810
+  product_id: comfyui
+  update_version: 0.50.0
+  source_type: github_issue
+  source_name: Comfy-Org/ComfyUI
+  source_url: https://github.com/Comfy-Org/ComfyUI/issues/18810
+  parent_title: Add native voice and style reference inputs for ACE Music v1 Flash
+  report_title: Add native voice and style reference inputs for ACE Music v1 Flash
+  report_text_excerpt: 'Add native voice and style reference inputs for ACE Music v1 Flash ### Feature Idea Could the built-in ACE Music Flash nodes support the [upstream model’s](https://github.com/ACE-Music/ACE-Music-V1-Flash) `--voice` and `--style` options? I’d like to use a short passage from a...'
+  captured_at: '2027-01-02T06:36:56Z'
+  source_date: '2027-01-02'
+  target_release_date: '2026-12-23'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: 0.50.0
+  match_basis: core_version_text
+  counted: false
+  exclusion_reason: feature_request_not_a_problem_report
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  discovery_method_id: github_issues
+  matched_text: 0.50.0
+  matched_field: report_text
+  matched_context: '...KSampler. I also tested both references together with Generate ABC on ComfyUI v0.50.0. The output started with the new lyrics, and the reference clip was removed. #...'
+  excerpt_norm_sha256: 0e00cb07a2fe90c8769962133676a268ad4c37160ce2751cedd25be2fb22fd59
+  title_dedup_sha256: f94d7189abd7378d6a065d3fb1ba7ab53c0e6858e67de4f26c4cf72b18fde016
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-47-nvidia-forum-comment-3640911
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640911
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '@user I found a Twitch-specific test you might want to try on your 5080. I saw a similar 30-second pattern in Edge on an RTX 5090, but my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel...'
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-02T04:29:53Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: multiple_tracked_versions_named
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...5090, but my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel page, I used D...'
+  excerpt_norm_sha256: 1aa8f77a76976025a5f781b223e3262d4e7263ea33323f4953ac96712e688793
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-40-nvidia-forum-comment-3640874
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640874
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'System Configuration: - GPU: NVIDIA GeForce RTX 4060 - Driver Version: 621.40 (nvwgf2umx.dll 32.0.16.2140 — reporting for the active Release 620/621 branch) - OS: Windows 11 Build 26100.9711 - Display Setup: Dual-monitor configuration (Primary + Secondary Samsung S24D300)...'
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-01T16:40:04Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'System Configuration: - GPU: NVIDIA GeForce RTX 4060 - Driver Version: 621.40 (nvwgf2umx.dll 32.0.16.2140 — reporting for the active Release 620/621 branch)...'
+  excerpt_norm_sha256: 0c020a48084805481683ea3e66e120a6f36caab4f1f4bd45e031a4341b3f1b2d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-621-01-nvidia-forum-comment-3640853
+  product_id: nvidia-geforce-game-ready
+  update_version: '621.01'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640853
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: RTX 5090 – Intermittent Black Screens, GPU Lost, nvlddmkm Event ID 153 and TDR Failures Across Multiple Drivers GPU: Palit GeForce RTX 5090 GameRock OC 32GB CPU: AMD Ryzen 7 9800X3D Additional System Specifications: * Motherboard: ASUS TUF Gaming B650-PLUS * RAM: 32GB...'
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-01T12:48:11Z'
+  target_release_date: '2026-10-21'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.01'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.01'
+  matched_field: report_text
+  matched_context: '...2026. I have experienced crashes across multiple driver versions, including: * 621.01 * 617.42 * 610.88 (currently installed) Rolling back to 610.88 appears to have...'
+  excerpt_norm_sha256: 89ea8bc682e8af04170fffce7f4074214f73776c4c0fb8d0275200b1382dc50c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640911
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640911
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '@user I found a Twitch-specific test you might want to try on your 5080. I saw a similar 30-second pattern in Edge on an RTX 5090, but my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel...'
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-02T04:29:53Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel page, I used DevTools to...'
+  excerpt_norm_sha256: 1aa8f77a76976025a5f781b223e3262d4e7263ea33323f4953ac96712e688793
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640853
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640853
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: RTX 5090 – Intermittent Black Screens, GPU Lost, nvlddmkm Event ID 153 and TDR Failures Across Multiple Drivers GPU: Palit GeForce RTX 5090 GameRock OC 32GB CPU: AMD Ryzen 7 9800X3D Additional System Specifications: * Motherboard: ASUS TUF Gaming B650-PLUS * RAM: 32GB...'
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-01T12:48:11Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ave experienced crashes across multiple driver versions, including: * 621.01 * 617.42 * 610.88 (currently installed) Rolling back to 610.88 appears to have improved...'
+  excerpt_norm_sha256: 89ea8bc682e8af04170fffce7f4074214f73776c4c0fb8d0275200b1382dc50c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-617-42-nvidia-forum-comment-3640857
+  product_id: nvidia-geforce-game-ready
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640857
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: You need to perform a clean installation using DDU; it’s the only way to remove any lingering traces of issues from old drivers. I’m using version 617.42—I had the exact same problems as you. I have an Aorus Master 5090 and a 9950X3D, along with 128GB of RAM, and the only...
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-01T13:36:46Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ay to remove any lingering traces of issues from old drivers. I’m using version 617.42—I had the exact same problems as you. I have an Aorus Master 5090 and a 9950X3D...'
+  excerpt_norm_sha256: 879104a8cea43c807e3d2f1434d89266710107635791471fafde54f7808c3513
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-geforce-game-ready-610-88-nvidia-forum-comment-3640853
+  product_id: nvidia-geforce-game-ready
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640853
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: RTX 5090 – Intermittent Black Screens, GPU Lost, nvlddmkm Event ID 153 and TDR Failures Across Multiple Drivers GPU: Palit GeForce RTX 5090 GameRock OC 32GB CPU: AMD Ryzen 7 9800X3D Additional System Specifications: * Motherboard: ASUS TUF Gaming B650-PLUS * RAM: 32GB...'
+  captured_at: '2027-01-02T07:07:40Z'
+  source_date: '2027-01-01T12:48:11Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ienced crashes across multiple driver versions, including: * 621.01 * 617.42 * 610.88 (currently installed) Rolling back to 610.88 appears to have improved overall...'
+  excerpt_norm_sha256: 89ea8bc682e8af04170fffce7f4074214f73776c4c0fb8d0275200b1382dc50c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-47-nvidia-forum-comment-3640911
+  product_id: nvidia-studio-driver
+  update_version: '621.47'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640911
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '@user I found a Twitch-specific test you might want to try on your 5080. I saw a similar 30-second pattern in Edge on an RTX 5090, but my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel...'
+  captured_at: '2027-01-02T07:08:31Z'
+  source_date: '2027-01-02T04:29:53Z'
+  target_release_date: '2026-12-01'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.47'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_is_other
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.47'
+  matched_field: report_text
+  matched_context: '...5090, but my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel page, I used D...'
+  excerpt_norm_sha256: 1aa8f77a76976025a5f781b223e3262d4e7263ea33323f4953ac96712e688793
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-621-40-nvidia-forum-comment-3640874
+  product_id: nvidia-studio-driver
+  update_version: '621.40'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640874
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'System Configuration: - GPU: NVIDIA GeForce RTX 4060 - Driver Version: 621.40 (nvwgf2umx.dll 32.0.16.2140 — reporting for the active Release 620/621 branch) - OS: Windows 11 Build 26100.9711 - Display Setup: Dual-monitor configuration (Primary + Secondary Samsung S24D300)...'
+  captured_at: '2027-01-02T07:08:31Z'
+  source_date: '2027-01-01T16:40:04Z'
+  target_release_date: '2026-11-24'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '621.40'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '621.40'
+  matched_field: report_text
+  matched_context: 'System Configuration: - GPU: NVIDIA GeForce RTX 4060 - Driver Version: 621.40 (nvwgf2umx.dll 32.0.16.2140 — reporting for the active Release 620/621 branch)...'
+  excerpt_norm_sha256: 0c020a48084805481683ea3e66e120a6f36caab4f1f4bd45e031a4341b3f1b2d
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640911
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640911
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: '@user I found a Twitch-specific test you might want to try on your 5080. I saw a similar 30-second pattern in Edge on an RTX 5090, but my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel...'
+  captured_at: '2027-01-02T07:08:31Z'
+  source_date: '2027-01-02T04:29:53Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...my audio and video froze together for 1–2 seconds. Rolling back from 621.47 to 617.42 didn''t fix it here. While signed in on a live channel page, I used DevTools to...'
+  excerpt_norm_sha256: 1aa8f77a76976025a5f781b223e3262d4e7263ea33323f4953ac96712e688793
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640853
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640853
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: RTX 5090 – Intermittent Black Screens, GPU Lost, nvlddmkm Event ID 153 and TDR Failures Across Multiple Drivers GPU: Palit GeForce RTX 5090 GameRock OC 32GB CPU: AMD Ryzen 7 9800X3D Additional System Specifications: * Motherboard: ASUS TUF Gaming B650-PLUS * RAM: 32GB...'
+  captured_at: '2027-01-02T07:08:31Z'
+  source_date: '2027-01-01T12:48:11Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ave experienced crashes across multiple driver versions, including: * 621.01 * 617.42 * 610.88 (currently installed) Rolling back to 610.88 appears to have improved...'
+  excerpt_norm_sha256: 89ea8bc682e8af04170fffce7f4074214f73776c4c0fb8d0275200b1382dc50c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
+- id: nvidia-studio-driver-617-42-nvidia-forum-comment-3640857
+  product_id: nvidia-studio-driver
+  update_version: '617.42'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640857
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: You need to perform a clean installation using DDU; it’s the only way to remove any lingering traces of issues from old drivers. I’m using version 617.42—I had the exact same problems as you. I have an Aorus Master 5090 and a 9950X3D, along with 128GB of RAM, and the only...
+  captured_at: '2027-01-02T07:08:31Z'
+  source_date: '2027-01-01T13:36:46Z'
+  target_release_date: '2026-10-06'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '617.42'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: ''
+  workflow_area: ''
+  platform: unknown
+  severity: ''
+  sentiment: ''
+  source_weight: 1
+  matched_text: '617.42'
+  matched_field: report_text
+  matched_context: '...ay to remove any lingering traces of issues from old drivers. I’m using version 617.42—I had the exact same problems as you. I have an Aorus Master 5090 and a 9950X3D...'
+  excerpt_norm_sha256: 879104a8cea43c807e3d2f1434d89266710107635791471fafde54f7808c3513
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: general workflow reports
+  facts_rule_version: v1
+- id: nvidia-studio-driver-610-88-nvidia-forum-comment-3640853
+  product_id: nvidia-studio-driver
+  update_version: '610.88'
+  source_type: nvidia_forum_comment
+  source_name: NVIDIA GeForce forum (user reports)
+  source_url: https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/593486/geforce-grd-62147-feedback-thread-released-12126/?comment=3640853
+  parent_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_title: GeForce GRD 621.47 Feedback Thread (Released 12/1/26)
+  report_text_excerpt: 'Title: RTX 5090 – Intermittent Black Screens, GPU Lost, nvlddmkm Event ID 153 and TDR Failures Across Multiple Drivers GPU: Palit GeForce RTX 5090 GameRock OC 32GB CPU: AMD Ryzen 7 9800X3D Additional System Specifications: * Motherboard: ASUS TUF Gaming B650-PLUS * RAM: 32GB...'
+  captured_at: '2027-01-02T07:08:31Z'
+  source_date: '2027-01-01T12:48:11Z'
+  target_release_date: '2026-07-28'
+  source_date_pass: true
+  patch_version_matched: true
+  matched_version: '610.88'
+  match_basis: exact_version_text
+  counted: false
+  exclusion_reason: driver_family_unassigned
+  issue_theme: crash or driver reset
+  workflow_area: system stability
+  platform: windows
+  severity: high
+  sentiment: ''
+  source_weight: 1
+  matched_text: '610.88'
+  matched_field: report_text
+  matched_context: '...ienced crashes across multiple driver versions, including: * 621.01 * 617.42 * 610.88 (currently installed) Rolling back to 610.88 appears to have improved overall...'
+  excerpt_norm_sha256: 89ea8bc682e8af04170fffce7f4074214f73776c4c0fb8d0275200b1382dc50c
+  title_dedup_sha256: 5ed55f202dfcfb9c0710757caa1d6196ccab93329bc68e6b6850f928216be6c4
+  issue_bucket: crash or driver reset
+  facts_rule_version: v1
